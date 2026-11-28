@@ -128,7 +128,7 @@ def ler_edital(texto):
         parte = parte.strip()
         if parte and not cabecalho.search(parte) and not re.search(_DATA, parte):
             pedacos.append(parte)
-    r.update({"nome": re.sub(r"\s+", " ", " ".join(pedacos)).strip(" -"), "ini": iso(d.group(2)), "fim": iso(d.group(3)),
+    r.update({"nome": re.sub(r"\s+", " ", " ".join(pedacos)).strip(" -:"), "ini": iso(d.group(2)), "fim": iso(d.group(3)),
               "turno": d.group(4), "vagas": d.group(5), "ch": d.group(6)})
     loc = re.search(r"2\.2\s+Local de realiza[çc][ãa]o\s+(.+?)(?=\n\s*FM-NP|\n\s*3\.\s*Do cronograma)", t, re.S)
     r["local"] = re.sub(r"\s+", " ", loc.group(1)).strip() if loc else ""

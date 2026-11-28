@@ -1026,7 +1026,7 @@
         var nOpcoes = res.reduce(function (s, c) { return s + opcoesAbertas(c); }, 0);
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
         resumo = nOpcoes.toLocaleString("pt-BR") + " turmas e cursos com inscrições abertas" +
-          (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length + " resultados") + ")";
+          (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";
       }
       contagem.textContent = res.length ? resumo : "";
       medirBusca(texto.value, res.length);

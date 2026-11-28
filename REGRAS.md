@@ -28,6 +28,7 @@ Lista única. Uma regra nova entra **primeiro aqui**, com a data e o código que
   - **Cursos «avançados»** entram quando aceitam um certificado de curso básico, um portfólio ou uma autodeclaração de conhecimento (25/11). Ficam fora (E4) quando exigem ser profissional ou estudante da área.
   - **Material a comprar pelo aluno** (ex.: aulas práticas do Cetam): o curso entra, com aviso no resultado com a frase da fonte (25/11).
 - **I8. Cursos técnicos integrados ao ensino médio regular entram** (decisão do responsável, 27/11), para quem acaba o 9.º ano, quando a vaga é por sorteio, ordem de inscrição ou ordem de chegada (vagas remanescentes por «demanda espontânea» incluídas); os que selecionam por notas ficam fora pela E3. Vão para «Terminar a escola», com a idade mínima e a escolaridade pedidas no resultado. Até 27/11 tinham ficado fora por escolha do Claude, sem regra; a 28/11 o Claude voltou a deixá-los de fora por engano (IFPR Quedas do Iguaçu), o que foi corrigido nesta revisão. EJA-EPT e Proeja (técnico integrado para adultos) entram pela mesma regra.
+- **I9. Cursos técnicos concomitantes entram** (decisão do responsável, 28/11): para quem está a cursar o ensino médio, quando a vaga é por sorteio ou ordem de inscrição, com «estar matriculado no ensino médio» (nas palavras da fonte) nos requisitos. Os que selecionam por notas ficam fora pela E3. Até 28/11 tinham ficado fora (ex.: IFC, edital 87/2026).
 - **I5. A vaga não se disputa**: entram ordem de inscrição, ordem de chegada e sorteio, com aviso no cartão (`regra_vagas`, construir_site.py; 23/11). Se a fonte não diz como as vagas são preenchidas e não fala de prova, o curso entra, com «A página não diz como as vagas são preenchidas» em «O que falta confirmar» (prática das listas de turmas do Senac e do SENAI SE). Classificação por critérios sociais do edital (renda, CadÚnico, ser mulher…) com sorteio no empate também entra, com isso em «O que falta confirmar» (Jornada da Mulher DF; aceite pelo responsável a 27/11).
 - **I6. A página oficial abre** (E8).
 - **I7. Passou a auditoria**: segunda leitura independente ou regras de código (datas coerentes, frases conferidas). Senão fica em Rever, com o motivo (regra antiga 10).
@@ -119,14 +120,14 @@ Regras de uma só fonte (ex.: no SENAI Play, só cursos com 16 horas ou mais, j�
 
 ## 6. Práticas em uso, por confirmar pelo responsável
 
-- **P4. Cursos técnicos concomitantes** (para quem está a cursar o ensino médio noutra escola): até agora ficaram fora (IFC, 28/11; IFSP entrou só pelos subsequentes), mas a I4 aceita cursos só para alunos da rede pública e a I8 aceita os integrados. Proposta: entram quando a vaga é por sorteio ou ordem de inscrição, com a condição «estar matriculado no ensino médio» nos requisitos. Até o responsável decidir, ficam fora.
+Nenhuma de momento (P4, os concomitantes, virou a I9 a 28/11).
 
 ## 7. Lista de verificação de um curso novo (criado à mão, por leitor ou pela tarefa diária)
 
 1. **Fonte** (F1–F6): instituição conceituada; página oficial (não jornal); OSC só com os 5 critérios.
 2. **Gratuito** (I2, F6, E1, E2): frase explícita copiada; certificado não pago; «bolsa» ou «inscrição gratuita» sozinhas não bastam.
 3. **Inscrição** (I3, E9, E12): aberta com prazo provado, ou «Por abrir» com a data de abertura (até 60 dias antes); sem taxa, ou com isenção ainda possível.
-4. **Quem pode** (I4, I8, E4, E5, E11, E13): público em geral ou grupo vulnerável; não exige emprego, área ou ser estudante da área; não é graduação; não é Jovem Aprendiz com contrato.
+4. **Quem pode** (I4, I8, I9, E4, E5, E11, E13): público em geral ou grupo vulnerável; não exige emprego, área ou ser estudante da área; não é graduação; não é Jovem Aprendiz com contrato.
 5. **Seleção** (I5, E3): sorteio, ordem de inscrição ou de chegada, ou critérios sociais; nunca prova, redação, texto com nota, ENEM, entrevista de conhecimento, currículo ou histórico.
 6. **Prova de cada frase** (I1, I7, T10, T18): conferida por código (`citacao_valida`) ou no Chrome; segunda leitura; o que a fonte não diz fica vazio.
 7. **Como se mostra** (M1–M16): requisitos com o texto da fonte, um por linha; descrição em linguagem simples com «Em resumo»; datas só com prova; link para a página do curso ou o edital; todas as cidades, uma por item; necessidade certa.

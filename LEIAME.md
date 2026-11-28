@@ -571,6 +571,38 @@ Nada aberto que se prove hoje; nenhum cartão novo.
 - O Claude escolhe os cursos úteis ao público; os avaliados ficam em `estado/moodle_abertos.json`. Títulos iguais a cursos on-line já publicados não entram (o «Gestão de Pessoas» do CPS ficou fora por isso). Um curso que sai da lista passa a «Encerrado».
 - Primeira leitura (28/11/2026): CPS 20 cursos, 17 publicados; +IFMG 150 cursos (141 gratuitos, 21 fora pelas regras), 62 publicados. Custo ≈ 0,08 USD.
 
+## Senar – cursos para quem trabalha no campo (28/11/2026, à noite; regra I10)
+
+Decisão do responsável (28/11): cursos só para quem trabalha no campo entram (REGRAS.md, I10).
+
+- **Senar Play – `senar_play.py`** (todos os dias no workflow diário, depois do Moodle; sem Claude): a página «Matrículas
+  abertas» (ead.senar.org.br/matriculas-abertas) tem o botão «Baixar lista de cursos» (ead.senar.org.br/cursos-pdf), um PDF
+  com 255 ligações para as páginas dos cursos (/cursos/… e /curso-whatsapp/…). Tudo abre a partir do GitHub. Em cada página:
+  «Matricule-se gratuitamente» (gratuidade), «Próxima turma Início imediato» (curso sob demanda, matrícula imediata, sem
+  seleção → Aberto; «Em breve» → não entra ou passa a Encerrado), carga horária, duração, «Com Certificado» (custo não dito:
+  certificado «desconhecido», com isso em «O que falta confirmar»), «Público a que o curso é destinado» (vai para «Condição
+  de acesso», que o cartão mostra como «Exclusivo para…», quando fala só de pessoas do meio rural) e «Condições prévias
+  para matrícula» (idade; «Se você mora no estado de Goiás/Santa Catarina, realize a matrícula no portal EaD do estado»;
+  formação na área OU ser produtor rural) em «Requisitos». O mesmo curso em versão WhatsApp e normal conta uma vez.
+  Fora: «Manejo Sanitário e Qualidade do Leite» (exige formação na área, sem a alternativa de ser produtor: E4).
+  Primeira leitura: 217 cursos distintos, 211 abertos e gratuitos, **209 publicados** (2 já existiam com o mesmo título).
+  A CNA diz também, na página da formação profissional do Senar: «Todas as ofertas são gratuitas».
+- **Senar e-Tec** (técnicos): processo 2027/1 fechado a 24/11; agenda a 06/04/2027 para o 2027/2.
+- **Cursos presenciais (FPR e Promoção Social)**: organizados com os sindicatos rurais, inscrição no sindicato. Lidos no
+  Chrome com VPN do Brasil a 28/11:
+  - **Senar MA** (senar-ma.org.br, recusa o GitHub com 406): só um catálogo de treinamentos por área, sem datas nem turmas.
+    Os cursos presenciais abertos ao público aparecem em notícias de feiras (Expoema, Expoimp, Expofran), com inscrição
+    presencial num só dia. A página inicial tem uma ligação estranha («testmordahead», para testmordahead.at) — não foi
+    aberta; parece spam injetado no site.
+  - **Senar PE** (senar-pe.com.br, recusa o GitHub): sem agenda; só notícias e o e-Tec.
+  - **Senar TO** (sistemafaetsenar.org.br/calendario): «Agenda de cursos de Formação Profissional Rural» com um PDF de
+    novembro de 2023 e o calendário de 2024 — desatualizada. Frase útil: «Todos os cursos realizados pelo Serviço Nacional
+    de Aprendizagem Rural – SENAR-AR/TO, são ofertados de forma gratuita.»
+  - **Senar RR** (faerrsenar.org.br): agendas em PDF de 2024 — desatualizadas.
+  - **Senar SC** (sistemafaesc.com.br/senar/agenda-de-treinamentos/, abre a partir do GitHub): agenda mensal por região
+    (mapa), com cerca de 300 a 400 cursos por mês e inscrição no sindicato rural — candidata a leitor (próximo passo).
+  - Os outros estados ficam para a ronda das segundas (a ordem já começa pelos estados mais fracos).
+
 ## Revisão T15 antes do Sul e locais do Sul (28/11/2026)
 
 - **Rotinas**: a rotina diária de 28/11 falhou só no fim: o envio para o GitHub foi recusado porque um envio feito à mão chegou ao mesmo tempo (os dados da planilha ficaram gravados; perdeu-se o estado do dia). Novo `scripts/enviar.sh` nos quatro fluxos: junta as mudanças e tenta de novo até 5 vezes.

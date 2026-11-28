@@ -11,6 +11,30 @@
     });
   }
 
+  // Uma cidade por opção (pedido do responsável, 28/11/2026): campos como «Rio de Janeiro (Centro, Bonsucesso…), Duque de
+  // Caxias, Niterói e Petrópolis» viram «Rio de Janeiro», «Duque de Caxias», «Niterói», «Petrópolis»; os bairros entre
+  // parênteses saem da lista. «Todo o estado de …» não é uma cidade: não entra na lista, mas o curso aparece em qualquer
+  // cidade desse estado (ver valeNoEstado).
+  var TODO_ESTADO = /^(todo o estado|todos os munic|em todo o|capital e interior|escolas .* capital)/i;
+  var NOMES_COM_E = ["Pontes e Lacerda"];  // municípios com « e » no nome: não se partem
+  function separarCidades(lista) {
+    var out = [];
+    (lista || []).forEach(function (s) {
+      if (TODO_ESTADO.test(String(s || "").trim())) return;
+      var t = String(s || "").replace(/\([^)]*\)/g, " ");
+      NOMES_COM_E.forEach(function (n, i) { t = t.split(n).join("§" + i + "§"); });
+      t.split(/\s*[,;\/]\s*|\s+e\s+(?=[A-ZÁÂÃÉÊÍÓÔÕÚÇ])/).forEach(function (x) {
+        x = x.replace(/§(\d+)§/g, function (_, i) { return NOMES_COM_E[+i]; });
+        x = x.replace(/\s+/g, " ").replace(/^e\s+/, "").replace(/[.\s]+$/, "").trim();
+        if (x && /^[A-ZÁÂÃÉÊÍÓÔÕÚÇ]/.test(x) && !TODO_ESTADO.test(x) && out.indexOf(x) < 0) out.push(x);
+      });
+    });
+    return out;
+  }
+  function valeNoEstado(brutas) {
+    return (brutas || []).some(function (x) { return TODO_ESTADO.test(String(x || "").trim()); });
+  }
+
   // Ligações para fora do site abrem noutra aba, para a pessoa não perder o lugar onde estava.
   function marcarExternos(raiz) {
     [].forEach.call((raiz || document).querySelectorAll('a[href^="http"]'), function (a) {
@@ -439,10 +463,16 @@
       .concat((c.etiquetas || []).map(function (e) { return "pub:" + e.texto; }))
       .concat((c.acessibilidade || []).map(function (e) { return "acc:" + e.texto; }));
   }
-  function cidadesDe(c) {
+  function cidadesBrutas(c) {
     if ((c.turmas || []).length) return turmasAtuais(c).map(function (t) { return t.cidade; }).filter(Boolean);
     var l = [c.cidade].concat((c.onde_inscrever || []).map(function (u) { return u.municipio; }));
     return l.filter(Boolean);
+  }
+  function cidadesDe(c) { return separarCidades(cidadesBrutas(c)); }
+  var estadosDaCidade = {};  // cidade → estados (local) dos cursos que a nomeiam, para os cursos de «todo o estado»
+  function bateCidade(c, cid) {
+    if (cidadesDe(c).indexOf(cid) >= 0) return true;
+    return valeNoEstado(cidadesBrutas(c)) && !!(estadosDaCidade[cid] || {})[c.local];
   }
 
   // Uma busca (o que a pessoa escolheu nos filtros) como objeto, a partir do endereço ?quero=…&onde=…
@@ -467,7 +497,7 @@
     else if (!janelaCurso(c)) return false;
     if (f.certificado && c.certificado !== "gratuito") return false;
     if (f.duracao && !naDuracao(c, f.duracao)) return false;
-    if (f.cidade && cidadesDe(c).indexOf(f.cidade) < 0) return false;
+    if (f.cidade && !bateCidade(c, f.cidade)) return false;
     var t = semAcentos(f.texto.trim());
     if (t && !bateBusca(semAcentos([c.titulo, c.descricao, c.entidade, c.cidade, c.regiao].join(" ")), t)) return false;
     return true;
@@ -1255,7 +1285,7 @@
       if (o === "online") escolhida = "";
       todos.forEach(function (c) {
         if (c.modalidade === "online" || (o && o !== "online" && c.local !== o)) return;
-        cidadesDe(c).forEach(function (x) { cidades[x] = 1; });
+        cidadesDe(c).forEach(function (x) { cidades[x] = 1; if (c.local) (estadosDaCidade[x] = estadosDaCidade[x] || {})[c.local] = 1; });
       });
       cidade.innerHTML = '<option value="">Qualquer cidade</option>';
       ordenarCidades(Object.keys(cidades)).forEach(function (x) {
@@ -1351,10 +1381,11 @@
     var TURNO = { "Manhã": "de manhã", "Tarde": "à tarde", "Noite": "à noite" };
     var base = (site.url_site || (location.origin + location.pathname.replace(/[^/]*$/, ""))).replace(/\/?$/, "/");
 
-    function cidadesDe(c) {
+    function cidadesBrutas(c) {
       if ((c.turmas || []).length) return turmasAtuais(c).map(function (t) { return t.cidade; }).filter(Boolean);
       return [c.cidade].concat((c.onde_inscrever || []).map(function (u) { return u.municipio; })).filter(Boolean);
     }
+    function cidadesDe(c) { return separarCidades(cidadesBrutas(c)); }
     function turmasDaCidade(c) {
       return turmasAtuais(c).filter(function (t) { return t.cidade === cidade.value; });
     }
@@ -1365,7 +1396,7 @@
       return todos.filter(function (c) {
         if (c.situacao !== "Aberto" || c.em_revisao) return false;
         if (c.modalidade === "online") return comOnline.checked;
-        return cidadesDe(c).indexOf(cid) >= 0;
+        return cidadesDe(c).indexOf(cid) >= 0 || (valeNoEstado(cidadesBrutas(c)) && !!(ufDaCidade[cid] || {})[c.local]);
       }).sort(function (a, b) { return (a.modalidade === "online") - (b.modalidade === "online"); });
     }
     function unidadesDaCidade(c) {

@@ -62,8 +62,11 @@ def ler_curso(url):
     titulo = campo(h, r"<title>\s*(.*?)\s*-\s*Senar Play\s*</title>")
     titulo = _html.unescape(re.sub(r"\s+", " ", titulo)).strip()
     descricao = ""
+    # a descrição vem logo a seguir ao título no cabeçalho do curso («Faça sua matrícula. Matricule-se Curso … <título>»),
+    # antes de «Tópicos relacionados»; a primeira ocorrência do título depois desse cabeçalho (a descrição pode repeti-lo)
     fim = t.find("Tópicos relacionados")
-    ini = t.rfind(titulo, 0, fim) if titulo and fim > 0 else -1
+    cab = t.find("Faça sua matrícula")
+    ini = t.find(titulo, cab if cab >= 0 else 0, fim) if titulo and fim > 0 else -1
     if ini >= 0 and 20 < fim - ini - len(titulo) < 1200:
         descricao = t[ini + len(titulo):fim].strip()
     return {
@@ -150,6 +153,9 @@ def main():
             continue
         situacao = "Aberto" if r.get("ID") in abertos else "Encerrado"
         mud = {"Última verificação": hoje} if situacao == "Aberto" else {}
+        c = abertos.get(r.get("ID"))
+        if c and c["descricao"] and c["descricao"][:600] != (r.get("Descrição") or ""):
+            mud["Descrição"] = c["descricao"][:600]
         if situacao != r.get("Situação das inscrições"):
             mud.update({"Situação das inscrições": situacao, "Última verificação": hoje})
             print(f"  = {r.get('Título', '')[:60]} | {situacao}")

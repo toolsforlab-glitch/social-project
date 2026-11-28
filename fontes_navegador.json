@@ -244,6 +244,16 @@
    "cidade": "",
    "entidade": "SENAI Rio Grande do Sul",
    "nota": "senairs.org.br recusa o GitHub (403); abre no Chrome com a VPN. Visto a 28/11/2026: «Qualifica Indústria» (senairs.org.br/qualifica-industria; edital_qualifica_industria_2026.pdf, lido com fetch e o leitor de PDF em JS, T18): 1.843 vagas gratuitas em 2026 (oferta de 01/01 a 31/12/2026), mais de 18 anos e autodeclaração de baixa renda, matrícula na unidade; o anexo lista escola, curso, horas e vagas, mas NÃO tem datas de turma (as datas são divulgadas pelas escolas), por isso nada foi criado. No catálogo cursos.senairs.org.br as turmas mostram preço (ex.: Ajustador Mecânico, Porto Alegre, 10 x R$ 169,90), sem marca de gratuidade. «Bolsas de estudos» técnicas 2027/1 (senairs.org.br/bolsas): inscrições de 02/10 a 08/11/2026, com prova on-line (fora pela regra das provas). Procurar: o edital do Qualifica Indústria 2027 (janeiro) e se ele ou as escolas publicam turmas com datas; Carretas do Saber (senairs.org.br/programa-carretas-do-saber), com inscrição pelas prefeituras."
+  },
+  {
+   "nome": "Programa Autonomia e Renda Petrobras – editais (todos os estados)",
+   "url": "https://autonomiaerenda.com.br/editais",
+   "tipo": "editais",
+   "local": "BR",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Petrobras com FAIFSul/institutos federais e Firjan SESI/SENAI",
+   "nota": "A lista é montada por JavaScript (Next.js): ler no Chrome. Cada edital é um botão; os que dizem «Inscrições abertas» mostram, ao abrir, o link «Inscreva-se» e o PDF do edital (faifsul.org ou firjan.com.br; ler com fetch e o leitor de PDF em JS ou pelo GitHub com pdftotext, nunca abrir numa aba). Cursos gratuitos com bolsa, sorteio eletrônico, 18+, prioridade para renda de até meio salário mínimo e moradores dos municípios da Petrobras. Já publicados (28/11/2026): FAIFSul 169/2026 (IFSul Sapucaia do Sul) e Firjan 043.2026 (RS) e 042.2026 (PR). Ainda por ver a 28/11: Firjan Extraordinário 02 nº 044.2026 (SP) e 045.2026 (MG), que também diziam «Inscrições abertas» (os da Firjan fecham a 30/11 às 18h). Um curso por turma (curso + unidade + turno); escolaridade por curso só se o edital a disser."
   }
  ]
 }

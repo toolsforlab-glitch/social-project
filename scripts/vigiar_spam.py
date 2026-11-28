@@ -10,8 +10,11 @@ Vigia também o Moodle de cursos abertos do IFRS (moodle.ifrs.edu.br), que a 28/
 bloco escondido com 35 links de apostas: quando o bloco desaparecer, abre uma pendência a dizer que o leitor desses
 cursos já pode ser criado.
 """
+import os
 import re
+import socket
 import sys
+import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
@@ -27,10 +30,18 @@ IFRS = "https://moodle.ifrs.edu.br/course/index.php?categoryid=34"
 
 def ler(url):
     """Lê no máximo 3 MB (algumas páginas têm 40 MB) com 20 s por operação; falha conta como «não abriu»."""
+    inicio = time.time()
     try:
         req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "*/*"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            return r.read(3_000_000).decode("utf-8", "replace")
+        with urllib.request.urlopen(req, timeout=15) as r:
+            partes, total = [], 0
+            while total < 3_000_000 and time.time() - inicio < 30:  # páginas que chegam a conta-gotas não prendem a rotina
+                bloco = r.read(65536)
+                if not bloco:
+                    break
+                partes.append(bloco)
+                total += len(bloco)
+            return b"".join(partes).decode("utf-8", "replace")
     except Exception:  # noqa: BLE001
         return None
 
@@ -53,6 +64,7 @@ def procurar(par):
 
 
 def main():
+    socket.setdefaulttimeout(15)
     base = Base()
     dominios = {}
     for r in base.tabela("Cursos"):
@@ -65,8 +77,17 @@ def main():
         lista = dominios.setdefault(h, [])
         if not lista:
             lista.append(u)
-    with ThreadPoolExecutor(16) as ex:
-        resultados = list(ex.map(procurar, sorted(dominios.items())))
+    print(f"Spam escondido: a ler {len(dominios)} domínios…", flush=True)
+    ex = ThreadPoolExecutor(16)
+    futuros = [ex.submit(procurar, par) for par in sorted(dominios.items())]
+    resultados = []
+    limite = time.time() + 600  # 10 minutos no total
+    for f, (h, _) in zip(futuros, sorted(dominios.items())):
+        try:
+            resultados.append(f.result(timeout=max(1, limite - time.time())))
+        except Exception:  # noqa: BLE001
+            resultados.append((h, 0, []))
+    ex.shutdown(wait=False, cancel_futures=True)
     sem_leitura = [h for h, lidas, _ in resultados if not lidas]
     com_spam = [(h, a) for h, _, a in resultados if a]
     print(f"Spam escondido: {len(dominios)} domínios; {len(dominios) - len(sem_leitura)} lidos; {len(com_spam)} com palavras de spam.")
@@ -96,4 +117,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    codigo = main()
+    sys.stdout.flush()
+    os._exit(codigo)  # não esperar por leituras penduradas que passaram do limite

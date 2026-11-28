@@ -253,7 +253,7 @@
    "regiao": "",
    "cidade": "",
    "entidade": "Petrobras com FAIFSul/institutos federais e Firjan SESI/SENAI",
-   "nota": "A lista é montada por JavaScript (Next.js): ler no Chrome. Cada edital é um botão; os que dizem «Inscrições abertas» mostram, ao abrir, o link «Inscreva-se» e o PDF do edital (faifsul.org ou firjan.com.br; ler com fetch e o leitor de PDF em JS ou pelo GitHub com pdftotext, nunca abrir numa aba). Cursos gratuitos com bolsa, sorteio eletrônico, 18+, prioridade para renda de até meio salário mínimo e moradores dos municípios da Petrobras. Já publicados (28/11/2026): FAIFSul 169/2026 (IFSul Sapucaia do Sul) e Firjan 043.2026 (RS) e 042.2026 (PR). Ainda por ver a 28/11: Firjan Extraordinário 02 nº 044.2026 (SP) e 045.2026 (MG), que também diziam «Inscrições abertas» (os da Firjan fecham a 30/11 às 18h). Um curso por turma (curso + unidade + turno); escolaridade por curso só se o edital a disser."
+   "nota": "A lista é montada por JavaScript (Next.js): ler no Chrome. Cada edital é um botão; os que dizem «Inscrições abertas» mostram, ao abrir, o link «Inscreva-se» e o PDF do edital (faifsul.org ou firjan.com.br; ler com fetch e o leitor de PDF em JS ou pelo GitHub com pdftotext, nunca abrir numa aba). Cursos gratuitos com bolsa, sorteio eletrônico, 18+, prioridade para renda de até meio salário mínimo e moradores dos municípios da Petrobras. Já publicados (28/11/2026): FAIFSul 169/2026 (IFSul Sapucaia do Sul) e Firjan 043.2026 (RS) e 042.2026 (PR). Também publicados a 28/11: Firjan 044.2026 (SP, São José dos Campos) e 045.2026 (MG, Betim). Um curso por turma (curso + unidade + turno); escolaridade por curso só se o edital a disser."
   }
  ]
 }

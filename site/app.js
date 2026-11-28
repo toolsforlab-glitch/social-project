@@ -646,9 +646,14 @@
       var todos = semFuturos(d.cursos).filter(function (c) {
         return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c);
       });
-      var total = todos.length;
-      var online = todos.filter(function (c) { return c.modalidade === "online"; }).length;
-      var cert = todos.filter(function (c) { return c.certificado === "gratuito"; }).length;
+      // conta turmas e cursos, como a lista da página de cursos («N turmas e cursos… (em M resultados)»): curso com
+      // turmas conta as turmas atuais, resultado geral conta as turmas que reúne, os outros contam 1 (28/11/2026,
+      // o responsável viu 1.050 aqui e um número maior na lista)
+      var soma = function (lista) { return lista.reduce(function (n, c) { return n + opcoesAbertas(c); }, 0); };
+      var resultados = todos.length;
+      var total = soma(todos);
+      var online = soma(todos.filter(function (c) { return c.modalidade === "online"; }));
+      var cert = soma(todos.filter(function (c) { return c.certificado === "gratuito"; }));
       // uma casa decimal, para uma faixa com cursos nunca aparecer como 0% (pedido do responsável, 27/11/2026)
       var pct = function (n) {
         if (!total || !n) return "0%";
@@ -657,7 +662,7 @@
       };
       var quando = d.atualizado ? dataBonita(d.atualizado.slice(0, 10)) + ", às " + d.atualizado.slice(11, 16) : "";
       el("numeros-data").textContent = "Lista atualizada em " + quando + ".";
-      el("numeros-cartoes").innerHTML = [[total, "cursos com inscrições abertas"], [total - online, "presenciais (" + pct(total - online) + ")"],
+      el("numeros-cartoes").innerHTML = [[total, "turmas e cursos com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " resultados)"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")"], [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span></div>";
       }).join("");
@@ -666,7 +671,7 @@
       todos.forEach(function (c) {
         var h = horas(c), i = limites.length;
         if (h !== null) limites.forEach(function (x, k) { if (h > x[2] && h <= x[3]) i = k; });
-        faixas[i][1]++;
+        faixas[i][1] += opcoesAbertas(c);
       });
       el("numeros-duracao").innerHTML = faixas.map(function (f) {
         // o fundo da barra é o total (100%); a parte azul é a parcela desta faixa (pedido do responsável, 25/11/2026)

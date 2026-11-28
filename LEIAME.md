@@ -599,8 +599,17 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     novembro de 2023 e o calendário de 2024 — desatualizada. Frase útil: «Todos os cursos realizados pelo Serviço Nacional
     de Aprendizagem Rural – SENAR-AR/TO, são ofertados de forma gratuita.»
   - **Senar RR** (faerrsenar.org.br): agendas em PDF de 2024 — desatualizadas.
-  - **Senar SC** (sistemafaesc.com.br/senar/agenda-de-treinamentos/, abre a partir do GitHub): agenda mensal por região
-    (mapa), com cerca de 300 a 400 cursos por mês e inscrição no sindicato rural — candidata a leitor (próximo passo).
+  - **Senar SC** (sistemafaesc.com.br/senar/agenda-de-treinamentos/, abre a partir do GitHub): agenda por região
+    (mapa), cerca de 300 a 400 cursos por mês, inscrição no sindicato rural. Estrutura vista no Chrome a 28/11: cada região
+    é um `POST /senar/agenda-de-treinamentos/dados-regiao` com o campo `regiao` = extremoOeste, oeste, norte, meioOeste,
+    planaltoSerrano, valeDoItajai, sul; devolve uma tabela HTML com Nº, Evento, Início, Fim, Município, Comunidade e
+    Sindicato (ex.: 20267036, Inseminação Artificial em Bovinos, 30/11 a 03/12/2026, Água Doce, Sindicato Rural de Água
+    Doce). O catálogo (/senar/treinamentos-e-eventos/, 173 blocos `.question`) dá a carga horária, o conteúdo e as
+    restrições: «Exclusivo para grupo(s) de produtores assistidos/atendidos pela ATeG» (5 cursos, fora: turma fechada, E4),
+    «Exclusivo para escolas públicas do meio rural» (3, fora), «Exclusivo para Mulheres» (8, entram pela I4). O site do
+    Senar SC não tem frase de gratuidade nem diz até quando há inscrições; a frase geral é a da CNA («Todas as ofertas
+    são gratuitas»). **Próximo passo**: leitor `senar_sc_agenda.py` (uma turma por evento, aberta até à véspera do início,
+    com o sindicato como contacto e «a agenda não diz se ainda há vagas» em «O que falta confirmar»).
   - Os outros estados ficam para a ronda das segundas (a ordem já começa pelos estados mais fracos).
 
 ## Revisão T15 antes do Sul e locais do Sul (28/11/2026)

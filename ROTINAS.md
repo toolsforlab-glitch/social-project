@@ -2,7 +2,7 @@
 
 O que corre, quando, e de onde vêm os cursos de cada estado. As regras estão em [REGRAS.md](REGRAS.md); o detalhe de cada leitor está no LEIAME, na secção da fonte.
 
-Última revisão: 27/11/2026. Legenda: **código** = lido por código, sem Claude · **Claude** = precisa da API da Anthropic (paga à parte; não gasta a quota da conversa) · **resumo** = só o resumo usa Claude; os dados vêm por código.
+Última revisão: 28/11/2026. Legenda: **código** = lido por código, sem Claude · **Claude** = precisa da API da Anthropic (paga à parte; não gasta a quota da conversa) · **resumo** = só o resumo usa Claude; os dados vêm por código.
 
 ## 1. Rotinas
 
@@ -16,10 +16,18 @@ O que corre, quando, e de onde vêm os cursos de cada estado. As regras estão e
 A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe.
 
 **Tarefas agendadas no Claude** (fora do GitHub; gastam a quota da conta Claude do responsável):
-- **Fontes no navegador** (todos os dias, 10:47 em Lisboa, no computador do responsável, pelo Chrome): confirma a VPN do Brasil, lê as pendências de sites que recusaram o GitHub e as fontes de `fontes_navegador.json`, cria os cursos que cumprem as regras (regra T10). Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente»): é preciso reativá-la (27/11).
+- **Trabalho manual (diário)** (todos os dias, 16:13 em Lisboa, no Chrome do responsável; antes chamava-se «Fontes no navegador»). Pedido do responsável (28/11): tudo o que não é automático fica nesta tarefa, com relatório diário. Faz, por esta ordem:
+  1. confirma a VPN do Brasil;
+  2. trata os itens de `estado/agenda_manual.json` cuja data chegou (os lembretes com data);
+  3. lê as fontes de `fontes_navegador.json` e as pendências de sites que recusaram o GitHub (regra T10);
+  4. trata as pendências novas dos vigias e dos leitores (página que mudou, edital novo em PDF, leitor que não achou nada);
+  5. às segundas, faz a ronda de fontes novas num grupo de estados, por rotação;
+  6. envia o relatório com o que fez e o que precisa do responsável.
+
+  Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
 - Disparo de segurança da rotina diária (todos os dias, 09:41 em Lisboa) e da semanal (segundas, 08:47 UTC). Só disparam se o GitHub ainda não a correu.
 - **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam a correr e a publicar.
-- Lembretes nesta conversa: 1/12 (balanço dos cursos novos por estado e das fontes novas de 26/11), 5/01/2027 (abre a EJA do Amapá), 6/01 (EJA da Bahia), 1/02 e 3/05 (Seduc PI).
+- Os lembretes soltos que existiam até 28/11 (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` e foram desligados.
 
 **Auditorias do ChatGPT** (à mão, ChatGPT da assinatura, regra T5): a rotina «Rodar um passo» prepara o texto (`consultar_gpt.py` → `estado/auditoria_chatgpt.md`; `chatgpt_certificado.py` → `estado/chatgpt_certificado.md`); o responsável cola no ChatGPT e devolve a resposta; `aplicar_chatgpt.py` / `aplicar_certificado.py` provam cada frase. Pedidos escritos à mão (revisão de cursos novos, procura em estados fracos) são conferidos pelo Claude; a resposta fica em `estado/`.
 

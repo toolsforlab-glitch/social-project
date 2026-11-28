@@ -228,6 +228,11 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 moodle_abertos.py || echo 'MOOC CPS / +IFMG não lidos'
 
+      - name: Cursos on-line do Senar Play (lista oficial em PDF, código)
+        if: ${{ always() }}
+        timeout-minutes: 15
+        run: cd scripts && python3 senar_play.py || echo 'Senar Play não lido'
+
       - name: Cursos on-line do Sebrae (catálogo oficial, prova por código)
         if: ${{ always() }}
         timeout-minutes: 20

@@ -104,6 +104,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_rs.py
 
+      - name: Turmas do QualificaVix da Prefeitura de Vitória (portal Vix Cursos, código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 vixcursos.py
+
       - name: Turmas gratuitas do PSG do Senac Santa Catarina (portal oficial, código)
         if: ${{ always() }}
         timeout-minutes: 25

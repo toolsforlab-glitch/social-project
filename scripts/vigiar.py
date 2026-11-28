@@ -138,6 +138,17 @@ VIGIAS = [
     # que listam os editais são lidas e cada edital NOVO de seleção de alunos abre uma pendência, para se criar o curso
     # a partir do edital (prova, sorteio ou ordem de inscrição conferidos no PDF). Tipo «itens»: na primeira leitura só
     # se guardam os editais que já lá estão.
+    # Prefeitura de Belo Horizonte, Programa Municipal de Qualificação, Emprego e Renda (PMQER): a página publica um
+    # «Informativo» em PDF por mês com os cursos (OSC, vagas, requisitos, período de inscrição). Informativo novo =
+    # cursos novos para criar (28/11/2026: Informativo 11, quatro cursos na Obra Pavoniana até 29/01/2027).
+    {"nome": "Prefeitura de Belo Horizonte – PMQER (informativos mensais de cursos)",
+     "itens": ["https://prefeitura.pbh.gov.br/assistencia-social/programa-municipal-de-qualificacao-profissional"],
+     "estado": "estado/pmqer_bh.json",
+     "item": r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>',
+     "incluir": r"Informativo|Programa[çc][ãa]o de Cursos", "excluir": r"(?!x)x",
+     "link": "https://prefeitura.pbh.gov.br/assistencia-social/programa-municipal-de-qualificacao-profissional",
+     "verificar": "Saiu um informativo novo do PMQER de Belo Horizonte (cursos gratuitos de qualificação nas OSCs parceiras). "
+                  "Ler o PDF e criar os cursos com inscrições abertas (requisitos copiados do informativo; OSC pelos critérios F2)."},
     {"nome": "IFRN (portal de processos seletivos)",
      "itens": ["https://processoseletivo.ifrn.edu.br/"], "estado": "estado/ifrn_editais.json",
      "item": r"<h3><a href='([^']+)'>([^<]+)</a></h3>",

@@ -450,9 +450,11 @@
   // divididas a pedido do responsável (27/11/2026), porque há cursos de 160, 240 horas e técnicos de 800 horas ou mais.
   var FAIXAS_DURACAO = [["curto", "Até 4 horas", 0, 4], ["medio", "De 5 a 20 horas", 4, 20], ["h40", "De 21 a 40 horas", 20, 40],
     ["h80", "De 41 a 80 horas", 40, 80], ["h160", "De 81 a 160 horas", 80, 160], ["h400", "De 161 a 400 horas", 160, 400],
-    ["h400mais", "Mais de 400 horas", 400, Infinity], ["longo", "Mais de 20 horas", 20, Infinity]];
+    ["h400mais", "Mais de 400 horas", 400, Infinity], ["longo", "Mais de 20 horas", 20, Infinity],
+    ["sem", "Não informada", null, null]];  // cursos sem duração na fonte (pedido do responsável, 28/11/2026)
   function naDuracao(c, faixa) {
     var h = horasDe(c);
+    if (faixa === "sem") return h === null;
     if (h === null) return false;
     var f = FAIXAS_DURACAO.filter(function (x) { return x[0] === faixa; })[0];
     return f ? h > f[2] && h <= f[3] : true;
@@ -666,7 +668,7 @@
         [online, "on-line (" + pct(online) + ")"], [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span></div>";
       }).join("");
-      var limites = FAIXAS_DURACAO.filter(function (x) { return x[0] !== "longo"; });
+      var limites = FAIXAS_DURACAO.filter(function (x) { return x[0] !== "longo" && x[0] !== "sem"; });
       var faixas = limites.map(function (x) { return [x[1], 0]; }).concat([["Não informada", 0]]);
       todos.forEach(function (c) {
         var h = horas(c), i = limites.length;

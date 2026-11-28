@@ -1,13 +1,22 @@
-import re, urllib.request, subprocess, html
-def get(u, raw=False):
-    req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-    b = urllib.request.urlopen(req, timeout=60).read(); return b if raw else b.decode("utf-8", "replace")
-b = get("https://sc.senai.br/editais-gratuidade-senai")
-t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", b))))
-i = t.find("Unidade de Execu"); print("CABEÇALHO:", t[max(0, i-2500):i])
-for f in ["001_120_2026_Edital_de_Gratuidade.pdf", "001_120_2026__Adendo_Prazo_Excel_Basico.pdf", "001_122_2026_Edital_de_Gratuidade_v1.pdf"]:
-    hs = [h for h in re.findall(r'href="([^"]+)"', b) if f in h]
-    u = hs[0] if hs[0].startswith("http") else "https://sc.senai.br" + hs[0]
-    open("/tmp/x.pdf", "wb").write(get(u.replace(" ", "%20"), raw=True))
-    x = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
-    print("=====", u); print(re.sub(r"\n\s*\n+", "\n", x)[:4500])
+import sys, os, re
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+os.chdir(os.path.join(os.path.dirname(__file__), ".."))
+import senai_sc as S
+from comum import baixar
+p = baixar(S.LISTA, timeout=90).decode("utf-8", "replace")
+ls = S.ler_tabela(p)
+ab = [l for l in ls if re.search(r"Qualifica", l["modalidade"], re.I) and S.iso(l["ate"]) >= "2026-11-28"]
+print(len(ls), len(ab))
+for l in ab:
+    print("==", l["unidade"], "|", l["cursos"], "|", l["ate"], "| cidade:", S.cidade_da_unidade(l["unidade"]), "|", [a for a, u in l["anexos"]])
+    ed = next((u for a, u in l["anexos"] if re.search(r"edital", u.rsplit("/",1)[-1], re.I) and not re.search(r"errata|adendo|aprovad|resultado", u.rsplit("/",1)[-1], re.I)), "")
+    print("   edital:", ed)
+    if "Lab 365" in l["unidade"] or not ed: continue
+    t = S.pdf_texto(baixar(ed, timeout=60))
+    print("   grat:", S.citacao_valida(S.FRASE_GRATUIDADE, t), "geral:", S.citacao_valida(S.FRASE_GERAL, t))
+    print("  ", S.ler_edital(t))
+# teste com os editais antigos de vários cursos e um de um curso já fechado
+for u in ["https://sc.senai.br/sites/default/files/inline-files/001_122_2026_Edital_de_Gratuidade_v1.pdf", "https://sc.senai.br/sites/default/files/Edital%20-%20EGR.0153_26_0.PDF", "https://sc.senai.br/sites/default/files/Edital%20-%20EGR.0144_26_0.PDF"]:
+    try:
+        e = S.ler_edital(S.pdf_texto(baixar(u, timeout=60))); print("TESTE", u.rsplit('/',1)[-1], e)
+    except Exception as x: print("TESTE erro", u, x)

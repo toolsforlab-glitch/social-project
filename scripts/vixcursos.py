@@ -151,13 +151,17 @@ def frase_programa():
             texto = texto_de_html(baixar(u, timeout=60))
         except Exception:  # noqa: BLE001
             continue
-        if u == guardado.get("url") and citacao_valida(guardado.get("frase", ""), texto):
+        if u == guardado.get("url") and len(guardado.get("frase", "")) > 60 and citacao_valida(guardado["frase"], texto):
             return u, guardado["frase"]
-        for frase in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", texto)):
-            if re.search(r"gratuit", frase, re.I) and re.search(r"QualificaVix", frase) and len(frase) < 400 \
-                    and citacao_valida(frase, texto):
-                json.dump({"url": u, "frase": frase.strip()}, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-                return u, frase.strip()
+        # frases do corpo da notícia: com «gratuit» e «QualificaVix», sem reticências (títulos cortados das listas de
+        # notícias relacionadas), entre 60 e 400 letras; fica a que diz «Prefeitura», ou a mais longa
+        boas = [f.strip() for f in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", texto))
+                if re.search(r"gratuit", f, re.I) and "QualificaVix" in f and 60 < len(f.strip()) < 400
+                and not re.search(r"(\.\.\.|…)$", f.strip()) and citacao_valida(f, texto)]
+        if boas:
+            frase = max(boas, key=lambda f: ("Prefeitura" in f, len(f)))
+            json.dump({"url": u, "frase": frase}, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            return u, frase
     return "", ""
 
 

@@ -111,7 +111,7 @@ def ler_edital(texto):
     """Lê o quadro do curso, o local, o cronograma e os requisitos de um edital de um só curso."""
     t = texto.replace("\f", "\n")
     mq = re.search(r"quadro\s+a\s+seguir", t)
-    ini_q = mq.start() if mq else -1
+    ini_q = mq.end() if mq else -1
     fim_q = min([i for i in (t.find("2.2 Local", ini_q), t.find("3. Do cronograma", ini_q)) if i > 0] or [ini_q + 3000])
     quadro = t[ini_q:fim_q] if ini_q >= 0 else ""
     dados = [m for m in re.finditer(rf"^(.*?)({_DATA})\s+({_DATA})\s+(\S+)\s+(\d+)\s+(\d+)\s*h?\s*$", quadro, re.M)]

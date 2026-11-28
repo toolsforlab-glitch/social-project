@@ -179,6 +179,11 @@ jobs:
         if: ${{ always() }}
         timeout-minutes: 10
         run: cd scripts && python3 senac_ms.py
+
+      - name: Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina (PDFs lidos por código; precisa do pdftotext instalado acima)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senai_sc.py
       - name: Salvar o diagnóstico do Senac Maranhão (7 dias, só para conferir)
         if: ${{ always() }}
         uses: actions/upload-artifact@v4

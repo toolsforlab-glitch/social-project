@@ -11,7 +11,7 @@ import shutil
 import sys
 import time
 
-from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, sim, visivel
+from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
 from paginas import destino_fixo, ler_destino
 
@@ -309,6 +309,19 @@ def exportar_dados(base, cfg):
         if idade and idade not in [e["texto"] for e in cursos[-1]["etiquetas"]]:
             frase = " ".join(re.findall(r"idade(?: máxima)?: «(.+?)»", r.get("Evidência") or ""))
             cursos[-1]["etiquetas"].append({"texto": idade, "frase": frase or idade})
+    # Curso presencial sem nenhuma cidade (nem na coluna Cidade, nem nas turmas, nem nos locais de inscrição) some do
+    # filtro «Cidade» assim que a pessoa escolhe uma (caso do Acredita no Primeiro Passo, 28/11/2026): vira pendência.
+    for c in cursos:
+        if c.get("modalidade") == "online" or (c.get("cidade") or "").strip():
+            continue
+        if any(t.get("cidade") for t in c.get("turmas") or []) or any(u.get("municipio") for u in c.get("onde_inscrever") or []):
+            continue
+        try:
+            registar_pendencia(base, f"Curso presencial sem cidade: «{c['titulo']}» ({c['id']}) não aparece quando se escolhe uma cidade no filtro",
+                               "Preencher a coluna Cidade com as cidades da fonte, uma por item, separadas por vírgulas (ou «Todo o estado» "
+                               "se a fonte disser que é em todo o estado).", (c.get("url") or "") + "#sem-cidade", origem="construir_site.py")
+        except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
+            print("aviso: pendência de curso sem cidade não registada:", e)
     gravar_json("docs/dados/cursos.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "cursos": cursos})
 
     temas = cfg["noticias"]["temas"]

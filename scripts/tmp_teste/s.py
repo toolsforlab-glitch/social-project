@@ -1,10 +1,16 @@
-import re, urllib.request, html, subprocess
-def get(u, raw=False):
+import re, urllib.request, subprocess
+def get(u):
     req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-    r = urllib.request.urlopen(req, timeout=60); b = r.read(8000000); return (r.geturl(), b) if raw else (r.geturl(), b.decode("utf-8", "replace"))
-def tx(b): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style|nav|footer|header).*?</\1>", " ", b)))).strip()
-B = "https://ingresso.ifc.edu.br/seletivos/processo-seletivo-2027/"
-for p in ["subsequentes/cursos/", "subsequentes/editais/", "subsequentes/inscricoes/", "outros-cursos/"]:
-    f, b = get(B + p); t = tx(b)
-    print("=====", p, len(t)); print(t[:4500])
-    print([h for h in re.findall(r'href="([^"]+)"', b) if re.search(r"\.pdf|edital|uploads", h, re.I)][:15])
+    return urllib.request.urlopen(req, timeout=60).read()
+for u in ["https://ingresso.ifc.edu.br/wp-content/uploads/2026/11/Edital-87-2026.pdf", "https://ingresso.ifc.edu.br/wp-content/uploads/2026/11/Retificacao-01.pdf"]:
+    open("/tmp/x.pdf", "wb").write(get(u))
+    t = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
+    t = re.sub(r"\n\s*\n+", "\n", t)
+    print("=====", u, len(t))
+    if "Retif" in u: print(t[:3000]); continue
+    print(t[:2500])
+    for kw in [r"taxa de inscri", r"gratuit", r"concluído o Ensino Médio|conclusão do Ensino Médio", r"QUADRO DE VAGAS|Quadro de vagas|ANEXO I\b", r"sorteio"]:
+        for m in list(re.finditer(kw, t, re.I))[:2]:
+            print("--- [", kw, "]", t[max(0, m.start()-400):m.start()+700])
+    i = t.find("ANEXO I")
+    print("ANEXO:", t[i:i+6000] if i > 0 else "")

@@ -3,40 +3,205 @@
   "ronda_fontes_novas": {
     "explicacao": "Às segundas-feiras a rotina procura fontes novas (programas, editais, ONGs de confiança) num grupo de estados, por rotação. «proximo» é o índice do grupo da próxima ronda.",
     "grupos": [
-      ["CE", "PI", "MA"],
-      ["RN", "PB", "PE"],
-      ["AL", "SE", "BA"],
-      ["PA", "AP", "AM", "RR"],
-      ["AC", "RO", "TO"],
-      ["GO", "DF", "MT", "MS"],
-      ["SP", "RJ"],
-      ["MG", "ES"],
-      ["PR", "SC", "RS"],
-      ["nacional (programas federais, Sistema S nacional, Petrobras, fundações)"]
+      [
+        "CE",
+        "PI",
+        "MA"
+      ],
+      [
+        "RN",
+        "PB",
+        "PE"
+      ],
+      [
+        "AL",
+        "SE",
+        "BA"
+      ],
+      [
+        "PA",
+        "AP",
+        "AM",
+        "RR"
+      ],
+      [
+        "AC",
+        "RO",
+        "TO"
+      ],
+      [
+        "GO",
+        "DF",
+        "MT",
+        "MS"
+      ],
+      [
+        "SP",
+        "RJ"
+      ],
+      [
+        "MG",
+        "ES"
+      ],
+      [
+        "PR",
+        "SC",
+        "RS"
+      ],
+      [
+        "nacional (programas federais, Sistema S nacional, Petrobras, fundações)"
+      ]
     ],
     "proximo": 0,
     "ultima": ""
   },
   "itens": [
-    {"data": "2026-11-30", "titulo": "IFRO Ji-Paraná: Libras (edital 52/2026)", "tarefa": "Conferir no Chrome com a VPN a página do edital 52/2026 do IFRO Ji-Paraná (curso de Libras publicado com as datas corrigidas e aviso em «O que falta confirmar»): se saiu retificação, corrigir o curso; se as inscrições acabaram, passar a «Encerrado».", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-01", "titulo": "API: limite mensal e cursos novos do Norte/Nordeste", "tarefa": "O limite mensal de gastos da API da Anthropic recomeça hoje ($20 por mês). Conferir nos registos do noticias.yml de hoje que os passos que usam o Claude correram sem erros (senac_ma.py e afins, verificação, pesquisa semanal). Conferir os cursos «Novo» com Origem «notícia oficial» das fontes de 26/11 e 27/11 (Escolegis/ALE-RR, IDEP/Rondônia, Governo de Roraima, Prefeituras de Porto Velho, Palmas e Manaus): verificados e publicados, ou fora com motivo? Contar os cursos presenciais novos em MA, PE, AM, AC, PI, RO, RR e TO.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-10", "titulo": "Renovar a chave da API (expira a 15/12)", "tarefa": "Lembrar o responsável: criar uma chave nova na consola da Anthropic e colá-la ele próprio no GitHub Secrets do repositório, com o mesmo nome do segredo atual. A chave nunca se cola no chat. Depois de ele avisar, correr o verificar.yml com um passo que use o Claude e confirmar nos registos que respondeu. Repetir o lembrete todos os dias até 15/12 ou até ele dizer que fez.", "precisa_do_responsavel": true, "feito": ""},
-    {"data": "2026-12-11", "titulo": "IFB: abrem os cursos EJA-EPT 2027", "tarefa": "Hoje abrem as inscrições de ampla concorrência dos técnicos EJA-EPT 2027 do IFB (até 22/01/2027). Na aba Cursos estão linhas «Por abrir» (C-1735b440 Gama, C-e1f3a6b7 Taguatinga, C-f99a9c09 Brasília, C-36c2aba2 Recanto das Emas, C-5f74eef5 São Sebastião; C-c8f3c51e Samambaia abre a 21/12; C-719d7c89 Estrutural abre a 04/01/2027 se sobrarem vagas). Confirmar no Chrome a página https://www.ifb.edu.br/estude-no-ifb/noticias/49199-conheca-os-cursos-na-modalidade-eja-ept (o IFB pede CAPTCHA ao GitHub) e confirmar no site que as de hoje aparecem sem «Inscrições abrem em».", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-13", "titulo": "EJA RS: abre a 2.ª chamada", "tarefa": "Conferir no Chrome com a VPN se https://escola.rs.gov.br/matriculas já aceita inscrições na EJA (curso C-1ad03f17, «Por abrir» até 13/12) e se as datas (até 06/01/2027; efetivação 18 a 22/01) se mantêm; se mudaram, corrigir o curso (regra T14).", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-15", "titulo": "SENAI AM: Chamada Pública 2027", "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-18", "titulo": "SENAI ES: gratuidade regimental 2027/1", "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2026-12-21", "titulo": "IFB Samambaia: abre a EJA-EPT", "tarefa": "Passar C-c8f3c51e (IFB Samambaia) a «Aberto» se a página do IFB o confirmar.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-04", "titulo": "IFB Estrutural: EJA-EPT (se sobrarem vagas)", "tarefa": "Conferir se o IFB abriu C-719d7c89 (Estrutural) e atualizar a situação.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-05", "titulo": "EJA Amapá: abre a pré-matrícula", "tarefa": "Pré-matrícula da EJA estadual do Amapá de 05/01 a 21/01/2027. O curso C-3faa52dd existe como «Por abrir». Conferir que https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos mostra as inscrições abertas, passar a «Aberto» e confirmar no site. Se a data mudou, atualizar com a frase nova.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-06", "titulo": "EJA Bahia 2027", "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-11", "titulo": "EJA da Prefeitura do Rio 2027", "tarefa": "Ver em matricula.rio e no site da SME do Rio se abriu a inscrição de alunos novos de 2027 na EJA (no ano passado de 14 a 16/01). Se sim, criar o resultado em «Terminar a escola» com as frases oficiais.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-12", "titulo": "EJA do ES e de MG 2027", "tarefa": "Ver no site da Sedu ES se abriu a matrícula de novos alunos da EJA 2027 (em 2025 foi a partir de 13/01, presencial na escola) e preparar o resultado da EJA de MG (vagas remanescentes de 21/01 a 03/02/2027, frase oficial da SEE-MG).", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-12", "titulo": "UFPI: qualificação profissional 2027 (Teresina)", "tarefa": "Em 2026 a UFPI abriu, de 26/01 a 06/02, 500 vagas em cursos gratuitos de qualificação em Teresina (Colégio Técnico de Teresina). Procurar o edital de 2027 no site oficial e criar os cursos pelas regras. Ver também se saiu nova etapa do Qualifica Turismo (pi.gov.br + Senac PI).", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-12", "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)", "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do LEIAME).", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-01-26", "titulo": "Cetam: primeiro edital de 2027 (Manaus)", "tarefa": "Em 2026 o edital 001/2026 teve inscrições de 28 a 30/01. Conferir nos registos do noticias.yml a linha «Cetam: N editais na página; … recentes» e se apareceu um edital de 2027; confirmar que as turmas entraram «Por abrir»/«Aberto» (Origem «cetam») e aparecem no site. Se a página não abriu a partir do GitHub, usar o Chrome.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-02-01", "titulo": "Seduc PI: Mulheres Mil", "tarefa": "Em fevereiro costuma sair a chamada do Mulheres Mil da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome (recusa o GitHub) e, se houver chamada aberta, criar o curso.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-02-15", "titulo": "IFFar e IFC: vagas que sobraram nos técnicos 2027", "tarefa": "Em fevereiro de 2026 o IF Farroupilha abriu um processo seletivo simplificado para as vagas que sobraram nos técnicos subsequentes (edital 027/2026, de 20 a 27/02). Ver em iffar.edu.br/editais se saiu o de 2027 e criar os cursos (conferir a forma de seleção). Ver também se o IFC abriu a «chamada espontânea» do edital 87/2026.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-04-20", "titulo": "IFSP 2027/2: isenção da taxa (regra E12)", "tarefa": "Ver em processoseletivo.ifsp.edu.br se saiu o edital dos técnicos concomitantes/subsequentes 2027/2. Se sim, conferir o prazo do pedido de isenção da taxa e quem tem direito; enquanto o prazo estiver aberto, publicar com o aviso da taxa e de como pedir a isenção.", "precisa_do_responsavel": false, "feito": ""},
-    {"data": "2027-05-03", "titulo": "Seduc PI: Mais Formação, Mais Renda", "tarefa": "Em maio costuma sair a chamada do Mais Formação, Mais Renda da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome e, se houver chamada aberta, criar o curso.", "precisa_do_responsavel": false, "feito": ""}
+    {
+      "data": "2026-11-29",
+      "titulo": "IFPR Quedas do Iguaçu: Técnico em Meio Ambiente integrado (vagas remanescentes)",
+      "tarefa": "Pela regra I8, o técnico integrado ao ensino médio com vagas por ordem de chegada entra. A notícia (opresente.com.br, 16/11/2026) diz: 10 vagas no Técnico em Meio Ambiente integrado, diurno, matrícula presencial por demanda espontânea de 25/11/2026 a 15/03/2027, sem prova nem taxa, no Campus Quedas do Iguaçu (Av. Marginal Imbirama, 300; das 9h às 11h30, 13h às 16h30 e 18h às 21h; (46) 3032-1800). Procurar no site oficial (ifpr.edu.br/quedas-do-iguacu) o edital ou a notícia oficial das vagas remanescentes; com frase oficial de datas e forma de preenchimento, criar o curso em «Terminar a escola» (gratuidade pela F6/LDB art. 3.º, VI). A graduação (TADS) fica fora (E11).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-11-30",
+      "titulo": "IFRO Ji-Paraná: Libras (edital 52/2026)",
+      "tarefa": "Conferir no Chrome com a VPN a página do edital 52/2026 do IFRO Ji-Paraná (curso de Libras publicado com as datas corrigidas e aviso em «O que falta confirmar»): se saiu retificação, corrigir o curso; se as inscrições acabaram, passar a «Encerrado».",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-01",
+      "titulo": "API: limite mensal e cursos novos do Norte/Nordeste",
+      "tarefa": "O limite mensal de gastos da API da Anthropic recomeça hoje ($20 por mês). Conferir nos registos do noticias.yml de hoje que os passos que usam o Claude correram sem erros (senac_ma.py e afins, verificação, pesquisa semanal). Conferir os cursos «Novo» com Origem «notícia oficial» das fontes de 26/11 e 27/11 (Escolegis/ALE-RR, IDEP/Rondônia, Governo de Roraima, Prefeituras de Porto Velho, Palmas e Manaus): verificados e publicados, ou fora com motivo? Contar os cursos presenciais novos em MA, PE, AM, AC, PI, RO, RR e TO.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-10",
+      "titulo": "Renovar a chave da API (expira a 15/12)",
+      "tarefa": "Lembrar o responsável: criar uma chave nova na consola da Anthropic e colá-la ele próprio no GitHub Secrets do repositório, com o mesmo nome do segredo atual. A chave nunca se cola no chat. Depois de ele avisar, correr o verificar.yml com um passo que use o Claude e confirmar nos registos que respondeu. Repetir o lembrete todos os dias até 15/12 ou até ele dizer que fez.",
+      "precisa_do_responsavel": true,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-11",
+      "titulo": "IFB: abrem os cursos EJA-EPT 2027",
+      "tarefa": "Hoje abrem as inscrições de ampla concorrência dos técnicos EJA-EPT 2027 do IFB (até 22/01/2027). Na aba Cursos estão linhas «Por abrir» (C-1735b440 Gama, C-e1f3a6b7 Taguatinga, C-f99a9c09 Brasília, C-36c2aba2 Recanto das Emas, C-5f74eef5 São Sebastião; C-c8f3c51e Samambaia abre a 21/12; C-719d7c89 Estrutural abre a 04/01/2027 se sobrarem vagas). Confirmar no Chrome a página https://www.ifb.edu.br/estude-no-ifb/noticias/49199-conheca-os-cursos-na-modalidade-eja-ept (o IFB pede CAPTCHA ao GitHub) e confirmar no site que as de hoje aparecem sem «Inscrições abrem em».",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-13",
+      "titulo": "EJA RS: abre a 2.ª chamada",
+      "tarefa": "Conferir no Chrome com a VPN se https://escola.rs.gov.br/matriculas já aceita inscrições na EJA (curso C-1ad03f17, «Por abrir» até 13/12) e se as datas (até 06/01/2027; efetivação 18 a 22/01) se mantêm; se mudaram, corrigir o curso (regra T14).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-15",
+      "titulo": "SENAI AM: Chamada Pública 2027",
+      "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-18",
+      "titulo": "SENAI ES: gratuidade regimental 2027/1",
+      "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-12-21",
+      "titulo": "IFB Samambaia: abre a EJA-EPT",
+      "tarefa": "Passar C-c8f3c51e (IFB Samambaia) a «Aberto» se a página do IFB o confirmar.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-04",
+      "titulo": "IFB Estrutural: EJA-EPT (se sobrarem vagas)",
+      "tarefa": "Conferir se o IFB abriu C-719d7c89 (Estrutural) e atualizar a situação.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-05",
+      "titulo": "EJA Amapá: abre a pré-matrícula",
+      "tarefa": "Pré-matrícula da EJA estadual do Amapá de 05/01 a 21/01/2027. O curso C-3faa52dd existe como «Por abrir». Conferir que https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos mostra as inscrições abertas, passar a «Aberto» e confirmar no site. Se a data mudou, atualizar com a frase nova.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-06",
+      "titulo": "EJA Bahia 2027",
+      "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-11",
+      "titulo": "EJA da Prefeitura do Rio 2027",
+      "tarefa": "Ver em matricula.rio e no site da SME do Rio se abriu a inscrição de alunos novos de 2027 na EJA (no ano passado de 14 a 16/01). Se sim, criar o resultado em «Terminar a escola» com as frases oficiais.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-12",
+      "titulo": "EJA do ES e de MG 2027",
+      "tarefa": "Ver no site da Sedu ES se abriu a matrícula de novos alunos da EJA 2027 (em 2025 foi a partir de 13/01, presencial na escola) e preparar o resultado da EJA de MG (vagas remanescentes de 21/01 a 03/02/2027, frase oficial da SEE-MG).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-12",
+      "titulo": "UFPI: qualificação profissional 2027 (Teresina)",
+      "tarefa": "Em 2026 a UFPI abriu, de 26/01 a 06/02, 500 vagas em cursos gratuitos de qualificação em Teresina (Colégio Técnico de Teresina). Procurar o edital de 2027 no site oficial e criar os cursos pelas regras. Ver também se saiu nova etapa do Qualifica Turismo (pi.gov.br + Senac PI).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-12",
+      "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)",
+      "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do LEIAME).",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-01-26",
+      "titulo": "Cetam: primeiro edital de 2027 (Manaus)",
+      "tarefa": "Em 2026 o edital 001/2026 teve inscrições de 28 a 30/01. Conferir nos registos do noticias.yml a linha «Cetam: N editais na página; … recentes» e se apareceu um edital de 2027; confirmar que as turmas entraram «Por abrir»/«Aberto» (Origem «cetam») e aparecem no site. Se a página não abriu a partir do GitHub, usar o Chrome.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-02-01",
+      "titulo": "Seduc PI: Mulheres Mil",
+      "tarefa": "Em fevereiro costuma sair a chamada do Mulheres Mil da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome (recusa o GitHub) e, se houver chamada aberta, criar o curso.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-02-15",
+      "titulo": "IFFar e IFC: vagas que sobraram nos técnicos 2027",
+      "tarefa": "Em fevereiro de 2026 o IF Farroupilha abriu um processo seletivo simplificado para as vagas que sobraram nos técnicos subsequentes (edital 027/2026, de 20 a 27/02). Ver em iffar.edu.br/editais se saiu o de 2027 e criar os cursos (conferir a forma de seleção). Ver também se o IFC abriu a «chamada espontânea» do edital 87/2026.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-04-20",
+      "titulo": "IFSP 2027/2: isenção da taxa (regra E12)",
+      "tarefa": "Ver em processoseletivo.ifsp.edu.br se saiu o edital dos técnicos concomitantes/subsequentes 2027/2. Se sim, conferir o prazo do pedido de isenção da taxa e quem tem direito; enquanto o prazo estiver aberto, publicar com o aviso da taxa e de como pedir a isenção.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2027-05-03",
+      "titulo": "Seduc PI: Mais Formação, Mais Renda",
+      "tarefa": "Em maio costuma sair a chamada do Mais Formação, Mais Renda da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome e, se houver chamada aberta, criar o curso.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    }
   ]
 }

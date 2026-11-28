@@ -234,6 +234,16 @@
    "cidade": "",
    "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
    "nota": "O site pr.senac.br recusa o GitHub (403) e, com a VPN, as páginas de cursos dão «An error occurred on the server.»; os PDFs abrem. NÃO abrir o PDF numa aba (T18): numa página de pr.senac.br (mesmo a de erro), fetch('/cursos/contratos/2027_01/<ficheiro>') e ler com o leitor de PDF em JavaScript (as strings vêm em texto simples, sem mapas ToUnicode). Ficheiros do 1.º semestre de 2027: Edital_PSG_2027-1.pdf e Anexo_IV_PSG_2027-1.pdf (edital 004/2026, 100% PSG, 11 turmas) e Edital_misto_2027-1.pdf e Anexo_IV_misto_2027-1.pdf (edital 003/2026, 2 vagas gratuitas por turma, 68 turmas; as especializações técnicas pedem o Técnico em Enfermagem concluído e ficam fora). Inscrições até 12/03/2027 (matrículas até 26/02/2027). 15 cursos e 73 turmas criados a 28/11/2026. Ver se o anexo mudou (turmas novas ou retiradas) e, a partir de abril de 2027, procurar 2027_02/Edital_PSG_2027-2.pdf e Anexo_IV_PSG_2027-2.pdf (o de 2026/2 saiu a 12/05/2026)."
+  },
+  {
+   "nome": "SENAI Rio Grande do Sul – cursos gratuitos (Qualifica Indústria, bolsas técnicas, Carretas do Saber)",
+   "url": "https://www.senairs.org.br/cursos-gratuitos",
+   "tipo": "editais",
+   "local": "BR-RS",
+   "regiao": "Rio Grande do Sul",
+   "cidade": "",
+   "entidade": "SENAI Rio Grande do Sul",
+   "nota": "senairs.org.br recusa o GitHub (403); abre no Chrome com a VPN. Visto a 28/11/2026: «Qualifica Indústria» (senairs.org.br/qualifica-industria; edital_qualifica_industria_2026.pdf, lido com fetch e o leitor de PDF em JS, T18): 1.843 vagas gratuitas em 2026 (oferta de 01/01 a 31/12/2026), mais de 18 anos e autodeclaração de baixa renda, matrícula na unidade; o anexo lista escola, curso, horas e vagas, mas NÃO tem datas de turma (as datas são divulgadas pelas escolas), por isso nada foi criado. No catálogo cursos.senairs.org.br as turmas mostram preço (ex.: Ajustador Mecânico, Porto Alegre, 10 x R$ 169,90), sem marca de gratuidade. «Bolsas de estudos» técnicas 2027/1 (senairs.org.br/bolsas): inscrições de 02/10 a 08/11/2026, com prova on-line (fora pela regra das provas). Procurar: o edital do Qualifica Indústria 2027 (janeiro) e se ele ou as escolas publicam turmas com datas; Carretas do Saber (senairs.org.br/programa-carretas-do-saber), com inscrição pelas prefeituras."
   }
  ]
 }

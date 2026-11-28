@@ -37,6 +37,21 @@ VIGIAS = [
      "contar_json": True, "caminho": ["meta", "totalItems"], "link": "https://psg.se.senac.br/cursos",
      "verificar": "Apareceram cursos no portal do PSG do Senac Sergipe: peça ao Claude para montar o leitor próprio a "
                   "partir da lista pública (psg.se.senac.br/api/course/filter)."},
+    # Qualifica Paraná (SENAI PR e Governo do Paraná; cursos gratuitos nas Escolas Móveis, alguns com bolsa auxílio): a
+    # página senaipr.org.br/qualifica-parana/ lê a lista pública abaixo (campos courseName, courseCity, courseUrl,
+    # registrationStart/End, minAge, vacancies, segundo o cursos.js da página); em 28/11/2026 estava vazia.
+    {"nome": "Qualifica Paraná (SENAI PR, Escolas Móveis)",
+     "url": "https://back-projetoseducacionais.azurewebsites.net/courses/details",
+     "contar_json": True, "link": "https://www.senaipr.org.br/qualifica-parana/",
+     "verificar": "Apareceram cursos no Qualifica Paraná (gratuitos, nas Escolas Móveis do SENAI PR): peça ao Claude para "
+                  "montar o leitor próprio a partir da lista pública enquanto estão abertos."},
+    # SENAI PR, cursos técnicos gratuitos (Programa de Gratuidade do Sistema Fiep): o edital 001/2027 teve inscrições de
+    # 16/10 a 15/11/2026 (já fechadas em 28/11/2026). Quando a página mostrar outro período, há edital novo.
+    {"nome": "SENAI Paraná (cursos técnicos gratuitos, Programa de Gratuidade)",
+     "url": "https://www.sistemafiep.org.br/gratuidade/cursostecnicos/",
+     "fechado": "16/10 a 15/11/2026",
+     "verificar": "A página dos cursos técnicos gratuitos do SENAI PR mudou o período de inscrições: veja se há edital "
+                  "novo aberto e peça ao Claude para o ler."},
     # Programa Vencer (Governo de Rondônia, SEAS; cursos do SENAI e do Senac para quem está no CadÚnico, com auxílio):
     # a 3ª edição de 2026 está no site (C-09b3246d, inscrições até 30/11/2026). A página tem as datas da edição; quando
     # a frase das datas mudar, abriu outra edição ou reabertura (27/11/2026).

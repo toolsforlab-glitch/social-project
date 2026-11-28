@@ -21,42 +21,42 @@ def conferir(url, frases):
     return f"conferida por código a {hoje}" if not falta else f"vista no navegador a {hoje} (por código faltou: {', '.join(falta)})"
 
 
-NOT = "https://www.sed.sc.gov.br/governo-de-santa-catarina-abre-inscricoes-para-mais-de-26-mil-vagas-para-cursos-tecnicos-gratuitos-da-rede-estadual/"
-Fn = {"gratuito": "todos os cursos são presenciais e totalmente gratuitos, sem cobrança de taxa de inscrição ou mensalidade",
-      "abertura": ("A segunda etapa será destinada ao preenchimento das vagas remanescentes, com atendimento aos candidatos da lista "
-                   "de espera e também àqueles que procurarem diretamente as unidades escolares. Esse período ocorrerá de 3 a 8 de "
-                   "dezembro, até as 18h."),
-      "cedup": "Nos Centros de Educação Profissional (CEDUPs), após a convocação de todos os candidatos sorteados, as matrículas poderão continuar presencialmente até 16 de dezembro.",
-      "escolaridade": ("Já os cursos subsequentes são voltados a quem já concluiu o Ensino Médio, sendo necessária a apresentação do "
-                       "certificado ou histórico escolar de conclusão no ato da matrícula.")}
-T = "Cursos técnicos subsequentes gratuitos da rede estadual de Santa Catarina – vagas remanescentes 2027/1"
-i = id_curso(NOT, T)
+ED = "https://www.ifsc.edu.br/documents/d/campus-cacador/edital_proeja_desc_cacador_-2027-1-docx_assinado"
+PAG = "https://www.ifsc.edu.br/web/campus-cacador/eja"
+FORM = "https://forms.gle/zRmXCJGPQEMGxW8a9"
+Fe = {"data": "03/11/2026 a 16/02/2027",
+      "gratuito": "Os cursos oferecidos pelos Câmpus do IFSC são gratuitos e não há cobrança de taxa de inscrição.",
+      "idade": "o candidato deve ter a idade mínima de 18 anos até a data da matrícula",
+      "vagas": "A seleção para provimento das vagas ocorre por meio de Sorteio Público."}
+T = "Operador de Computador integrado ao ensino médio – EJA (Proeja/FIC) – IFSC Caçador 2027/1"
+i = id_curso(ED, T)
 if i not in ids:
-    vn = conferir(NOT, Fn)
-    ev = [f"{k}: «{x}» ({NOT}; notícia oficial da Secretaria da Educação de SC; {vn})" for k, x in Fn.items()]
+    ve = conferir(ED, Fe)
+    ev = [f"{k}: «{x}» ({ED}; Edital DG CDR nº 14/2026; {ve})" for k, x in Fe.items()]
     base.acrescentar("Cursos", [{"ID": i, "Estado": "Publicado", "Título": T,
-        "Entidade": "Governo do Estado de Santa Catarina – Secretaria de Estado da Educação (Programa Ensino Técnico Gratuito)",
-        "Link": NOT, "Página do curso": NOT, "Destino do link": "curso", "Local": "BR-SC", "Modalidade": "presencial", "País": "BR",
-        "Região": "Santa Catarina", "Cidade": "Todo o estado de Santa Catarina",
-        "Descrição": ("Cursos técnicos presenciais e gratuitos da rede estadual de Santa Catarina para quem já terminou o ensino médio "
-                      "(cursos subsequentes), com início das aulas a 15 de fevereiro de 2027. O sorteio já foi feito; de 3 a 8 de dezembro "
-                      "de 2026 as vagas que sobraram são para a lista de espera e para quem procurar diretamente as escolas. Nos CEDUPs, "
-                      "as matrículas podem continuar até 16 de dezembro."),
-        "Origem da descrição": "Resumo", "Necessidades": "profissao", "Perfis": "todos", "Condição de acesso": "",
-        "Requisitos": "Ensino médio concluído (certificado ou histórico escolar de conclusão na matrícula)",
-        "Escolaridade": "Ensino médio completo", "Certificado": "desconhecido",
-        "Inscrições abrem em": "2026-12-03", "Inscrições até": "2026-12-08", "Início": "2027-02-15", "Duração": "",
+        "Entidade": "Instituto Federal de Santa Catarina (IFSC) – Câmpus Caçador",
+        "Link": ED, "Página do curso": PAG, "Destino do link": "curso", "Local": "BR-SC", "Modalidade": "presencial", "País": "BR",
+        "Região": "Santa Catarina", "Cidade": "Caçador",
+        "Descrição": ("Curso para jovens e adultos a partir de 18 anos que querem terminar o ensino médio e, ao mesmo tempo, fazer uma "
+                      "qualificação profissional em Operador de Computador, no IFSC de Caçador. São 40 vagas, gratuitas. As inscrições vão "
+                      "de 3 de novembro de 2026 a 16 de fevereiro de 2027 (pela internet ou na secretaria do câmpus). As vagas são "
+                      "sorteadas no dia 16 de fevereiro de 2027, às 19h30, no câmpus, e é preciso estar presente; as aulas começam nesse dia."),
+        "Origem da descrição": "Resumo", "Necessidades": "escola, digital", "Perfis": "todos", "Condição de acesso": "",
+        "Requisitos": ("Idade mínima de 18 anos até a data da matrícula. Na matrícula: certificado de conclusão do ensino fundamental "
+                       "(quem não tiver faz uma declaração sobre a sua trajetória escolar e a matrícula fica condicionada a uma avaliação)."),
+        "Idade mínima": 18, "Certificado": "desconhecido", "Inscrições até": "2027-02-16", "Início": "2027-02-16", "Duração": "",
         "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "página oficial", "Precisa de internet": "Não",
-        "Notas": (f"{hoje}: criado à mão pelo Claude. Os cursos integrados ao ensino médio e os concomitantes (só para alunos da "
-                  "rede estadual) ficam fora; só os subsequentes. A lista de cursos, escolas e vagas está no edital da SED."),
-        "Como me inscrever": ("1. Veja no edital da Secretaria da Educação que cursos subsequentes há na sua cidade.\n"
-                              "2. De 3 a 8/12/2026 (até às 18h), vá à escola que oferece o curso e pergunte se há vaga remanescente.\n"
-                              "3. Leve o certificado ou o histórico escolar de conclusão do ensino médio e os documentos pessoais.\n"
-                              "4. Nos CEDUPs, a matrícula pode continuar até 16/12/2026."),
-        "Nota da verificação": f"{hoje}: notícia oficial da SED-SC lida pelo Claude ({vn}).", **VERIFICACAO_INICIAL,
-        "Situação das inscrições": "Por abrir", "Verificar automaticamente": "FALSE",
-        "Evidência": " | ".join(ev)[:1800], "Campos comprovados": "abertura, data, gratuito, escolaridade", "Mudança a rever": "FALSE",
-        "O que falta confirmar": "Quantas vagas sobraram em cada escola só se sabe na escola."}])
+        "Documentos": "Na inscrição: documento de identidade e CPF. Na matrícula: identidade, certificado do ensino fundamental (ou declaração), comprovante de residência; título de eleitor; serviço militar (homens); vacina contra a rubéola (mulheres até 40 anos).",
+        "Notas": f"{hoje}: criado à mão pelo Claude (EJA dos institutos federais do Sul).",
+        "Como me inscrever": (f"1. Até 16/02/2027 (às 19h), inscreva-se pelo formulário on-line ({FORM}) ou na Secretaria Acadêmica do câmpus "
+                              "(Av. Fahdo Thomé, 3000, Champagnat, Caçador), com identidade e CPF.\n"
+                              "2. No dia 16/02/2027, às 19h30, vá ao câmpus (prédio 2, sala 2.009) para o sorteio das vagas. Quem não for fica na lista de espera.\n"
+                              "3. Se for sorteado, faça a matrícula logo a seguir, com os documentos.\n"
+                              "4. Se sobrarem vagas depois, é possível pedir a vaga diretamente no câmpus (por ordem de chegada)."),
+        "Nota da verificação": f"{hoje}: edital lido pelo Claude ({ve}).", **VERIFICACAO_INICIAL,
+        "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",
+        "Evidência": " | ".join(ev)[:1800], "Campos comprovados": "data, gratuito, idade, vagas", "Mudança a rever": "FALSE",
+        "O que falta confirmar": "Seleção por sorteio presencial no dia 16/02/2027."}])
     base.guardar(); print("+", i, T)
 else:
     print("já existe", i)

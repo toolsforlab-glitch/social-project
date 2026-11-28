@@ -1,26 +1,35 @@
-import re, urllib.request, zlib
+import re, urllib.request, collections, json
+from concurrent.futures import ThreadPoolExecutor
 H = {"User-Agent": "Mozilla/5.0"}
 def get(u):
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60)
-        return r.geturl(), r.read()
+        return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60).read().decode("utf-8", "replace")
     except Exception as e:
-        return u, f"ERRO {type(e).__name__}: {e}".encode()
-_, pdf = get("https://ead.senar.org.br/cursos-pdf")
-uris = re.findall(rb"/URI\s*\(([^)]+)\)", pdf)
-print("URIS", len(uris)); print([u.decode() for u in uris[:12]])
+        return f"ERRO {type(e).__name__}: {e}"
 def txt(p):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", p)))
-alvo = [u.decode() for u in uris if b"ead.senar" in u][:3]
-for u in alvo:
-    f, b = get(u); h = b.decode("utf-8", "replace")
-    print("\n=== CURSO", u, "->", f, len(h))
-    t = txt(h); i = t.find("Carga")
-    print(t[max(0, i-1500):i+2500])
-    for m in re.finditer(r".{0,120}(gratuit|certificad|p[úu]blico|pr[ée]-requisito|turma|inscri).{0,160}", t, re.I):
-        print("  >>", m.group(0))
-    print("  JSONLD", re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', h)[:2])
-_, b = get("https://ead.senar.org.br/matriculas-abertas"); h = b.decode("utf-8", "replace")
-print("\n=== SCRIPTS", sorted(set(re.findall(r'src="([^"]+\.js[^"]*)"', h))))
-print("=== DATA-ATTRS", sorted(set(re.findall(r'data-(?:url|endpoint|api|src)="([^"]+)"', h)))[:20])
-print("=== fetch/axios", re.findall(r"(?:fetch|axios\.\w+|\$\.(?:get|post|ajax))\(\s*['\"]([^'\"]+)", h)[:20])
+pdf = urllib.request.urlopen(urllib.request.Request("https://ead.senar.org.br/cursos-pdf", headers=H), timeout=60).read()
+uris = list(dict.fromkeys(u.decode() for u in re.findall(rb"/URI\s*\(([^)]+)\)", pdf)))
+print("URIS unicas", len(uris), collections.Counter(u.split("/")[3] for u in uris))
+def ler(u):
+    h = get(u); t = txt(h)
+    g = lambda r: (re.search(r, t) or [None, ""])[1] if re.search(r, t) else ""
+    return {"u": u, "tit": g(r"^(.*?) - Senar Play"), "turma": g(r"Pr[óo]xima turma (.{0,40}?) Aulas"),
+            "grat": "Matricule-se gratuitamente" in t, "cert": g(r"(Com Certificado|Sem Certificado)"),
+            "tipo": g(r"Curso (Sem tutoria|Com tutoria)"), "ch": g(r"Carga hor[áa]ria (\d+) horas"),
+            "pub": g(r"P[úu]blico a que o curso [ée] destinado (.{0,200}?) Condi[çc][õo]es"),
+            "cond": g(r"Condi[çc][õo]es pr[ée]vias para matr[íi]cula (.{0,250}?) Conte[úu]do"),
+            "botao": g(r"(Matricule-se gratuitamente|Turmas encerradas|Inscri[çc][õo]es encerradas|Em breve|Matr[íi]culas encerradas)"),
+            "len": len(h)}
+with ThreadPoolExecutor(8) as ex:
+    res = list(ex.map(ler, uris))
+print(collections.Counter(r["turma"] for r in res).most_common(15))
+print(collections.Counter((r["grat"], r["cert"], r["tipo"]) for r in res))
+print(collections.Counter(r["pub"] for r in res).most_common(12))
+print(collections.Counter(r["cond"] for r in res).most_common(12))
+for r in res[40:52] + res[-6:]:
+    print(json.dumps(r, ensure_ascii=False))
+# página de um curso com turma em data: contexto
+x = next((r for r in res if re.match(r"\d", r["turma"])), None)
+if x:
+    t = txt(get(x["u"])); i = t.find("Próxima turma"); print("\nDATA", x["u"], t[i-600:i+900])

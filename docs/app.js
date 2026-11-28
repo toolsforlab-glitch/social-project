@@ -25,7 +25,7 @@
       NOMES_COM_E.forEach(function (n, i) { t = t.split(n).join("§" + i + "§"); });
       t.split(/\s*[,;\/]\s*|\s+e\s+(?=[A-ZÁÂÃÉÊÍÓÔÕÚÇ])/).forEach(function (x) {
         x = x.replace(/§(\d+)§/g, function (_, i) { return NOMES_COM_E[+i]; });
-        x = x.replace(/\s+/g, " ").replace(/^e\s+/, "").replace(/[.\s]+$/, "").trim();
+        x = x.replace(/\s+/g, " ").replace(/^e\s+/, "").replace(/\s+e\s+outr[oa]s\b.*$/i, "").replace(/[.\s]+$/, "").trim();
         if (x && /^[A-ZÁÂÃÉÊÍÓÔÕÚÇ]/.test(x) && !TODO_ESTADO.test(x) && out.indexOf(x) < 0) out.push(x);
       });
     });

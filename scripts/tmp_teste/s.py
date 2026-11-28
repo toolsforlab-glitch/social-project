@@ -1,28 +1,21 @@
-import json, re, urllib.request, urllib.parse
-H = {"User-Agent": "Mozilla/5.0", "X-Requested-With": "XMLHttpRequest"}
-def get(u, data=None):
+import re, urllib.request
+H = {"User-Agent": "Mozilla/5.0"}
+def get(u):
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, data=data, headers=H), timeout=40)
-        return r.read().decode("utf-8", "replace")
+        return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=40).read().decode("utf-8", "replace")
     except Exception as e:
         return f"ERRO {type(e).__name__}: {e}"
-corpo = urllib.parse.urlencode({"modalidade": "", "formulario": "idade=&categoria=&modalidade=&local=", "local": ""}).encode()
-t = get("https://vixcursos.vitoria.es.gov.br/search.json?start=0&length=100", corpo)
-print("=== SEARCH", t[:200])
-try:
-    d = json.loads(t)
-    print("recordsTotal", d.get("recordsTotal"), "recordsFiltered", d.get("recordsFiltered"), "chaves", list(d))
-    for x in d.get("data", []):
-        print(json.dumps(x, ensure_ascii=False, indent=1)[:6000])
-except Exception as e:
-    print("json falhou", e)
-for u in ["https://vixcursos.vitoria.es.gov.br/", "https://vixcursos.vitoria.es.gov.br/sobre",
-          "https://www.vitoria.es.gov.br/qualificavix", "https://www.vitoria.es.gov.br/noticias?q=vix+cursos",
-          "https://www.vitoria.es.gov.br/cidadao/qualificacao-profissional"]:
-    h = get(u)
-    txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
-    print("\n=== PAGINA", u, len(h), txt[:300])
-    for m in re.finditer(r".{0,160}gratuit.{0,160}", txt, re.I):
-        print("  GRAT:", m.group(0))
-    for m in set(re.findall(r'href="([^"]*(?:noticia|qualifica)[^"]*)"', h, re.I)):
-        print("  LINK:", m)
+h = get("https://www.vitoria.es.gov.br/noticias?q=vix+cursos")
+for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>([^<]*QualificaVix[^<]*|[^<]*[Cc]ursos? gratuit[^<]*)</a>', h):
+    print("LINK", m.group(1), "|", m.group(2).strip())
+i = h.find("QualificaVix tem vagas")
+print("CONTEXTO", h[max(0,i-700):i+200])
+links = re.findall(r'href="([^"]*noticia[^"]*)"', h)
+print("NOTICIA-LINKS", len(links), links[:15])
+for u in [l for l in links if "qualificavix" in l.lower()][:3]:
+    u = u if u.startswith("http") else "https://www.vitoria.es.gov.br" + u
+    p = get(u)
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", p)))
+    j = t.find("QualificaVix")
+    print("\n=== NOTICIA", u, len(p))
+    print(t[j-200:j+2500])

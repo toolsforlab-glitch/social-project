@@ -1,19 +1,20 @@
-import re, urllib.request, subprocess
-def get(u, raw=False):
+import re, urllib.request, subprocess, io
+from pypdf import PdfReader
+def get(u):
     req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-    b = urllib.request.urlopen(req, timeout=60).read(); return b if raw else b.decode("utf-8", "replace")
-pdf = get("https://sc.senai.br/sites/default/files/inline-files/001_55_2026_Edital_de_EAD.pdf", raw=True)
-print("URIS", sorted(set(re.findall(rb"/URI\s*\((.*?)\)", pdf))))
-b = get("https://sc.senai.br/editais-gratuidade-senai")
-for code in ["0686_26", "0688_26", "0687_26", "0705_26", "0729_26"]:
-    hs = [h for h in re.findall(r'href="([^"]+)"', b) if code in h]
-    print(code, hs)
-    for h in hs[:1]:
-        u = h if h.startswith("http") else "https://sc.senai.br" + h
-        u = u.replace(" ", "%20")
-        try:
-            open("/tmp/x.pdf", "wb").write(get(u, raw=True))
-            t = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
-            print("-----", u, len(t)); print(re.sub(r"\n\s*\n+", "\n", t)[:3500])
-        except Exception as e:
-            print("erro", u, e)
+    return urllib.request.urlopen(req, timeout=60).read()
+b = get("https://sc.senai.br/sites/default/files/inline-files/001_55_2026_Edital_de_EAD.pdf")
+r = PdfReader(io.BytesIO(b))
+for i, p in enumerate(r.pages):
+    for a in (p.get("/Annots") or []):
+        a = a.get_object(); act = a.get("/A")
+        if act: print("p", i, act.get_object().get("/URI"))
+b = get("https://sc.senai.br/sites/default/files/Edital%20-%20EGR.0688_26.PDF")
+open("/tmp/x.pdf", "wb").write(b)
+t = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
+i = t.find("4. Da inscri"); print(re.sub(r"\n\s*\n+", "\n", t[i:]))
+r = PdfReader(io.BytesIO(b))
+for i, p in enumerate(r.pages):
+    for a in (p.get("/Annots") or []):
+        a = a.get_object(); act = a.get("/A")
+        if act: print("p", i, act.get_object().get("/URI"))

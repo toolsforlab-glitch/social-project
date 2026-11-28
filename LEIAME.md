@@ -545,8 +545,23 @@ Nada aberto que se prove hoje; nenhum cartão novo.
 
 - **Segunda passagem por MG e ES (28/11/2026, à noite)**:
   - **Prefeitura de Belo Horizonte, PMQER** (Programa Municipal de Qualificação, Emprego e Renda, Assistência Social): a página publica um «Informativo» em PDF por mês (abre a partir do GitHub; pdftotext) com curso, requisitos, vagas, datas, OSC e período de inscrição. Criados 4 cursos do Informativo 11 (novembro), na Obra Pavoniana/BH, inscrição presencial até 29/01/2027, aulas a partir de 15/02/2027: Trancista, Barbeiro, Design Gráfico e Inteligência Artificial (16 anos, 6.º ano, morar em BH). OSC (Associação das Obras Pavonianas de Assistência) conferida pela F2: utilidade pública federal desde 1968, parcerias com a PBH desde 2013, sem sanções no Portal da Transparência. Os da Ação Social Técnica Miguel Elosúa fecharam a 27/11; o de Programador de Torno CNC (até 04/12) pede curso de torneiro ou experiência na área (E4). Nova vigia por itens em `vigiar.py`: informativo novo vira pendência.
-  - **Prefeitura de Vitória, VixCursos** (vixcursos.vitoria.es.gov.br, QualificaVix, com o Senac ES): a lista vem de `search.json` (POST, abre a partir do GitHub) com, por turma, curso, local, datas da pré-inscrição (`inicioAgendamento`/`fimAgendamento`), período das aulas, vagas livres e observações (pré-requisitos, matrícula, documentos). A 28/11 só havia 1 turma, sem vagas. **Próximo passo**: leitor automático `vixcursos.py` (falta a frase oficial de gratuidade do QualificaVix).
+  - **Prefeitura de Vitória, VixCursos** (vixcursos.vitoria.es.gov.br, QualificaVix, com o Senac ES): a lista vem de `search.json` (POST, abre a partir do GitHub) com, por turma, curso, local, datas da pré-inscrição (`inicioAgendamento`/`fimAgendamento`), período das aulas, vagas livres e observações (pré-requisitos, matrícula, documentos). A 28/11 só havia 1 turma (Preparo de Pizzas), sem vagas. **Leitor `vixcursos.py`** (28/11, todos os dias no workflow diário, sem Claude): uma turma na aba Turmas por item; «Aberta» com pré-inscrição no período e vagas regulares livres, «Por abrir» antes de `inicioAgendamento`, «Encerrada» só com suplentes, depois do prazo ou com aulas começadas. Cidade Vitória; link para o portal com «procurar: «curso»». Requisitos, idade, escolaridade e documentos copiados da observação. Gratuidade: a observação de cada turma diz «o Programa QualificaVix destina 1 (uma) vaga por turma…» e uma notícia oficial da Prefeitura diz «Os cursos integram a oferta de capacitações gratuitas do QualificaVix, iniciativa da Prefeitura de Vitória…» (vitoria.es.gov.br/noticia/…-57736, 13/11/2026). O leitor procura a notícia a cada leitura (lista de notícias, `?q=vix+cursos`), guarda a última em `estado/vixcursos.json` e relê-a; sem frase, os cursos ficam «Novo» com pendência. Como as vagas são preenchidas não está escrito (fica em «O que falta confirmar»).
   - Utramig: nenhum edital aberto (a página de editais mostra avisos antigos).
+
+## Amazonas – segunda passagem (28/11/2026, à noite)
+
+- **Cetam**: os editais EaD de novembro (011/2026, inscrições a 3 e 4/11) e os presenciais já fecharam; o próximo da capital
+  deve sair no fim de janeiro (agenda a 26/01). Nada a mudar no `cetam.py`.
+- **IFAM, Processo Seletivo 2027** (técnicos integrados, subsequentes e EJA; inscrições previstas de 21/10 a 06/11, com os
+  integrados suspensos no Portal do Candidato): o resultado do seletivo 2026 classifica por nota (ex.: 8,44), o que cai na E3.
+  Fica fora até um edital dizer sorteio ou ordem de inscrição. O portal continua a recusar o GitHub.
+- **Senar e-Tec** (técnicos de nível médio gratuitos, EaD e presenciais, em quase todos os estados; no AM, Tefé e
+  Itacoatiara): o processo 2027/1 fechou a 24/11; seleção com análise de documentos e prioridade a produtores rurais e
+  familiares. O próximo (2027/2) abre em abril (agenda a 06/04/2027) — conferir então se a classificação é só por
+  prioridade social ou por ordem (entra) ou por notas (fica fora).
+- **Senac AM e SENAI AM**: sem aberturas novas; agenda do SENAI AM a 15/12.
+- Resultado: o Amazonas continua com 1 resultado presencial. Não há fonte aberta que falte ligar; o próximo aumento vem
+  dos editais do Cetam (janeiro) e da chamada do SENAI AM (dezembro).
 
 ## Cursos on-line abertos do Centro Paula Souza e do IFMG (desde 28/11/2026)
 

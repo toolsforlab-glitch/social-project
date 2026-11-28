@@ -263,9 +263,10 @@ a.lembrar::after { content: none !important; }
   body[data-pagina="cursos"] .dentro { max-width: 78rem; }
   .cursos-grade { display: grid; grid-template-columns: 21rem minmax(0, 1fr); gap: 0 2.75rem; align-items: start; }
   .cursos-lado .filtros-topo { grid-template-columns: 1fr; }
-  /* botões da coluna com a mesma largura, alinhados à esquerda e à direita (pedido do responsável, 28/11/2026) */
-  .cursos-lado .opcoes { flex-direction: column; align-items: stretch; }
-  .cursos-lado .opcao { display: block; width: 100%; text-align: left; }
+  /* botões da coluna encostados à direita, com a largura do texto e o texto à direita: o espelho do que era à
+     esquerda (pedido do responsável, 28/11/2026) */
+  .cursos-lado .opcoes { flex-direction: column; align-items: flex-end; }
+  .cursos-lado .opcao { white-space: nowrap; text-align: right; }
   .cursos-resultados .contagem { margin-top: 0; }
 }
 

@@ -144,25 +144,30 @@ def frase_programa():
                 candidatas.append(u)
     except Exception as e:  # noqa: BLE001
         print(f"Vix Cursos: a lista de notícias da Prefeitura não abriu ({type(e).__name__}).")
-    if guardado.get("url") and guardado["url"] not in candidatas:
-        candidatas.append(guardado["url"])
+    if guardado.get("url"):
+        candidatas = [guardado["url"]] + [u for u in candidatas if u != guardado["url"]]
+    _prog = re.compile(r"gratuit\w*\s+(?:do|da|pelo)\s+(?:programa\s+)?QualificaVix", re.I)
+    achadas = []
     for u in candidatas[:6]:
         try:
             texto = texto_de_html(baixar(u, timeout=60))
         except Exception:  # noqa: BLE001
             continue
-        if u == guardado.get("url") and len(guardado.get("frase", "")) > 60 and citacao_valida(guardado["frase"], texto):
+        if u == guardado.get("url") and _prog.search(guardado.get("frase", "")) and citacao_valida(guardado["frase"], texto):
             return u, guardado["frase"]
         # frases do corpo da notícia: com «gratuit» e «QualificaVix», sem reticências (títulos cortados das listas de
-        # notícias relacionadas), entre 60 e 400 letras; fica a que diz «Prefeitura», ou a mais longa
-        boas = [f.strip() for f in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", texto))
-                if re.search(r"gratuit", f, re.I) and "QualificaVix" in f and 60 < len(f.strip()) < 400
-                and not re.search(r"(\.\.\.|…)$", f.strip()) and citacao_valida(f, texto)]
-        if boas:
-            frase = max(boas, key=lambda f: ("Prefeitura" in f, len(f)))
-            json.dump({"url": u, "frase": frase}, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            return u, frase
-    return "", ""
+        # notícias relacionadas), entre 60 e 400 letras; a melhor diz que o programa todo é gratuito («capacitações
+        # gratuitas do QualificaVix»), não só alguns cursos
+        for f in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", texto)):
+            f = f.strip()
+            if re.search(r"gratuit", f, re.I) and "QualificaVix" in f and 60 < len(f) < 400 \
+                    and not re.search(r"(\.\.\.|…)$", f) and citacao_valida(f, texto):
+                achadas.append(((bool(_prog.search(f)), "Prefeitura" in f, -len(f)), u, f))
+    if not achadas:
+        return "", ""
+    _, u, frase = max(achadas)
+    json.dump({"url": u, "frase": frase}, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return u, frase
 
 
 def auditar(c):

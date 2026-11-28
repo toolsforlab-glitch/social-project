@@ -61,7 +61,7 @@ def br(d):
 
 def absoluto(h):
     u = h if h.startswith("http") else urllib.parse.urljoin("https://sc.senai.br/", h)
-    return u.replace(" ", "%20")
+    return re.sub(r"(%20)+$", "", u.strip().replace(" ", "%20"))
 
 
 def ler_tabela(pagina):
@@ -110,7 +110,8 @@ def _periodo(txt, ano):
 def ler_edital(texto):
     """Lê o quadro do curso, o local, o cronograma e os requisitos de um edital de um só curso."""
     t = texto.replace("\f", "\n")
-    ini_q = t.find("quadro a seguir")
+    mq = re.search(r"quadro\s+a\s+seguir", t)
+    ini_q = mq.start() if mq else -1
     fim_q = min([i for i in (t.find("2.2 Local", ini_q), t.find("3. Do cronograma", ini_q)) if i > 0] or [ini_q + 3000])
     quadro = t[ini_q:fim_q] if ini_q >= 0 else ""
     dados = [m for m in re.finditer(rf"^(.*?)({_DATA})\s+({_DATA})\s+(\S+)\s+(\d+)\s+(\d+)\s*h?\s*$", quadro, re.M)]
@@ -118,7 +119,7 @@ def ler_edital(texto):
     if len(dados) != 1:
         return r
     d = dados[0]
-    cabecalho = re.compile(r"Nome do|Curso\b|In[íi]cio|T[ée]rmino|Turno|Vagas|C\.H\.|Data de|Carga|Hor[áa]ria|quadro a seguir|seguir:")
+    cabecalho = re.compile(r"Nome do|^Curso$|In[íi]cio|T[ée]rmino|Turno|Vagas|C\.H\.|Data de|Carga|Hor[áa]ria|quadro a seguir|seguir:")
     pedacos = []
     for linha in quadro.splitlines():
         if "FM-NP" in linha or "Aviso Legal" in linha or "Documento padronizado" in linha:

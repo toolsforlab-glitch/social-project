@@ -15,6 +15,6 @@ for u, t in q:
     print("LINK", u, "|", t.strip())
 for u, t in q[:4]:
     p = txt(get("https://www.vitoria.es.gov.br" + u))
-    j = p.find(t.strip()[:40])
+    j = p.rfind(t.strip()[:40])
     print("\n=== NOTICIA", u)
     print(p[j:j+3000])

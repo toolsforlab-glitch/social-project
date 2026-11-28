@@ -1,12 +1,14 @@
-import re, html, urllib.request
-def get(u):
-    req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-    r = urllib.request.urlopen(req, timeout=60); return r.read().decode("utf-8", "replace")
-def tx(b): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", b))).strip()
-b = get("https://sc.senai.br/editais-gratuidade-senai")
-for tr in re.findall(r"<tr.*?</tr>", b, re.S):
-    tds = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)
-    cel = [tx(x) for x in tds]
-    links = re.findall(r'href="([^"]+)"', tr)
-    if len(cel) >= 4:
-        print(" | ".join(cel[:5]), "||", [l.split("/")[-1] for l in links][:4])
+import re, urllib.request, subprocess, os
+B = "https://sc.senai.br/sites/default/files/inline-files/"
+fs = ["001_55_2026_Edital_de_EAD.pdf", "Edital%20-%20EGR.0686_26.PDF", "Edital%20-%20EGR.0688_26.PDF", "Edital%20-%20EGR.0687_26.PDF", "Edital%20-%20EGR.0705_26.PDF", "Edital%20-%20EGR.0729_26.PDF"]
+os.makedirs("../sonda", exist_ok=True)
+for f in fs:
+    try:
+        req = urllib.request.Request(B + f, headers={"User-Agent": "Mozilla/5.0"})
+        b = urllib.request.urlopen(req, timeout=60).read()
+        open("/tmp/x.pdf", "wb").write(b)
+        t = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
+        print("=" * 30, f, len(b), len(t))
+        print(t[:9000] if "55_2026" in f else t[:5000])
+    except Exception as e:
+        print("=====", f, "erro", e)

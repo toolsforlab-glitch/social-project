@@ -62,9 +62,10 @@ def ler_curso(url):
     titulo = campo(h, r"<title>\s*(.*?)\s*-\s*Senar Play\s*</title>")
     titulo = _html.unescape(re.sub(r"\s+", " ", titulo)).strip()
     descricao = ""
-    if titulo:
-        m = list(re.finditer(re.escape(titulo) + r"\s+(.{20,900}?)\s+T[óo]picos relacionados", t))
-        descricao = m[-1].group(1).strip() if m else ""
+    fim = t.find("Tópicos relacionados")
+    ini = t.rfind(titulo, 0, fim) if titulo and fim > 0 else -1
+    if ini >= 0 and 20 < fim - ini - len(titulo) < 1200:
+        descricao = t[ini + len(titulo):fim].strip()
     return {
         "url": url, "titulo": titulo, "whatsapp": "/curso-whatsapp/" in url, "descricao": descricao,
         "gratis": citacao_valida(FRASE_GRATIS, t),

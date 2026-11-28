@@ -1,17 +1,23 @@
-import re, subprocess, urllib.request
-def get(u):
-    return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read()
+import re, subprocess, urllib.request, urllib.parse, json
+def get(u, data=None):
+    req = urllib.request.Request(u, data=data, headers={"User-Agent": "Mozilla/5.0", "X-Requested-With": "XMLHttpRequest"})
+    return urllib.request.urlopen(req, timeout=60).read()
 B = "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/assistencia-social-e-direitos-humanos/"
-for u in [B + "pmqer-novembro.pdf", B + "2026/cursos2026-pmqer_8.pdf"]:
+open("/tmp/p.pdf", "wb").write(get(B + "pmqer-novembro.pdf"))
+t = subprocess.run(["pdftotext", "-layout", "/tmp/p.pdf", "-"], capture_output=True, text=True).stdout
+for m in re.finditer(r"(?i)per[íi]odo:?\s*\S+ a \S+|Período de \S+ a \S+|at[ée] \d\d/\d\d/\d{2,4}", t):
+    print("PER", m.group(0))
+i = t.find("torno CNC"); print(re.sub(r"[ \t]{2,}", "  ", t[i:i+4000]))
+V = "https://vixcursos.vitoria.es.gov.br/"
+home = get(V).decode("utf-8", "replace")
+m = re.search(r"baseUrl\s*[:=]\s*['\"]([^'\"]+)", home); print("BASEURL", m.group(1) if m else None)
+for path in ["categorias.json", "modalidades.json", "locais.json"]:
+    try: print("=====", path, get(V + path)[:1500].decode("utf-8", "replace"))
+    except Exception as e: print("=====", path, "ERRO", e)
+for extra in ["", "&somenteVagas=0"]:
     try:
-        open("/tmp/p.pdf", "wb").write(get(u))
-        t = subprocess.run(["pdftotext", "-layout", "/tmp/p.pdf", "-"], capture_output=True, text=True).stdout
-        t = re.sub(r"[ \t]{2,}", "  ", t); t = re.sub(r"\n\s*\n", "\n", t)
-        print("=====", u, len(t)); print(t[:9000])
-    except Exception as e:
-        print("=====", u, "ERRO", e)
-js = get("https://vixcursos.vitoria.es.gov.br/js/home.js").decode("utf-8", "replace")
-print("===== home.js", len(js))
-for m in re.finditer(r"(url\s*:|\$\.(get|post|ajax|getJSON)\(|axios\.|fetch\()", js):
-    print("@@", js[max(0, m.start()-120):m.start()+300].replace("\n", " "))
-print(sorted(set(re.findall(r"['\"](/[A-Za-z0-9_\-/]+)['\"]", js)))[:80])
+        args = urllib.parse.urlencode({"start": 0, "length": 50})
+        body = urllib.parse.urlencode({"modalidade": "", "formulario": "idade=&categoria=&modalidade=&local=", "local": ""}).encode()
+        r = get(V + "search.json?" + args + extra, body)
+        print("===== search", extra, len(r)); print(r[:4000].decode("utf-8", "replace"))
+    except Exception as e: print("===== search ERRO", e)

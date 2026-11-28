@@ -220,24 +220,30 @@
    "data": "2026-11-28",
    "inscricao_ate": "2026-11-27",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-am-n-377-2026-senac-manaus-cei-inscricoes-abertas-2357|n-377-2026-senac-manaus-cei-inscricoes-abertas-742fd8ce1cbb.pdf|errata-001-n-377-2026-senac-manaus-cei-alteracoes-de-periodo-b778c1ef83b3.pdf|errata-001-n-377-2026-senac-manaus-cei-alteracoes-de-periodo-bbb0e724db82.pdf": {
    "data": "2026-11-28",
    "inscricao_ate": "2026-11-23",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-am-n-375-2026-senac-manaus-cei-inscricoes-abertas-2355|n-375-2026-senac-manaus-cei-inscricoes-abertas-355bbd9d38d1.pdf|errata-001-n-375-2026-senac-manaus-cei-alteracoes-de-periodo-2604a7448562.pdf": {
    "data": "2026-11-28",
    "inscricao_ate": "2026-11-19",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-am-n-374-2026-senac-carreta-de-informatica-inscricoes-abertas-parceria-23|n-374-2026-senac-carreta-de-informatica-inscricoes-abertas-parceria-4f419e72ea26.pdf|errata-001-n-374-2026-senac-carreta-de-informatica-alteracoes-de-periodo-98b6a03557e5.pdf": {
    "data": "2026-11-28",
    "inscricao_ate": "2026-11-19",
    "cursos": 0,
+   "tentativas": 2
+  },
+  "senac-am-n-382-2026-senac-coari-inscricoes-abertas-parceria-2367|n-382-2026-senac-coari-inscricoes-abertas-parceria-471416c92337.pdf|errata-001-n-382-2026-senac-coari-alteracoes-de-numero-de-vagas-39e548a50431.pdf": {
+   "data": "2026-11-28",
+   "inscricao_ate": "2026-11-19",
+   "cursos": 2,
    "tentativas": 1
   }
  }

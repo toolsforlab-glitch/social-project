@@ -1,7 +1,7 @@
 """Procura, uma vez por semana, links de apostas ou de remédios escondidos nos sites para onde o site manda as pessoas
 (regra de 28/11/2026, depois do caso do Moodle do IFRS).
 
-Para cada domínio dos cursos publicados lê a página inicial e até dois links de cursos, e procura palavras típicas de
+Para cada domínio dos cursos publicados lê a página inicial e um link de curso, e procura palavras típicas de
 spam de SEO («slot gacor», «togel», «rajabandot», «viagra»… sempre como palavra inteira: «especialista» não conta como
 «cialis»). Se encontrar, abre uma pendência com a página e o trecho, para uma pessoa decidir se os cursos desse site
 ficam ocultos. Não muda cursos nem turmas.
@@ -16,7 +16,8 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 from base import Base, registar_pendencia
-from comum import baixar
+from comum import AGENTE
+import urllib.request
 
 SPAM = re.compile(r"\b(slot\s?gacor|slot\s?777|slot88|slot\s?maxwin|slot\s?deposit|togel|rajabandot|judi\s?online|"
                   r"situs\s?toto|bandar\s?togel|sbobet|bokep|casino\s?online|rtp\s?gacor|jogo\s?do\s?tigrinho|"
@@ -25,8 +26,11 @@ IFRS = "https://moodle.ifrs.edu.br/course/index.php?categoryid=34"
 
 
 def ler(url):
+    """Lê no máximo 3 MB (algumas páginas têm 40 MB) com 20 s por operação; falha conta como «não abriu»."""
     try:
-        return baixar(url, timeout=40).decode("utf-8", "replace")
+        req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.read(3_000_000).decode("utf-8", "replace")
     except Exception:  # noqa: BLE001
         return None
 
@@ -34,7 +38,7 @@ def ler(url):
 def procurar(par):
     host, urls = par
     achados, lidas = [], 0
-    for u in ["https://" + host + "/"] + urls[:2]:
+    for u in ["https://" + host + "/"] + urls[:1]:
         pagina = ler(u)
         if pagina is None:
             continue
@@ -59,9 +63,9 @@ def main():
             continue
         h = urllib.parse.urlparse(u).hostname or ""
         lista = dominios.setdefault(h, [])
-        if len(lista) < 2 and u not in lista:
+        if not lista:
             lista.append(u)
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(16) as ex:
         resultados = list(ex.map(procurar, sorted(dominios.items())))
     sem_leitura = [h for h, lidas, _ in resultados if not lidas]
     com_spam = [(h, a) for h, _, a in resultados if a]

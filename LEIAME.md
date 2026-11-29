@@ -632,8 +632,16 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     2026 é a última; a de dezembro ainda não saiu), com sindicato, plano de ação, município e datas, sem contacto nem
     frase de gratuidade no PDF. Muitas linhas são Aprendizagem Profissional Rural (E13) e alinhamentos de instrutores. Dá
     leitor de PDF quando sair o mês seguinte; falta achar a frase de gratuidade do Senar BA.
-  - **Senar RS** (senar-rs.com.br, 29/11): não respondeu a partir do GitHub (erro de ligação); o Chrome não estava
-    disponível nesse dia. Ver no Chrome.
+  - **Senar RS** (senar-rs.com.br, 29/11): o servidor não responde ao GitHub (o nome resolve, a ligação expira; parece
+    bloqueio de IPs de fora). No Chrome, com a VPN do Brasil: a agenda (/agenda) carrega 8 turmas e pede as seguintes a
+    POST /agenda-load-more (skip=N, cidade, titulo, datas; cabeçalho X-CSRF-TOKEN da meta csrf-token; resposta JSON com
+    «view» em HTML e «finish»). Cada turma tem página própria (/agendas/<curso>-<município>-<n.º do curso>-<região>) com
+    carga horária, município, início, término, idade mínima, mínimo e máximo de participantes, sindicato, telefone,
+    e-mail e conteúdo programático. A 29/11: 165 turmas de 56 cursos em 110 municípios, todas a começar entre 30/11 e
+    11/12 (a agenda só mostra umas duas semanas). Gratuidade na página «O Senar»: «As oportunidades de conhecimento e
+    qualificação gratuitas que o Senar-RS oferece estão, em cada município gaúcho, disponíveis por meio dos sindicatos
+    rurais e sindicatos de trabalhadores rurais parceiros». Como só abre no Chrome e a agenda vence em duas semanas, uma
+    carga única não serve: fica à espera da decisão sobre a leitura semanal no Chrome (a mesma do Senar SP).
   - **Senar GO** (sistemafaeg.com.br/senar/cursos-e-treinamentos, 29/11): só catálogo, sem datas nem turmas («A inscrição
     deve ser realizada diretamente pelo Sindicato Rural do seu município»; planeamento trimestral). Não dá leitor.
   - **Senar MS** (senarms.org.br/cursos, «Próximos Cursos» por município): a página do município (municipios?municipio=…)

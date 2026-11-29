@@ -982,43 +982,76 @@
       // repetem a entidade ou o programa («SENAI Betim», «Programa Autonomia e Renda Petrobras») e o turno entre
       // parênteses; o mesmo curso em várias turmas ou cidades é 1 curso, não «N cursos».
       var entN = normalTxt(c.entidade || "");
-      function nomeBase(t) {
-        var partes = String(t || "").split(/\s+[–—-]\s+/).map(function (p) {
+      function nomeBase1(x) {
+        var cid = normalTxt(x.cidade || "");
+        // divide por « – » fora de parênteses («(EJA – Proeja)» fica inteiro)
+        var t = String(x.titulo || ""), cortes = [], prof = 0, ini = 0;
+        for (var q = 0; q < t.length; q++) {
+          if (t[q] === "(") prof++;
+          else if (t[q] === ")") prof = Math.max(0, prof - 1);
+          else if (prof === 0 && /\s/.test(t[q]) && /[–—-]/.test(t[q + 1] || "") && /\s/.test(t[q + 2] || "")) {
+            cortes.push(t.slice(ini, q)); ini = q + 3; q += 2;
+          }
+        }
+        cortes.push(t.slice(ini));
+        var partes = [], noLocal = false;
+        cortes.map(function (p) {
           return p.replace(/\s*\((?:manh[ãa]|tarde|noite|integral|diurno|noturno|vespertino|matutino)[^)]*\)\s*/gi, " ").trim();
-        }).filter(function (p, k) { return p && (k === 0 || entN.indexOf(normalTxt(p)) < 0); });
+        }).forEach(function (p, k) {
+          // fora: partes que repetem a entidade ou o programa, e a parte do local («IFMT Campus Cáceres – Professor
+          // Olegário Baldo»: a partir de «Campus», tudo é o nome do campus)
+          if (k > 0 && (/\bcampus\b/i.test(p) || (cid && normalTxt(p).indexOf(cid) >= 0))) noLocal = true;
+          if (p && (k === 0 || (!noLocal && entN.indexOf(normalTxt(p)) < 0))) partes.push(p);
+        });
         // o dia da semana é a turma, não o curso («Inglês para iniciantes (A1), às quartas-feiras»)
-        return partes.join(" – ").replace(/,?\s+(?:às|aos|nas|nos)\s+(?:segunda|terça|quarta|quinta|sexta|sábado|domingo)s?(?:-feiras?)?\b.*$/i, "").trim();
+        return partes.map(function (p) {
+          return p.replace(/,?\s+(?:às|aos|nas|nos)\s+(?:segunda|terça|quarta|quinta|sexta|sábado|domingo)s?(?:-feiras?)?\b.*$/i, "").trim();
+        });
       }
+      // partes finais iguais em todos os cursos do grupo («– Programa Municipal de Qualificação (PMQER)…») saem do título
+      var segs = cs.map(nomeBase1);
+      while (segs.every(function (g) { return g.length > 1 && g[g.length - 1] === segs[0][segs[0].length - 1]; })) {
+        segs = segs.map(function (g) { return g.slice(0, -1); });
+      }
+      var baseDe = new Map();
+      cs.forEach(function (x, k) { baseDe.set(x, segs[k].join(" – ")); });
+      function nomeBase(t) { var x = cs.find(function (y) { return y.titulo === t; }); return x ? baseDe.get(x) : t; }
       var bases = [], cidades = [];
       cs.forEach(function (x) {
-        var b = nomeBase(x.titulo);
+        var b = baseDe.get(x);
         if (bases.indexOf(b) < 0) bases.push(b);
         String(x.cidade || "").split(/\s*,\s*/).filter(Boolean).forEach(function (cd) { if (cidades.indexOf(cd) < 0) cidades.push(cd); });
       });
       var ondeT = cidades.length > 1 ? "em " + cidades.length + " cidades" : cidadeComum ? esc(cidadeComum) : "";
       var turmasT = cs.length > bases.length && cidades.length <= 1 ? cs.length + " turmas" : "";
-      function eLista(xs) { return xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0]; }
-      var nomes = bases.map(esc), juntos = eLista(nomes);
-      // vários cursos com o mesmo começo e o mesmo fim («Técnico em … integrado ao ensino médio (EJA – Proeja)»):
+      function eLista(xs) {
+        if (xs.length < 2) return xs[0];
+        // nomes com vírgula ou «e» lá dentro («Montador de Andaime, Formas e Escoramento») separam-se com « / »
+        if (xs.some(function (n) { return /,|\se\s|\s[–—]\s/.test(n); })) return xs.join(" / ");
+        return xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1];
+      }
+      var nomes = bases.map(esc), juntos = eLista(nomes), resumido = false;
+      // muitos cursos com o mesmo começo e o mesmo fim («Técnico em … integrado ao ensino médio (EJA – Proeja)»):
       // «Técnico em Logística, Informática e Agropecuária, integrado ao ensino médio (EJA – Proeja)»
-      if (bases.length > 1) {
+      if (bases.length > 1 && (bases.length > 3 || juntos.length > 110)) {
         var pal = bases.map(function (b) { return b.split(/\s+/); });
         var pre = 0, suf = 0, menor = Math.min.apply(null, pal.map(function (w) { return w.length; }));
         while (pre < menor && pal.every(function (w) { return w[pre] === pal[0][pre]; })) pre++;
         while (suf < menor - pre && pal.every(function (w) { return w[w.length - 1 - suf] === pal[0][pal[0].length - 1 - suf]; })) suf++;
-        var meios = pal.map(function (w) { return w.slice(pre, w.length - suf).join(" "); });
+        var meios = pal.map(function (w) { return w.slice(pre, w.length - suf).join(" ").replace(/^[,–\s]+|[,–\s]+$/g, ""); })
+          .filter(function (m, k, todos) { return todos.indexOf(m) === k; });
         if ((pre >= 2 || suf >= 3) && meios.every(Boolean)) {
-          var comeco = pal[0].slice(0, pre).join(" "), fim = pal[0].slice(pal[0].length - suf).join(" ");
-          var curto = [comeco, eLista(meios)].filter(Boolean).join(" ") + (fim ? (/^[(,]/.test(fim) ? " " : ", ") + fim : "");
-          if (curto.length <= 170) juntos = esc(curto);
-          else if (comeco || fim) juntos = esc(bases.length + " cursos: " + [comeco, "…", fim].filter(Boolean).join(" "));
+          var comeco = pal[0].slice(0, pre).join(" "), fim = pal[0].slice(pal[0].length - suf).join(" ").replace(/^[,–\s]+/, "");
+          var ligar = function (lista) { return [comeco, lista].filter(Boolean).join(" ") + (fim ? (/^\(/.test(fim) ? " " : ", ") + fim : ""); };
+          var curto = ligar(meios.length > 1 ? meios.slice(0, -1).join(", ") + " e " + meios[meios.length - 1] : meios[0]);
+          if (curto.length > 170) curto = ligar(meios.slice(0, 2).join(", ") + " e mais " + (meios.length - 2));
+          juntos = esc(curto); resumido = true;
         }
       }
-      var titulo = bases.length === 1
+      var titulo = bases.length === 1 || resumido || (bases.length <= 3 && juntos.length <= 110)
         ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
-        : (bases.length <= 3 && juntos.length <= 110) || juntos !== eLista(nomes)
-          ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
-          : bases.length + " cursos" + (ondeT ? (cidades.length > 1 ? " " : " em ") + ondeT : "") + ", com uma só inscrição";
+        // muitos cursos diferentes: os dois primeiros nomes e quantos mais («Eletricista, Soldador e mais 10 cursos — Bragança»)
+        : eLista(nomes.slice().sort(function (a, b) { return a.length - b.length; }).slice(0, 2)) + " e mais " + (bases.length - 2) + " cursos" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
       var titulos = bases;
       var lista = cs.map(function (x) {
         var det = [x.cidade, turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,

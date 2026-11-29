@@ -100,6 +100,12 @@ def link_curso(nome_cbo):
     return f"{AGENDA}?q={urllib.parse.quote(nome_cbo)}"
 
 
+def sem_q(link):
+    """O link da turma leva a agenda filtrada pelo curso (?q=…); até 29/11/2026 levava a agenda inteira. Para comparar
+    turmas, conta só o que vem depois do «#»."""
+    return re.sub(r"\?q=[^#]*", "", link or "").strip()
+
+
 def main():
     base = Base()
     carregar_config(base)
@@ -126,7 +132,7 @@ def main():
             ocultos.add(r.get("Link", "").strip())
         else:
             cursos.setdefault(r.get("Link", "").strip(), r["ID"].strip())
-    existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA) if (t.get("Link da turma") or "").startswith(AGENDA)}
+    existentes = {sem_q(t["Link da turma"]): t for t in base.tabela(ABA) if (t.get("Link da turma") or "").startswith(AGENDA)}
     novas, alteracoes, historico, cursos_novos, vistos, fora = [], [], [], [], set(), []
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
     limite = (datetime.date.fromisoformat(hoje) + datetime.timedelta(days=DIAS_ANTES)).isoformat()
@@ -140,10 +146,10 @@ def main():
         if motivo:
             fora.append(f"{t['nome'][:50]} ({motivo.group(0)})")
             continue
-        link = f"{AGENDA}#turma-{t['id']}-{normal(t['municipio']).replace(' ', '-')}-{t['ini']}"
-        if link in vistos:
+        link = f"{url}#turma-{t['id']}-{normal(t['municipio']).replace(' ', '-')}-{t['ini']}"
+        if sem_q(link) in vistos:
             continue
-        vistos.add(link)
+        vistos.add(sem_q(link))
         problemas = []
         if t["fim"] and t["ini"] and t["fim"] < t["ini"]:
             problemas.append("o fim é antes do início")
@@ -168,13 +174,15 @@ def main():
             "Auditoria": (f"{hoje}: não passou: " + "; ".join(problemas) + ".") if problemas else
             f"{hoje}: ok (município, datas e conveniado na agenda oficial do SENAR Minas).",
         }
-        ex = existentes.get(link)
+        ex = existentes.get(sem_q(link))
         if ex:
+            if ex["Link da turma"].strip() != link:
+                campos["Link da turma"] = link
             if problemas and ex.get("Estado") == "Publicado":
                 campos["Estado"] = "Rever"
                 historico.append(registo(ex, "Auditoria", "Rever", campos["Auditoria"]))
             alteracoes.append((ex["_linha"], campos))
-            estado_final[link] = (ex.get("Curso", ""), situacao, campos.get("Estado", ex.get("Estado")) == "Publicado")
+            estado_final[sem_q(link)] = (ex.get("Curso", ""), situacao, campos.get("Estado", ex.get("Estado")) == "Publicado")
         elif situacao == "Aberta":
             curso = cursos.get(url)
             if not curso:
@@ -203,7 +211,7 @@ def main():
                 curso = cursos[url] = novo["ID"]
             novas.append({"ID": id_turma(link), "Curso": curso, "Estado": "Rever" if problemas else "Publicado",
                           "Link da turma": link, "Primeiro visto": hoje, **campos})
-            estado_final[link] = (curso, situacao, not problemas)
+            estado_final[sem_q(link)] = (curso, situacao, not problemas)
     for link, t in existentes.items():
         if link not in vistos and t.get("Situação") != "Encerrada":
             alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje,

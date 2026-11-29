@@ -164,7 +164,7 @@
     var fim = new Date(+p[0], +p[1] - 1, +p[2] + 1);
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Cursos gratuitos//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estude de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:abre-" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto("Abre a inscrição: " + titulo),
@@ -182,7 +182,7 @@
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     var resumo = "Último dia de inscrição: " + titulo;
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Cursos gratuitos//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estude de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto(resumo),
@@ -446,6 +446,15 @@
   }
 
   // horas do curso a partir do texto da duração («10 horas», «20h/aula», «Em média 6 horas»); null se não houver
+  // formatos curtos (regra I11, decisão do responsável de 29/11/2026): oficina, workshop ou minicurso, pelo título.
+  // «Oficina Volante» (lugar, não formato) não conta: a palavra tem de abrir o título ou vir seguida de «de», «:» ou travessão.
+  function formatoCurto(c) {
+    var m = /^(oficinas?|workshops?|minicursos?)\b/i.exec(c.titulo || "") ||
+      /\b(oficinas?|workshops?|minicursos?)\s+(?:de\b|:|–|-)/i.exec(c.titulo || "");
+    if (!m) return "";
+    var w = m[1].toLowerCase().replace(/s$/, "");
+    return w.charAt(0).toUpperCase() + w.slice(1);
+  }
   function horasDe(c) {
     var m = /(\d+(?:[.,]\d+)?)\s*(h\b|h\/|horas?)/i.exec(c.duracao || "");
     return m ? parseFloat(m[1].replace(",", ".")) : null;
@@ -668,7 +677,7 @@
       };
       var quando = d.atualizado ? dataBonita(d.atualizado.slice(0, 10)) + ", às " + d.atualizado.slice(11, 16) : "";
       el("numeros-data").textContent = "Lista atualizada em " + quando + ".";
-      el("numeros-cartoes").innerHTML = [[total, "turmas e cursos com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " resultados)"], [total - online, "presenciais (" + pct(total - online) + ")"],
+      el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " resultados)"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")"], [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span></div>";
       }).join("");
@@ -848,7 +857,14 @@
         var txtLocal = (c.modalidade === "misto" ? "Presencial e on-line" : "Presencial") + (sitio ? ": " + sitio : "");
         factos.push(c.local ? marca("local", txtLocal, "onde:" + c.local) : txtLocal);
       }
+      var formato = formatoCurto(c);
+      if (formato) {
+        var hf = horasDe(c);
+        factos.unshift('<span class="publico">' + esc(formato + (hf !== null ? " · " + String(hf).replace(".", ",") + " h" : "")) + "</span>");
+      }
       if (c.certificado === "gratuito") factos.push(marca("bom", "Certificado gratuito", "marca:cert-gratuito"));
+      // nos formatos curtos o cartão diz sempre se há certificado (regra I11)
+      else if (formato) factos.push('<span class="atencao">' + (c.certificado === "sem certificado" ? "Sem certificado" : "Certificado não informado") + "</span>");
       // regra do projeto: gratuidade só com frase da página que diga que não há custo; sem ela, avisa-se
       if (c.gratuidade_comprovada === false) factos.push(marca("atencao", "Gratuidade por confirmar", "marca:grat-confirmar"));
       var breve = terminaEmBreve(c);
@@ -1119,7 +1135,7 @@
       if (res.some(function (c) { return c.turmas_abertas; })) {
         var nOpcoes = res.reduce(function (s, c) { return s + opcoesAbertas(c); }, 0);
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
-        resumo = nOpcoes.toLocaleString("pt-BR") + " turmas e cursos com inscrições abertas" +
+        resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
           (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";
       }
       contagem.textContent = res.length ? resumo : "";
@@ -1560,7 +1576,7 @@
       acoes.hidden = !sel.length;
       if (!cidade.value) { lista.innerHTML = ""; return; }
       lista.innerHTML = sel.length ?
-        '<p class="kit-titulo">Cursos gratuitos com inscrições abertas: ' + esc(cidade.value) + (comOnline.checked ? " e on-line" : "") +
+        '<p class="kit-titulo">Cursos e oficinas gratuitos com inscrições abertas: ' + esc(cidade.value) + (comOnline.checked ? " e on-line" : "") +
         ". Lista de " + esc(atualizado) + ".</p><ul class=\"fichas\">" + sel.map(function (c) { return fichaHtml(c, todos.indexOf(c)); }).join("") + "</ul>" :
         '<p class="vazio">Neste momento não há cursos confirmados para ' + esc(cidade.value) + '. Marque "Incluir cursos on-line" ou volte daqui a alguns dias.</p>';
       var q = new URLSearchParams(); if (estado.value) q.set("estado", estado.value); q.set("cidade", cidade.value); if (!comOnline.checked) q.set("online", "nao");
@@ -1568,7 +1584,7 @@
     }
     function textoWhatsapp() {
       var sel = selecionados();
-      var l = ["📚 *Cursos gratuitos em " + cidade.value + "* (lista de " + atualizado + ")", ""];
+      var l = ["📚 *Cursos e oficinas gratuitos em " + cidade.value + "* (lista de " + atualizado + ")", ""];
       sel.forEach(function (c) {
         l.push("✅ *" + c.titulo + "*");
         var tc = turmasDaCidade(c);

@@ -137,9 +137,11 @@ def turmas_do_pdf(texto, slug_pub):
     col_fim = cab.find("Carga") - 1 if "Carga" in cab else 70
     curso_col = lambda l: l[max(col - 2, 0):col_fim].strip()
     cidade = ""
-    for l in linhas:
-        esq = l[:max(col - 2, 0)].strip()
-        if esq and esq.upper() == esq and len(esq) >= 3 and not re.match(r"(SENAC|CARRETA|UNIDADE|CEP|MUNIC)", esq):
+    inicio_tab = next((k for k, l in enumerate(linhas) if re.search(r"Munic[íi]pio", l)), 0)
+    for l in linhas[inicio_tab + 1:]:
+        esq = re.sub(r"\s*[-–/]\s*AM\b.*$", "", l[:max(col - 2, 0)].strip(), flags=re.I)
+        if (esq and esq.upper() == esq and len(esq) >= 3 and re.search(r"[A-Z]", esq)
+                and not re.match(r"(SENAC|CARRETA|UNIDADE|CEP|MUNIC|ANEXO|QUADRO|CURSO)", esq)):
             cidade = cidade_propria(esq)
             break
     if not cidade:
@@ -159,7 +161,8 @@ def turmas_do_pdf(texto, slug_pub):
                     break
                 j -= 1
                 continue
-            if ROTULOS.match(t) or t.endswith((".", ";", ",")) or (t[:1].islower()):
+            if (ROTULOS.match(t) or t.endswith((".", ";", ",")) or t[:1].islower()
+                    or REQUISITO_SOLTO.search(t)):
                 break
             nome.insert(0, t)
             j -= 1
@@ -189,8 +192,13 @@ def turmas_do_pdf(texto, slug_pub):
         esc = re.search(r"Escolaridade:?\s*(.+?)(?:\s*•|\s*P[úu]blico|\s*Dias de aula|\s*Requisito|$)", bloco, re.I)
         req_esp = re.search(r"Requisito espec[íi]fico:?\s*(.+?)(?:\s*•|\s*P[úu]blico|\s*Dias de aula|$)", bloco, re.I)
         dias = re.search(r"Dias de aula:?\s*(.+?)(?:\.|$)", bloco, re.I)
-        titulo = nome_proprio(" ".join(nome))
+        titulo = limpar_nome(" ".join(nome), cidade)
+        if not titulo:
+            continue
         ins_ini, ins_fim = periodo_inscricao(anexo1, titulo)
+        ini_aulas = iso(DATA.match(linha_turma.group(2)))
+        if ins_fim and ini_aulas and ins_fim > ini_aulas:
+            ins_fim = ini_aulas  # inscrição que continua depois do início: só conta até ao primeiro dia de aula
         out.append({
             "nome": titulo, "cidade": cidade, "unidade": cidade_propria(unidade.group(0)) if unidade else "",
             "carga": f"{linha_turma.group(1)} horas", "ini": iso(DATA.match(linha_turma.group(2))),
@@ -200,6 +208,24 @@ def turmas_do_pdf(texto, slug_pub):
             "insc_ini": ins_ini, "prazo": ins_fim, "modo": modo, "texto": bloco[:500],
             "linha": re.sub(r"\s+", " ", linhas[idx]).strip()[:300]})
     return out
+
+
+REQUISITO_SOLTO = re.compile(r"Ensino\s+(?:M[ée]dio|Fundamental)|anos\s+completos|\bcompleto\b|cursando", re.I)
+
+
+def limpar_nome(s, cidade):
+    """Tira do nome o que não é nome: a cidade da coluna ao lado, «-AM», observações entre parênteses no começo
+    («(aulas de segunda a sexta)»), e «Educação Flexível» (o formato da oferta)."""
+    s = re.sub(r"\s+", " ", s).strip()
+    m = re.match(rf"^\W*{re.escape(cidade)}(?:\s*[-–/]\s*AM\b)?\W*", s, re.I) if cidade else None
+    if m:
+        s = s[m.end():]
+    s = re.sub(r"^\s*\([^)]*\)\s*", "", s)
+    s = re.sub(r"^Educa[çc][ãa]o\s+Flex[íi]vel\s*", "", s, flags=re.I)
+    s = s.strip(" -–:")
+    if len(s) < 4 or (cidade and sem_acentos(s) == sem_acentos(cidade)):
+        return ""
+    return nome_proprio(s)
 
 
 def auditar(c):
@@ -214,8 +240,6 @@ def auditar(c):
         p.append(f"a data final ({c['fim']}) é anterior ao início ({c['ini']})")
     if c["insc_ini"] and c["prazo"] and c["prazo"] < c["insc_ini"]:
         p.append("o fim das inscrições é antes do início")
-    if c["prazo"] and c["ini"] and c["prazo"] > c["ini"]:
-        p.append("as inscrições acabam depois do início das aulas")
     if not c["cidade"]:
         p.append("a turma não indica a cidade")
     return p

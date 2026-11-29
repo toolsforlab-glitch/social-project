@@ -1,18 +1,15 @@
-import re, urllib.request, uuid
-def post(regiao):
-    b = uuid.uuid4().hex
-    corpo = (f"--{b}\r\nContent-Disposition: form-data; name=\"regiao\"\r\n\r\n{regiao}\r\n--{b}--\r\n").encode()
-    req = urllib.request.Request("https://sistemafaesc.com.br/senar/agenda-de-treinamentos/dados-regiao", data=corpo,
-                                 headers={"User-Agent": "Mozilla/5.0", "Content-Type": f"multipart/form-data; boundary={b}"})
-    return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
-h = post("oeste")
-print(len(h)); print(h[:3000])
-tot = 0
-for r in ["extremoOeste", "oeste", "norte", "meioOeste", "planaltoSerrano", "valeDoItajai", "sul"]:
-    try:
-        x = post(r); n = len(re.findall(r"<tr", x)); tot += n; print(r, len(x), n)
-    except Exception as e:
-        print(r, "ERRO", e)
-print("total tr", tot)
-c = urllib.request.urlopen(urllib.request.Request("https://cnabrasil.org.br/senar/atuacao/formacao-profissional", headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read().decode("utf-8","replace")
-print("CNA frase:", "Todas as ofertas são gratuitas" in re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)))
+import sys, collections, datetime
+sys.path.insert(0, ".")
+import senar_sc as ss
+cat = ss.ler_catalogo()
+print("catalogo", len(cat), "exclusivos", [(v["titulo"][:35], v["exclusivo"][:50]) for v in cat.values() if v["exclusivo"]][:20])
+print("ex", list(cat.values())[0])
+ev = []
+for r in ss.REGIOES:
+    ev += ss.ler_regiao(ss.regiao(r), r)
+hoje = datetime.date.today().isoformat()
+print("eventos", len(ev), "futuros", sum(e["ini"] > hoje for e in ev), "match catalogo", sum(ss.normal(e["evento"]) in cat for e in ev))
+print("sem match (amostra)", list(collections.Counter(e["evento"] for e in ev if ss.normal(e["evento"]) not in cat))[:25])
+print("titulos distintos", len(set(e["evento"] for e in ev)), "municipios", len(set(e["municipio"] for e in ev)))
+for e in ev[:3]: print(e)
+print("datas", min(e["ini"] for e in ev), max(e["ini"] for e in ev))

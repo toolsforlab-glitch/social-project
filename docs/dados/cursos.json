@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:50",
+ "atualizado": "2026-11-29T00:12",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -26741,7 +26741,7 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [],
-   "em_revisao": true,
+   "em_revisao": false,
    "onde_inscrever": [],
    "verificado_em": "2026-11-24",
    "inicio": "",
@@ -26807,7 +26807,7 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [],
-   "em_revisao": true,
+   "em_revisao": false,
    "onde_inscrever": [],
    "verificado_em": "2026-11-24",
    "inicio": "",

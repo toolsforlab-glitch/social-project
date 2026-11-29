@@ -13,6 +13,7 @@ import time
 
 from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
+import paginas_lugar
 from paginas import destino_fixo, ler_destino
 
 PAGINAS = {
@@ -411,7 +412,8 @@ def main():
                     .replace("{{CAMINHO_WHATSAPP}}", bloco_wa)
                     .replace("{{PARCEIROS}}", bloco_parceiros)
                     .replace("{{APOIAR}}", bloco_apoiar)
-                    .replace("{{SUGESTOES}}", bloco_sugestoes))
+                    .replace("{{SUGESTOES}}", bloco_sugestoes)
+                    .replace("{{TEMAS_LINKS}}", paginas_lugar.ligacoes_temas(cfg["cursos"]["necessidades"])))
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
             f.write(montar(conteudo, titulo.format(nome=nome), cfg["slogan"], ficheiro, pagina))
 
@@ -432,12 +434,11 @@ def main():
     n_cursos, n_noticias = exportar_dados(base, cfg)
     # páginas fixas por estado e cidade, com a lista no HTML, e o sitemap (pedido do responsável, 29/11/2026)
     import json
-    import paginas_lugar
     with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:
         cursos_site = json.load(f)["cursos"]
     lugares = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
     paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares)
-    print(f"Páginas por lugar: {len(lugares)} (estados, cidades com {paginas_lugar.MIN_CURSOS_CIDADE}+ cursos, on-line e índice).")
+    print(f"Páginas por lugar e por tema: {len(lugares)} (estados, cidades, on-line, temas e índice).")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
         if os.path.exists(os.path.join(docs, antigo)):
             os.remove(os.path.join(docs, antigo))

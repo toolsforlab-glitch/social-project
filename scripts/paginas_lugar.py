@@ -15,6 +15,7 @@ na construção seguinte (os ficheiros antigos são apagados antes de gravar os 
 """
 import datetime
 import html
+import json
 import os
 import re
 import unicodedata
@@ -164,9 +165,54 @@ def plural(n, um, varios):
     return f"{n:,}".replace(",", ".") + " " + (um if n == 1 else varios)
 
 
-def gerar(cursos, cfg, montar, docs):
-    """Grava as páginas por lugar em docs/ e devolve a lista de ficheiros gravados (para o sitemap).
-    montar(conteudo, titulo, descricao, ficheiro) devolve a página completa no modelo do site."""
+# páginas por tema: uma para cada botão «O que você quer aprender?» (pedido do responsável, 29/11/2026)
+TEMAS = {
+    "digital": ("cursos-gratuitos-de-informatica.html", "Cursos gratuitos de informática e internet"),
+    "tecnologia": ("cursos-gratuitos-de-tecnologia.html", "Cursos gratuitos de tecnologia e programação"),
+    "portugues": ("cursos-gratuitos-de-portugues.html", "Cursos gratuitos de português"),
+    "linguas": ("cursos-gratuitos-de-idiomas.html", "Cursos gratuitos de idiomas"),
+    "profissao": ("cursos-profissionalizantes-gratuitos.html", "Cursos profissionalizantes gratuitos"),
+    "mudar": ("cursos-gratuitos-de-desenvolvimento-pessoal.html", "Cursos gratuitos de desenvolvimento pessoal e no trabalho"),
+    "escola": ("eja-gratuita-terminar-a-escola.html", "Terminar a escola de graça: EJA e cursos para concluir os estudos"),
+    "materias": ("cursos-gratuitos-de-materias-da-escola.html", "Cursos gratuitos de matérias da escola"),
+    "emprego": ("cursos-gratuitos-para-conseguir-emprego.html", "Cursos gratuitos para conseguir emprego"),
+    "negocio": ("cursos-gratuitos-de-empreendedorismo.html", "Cursos gratuitos para abrir o seu próprio negócio"),
+    "dinheiro": ("cursos-gratuitos-de-educacao-financeira.html", "Cursos gratuitos de educação financeira"),
+    "direitos": ("cursos-gratuitos-sobre-direitos.html", "Cursos gratuitos sobre direitos e cidadania"),
+}
+MAX_TEMA_ONLINE = 40   # numa página de tema, até 40 cursos on-line e 12 por estado (as páginas com milhares
+MAX_TEMA_ESTADO = 12   # de cursos ficariam pesadas para quem usa dados móveis); o resto, pelo link para a lista
+REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_lugar.json")
+SEM_CURSOS = ("<p class=\"aviso\"><strong>Neste momento não há cursos {o_que} com inscrições abertas {onde}.</strong> "
+              "As inscrições abrem várias vezes por ano: volte em breve. Esta página é atualizada todos os dias.</p>")
+
+
+def ligacoes_temas(necessidades):
+    """Os botões «O que você quer aprender?» como links para as páginas de tema, escritos no HTML. O app.js troca-os
+    pelos botões de filtro; quem não corre JavaScript (buscadores, assistentes de IA) segue os links."""
+    out = []
+    for n in necessidades:
+        if n.get("id") in TEMAS:
+            out.append(f'<li><a class="opcao" href="{TEMAS[n["id"]][0]}">{html.escape(n.get("rotulo", ""))}</a></li>')
+    return "".join(out)
+
+
+def ler_registo():
+    try:
+        with open(REGISTO, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {"cidades": {}}
+
+
+def gerar(cursos, cfg, montar, docs, guardar_registo=True):
+    """Grava as páginas por lugar e por tema em docs/ e devolve a lista de ficheiros gravados (para o sitemap).
+    montar(conteudo, titulo, descricao, ficheiro) devolve a página completa no modelo do site.
+
+    Uma página que já existiu nunca é apagada (pedido do responsável, 29/11/2026: «se uma cidade perde um curso, não
+    tire a página do ar, para não perder ranqueamento»): a cidade fica em estado/paginas_lugar.json e, sem cursos
+    abertos, a página diz que não há cursos agora e pede para voltar em breve. Os 27 estados e os 12 temas têm
+    sempre página."""
     hoje = datetime.date.today().isoformat()
     hoje_br = data_br(hoje)
     nome_site = cfg["nome"]
@@ -186,6 +232,18 @@ def gerar(cursos, cfg, montar, docs):
         chave_cidades[id(c)] = cid
         for x in cid:
             por_cidade.setdefault((c["local"], x), []).append(c)
+    registo = ler_registo()
+    for (uf, cidade), lista in por_cidade.items():
+        if len(lista) >= MIN_CURSOS_CIDADE:
+            registo["cidades"].setdefault(f"{uf}|{cidade}", hoje)
+    cidades = {}
+    for k in registo["cidades"]:
+        uf, cidade = k.split("|", 1)
+        if uf in estados:
+            cidades[(uf, cidade)] = por_cidade.get((uf, cidade), [])
+    if guardar_registo:
+        with open(REGISTO, "w", encoding="utf-8") as f:
+            json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
     gravados = []
 
     def gravar(ficheiro, titulo, descricao, conteudo):
@@ -195,68 +253,109 @@ def gerar(cursos, cfg, montar, docs):
 
     rodape = ('<p class="nota-pagina">Lista atualizada todo dia a partir de fontes oficiais e de confiança. Antes de se '
               'inscrever, confira as datas e os requisitos na página da instituição. Para filtrar por tema, horário ou '
-              'duração, use a <a href="cursos.html">página de cursos</a>. Outros lugares: '
-              '<a href="cursos-por-lugar.html">cursos por estado e cidade</a>.</p>')
+              'duração, use a <a href="cursos.html">página de cursos</a>. Outros lugares e temas: '
+              '<a href="cursos-por-lugar.html">cursos por estado, cidade e tema</a>.</p>')
+    ficheiro_estado = {uf: f"{PREFIXO}{slug(n)}.html" for uf, n in estados.items()}
+    ficheiro_cidade = {k: f"{PREFIXO}{slug(k[1])}-{k[0][3:].lower()}.html" for k in cidades}
+    link_online = f'<a href="{PREFIXO}online.html">{plural(len(online), "curso on-line", "cursos on-line")}</a>'
 
-    cidades_ok = {k: v for k, v in por_cidade.items() if len(v) >= MIN_CURSOS_CIDADE}
-    ficheiro_estado = {uf: f"{PREFIXO}{slug(estados[uf])}.html" for uf in por_estado}
-    ficheiro_cidade = {k: f"{PREFIXO}{slug(k[1])}-{k[0][3:].lower()}.html" for k in cidades_ok}
-
-    for uf, lista in sorted(por_estado.items(), key=lambda x: estados[x[0]]):
-        nome_uf = estados[uf]
-        cid = sorted(((k[1], len(v)) for k, v in cidades_ok.items() if k[0] == uf), key=lambda x: (-x[1], x[0]))
+    for uf in sorted(estados, key=lambda u: estados[u]):
+        nome_uf, lista = estados[uf], por_estado.get(uf, [])
+        cid = sorted(((k[1], len(v)) for k, v in cidades.items() if k[0] == uf and v), key=lambda x: (-x[1], x[0]))
         ligacoes = (" Cidades com mais cursos: " + ", ".join(
             f'<a href="{ficheiro_cidade[(uf, n)]}">{html.escape(n)}</a> ({q})' for n, q in cid[:40]) + "." if cid else "")
-        conteudo = (f"<h1>Cursos e oficinas gratuitos {html.escape(em(nome_uf))}</h1>\n"
-                    f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
-                    f"inscrições abertas {html.escape(em(nome_uf))} (atualizado em {hoje_br}).{frase_instituicoes(lista)}{ligacoes} "
-                    f'Há também <a href="{PREFIXO}online.html">{plural(len(online), "curso on-line", "cursos on-line")}</a>, '
-                    "que podem ser feitos de qualquer lugar.</p>\n" + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
-        gravar(ficheiro_estado[uf], f"Cursos gratuitos {em(nome_uf)}: {len(lista)} com inscrições abertas | {nome_site}",
-               f"{len(lista)} cursos e oficinas presenciais gratuitos com inscrições abertas {em(nome_uf)}, "
-               f"com datas, requisitos e o link oficial para se inscrever.", conteudo)
+        cab = f"<h1>Cursos e oficinas gratuitos {html.escape(em(nome_uf))}</h1>\n"
+        if lista:
+            conteudo = (cab + f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
+                        f"inscrições abertas {html.escape(em(nome_uf))} (atualizado em {hoje_br}).{frase_instituicoes(lista)}{ligacoes} "
+                        f"Há também {link_online}, que podem ser feitos de qualquer lugar.</p>\n"
+                        + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
+            titulo = f"Cursos gratuitos {em(nome_uf)}: {len(lista)} com inscrições abertas | {nome_site}"
+        else:
+            conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=html.escape(em(nome_uf)))
+                        + f"\n<p>Enquanto isso, veja os {link_online}, que podem ser feitos de qualquer lugar.</p>\n" + rodape)
+            titulo = f"Cursos gratuitos {em(nome_uf)} | {nome_site}"
+        gravar(ficheiro_estado[uf], titulo, f"Cursos e oficinas presenciais gratuitos {em(nome_uf)}, com datas, requisitos "
+               f"e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 
-    for (uf, cidade), lista in sorted(cidades_ok.items(), key=lambda x: (estados[x[0][0]], x[0][1])):
-        sigla = uf[3:]
-        e_cid = html.escape(cidade)
-        conteudo = (f"<h1>Cursos e oficinas gratuitos em {e_cid} ({sigla})</h1>\n"
-                    f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
-                    f"inscrições abertas em {e_cid} (atualizado em {hoje_br}).{frase_instituicoes(lista)} "
-                    f'Veja também os cursos de <a href="{ficheiro_estado[uf]}">todo o estado {html.escape(de(estados[uf]))}</a> '
-                    f'e os <a href="{PREFIXO}online.html">cursos on-line</a>.</p>\n'
-                    + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
-        gravar(ficheiro_cidade[(uf, cidade)],
-               f"Cursos gratuitos em {cidade} ({sigla}): {len(lista)} com inscrições abertas | {nome_site}",
-               f"{len(lista)} cursos e oficinas presenciais gratuitos com inscrições abertas em {cidade} ({sigla}), "
-               f"com datas, requisitos e o link oficial para se inscrever.", conteudo)
+    for (uf, cidade), lista in sorted(cidades.items(), key=lambda x: (estados[x[0][0]], x[0][1])):
+        sigla, e_cid = uf[3:], html.escape(cidade)
+        cab = f"<h1>Cursos e oficinas gratuitos em {e_cid} ({sigla})</h1>\n"
+        veja = (f'Veja também os cursos de <a href="{ficheiro_estado[uf]}">todo o estado {html.escape(de(estados[uf]))}</a> '
+                f'e os <a href="{PREFIXO}online.html">cursos on-line</a>.')
+        if lista:
+            conteudo = (cab + f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
+                        f"inscrições abertas em {e_cid} (atualizado em {hoje_br}).{frase_instituicoes(lista)} {veja}</p>\n"
+                        + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
+            titulo = f"Cursos gratuitos em {cidade} ({sigla}): {len(lista)} com inscrições abertas | {nome_site}"
+        else:
+            conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=f"em {e_cid}") + f"\n<p>{veja}</p>\n" + rodape)
+            titulo = f"Cursos gratuitos em {cidade} ({sigla}) | {nome_site}"
+        gravar(ficheiro_cidade[(uf, cidade)], titulo,
+               f"Cursos e oficinas presenciais gratuitos em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
+               f"se inscrever. Lista atualizada todo dia.", conteudo)
 
+    cab = "<h1>Cursos e oficinas gratuitos on-line</h1>\n"
     if online:
-        conteudo = (f"<h1>Cursos e oficinas gratuitos on-line</h1>\n"
-                    f"<p>Hoje há {plural(len(online), 'curso on-line gratuito', 'cursos on-line gratuitos')} com "
+        conteudo = (cab + f"<p>Hoje há {plural(len(online), 'curso on-line gratuito', 'cursos on-line gratuitos')} com "
                     f"inscrições abertas, que podem ser feitos de qualquer lugar do Brasil (atualizado em {hoje_br})."
                     f"{frase_instituicoes(online)}</p>\n" + lista_html(online, hoje, "online", chave_cidades) + "\n" + rodape)
-        gravar(f"{PREFIXO}online.html", f"Cursos gratuitos on-line: {len(online)} com inscrições abertas | {nome_site}",
-               f"{len(online)} cursos e oficinas on-line gratuitos com inscrições abertas, com o link oficial para se inscrever.",
-               conteudo)
+    else:
+        conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
+    gravar(f"{PREFIXO}online.html", f"Cursos gratuitos on-line" + (f": {len(online)} com inscrições abertas" if online else "")
+           + f" | {nome_site}", "Cursos e oficinas on-line gratuitos com inscrições abertas, com o link oficial para se "
+           "inscrever. Lista atualizada todo dia.", conteudo)
 
-    # índice: estados e cidades, com o número de cursos de cada um
-    blocos = []
-    for uf in sorted(por_estado, key=lambda u: estados[u]):
-        cid = sorted(((k[1], len(v)) for k, v in cidades_ok.items() if k[0] == uf), key=lambda x: x[0])
-        blocos.append(f'<h2><a href="{ficheiro_estado[uf]}">{html.escape(estados[uf])}</a> ({len(por_estado[uf])})</h2>'
+    # páginas por tema
+    rotulos = {n.get("id"): n.get("rotulo", "") for n in cfg["cursos"].get("necessidades", [])}
+    for tid, (ficheiro, titulo_tema) in TEMAS.items():
+        do_tema = [c for c in cursos if tid in (c.get("necessidades") or [])]
+        on = [c for c in do_tema if c.get("modalidade") == "online"]
+        pres = {}
+        for c in do_tema:
+            if c.get("modalidade") != "online" and c.get("local") in estados:
+                pres.setdefault(c["local"], []).append(c)
+        cab = (f"<h1>{html.escape(titulo_tema)}</h1>\n<p class=\"meta\">Tema do site: «{html.escape(rotulos.get(tid, ''))}».</p>\n")
+        if not do_tema:
+            conteudo = cab + SEM_CURSOS.format(o_que="gratuitos deste tema", onde="hoje") + "\n" + rodape
+        else:
+            partes = [cab + f"<p>Hoje há {plural(len(do_tema), 'curso ou oficina gratuita', 'cursos e oficinas gratuitos')} "
+                      f"com inscrições abertas neste tema: {len(on)} on-line e {sum(len(v) for v in pres.values())} presenciais "
+                      f"em {plural(len(pres), 'estado', 'estados')} (atualizado em {hoje_br}).{frase_instituicoes(do_tema)}</p>"]
+            if on:
+                partes.append(f"<h2>On-line, de qualquer lugar ({len(on)})</h2>"
+                              + lista_html(sorted(on, key=lambda c: prazo_do_curso(c, hoje) or "9999")[:MAX_TEMA_ONLINE],
+                                           hoje, "online", chave_cidades)
+                              + (f'<p><a href="cursos.html?onde=online&amp;quero={tid}">Ver os {len(on)} cursos on-line deste '
+                                 f'tema</a></p>' if len(on) > MAX_TEMA_ONLINE else ""))
+            for uf in sorted(pres, key=lambda u: estados[u]):
+                v = pres[uf]
+                partes.append(f'<h2>{html.escape(estados[uf])} ({len(v)})</h2>'
+                              + lista_html(sorted(v, key=lambda c: prazo_do_curso(c, hoje) or "9999")[:MAX_TEMA_ESTADO],
+                                           hoje, uf, chave_cidades)
+                              + (f'<p><a href="cursos.html?onde={uf}&amp;quero={tid}">Ver os {len(v)} cursos deste tema '
+                                 f'{html.escape(em(estados[uf]))}</a> · <a href="{ficheiro_estado[uf]}">Todos os cursos '
+                                 f'{html.escape(em(estados[uf]))}</a></p>' if len(v) > MAX_TEMA_ESTADO else ""))
+            conteudo = "\n".join(partes) + "\n" + rodape
+        gravar(ficheiro, f"{titulo_tema}" + (f": {len(do_tema)} com inscrições abertas" if do_tema else "") + f" | {nome_site}",
+               f"{titulo_tema}, on-line e presenciais em todo o Brasil, com datas, requisitos e o link oficial para se "
+               f"inscrever. Lista atualizada todo dia.", conteudo)
+
+    # índice: temas, estados e cidades, com o número de cursos abertos de cada um
+    blocos = ["<h2>Por tema</h2><ul>" + "".join(
+        f'<li><a href="{f}">{html.escape(t)}</a></li>' for f, t in TEMAS.values()) + "</ul>",
+        f'<h2>On-line</h2><p>{link_online}, que podem ser feitos de qualquer lugar.</p>', "<h2>Por estado e cidade</h2>"]
+    for uf in sorted(estados, key=lambda u: estados[u]):
+        cid = sorted(((k[1], len(v)) for k, v in cidades.items() if k[0] == uf), key=lambda x: x[0])
+        blocos.append(f'<h3><a href="{ficheiro_estado[uf]}">{html.escape(estados[uf])}</a> ({len(por_estado.get(uf, []))})</h3>'
                       + ("<p>" + ", ".join(f'<a href="{ficheiro_cidade[(uf, n)]}">{html.escape(n)}</a> ({q})'
                                            for n, q in cid) + "</p>" if cid else ""))
-    sem = sorted(n for u, n in estados.items() if u not in por_estado)
-    conteudo = ("<h1>Cursos gratuitos por estado e cidade</h1>\n"
-                f"<p>Cursos e oficinas presenciais gratuitos com inscrições abertas hoje ({hoje_br}), por estado e pelas "
-                f"cidades com {MIN_CURSOS_CIDADE} ou mais cursos. O número entre parênteses é o de cursos abertos. "
-                f'Os <a href="{PREFIXO}online.html">cursos on-line</a> podem ser feitos de qualquer lugar.</p>\n'
-                + "\n".join(blocos)
-                + (f"<p>Sem cursos presenciais abertos hoje: {html.escape(', '.join(sem))}.</p>" if sem else "")
-                + "\n" + rodape)
+    conteudo = ("<h1>Cursos gratuitos por tema, estado e cidade</h1>\n"
+                f"<p>Cursos e oficinas gratuitos com inscrições abertas hoje ({hoje_br}). O número entre parênteses é o de "
+                f"cursos presenciais abertos.</p>\n" + "\n".join(blocos) + "\n" + rodape)
     with open(os.path.join(docs, "cursos-por-lugar.html"), "w", encoding="utf-8") as fh:
-        fh.write(montar(conteudo, html.escape(f"Cursos gratuitos por estado e cidade | {nome_site}"),
-                        "Cursos e oficinas gratuitos com inscrições abertas em cada estado e cidade do Brasil.",
+        fh.write(montar(conteudo, html.escape(f"Cursos gratuitos por tema, estado e cidade | {nome_site}"),
+                        "Cursos e oficinas gratuitos com inscrições abertas por tema e em cada estado e cidade do Brasil.",
                         "cursos-por-lugar.html"))
     gravados.append("cursos-por-lugar.html")
     return gravados

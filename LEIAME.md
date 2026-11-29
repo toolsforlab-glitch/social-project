@@ -640,16 +640,26 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     e-mail e conteúdo programático. A 29/11: 165 turmas de 56 cursos em 110 municípios, todas a começar entre 30/11 e
     11/12 (a agenda só mostra umas duas semanas). Gratuidade na página «O Senar»: «As oportunidades de conhecimento e
     qualificação gratuitas que o Senar-RS oferece estão, em cada município gaúcho, disponíveis por meio dos sindicatos
-    rurais e sindicatos de trabalhadores rurais parceiros». Como só abre no Chrome e a agenda vence em duas semanas, uma
-    carga única não serve: fica à espera da decisão sobre a leitura semanal no Chrome (a mesma do Senar SP).
+    rurais e sindicatos de trabalhadores rurais parceiros».
+  - **Senar RS e Senar SP no Chrome, uma vez por semana** (decisão do responsável de 29/11): os dois sites recusam o
+    GitHub. A tarefa semanal «Projeto Social – Senar RS e SP no Chrome» corre no Chrome os extratores
+    `scripts/navegador/senar_rs.js` e `senar_sp.js` (cada um lê tudo com fetch na própria página e deixa um texto
+    compacto em `window.__saida`), passa o texto para `estado/navegador/senar_rs.txt` e `senar_sp.txt` e dispara
+    `senar_navegador.py` (passo manual), que cria e atualiza as turmas e os cursos como os outros leitores do Senar
+    (gratuidade conferida por código no texto da página guardado na leitura: «encontrada no navegador (Chrome)»). O
+    script também corre todos os dias no workflow diário, só para fechar as turmas que já começaram; se a última
+    leitura tiver mais de 9 dias, não mexe em nada e abre uma pendência. Senar SP: 305 cursos na lista
+    (filter-courses.php com limit=1000), turmas no separador «Próximas Turmas» de cada curso (data, horário, município,
+    sindicato; o botão «Contato» é um formulário, sem telefone); frase: «Selecione nos filtros abaixo as melhores opções
+    dos cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP para a sua área de interesse».
   - **Senar GO** (sistemafaeg.com.br/senar/cursos-e-treinamentos, 29/11): só catálogo, sem datas nem turmas («A inscrição
     deve ser realizada diretamente pelo Sindicato Rural do seu município»; planeamento trimestral). Não dá leitor.
   - **Senar MS** (senarms.org.br/cursos, «Próximos Cursos» por município): a página do município (municipios?municipio=…)
     veio vazia a 29/11. Rever mais tarde.
   - **Senar SP** (faespsenar.com.br/cursos/, 29/11): tem turmas de verdade por curso (single-curso/?id=N, separador
     «Próximas Turmas»: data, horário, município, sindicato e morada), lista por filter-courses.php (JSON), e a frase
-    «cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP». Mas recusa o GitHub (403, Cloudflare) e tem cerca
-    de 300 cursos: lê-se só no Chrome, o que é pesado para todos os dias. Por decidir (ex.: uma leitura semanal no Chrome).
+    «cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP». Recusa o GitHub (403, Cloudflare): lido no Chrome
+    uma vez por semana desde 29/11 (ver «Senar RS e Senar SP no Chrome»).
   - Os outros estados ficam para a ronda das segundas (a ordem já começa pelos estados mais fracos).
 
 ## Decisões de 29/11/2026 (Senac SC e Moodle do IFRS)

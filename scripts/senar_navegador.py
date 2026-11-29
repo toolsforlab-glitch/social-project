@@ -17,6 +17,9 @@ Formato dos ficheiros (texto, uma linha por registo, campos separados por «|»)
   «C|título|conteúdo programático»;
 - SP: «T|id do curso|id da turma|início dd/mm/aaaa|fim|período|município|sindicato» e
   «C|id do curso|título|carga|requisitos|objetivo».
+Para o texto ficar curto, os extratores só mandam as turmas que ainda não começaram e só mandam a linha «C» dos cursos
+que não estão em estado/navegador/senar_<rs|sp>_cursos.txt (lista que este script reescreve no fim: os cursos que já
+estão na base). Dos cursos já conhecidos, o título vem da base.
 
 Regras: uma turma por linha; aberta até à véspera do início; a leitura tem de ter no máximo 9 dias (senão as turmas não
 são tocadas e fica uma pendência); turmas que deixam de aparecer numa leitura nova ficam «Encerrada».
@@ -112,7 +115,7 @@ def turmas_rs(cfg, linhas, cursos):
         slug, nome, carga, mun, ini, fim, mn, mx, sind, tel, email, req = p[:12]
         idade = (re.search(r"(\d+)\s*anos", req) or [None, ""])[1]
         out.append({
-            "chave_curso": normal(nome), "nome": nome, "fonte_nome": nome, "link": cfg["base"] + slug, "id_turma": slug,
+            "chave_curso": normal(nome), "chave_extrator": nome, "nome": nome, "fonte_nome": nome, "link": cfg["base"] + slug, "id_turma": slug,
             "curso_link": f"https://www.senar-rs.com.br/agenda#{normal(nome).replace(' ', '-')}",
             "mun": titulo(mun), "ini": iso(ini), "fim": iso(fim), "periodo": "", "carga": carga.replace("h", " horas"),
             "vagas": mx, "sind": sind, "tel": tel, "email": email, "idade": idade,
@@ -130,11 +133,11 @@ def turmas_sp(cfg, linhas, cursos):
             continue
         cid, gid, ini, fim, periodo, mun, sind = p[:7]
         c = cursos.get(cid) or ["", "", "", ""]
-        nome = frase_titulo(c[0]) or f"Curso {cid}"
+        nome = frase_titulo(c[0]) or f"Curso {cid}"  # curso já conhecido: o título vem da base (em tratar)
         req = c[2] if len(c) > 2 else ""
         idade = (re.search(r"IDADE M[IÍ]NIMA DE (\d+)", req, re.I) or [None, ""])[1]
         out.append({
-            "chave_curso": cid, "nome": nome, "fonte_nome": c[0], "link": f"{cfg['base']}{cid}#turma-{gid}",
+            "chave_curso": cid, "chave_extrator": cid, "nome": nome, "fonte_nome": c[0], "link": f"{cfg['base']}{cid}#turma-{gid}",
             "id_turma": gid, "curso_link": f"{cfg['base']}{cid}",
             "mun": titulo(re.sub(r"\s*Endere[çc]o:.*$", "", mun)), "ini": iso(ini), "fim": iso(fim), "periodo": periodo,
             "carga": c[1] if len(c) > 1 else "", "vagas": "", "sind": sind, "tel": "", "email": "", "idade": idade,
@@ -178,6 +181,10 @@ def tratar(base, chave_fonte, hoje):
             ocultos.add(k)
         else:
             cursos_id.setdefault(k, r["ID"].strip())
+    titulos = {(r.get("Página do curso") or r.get("Link") or "").strip(): r.get("Título", "") for r in linhas_cursos}
+    for t in turmas:
+        if not t["fonte_nome"] or t["nome"].startswith("Curso "):
+            t["nome"] = t["fonte_nome"] = titulos.get(t["curso_link"]) or t["nome"]
     existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA)
                   if (t.get("Link da turma") or "").startswith(prefixo)}
     novas, alteracoes, historico, cursos_novos, vistos, fora = [], [], [], [], set(), []
@@ -293,6 +300,13 @@ def tratar(base, chave_fonte, hoje):
     if historico and HISTORICO in base.abas():
         base.acrescentar(HISTORICO, historico)
     base.guardar()
+    conhecidos_caminho = os.path.join(AQUI, "..", "estado", "navegador", cfg["ficheiro"].replace(".txt", "_cursos.txt"))
+    conhecidos = set()
+    if os.path.exists(conhecidos_caminho):
+        conhecidos = {l.strip() for l in open(conhecidos_caminho, encoding="utf-8") if l.strip()}
+    conhecidos |= {t["chave_extrator"] for t in turmas if t["curso_link"] in cursos_id}
+    with open(conhecidos_caminho, "w", encoding="utf-8") as f:
+        f.write("\n".join(sorted(conhecidos)) + "\n")
     print(f"{cfg['nome']}: {len(novas)} turmas novas, {len(alteracoes)} atualizadas; {len(cursos_novos)} cursos novos "
           f"({sum(1 for n in cursos_novos if n['Estado'] == 'Publicado')} publicados); fora: {len(fora)} "
           f"({'; '.join(sorted(set(fora))[:8])}).")

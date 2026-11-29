@@ -5,6 +5,12 @@
 // com get_page_text (as linhas vêm separadas por «¶»). Ver ROTINAS.md, «Senar RS e SP no Chrome».
 window.__senar = { fase: "a começar", feito: false, erro: "" };
 (async () => {
+  const hoje = new Date().toISOString().slice(0, 10);
+  const futura = (d) => { const m = String(d || "").match(/(\d{2})\/(\d{2})\/(\d{4})/); return !!m && (m[3] + "-" + m[2] + "-" + m[1]) > hoje; };
+  // cursos que já estão na base: não se manda de novo a linha «C» (lista reescrita por senar_navegador.py)
+  let conhecidos = new Set();
+  try { conhecidos = new Set((await fetch("https://raw.githubusercontent.com/toolsforlab-glitch/social-project/main/estado/navegador/senar_rs_cursos.txt", { cache: "no-store" })
+    .then((r) => (r.ok ? r.text() : ""))).split("\n").map((x) => x.trim()).filter(Boolean)); } catch (e) { /* primeira leitura */ }
   const limpa = (s) => String(s || "").replace(/[|¶\r\n\t]+/g, " ").replace(/[?=&]/g, " ").replace(/\s+/g, " ").trim();
   const txt = (t) => {
     const a = t.indexOf('class="agenda-title');
@@ -47,10 +53,11 @@ window.__senar = { fase: "a começar", feito: false, erro: "" };
       const req = [];
       if (isn >= 0) for (let k = isn + 1; k < ic - 1; k++) { if (/participantes:$/.test(L[k])) { k++; continue; } req.push(L[k]); }
       const nome = L[0];
+      if (!futura(v("Início:"))) continue;
       linhas.push(["T", l.replace("https://www.senar-rs.com.br/agendas/", ""), nome, v("Carga Horária:"), v("Municipio:"), v("Início:"),
         v("Término:"), v("Mínimo de participantes:"), v("Máximo de participantes:"), ic > 0 ? L[ic - 1] : "", v("Contato:"),
         v("Email:"), req.join(" ; ")].map(limpa).join("|"));
-      if (icp >= 0 && !cursos[nome]) cursos[nome] = L.slice(icp + 1).join(" ").slice(0, 400);
+      if (icp >= 0 && !cursos[nome] && !conhecidos.has(limpa(nome))) cursos[nome] = L.slice(icp + 1).join(" ").slice(0, 400);
       await new Promise((r) => setTimeout(r, 200));
     }
     Object.entries(cursos).forEach(([n, c]) => linhas.push(["C", n, c].map(limpa).join("|")));

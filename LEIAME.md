@@ -610,6 +610,14 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     de 29/11). Em «O que falta confirmar»: a agenda não diz até quando há inscrições nem se há vagas. Primeira leitura:
     291 eventos (284 por começar) em 131 municípios, 85 títulos; 14 eventos fora por serem exclusivos; **81 cursos
     publicados**.
+  - **Senar GO** (sistemafaeg.com.br/senar/cursos-e-treinamentos, 29/11): só catálogo, sem datas nem turmas («A inscrição
+    deve ser realizada diretamente pelo Sindicato Rural do seu município»; planeamento trimestral). Não dá leitor.
+  - **Senar MS** (senarms.org.br/cursos, «Próximos Cursos» por município): a página do município (municipios?municipio=…)
+    veio vazia a 29/11. Rever mais tarde.
+  - **Senar SP** (faespsenar.com.br/cursos/, 29/11): tem turmas de verdade por curso (single-curso/?id=N, separador
+    «Próximas Turmas»: data, horário, município, sindicato e morada), lista por filter-courses.php (JSON), e a frase
+    «cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP». Mas recusa o GitHub (403, Cloudflare) e tem cerca
+    de 300 cursos: lê-se só no Chrome, o que é pesado para todos os dias. Por decidir (ex.: uma leitura semanal no Chrome).
   - Os outros estados ficam para a ronda das segundas (a ordem já começa pelos estados mais fracos).
 
 ## Decisões de 29/11/2026 (Senac SC e Moodle do IFRS)

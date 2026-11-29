@@ -35,6 +35,8 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
 
 - **Formatos curtos (29/11/2026, regra I11):** o construtor do site deixa de fora oficinas, workshops e minicursos sem 4 horas provadas e abre uma pendência para cada um; `noticias_oficiais.py` e `cursos.py` procuram também esses formatos.
 
+- **Senac Amazonas (29/11/2026):** `senac_am.py` corre todos os dias na rotina «Cursos do dia» (as inscrições do PSG no Amazonas duram poucos dias).
+
 ## 2. Fontes por estado
 
 Cursos presenciais visíveis no site a 27/11/2026 entre parênteses (incluem os «por abrir»).

@@ -1043,7 +1043,9 @@
         if ((pre >= 2 || suf >= 3) && meios.every(Boolean)) {
           var comeco = pal[0].slice(0, pre).join(" "), fim = pal[0].slice(pal[0].length - suf).join(" ").replace(/^[,–\s]+/, "");
           var ligar = function (lista) { return [comeco, lista].filter(Boolean).join(" ") + (fim ? (/^\(/.test(fim) ? " " : ", ") + fim : ""); };
-          var curto = ligar(meios.length > 1 ? meios.slice(0, -1).join(", ") + " e " + meios[meios.length - 1] : meios[0]);
+          var curto = ligar(meios.length < 2 ? meios[0]
+            : meios.some(function (m) { return /,|\se\s/.test(m); }) ? meios.join(" / ")  // «Administração / Manutenção e Suporte em Informática»
+            : meios.slice(0, -1).join(", ") + " e " + meios[meios.length - 1]);
           if (curto.length > 170) curto = ligar(meios.slice(0, 2).join(", ") + " e mais " + (meios.length - 2));
           juntos = esc(curto); resumido = true;
         }

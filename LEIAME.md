@@ -618,6 +618,22 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     presencial, todos de forma gratuita e certificada.» Fora: ATeG, Agrinho e «exclusivo para». Primeira leitura: 338
     turmas em 144 municípios; **120 cursos publicados** (os 121 com turmas, menos um repetido).
   - Destinos dos botões (paginas.py, DESTINOS_FONTES) para Senac SC, Senac RS, Senar SC e Senar PR, acrescentados a 29/11.
+  - **Senar MG – `senar_mg.py`** (29/11; todos os dias, no workflow diário, sem Claude): «Agenda de Cursos Programados»
+    (sistemafaemg.org.br/senar/cursos/agenda). A página pede os dados a /requisitar-cursos?pagina=N (JSON; 10 turmas por
+    página e uns 7 segundos por pedido; com `quantidade=100` vêm 100, e a leitura toda leva cerca
+    de minuto e meio). Cada turma: curso (nome CBO e nome popular), área, início, fim, município, conveniado (sindicato ou entidade onde
+    se faz a inscrição), telefone e, às vezes, e-mail. Não se guardam os nomes nem os celulares do mobilizador e do
+    instrutor. A página aceita ?q=<nome>: é o link de cada curso (lista já filtrada). Gratuidade: «O SENAR MINAS oferece
+    mais de 300 cursos nas áreas de Formação Profissional Rural e Promoção Social, gratuitos e voltados para capacitação e
+    qualidade de vida do produtor e trabalhador rural e suas famílias» (sistemafaemg.org.br/senar). Fora: áreas ATEG,
+    analistas e técnicos; títulos com ATeG, Agrinho, instrutor, mobilizador, Aprendizagem, Escola (Agro na Escola,
+    Escolagro) e Campanha. Teste a 29/11: 948 turmas até 28/01/2027, 397 municípios, cerca de 218 cursos.
+  - **Senar BA** (sistemafaeb.org.br/cursos-senar/, 29/11): uma «Programação de cursos» em PDF por mês (a de novembro de
+    2026 é a última; a de dezembro ainda não saiu), com sindicato, plano de ação, município e datas, sem contacto nem
+    frase de gratuidade no PDF. Muitas linhas são Aprendizagem Profissional Rural (E13) e alinhamentos de instrutores. Dá
+    leitor de PDF quando sair o mês seguinte; falta achar a frase de gratuidade do Senar BA.
+  - **Senar RS** (senar-rs.com.br, 29/11): não respondeu a partir do GitHub (erro de ligação); o Chrome não estava
+    disponível nesse dia. Ver no Chrome.
   - **Senar GO** (sistemafaeg.com.br/senar/cursos-e-treinamentos, 29/11): só catálogo, sem datas nem turmas («A inscrição
     deve ser realizada diretamente pelo Sindicato Rural do seu município»; planeamento trimestral). Não dá leitor.
   - **Senar MS** (senarms.org.br/cursos, «Próximos Cursos» por município): a página do município (municipios?municipio=…)

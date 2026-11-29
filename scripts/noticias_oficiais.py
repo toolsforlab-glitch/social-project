@@ -183,7 +183,9 @@ FONTES = [
 
 INCLUIR = re.compile(r"cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profissionaliz|de\s+capacita)|"
                      r"vagas\s+(?:gratuitas\s+)?(?:em|para|de)\s+(?:\w+\s+)?cursos|qualifica[çc][ãa]o\s+profissional|"
-                     r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:os\s+)?cursos|oficinas?\s+gratuit", re.I)
+                     r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:os\s+)?cursos|oficinas?\s+gratuit|"
+                     r"(?:workshops?|minicursos?|treinamentos?)\s+(?:\w+\s+){0,2}gratuit|"
+                     r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:as?\s+|os?\s+)?(?:oficinas?|workshops?|minicursos?)", re.I)
 EXCLUIR = re.compile(r"servidor|gestor|conselheir|professor|concurso|seletivo\s+para\s+contrat|"
                      r"capacita\s+(?:profissionais|equipes|t[ée]cnicos)|entrega\s+(?:de\s+)?certificad|formatura|"
                      r"certifica\s+(?:mais\s+de\s+)?\d|entregam|entregaram|\d+\s+certificados|encerra|"

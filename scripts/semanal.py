@@ -64,7 +64,7 @@ def texto_whatsapp(cfg, ultimos, novos):
     piloto = NOMES.get(cfg.get("territorio_piloto", ""), "")
     url = cfg["url_site"].rstrip("/") + "/cursos.html"
     maximo = cfg["semanal"]["max_cursos_whatsapp"]
-    linhas = [f"📚 *Cursos gratuitos{(' no ' + piloto) if piloto else ''}*", ""]
+    linhas = [f"📚 *Cursos e oficinas gratuitos{(' no ' + piloto) if piloto else ''}*", ""]
 
     def bloco(c):
         if c.get("turmas"):
@@ -125,7 +125,7 @@ def cartaz_pdf(cfg, ultimos, novos, destino):
     pdf.rect(0, h - 120, w, 120, stroke=0, fill=1)
     pdf.setFillColor(HexColor("#ffffff"))
     pdf.setFont("Helvetica-Bold", 34)
-    pdf.drawString(40, h - 70, "Cursos gratuitos")
+    pdf.drawString(40, h - 70, "Cursos e oficinas gratuitos")
     pdf.setFont("Helvetica", 18)
     pdf.drawString(40, h - 100, f"{('no ' + piloto + ', ') if piloto else ''}com inscrições abertas")
 
@@ -187,7 +187,7 @@ def html_newsletter(cfg, noticias, cursos):
         f'<div style="padding:8px 22px 0"><p style="color:#4a5163">Resumo da semana de {hoje().strftime("%d/%m/%Y")}.</p>',
     ]
     if cursos:
-        partes.append('<h2 style="color:#1d3f8f;font-size:20px;margin:24px 0 8px">Cursos gratuitos para compartilhar</h2>')
+        partes.append('<h2 style="color:#1d3f8f;font-size:20px;margin:24px 0 8px">Cursos e oficinas gratuitos para compartilhar</h2>')
         for c in cursos:
             partes.append(
                 f'<p style="margin:0 0 4px"><a href="{html.escape(c["url"])}" style="color:#1d3f8f;font-weight:bold;'
@@ -296,7 +296,7 @@ def main():
     if lista and (noticias or ultimos or novos):
         try:
             campanha = brevo("POST", "/emailCampaigns", {
-                "name": f"Newsletter {data}", "subject": f"{cfg['nome']}: cursos gratuitos e notícias da semana",
+                "name": f"Newsletter {data}", "subject": f"{cfg['nome']}: cursos e oficinas gratuitos e notícias da semana",
                 "sender": remetente, "htmlContent": news, "recipients": {"listIds": [int(lista)]}})
             brevo("POST", f"/emailCampaigns/{campanha['id']}/sendNow", {})
             print("Newsletter enviada.")

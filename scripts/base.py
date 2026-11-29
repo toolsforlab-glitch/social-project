@@ -558,11 +558,53 @@ def citacao_valida(citacao, pagina):
     return len(c) >= 8 and c in _normal(pagina)
 
 
+# Formatos curtos (regra I11, decisão do responsável de 29/11/2026): oficinas, workshops e minicursos entram com 4 horas
+# ou mais. A carga vem da coluna Duração; sem ela, das horas de início e de fim escritas na fonte («das 8h às 12h»),
+# guardadas na Duração ou na Descrição. Sem nenhuma das duas, o formato curto não vai para o site (fica para rever).
+_FORMATO_CURTO = re.compile(r"^(oficinas?|workshops?|minicursos?)\b|\b(oficinas?|workshops?|minicursos?)\s+(?:de\b|:|–|-)", re.I)
+_HORAS = re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:h\b|h/|horas?)", re.I)
+_DAS_AS = re.compile(r"\bdas?\s+(\d{1,2})(?:[h:](\d{2})?)?\s*(?:h(?:oras)?)?\s*(?:às|as|a|até)\s+(\d{1,2})(?:[h:](\d{2})?)?\s*h?", re.I)
+
+
+def formato_curto(titulo):
+    """«Oficina», «Workshop» ou «Minicurso» quando o título é de um formato curto; senão "". «Oficina Volante» (um lugar)
+    não conta: a palavra tem de abrir o título ou vir seguida de «de», «:» ou travessão."""
+    m = _FORMATO_CURTO.search(titulo or "")
+    if not m:
+        return ""
+    w = (m.group(1) or m.group(2)).lower().rstrip("s")
+    return w.capitalize()
+
+
+def horas_formato_curto(r):
+    """Horas de um formato curto: a carga da Duração, ou o intervalo «das 8h às 12h» (um dia) escrito na fonte."""
+    m = _HORAS.search(r.get("Duração") or "")
+    if m:
+        return float(m.group(1).replace(",", "."))
+    for campo in ("Duração", "Descrição", "Notas"):
+        m = _DAS_AS.search(r.get(campo) or "")
+        if m:
+            ini = int(m.group(1)) + int(m.group(2) or 0) / 60
+            fim = int(m.group(3)) + int(m.group(4) or 0) / 60
+            if fim > ini:
+                return round(fim - ini, 2)
+    return None
+
+
+def formato_curto_valido(r):
+    """True se não é formato curto, ou se é e tem 4 horas ou mais provadas (regra I11)."""
+    if not formato_curto(r.get("Título")):
+        return True
+    h = horas_formato_curto(r)
+    return h is not None and h >= 4
+
+
 def curso_no_site(r, cfg):
     """Um curso aparece se o Estado o permitir, as inscrições não estiverem encerradas e o certificado não for pago.
-    Decisão do responsável (24/11/2026): «Ou é grátis ou não é» — um curso gratuito com certificado pago não entra."""
+    Decisão do responsável (24/11/2026): «Ou é grátis ou não é» — um curso gratuito com certificado pago não entra.
+    Formatos curtos (oficina, workshop, minicurso) só com 4 horas ou mais provadas (regra I11, 29/11/2026)."""
     return (visivel(r.get("Estado"), cfg) and (r.get("Situação das inscrições") or "").strip() != "Encerrado"
-            and (r.get("Certificado") or "").strip() != "pago")
+            and (r.get("Certificado") or "").strip() != "pago" and formato_curto_valido(r))
 
 
 def registo_historico(r, tipo, resultado, depois, notas=""):

@@ -11,17 +11,17 @@ import shutil
 import sys
 import time
 
-from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
+from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
 from paginas import destino_fixo, ler_destino
 
 PAGINAS = {
-    "index.html": ("inicio", "{nome}: cursos gratuitos e informação útil"),
-    "cursos.html": ("cursos", "Cursos gratuitos online e presenciais | {nome}"),
+    "index.html": ("inicio", "{nome}: cursos, oficinas e formações gratuitas"),
+    "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
     "noticias.html": ("noticias", "Notícias do setor social | {nome}"),
     "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
-    "numeros.html": ("numeros", "Os números do site: cursos gratuitos abertos hoje | {nome}"),
+    "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
     "sobre.html": ("sobre", "Sobre | {nome}"),
 }
 
@@ -222,7 +222,11 @@ def exportar_dados(base, cfg):
     turmas_por_curso, turmas_recentes = exportar_turmas(base, unidades, municipios)
 
     cursos = []
+    curtos_sem_horas = []
     for r in base.tabela("Cursos"):
+        if (visivel(r.get("Estado"), cfg) and (r.get("Situação das inscrições") or "").strip() != "Encerrado"
+                and not formato_curto_valido(r)):
+            curtos_sem_horas.append(r)  # regra I11: formato curto sem 4 horas provadas não vai para o site
         if not curso_no_site(r, cfg) or r.get("Local") not in locais or not r.get("Link"):
             continue
         if r.get("Local") == "online" and pais_piloto and r.get("País") not in (pais_piloto, "Internacional"):
@@ -322,6 +326,14 @@ def exportar_dados(base, cfg):
                                "se a fonte disser que é em todo o estado).", (c.get("url") or "") + "#sem-cidade", origem="construir_site.py")
         except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
             print("aviso: pendência de curso sem cidade não registada:", e)
+    for r in curtos_sem_horas:
+        try:
+            registar_pendencia(base, f"{formato_curto(r.get('Título'))} sem 4 horas provadas: «{r.get('Título', '')}» ({r.get('ID', '')}) "
+                               "não aparece no site (regra I11)",
+                               "Escrever na coluna Duração a carga horária da fonte, ou as horas de início e de fim («das 8h às 12h»). "
+                               "Com menos de 4 horas, fica fora.", (r.get("Link") or "") + "#formato-curto", origem="construir_site.py")
+        except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
+            print("aviso: pendência de formato curto não registada:", e)
     gravar_json("docs/dados/cursos.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "cursos": cursos})
 
     temas = cfg["noticias"]["temas"]
@@ -356,7 +368,7 @@ def main():
         bloco_wa = ('<div class="caminho breve"><h3>Canal no WhatsApp</h3>'
                     '<p>Em breve: os cursos novos toda semana no seu celular.</p></div>')
     if links.get("formulario_parceiros"):
-        bloco_parceiros = ('<div class="aviso"><p><strong>Sua organização oferece cursos gratuitos?</strong> '
+        bloco_parceiros = ('<div class="aviso"><p><strong>Sua organização oferece cursos ou oficinas gratuitos?</strong> '
                            '<a href="{}" rel="noopener">Envie o curso aqui</a> e ele pode aparecer nesta lista.</p></div>'
                            ).format(html.escape(links["formulario_parceiros"]))
     else:

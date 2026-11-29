@@ -612,6 +612,19 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     publicados**.
   - Os outros estados ficam para a ronda das segundas (a ordem já começa pelos estados mais fracos).
 
+## Decisões de 29/11/2026 (Senac SC e Moodle do IFRS)
+
+- **Senac SC**: os 23 cursos que pedem «Comprovante de Conhecimento Específico» entram (REGRAS, I4), com o requisito em
+  «Requisitos» e em «O que falta confirmar» o aviso de que a página não diz o que vale como comprovante. Na leitura
+  seguinte entraram **23 cursos novos**. O leitor também passou a aceitar os técnicos integrados (I8).
+- **Moodle do IFRS – `ifrs_moodle.py`** (todos os dias, no workflow diário, depois da Aprenda Mais; usa o Claude para
+  escolher os cursos, como a Aprenda Mais): categoria 38 «Cursos Gratuitos e Abertos, inscreva-se já!» (a frase da
+  gratuidade é o próprio título, conferida por código; o IFRS é «Tudo gratuito», F6), 14 áreas (sem «Turmas Anteriores»
+  nem «Turmas via Parceria – Acesso Restrito»), 267 cursos diferentes. Os que já estão no site pela Aprenda Mais (110
+  cursos do IFRS) não se repetem. Primeira leitura: 219 candidatos, o Claude escolheu 28, **28 publicados**. Certificado
+  «desconhecido». O site continua com o bloco escondido de links de apostas; decisão do responsável: os cursos entram
+  (REGRAS, F8); o `vigiar_spam.py` já não abre pendência para este domínio.
+
 ## Revisão T15 antes do Sul e locais do Sul (28/11/2026)
 
 - **Rotinas**: a rotina diária de 28/11 falhou só no fim: o envio para o GitHub foi recusado porque um envio feito à mão chegou ao mesmo tempo (os dados da planilha ficaram gravados; perdeu-se o estado do dia). Novo `scripts/enviar.sh` nos quatro fluxos: junta as mudanças e tenta de novo até 5 vezes.

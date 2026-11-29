@@ -7,8 +7,8 @@ spam de SEO («slot gacor», «togel», «rajabandot», «viagra»… sempre com
 ficam ocultos. Não muda cursos nem turmas.
 
 Vigia também o Moodle de cursos abertos do IFRS (moodle.ifrs.edu.br), que a 28/11/2026 tinha em todas as páginas um
-bloco escondido com 35 links de apostas: quando o bloco desaparecer, abre uma pendência a dizer que o leitor desses
-cursos já pode ser criado.
+bloco escondido com 35 links de apostas. A 29/11/2026 o responsável decidiu que esses cursos entram (`ifrs_moodle.py`):
+o domínio está em DECIDIDOS e já não abre pendência; o registo da rotina continua a dizer se o bloco lá está.
 """
 import os
 import re
@@ -26,6 +26,8 @@ SPAM = re.compile(r"\b(slot\s?gacor|slot\s?777|slot88|slot\s?maxwin|slot\s?depos
                   r"situs\s?toto|bandar\s?togel|sbobet|bokep|casino\s?online|rtp\s?gacor|jogo\s?do\s?tigrinho|"
                   r"fortune\s?tiger|viagra|cialis)\b", re.I)
 IFRS = "https://moodle.ifrs.edu.br/course/index.php?categoryid=34"
+# domínios com spam já vistos e decididos pelo responsável (os cursos ficam publicados); só se diz no registo da rotina
+DECIDIDOS = {"moodle.ifrs.edu.br": "29/11/2026: o responsável decidiu que os cursos do IFRS entram apesar do spam escondido"}
 
 
 def ler(url):
@@ -96,6 +98,9 @@ def main():
     for h, achados in com_spam:
         u, n, palavras, escondido = achados[0]
         print(f"  !!! {u}: {n} ocorrências ({palavras}); escondido: {escondido}")
+        if h in DECIDIDOS:
+            print(f"      (já decidido: {DECIDIDOS[h]})")
+            continue
         registar_pendencia(
             base, (f"Possível invasão em {h}: a página {u} tem {n} ocorrências de palavras de spam ({palavras})"
                    + (", dentro de um bloco escondido" if escondido else "") + ". Os cursos deste site continuam publicados."),
@@ -106,12 +111,7 @@ def main():
         if SPAM.search(pagina):
             print("Moodle do IFRS: o bloco de links de apostas continua lá.")
         else:
-            print("Moodle do IFRS: sem palavras de spam nesta leitura.")
-            registar_pendencia(
-                base, ("O Moodle de cursos abertos do IFRS já não tem o bloco escondido de links de apostas visto a 28/11/2026. "
-                       "Pode ser criado o leitor dos cursos gratuitos e abertos do IFRS (peça ao Claude)."),
-                "Confirmar no código-fonte que o bloco saiu e decidir se os cursos do IFRS entram.", IFRS + "#limpo",
-                origem="vigiar_spam.py")
+            print("Moodle do IFRS: sem palavras de spam nesta leitura (os cursos já entram desde 29/11, ifrs_moodle.py).")
     base.guardar()
     return 0
 

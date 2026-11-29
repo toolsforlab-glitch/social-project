@@ -59,7 +59,7 @@ def lista_cursos(pagina):
     for et, corpo in re.findall(r'href="[^"]*cursos-detalhes/\?ETNumero=(\d+)"[^>]*>(.*?)</a>', pagina, re.S):
         nome = limpo(corpo)
         if nome and et not in cursos:
-            cursos[et] = re.sub(r"\s*-\s*\d+\s*h\s*$", "", nome).strip()
+            cursos[et] = re.sub(r"\s*-\s*\d+\s*h\b.*$", "", nome).strip()
     return cursos
 
 
@@ -76,10 +76,12 @@ def ler_curso(et, nome):
     info = {
         "et": et, "nome": nome, "url": DETALHE.format(et),
         "aprende": secao(t, "O que você irá aprender", titulos)[:600],
-        "publico": secao(t, "Público-alvo", titulos[1:]),
+        # cada item da lista vem numa linha; no texto corrido, uma maiúscula depois de minúscula começa um item novo
+        "publico": re.sub(r"(?<=[a-zà-ÿ)])\s+(?=[A-ZÀ-Ý])", ", ", secao(t, "Público-alvo", titulos[1:])),
         "horas": (re.search(r"Carga Horária:\s*(\d+)", t) or [None, ""])[1],
         "vagas": secao(t, "Vagas:", titulos[5:] + ["\n"]).rstrip("."),
-        "requisitos": secao(t, "Pré-requisitos", ["Observações", "Materiais necessários", "Próximos locais e turmas"]),
+        "requisitos": re.sub(r"(?<=[a-zà-ÿ)])\s+(?=[A-ZÀ-Ý])", "; ",
+                             secao(t, "Pré-requisitos", ["Observações", "Materiais necessários", "Próximos locais e turmas"])),
         "materiais": secao(t, "Materiais necessários", ["Próximos locais e turmas"]),
         "turmas": [],
     }
@@ -170,7 +172,7 @@ def main():
                 "Link de matrícula": c["url"], "Início": t["ini"], "Fim": t["fim"], "Horário": "", "Dias": "",
                 "Carga horária": f"{c['horas']} horas" if c["horas"] else "", "Vagas": c["vagas"][:40], "Prazo de inscrição": "",
                 "Idade mínima": (re.search(r"(?:Maior de|mínima de|a partir de)\s*(\d{2})", c["requisitos"]) or [None, ""])[1],
-                "Escolaridade": (re.search(r"Escolaridade:\s*([^.;]+?)(?=\s+[A-ZÀ-Ý][a-zà-ÿ]|$)", c["requisitos"]) or [None, ""])[1][:200],
+                "Escolaridade": (re.search(r"Escolaridade:\s*([^;]+)", c["requisitos"]) or [None, ""])[1].strip()[:200],
                 "Documentos": "",
                 "Mais informações": (f"De {br(t['ini'])} a {br(t['fim'])}, em {t['cidade']}. Inscrição no sindicato rural"
                                      + (f": {contato}" if contato else "") + "."),

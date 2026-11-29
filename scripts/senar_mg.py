@@ -16,7 +16,8 @@ Regras:
 - uma turma por linha da agenda; aberta até à véspera do início (a agenda não diz até quando há inscrições nem se ainda
   há vagas: vai para «O que falta confirmar»);
 - fora: áreas e cursos da ATeG (grupos fechados de produtores assistidos, E4), formação de analistas, técnicos, instrutores
-  e mobilizadores (não são cursos para o público), Aprendizagem (Jovem Aprendiz, E13) e Agrinho (escolas);
+  e mobilizadores (não são cursos para o público), Aprendizagem (Jovem Aprendiz, E13), Agrinho, Agro na Escola e
+  Escolagro (escolas) e as campanhas («Campanha Higiene Pessoal», «Saúde Bucal - Campanha»: ações, não cursos);
 - não se guardam os nomes nem os celulares do mobilizador e do instrutor (são pessoas, não a entidade): só o conveniado,
   o telefone e o e-mail dele;
 - certificado «desconhecido» (a página não fala de certificado).
@@ -42,7 +43,7 @@ FRASE_GRATIS = ("O SENAR MINAS oferece mais de 300 cursos nas áreas de Formaç�
 ENTIDADE = "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)"
 DIAS_ANTES = 60
 _AREA_FORA = re.compile(r"\bATEG\b|ANALISTAS|T[ÉE]CNICOS", re.I)
-_FORA = re.compile(r"\bATeG\b|Agrinho|instrutor|mobilizador|Aprendizagem|Jovem Aprendiz|exclusiv", re.I)
+_FORA = re.compile(r"\bATeG\b|Agrinho|instrutor|mobilizador|Aprendizagem|Jovem Aprendiz|exclusiv|Escola|Campanha", re.I)
 
 
 def normal(s):

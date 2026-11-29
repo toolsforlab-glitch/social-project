@@ -272,6 +272,10 @@ DESTINOS_FONTES = [
         "tipo": "curso", "nome": "Senar Paraná",
         "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade "
                 "(telefone e e-mail estão na turma)."}),
+    (r"^https://www\.sistemafaemg\.org\.br/senar/cursos/agenda", {
+        "tipo": "lista", "nome": "Senar Minas",
+        "nota": "A agenda abre já filtrada pelo nome do curso. Clique no curso da sua cidade para ver as datas e o telefone "
+                "do sindicato ou entidade onde se faz a inscrição."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

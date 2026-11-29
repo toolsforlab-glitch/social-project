@@ -17,8 +17,12 @@ Regras:
   população brasileira de baixa renda.»), conferidas por código; renda: «Possuir renda familiar per capita de até 2
   salários mínimos federais» (perguntas frequentes);
 - ficam fora os cursos cujos requisitos pedem ser da área (conhecimento específico, curso técnico ou superior na
-  área, registro profissional), os integrados ao ensino médio (são escola regular, com matrícula própria) e a
-  Aprendizagem Profissional (Jovem Aprendiz: é um emprego, a inscrição é feita pela empresa).
+  área, registro profissional) e a Aprendizagem Profissional (Jovem Aprendiz: é um emprego, a inscrição é feita pela
+  empresa);
+- os técnicos integrados ao ensino médio entram (regra I8; decisão do responsável de 29/11/2026, que corrige a exclusão
+  da 1.ª versão), com a necessidade «escola» (Terminar a escola), salvo se a página falar de prova, processo seletivo
+  com notas ou análise de histórico (E3); como a página não diz como as vagas são preenchidas, isso fica em «O que falta
+  confirmar».
 """
 import html as _html
 import re
@@ -41,6 +45,7 @@ FRASE_RENDA = "Possuir renda familiar per capita de até 2 salários mínimos fe
 FRASE_INSCRICAO = ("Entre em contato com o Senac da sua região, verifique a programação em oferta, escolha o curso, o "
                    "turno e o endereço mais convenientes para você.")
 REQUISITO_RENDA = "Renda familiar de até 2 salários mínimos por pessoa"
+_PROVA = re.compile(r"prova|exame de sele|processo seletivo|an[áa]lise (?:de|do) hist[óo]rico|nota(?:s)? (?:do|de|das)|classifica[çc][ãa]o por", re.I)
 _AREA = re.compile(r"conhecimento espec[íi]fico|registro (?:profissional|no conselho|no coren)|\bcoren\b|diploma de (?:t[ée]cnico|gradua)"
                    r"|(?:cursando|conclu[íi]do|formad[oa]|forma[çc][ãa]o)\s+(?:em\s+)?(?:curso\s+)?(?:t[ée]cnico|superior|gradua)", re.I)
 
@@ -171,9 +176,12 @@ def main():
             continue
         area = _AREA.search(c["requisitos"])
         aprendiz = re.search(r"aprendizagem profissional|jovem aprendiz", c["titulo"] + c["url"], re.I)
-        if area or aprendiz or re.search(r"integrado ao ensino m[ée]dio", c["titulo"] + c["url"], re.I):
-            # Jovem Aprendiz é um emprego (a inscrição é feita pela empresa), não um curso aberto (regra de 22/11/2026)
-            fora.append(f"{c['titulo'][:50]} ({area.group(0) if area else 'aprendizagem profissional' if aprendiz else 'integrado ao ensino médio'})")
+        integrado = bool(re.search(r"integrado ao ensino m[ée]dio", c["titulo"] + c["url"], re.I))
+        prova = _PROVA.search(c["requisitos"] + " " + c["descricao"]) if integrado else None
+        if area or aprendiz or prova:
+            # Jovem Aprendiz é um emprego (a inscrição é feita pela empresa), não um curso aberto (regra de 22/11/2026);
+            # integrado com prova ou notas fica fora pela E3
+            fora.append(f"{c['titulo'][:50]} ({area.group(0) if area else 'aprendizagem profissional' if aprendiz else 'integrado com seleção: ' + prova.group(0)})")
             continue
         reqs = c["itens_req"] or requisitos_de(c["requisitos"])
         idade = next((re.search(r"(\d{2}) anos", r).group(1) for r in reqs if re.search(r"[Ii]dade.*?\d{2} anos", r)), "")
@@ -231,7 +239,7 @@ def main():
                         "Link": c["url"], "Local": "BR-SC", "Modalidade": "online" if re.search(r"\bEAD\b|dist[âa]ncia", c["titulo"] + t["unidade"], re.I) else "presencial",
                         "País": "BR", "Região": "Santa Catarina", "Cidade": "", "Descrição": c["descricao"],
                         "Origem da descrição": "página oficial do curso" if c["descricao"] else "",
-                        "Necessidades": necessidades("", c["titulo"]), "Perfis": "todos", "Condição de acesso": "",
+                        "Necessidades": ("escola, " if integrado else "") + necessidades("", c["titulo"]), "Perfis": "todos", "Condição de acesso": "",
                         "Requisitos": "\n".join([REQUISITO_RENDA] if renda else []), "Certificado": "desconhecido",
                         "Inscrições até": "", "Início": "", "Duração": f"{c['horas']} horas" if c["horas"] else "",
                         "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "turmas", "Notas": "",
@@ -244,7 +252,10 @@ def main():
                         "Evidência": " | ".join(x for x in ev if x)[:1500],
                         "Campos comprovados": ", ".join(x for x in ["gratuito" if gratuito else "", "renda" if renda else ""] if x),
                         "Renda máxima": REQUISITO_RENDA if renda else "",
-                        "O que falta confirmar": "" if gratuito else "A página oficial não diz que o curso é gratuito.",
+                        "O que falta confirmar": " ".join(x for x in [
+                            "" if gratuito else "A página oficial não diz que o curso é gratuito.",
+                            "Curso técnico integrado ao ensino médio (regra I8): a página não diz como as vagas são preenchidas; "
+                            "confirme com a unidade se é por ordem de inscrição ou sorteio, sem prova." if integrado else ""] if x),
                     }
                     cursos_novos.append(novo)
                     curso = cursos[c["url"]] = novo["ID"]

@@ -119,6 +119,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senar_sc.py
 
+      - name: Cursos presenciais do SENAR Paraná (catálogo com as próximas turmas, código)
+        if: ${{ always() }}
+        timeout-minutes: 15
+        run: cd scripts && python3 senar_pr.py
+
       - name: Cursos gratuitos do SENAI Pará (páginas das unidades, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

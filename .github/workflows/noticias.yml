@@ -114,6 +114,11 @@ jobs:
         timeout-minutes: 25
         run: cd scripts && python3 senac_sc.py
 
+      - name: Cursos presenciais do Senar Santa Catarina (agenda de treinamentos, código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senar_sc.py
+
       - name: Cursos gratuitos do SENAI Pará (páginas das unidades, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

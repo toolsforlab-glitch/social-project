@@ -997,10 +997,26 @@
       });
       var ondeT = cidades.length > 1 ? "em " + cidades.length + " cidades" : cidadeComum ? esc(cidadeComum) : "";
       var turmasT = cs.length > bases.length && cidades.length <= 1 ? cs.length + " turmas" : "";
-      var nomes = bases.map(esc), juntos = nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0];
+      function eLista(xs) { return xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0]; }
+      var nomes = bases.map(esc), juntos = eLista(nomes);
+      // vários cursos com o mesmo começo e o mesmo fim («Técnico em … integrado ao ensino médio (EJA – Proeja)»):
+      // «Técnico em Logística, Informática e Agropecuária, integrado ao ensino médio (EJA – Proeja)»
+      if (bases.length > 1) {
+        var pal = bases.map(function (b) { return b.split(/\s+/); });
+        var pre = 0, suf = 0, menor = Math.min.apply(null, pal.map(function (w) { return w.length; }));
+        while (pre < menor && pal.every(function (w) { return w[pre] === pal[0][pre]; })) pre++;
+        while (suf < menor - pre && pal.every(function (w) { return w[w.length - 1 - suf] === pal[0][pal[0].length - 1 - suf]; })) suf++;
+        var meios = pal.map(function (w) { return w.slice(pre, w.length - suf).join(" "); });
+        if ((pre >= 2 || suf >= 3) && meios.every(Boolean)) {
+          var comeco = pal[0].slice(0, pre).join(" "), fim = pal[0].slice(pal[0].length - suf).join(" ");
+          var curto = [comeco, eLista(meios)].filter(Boolean).join(" ") + (fim ? (/^[(,]/.test(fim) ? " " : ", ") + fim : "");
+          if (curto.length <= 170) juntos = esc(curto);
+          else if (comeco || fim) juntos = esc(bases.length + " cursos: " + [comeco, "…", fim].filter(Boolean).join(" "));
+        }
+      }
       var titulo = bases.length === 1
         ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
-        : bases.length <= 3 && juntos.length <= 110
+        : (bases.length <= 3 && juntos.length <= 110) || juntos !== eLista(nomes)
           ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
           : bases.length + " cursos" + (ondeT ? (cidades.length > 1 ? " " : " em ") + ondeT : "") + ", com uma só inscrição";
       var titulos = bases;

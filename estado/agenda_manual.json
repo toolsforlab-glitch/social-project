@@ -65,6 +65,13 @@
     },
     {
       "data": "2026-11-30",
+      "titulo": "EJA dos CEJA (Ceará): cidades",
+      "tarefa": "Com a VPN do Brasil ligada, abrir no Chrome a página dos CEJA da Seduc CE (https://www.ce.gov.br/seduc/coordenadoria-de-gestao-pedagogica-do-ensino-medio-cogem/centro-de-educacao-de-jovens-e-adultos-ceja/) e preencher a Cidade do curso C-3c0037bb com as cidades onde há CEJA, separadas por vírgulas (M14; decisão do responsável de 29/11: os CEJA não levam «Todo o estado»). Registar a frase ou a lista usada em Notas e tratar a pendência «Curso presencial sem cidade» do C-3c0037bb. Sem VPN, adiar um dia.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
+      "data": "2026-11-30",
       "titulo": "IFRO Ji-Paraná: Libras (edital 52/2026)",
       "tarefa": "Conferir no Chrome com a VPN a página do edital 52/2026 do IFRO Ji-Paraná (curso de Libras publicado com as datas corrigidas e aviso em «O que falta confirmar»): se saiu retificação, corrigir o curso; se as inscrições acabaram, passar a «Encerrado».",
       "precisa_do_responsavel": false,

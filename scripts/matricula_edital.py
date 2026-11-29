@@ -7,11 +7,15 @@ matrícula», vagas remanescentes nem correções; o fim tem de ser depois do pr
 data, a frase como prova («matrícula: «…» (url)» na Evidência) e «matrícula» em Campos comprovados. Sem frase, nada.
 
 Por omissão só vê os cursos que entraram na base nos últimos 3 dias (rotina diária); TODOS=1 relê todos (uma vez).
+Ficam de fora os cursos com Origem «turmas» (vêm de catálogos e agendas, não de editais: a 29/11/2026 os 600 cursos novos
+do Senar fizeram o passo passar dos 10 minutos, porque os sites do Senar SP e RS não respondem ao GitHub), e o passo para
+sozinho aos 8 minutos, gravando o que já achou.
 """
 import datetime
 import os
 import re
 import sys
+import time
 
 from base import Base, carregar_config, curso_no_site, matricula_do_edital, texto_de_html
 from comum import baixar
@@ -25,7 +29,7 @@ def texto_de(url, cache):
         return cache[url]
     t = ""
     try:
-        dados = baixar(url, timeout=60)
+        dados = baixar(url, timeout=30)
         t = texto_de_html(dados)
     except Exception as e:  # noqa: BLE001
         print(f"  ! {url[:90]}: {type(e).__name__}")
@@ -40,7 +44,13 @@ def main():
     hoje = hoje_ceara()
     limite = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=3)).isoformat()
     cache, alteracoes, vistos = {}, [], 0
+    inicio = time.time()
     for r in base.tabela("Cursos"):
+        if time.time() - inicio > 8 * 60:
+            print("Matrícula: 8 minutos passados; o resto fica para a próxima corrida.", flush=True)
+            break
+        if (r.get("Origem") or "").strip() == "turmas":
+            continue
         if (r.get(COLUNA) or "").strip() or (r.get("Modalidade") or "") == "online" or not curso_no_site(r, cfg):
             continue
         if (r.get("Situação das inscrições") or "") == "Encerrado":

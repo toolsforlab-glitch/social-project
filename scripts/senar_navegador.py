@@ -120,7 +120,7 @@ def turmas_rs(cfg, linhas, cursos):
             "curso_link": f"https://www.senar-rs.com.br/agenda#{normal(nome).replace(' ', '-')}",
             "mun": titulo(mun), "ini": iso(ini), "fim": iso(fim), "periodo": "", "carga": carga.replace("h", " horas"),
             "vagas": mx, "sind": sind, "tel": tel, "email": email, "idade": idade,
-            "requisitos": re.sub(r"^Idade:\s*\|\s*", "", req).replace(" | ", "; "),
+            "requisitos": re.sub(r"\bIdade:\s*[;|]\s*", "", req).replace(" | ", "; ").replace(" ; ", "; "),
             "descricao": (cursos.get(nome) or [""])[0][:900],
             "procurar": nome,
         })

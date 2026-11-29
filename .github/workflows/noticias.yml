@@ -124,6 +124,11 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 senar_pr.py
 
+      - name: Cursos presenciais do SENAR Minas (agenda de cursos programados, código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senar_mg.py
+
       - name: Cursos gratuitos do SENAI Pará (páginas das unidades, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

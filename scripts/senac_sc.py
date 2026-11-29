@@ -16,8 +16,9 @@ Regras:
 - gratuidade: a etiqueta «Curso Gratuito» da turma e a frase das perguntas frequentes oficiais («…com custo zero à
   população brasileira de baixa renda.»), conferidas por código; renda: «Possuir renda familiar per capita de até 2
   salários mínimos federais» (perguntas frequentes);
-- ficam fora os cursos cujos requisitos pedem ser da área (conhecimento específico, curso técnico ou superior na
-  área, registro profissional) e a Aprendizagem Profissional (Jovem Aprendiz: é um emprego, a inscrição é feita pela
+- os cursos que pedem «Comprovante de Conhecimento Específico» entram (decisão do responsável, 29/11/2026), com o requisito
+  copiado e «o que vale como comprovante» em «O que falta confirmar»;
+- ficam fora os cursos cujos requisitos pedem ser da área (curso técnico ou superior na área, registro profissional) e a Aprendizagem Profissional (Jovem Aprendiz: é um emprego, a inscrição é feita pela
   empresa);
 - os técnicos integrados ao ensino médio entram (regra I8; decisão do responsável de 29/11/2026, que corrige a exclusão
   da 1.ª versão), com a necessidade «escola» (Terminar a escola), salvo se a página falar de prova, processo seletivo
@@ -46,7 +47,7 @@ FRASE_INSCRICAO = ("Entre em contato com o Senac da sua região, verifique a pro
                    "turno e o endereço mais convenientes para você.")
 REQUISITO_RENDA = "Renda familiar de até 2 salários mínimos por pessoa"
 _PROVA = re.compile(r"prova|exame de sele|processo seletivo|an[áa]lise (?:de|do) hist[óo]rico|nota(?:s)? (?:do|de|das)|classifica[çc][ãa]o por", re.I)
-_AREA = re.compile(r"conhecimento espec[íi]fico|registro (?:profissional|no conselho|no coren)|\bcoren\b|diploma de (?:t[ée]cnico|gradua)"
+_AREA = re.compile(r"registro (?:profissional|no conselho|no coren)|\bcoren\b|diploma de (?:t[ée]cnico|gradua)"
                    r"|(?:cursando|conclu[íi]do|formad[oa]|forma[çc][ãa]o)\s+(?:em\s+)?(?:curso\s+)?(?:t[ée]cnico|superior|gradua)", re.I)
 
 
@@ -175,6 +176,9 @@ def main():
         if not gratis:
             continue
         area = _AREA.search(c["requisitos"])
+        comprovante = next((r for r in (c["itens_req"] or requisitos_de(c["requisitos"])) if re.search(r"conhecimento espec[íi]fico", r, re.I)), "")
+        if not comprovante and re.search(r"conhecimento espec[íi]fico", c["requisitos"], re.I):
+            comprovante = "Comprovante de Conhecimento Específico"
         aprendiz = re.search(r"aprendizagem profissional|jovem aprendiz", c["titulo"] + c["url"], re.I)
         integrado = bool(re.search(r"integrado ao ensino m[ée]dio", c["titulo"] + c["url"], re.I))
         prova = _PROVA.search(c["requisitos"] + " " + c["descricao"]) if integrado else None
@@ -240,7 +244,7 @@ def main():
                         "País": "BR", "Região": "Santa Catarina", "Cidade": "", "Descrição": c["descricao"],
                         "Origem da descrição": "página oficial do curso" if c["descricao"] else "",
                         "Necessidades": ("escola, " if integrado else "") + necessidades("", c["titulo"]), "Perfis": "todos", "Condição de acesso": "",
-                        "Requisitos": "\n".join([REQUISITO_RENDA] if renda else []), "Certificado": "desconhecido",
+                        "Requisitos": "\n".join(([REQUISITO_RENDA] if renda else []) + ([comprovante[:300]] if comprovante else [])), "Certificado": "desconhecido",
                         "Inscrições até": "", "Início": "", "Duração": f"{c['horas']} horas" if c["horas"] else "",
                         "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "turmas", "Notas": "",
                         "Como me inscrever": ("1. Abra a página do curso no portal do Senac SC e desça até «Turmas Disponíveis».\n"
@@ -255,7 +259,9 @@ def main():
                         "O que falta confirmar": " ".join(x for x in [
                             "" if gratuito else "A página oficial não diz que o curso é gratuito.",
                             "Curso técnico integrado ao ensino médio (regra I8): a página não diz como as vagas são preenchidas; "
-                            "confirme com a unidade se é por ordem de inscrição ou sorteio, sem prova." if integrado else ""] if x),
+                            "confirme com a unidade se é por ordem de inscrição ou sorteio, sem prova." if integrado else "",
+                            "O curso pede «Comprovante de Conhecimento Específico»: a página não diz o que vale como comprovante "
+                            "(certificado de um curso básico, experiência ou autodeclaração); confirme com a unidade." if comprovante else ""] if x),
                     }
                     cursos_novos.append(novo)
                     curso = cursos[c["url"]] = novo["ID"]
@@ -266,11 +272,6 @@ def main():
                   + (f" | AUDITORIA: {'; '.join(problemas)}" if problemas else ""))
     for f in fora:
         print("  - fora:", f)
-    if any("onhecimento espec" in f for f in fora):
-        registar_pendencia(base, "Senac SC (PSG): cursos gratuitos que pedem «Comprovante de Conhecimento Específico» ficam fora do site "
-                                 "até se saber o que vale como comprovante (se basta uma autodeclaração ou um certificado de qualquer curso, como no Senac-RS, podem entrar).",
-                           "O que o Senac SC aceita como «Comprovante de Conhecimento Específico» (perguntar à unidade ou ver o regulamento do PSG).",
-                           LISTA.format(p=1), origem="senac_sc.py")
     for link, t in existentes.items():
         if link not in vistos and t.get("Situação") != "Encerrada":
             alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje,

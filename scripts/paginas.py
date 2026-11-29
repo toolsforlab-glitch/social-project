@@ -254,6 +254,22 @@ DESTINOS_FONTES = [
         "tipo": "lista", "nome": "Senac Mato Grosso do Sul",
         "nota": "Na consulta de vagas, abra a sua cidade e procure o nome do curso. A inscrição é na unidade (o "
                 "endereço está por baixo do curso) ou pelo formulário, quando houver o botão «Matricule-se»."}),
+    # Senac AM (29/11/2026): cada publicação de abertura de vagas tem o PDF com o cronograma e o quadro de vagas
+    (r"^https://am\.senac\.br/consulta-de-vaga/", {
+        "tipo": "curso", "nome": "Senac Amazonas",
+        "nota": "Na página da publicação, abra o PDF: o curso está no quadro de vagas (Anexo II) e as datas e o local "
+                "das inscrições no cronograma (Anexo I). A inscrição é presencial na unidade."}),
+    (r"^https://am\.senac\.br/programa-senac-de-gratuidade/consulta-de-vaga/", {
+        "tipo": "lista", "nome": "Senac Amazonas",
+        "nota": "Na consulta de vagas, procure a publicação da sua cidade com inscrições abertas e abra o PDF."}),
+    # Senac AM (29/11/2026): cada publicação de abertura de vagas tem o PDF com o cronograma e o quadro de vagas
+    (r"^https://am\.senac\.br/consulta-de-vaga/", {
+        "tipo": "curso", "nome": "Senac Amazonas",
+        "nota": "Na página da publicação, abra o PDF: o curso está no quadro de vagas (Anexo II) e as datas e o local "
+                "das inscrições no cronograma (Anexo I). A inscrição é presencial na unidade."}),
+    (r"^https://am\.senac\.br/programa-senac-de-gratuidade/consulta-de-vaga/", {
+        "tipo": "lista", "nome": "Senac Amazonas",
+        "nota": "Na consulta de vagas, procure a publicação da sua cidade com inscrições abertas e abra o PDF."}),
     # Senac SC, Senac RS, Senar SC e Senar PR (29/11/2026), como descrevem senac_sc.py, senac_rs.py, senar_sc.py e
     # senar_pr.py
     (r"^https://portal\.sc\.senac\.br/curso/", {

@@ -205,6 +205,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_ms.py
 
+      - name: Turmas do Programa Senac de Gratuidade no Amazonas (consulta de vagas e quadros de vagas em PDF, sem Claude; precisa do pdftotext instalado acima)
+        if: ${{ always() }}
+        timeout-minutes: 12
+        run: cd scripts && python3 senac_am.py
+
       - name: Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina (PDFs lidos por código; precisa do pdftotext instalado acima)
         if: ${{ always() }}
         timeout-minutes: 10

@@ -148,6 +148,7 @@ def turmas_do_pdf(texto, slug_pub):
     if not cidade:
         m = re.search(r"senac-([a-z-]+?)-(?:centro|cidade-nova|cei|cth|carreta|inscricoes)", slug_pub)
         cidade = cidade_propria(m.group(1).replace("-", " ")) if m else ""
+        cidade = "Manaus" if cidade.startswith("Manaus") else cidade
         cidade = {"Tefe": "Tefé", "Maues": "Maués", "Humaita": "Humaitá"}.get(cidade, cidade)
     unidade = re.search(r"SENAC\s+[A-ZÀ-Ú][A-ZÀ-Ú ]{2,30}", anexo1)
     modo = "online" if re.search(r"TURMAS?\s+(?:EAD|ON-?LINE|REMOTAS?)", texto[:1500], re.I) else "presencial"
@@ -200,6 +201,9 @@ def turmas_do_pdf(texto, slug_pub):
         titulo = limpar_nome(" ".join(nome), cidade)
         if not titulo:
             continue
+        # a segunda turma do mesmo curso às vezes só deixa ver a última linha do nome («Drogarias»)
+        if out and " " not in titulo and sem_acentos(out[-1]["nome"]).endswith(sem_acentos(titulo)):
+            titulo = out[-1]["nome"]
         ins_ini, ins_fim = periodo_inscricao(anexo1, titulo)
         ini_aulas = iso(DATA.match(linha_turma.group(2)))
         if ins_fim and ini_aulas and ins_fim > ini_aulas:

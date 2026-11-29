@@ -228,6 +228,11 @@ jobs:
         timeout-minutes: 20
         run: cd scripts && python3 aprenda_mais.py || echo 'Aprenda Mais não lida'
 
+      - name: Cursos on-line abertos do Moodle do IFRS (prova por código)
+        if: ${{ always() }}
+        timeout-minutes: 20
+        run: cd scripts && python3 ifrs_moodle.py || echo 'Moodle do IFRS não lido'
+
       - name: Cursos on-line abertos do MOOC do Centro Paula Souza e da Plataforma +IFMG (prova por código)
         if: ${{ always() }}
         timeout-minutes: 15

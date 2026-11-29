@@ -1,7 +1,7 @@
 {
   "sobre": "Agenda do trabalho manual do Projeto Social. A tarefa diária «Projeto Social – trabalho manual (diário)» trata cada item cuja data já chegou e que ainda não tem «feito». Pedido do responsável (28/11/2026): tudo o que não é automático fica nesta rotina, com relatório. Lembretes novos entram aqui (não em lembretes soltos). Campos: data (AAAA-MM-DD, dia em que o item passa a contar), titulo, tarefa, precisa_do_responsavel (true = só ele pode fazer; a rotina só lembra no relatório), feito (vazio, ou «AAAA-MM-DD: resultado curto»). Um item que não se resolve no dia fica com a data adiada e uma nota em «notas».",
   "ronda_fontes_novas": {
-    "explicacao": "Às segundas-feiras a rotina procura fontes novas (programas, editais, ONGs de confiança) num grupo de estados, por rotação. «proximo» é o índice do grupo da próxima ronda. A ordem dos grupos segue os estados com menos resultados presenciais (contagem de 28/11/2026: ES e AM 0; MA, PE, RR e TO 2; SE 3; GO, RJ e RO 4); MG/ES e AM tiveram segunda passagem a 28/11.",
+    "explicacao": "Às segundas-feiras a rotina procura fontes novas (programas, editais, ONGs de confiança) num grupo de estados, por rotação. «proximo» é o índice do grupo da próxima ronda. A ordem dos grupos segue os estados com menos resultados presenciais (contagem de 28/11/2026: ES e AM 0; MA, PE, RR e TO 2; SE 3; GO, RJ e RO 4); MG/ES e AM tiveram segunda passagem a 28/11. Reordenado a 29/11/2026 (pedido do responsável: catalogar primeiro os estados com menos resultados presenciais: ES 0; PE 1; AM, MA, RR e TO 2; SE 3; GO e RO 4; PB, PI e RN 5).",
     "grupos": [
       [
         "MA",
@@ -9,41 +9,41 @@
         "SE"
       ],
       [
-        "RR",
+        "ES",
+        "AM",
         "TO",
-        "RO"
+        "RR"
       ],
       [
-        "GO",
-        "DF",
-        "MT",
-        "MS"
-      ],
-      [
-        "RJ",
-        "SP"
-      ],
-      [
-        "CE",
+        "PB",
         "PI",
         "RN"
       ],
       [
-        "PB",
+        "GO",
+        "MT",
+        "RO"
+      ],
+      [
+        "CE",
         "AL",
         "BA"
       ],
       [
         "PA",
         "AP",
-        "AM",
         "AC"
       ],
       [
-        "MG",
-        "ES"
+        "DF",
+        "MS"
       ],
       [
+        "RJ",
+        "MG"
+      ],
+      [
+        "SP",
         "PR",
         "SC",
         "RS"

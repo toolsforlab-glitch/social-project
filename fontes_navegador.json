@@ -264,6 +264,8 @@
       "cidade": "",
       "entidade": "Secretaria de Desenvolvimento Profissional e Empreendedorismo de Pernambuco (Qualifica PE)",
       "nota": "Página pública, sem login (a inicial pede CPF: não usar). Lista os programas abertos; cada cartão abre /municipios_disponiveis_publico/ (no Chrome: chamar a função nm_gp_submit5 do cartão), com os municípios e os cursos, ou «Nenhum curso disponível no momento». A 29/11/2026 havia três programas (oficinas de até 4 h para mulheres nos Centros de Qualificação da Mulher de Recife, Igarassu, Caruaru e Serra Talhada; oficinas do SEBRAE de 2 a 4 h; Escola do Trabalhador 4.0, EAD nacional) e nenhum curso aberto. Interessam os cursos de formação profissional (as etapas do Qualifica PE com milhares de vagas); oficinas de poucas horas só com decisão do responsável."
-    }
-  ]
+    },
+  {"nome": "Prefeitura de Uberlândia (cursos profissionalizantes gratuitos)", "url": "https://www.uberlandia.mg.gov.br/wp-json/wp/v2/posts?search=cursos%20gratuitos&per_page=20&_fields=date,link,title", "tipo": "noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Uberlândia", "entidade": "Prefeitura de Uberlândia", "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Oferta mensal de cursos profissionalizantes gratuitos (ex.: 29/10/2026, 26 cursos e mais de 1,1 mil vagas em novembro). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos gratuitos (pedido da mesma origem); criar o curso só com a página oficial de inscrição."},
+  {"nome": "Prefeitura de Curitiba (Vale-Qualificação, Liceus, cursos com Senac e SENAI)", "url": "https://www.curitiba.pr.gov.br/noticias/", "tipo": "noticias", "local": "BR-PR", "regiao": "Paraná", "cidade": "Curitiba", "entidade": "Prefeitura de Curitiba", "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Muitas notícias por dia; o RSS (/rss/noticias.xml) só guarda cerca de 2 dias. Procurar «Vale-Qualificação», «Liceu», «cursos gratuitos» (ex.: 25/09/2026, 1.185 vagas gratuitas com o SENAI)."}
+ ]
 }

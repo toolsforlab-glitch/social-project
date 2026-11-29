@@ -66,7 +66,7 @@ Cursos presenciais visíveis no site a 27/11/2026 entre parênteses (incluem os 
 
 Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (Claude).
 
-**Notícias oficiais** (`noticias_oficiais.py`, lista `FONTES`): leem a página ou a pesquisa do site oficial; uma notícia nova sobre cursos vira um curso «Novo», que a verificação (Claude) ou uma pessoa confere antes de publicar.
+**Notícias oficiais** (`noticias_oficiais.py`, lista `FONTES`; 77 fontes desde a catalogação de 29/11/2026, em todos os estados, ver LEIAME «Catalogação de fontes (29/11)» e `estado/catalogo_fontes.json`): leem a página, o feed RSS ou a pesquisa do site oficial; uma notícia nova sobre cursos vira um curso «Novo», que a verificação (Claude) ou uma pessoa confere antes de publicar.
 
 **Vigias** (`vigiar.py`): fontes ainda fechadas ou sem lista legível. Avisam nas Pendências quando a página muda. Os vigias do Google Notícias fazem uma pausa de 4 s entre pedidos; num erro 429 esperam e tentam de novo (30, 60, 120 s) e, se o bloqueio continuar, os restantes ficam para o dia seguinte (27/11: 36 falhas numa só rodada antes da correção).
 

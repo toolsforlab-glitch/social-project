@@ -724,3 +724,41 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
 
 - As listas «Cidade» (página de cursos e página para quem encaminha) mostram uma cidade por opção: `separarCidades()` tira os bairros entre parênteses, parte as listas por vírgulas e « e », tira «e outras», e guarda nomes com « e » (Pontes e Lacerda). «Todo o estado…», «Capital e interior…» e «Escolas … da capital…» não entram na lista; esses cursos aparecem em qualquer cidade do mesmo estado (`valeNoEstado`).
 
+
+## Catalogação de fontes (29/11/2026)
+
+Pedido do responsável: «quero catalogar o máximo para depois automaticamente correr as rondas». Procura por região (5 pesquisas em paralelo), só instituições conceituadas (F1), sem repetir o que já era lido; cada candidata testada a partir do GitHub com uma sonda temporária (`teste-rede.yml` + `scripts/tmp_teste/`, apagados no mesmo dia, regra T8). Catálogo completo, com o resultado da sonda e as 94 instituições sem página utilizável: `estado/catalogo_fontes.json` (as rondas das segundas usam-no para não repetir).
+
+- **102 candidatas**, 95 abriram a partir do GitHub, 54 com notícias que já passam no filtro.
+- **61 ligadas ao leitor de notícias oficiais** (`noticias_oficiais.py`, todos os dias, sem Claude; o que achar entra como «Novo» e passa pela verificação): 39 pela API do WordPress (criam já as notícias dos últimos 20 dias, regra T12) e 22 páginas ou feeds (só marcam como vistas na primeira leitura, porque não têm datas). Por estado:
+  - AC: Governo do Estado do Acre; Prefeitura Municipal de Rio Branco
+  - AL: Prefeitura de Arapiraca; Instituto Federal de Alagoas
+  - AM: Câmara Municipal de Manaus
+  - AP: Prefeitura Municipal de Macapá
+  - BA: Secretaria da Educação da Bahia; Secretaria do Trabalho, Emprego, Renda e Esporte da Bahia
+  - CE: Secretaria da Ciência, Tecnologia e Educação Superior do Ceará
+  - DF: Agência Brasília
+  - ES: Secti ES; Qualificar ES; Senac Espírito Santo; Prefeitura de Linhares
+  - GO: Governo de Goiás; Governo de Goiás; Prefeitura de Goiânia; Prefeitura de Aparecida de Goiânia; Prefeitura de Anápolis; Prefeitura de Senador Canedo; Prefeitura de Rio Verde
+  - MA: Secretaria de Estado da Educação do Maranhão; Prefeitura Municipal de Imperatriz
+  - MG: Instituto Federal de Minas Gerais; Agência Minas; Utramig
+  - MS: Governo de Mato Grosso do Sul; Prefeitura de Campo Grande; Funtrab
+  - MT: Instituto Federal de Mato Grosso; Prefeitura de Várzea Grande
+  - PA: Governo do Pará; Prefeitura Municipal de Parauapebas; Senar Pará
+  - PB: IFPB; SENAI Paraíba
+  - PE: Secretaria de Educação de Pernambuco; Instituto Federal de Pernambuco
+  - PI: Secretaria da Assistência Social, Trabalho e Direitos Humanos do Piauí
+  - RJ: FAETEC; Prefeitura de Niterói; Fundação Cecierj; Prefeitura de Nova Iguaçu
+  - RN: SESI Rio Grande do Norte
+  - RO: Senac Rondônia
+  - RR: Instituto Federal de Roraima; Setrabes
+  - RS: Instituto Federal do Rio Grande do Sul; Prefeitura Municipal de Canoas; Instituto Federal Farroupilha
+  - SC: Secretaria de Estado da Educação de Santa Catarina; Secretaria de Estado da Ciência, Tecnologia e Inovação de SC; Instituto Federal de Santa Catarina; Prefeitura Municipal de Joinville
+  - SE: Prefeitura de Nossa Senhora do Socorro
+  - SP: Centro Paula Souza; Agência SP; Prefeitura de Osasco
+  - TO: Instituto Federal do Tocantins; Instituto Federal do Tocantins; Prefeitura Municipal de Gurupi
+- **Mudanças no leitor**: lê também feeds RSS/Atom (IFTO, IF Farroupilha, Agência Minas); filtro `INCLUIR_EDITAIS` para editais e notícias de institutos federais e secretarias de educação («FIC», «Proeja», «EJA», «qualificação profissional»); o filtro geral deixa de fora graduação, pós-graduação, Enem e vestibular (regras E11 e E3).
+- **2 para a tarefa diária no Chrome** (recusam o GitHub com 403 e publicam cursos com frequência): Prefeitura de Uberlândia e Prefeitura de Curitiba.
+- **Por ligar (39)**: páginas que abrem mas não têm uma notícia por link (menus, listas de turmas, páginas em JavaScript) ou que falharam (IFAC, IFAM, IFPA, IFSertãoPE, Serra). As que valem um leitor próprio: Senac AM (lista do PSG), Senac GO (edital e aditivos), Senac MT, Senac RN, SENAI PI e SENAI TO (gratuidade regimental), IFB Ceilândia (FIC), Sistema Fiep (gratuidade, JavaScript), Sesc PCG (MA, PE, AL, SE). Ficam como pendência «Fonte nova para leitor automático».
+- **Sites de confiança**: 11 domínios novos (Sesc MA, PE, AL e SE; SESI RN; Senar PA; SENAI TO; Agência Pará; Cecierj; Prefeitura de Mossoró; CNA/Senar).
+- **Rondas das segundas reordenadas** (`ronda_fontes_novas` na agenda): MA/PE/SE, depois ES/AM/TO/RR, PB/PI/RN, GO/MT/RO, CE/AL/BA, PA/AP/AC, DF/MS, RJ/MG, SP/PR/SC/RS e nacional.

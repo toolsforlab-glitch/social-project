@@ -4,7 +4,7 @@ import senar_mg as m
 from base import citacao_valida, texto_de_html
 from comum import baixar
 print("gratis:", citacao_valida(m.FRASE_GRATIS, texto_de_html(baixar(m.PAGINA_SENAR, timeout=90))))
-total, ts = m.ler_agenda()
+import time; t0=time.time(); total, ts = m.ler_agenda(); print("segundos", int(time.time()-t0))
 print("total", total, "lidas", len(ts))
 fora = collections.Counter(); dentro = []
 for t in ts:

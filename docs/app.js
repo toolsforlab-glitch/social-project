@@ -993,10 +993,13 @@
         if (titulos.indexOf(x.titulo) < 0) titulos.push(x.titulo);
         String(x.cidade || "").split(/\s*,\s*/).filter(Boolean).forEach(function (cd) { if (cidades.indexOf(cd) < 0) cidades.push(cd); });
       });
-      var titulo = titulos.length === 1
-        ? esc(titulos[0]) + (cidades.length > 1 ? " — em " + cidades.length + " cidades" : cidadeComum ? " — " + esc(cidadeComum) : "")
-        : titulos.length + " cursos" + (cidades.length > 1 ? " em " + cidades.length + " cidades" : cidadeComum ? " em " + esc(cidadeComum) : "") +
-          ", com uma só inscrição";
+      // até 3 cursos: o título diz os nomes («Técnico em Administração e Técnico em Eletrotécnica — Natal»);
+      // mais de 3: «7 cursos em 6 cidades, com uma só inscrição» (os nomes estão na lista logo abaixo)
+      var ondeT = cidades.length > 1 ? "em " + cidades.length + " cidades" : cidadeComum ? esc(cidadeComum) : "";
+      var nomes = titulos.map(esc);
+      var titulo = titulos.length <= 3
+        ? (nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0]) + (ondeT ? " — " + ondeT : "")
+        : titulos.length + " cursos" + (ondeT ? (cidades.length > 1 ? " " : " em ") + ondeT : "") + ", com uma só inscrição";
       return '<li class="curso grupo"><h2>' + titulo + "</h2>" +
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'
@@ -1009,7 +1012,7 @@
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
-        lembrarHtml((titulos.length === 1 ? titulos[0] : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
+        lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
         '<p class="verificado">' + (verif ? "Verificado em " + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + ". " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }

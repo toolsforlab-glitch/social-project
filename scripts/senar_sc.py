@@ -38,6 +38,7 @@ CNA = "https://cnabrasil.org.br/senar/atuacao/formacao-profissional"
 FRASE_GRATIS = "Todas as ofertas são gratuitas"
 REGIOES = ["extremoOeste", "oeste", "norte", "meioOeste", "planaltoSerrano", "valeDoItajai", "sul"]
 ENTIDADE = "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)"
+_EXCLUSIVO_TITULO = re.compile(r"Plantando para o Futuro|Sorrindo no Campo|\bATeG\b", re.I)
 DIAS_ANTES = 60  # turmas que começam mais de 60 dias depois de hoje ainda não entram (como o «Por abrir», I3)
 
 
@@ -126,6 +127,10 @@ def main():
         eventos = []
         for slug in REGIOES:
             eventos += ler_regiao(regiao(slug), slug)
+        # os dados de cada sindicato só vêm uma vez por região: completa os outros eventos do mesmo sindicato
+        contatos = {normal(e["sindicato"]): e["contato"] for e in eventos if e["contato"]}
+        for e in eventos:
+            e["contato"] = e["contato"] or contatos.get(normal(e["sindicato"]))
         if not eventos:
             raise ValueError("a agenda veio vazia")
     except Exception as e:  # noqa: BLE001
@@ -155,6 +160,9 @@ def main():
             continue
         info = catalogo.get(normal(e["evento"]), {})
         sai, acesso = restricao(info.get("exclusivo", ""))
+        if not info and _EXCLUSIVO_TITULO.search(e["evento"]):
+            # o título não bate certo com o catálogo, mas é de um programa exclusivo (escolas, grupos da ATeG)
+            sai, info = True, {"exclusivo": "programa exclusivo (" + _EXCLUSIVO_TITULO.search(e["evento"]).group(0) + ")"}
         if sai:
             fora.append(f"{e['evento'][:50]} (exclusivo para {info['exclusivo'][:60]})")
             continue

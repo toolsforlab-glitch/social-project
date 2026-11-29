@@ -32,6 +32,8 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
 
 **Auditorias do ChatGPT** (à mão, ChatGPT da assinatura, regra T5): a rotina «Rodar um passo» prepara o texto (`consultar_gpt.py` → `estado/auditoria_chatgpt.md`; `chatgpt_certificado.py` → `estado/chatgpt_certificado.md`); o responsável cola no ChatGPT e devolve a resposta; `aplicar_chatgpt.py` / `aplicar_certificado.py` provam cada frase. Pedidos escritos à mão (revisão de cursos novos, procura em estados fracos) são conferidos pelo Claude; a resposta fica em `estado/`.
 
+- **Formatos curtos (29/11/2026, regra I11):** o construtor do site deixa de fora oficinas, workshops e minicursos sem 4 horas provadas e abre uma pendência para cada um; `noticias_oficiais.py` e `cursos.py` procuram também esses formatos.
+
 ## 2. Fontes por estado
 
 Cursos presenciais visíveis no site a 27/11/2026 entre parênteses (incluem os «por abrir»).

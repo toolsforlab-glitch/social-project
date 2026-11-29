@@ -648,7 +648,11 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     `senar_navegador.py` (passo manual), que cria e atualiza as turmas e os cursos como os outros leitores do Senar
     (gratuidade conferida por código no texto da página guardado na leitura: «encontrada no navegador (Chrome)»). O
     script também corre todos os dias no workflow diário, só para fechar as turmas que já começaram; se a última
-    leitura tiver mais de 9 dias, não mexe em nada e abre uma pendência. Senar SP: 305 cursos na lista
+    leitura tiver mais de 9 dias, não mexe em nada e abre uma pendência.
+    Passagem do texto: o Chrome grava-o como ficheiro na pasta Transferências (autorizado pelo responsável a 29/11), o
+    Desktop Commander move-o para «Social Project/Leituras do Chrome» no Drive e daí vai para o repositório. Tarefa
+    agendada: segundas às 11:37 (Lisboa), no computador do responsável. Primeira leitura (29/11): Senar SP, 677 turmas
+    futuras, **222 cursos publicados** (fora: 1, ATeG); Senar RS lido (175 turmas), mas o Chrome não gravou o ficheiro. Senar SP: 305 cursos na lista
     (filter-courses.php com limit=1000), turmas no separador «Próximas Turmas» de cada curso (data, horário, município,
     sindicato; o botão «Contato» é um formulário, sem telefone); frase: «Selecione nos filtros abaixo as melhores opções
     dos cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP para a sua área de interesse».

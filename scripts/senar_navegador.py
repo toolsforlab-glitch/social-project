@@ -83,6 +83,7 @@ def frase_titulo(s):
     """Títulos em maiúsculas do Senar SP: «ADMINISTRAÇÃO RURAL - LEGISLAÇÃO AMBIENTAL» → «Administração rural - Legislação
     ambiental»."""
     s = re.sub(r"\s+", " ", (s or "").strip())
+    s = re.sub(r"\s*-\s*SEBRAE\s*\d*$", "", s)  # «… - SEBRAE 1477»: parceria, não faz parte do nome do curso
     if s != s.upper():
         return s
     partes = [p.strip().lower() for p in s.split(" - ")]

@@ -276,6 +276,19 @@ DESTINOS_FONTES = [
         "tipo": "lista", "nome": "Senar Minas",
         "nota": "A agenda abre já filtrada pelo nome do curso. Clique no curso da sua cidade para ver as datas e o telefone "
                 "do sindicato ou entidade onde se faz a inscrição."}),
+    # Senar RS e Senar SP, lidos no Chrome uma vez por semana (senar_navegador.py, 29/11/2026)
+    (r"^https://www\.senar-rs\.com\.br/agendas/", {
+        "tipo": "curso", "nome": "Senar RS",
+        "nota": "A página da turma mostra as datas, a carga horária, a idade mínima e o sindicato rural onde se faz a "
+                "inscrição, com telefone e e-mail. O site só abre a partir do Brasil."}),
+    (r"^https://www\.senar-rs\.com\.br/agenda", {
+        "tipo": "lista", "nome": "Senar RS",
+        "nota": "Na agenda, escreva o nome do curso na pesquisa e escolha o município. A inscrição é feita no sindicato "
+                "rural indicado na turma. O site só abre a partir do Brasil."}),
+    (r"^https://faespsenar\.com\.br/single-curso/", {
+        "tipo": "curso", "nome": "Senar São Paulo",
+        "nota": "Na página do curso, abra o separador «Próximas Turmas»: data, horário, município e sindicato rural. "
+                "Para se inscrever, fale com o sindicato rural da turma ou use o botão «Contato»."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

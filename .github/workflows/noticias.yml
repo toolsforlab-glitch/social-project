@@ -129,6 +129,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senar_mg.py
 
+      - name: Turmas do SENAR RS e SP (lidas no Chrome uma vez por semana; aqui só se atualiza a situação)
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 senar_navegador.py
+
       - name: Cursos gratuitos do SENAI Pará (páginas das unidades, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

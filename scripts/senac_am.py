@@ -140,7 +140,8 @@ def turmas_do_pdf(texto, slug_pub):
     inicio_tab = next((k for k, l in enumerate(linhas) if re.search(r"Munic[íi]pio", l)), 0)
     for l in linhas[inicio_tab + 1:]:
         esq = re.sub(r"\s*[-–/]\s*AM\b.*$", "", l[:max(col - 2, 0)].strip(), flags=re.I)
-        if (esq and esq.upper() == esq and len(esq) >= 3 and re.search(r"[A-Z]", esq)
+        esq = re.sub(r"^MANAUS\b.*", "MANAUS", esq)
+        if (esq and esq.upper() == esq and len(esq) >= 3 and re.search(r"[A-Z]", esq) and ":" not in esq
                 and not re.match(r"(SENAC|CARRETA|UNIDADE|CEP|MUNIC|ANEXO|QUADRO|CURSO)", esq)):
             cidade = cidade_propria(esq)
             break
@@ -158,7 +159,11 @@ def turmas_do_pdf(texto, slug_pub):
             t = curso_col(linhas[j])
             if not t:
                 if nome:
-                    break
+                    # nome em duas linhas separadas por uma linha em branco: continua se a linha de cima acaba
+                    # numa palavra de ligação («Biossegurança em Farmácias e» / «Drogarias»)
+                    acima = next((curso_col(linhas[x]) for x in range(j - 1, max(j - 3, -1), -1) if curso_col(linhas[x])), "")
+                    if not re.search(r"\b(e|de|da|do|das|dos|em|para|com|ao|à|no|na|a|o)$", acima, re.I):
+                        break
                 j -= 1
                 continue
             if (ROTULOS.match(t) or t.endswith((".", ";", ",")) or t[:1].islower()

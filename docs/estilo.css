@@ -351,3 +351,8 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .grupo-descricao { margin-top: .2rem; }
 .grupo-descricao summary { cursor: pointer; font-size: .9rem; color: var(--anil); }
 .grupo-descricao .descricao { margin: .3rem 0 0; }
+
+/* páginas fixas por lugar (29/11/2026): lista escrita no HTML, sem filtros */
+.lista-estatica .curso h3 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 .3rem; color: var(--tinta); }
+.lista-estatica .curso p { margin: .25rem 0; }
+.nota-pagina { margin-top: 2rem; font-size: .95rem; color: var(--tinta-suave); }

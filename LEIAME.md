@@ -652,7 +652,7 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     Passagem do texto: o Chrome grava-o como ficheiro na pasta Transferências (autorizado pelo responsável a 29/11), o
     Desktop Commander move-o para «Social Project/Leituras do Chrome» no Drive e daí vai para o repositório. Tarefa
     agendada: segundas às 11:37 (Lisboa), no computador do responsável. Primeira leitura (29/11): Senar SP, 677 turmas
-    futuras, **222 cursos publicados** (fora: 1, ATeG); Senar RS lido (175 turmas), mas o Chrome não gravou o ficheiro. Senar SP: 305 cursos na lista
+    futuras, **222 cursos publicados** (fora: 1, ATeG); Senar RS, 172 turmas futuras, **53 cursos publicados** (fora: 6 palestras). O Chrome só gravou o segundo ficheiro depois de o responsável permitir «transferir vários ficheiros» para toolsforlab-glitch.github.io; o plano B da tarefa é esse site. Senar SP: 305 cursos na lista
     (filter-courses.php com limit=1000), turmas no separador «Próximas Turmas» de cada curso (data, horário, município,
     sindicato; o botão «Contato» é um formulário, sem telefone); frase: «Selecione nos filtros abaixo as melhores opções
     dos cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP para a sua área de interesse».

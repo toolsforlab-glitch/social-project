@@ -1,16 +1,16 @@
-import re, urllib.request
-H = {"User-Agent": "Mozilla/5.0"}
-def get(u):
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60)
-        return r.status, r.read().decode("utf-8", "replace")
-    except Exception as e:
-        return 0, f"ERRO {type(e).__name__}: {e}"
-s, b = get("https://www.sistemafaep.org.br/cursos-busca/")
-ets = sorted(set(re.findall(r"ETNumero=(\d+)", b)), key=int)
-t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b))
-print("BUSCA", s, len(b), "ETs", len(ets), ets[:20], "frase gratis:", "todos de forma gratuita e certificada" in t)
-s, d = get("https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=400")
-print("DETALHE", s, len(d), "Borrazópolis" in d, "Próximos locais" in d)
-i = d.find("Próximos locais"); print(re.sub(r"\s+", " ", d[i:i+3000]))
-print("APIS", sorted(set(re.findall(r"https://sisp\.senarpr\.org\.br/[^\"' ]+", d)))[:20])
+import sys, collections
+sys.path.insert(0, ".")
+import senar_pr as sp
+from comum import baixar
+pag = baixar(sp.BUSCA, timeout=120).decode("utf-8", "replace")
+nomes = sp.lista_cursos(pag)
+print("cursos", len(nomes), list(nomes.items())[:5])
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(6) as ex:
+    lidos = [c for c in ex.map(lambda kv: sp.seguro(*kv), list(nomes.items())) if c]
+print("lidos", len(lidos), "com turmas", sum(bool(c["turmas"]) for c in lidos), "turmas", sum(len(c["turmas"]) for c in lidos))
+print("fora", [c["nome"] for c in lidos if c["turmas"] and sp._FORA.search(c["nome"]+" "+c["publico"]+" "+c["requisitos"])][:15])
+print(collections.Counter(c["publico"][:80] for c in lidos).most_common(6))
+print("cidades", len({t["cidade"] for c in lidos for t in c["turmas"]}))
+for c in [c for c in lidos if c["turmas"]][:3]:
+    print({k: (v[:160] if isinstance(v, str) else v[:2]) for k, v in c.items()})

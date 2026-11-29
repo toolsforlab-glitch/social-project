@@ -936,6 +936,9 @@
     // Cursos do mesmo edital (26/11/2026, pedido do responsável): vários cursos presenciais sem turmas, com o mesmo
     // link, a mesma entidade, o mesmo prazo e os mesmos requisitos, aparecem num só cartão com a lista de cursos e
     // cidades (antes eram cartões quase iguais, um por curso, ex.: os 9 cursos do Proeja do Ifap).
+    function normalTxt(t) {
+      return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+    }
     function chaveGrupo(c) {
       if ((c.turmas || []).length || c.modalidade === "online" || !c.url) return "";
       return [semAncora(c.url), c.entidade || "", c.inscricoes_ate || "", c.abertura || "", c.vagas || "",
@@ -974,32 +977,50 @@
       var condicoes = [];
       (c.etiquetas || []).forEach(function (e) { condicoes.push("Sobre as vagas, a fonte diz: “" + esc(e.frase.replace(/[.\s]+$/, "")) + "”"); });
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
+      var cidadeComum = comuns(function (x) { return x.cidade || ""; });
+      // título (29/11/2026, a pedido do responsável): diz o que é o curso. O nome-base tira do título as partes que
+      // repetem a entidade ou o programa («SENAI Betim», «Programa Autonomia e Renda Petrobras») e o turno entre
+      // parênteses; o mesmo curso em várias turmas ou cidades é 1 curso, não «N cursos».
+      var entN = normalTxt(c.entidade || "");
+      function nomeBase(t) {
+        var partes = String(t || "").split(/\s+[–—-]\s+/).map(function (p) {
+          return p.replace(/\s*\((?:manh[ãa]|tarde|noite|integral|diurno|noturno|vespertino|matutino)[^)]*\)\s*/gi, " ").trim();
+        }).filter(function (p, k) { return p && (k === 0 || entN.indexOf(normalTxt(p)) < 0); });
+        // o dia da semana é a turma, não o curso («Inglês para iniciantes (A1), às quartas-feiras»)
+        return partes.join(" – ").replace(/,?\s+(?:às|aos|nas|nos)\s+(?:segunda|terça|quarta|quinta|sexta|sábado|domingo)s?(?:-feiras?)?\b.*$/i, "").trim();
+      }
+      var bases = [], cidades = [];
+      cs.forEach(function (x) {
+        var b = nomeBase(x.titulo);
+        if (bases.indexOf(b) < 0) bases.push(b);
+        String(x.cidade || "").split(/\s*,\s*/).filter(Boolean).forEach(function (cd) { if (cidades.indexOf(cd) < 0) cidades.push(cd); });
+      });
+      var ondeT = cidades.length > 1 ? "em " + cidades.length + " cidades" : cidadeComum ? esc(cidadeComum) : "";
+      var turmasT = cs.length > bases.length && cidades.length <= 1 ? cs.length + " turmas" : "";
+      var nomes = bases.map(esc), juntos = nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0];
+      var titulo = bases.length === 1
+        ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
+        : bases.length <= 3 && juntos.length <= 110
+          ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
+          : bases.length + " cursos" + (ondeT ? (cidades.length > 1 ? " " : " em ") + ondeT : "") + ", com uma só inscrição";
+      var titulos = bases;
       var lista = cs.map(function (x) {
         var det = [x.cidade, turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,
                    x.inicio ? "aulas começam em " + dataCurtaG(x.inicio) : ""].filter(Boolean);
-        var soUm = cs.every(function (y) { return y.titulo === x.titulo; });
-        if (soUm && x.cidade) det = det.filter(function (d) { return d !== x.cidade; });
-        return '<li id="' + idCartao(x, todos.indexOf(x)) + '"><strong>' + esc(soUm ? (x.cidade || x.titulo) : x.titulo) + "</strong>" +
+        var soUm = cs.every(function (y) { return nomeBase(y.titulo) === nomeBase(x.titulo); });
+        var rotulo = x.titulo;
+        if (soUm) {
+          var turnoX = (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", ");
+          rotulo = [cidades.length > 1 ? x.cidade : "", turnoX].filter(Boolean).join(" · ") || x.cidade || nomeBase(x.titulo);
+          det = det.filter(function (d) { return d !== x.cidade && d !== turnoX; });
+        }
+        return '<li id="' + idCartao(x, todos.indexOf(x)) + '"><strong>' + esc(rotulo) + "</strong>" +
           (det.length ? '<br><span class="discreto">' + esc(det.join(" · ")) + "</span>" : "") +
           (x.descricao ? '<details class="grupo-descricao"><summary>Sobre este curso</summary>' + descricaoHtml(x, false) + "</details>" : "") + "</li>";
       }).join("");
       var b = destinoBotao(c.destino, false, "", (c.antes || []).indexOf("govbr") >= 0);
       if (porAbrir(c)) b = { rotulo: "Ver a página oficial", nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };
       var verif = cs.map(function (x) { return x.verificado_em || ""; }).filter(Boolean).sort()[0] || "";
-      var cidadeComum = comuns(function (x) { return x.cidade || ""; });
-      // título (29/11/2026, a pedido do responsável): o mesmo curso em várias cidades é 1 curso, não «N cursos»
-      var titulos = [], cidades = [];
-      cs.forEach(function (x) {
-        if (titulos.indexOf(x.titulo) < 0) titulos.push(x.titulo);
-        String(x.cidade || "").split(/\s*,\s*/).filter(Boolean).forEach(function (cd) { if (cidades.indexOf(cd) < 0) cidades.push(cd); });
-      });
-      // até 3 cursos: o título diz os nomes («Técnico em Administração e Técnico em Eletrotécnica — Natal»);
-      // mais de 3: «7 cursos em 6 cidades, com uma só inscrição» (os nomes estão na lista logo abaixo)
-      var ondeT = cidades.length > 1 ? "em " + cidades.length + " cidades" : cidadeComum ? esc(cidadeComum) : "";
-      var nomes = titulos.map(esc);
-      var titulo = titulos.length <= 3
-        ? (nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0]) + (ondeT ? " — " + ondeT : "")
-        : titulos.length + " cursos" + (ondeT ? (cidades.length > 1 ? " " : " em ") + ondeT : "") + ", com uma só inscrição";
       return '<li class="curso grupo"><h2>' + titulo + "</h2>" +
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'

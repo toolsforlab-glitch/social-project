@@ -27,6 +27,7 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
 - Disparo de segurança da rotina diária (todos os dias, 09:41 em Lisboa) e da semanal (segundas, 08:47 UTC). Só disparam se o GitHub ainda não a correu.
 - **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam a correr e a publicar.
+- Ronda semanal de fontes novas (tarefa do trabalho manual, às segundas): desde 29/11/2026 procura também «oficina gratuita», «workshop gratuito» e «minicurso gratuito» por capital e estado, e as oficinas do Sebrae e do Senac, centros culturais, bibliotecas, Sesc, CRAS e casas do trabalhador (regra I11: 4 horas ou mais).
 - Viagem do responsável ao Brasil (a partir de 2/12/2026): a tarefa diária do trabalho manual não exige o computador; sem o Chrome, faz o que dá (agenda, pendências, ronda de fontes) e diz no relatório o que ficou por ler no navegador (decisão do responsável, 29/11).
 - Os lembretes soltos que existiam até 28/11 (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` e foram desligados.
 

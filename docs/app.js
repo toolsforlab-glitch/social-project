@@ -1051,7 +1051,8 @@
       var titulo = bases.length === 1 || resumido || (bases.length <= 3 && juntos.length <= 110)
         ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
         // muitos cursos diferentes: os dois primeiros nomes e quantos mais («Eletricista, Soldador e mais 10 cursos — Bragança»)
-        : eLista(nomes.slice().sort(function (a, b) { return a.length - b.length; }).slice(0, 2)) + " e mais " + (bases.length - 2) + " cursos" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
+        : (function (dois) { return dois.join(dois.some(function (n) { return /,|\se\s|\s[–—]\s/.test(n); }) ? " / " : ", "); })(
+            nomes.slice().sort(function (a, b) { return a.length - b.length; }).slice(0, 2)) + " e mais " + (bases.length - 2) + " cursos" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
       var titulos = bases;
       var lista = cs.map(function (x) {
         var det = [x.cidade, turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,

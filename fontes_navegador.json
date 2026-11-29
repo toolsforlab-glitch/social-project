@@ -1,259 +1,269 @@
 {
- "_sobre": "Fontes oficiais que o GitHub não consegue ler (recusa, bloqueio, Instagram). A tarefa diária «Projeto Social – fontes no navegador» lê-as no Chrome do responsável, junto com as pendências abertas de sites que recusaram o acesso automático. Regra T10 do REGRAS.md (26/11/2026). Para juntar uma fonte: uma linha nova em «fontes». tipo: noticias (página de notícias), editais (página de editais), instagram (perfil de OSC aprovada), lista (lista de turmas/cursos). Antes de ler, ligar a VPN do Brasil no Chrome (extensão Urban VPN, país Brazil): vários sites do governo só aceitam IP do Brasil (pedido do responsável, 26/11/2026).",
- "fontes": [
-  {
-   "nome": "SENAI Sergipe – Matrícula Web (turmas abertas)",
-   "url": "https://app.fies.org.br/MatriculaWebSENAI/Cursos",
-   "tipo": "lista",
-   "local": "BR-SE",
-   "regiao": "Sergipe",
-   "cidade": "",
-   "entidade": "SENAI Sergipe",
-   "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju)."
-  },
-  {
-   "nome": "FADEX – editais com inscrições abertas (Acredita no Primeiro Passo, PI e MA)",
-   "url": "https://www.fadex.org.br/editais?prazo=abertos",
-   "tipo": "lista",
-   "local": "BR-PI",
-   "regiao": "Piauí",
-   "cidade": "",
-   "entidade": "FADEX (Fundação de apoio da UFPI), com o Governo do Piauí (SETRE) e o IFMA",
-   "nota": "Recusa o GitHub (erro 405). Interessam os «Processos seletivos» de participantes do programa «Acredita no Primeiro Passo» (cursos presenciais para quem está no CadÚnico, no Piauí e no Maranhão). Cada edital tem página própria com datas e o botão «Baixar o edital»; o texto do PDF pode ler-se na página (descompactar os fluxos do PDF). Já tratados a 27/11/2026: Edital 29/2026 (Qualifica Piauí, fluxo contínuo, criado no site); Edital 30/2026 (Caxias/MA, PDF sem texto: auditoria do ChatGPT); Editais 31 a 38/2026 (litoral do Piauí, encerrados a 20/11)."
-  },
-  {
-   "nome": "Seduc Piauí – editais (Mais Formação, Mais Renda; Mulheres Mil)",
-   "url": "https://seduc.pi.gov.br/editais",
-   "tipo": "editais",
-   "local": "BR-PI",
-   "regiao": "Piauí",
-   "cidade": "",
-   "entidade": "Secretaria da Educação do Piauí (Seduc PI)"
-  },
-  {
-   "nome": "Cagece Capacita / Governo do Ceará (notícias)",
-   "url": "https://www.ce.gov.br/?s=cagece+capacita",
-   "tipo": "noticias",
-   "local": "BR-CE",
-   "regiao": "Ceará",
-   "cidade": "Fortaleza",
-   "entidade": "Cagece (Cagece Capacita)"
-  },
-  {
-   "nome": "Prefeitura de Boa Vista (notícias)",
-   "url": "https://boavista.rr.gov.br/noticias",
-   "tipo": "noticias",
-   "local": "BR-RR",
-   "regiao": "Roraima",
-   "cidade": "Boa Vista",
-   "entidade": "Prefeitura de Boa Vista",
-   "nota": "26/11/2026: não abriu nem com a VPN do Brasil (página de erro); conferir se o endereço mudou."
-  },
-  {
-   "nome": "Prefeitura de Teresina (notícias)",
-   "url": "https://www.teresina.pi.gov.br/noticias/",
-   "tipo": "noticias",
-   "local": "BR-PI",
-   "regiao": "Piauí",
-   "cidade": "Teresina",
-   "entidade": "Prefeitura de Teresina",
-   "nota": "Site WordPress: a pesquisa /wp-json/wp/v2/posts?search=cursos funciona no Chrome (pedido da mesma origem). A Fundação Wall Ferraz e o SENAI fazem cursos no Balcão do Trabalhador (Centro)."
-  },
-  {
-   "nome": "Prefeitura de Aracaju (notícias)",
-   "url": "https://www.aracaju.se.gov.br/noticias",
-   "tipo": "noticias",
-   "local": "BR-SE",
-   "regiao": "Sergipe",
-   "cidade": "Aracaju",
-   "entidade": "Prefeitura de Aracaju",
-   "nota": "Abre com a VPN do Brasil. Ignorar capacitações de servidores (Esgap)."
-  },
-  {
-   "nome": "Prefeitura de São Luís (notícias)",
-   "url": "https://www.saoluis.ma.gov.br/noticias",
-   "tipo": "noticias",
-   "local": "BR-MA",
-   "regiao": "Maranhão",
-   "cidade": "São Luís",
-   "entidade": "Prefeitura de São Luís",
-   "nota": "Abre com a VPN do Brasil (www.saoluis.ma.gov.br/portal)."
-  },
-  {
-   "nome": "Governo de Sergipe (notícias)",
-   "url": "https://www.se.gov.br/noticias",
-   "tipo": "noticias",
-   "local": "BR-SE",
-   "regiao": "Sergipe",
-   "cidade": "",
-   "entidade": "Governo de Sergipe",
-   "nota": "A página inicial (www.se.gov.br/agencia) só mostra destaques; usar a pesquisa de notícias do portal com «cursos» e «qualificação»."
-  },
-  {
-   "nome": "Governo do Tocantins (notícias)",
-   "url": "https://www.to.gov.br/noticias",
-   "tipo": "noticias",
-   "local": "BR-TO",
-   "regiao": "Tocantins",
-   "cidade": "",
-   "entidade": "Governo do Tocantins",
-   "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias."
-  },
-  {
-   "nome": "SESI Acre – Nova EJA Profissionalizante",
-   "url": "https://www.sesiac.org.br/educacao/educacao-basica/educacao-de-jovens-e-adultos-nova-eja-profissionalizante.html",
-   "tipo": "noticias",
-   "local": "BR-AC",
-   "regiao": "Acre",
-   "cidade": "Rio Branco",
-   "entidade": "SESI Acre",
-   "nota": "A página diz «100% gratuito» mas não tem período de inscrição; procurar no site do SESI AC (notícias, comunicados) a frase oficial das inscrições abertas."
-  },
-  {
-   "nome": "Fundação Esperança – FÉ (Instagram)",
-   "url": "https://www.instagram.com/fundacaoesperancabarreiras/",
-   "tipo": "instagram",
-   "local": "BR-BA",
-   "regiao": "Bahia",
-   "cidade": "Barreiras",
-   "entidade": "Fundação Esperança – FÉ"
-  },
-  {
-   "nome": "Associação Central de Cidadania (Instagram)",
-   "url": "https://www.instagram.com/accidadania/",
-   "tipo": "instagram",
-   "local": "BR-BA",
-   "regiao": "Bahia",
-   "cidade": "Serrinha",
-   "entidade": "Associação Central de Cidadania"
-  },
-  {
-   "nome": "MOC – Movimento de Organização Comunitária (Instagram)",
-   "url": "https://www.instagram.com/moc_movimento/",
-   "tipo": "instagram",
-   "local": "BR-BA",
-   "regiao": "Bahia",
-   "cidade": "Feira de Santana",
-   "entidade": "MOC – Movimento de Organização Comunitária"
-  },
-  {
-   "nome": "OELA – Oficina Escola de Lutheria da Amazônia (Instagram)",
-   "url": "https://www.instagram.com/oelabrasil/",
-   "tipo": "instagram",
-   "local": "BR-AM",
-   "regiao": "Amazonas",
-   "cidade": "Manaus",
-   "entidade": "OELA – Oficina Escola de Lutheria da Amazônia"
-  },
-  {
-   "nome": "SENAI DF – Gratuidade Regimental (cursos e editais)",
-   "url": "https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php",
-   "tipo": "lista",
-   "local": "BR-DF",
-   "regiao": "Distrito Federal",
-   "cidade": "",
-   "entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
-   "nota": "O site sistemafibra.org.br não responde ao GitHub. Os editais estão em https://www.sistemafibra.org.br/senai/editais/gratuidade/edital-gratuidade (um por trimestre; o PDF tem a lista de turmas nos Anexos I e II). Edital 01/2027 (inscrições de 17/11/2026 a 15/03/2027) já criado a 27/11/2026 como curso geral. Quando sair o edital seguinte (02/2027), criar outro curso geral com as frases do novo edital e fechar o anterior. Regra M12: contar as linhas Escola/Turno de todas as tabelas de cursos (a 27/11: 260 em 80 cursos) e escrever em «Turmas abertas (cartão geral)» e «Turmas contadas em» do C-6cbf89e6."
-  },
-  {
-   "nome": "Senac EAD – Programa Senac de Gratuidade (cursos a distância, vagas por estado)",
-   "url": "https://www.ead.senac.br/gratuito/",
-   "tipo": "lista",
-   "local": "online",
-   "regiao": "",
-   "cidade": "",
-   "entidade": "Senac EAD (Programa Senac de Gratuidade)",
-   "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12)."
-  },
-  {
-   "nome": "Senac São Paulo – bolsas integrais do Programa Senac de Gratuidade",
-   "url": "https://www.sp.senac.br/bolsas-de-estudo/cursos-com-bolsa",
-   "tipo": "lista",
-   "local": "BR-SP",
-   "regiao": "São Paulo",
-   "cidade": "",
-   "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
-   "nota": "O site recusa o GitHub (403). Há um cartão geral (C-bddefc48, decisão do responsável de 27/11). Conferir que a página https://www.sp.senac.br/bolsas-de-estudo continua a dizer «Sem taxas de matrícula e gratuitos…» e «São preenchidas por ordem de inscrição, sem provas e taxas»; se mudar, pôr o cartão em Rever. A API do site (ver LEIAME, «Senac São Paulo») dá as turmas uma a uma, para quando se decidir publicá-las. Regra M12: a cada leitura, contar as turmas com inscrição de bolsa aberta e escrever o número em «Turmas abertas (cartão geral)» e a data em «Turmas contadas em» (linha do C-bddefc48)."
-  },
-  {
-   "nome": "SENAI-SP – cursos livres gratuitos (Gratuidade Regimental)",
-   "url": "https://www.sp.senai.br/cursos/cursos-livres/0?gratuito=1",
-   "tipo": "lista",
-   "local": "BR-SP",
-   "regiao": "São Paulo",
-   "cidade": "",
-   "entidade": "SENAI São Paulo (Gratuidade Regimental)",
-   "nota": "Cartão geral C-97c84bf3 (27/11). A lista e as perguntas frequentes abrem no GitHub; as turmas vêm de um POST a /cursosturmas/ (nomeCurso, cursoId, escolaId, estrategia, bolsa=1, gratuito=1, turno=0, pos=0) que recusa o GitHub (403) e só funciona no Chrome. A distância: filtro modalidade=3 (121 cursos a 27/11, autoinstrucionais, «21 dias a partir da data de inscrição»); falta confirmar se qualquer pessoa do Brasil se pode inscrever antes de os pôr como on-line."
-  },
-  {
-   "nome": "Senac Rio de Janeiro – Programa Senac de Gratuidade (turmas)",
-   "url": "https://psg.rj.senac.br/Ext/Vagas.aspx",
-   "tipo": "lista",
-   "local": "BR-RJ",
-   "regiao": "Rio de Janeiro",
-   "cidade": "",
-   "entidade": "Senac Rio de Janeiro (Programa Senac de Gratuidade)",
-   "nota": "Recusa o GitHub («Solicitação rejeitada»). Cartão geral C-16e96bdf. A lista tem uma linha por curso e unidade; o botão «Inscrição» é um __doPostBack que abre o calendário (turma, início e fim, horário, vagas PSG, período de inscrição «dd/mm - dd/mm» e data do resultado). Os pedidos têm de ser feitos em cadeia, cada um com o __VIEWSTATE da resposta anterior (com o mesmo __VIEWSTATE as respostas vêm trocadas). Regra M12: contar as turmas com inscrição aberta hoje e escrever em «Turmas abertas (cartão geral)» e «Turmas contadas em»; conferir que a página continua a dizer «conceder qualificação profissional gratuita» e «por ordem de inscrição»."
-  },
-  {
-   "nome": "Senac RJ + Governo do Estado (PROPAG) – cursos técnicos gratuitos",
-   "url": "https://www.rj.senac.br/curso-tecnico-gratuito/turmas",
-   "tipo": "lista",
-   "local": "BR-RJ",
-   "regiao": "Rio de Janeiro",
-   "cidade": "",
-   "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
-   "nota": "Recusa o GitHub. As turmas estão num «var DATA = [...]» dentro da página (u=unidade, c=curso, i=início, p=S subsequente / C concomitante). Cartão C-65877a6d só para a subsequente (prazo = véspera do início). Quando aparecerem turmas novas com início futuro, atualizar o prazo, o início e a contagem (M12); a concomitante fechou a 30/10/2026."
-  },
-  {
-   "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",
-   "url": "https://www.caminhodacapacitacao.sp.gov.br/",
-   "tipo": "lista",
-   "local": "BR-SP",
-   "regiao": "São Paulo",
-   "cidade": "",
-   "entidade": "Fundo Social de São Paulo (Governo do Estado), programa Caminho da Capacitação",
-   "nota": "A página lista os ciclos («34º Ciclo - 07/12/2026 Grande SP»). Quando aparecer um ciclo novo, criar o cartão desse ciclo (prazo = véspera do início) como o C-3328009c. A lista de cursos e municípios só aparece depois de entrar com CPF em cursofussp.sp.gov.br: não entrar em nome de ninguém."
-  },
-  {
-   "nome": "Senac Minas – Programa Senac de Gratuidade (API das inscrições abertas)",
-   "url": "https://www.mg.senac.br/psg",
-   "tipo": "lista",
-   "local": "BR-MG",
-   "regiao": "Minas Gerais",
-   "cidade": "",
-   "entidade": "Senac em Minas (Programa Senac de Gratuidade)",
-   "nota": "No Chrome, na página mg.senac.br/psg: fetch('/o/curso-aggregator-headless/v1.0/cidades-unidades') dá as 37 unidades; para cada uma, fetch('/o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2?pageSize=100&page=1&tipoDeGratuidade=2&unidade=ID') dá os cursos PSG com inscrição aberta (tipoDeGratuidade=1 são os pagos). Fazer os pedidos em paralelo (em série o Chrome trava). A 28/11 não havia nenhum. Quando houver, criar um cartão geral com a contagem (M12)."
-  },
-  {
-   "nome": "Senac Paraná – Programa Senac de Gratuidade (editais e anexos em PDF)",
-   "url": "https://www.pr.senac.br/cursos/contratos/2027_01/Anexo_IV_PSG_2027-1.pdf",
-   "tipo": "pdf",
-   "local": "BR-PR",
-   "regiao": "Paraná",
-   "cidade": "",
-   "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
-   "nota": "O site pr.senac.br recusa o GitHub (403) e, com a VPN, as páginas de cursos dão «An error occurred on the server.»; os PDFs abrem. NÃO abrir o PDF numa aba (T18): numa página de pr.senac.br (mesmo a de erro), fetch('/cursos/contratos/2027_01/<ficheiro>') e ler com o leitor de PDF em JavaScript (as strings vêm em texto simples, sem mapas ToUnicode). Ficheiros do 1.º semestre de 2027: Edital_PSG_2027-1.pdf e Anexo_IV_PSG_2027-1.pdf (edital 004/2026, 100% PSG, 11 turmas) e Edital_misto_2027-1.pdf e Anexo_IV_misto_2027-1.pdf (edital 003/2026, 2 vagas gratuitas por turma, 68 turmas; as especializações técnicas pedem o Técnico em Enfermagem concluído e ficam fora). Inscrições até 12/03/2027 (matrículas até 26/02/2027). 15 cursos e 73 turmas criados a 28/11/2026. Ver se o anexo mudou (turmas novas ou retiradas) e, a partir de abril de 2027, procurar 2027_02/Edital_PSG_2027-2.pdf e Anexo_IV_PSG_2027-2.pdf (o de 2026/2 saiu a 12/05/2026)."
-  },
-  {
-   "nome": "SENAI Rio Grande do Sul – cursos gratuitos (Qualifica Indústria, bolsas técnicas, Carretas do Saber)",
-   "url": "https://www.senairs.org.br/cursos-gratuitos",
-   "tipo": "editais",
-   "local": "BR-RS",
-   "regiao": "Rio Grande do Sul",
-   "cidade": "",
-   "entidade": "SENAI Rio Grande do Sul",
-   "nota": "senairs.org.br recusa o GitHub (403); abre no Chrome com a VPN. Visto a 28/11/2026: «Qualifica Indústria» (senairs.org.br/qualifica-industria; edital_qualifica_industria_2026.pdf, lido com fetch e o leitor de PDF em JS, T18): 1.843 vagas gratuitas em 2026 (oferta de 01/01 a 31/12/2026), mais de 18 anos e autodeclaração de baixa renda, matrícula na unidade; o anexo lista escola, curso, horas e vagas, mas NÃO tem datas de turma (as datas são divulgadas pelas escolas), por isso nada foi criado. No catálogo cursos.senairs.org.br as turmas mostram preço (ex.: Ajustador Mecânico, Porto Alegre, 10 x R$ 169,90), sem marca de gratuidade. «Bolsas de estudos» técnicas 2027/1 (senairs.org.br/bolsas): inscrições de 02/10 a 08/11/2026, com prova on-line (fora pela regra das provas). Procurar: o edital do Qualifica Indústria 2027 (janeiro) e se ele ou as escolas publicam turmas com datas; Carretas do Saber (senairs.org.br/programa-carretas-do-saber), com inscrição pelas prefeituras."
-  },
-  {
-   "nome": "Programa Autonomia e Renda Petrobras – editais (todos os estados)",
-   "url": "https://autonomiaerenda.com.br/editais",
-   "tipo": "editais",
-   "local": "BR",
-   "regiao": "",
-   "cidade": "",
-   "entidade": "Petrobras com FAIFSul/institutos federais e Firjan SESI/SENAI",
-   "nota": "A lista é montada por JavaScript (Next.js): ler no Chrome. Cada edital é um botão; os que dizem «Inscrições abertas» mostram, ao abrir, o link «Inscreva-se» e o PDF do edital (faifsul.org ou firjan.com.br; ler com fetch e o leitor de PDF em JS ou pelo GitHub com pdftotext, nunca abrir numa aba). Cursos gratuitos com bolsa, sorteio eletrônico, 18+, prioridade para renda de até meio salário mínimo e moradores dos municípios da Petrobras. Já publicados (28/11/2026): FAIFSul 169/2026 (IFSul Sapucaia do Sul) e Firjan 043.2026 (RS) e 042.2026 (PR). Também publicados a 28/11: Firjan 044.2026 (SP, São José dos Campos) e 045.2026 (MG, Betim). Um curso por turma (curso + unidade + turno); escolaridade por curso só se o edital a disser."
-  }
- ]
+  "_sobre": "Fontes oficiais que o GitHub não consegue ler (recusa, bloqueio, Instagram). A tarefa diária «Projeto Social – fontes no navegador» lê-as no Chrome do responsável, junto com as pendências abertas de sites que recusaram o acesso automático. Regra T10 do REGRAS.md (26/11/2026). Para juntar uma fonte: uma linha nova em «fontes». tipo: noticias (página de notícias), editais (página de editais), instagram (perfil de OSC aprovada), lista (lista de turmas/cursos). Antes de ler, ligar a VPN do Brasil no Chrome (extensão Urban VPN, país Brazil): vários sites do governo só aceitam IP do Brasil (pedido do responsável, 26/11/2026).",
+  "fontes": [
+    {
+      "nome": "SENAI Sergipe – Matrícula Web (turmas abertas)",
+      "url": "https://app.fies.org.br/MatriculaWebSENAI/Cursos",
+      "tipo": "lista",
+      "local": "BR-SE",
+      "regiao": "Sergipe",
+      "cidade": "",
+      "entidade": "SENAI Sergipe",
+      "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju)."
+    },
+    {
+      "nome": "FADEX – editais com inscrições abertas (Acredita no Primeiro Passo, PI e MA)",
+      "url": "https://www.fadex.org.br/editais?prazo=abertos",
+      "tipo": "lista",
+      "local": "BR-PI",
+      "regiao": "Piauí",
+      "cidade": "",
+      "entidade": "FADEX (Fundação de apoio da UFPI), com o Governo do Piauí (SETRE) e o IFMA",
+      "nota": "Recusa o GitHub (erro 405). Interessam os «Processos seletivos» de participantes do programa «Acredita no Primeiro Passo» (cursos presenciais para quem está no CadÚnico, no Piauí e no Maranhão). Cada edital tem página própria com datas e o botão «Baixar o edital»; o texto do PDF pode ler-se na página (descompactar os fluxos do PDF). Já tratados a 27/11/2026: Edital 29/2026 (Qualifica Piauí, fluxo contínuo, criado no site); Edital 30/2026 (Caxias/MA, PDF sem texto: auditoria do ChatGPT); Editais 31 a 38/2026 (litoral do Piauí, encerrados a 20/11)."
+    },
+    {
+      "nome": "Seduc Piauí – editais (Mais Formação, Mais Renda; Mulheres Mil)",
+      "url": "https://seduc.pi.gov.br/editais",
+      "tipo": "editais",
+      "local": "BR-PI",
+      "regiao": "Piauí",
+      "cidade": "",
+      "entidade": "Secretaria da Educação do Piauí (Seduc PI)"
+    },
+    {
+      "nome": "Cagece Capacita / Governo do Ceará (notícias)",
+      "url": "https://www.ce.gov.br/?s=cagece+capacita",
+      "tipo": "noticias",
+      "local": "BR-CE",
+      "regiao": "Ceará",
+      "cidade": "Fortaleza",
+      "entidade": "Cagece (Cagece Capacita)"
+    },
+    {
+      "nome": "Prefeitura de Boa Vista (notícias)",
+      "url": "https://boavista.rr.gov.br/noticias",
+      "tipo": "noticias",
+      "local": "BR-RR",
+      "regiao": "Roraima",
+      "cidade": "Boa Vista",
+      "entidade": "Prefeitura de Boa Vista",
+      "nota": "26/11/2026: não abriu nem com a VPN do Brasil (página de erro); conferir se o endereço mudou."
+    },
+    {
+      "nome": "Prefeitura de Teresina (notícias)",
+      "url": "https://www.teresina.pi.gov.br/noticias/",
+      "tipo": "noticias",
+      "local": "BR-PI",
+      "regiao": "Piauí",
+      "cidade": "Teresina",
+      "entidade": "Prefeitura de Teresina",
+      "nota": "Site WordPress: a pesquisa /wp-json/wp/v2/posts?search=cursos funciona no Chrome (pedido da mesma origem). A Fundação Wall Ferraz e o SENAI fazem cursos no Balcão do Trabalhador (Centro)."
+    },
+    {
+      "nome": "Prefeitura de Aracaju (notícias)",
+      "url": "https://www.aracaju.se.gov.br/noticias",
+      "tipo": "noticias",
+      "local": "BR-SE",
+      "regiao": "Sergipe",
+      "cidade": "Aracaju",
+      "entidade": "Prefeitura de Aracaju",
+      "nota": "Abre com a VPN do Brasil. Ignorar capacitações de servidores (Esgap)."
+    },
+    {
+      "nome": "Prefeitura de São Luís (notícias)",
+      "url": "https://www.saoluis.ma.gov.br/noticias",
+      "tipo": "noticias",
+      "local": "BR-MA",
+      "regiao": "Maranhão",
+      "cidade": "São Luís",
+      "entidade": "Prefeitura de São Luís",
+      "nota": "Abre com a VPN do Brasil (www.saoluis.ma.gov.br/portal)."
+    },
+    {
+      "nome": "Governo de Sergipe (notícias)",
+      "url": "https://www.se.gov.br/noticias",
+      "tipo": "noticias",
+      "local": "BR-SE",
+      "regiao": "Sergipe",
+      "cidade": "",
+      "entidade": "Governo de Sergipe",
+      "nota": "A página inicial (www.se.gov.br/agencia) só mostra destaques; usar a pesquisa de notícias do portal com «cursos» e «qualificação»."
+    },
+    {
+      "nome": "Governo do Tocantins (notícias)",
+      "url": "https://www.to.gov.br/noticias",
+      "tipo": "noticias",
+      "local": "BR-TO",
+      "regiao": "Tocantins",
+      "cidade": "",
+      "entidade": "Governo do Tocantins",
+      "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias."
+    },
+    {
+      "nome": "SESI Acre – Nova EJA Profissionalizante",
+      "url": "https://www.sesiac.org.br/educacao/educacao-basica/educacao-de-jovens-e-adultos-nova-eja-profissionalizante.html",
+      "tipo": "noticias",
+      "local": "BR-AC",
+      "regiao": "Acre",
+      "cidade": "Rio Branco",
+      "entidade": "SESI Acre",
+      "nota": "A página diz «100% gratuito» mas não tem período de inscrição; procurar no site do SESI AC (notícias, comunicados) a frase oficial das inscrições abertas."
+    },
+    {
+      "nome": "Fundação Esperança – FÉ (Instagram)",
+      "url": "https://www.instagram.com/fundacaoesperancabarreiras/",
+      "tipo": "instagram",
+      "local": "BR-BA",
+      "regiao": "Bahia",
+      "cidade": "Barreiras",
+      "entidade": "Fundação Esperança – FÉ"
+    },
+    {
+      "nome": "Associação Central de Cidadania (Instagram)",
+      "url": "https://www.instagram.com/accidadania/",
+      "tipo": "instagram",
+      "local": "BR-BA",
+      "regiao": "Bahia",
+      "cidade": "Serrinha",
+      "entidade": "Associação Central de Cidadania"
+    },
+    {
+      "nome": "MOC – Movimento de Organização Comunitária (Instagram)",
+      "url": "https://www.instagram.com/moc_movimento/",
+      "tipo": "instagram",
+      "local": "BR-BA",
+      "regiao": "Bahia",
+      "cidade": "Feira de Santana",
+      "entidade": "MOC – Movimento de Organização Comunitária"
+    },
+    {
+      "nome": "OELA – Oficina Escola de Lutheria da Amazônia (Instagram)",
+      "url": "https://www.instagram.com/oelabrasil/",
+      "tipo": "instagram",
+      "local": "BR-AM",
+      "regiao": "Amazonas",
+      "cidade": "Manaus",
+      "entidade": "OELA – Oficina Escola de Lutheria da Amazônia"
+    },
+    {
+      "nome": "SENAI DF – Gratuidade Regimental (cursos e editais)",
+      "url": "https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php",
+      "tipo": "lista",
+      "local": "BR-DF",
+      "regiao": "Distrito Federal",
+      "cidade": "",
+      "entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+      "nota": "O site sistemafibra.org.br não responde ao GitHub. Os editais estão em https://www.sistemafibra.org.br/senai/editais/gratuidade/edital-gratuidade (um por trimestre; o PDF tem a lista de turmas nos Anexos I e II). Edital 01/2027 (inscrições de 17/11/2026 a 15/03/2027) já criado a 27/11/2026 como curso geral. Quando sair o edital seguinte (02/2027), criar outro curso geral com as frases do novo edital e fechar o anterior. Regra M12: contar as linhas Escola/Turno de todas as tabelas de cursos (a 27/11: 260 em 80 cursos) e escrever em «Turmas abertas (cartão geral)» e «Turmas contadas em» do C-6cbf89e6."
+    },
+    {
+      "nome": "Senac EAD – Programa Senac de Gratuidade (cursos a distância, vagas por estado)",
+      "url": "https://www.ead.senac.br/gratuito/",
+      "tipo": "lista",
+      "local": "online",
+      "regiao": "",
+      "cidade": "",
+      "entidade": "Senac EAD (Programa Senac de Gratuidade)",
+      "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12)."
+    },
+    {
+      "nome": "Senac São Paulo – bolsas integrais do Programa Senac de Gratuidade",
+      "url": "https://www.sp.senac.br/bolsas-de-estudo/cursos-com-bolsa",
+      "tipo": "lista",
+      "local": "BR-SP",
+      "regiao": "São Paulo",
+      "cidade": "",
+      "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+      "nota": "O site recusa o GitHub (403). Há um cartão geral (C-bddefc48, decisão do responsável de 27/11). Conferir que a página https://www.sp.senac.br/bolsas-de-estudo continua a dizer «Sem taxas de matrícula e gratuitos…» e «São preenchidas por ordem de inscrição, sem provas e taxas»; se mudar, pôr o cartão em Rever. A API do site (ver LEIAME, «Senac São Paulo») dá as turmas uma a uma, para quando se decidir publicá-las. Regra M12: a cada leitura, contar as turmas com inscrição de bolsa aberta e escrever o número em «Turmas abertas (cartão geral)» e a data em «Turmas contadas em» (linha do C-bddefc48)."
+    },
+    {
+      "nome": "SENAI-SP – cursos livres gratuitos (Gratuidade Regimental)",
+      "url": "https://www.sp.senai.br/cursos/cursos-livres/0?gratuito=1",
+      "tipo": "lista",
+      "local": "BR-SP",
+      "regiao": "São Paulo",
+      "cidade": "",
+      "entidade": "SENAI São Paulo (Gratuidade Regimental)",
+      "nota": "Cartão geral C-97c84bf3 (27/11). A lista e as perguntas frequentes abrem no GitHub; as turmas vêm de um POST a /cursosturmas/ (nomeCurso, cursoId, escolaId, estrategia, bolsa=1, gratuito=1, turno=0, pos=0) que recusa o GitHub (403) e só funciona no Chrome. A distância: filtro modalidade=3 (121 cursos a 27/11, autoinstrucionais, «21 dias a partir da data de inscrição»); falta confirmar se qualquer pessoa do Brasil se pode inscrever antes de os pôr como on-line."
+    },
+    {
+      "nome": "Senac Rio de Janeiro – Programa Senac de Gratuidade (turmas)",
+      "url": "https://psg.rj.senac.br/Ext/Vagas.aspx",
+      "tipo": "lista",
+      "local": "BR-RJ",
+      "regiao": "Rio de Janeiro",
+      "cidade": "",
+      "entidade": "Senac Rio de Janeiro (Programa Senac de Gratuidade)",
+      "nota": "Recusa o GitHub («Solicitação rejeitada»). Cartão geral C-16e96bdf. A lista tem uma linha por curso e unidade; o botão «Inscrição» é um __doPostBack que abre o calendário (turma, início e fim, horário, vagas PSG, período de inscrição «dd/mm - dd/mm» e data do resultado). Os pedidos têm de ser feitos em cadeia, cada um com o __VIEWSTATE da resposta anterior (com o mesmo __VIEWSTATE as respostas vêm trocadas). Regra M12: contar as turmas com inscrição aberta hoje e escrever em «Turmas abertas (cartão geral)» e «Turmas contadas em»; conferir que a página continua a dizer «conceder qualificação profissional gratuita» e «por ordem de inscrição»."
+    },
+    {
+      "nome": "Senac RJ + Governo do Estado (PROPAG) – cursos técnicos gratuitos",
+      "url": "https://www.rj.senac.br/curso-tecnico-gratuito/turmas",
+      "tipo": "lista",
+      "local": "BR-RJ",
+      "regiao": "Rio de Janeiro",
+      "cidade": "",
+      "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
+      "nota": "Recusa o GitHub. As turmas estão num «var DATA = [...]» dentro da página (u=unidade, c=curso, i=início, p=S subsequente / C concomitante). Cartão C-65877a6d só para a subsequente (prazo = véspera do início). Quando aparecerem turmas novas com início futuro, atualizar o prazo, o início e a contagem (M12); a concomitante fechou a 30/10/2026."
+    },
+    {
+      "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",
+      "url": "https://www.caminhodacapacitacao.sp.gov.br/",
+      "tipo": "lista",
+      "local": "BR-SP",
+      "regiao": "São Paulo",
+      "cidade": "",
+      "entidade": "Fundo Social de São Paulo (Governo do Estado), programa Caminho da Capacitação",
+      "nota": "A página lista os ciclos («34º Ciclo - 07/12/2026 Grande SP»). Quando aparecer um ciclo novo, criar o cartão desse ciclo (prazo = véspera do início) como o C-3328009c. A lista de cursos e municípios só aparece depois de entrar com CPF em cursofussp.sp.gov.br: não entrar em nome de ninguém."
+    },
+    {
+      "nome": "Senac Minas – Programa Senac de Gratuidade (API das inscrições abertas)",
+      "url": "https://www.mg.senac.br/psg",
+      "tipo": "lista",
+      "local": "BR-MG",
+      "regiao": "Minas Gerais",
+      "cidade": "",
+      "entidade": "Senac em Minas (Programa Senac de Gratuidade)",
+      "nota": "No Chrome, na página mg.senac.br/psg: fetch('/o/curso-aggregator-headless/v1.0/cidades-unidades') dá as 37 unidades; para cada uma, fetch('/o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2?pageSize=100&page=1&tipoDeGratuidade=2&unidade=ID') dá os cursos PSG com inscrição aberta (tipoDeGratuidade=1 são os pagos). Fazer os pedidos em paralelo (em série o Chrome trava). A 28/11 não havia nenhum. Quando houver, criar um cartão geral com a contagem (M12)."
+    },
+    {
+      "nome": "Senac Paraná – Programa Senac de Gratuidade (editais e anexos em PDF)",
+      "url": "https://www.pr.senac.br/cursos/contratos/2027_01/Anexo_IV_PSG_2027-1.pdf",
+      "tipo": "pdf",
+      "local": "BR-PR",
+      "regiao": "Paraná",
+      "cidade": "",
+      "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+      "nota": "O site pr.senac.br recusa o GitHub (403) e, com a VPN, as páginas de cursos dão «An error occurred on the server.»; os PDFs abrem. NÃO abrir o PDF numa aba (T18): numa página de pr.senac.br (mesmo a de erro), fetch('/cursos/contratos/2027_01/<ficheiro>') e ler com o leitor de PDF em JavaScript (as strings vêm em texto simples, sem mapas ToUnicode). Ficheiros do 1.º semestre de 2027: Edital_PSG_2027-1.pdf e Anexo_IV_PSG_2027-1.pdf (edital 004/2026, 100% PSG, 11 turmas) e Edital_misto_2027-1.pdf e Anexo_IV_misto_2027-1.pdf (edital 003/2026, 2 vagas gratuitas por turma, 68 turmas; as especializações técnicas pedem o Técnico em Enfermagem concluído e ficam fora). Inscrições até 12/03/2027 (matrículas até 26/02/2027). 15 cursos e 73 turmas criados a 28/11/2026. Ver se o anexo mudou (turmas novas ou retiradas) e, a partir de abril de 2027, procurar 2027_02/Edital_PSG_2027-2.pdf e Anexo_IV_PSG_2027-2.pdf (o de 2026/2 saiu a 12/05/2026)."
+    },
+    {
+      "nome": "SENAI Rio Grande do Sul – cursos gratuitos (Qualifica Indústria, bolsas técnicas, Carretas do Saber)",
+      "url": "https://www.senairs.org.br/cursos-gratuitos",
+      "tipo": "editais",
+      "local": "BR-RS",
+      "regiao": "Rio Grande do Sul",
+      "cidade": "",
+      "entidade": "SENAI Rio Grande do Sul",
+      "nota": "senairs.org.br recusa o GitHub (403); abre no Chrome com a VPN. Visto a 28/11/2026: «Qualifica Indústria» (senairs.org.br/qualifica-industria; edital_qualifica_industria_2026.pdf, lido com fetch e o leitor de PDF em JS, T18): 1.843 vagas gratuitas em 2026 (oferta de 01/01 a 31/12/2026), mais de 18 anos e autodeclaração de baixa renda, matrícula na unidade; o anexo lista escola, curso, horas e vagas, mas NÃO tem datas de turma (as datas são divulgadas pelas escolas), por isso nada foi criado. No catálogo cursos.senairs.org.br as turmas mostram preço (ex.: Ajustador Mecânico, Porto Alegre, 10 x R$ 169,90), sem marca de gratuidade. «Bolsas de estudos» técnicas 2027/1 (senairs.org.br/bolsas): inscrições de 02/10 a 08/11/2026, com prova on-line (fora pela regra das provas). Procurar: o edital do Qualifica Indústria 2027 (janeiro) e se ele ou as escolas publicam turmas com datas; Carretas do Saber (senairs.org.br/programa-carretas-do-saber), com inscrição pelas prefeituras."
+    },
+    {
+      "nome": "Programa Autonomia e Renda Petrobras – editais (todos os estados)",
+      "url": "https://autonomiaerenda.com.br/editais",
+      "tipo": "editais",
+      "local": "BR",
+      "regiao": "",
+      "cidade": "",
+      "entidade": "Petrobras com FAIFSul/institutos federais e Firjan SESI/SENAI",
+      "nota": "A lista é montada por JavaScript (Next.js): ler no Chrome. Cada edital é um botão; os que dizem «Inscrições abertas» mostram, ao abrir, o link «Inscreva-se» e o PDF do edital (faifsul.org ou firjan.com.br; ler com fetch e o leitor de PDF em JS ou pelo GitHub com pdftotext, nunca abrir numa aba). Cursos gratuitos com bolsa, sorteio eletrônico, 18+, prioridade para renda de até meio salário mínimo e moradores dos municípios da Petrobras. Já publicados (28/11/2026): FAIFSul 169/2026 (IFSul Sapucaia do Sul) e Firjan 043.2026 (RS) e 042.2026 (PR). Também publicados a 28/11: Firjan 044.2026 (SP, São José dos Campos) e 045.2026 (MG, Betim). Um curso por turma (curso + unidade + turno); escolaridade por curso só se o edital a disser."
+    },
+    {
+      "nome": "Qualifica PE (SEDEPE) – programas e cursos disponíveis",
+      "url": "https://qualifica.sedepe.pe.gov.br/programas_disponiveis_publico/",
+      "tipo": "lista",
+      "local": "BR-PE",
+      "regiao": "Pernambuco",
+      "cidade": "",
+      "entidade": "Secretaria de Desenvolvimento Profissional e Empreendedorismo de Pernambuco (Qualifica PE)",
+      "nota": "Página pública, sem login (a inicial pede CPF: não usar). Lista os programas abertos; cada cartão abre /municipios_disponiveis_publico/ (no Chrome: chamar a função nm_gp_submit5 do cartão), com os municípios e os cursos, ou «Nenhum curso disponível no momento». A 29/11/2026 havia três programas (oficinas de até 4 h para mulheres nos Centros de Qualificação da Mulher de Recife, Igarassu, Caruaru e Serra Talhada; oficinas do SEBRAE de 2 a 4 h; Escola do Trabalhador 4.0, EAD nacional) e nenhum curso aberto. Interessam os cursos de formação profissional (as etapas do Qualifica PE com milhares de vagas); oficinas de poucas horas só com decisão do responsável."
+    }
+  ]
 }

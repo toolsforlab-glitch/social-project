@@ -134,6 +134,13 @@
       "feito": ""
     },
     {
+      "data": "2027-01-05",
+      "titulo": "EJA da rede estadual de Goiás: matrícula nas escolas a partir de 05/01 (com as cidades)",
+      "tarefa": "O pedido de vaga on-line da Matrícula 2027/1 de Goiás fechou a 30/11/2026; a partir de 05/01/2027 a matrícula é feita direto nas escolas. Ver se a Seduc GO publica a página de matrícula da EJA 2027 (a de 2026 é https://goias.gov.br/educacao/?p=665231, com a «Relação das Unidades Escolares que oferecem Educação de Jovens e Adultos a Distância – EJATEC» e as unidades de Goiânia). Se houver, criar ou atualizar o curso da EJA de Goiás (C-fc3ce992) com as datas e com a coluna Cidade = os municípios dessas tabelas, lidos no Chrome (M14; os nomes têm de ser conferidos na página, não num resumo). Pendência de 29/11/2026: o curso estava sem cidade.",
+      "precisa_do_responsavel": false,
+      "feito": ""
+    },
+    {
       "data": "2027-01-06",
       "titulo": "EJA Bahia 2027",
       "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.",

@@ -269,10 +269,14 @@
     x = String(x || "").replace(/\s+/g, " ").trim().replace(/[.;,]\s*$/, "");
     return x.charAt(0).toUpperCase() + x.slice(1);
   }
-  // um requisito por linha: separa por «;», por fim de frase e antes dos rótulos da fonte («Requisito de Idade:»,
+  // um requisito por linha: separa por linhas, por «;», por fim de frase e antes dos rótulos da fonte («Requisito de Idade:»,
   // «Escolaridade mínima:», «Idade maior ou igual…»), sem apagar nenhuma palavra
   function partesDe(texto) {
     return String(texto || "")
+      // uma linha da fonte é um requisito; tira a numeração do início («1)», «2.», «a)») para não ficar solta
+      .replace(/\s*\n+\s*/g, "; ")
+      .replace(/(^|;\s*)(?:\d{1,2}|[a-e])[).]\s+/g, "$1")
+      .replace(/\s+(?:\d{1,2})\)\s+(?=[A-ZÀ-Ú])/g, "; ")
       .replace(/\s+(?=Requisito\s+(?:de\s+idade|espec[íi]fico)\s*:)/gi, "; ")
       .replace(/(Requisito\s+de)\s+(Idade)/gi, "$1\u0001$2")  // «Requisito de Idade:» fica junto
       .replace(/([^;\s])\s+(?=(?:Escolaridade|Idade)(?:\s+m[íi]nima)?\s*:)/g, "$1; ")

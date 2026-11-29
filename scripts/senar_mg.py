@@ -24,9 +24,9 @@ import datetime
 import json
 import re
 import sys
+import time
 import unicodedata
 import urllib.parse
-from concurrent.futures import ThreadPoolExecutor
 
 from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim, texto_de_html
 from comum import baixar
@@ -60,16 +60,22 @@ def titulo(s):
 
 
 def ler_pagina(n):
-    d = json.loads(baixar(DADOS.format(n), timeout=60).decode("utf-8", "replace"))
-    return d.get("total") or 0, d.get("items") or []
+    """Uma página de cada vez e com pausa: o site corta a ligação quando recebe muitos pedidos juntos."""
+    for tentativa in range(3):
+        try:
+            d = json.loads(baixar(DADOS.format(n), timeout=60).decode("utf-8", "replace"))
+            return d.get("total") or 0, d.get("items") or []
+        except Exception:  # noqa: BLE001
+            if tentativa == 2:
+                raise
+            time.sleep(10)
 
 
 def ler_agenda():
-    total, primeiros = ler_pagina(1)
-    paginas = (total + 9) // 10
-    with ThreadPoolExecutor(6) as ex:
-        resto = list(ex.map(lambda n: ler_pagina(n)[1], range(2, paginas + 1)))
-    itens = primeiros + [i for lst in resto for i in lst]
+    total, itens = ler_pagina(1)
+    for n in range(2, (total + 9) // 10 + 1):
+        time.sleep(0.5)
+        itens += ler_pagina(n)[1]
     turmas = []
     for it in itens:
         t = it.get("Item2") or {}

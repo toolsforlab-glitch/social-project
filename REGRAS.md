@@ -8,6 +8,8 @@ Lista única. Uma regra nova entra **primeiro aqui**, com a data e o código que
 
 **Índice**: 1. Fontes (F) · 2. Quando um curso entra (I) · 3. Quando fica fora (E) · 4. Como se mostra (M) · 5. Como se trabalha (T): 5a decisões, 5b procura, 5c navegador e sites que bloqueiam, 5d segurança e qualidade, 5e rotina do trabalho manual · 6. Práticas em uso, por confirmar · 7. Lista de verificação de um curso novo · Numeração antiga
 
+Foco do site: só cursos e formações; as notícias do setor social saíram a 29/11 (decisão do responsável: «vamos focar no serviço de cursos e formação»).
+
 Nome do site: **Estude de Graça**, com o subtítulo «Cursos, oficinas e formações gratuitas perto de você» (decisão do responsável, 29/11; aba «Configuração» da planilha). A palavra «curso» fica no menu e nos títulos das páginas («Cursos e oficinas»), porque é a que as pessoas procuram.
 
 ## 1. Quem pode ser fonte

@@ -8,7 +8,7 @@ O que corre, quando, e de onde vêm os cursos de cada estado. As regras estão e
 
 | Rotina | Quando (hora de Fortaleza) | O que faz |
 |---|---|---|
-| **Notícias do dia** (`noticias.yml`) | todos os dias, 06:17; reserva às 10:17 | Notícias do site (Claude) → turmas e listas oficiais (código, ver secção 2) → matrícula dos editais novos → notícias oficiais (código) e verificação das novas (Claude) → editais do Senac MA e afins (Claude) → Cetam → catálogos on-line (resumo) → gera, testa (T11) e publica o site |
+| **Cursos do dia** (`noticias.yml`; antes «Notícias do dia», sem notícias desde 29/11/2026) | todos os dias, 06:17; reserva às 10:17 | turmas e listas oficiais (código, ver secção 2) → matrícula dos editais novos → notícias oficiais (código) e verificação das novas (Claude) → editais do Senac MA e afins (Claude) → Cetam → catálogos on-line (resumo) → gera, testa (T11) e publica o site |
 | **Cursos e resumo da semana** (`semanal.yml`) | segundas, 05:23; reserva às 11:23 | Pesquisa de cursos novos (Claude) → catálogos sob demanda → verificação de todos os cursos (Claude) → unidades → arquivar o que terminou → guias «Antes de começar» → turmas → site → WhatsApp, cartaz e newsletter → publica |
 | **Atualizar o site** (`site.yml`) | quando muda o aspeto do site, ou à mão | Turmas do Senac CE e Centec → unidades → gera o site → auditoria dos requisitos (só avisa) → publica |
 | **Rodar um passo** (`verificar.yml`) | à mão | Corre um só script (lista no próprio ficheiro) e publica o site |

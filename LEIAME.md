@@ -31,7 +31,7 @@ Procedimento para cursos novos: `verificar.py` classifica o destino de cada curs
 | Aba | Para quê |
 |---|---|
 | Cursos | Todos os cursos. A coluna **Estado** decide o que aparece no site |
-| Notícias | Notícias do setor social escolhidas todos os dias |
+| Notícias | Antiga lista de notícias do setor social; já não é usada (as notícias saíram do site a 29/11/2026) |
 | Propostas de parceiros | O que as organizações enviam pelo formulário. Mudar o Estado para **Aceite** cria o curso |
 | Métricas | Uma linha por semana |
 | Pesquisas de cursos, Sites de confiança, Locais, Fontes de notícias, Temas, Necessidades, Perfis | As regras das rotinas: o que procurar, onde, e o que as pessoas podem escolher no site |
@@ -45,7 +45,7 @@ Para trabalhar sem a planilha (testes), `MODO_LOCAL=1` usa a cópia em `dados_lo
 
 | Rotina | Quando | O que faz |
 |---|---|---|
-| **Notícias do dia** (`noticias.yml`) | Todos os dias, 09:17 UTC | Escolhe e resume as notícias, trata propostas aceites e atualiza o site |
+| **Cursos do dia** (`noticias.yml`, antes «Notícias do dia») | Todos os dias, 09:17 UTC | Lê as fontes de cursos, trata propostas aceites e atualiza o site (as notícias do setor social saíram a 29/11/2026) |
 | **Cursos e resumo da semana** (`semanal.yml`) | Segundas, 08:23 UTC | Pesquisa cursos → verifica cada página e escreve o passo a passo de inscrição → verifica as organizações → propostas de parceiros → site → texto do WhatsApp, cartaz em PDF com QR code e newsletter |
 | **Atualizar o site** (`site.yml`) | Quando muda a pasta `site/`, ou à mão depois de editar a planilha | Lê as turmas do Senac e volta a gerar as páginas a partir da planilha |
 
@@ -136,6 +136,8 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 - **Pendências para verificar** (aba na planilha, regra do responsável desde 22/11/2026). Sempre que aparece um problema que uma pessoa tem de ver (uma fonte oficial que não abre, uma lista que veio vazia, um link de inscrição fora do site oficial, uma notícia sem prazo), fica uma linha na aba “Pendências para verificar” com o problema, o que verificar e os links. As rotinas fazem isso sozinhas (`registar_pendencia` em `base.py`, usada por `senac_ma.py`, `turmas.py`, `centec.py`, `bradesco.py` e `sebrae.py`) e não repetem uma pendência aberta com o mesmo link: só atualizam “Visto pela última vez”. Quando o responsável marca “Feito”, a próxima falha da mesma fonte abre uma linha nova. O e-mail semanal diz quantas estão abertas.
 
 ## Nome «Estude de Graça» e formatos curtos (29/11/2026)
+
+- **Notícias retiradas** (pedido do responsável, 29/11: «vamos focar no serviço de cursos e formação»): saíram o passo «Escolher e resumir as notícias» (`noticias.py`, apagado), a página `noticias.html`, o ficheiro `dados/noticias.json` e a secção de notícias do e-mail semanal. A rotina diária chama-se agora «Cursos do dia» (o ficheiro continua `noticias.yml`, porque o `vez.py` e as tarefas agendadas usam esse nome). O leitor de notícias oficiais de prefeituras e governos (`noticias_oficiais.py`) fica, porque serve para achar cursos.
 
 - **Nome** (decisão do responsável, 29/11): «Estude de Graça», com o subtítulo «Cursos, oficinas e formações gratuitas perto de você». Vem da aba «Configuração» (nome, nome_provisorio = NÃO, slogan); o menu e os títulos das páginas dizem «Cursos e oficinas». A contagem passou a «N oportunidades com inscrições abertas (em M resultados)».
 - **Oficinas, workshops e minicursos** (regra I11): entram com 4 horas ou mais, provadas pela carga horária da fonte ou pelas horas de início e de fim («das 8h às 12h») escritas na coluna Duração. Sem prova, o curso não vai para o site e `construir_site.py` abre uma pendência («… sem 4 horas provadas»). Código: `formato_curto`, `horas_formato_curto` e `formato_curto_valido` em `base.py`, chamados por `curso_no_site`. O leitor de notícias oficiais (`noticias_oficiais.py`) e a pesquisa semanal (`cursos.py`, regra 4f) procuram também oficinas, workshops, minicursos e treinamentos gratuitos.

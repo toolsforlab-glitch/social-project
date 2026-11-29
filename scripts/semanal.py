@@ -296,7 +296,7 @@ def main():
     if lista and (noticias or ultimos or novos):
         try:
             campanha = brevo("POST", "/emailCampaigns", {
-                "name": f"Newsletter {data}", "subject": f"{cfg['nome']}: cursos e oficinas gratuitos e notícias da semana",
+                "name": f"Newsletter {data}", "subject": f"{cfg['nome']}: cursos e oficinas gratuitos da semana",
                 "sender": remetente, "htmlContent": news, "recipients": {"listIds": [int(lista)]}})
             brevo("POST", f"/emailCampaigns/{campanha['id']}/sendNow", {})
             print("Newsletter enviada.")

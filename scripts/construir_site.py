@@ -18,7 +18,6 @@ from paginas import destino_fixo, ler_destino
 PAGINAS = {
     "index.html": ("inicio", "{nome}: cursos, oficinas e formações gratuitas"),
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
-    "noticias.html": ("noticias", "Notícias do setor social | {nome}"),
     "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
     "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
@@ -336,20 +335,8 @@ def exportar_dados(base, cfg):
             print("aviso: pendência de formato curto não registada:", e)
     gravar_json("docs/dados/cursos.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "cursos": cursos})
 
-    temas = cfg["noticias"]["temas"]
-    dias = collections.OrderedDict()
-    noticias = sorted((r for r in base.tabela("Notícias") if visivel(r.get("Estado"), cfg) and r.get("Data")
-                       and (r.get("Região") or "").strip() == "Brasil"),  # o site só mostra notícias do Brasil
-                      key=lambda r: r["Data"], reverse=True)
-    for r in noticias:
-        dias.setdefault(r["Data"][:10], []).append({
-            "titulo": r.get("Título", ""), "resumo": r.get("Resumo", ""),
-            "tema": r.get("Tema") if r.get("Tema") in temas else None, "regiao": r.get("Região", ""),
-            "fonte": r.get("Fonte", ""), "idioma_original": r.get("Idioma original", ""), "link": r.get("Link", ""),
-        })
-    lista_dias = [{"data": d, "itens": i} for d, i in list(dias.items())[: cfg["noticias"]["dias_guardados"]]]
-    gravar_json("docs/dados/noticias.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "dias": lista_dias})
-    return len(cursos), sum(len(d["itens"]) for d in lista_dias)
+    # as notícias do setor social saíram do site a 29/11/2026 (pedido do responsável: focar nos cursos)
+    return len(cursos), 0
 
 
 def main():
@@ -451,7 +438,10 @@ def main():
     lugares = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
     paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares)
     print(f"Páginas por lugar: {len(lugares)} (estados, cidades com {paginas_lugar.MIN_CURSOS_CIDADE}+ cursos, on-line e índice).")
-    print(f"Site gerado em docs/: {n_cursos} cursos e {n_noticias} notícias visíveis.")
+    for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
+        if os.path.exists(os.path.join(docs, antigo)):
+            os.remove(os.path.join(docs, antigo))
+    print(f"Site gerado em docs/: {n_cursos} cursos visíveis.")
     return 0
 
 

@@ -1,4 +1,4 @@
-name: Notícias do dia
+name: Cursos do dia
 
 on:
   schedule:
@@ -52,8 +52,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
 
-      - name: Escolher e resumir as notícias
-        run: cd scripts && python3 noticias.py
+      # As notícias do setor social saíram do site a 29/11/2026 (pedido do responsável: focar nos cursos e formações).
+      # O leitor de notícias oficiais de prefeituras e governos (noticias_oficiais.py) fica: serve para achar cursos.
 
       - name: Propostas de parceiros aceitas
         if: ${{ always() }}

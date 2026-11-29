@@ -977,7 +977,9 @@
       var lista = cs.map(function (x) {
         var det = [x.cidade, turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,
                    x.inicio ? "aulas começam em " + dataCurtaG(x.inicio) : ""].filter(Boolean);
-        return '<li id="' + idCartao(x, todos.indexOf(x)) + '"><strong>' + esc(x.titulo) + "</strong>" +
+        var soUm = cs.every(function (y) { return y.titulo === x.titulo; });
+        if (soUm && x.cidade) det = det.filter(function (d) { return d !== x.cidade; });
+        return '<li id="' + idCartao(x, todos.indexOf(x)) + '"><strong>' + esc(soUm ? (x.cidade || x.titulo) : x.titulo) + "</strong>" +
           (det.length ? '<br><span class="discreto">' + esc(det.join(" · ")) + "</span>" : "") +
           (x.descricao ? '<details class="grupo-descricao"><summary>Sobre este curso</summary>' + descricaoHtml(x, false) + "</details>" : "") + "</li>";
       }).join("");
@@ -985,19 +987,29 @@
       if (porAbrir(c)) b = { rotulo: "Ver a página oficial", nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };
       var verif = cs.map(function (x) { return x.verificado_em || ""; }).filter(Boolean).sort()[0] || "";
       var cidadeComum = comuns(function (x) { return x.cidade || ""; });
-      return '<li class="curso grupo"><h2>' + cs.length + " cursos" + (cidadeComum ? " em " + esc(cidadeComum) : "") + " com a mesma inscrição</h2>" +
+      // título (29/11/2026, a pedido do responsável): o mesmo curso em várias cidades é 1 curso, não «N cursos»
+      var titulos = [], cidades = [];
+      cs.forEach(function (x) {
+        if (titulos.indexOf(x.titulo) < 0) titulos.push(x.titulo);
+        String(x.cidade || "").split(/\s*,\s*/).filter(Boolean).forEach(function (cd) { if (cidades.indexOf(cd) < 0) cidades.push(cd); });
+      });
+      var titulo = titulos.length === 1
+        ? esc(titulos[0]) + (cidades.length > 1 ? " — em " + cidades.length + " cidades" : cidadeComum ? " — " + esc(cidadeComum) : "")
+        : titulos.length + " cursos" + (cidades.length > 1 ? " em " + cidades.length + " cidades" : cidadeComum ? " em " + esc(cidadeComum) : "") +
+          ", com uma só inscrição";
+      return '<li class="curso grupo"><h2>' + titulo + "</h2>" +
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'
          : c.vagas === "ordem" ? '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' : "") +
         '<ul class="factos">' + factos.join("") + "</ul>" +
         (condicoes.length ? '<p class="condicao">' + condicoes.join(". ") + "</p>" : "") +
-        '<div class="onde grupo-cursos"><p class="onde-titulo">Cursos e cidades</p><ul>' + lista + "</ul></div>" +
+        '<div class="onde grupo-cursos"><p class="onde-titulo">' + (titulos.length === 1 ? "Cidades e turmas" : "Cursos e cidades") + "</p><ul>" + lista + "</ul></div>" +
         requisitosHtml(requisitosDe(c, null)) + antesHtml(c) +
         (c.como_me_inscrever && c.como_me_inscrever.length ? '<details class="passos"><summary>Como se inscrever</summary><ol>' +
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
-        lembrarHtml(cs.length + " cursos (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
+        lembrarHtml((titulos.length === 1 ? titulos[0] : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
         '<p class="verificado">' + (verif ? "Verificado em " + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + ". " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }

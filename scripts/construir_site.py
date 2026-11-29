@@ -364,7 +364,10 @@ def main():
 
     with open(caminho("site", "base.html"), encoding="utf-8") as f:
         modelo_base = f.read()
-    versao = str(int(time.time()))
+    # versão dos ficheiros estáticos = resumo do conteúdo: muda sempre que app.js ou estilo.css mudam (o navegador
+    # não fica com a versão antiga guardada) e só nesse caso (29/11/2026)
+    import hashlib
+    versao = hashlib.sha1(b"".join(open(caminho("site", e), "rb").read() for e in ("app.js", "estilo.css"))).hexdigest()[:10]
     # Google Analytics: só o ID G-…; o site pede consentimento antes de carregar (ver app.js)
     ga = (cfg.get("google_analytics") or "").strip()
     if not re.fullmatch(r"G-[A-Z0-9]+", ga):

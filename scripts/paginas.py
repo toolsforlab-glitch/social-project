@@ -254,6 +254,24 @@ DESTINOS_FONTES = [
         "tipo": "lista", "nome": "Senac Mato Grosso do Sul",
         "nota": "Na consulta de vagas, abra a sua cidade e procure o nome do curso. A inscrição é na unidade (o "
                 "endereço está por baixo do curso) ou pelo formulário, quando houver o botão «Matricule-se»."}),
+    # Senac SC, Senac RS, Senar SC e Senar PR (29/11/2026), como descrevem senac_sc.py, senac_rs.py, senar_sc.py e
+    # senar_pr.py
+    (r"^https://portal\.sc\.senac\.br/curso/", {
+        "tipo": "curso", "nome": "Senac Santa Catarina",
+        "nota": "Na página do curso, procure a turma da sua cidade e use o botão «Registrar Interesse» (nome, e-mail e "
+                "telefone), ou fale com a unidade."}),
+    (r"^https://www\.senacrs\.com\.br/hotsite/psg/", {
+        "tipo": "lista", "nome": "Senac RS",
+        "nota": "Na consulta de vagas, procure o nome do curso e a unidade. O botão «Inscreva-se» leva ao sistema de "
+                "inscrição do Senac RS, com o CPF; a seleção é pela ordem das inscrições."}),
+    (r"^https://sistemafaesc\.com\.br/senar/agenda-de-treinamentos/", {
+        "tipo": "lista", "nome": "Senar Santa Catarina",
+        "nota": "Na agenda, escolha a região no mapa e procure o curso. A inscrição é feita no sindicato rural indicado "
+                "na turma."}),
+    (r"^https://www\.sistemafaep\.org\.br/cursos-detalhes/", {
+        "tipo": "curso", "nome": "Senar Paraná",
+        "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade "
+                "(telefone e e-mail estão na turma)."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

@@ -610,6 +610,14 @@ Decisão do responsável (28/11): cursos só para quem trabalha no campo entram 
     de 29/11). Em «O que falta confirmar»: a agenda não diz até quando há inscrições nem se há vagas. Primeira leitura:
     291 eventos (284 por começar) em 131 municípios, 85 títulos; 14 eventos fora por serem exclusivos; **81 cursos
     publicados**.
+  - **Senar PR – `senar_pr.py`** (29/11; todos os dias, no workflow diário, sem Claude): busca
+    sistemafaep.org.br/cursos-busca/ (264 cursos) e uma página por curso (cursos-detalhes/?ETNumero=N) com «O que você vai
+    aprender», público, carga horária, vagas, pré-requisitos, materiais e o bloco «Próximos locais e turmas» (município,
+    datas, telefone e e-mail do sindicato rural, onde se faz a inscrição). Uma turma por linha do bloco, aberta até à
+    véspera do início («Por abrir» se começar daqui a mais de 60 dias). Gratuidade: «São mais de 250 cursos, na modalidade
+    presencial, todos de forma gratuita e certificada.» Fora: ATeG, Agrinho e «exclusivo para». Primeira leitura: 338
+    turmas em 144 municípios; **120 cursos publicados** (os 121 com turmas, menos um repetido).
+  - Destinos dos botões (paginas.py, DESTINOS_FONTES) para Senac SC, Senac RS, Senar SC e Senar PR, acrescentados a 29/11.
   - **Senar GO** (sistemafaeg.com.br/senar/cursos-e-treinamentos, 29/11): só catálogo, sem datas nem turmas («A inscrição
     deve ser realizada diretamente pelo Sindicato Rural do seu município»; planeamento trimestral). Não dá leitor.
   - **Senar MS** (senarms.org.br/cursos, «Próximos Cursos» por município): a página do município (municipios?municipio=…)

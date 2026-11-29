@@ -9,7 +9,7 @@ data, a frase como prova («matrícula: «…» (url)» na Evidência) e «matr�
 Por omissão só vê os cursos que entraram na base nos últimos 3 dias (rotina diária); TODOS=1 relê todos (uma vez).
 Ficam de fora os cursos com Origem «turmas» (vêm de catálogos e agendas, não de editais: a 29/11/2026 os 600 cursos novos
 do Senar fizeram o passo passar dos 10 minutos, porque os sites do Senar SP e RS não respondem ao GitHub), e o passo para
-sozinho aos 8 minutos, gravando o que já achou.
+sozinho aos 4 minutos, gravando o que já achou.
 """
 import datetime
 import os
@@ -46,8 +46,8 @@ def main():
     cache, alteracoes, vistos = {}, [], 0
     inicio = time.time()
     for r in base.tabela("Cursos"):
-        if time.time() - inicio > 8 * 60:
-            print("Matrícula: 8 minutos passados; o resto fica para a próxima corrida.", flush=True)
+        if time.time() - inicio > 4 * 60:
+            print("Matrícula: 4 minutos passados; o resto fica para a próxima corrida.", flush=True)
             break
         if (r.get("Origem") or "").strip() == "turmas":
             continue

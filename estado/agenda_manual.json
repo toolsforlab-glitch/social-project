@@ -231,6 +231,20 @@
       "tarefa": "Em maio costuma sair a chamada do Mais Formação, Mais Renda da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome e, se houver chamada aberta, criar o curso.",
       "precisa_do_responsavel": false,
       "feito": ""
+    },
+    {
+      "data": "2026-11-30",
+      "titulo": "Registar o site no Google Search Console e no Bing Webmaster Tools",
+      "tarefa": "Lembrar o responsável (só ele pode, com a conta dele): 1) no Google Search Console, adicionar a propriedade com o prefixo https://toolsforlab-glitch.github.io/social-project/ e escolher a verificação por «Tag HTML»; 2) no Bing Webmaster Tools, importar do Search Console ou verificar também por tag. Ele passa no chat só o código da tag (é público, não é segredo); o Claude põe as tags em site/base.html e publica. Depois de verificado, ele envia em cada um o sitemap https://toolsforlab-glitch.github.io/social-project/sitemap.xml. O Bing alimenta a busca do ChatGPT. Repetir o lembrete no relatório até ele dizer que fez. Se o site mudar para domínio próprio, refazer com o domínio novo.",
+      "precisa_do_responsavel": true,
+      "feito": ""
+    },
+    {
+      "data": "2026-11-30",
+      "titulo": "Chave Pix do site",
+      "tarefa": "Lembrar o responsável: decidir a chave Pix para «Como apoiar o site» (de preferência uma chave aleatória ou de CNPJ/associação, não o CPF nem o e-mail pessoal). Ele passa a chave no chat; o Claude põe-na na aba «Configuração» (pix) e publica. Repetir o lembrete no relatório até ele decidir.",
+      "precisa_do_responsavel": true,
+      "feito": ""
     }
   ]
 }

@@ -398,6 +398,24 @@ def main():
                        "<p>Achou um erro num curso, um link que não abre ou um curso que não é gratuito? Tem uma ideia para "
                        "melhorar o site ou conhece um curso gratuito que falta? Conte pelo formulário: não precisa se identificar.</p>\n"
                        f'<p><a class="botao secundario" href="{html.escape(form)}" target="_blank" rel="noopener">Mandar uma sugestão ou avisar um erro</a></p>\n') if form else ""
+    url_site = (cfg.get("url_site") or "").rstrip("/") + "/"
+
+    def montar(conteudo, titulo, descricao, ficheiro, pagina="lugar"):
+        """A página completa no modelo do site (base.html), com o endereço canónico (29/11/2026)."""
+        pagina_html = (modelo_base.replace("{{CONTEUDO}}", conteudo)
+                       .replace("{{TITULO}}", titulo)
+                       .replace("{{DESCRICAO}}", html.escape(descricao, quote=True))
+                       .replace("{{CANONICO}}", html.escape(url_site + ("" if ficheiro == "index.html" else ficheiro)))
+                       .replace("{{NOME}}", nome).replace("{{SLOGAN}}", slogan)
+                       .replace("{{PAGINA}}", pagina).replace("{{VERSAO}}", versao)
+                       .replace("{{GA}}", ga)
+                       .replace("{{LINK_APOIAR}}", ' · <a href="sobre.html#apoiar">Como apoiar o site</a>' if bloco_apoiar else "")
+                       .replace("{{LINK_SUGESTOES}}", ' · <a href="sobre.html#sugestoes">Sugestões e erros</a>' if form else ""))
+        for p in ("cursos", "antes", "encaminhar", "noticias", "numeros", "sobre"):
+            pagina_html = pagina_html.replace("{{ATUAL_%s}}" % p.upper(),
+                                              ' aria-current="page"' if p == pagina else "")
+        return pagina_html
+
     for ficheiro, (pagina, titulo) in PAGINAS.items():
         with open(caminho("site", ficheiro), encoding="utf-8") as f:
             conteudo = f.read()
@@ -407,19 +425,8 @@ def main():
                     .replace("{{PARCEIROS}}", bloco_parceiros)
                     .replace("{{APOIAR}}", bloco_apoiar)
                     .replace("{{SUGESTOES}}", bloco_sugestoes))
-        pagina_html = (modelo_base.replace("{{CONTEUDO}}", conteudo)
-                       .replace("{{TITULO}}", titulo.format(nome=nome))
-                       .replace("{{DESCRICAO}}", slogan)
-                       .replace("{{NOME}}", nome).replace("{{SLOGAN}}", slogan)
-                       .replace("{{PAGINA}}", pagina).replace("{{VERSAO}}", versao)
-                       .replace("{{GA}}", ga)
-                       .replace("{{LINK_APOIAR}}", ' · <a href="sobre.html#apoiar">Como apoiar o site</a>' if bloco_apoiar else "")
-                       .replace("{{LINK_SUGESTOES}}", ' · <a href="sobre.html#sugestoes">Sugestões e erros</a>' if form else ""))
-        for p in ("cursos", "antes", "encaminhar", "noticias", "numeros", "sobre"):
-            pagina_html = pagina_html.replace("{{ATUAL_%s}}" % p.upper(),
-                                              ' aria-current="page"' if p == pagina else "")
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
-            f.write(pagina_html)
+            f.write(montar(conteudo, titulo.format(nome=nome), cfg["slogan"], ficheiro, pagina))
 
     for estatico in ("estilo.css", "app.js"):
         shutil.copyfile(caminho("site", estatico), os.path.join(docs, estatico))
@@ -436,6 +443,14 @@ def main():
         "temas": cfg["noticias"]["temas"], "url_site": cfg.get("url_site", ""),
     })
     n_cursos, n_noticias = exportar_dados(base, cfg)
+    # páginas fixas por estado e cidade, com a lista no HTML, e o sitemap (pedido do responsável, 29/11/2026)
+    import json
+    import paginas_lugar
+    with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:
+        cursos_site = json.load(f)["cursos"]
+    lugares = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
+    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares)
+    print(f"Páginas por lugar: {len(lugares)} (estados, cidades com {paginas_lugar.MIN_CURSOS_CIDADE}+ cursos, on-line e índice).")
     print(f"Site gerado em docs/: {n_cursos} cursos e {n_noticias} notícias visíveis.")
     return 0
 

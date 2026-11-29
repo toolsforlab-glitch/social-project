@@ -6,7 +6,8 @@ Fonte (abre a partir do GitHub):
   mais de 300 cursos nas áreas de Formação Profissional Rural e Promoção Social, gratuitos e voltados para capacitação e
   qualidade de vida do produtor e trabalhador rural e suas famílias»;
 - https://www.sistemafaemg.org.br/senar/cursos/agenda — a página pede os dados a /requisitar-cursos?pagina=N (JSON, 10
-  turmas por página, «total» = número de turmas). Cada turma: nome do curso (TarefaNomeCbo e TarefaNomePopular), área,
+  turmas por página, «total» = número de turmas; cada pedido leva uns 7 segundos, e com quantidade=100 vêm 100 turmas
+  por página). Cada turma: nome do curso (TarefaNomeCbo e TarefaNomePopular), área,
   início e fim, município, o sindicato ou entidade conveniada (onde se faz a inscrição), o telefone e, às vezes, o e-mail.
   A agenda cobre só as duas ou três semanas seguintes. A página aceita ?q=<nome>, que mostra só as turmas desse curso:
   é esse o link do curso.
@@ -35,7 +36,7 @@ from turmas import ABA, chave, garantir_aba, hoje_ceara, id_curso, id_turma, nec
 SITE = "https://www.sistemafaemg.org.br"
 PAGINA_SENAR = SITE + "/senar"
 AGENDA = SITE + "/senar/cursos/agenda"
-DADOS = SITE + "/requisitar-cursos?pagina={}"
+DADOS = SITE + "/requisitar-cursos?quantidade=100&pagina={}"
 FRASE_GRATIS = ("O SENAR MINAS oferece mais de 300 cursos nas áreas de Formação Profissional Rural e Promoção Social, "
                 "gratuitos e voltados para capacitação e qualidade de vida do produtor e trabalhador rural e suas famílias")
 ENTIDADE = "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)"
@@ -73,7 +74,8 @@ def ler_pagina(n):
 
 def ler_agenda():
     total, itens = ler_pagina(1)
-    for n in range(2, (total + 9) // 10 + 1):
+    por_pagina = max(len(itens), 1)
+    for n in range(2, (total + por_pagina - 1) // por_pagina + 1):
         time.sleep(0.5)
         itens += ler_pagina(n)[1]
     turmas = []

@@ -268,7 +268,7 @@ DESTINOS_FONTES = [
         "tipo": "lista", "nome": "Senar Santa Catarina",
         "nota": "Na agenda, escolha a região no mapa e procure o curso. A inscrição é feita no sindicato rural indicado "
                 "na turma."}),
-    (r"^https://www\.sistemafaep\.org\.br/cursos-detalhes/", {
+    (r"^https://www\.sistemafaep\.org\.br/cursos-busca/cursos-detalhes/", {
         "tipo": "curso", "nome": "Senar Paraná",
         "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade "
                 "(telefone e e-mail estão na turma)."}),

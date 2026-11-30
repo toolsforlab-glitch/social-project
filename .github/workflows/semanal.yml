@@ -63,7 +63,22 @@ jobs:
         timeout-minutes: 60  # 30/11/2026: 88 pesquisas levaram 24 min; as 197 não cabiam em 30
         env:
           TAREFAS: ${{ inputs.tarefas }}
-        run: cd scripts && python3 cursos.py
+          EVENTO: ${{ github.event_name }}
+        # Quinzenal desde 30/11/2026 (decisão do responsável, para baixar o custo da API): nas corridas agendadas, a
+        # pesquisa só corre se a última pesquisa completa foi há 13 dias ou mais (estado/pesquisa_quinzenal.json).
+        # Os outros passos da rotina continuam semanais. Uma corrida manual com tarefas escolhidas corre sempre.
+        run: |
+          cd scripts
+          if [ -z "$TAREFAS" ] && [ "$EVENTO" = "schedule" ]; then
+            if ! python3 -c "import json,datetime,sys; u=json.load(open('../estado/pesquisa_quinzenal.json'))['ultima']; d=(datetime.date.today()-datetime.date.fromisoformat(u)).days; print(f'Última pesquisa completa: {u} (há {d} dias).'); sys.exit(0 if d >= 13 else 1)"; then
+              echo "Pesquisa quinzenal: esta semana não há pesquisa (a próxima é 14 dias depois da última)."
+              exit 0
+            fi
+          fi
+          python3 cursos.py
+          if [ -z "$TAREFAS" ]; then
+            python3 -c "import json,datetime; json.dump({'ultima': datetime.date.today().isoformat(), 'nota': 'Data da última pesquisa completa com Claude (rotina semanal; a pesquisa é quinzenal desde 30/11/2026).'}, open('../estado/pesquisa_quinzenal.json','w'), ensure_ascii=False, indent=1)"
+          fi
 
       - name: Varrer os catálogos das instituições com cursos sob demanda
         if: ${{ always() }}

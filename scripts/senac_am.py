@@ -16,7 +16,7 @@ Regras:
   chega, regra de 20/11/2026);
 - pré-requisitos copiados do quadro de vagas, tal como estão escritos;
 - AUDITORIA antes de publicar: nome, prazo, início, cidade e datas coerentes.
-Os PDFs já lidos ficam em estado/senac_am.json, para não os descarregar outra vez.
+Os PDFs já lidos ficam em estado/senac_am_vagas.json (estado/senac_am.json é do senac_ma.py), para não os descarregar outra vez.
 """
 import datetime
 import html as _html
@@ -45,7 +45,7 @@ REQUISITO_RENDA = "Renda familiar de até 2 salários mínimos por pessoa"
 EXCLUSIVA = re.compile(r"parceria\s+exclusiva|turma\s+fechada|capta[çc][ãa]o\s+de\s+alunos", re.I)
 DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
 LINHA_TURMA = re.compile(r"(?<![\d/])(\d{1,4})\s*h?\s+(\d{2}/\d{2}/\d{4})\s+(\d{2}/\d{2}/\d{4})(.*)$")
-ESTADO = caminho("estado", "senac_am.json")
+ESTADO = caminho("estado", "senac_am_vagas.json")
 ROTULOS = re.compile(r"^(•|-|Pr[ée]-?requisitos|P[úu]blico|Dias de aula|Idade|Escolaridade|Requisito|Turno|Hor[áa]rio|"
                      r"Munic[íi]pio|Curso\b|Carga|Hor[áa]ria|Original|Documentos|\(para)", re.I)
 

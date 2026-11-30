@@ -42,7 +42,7 @@ BARREIRAS = [("idade_minima", "Idade mínima", "idade"), ("idade_maxima", "Idade
 # Fontes acompanhadas turma a turma por código (turmas.py e centec.py)
 FONTES_COM_TURMAS = ("psg.ce.senac.br", "centec.org.br/cursos-formacao-inicial-continuada", "ma.senac.br/editais-psg",
                      "portal.ac.senac.br/psg", "fiema.org.br/editais/11", "psg.pi.senac.br",
-                                                 "cursos-nivel-medio-senai-gratuidade")
+                                                 "cursos-nivel-medio-senai-gratuidade", "senaies.com.br/editais")
 
 
 def regra_vagas(texto):

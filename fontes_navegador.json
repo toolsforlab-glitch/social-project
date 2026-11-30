@@ -303,7 +303,7 @@
    "regiao": "Espírito Santo",
    "cidade": "",
    "entidade": "SENAI Espírito Santo (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026. Procurar «Comunicado de Vagas – Gratuidade Regimental FIC 2027/1» (em 2025 saiu a 19/12) e editais de cursos técnicos gratuitos (vagas para baixa renda). A lista de links não apareceu na leitura do GitHub: ler no navegador."
+   "nota": "Desde 30/11/2026 lida por código todos os dias (scripts/senai_es.py): comunicados de vagas e aditamentos da Gratuidade Regimental (FIC) em PDF. Na ronda manual, só olhar o que o leitor não lê: erratas (podem cancelar turmas), o comunicado «Mulheres na Indústria» e os editais de cursos técnicos. Catalogada a 29/11/2026. Procurar «Comunicado de Vagas – Gratuidade Regimental FIC 2027/1» (em 2025 saiu a 19/12) e editais de cursos técnicos gratuitos (vagas para baixa renda). A lista de links não apareceu na leitura do GitHub: ler no navegador."
   },
   {
    "nome": "SENAI Maranhão – processos seletivos de alunos (gratuidade regimental)",

@@ -210,6 +210,11 @@ jobs:
         timeout-minutes: 12
         run: cd scripts && python3 senac_am.py
 
+      - name: Turmas gratuitas do SENAI Espírito Santo (comunicados de vagas da Gratuidade Regimental em PDF, tabelas lidas por código com pdfplumber, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senai_es.py
+
       - name: Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina (PDFs lidos por código; precisa do pdftotext instalado acima)
         if: ${{ always() }}
         timeout-minutes: 10

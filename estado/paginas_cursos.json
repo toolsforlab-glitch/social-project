@@ -527,6 +527,38 @@
 "titulo": "Administração rural - Outorga para uso ou interferência nos recursos hídricos",
 "ultimo": "2026-11-30"
 },
+"curso-administrador-de-banco-de-dados-c-10b91f92.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-10b91f92",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Administrador de Banco de Dados",
+"ultimo": "2026-11-30"
+},
+"curso-administrador-de-bancos-de-dados-c-6d8f8de7.html": {
+"cidades": [
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6d8f8de7",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Administrador de Bancos de Dados",
+"ultimo": "2026-11-30"
+},
 "curso-administrador-de-organizacoes-civis-direitos-humanos-e-justi-c-e0ac7533.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -1044,6 +1076,46 @@
 "titulo": "Almoxarife",
 "ultimo": "2026-11-24"
 },
+"curso-almoxarife-c-96b4a3c0.html": {
+"cidades": [
+"Itaguaí",
+"Macaé",
+"Nova Iguaçu",
+"Rio de Janeiro",
+"Niterói",
+"Volta Redonda",
+"São Gonçalo",
+"Duque de Caxias"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-96b4a3c0",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Almoxarife",
+"ultimo": "2026-11-30"
+},
+"curso-almoxarife-de-obras-c-2fd3e661.html": {
+"cidades": [
+"Macaé",
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-2fd3e661",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Almoxarife de Obras",
+"ultimo": "2026-11-30"
+},
 "curso-almoxarife-de-obras-c-7f59c5af.html": {
 "cidades": [
 "Juruti"
@@ -1551,6 +1623,23 @@
 "emprego"
 ],
 "titulo": "Aplicador Aeroagrícola Remoto | CAAR",
+"ultimo": "2026-11-30"
+},
+"curso-aplicador-de-revestimentos-ceramicos-c-901de253.html": {
+"cidades": [
+"São Pedro da Aldeia",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-901de253",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Aplicador de Revestimentos Cerâmicos",
 "ultimo": "2026-11-30"
 },
 "curso-aplicativos-basicos-em-informatica-ms-office-c-fed016af.html": {
@@ -2906,6 +2995,25 @@
 "titulo": "Assistente de Logística",
 "ultimo": "2026-11-30"
 },
+"curso-assistente-de-marketing-digital-c-5892942c.html": {
+"cidades": [
+"Campos dos Goytacazes",
+"Itaguaí",
+"Niterói",
+"Valença"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5892942c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Marketing Digital",
+"ultimo": "2026-11-30"
+},
 "curso-assistente-de-marketing-e-vendas-c-16e20ef3.html": {
 "cidades": [
 "Caçador"
@@ -2953,6 +3061,34 @@
 ],
 "titulo": "Assistente de Marketing e Vendas",
 "ultimo": "2026-11-23"
+},
+"curso-assistente-de-operacoes-em-logistica-c-564ae0d8.html": {
+"cidades": [
+"Rio de Janeiro",
+"Campos dos Goytacazes",
+"Itaguaí",
+"Macaé",
+"São Gonçalo",
+"Três Rios",
+"Barra Mansa",
+"Niterói",
+"Itaperuna",
+"Volta Redonda",
+"Angra dos Reis",
+"São Pedro da Aldeia",
+"Duque de Caxias"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-564ae0d8",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Operações em Logística",
+"ultimo": "2026-11-30"
 },
 "curso-assistente-de-planejamento-programacao-e-controle-da-produca-c-d70fb52f.html": {
 "cidades": [],
@@ -3333,6 +3469,22 @@
 "titulo": "Automação Industrial – Introdução à Pneumática",
 "ultimo": "2026-11-28"
 },
+"curso-auxiliar-de-cozinha-c-bd799020.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-bd799020",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Cozinha",
+"ultimo": "2026-11-30"
+},
 "curso-auxiliar-de-cozinha-c-e7b71d34.html": {
 "cidades": [
 "Florianópolis"
@@ -3361,6 +3513,46 @@
 ],
 "titulo": "Auxiliar de Laboratório de Ciências da Natureza: Química",
 "ultimo": "2026-11-28"
+},
+"curso-auxiliar-de-padaria-e-confeitaria-c-b179a138.html": {
+"cidades": [
+"Rio de Janeiro",
+"Nova Iguaçu",
+"São Pedro da Aldeia",
+"Niterói",
+"Petrópolis"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-b179a138",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Padaria e Confeitaria",
+"ultimo": "2026-11-30"
+},
+"curso-auxiliar-de-plataforma-c-be7dfe99.html": {
+"cidades": [
+"Campos dos Goytacazes",
+"Macaé",
+"Itaperuna",
+"Santo Antônio de Pádua",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-be7dfe99",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de plataforma",
+"ultimo": "2026-11-30"
 },
 "curso-auxiliar-em-saude-animal-c-33755345.html": {
 "cidades": [],
@@ -4917,6 +5109,23 @@
 "titulo": "Cálculos e segurança na administração de medicamentos",
 "ultimo": "2026-11-30"
 },
+"curso-caldeireiro-c-d7d21ce4.html": {
+"cidades": [
+"Rio de Janeiro",
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-d7d21ce4",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Caldeireiro",
+"ultimo": "2026-11-30"
+},
 "curso-caldeireiro-ifsul-sapucaia-do-sul-programa-autonomia-e-renda-c-e3080847.html": {
 "cidades": [
 "Sapucaia do Sul"
@@ -4932,6 +5141,22 @@
 ],
 "titulo": "Caldeireiro – IFSul Sapucaia do Sul (Programa Autonomia e Renda Petrobras)",
 "ultimo": "2026-11-28"
+},
+"curso-caldereiro-c-7a93f9f0.html": {
+"cidades": [
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7a93f9f0",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Caldereiro",
+"ultimo": "2026-11-30"
 },
 "curso-caminhada-campestre-c-9b08acad.html": {
 "cidades": [
@@ -5101,6 +5326,38 @@
 ],
 "titulo": "Carpinteiro / Construção de Móveis Rústicos com Aproveitamento de Madeira",
 "ultimo": "2026-11-29"
+},
+"curso-carpinteiro-de-estruturas-de-telhado-c-e97eaaca.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e97eaaca",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Carpinteiro De Estruturas De Telhado",
+"ultimo": "2026-11-30"
+},
+"curso-carpinteiro-de-obras-c-963479ed.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-963479ed",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Carpinteiro de Obras",
+"ultimo": "2026-11-30"
 },
 "curso-carregadora-florestal-grua-nr-31-12-c-75b44902.html": {
 "cidades": [
@@ -6790,6 +7047,24 @@
 "titulo": "Confeiteiro",
 "ultimo": "2026-11-30"
 },
+"curso-confeiteiro-c-c9dc188e.html": {
+"cidades": [
+"São Pedro da Aldeia",
+"Volta Redonda",
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-c9dc188e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Confeiteiro",
+"ultimo": "2026-11-30"
+},
 "curso-conhecendo-e-valorizando-o-seu-cliente-c-99e97b03.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -6935,6 +7210,26 @@
 "titulo": "Contrata Mais Brasil na prática: guia para o MEI",
 "ultimo": "2026-11-30"
 },
+"curso-controlador-e-programador-de-producao-c-7dcb7c94.html": {
+"cidades": [
+"Itaguaí",
+"São Pedro da Aldeia",
+"São Gonçalo",
+"Santo Antônio de Pádua",
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7dcb7c94",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controlador e Programador de Produção",
+"ultimo": "2026-11-30"
+},
 "curso-controlador-e-programador-de-producao-c-eeffa8fb.html": {
 "cidades": [
 "Santarém"
@@ -6950,6 +7245,22 @@
 ],
 "titulo": "Controlador e Programador de Produção",
 "ultimo": "2026-11-24"
+},
+"curso-controlador-e-programador-de-producao-ead-c-f90cc420.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-f90cc420",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controlador e Programador de Produção EAD",
+"ultimo": "2026-11-30"
 },
 "curso-controle-agroecologico-de-pragas-e-doencas-c-753bcdfb.html": {
 "cidades": [
@@ -7215,6 +7526,22 @@
 "emprego"
 ],
 "titulo": "Correção da Acidez do Solo",
+"ultimo": "2026-11-30"
+},
+"curso-cortador-de-produtos-do-vestuario-c-ebd54f0e.html": {
+"cidades": [
+"Nova Friburgo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-ebd54f0e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cortador de Produtos do Vestuário",
 "ultimo": "2026-11-30"
 },
 "curso-corte-de-mudas-e-plantio-manual-de-cana-c-1ed86b3c.html": {
@@ -8650,6 +8977,22 @@
 "titulo": "Descomplica: gestão sustentável para pequenos negócios",
 "ultimo": "2026-11-30"
 },
+"curso-desenhista-mecanico-c-0241f37a.html": {
+"cidades": [
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-0241f37a",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenhista Mecânico",
+"ultimo": "2026-11-30"
+},
 "curso-desenhista-mecanico-c-ee4f88b3.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -8704,6 +9047,55 @@
 "dinheiro"
 ],
 "titulo": "Desenquadramento do MEI e novas possibilidades de tributação",
+"ultimo": "2026-11-30"
+},
+"curso-desenvolvedor-de-conteudos-youtube-c-5446e42e.html": {
+"cidades": [
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5446e42e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvedor de Conteúdos Youtube",
+"ultimo": "2026-11-30"
+},
+"curso-desenvolvedor-de-projeto-maker-c-aa26a45c.html": {
+"cidades": [
+"Barra Mansa"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-aa26a45c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvedor de Projeto Maker",
+"ultimo": "2026-11-30"
+},
+"curso-desenvolvedor-de-projetos-maker-em-fablab-c-7af104a8.html": {
+"cidades": [
+"Nova Iguaçu",
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7af104a8",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvedor de Projetos Maker em Fablab",
 "ultimo": "2026-11-30"
 },
 "curso-desenvolvendo-apresentacoes-sensacionais-c-9411b1c9.html": {
@@ -8951,6 +9343,38 @@
 "negocio"
 ],
 "titulo": "Design Thinking: melhore seus resultados nas mídias sociais",
+"ultimo": "2026-11-30"
+},
+"curso-designer-grafico-de-embalagens-c-12349ce7.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-12349ce7",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Designer Gráfico de Embalagens",
+"ultimo": "2026-11-30"
+},
+"curso-designer-grafico-editorial-c-5826f46c.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5826f46c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Designer Gráfico Editorial",
 "ultimo": "2026-11-30"
 },
 "curso-devolucao-legal-de-embalagens-de-defensivos-agricolas-c-f4e2c787.html": {
@@ -9511,6 +9935,38 @@
 "titulo": "Economia Solidária",
 "ultimo": "2026-11-24"
 },
+"curso-editor-de-projeto-visual-grafico-c-09769cbe.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-09769cbe",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Editor de Projeto Visual Gráfico",
+"ultimo": "2026-11-30"
+},
+"curso-editor-de-video-c-592b39dd.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-592b39dd",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Editor de Vídeo",
+"ultimo": "2026-11-30"
+},
 "curso-educacao-a-distancia-c-41efa30c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -9915,6 +10371,39 @@
 "titulo": "Eletricista - Acionamento de motores elétricos trifásicos em baixa tensão",
 "ultimo": "2026-11-30"
 },
+"curso-eletricista-de-audiovisual-c-9e330dee.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-9e330dee",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Audiovisual",
+"ultimo": "2026-11-30"
+},
+"curso-eletricista-de-automoveis-c-46a5dbc2.html": {
+"cidades": [
+"Nova Iguaçu",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-46a5dbc2",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Automóveis",
+"ultimo": "2026-11-30"
+},
 "curso-eletricista-de-automoveis-c-9b85bd20.html": {
 "cidades": [
 "Marabá"
@@ -9947,6 +10436,23 @@
 "titulo": "Eletricista de Automóveis",
 "ultimo": "2026-11-24"
 },
+"curso-eletricista-de-manutencao-eletroeletronica-c-b6de34c5.html": {
+"cidades": [
+"Rio de Janeiro",
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-b6de34c5",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Manutenção Eletroeletrônica",
+"ultimo": "2026-11-30"
+},
 "curso-eletricista-de-manutencao-industrial-c-83c790c9.html": {
 "cidades": [
 "Belém"
@@ -9963,6 +10469,45 @@
 "titulo": "Eletricista de Manutenção Industrial",
 "ultimo": "2026-11-24"
 },
+"curso-eletricista-de-obras-c-e175a436.html": {
+"cidades": [
+"Rio de Janeiro",
+"Itaguaí",
+"São Pedro da Aldeia",
+"Nova Friburgo",
+"Itaperuna",
+"São Gonçalo",
+"Volta Redonda",
+"Duque de Caxias"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e175a436",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de obras",
+"ultimo": "2026-11-30"
+},
+"curso-eletricista-de-redes-de-distribuicao-de-energia-eletrica-c-165ab49d.html": {
+"cidades": [
+"Itaperuna"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-165ab49d",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Redes de Distribuição de Energia Elétrica",
+"ultimo": "2026-11-30"
+},
 "curso-eletricista-industrial-c-355a5606.html": {
 "cidades": [
 "Canaã dos Carajás"
@@ -9978,6 +10523,26 @@
 ],
 "titulo": "Eletricista Industrial",
 "ultimo": "2026-11-24"
+},
+"curso-eletricista-industrial-c-4dfd6e5b.html": {
+"cidades": [
+"Niterói",
+"Barra Mansa",
+"Campos dos Goytacazes",
+"Três Rios",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-4dfd6e5b",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Industrial",
+"ultimo": "2026-11-30"
 },
 "curso-eletricista-industrial-c-b20e86ce.html": {
 "cidades": [
@@ -10013,6 +10578,22 @@
 "titulo": "Eletricista - Instalações elétricas (baixa tensão)",
 "ultimo": "2026-11-30"
 },
+"curso-eletricista-instalador-residencial-c-62903a59.html": {
+"cidades": [
+"São Pedro da Aldeia"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-62903a59",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Instalador Residencial",
+"ultimo": "2026-11-30"
+},
 "curso-eletricista-instalador-residencial-c-6525dd18.html": {
 "cidades": [
 "Belém"
@@ -10028,6 +10609,47 @@
 ],
 "titulo": "Eletricista Instalador Residencial",
 "ultimo": "2026-11-24"
+},
+"curso-eletricista-instalador-residencial-ead-c-e7251267.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e7251267",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Instalador Residencial EAD",
+"ultimo": "2026-11-30"
+},
+"curso-eletricista-predial-c-99df0617.html": {
+"cidades": [
+"Niterói",
+"Rio de Janeiro",
+"São Gonçalo",
+"Duque de Caxias",
+"Barra Mansa",
+"Nova Iguaçu",
+"Petrópolis",
+"São Pedro da Aldeia",
+"Valença",
+"Itaperuna"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-99df0617",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Predial",
+"ultimo": "2026-11-30"
 },
 "curso-eletricista-rural-c-3b9f6b98.html": {
 "cidades": [
@@ -12558,6 +13180,22 @@
 "titulo": "Fotografia com Smartphone",
 "ultimo": "2026-11-30"
 },
+"curso-fotografo-c-413d8852.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-413d8852",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fotógrafo",
+"ultimo": "2026-11-30"
+},
 "curso-fpc-modulo-preparador-e-apresentador-de-equideos-montados-pa-c-5f63e531.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12991,6 +13629,22 @@
 ],
 "titulo": "Fundamentos e Diretrizes do SUS",
 "ultimo": "2026-11-24"
+},
+"curso-funileiro-de-automoveis-c-56dc2073.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-56dc2073",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Funileiro de Automóveis",
+"ultimo": "2026-11-30"
 },
 "curso-ganhe-mercado-com-o-plano-de-marketing-c-ce9e881f.html": {
 "cidades": [],
@@ -14443,6 +15097,22 @@
 "titulo": "Imersão Empreendedora em IA - Always On",
 "ultimo": "2026-11-30"
 },
+"curso-impermeabilizador-c-ca4e016d.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-ca4e016d",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Impermeabilizador",
+"ultimo": "2026-11-30"
+},
 "curso-implantacao-de-plantas-de-cobertura-do-solo-c-798c5cd4.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -15502,6 +16172,46 @@
 "titulo": "Instalações hidráulicas e sanitárias",
 "ultimo": "2026-11-30"
 },
+"curso-instalador-de-sistemas-drywall-c-6b1ebc8b.html": {
+"cidades": [
+"Niterói",
+"São Pedro da Aldeia",
+"Macaé",
+"Nova Friburgo",
+"Petrópolis",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6b1ebc8b",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador de Sistemas Drywall",
+"ultimo": "2026-11-30"
+},
+"curso-instalador-de-sistemas-fotovoltaicos-c-87d9fc58.html": {
+"cidades": [
+"São Pedro da Aldeia",
+"Nova Friburgo",
+"São Gonçalo",
+"Petrópolis"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-87d9fc58",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador de Sistemas Fotovoltaicos",
+"ultimo": "2026-11-30"
+},
 "curso-instalador-de-sistemas-fotovoltaicos-celula-fotovoltaica-ins-c-35c3647e.html": {
 "cidades": [
 "Chiador",
@@ -15518,6 +16228,38 @@
 "emprego"
 ],
 "titulo": "Instalador de sistemas fotovoltaicos / Célula Fotovoltaica - Instalação Off Grid",
+"ultimo": "2026-11-30"
+},
+"curso-instalador-de-sistemas-fotovoltaicos-predial-c-3e6755ab.html": {
+"cidades": [
+"Itaperuna"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-3e6755ab",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador de Sistemas Fotovoltaicos Predial",
+"ultimo": "2026-11-30"
+},
+"curso-instalador-hidraulico-predial-c-09f52b01.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-09f52b01",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador Hidráulico Predial",
 "ultimo": "2026-11-30"
 },
 "curso-instalar-e-configurar-componentes-de-hardware-c-e72c7ec8.html": {
@@ -15563,6 +16305,54 @@
 ],
 "titulo": "Institutos Federais: Ensino, Pesquisa e Extensão",
 "ultimo": "2026-11-24"
+},
+"curso-instrumentacao-industrial-c-5e5fde8f.html": {
+"cidades": [
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5e5fde8f",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instrumentação Industrial",
+"ultimo": "2026-11-30"
+},
+"curso-instrumentista-c-6637eb32.html": {
+"cidades": [
+"Macaé"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6637eb32",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instrumentista",
+"ultimo": "2026-11-30"
+},
+"curso-instrumentista-industrial-c-fbe1ff06.html": {
+"cidades": [
+"Barra Mansa"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-fbe1ff06",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instrumentista Industrial",
+"ultimo": "2026-11-30"
 },
 "curso-integracao-entre-apicultura-e-sojicultura-c-d5f2b360.html": {
 "cidades": [],
@@ -17733,6 +18523,22 @@
 "titulo": "Mantendo o estoque em dia",
 "ultimo": "2026-11-30"
 },
+"curso-mantenedor-e-controlador-de-plantas-industriais-c-6be19aa1.html": {
+"cidades": [
+"Itaguaí"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6be19aa1",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mantenedor e Controlador de Plantas Industriais",
+"ultimo": "2026-11-30"
+},
 "curso-manutencao-de-colheitadeira-automotriz-soja-c-36358a40.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -18091,6 +18897,22 @@
 "negocio"
 ],
 "titulo": "Marca e Posicionamento no Agronegócio",
+"ultimo": "2026-11-30"
+},
+"curso-marceneiro-c-36b5e61e.html": {
+"cidades": [
+"Petrópolis"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-36b5e61e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Marceneiro",
 "ultimo": "2026-11-30"
 },
 "curso-marcos-legais-antirracistas-para-igualdade-racial-c-66b14c4b.html": {
@@ -18635,6 +19457,38 @@
 "titulo": "Mecânico de Automóvel",
 "ultimo": "2026-11-24"
 },
+"curso-mecanico-de-c-5403b4f5.html": {
+"cidades": [
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5403b4f5",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-climatizacao-residencial-c-34d29ba4.html": {
+"cidades": [
+"Itaperuna"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-34d29ba4",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Climatização Residencial",
+"ultimo": "2026-11-30"
+},
 "curso-mecanico-de-equipamentos-de-mineracao-c-33baa842.html": {
 "cidades": [
 "Paragominas"
@@ -18667,6 +19521,50 @@
 "titulo": "Mecânico de Freios, Suspensão e Direção - Veículos Leves",
 "ultimo": "2026-11-24"
 },
+"curso-mecanico-de-manutencao-c-2b78c226.html": {
+"cidades": [
+"São Gonçalo",
+"Três Rios",
+"Campos dos Goytacazes",
+"Valença",
+"Barra Mansa",
+"Niterói",
+"Duque de Caxias",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-2b78c226",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-manutencao-de-equipamentos-hidropneumaticos-c-5d77f50c.html": {
+"cidades": [
+"Campos dos Goytacazes",
+"Macaé",
+"Santo Antônio de Pádua",
+"Volta Redonda",
+"Itaguaí",
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5d77f50c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção de Equipamentos Hidropneumáticos",
+"ultimo": "2026-11-30"
+},
 "curso-mecanico-de-manutencao-de-maquinas-industriais-c-e89e07fa.html": {
 "cidades": [
 "Belém"
@@ -18682,6 +19580,40 @@
 ],
 "titulo": "Mecânico de Manutenção de Máquinas Industriais",
 "ultimo": "2026-11-24"
+},
+"curso-mecanico-de-manutencao-e-instalacao-de-aparelhos-de-climatiz-c-8ef5c902.html": {
+"cidades": [
+"Rio de Janeiro",
+"Nova Iguaçu",
+"São Pedro da Aldeia"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-8ef5c902",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção e Instalação de Aparelhos de Climatização e Refrigeração",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-manutencao-em-maquina-de-costura-c-ff4cc9fc.html": {
+"cidades": [
+"Nova Friburgo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-ff4cc9fc",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção em Máquina de Costura",
+"ultimo": "2026-11-30"
 },
 "curso-mecanico-de-manutencao-em-motores-ciclo-otto-c-51542719.html": {
 "cidades": [
@@ -18715,6 +19647,22 @@
 "titulo": "Mecânico de Manutenção Industrial",
 "ultimo": "2026-11-24"
 },
+"curso-mecanico-de-motocicleta-c-73496465.html": {
+"cidades": [
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-73496465",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Motocicleta",
+"ultimo": "2026-11-30"
+},
 "curso-mecanico-de-motocicleta-c-c1e53348.html": {
 "cidades": [
 "Marabá"
@@ -18731,6 +19679,57 @@
 "titulo": "Mecânico de Motocicleta",
 "ultimo": "2026-11-24"
 },
+"curso-mecanico-de-motocicletas-c-649af3b7.html": {
+"cidades": [
+"Rio de Janeiro",
+"São Pedro da Aldeia"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-649af3b7",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Motocicletas",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-motores-ciclo-diesel-c-32e486d7.html": {
+"cidades": [
+"Macaé"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-32e486d7",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Motores Ciclo Diesel",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-motores-ciclo-otto-c-f1156ca6.html": {
+"cidades": [
+"Nova Iguaçu",
+"Niterói",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-f1156ca6",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Motores Ciclo Otto",
+"ultimo": "2026-11-30"
+},
 "curso-mecanico-de-refrigeracao-e-climatizacao-residencial-c-908c2bc8.html": {
 "cidades": [
 "Belém"
@@ -18746,6 +19745,56 @@
 ],
 "titulo": "Mecânico de Refrigeração e Climatização Residencial",
 "ultimo": "2026-11-24"
+},
+"curso-mecanico-de-refrigeracao-e-climatizacao-residencial-c-d1daf76b.html": {
+"cidades": [
+"Rio de Janeiro",
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-d1daf76b",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Refrigeração e Climatização Residencial",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-de-veiculos-leves-c-681f339c.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-681f339c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Veículos Leves",
+"ultimo": "2026-11-30"
+},
+"curso-mecanico-em-refrigeracao-comercial-c-d4e6071d.html": {
+"cidades": [
+"São Pedro da Aldeia",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-d4e6071d",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico em Refrigeração Comercial",
+"ultimo": "2026-11-30"
 },
 "curso-mecanismos-de-pesquisas-em-ambientes-digitais-c-20ce4b13.html": {
 "cidades": [],
@@ -18923,6 +19972,22 @@
 ],
 "titulo": "Mercados B2B e B2C: Características e Diferenças",
 "ultimo": "2026-11-25"
+},
+"curso-mestre-padeiro-c-3903135a.html": {
+"cidades": [
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-3903135a",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mestre Padeiro",
+"ultimo": "2026-11-30"
 },
 "curso-metodo-cis-c-d1677743.html": {
 "cidades": [],
@@ -19354,6 +20419,22 @@
 ],
 "titulo": "Modelista",
 "ultimo": "2026-11-24"
+},
+"curso-modelista-c-4d8caaa9.html": {
+"cidades": [
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-4d8caaa9",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Modelista",
+"ultimo": "2026-11-30"
 },
 "curso-modelista-c-7fcf0c3c.html": {
 "cidades": [
@@ -21364,6 +22445,22 @@
 "titulo": "Operador de aeronaves não tripuladas / DRONE (Asa Rotativa) - Operações Básicas",
 "ultimo": "2026-11-30"
 },
+"curso-operador-de-audio-c-bff1b25f.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-bff1b25f",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Áudio",
+"ultimo": "2026-11-30"
+},
 "curso-operador-de-caixa-1-zona-norte-c-578f0e3e.html": {
 "cidades": [
 "Teresina"
@@ -21410,6 +22507,22 @@
 ],
 "titulo": "Operador de Caixa",
 "ultimo": "2026-11-23"
+},
+"curso-operador-de-camera-c-85fbb7f4.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-85fbb7f4",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Câmera",
+"ultimo": "2026-11-30"
 },
 "curso-operador-de-computador-c-a40194c2.html": {
 "cidades": [
@@ -21565,6 +22678,22 @@
 "titulo": "Operador de Hidrojato – SENAI Esteio (noite) – Programa Autonomia e Renda Petrobras",
 "ultimo": "2026-11-28"
 },
+"curso-operador-de-infraestrutura-de-redes-c-4b86f67f.html": {
+"cidades": [
+"Petrópolis"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-4b86f67f",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Infraestrutura de Redes",
+"ultimo": "2026-11-30"
+},
 "curso-operador-de-logistica-portuaria-c-63268992.html": {
 "cidades": [
 "Santarém"
@@ -21596,6 +22725,104 @@
 ],
 "titulo": "Operador de Logística Portuária",
 "ultimo": "2026-11-24"
+},
+"curso-operador-de-maquina-de-costura-industrial-do-vestuario-c-e6067dcd.html": {
+"cidades": [
+"São Gonçalo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e6067dcd",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquina de Costura Industrial do Vestuário",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-maquina-de-costura-industrial-moda-fitness-c-6c551d45.html": {
+"cidades": [
+"Nova Friburgo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6c551d45",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquina de Costura Industrial Moda Fitness",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-maquina-de-costura-para-producao-industrial-malh-c-64211601.html": {
+"cidades": [
+"Nova Friburgo"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-64211601",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquina de Costura para Produção Industrial - Malha",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-maquina-de-fabricar-papel-c-b2b91d71.html": {
+"cidades": [
+"Santo Antônio de Pádua"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-b2b91d71",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquina de Fabricar Papel",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-maquinas-de-usinagem-cnc-c-f3cf455c.html": {
+"cidades": [
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-f3cf455c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquinas de Usinagem CNC",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-maquinas-operatrizes-c-1c11ae41.html": {
+"cidades": [
+"Petrópolis",
+"Barra Mansa",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-1c11ae41",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquinas Operatrizes",
+"ultimo": "2026-11-30"
 },
 "curso-operador-de-motoniveladora-c-dc9370c4.html": {
 "cidades": [
@@ -21635,6 +22862,39 @@
 "titulo": "Operador de Ordenhadeira",
 "ultimo": "2026-11-30"
 },
+"curso-operador-de-processamento-de-bebidas-c-c1b84a68.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-c1b84a68",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Processamento de Bebidas",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-producao-industrial-c-7aab82d9.html": {
+"cidades": [
+"Itaguaí",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7aab82d9",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Produção Industrial",
+"ultimo": "2026-11-30"
+},
 "curso-operador-de-retroescavadeira-c-ca4c5a91.html": {
 "cidades": [
 "Miradouro",
@@ -21654,6 +22914,23 @@
 "emprego"
 ],
 "titulo": "Operador de Retroescavadeira",
+"ultimo": "2026-11-30"
+},
+"curso-operador-de-sistemas-computacionais-em-rede-c-956106cf.html": {
+"cidades": [
+"Rio de Janeiro",
+"Santo Antônio de Pádua"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-956106cf",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Sistemas Computacionais em Rede",
 "ultimo": "2026-11-30"
 },
 "curso-operador-e-mantenedor-de-mina-c-c98e90cd.html": {
@@ -22005,6 +23282,23 @@
 "titulo": "Pacote Office 2016 - Trilhas de conhecimento",
 "ultimo": "2026-11-29"
 },
+"curso-padeiro-c-7024c9fb.html": {
+"cidades": [
+"Campos dos Goytacazes",
+"São Pedro da Aldeia"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7024c9fb",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Padeiro",
+"ultimo": "2026-11-30"
+},
 "curso-panificacao-caseira-c-e73b0a46.html": {
 "cidades": [
 "Marques de Souza",
@@ -22214,6 +23508,72 @@
 "titulo": "Pedreiro de Alvenaria",
 "ultimo": "2026-11-24"
 },
+"curso-pedreiro-de-alvenaria-de-vedacao-c-85617b79.html": {
+"cidades": [
+"Itaperuna",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-85617b79",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pedreiro de Alvenaria de Vedação",
+"ultimo": "2026-11-30"
+},
+"curso-pedreiro-de-alvenaria-e-de-revestimento-em-argamassa-e-ceram-c-6a7bd4f8.html": {
+"cidades": [
+"São Pedro da Aldeia"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-6a7bd4f8",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pedreiro de Alvenaria e de Revestimento em Argamassa e Cerâmico",
+"ultimo": "2026-11-30"
+},
+"curso-pedreiro-de-alvenaria-e-vedacao-c-37659980.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-37659980",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pedreiro de Alvenaria e Vedação",
+"ultimo": "2026-11-30"
+},
+"curso-pedreiro-de-alvenaria-estrutural-c-41850ab5.html": {
+"cidades": [
+"Rio de Janeiro",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-41850ab5",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pedreiro de Alvenaria Estrutural",
+"ultimo": "2026-11-30"
+},
 "curso-pedreiro-revestimento-e-piso-modulo-iv-c-a68e39c5.html": {
 "cidades": [
 "Galia",
@@ -22319,6 +23679,39 @@
 "titulo": "PGR - Imposto de Renda na Gestão Rural",
 "ultimo": "2026-11-30"
 },
+"curso-pintor-de-automoveis-c-5c7f9f48.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-5c7f9f48",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pintor de Automóveis",
+"ultimo": "2026-11-30"
+},
+"curso-pintor-de-edificacoes-c-d5c12d8f.html": {
+"cidades": [
+"Rio de Janeiro",
+"Nova Iguaçu"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-d5c12d8f",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pintor de Edificações",
+"ultimo": "2026-11-30"
+},
 "curso-pintor-de-obras-c-db5261d1.html": {
 "cidades": [
 "Belém"
@@ -22334,6 +23727,38 @@
 ],
 "titulo": "Pintor de Obras",
 "ultimo": "2026-11-24"
+},
+"curso-pintor-industrial-rolo-e-trincha-c-c3c4777e.html": {
+"cidades": [
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-c3c4777e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pintor Industrial - Rolo e Trincha",
+"ultimo": "2026-11-30"
+},
+"curso-pintor-industrial-rolo-e-trincha-c-e8366fce.html": {
+"cidades": [
+"Macaé"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e8366fce",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pintor Industrial Rolo e Trincha",
+"ultimo": "2026-11-30"
 },
 "curso-pintor-industrial-senai-porto-alegre-noite-programa-autonomi-c-fd2f0299.html": {
 "cidades": [
@@ -22433,6 +23858,25 @@
 "emprego"
 ],
 "titulo": "Piscicultura: Sistemas de Cultivo",
+"ultimo": "2026-11-30"
+},
+"curso-pizzaiolo-c-b93b5d2b.html": {
+"cidades": [
+"Nova Iguaçu",
+"São Pedro da Aldeia",
+"Niterói",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-b93b5d2b",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pizzaiolo",
 "ultimo": "2026-11-30"
 },
 "curso-pizzas-doces-e-salgadas-c-83784e23.html": {
@@ -25484,6 +26928,22 @@
 "titulo": "Produtividade Pessoal com IA",
 "ultimo": "2026-11-24"
 },
+"curso-produtor-de-audiovisual-c-b2c8b886.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-b2c8b886",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produtor de Audiovisual",
+"ultimo": "2026-11-30"
+},
 "curso-produtos-alimenticios-a-base-de-mel-c-6087e066.html": {
 "cidades": [
 "Joaquim Felício"
@@ -25764,6 +27224,24 @@
 "titulo": "Programação Web (Básico)",
 "ultimo": "2026-11-28"
 },
+"curso-programador-back-end-c-ab0439de.html": {
+"cidades": [
+"Rio de Janeiro",
+"Macaé",
+"Volta Redonda"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-ab0439de",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programador Back- End",
+"ultimo": "2026-11-30"
+},
 "curso-programador-de-sistemas-c-879f381b.html": {
 "cidades": [
 "Fortaleza"
@@ -25779,6 +27257,24 @@
 "tecnologia"
 ],
 "titulo": "Programador de Sistemas",
+"ultimo": "2026-11-30"
+},
+"curso-programador-front-end-c-01dd4483.html": {
+"cidades": [
+"Petrópolis",
+"Valença",
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-01dd4483",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programador Front- End",
 "ultimo": "2026-11-30"
 },
 "curso-programador-java-nivel-basico-c-230a92a3.html": {
@@ -27025,6 +28521,22 @@
 "titulo": "Rotinas Trabalhistas",
 "ultimo": "2026-11-24"
 },
+"curso-rua-gerson-chernicharo-1319-da-luz-nova-iguacu-rj-cep-26263-c-0d37afad.html": {
+"cidades": [
+"Nova Iguaçu"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-0d37afad",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Rua Gerson Chernicharo, 1319 - Da Luz Nova Iguaçu - RJ CEP: 26263-150",
+"ultimo": "2026-11-30"
+},
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
 "Florianópolis"
@@ -27952,6 +29464,23 @@
 "titulo": "Seringueiro - 40 h",
 "ultimo": "2026-11-30"
 },
+"curso-serralheiro-de-ferro-c-7586066a.html": {
+"cidades": [
+"Niterói",
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7586066a",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Serralheiro de Ferro",
+"ultimo": "2026-11-30"
+},
 "curso-servicos-de-camareira-c-970af2cc.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -28322,6 +29851,22 @@
 "titulo": "Solda a Arco Elétrico – Eletrodo Revestido",
 "ultimo": "2026-11-30"
 },
+"curso-soldadoor-aco-carbono-eletrodo-revestido-4g-c-8a9ddbd4.html": {
+"cidades": [
+"Niterói"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-8a9ddbd4",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldadoor Aço Carbono Eletrodo Revestido 4g",
+"ultimo": "2026-11-30"
+},
 "curso-soldador-arco-eletrico-com-eletrodo-revestido-c-c4b35dcc.html": {
 "cidades": [
 "Catanduvas",
@@ -28344,6 +29889,71 @@
 "titulo": "Soldador - Arco Elétrico com Eletrodo Revestido",
 "ultimo": "2026-11-30"
 },
+"curso-soldador-de-aco-carbono-eletrodo-revestido-4g-c-9dfb95e5.html": {
+"cidades": [
+"Rio de Janeiro",
+"Barra Mansa"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-9dfb95e5",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador de Aço Carbono Eletrodo Revestido 4G",
+"ultimo": "2026-11-30"
+},
+"curso-soldador-de-aco-carbono-eletrodo-revestido-6g-c-ce2c5c9d.html": {
+"cidades": [
+"Campos dos Goytacazes"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-ce2c5c9d",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador de Aço Carbono Eletrodo Revestido 6G",
+"ultimo": "2026-11-30"
+},
+"curso-soldador-de-aco-carbono-mag-4g-c-652736d3.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-652736d3",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador de Aço Carbono MAG 4G",
+"ultimo": "2026-11-30"
+},
+"curso-soldador-de-aco-carbono-tig-6g-c-7e1b95e6.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-7e1b95e6",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador de Aço Carbono TIG 6G",
+"ultimo": "2026-11-30"
+},
 "curso-soldador-eletrodo-revestido-c-f70cb304.html": {
 "cidades": [
 "Cianorte",
@@ -28359,6 +29969,22 @@
 "emprego"
 ],
 "titulo": "Soldador | Eletrodo Revestido",
+"ultimo": "2026-11-30"
+},
+"curso-soldador-mecanico-c-2000bf2e.html": {
+"cidades": [
+"Três Rios"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-2000bf2e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador Mecânico",
 "ultimo": "2026-11-30"
 },
 "curso-soldador-rural-basico-c-cdb3a5fd.html": {
@@ -31607,6 +33233,22 @@
 "negocio"
 ],
 "titulo": "Viabilidade de negócios",
+"ultimo": "2026-11-30"
+},
+"curso-videomaker-c-1a42ca1c.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-1a42ca1c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Videomaker",
 "ultimo": "2026-11-30"
 },
 "curso-vigilancia-e-promocao-em-saude-c-0782faed.html": {

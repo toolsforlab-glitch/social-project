@@ -25,6 +25,7 @@ import seo
 
 MIN_CURSOS_CIDADE = 3
 PREFIXO = "cursos-gratuitos-"
+FICHEIRO_A_FECHAR = "inscricoes-terminando-esta-semana.html"
 TODO_ESTADO = re.compile(r"^(todo o estado|todos os munic|em todo o|capital e interior|escolas .* capital)", re.I)
 NOMES_COM_E = ["Pontes e Lacerda"]  # o mesmo que app.js: municípios com « e » no nome não se partem
 
@@ -281,7 +282,8 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     rodape = ('<p class="nota-pagina">Lista atualizada todo dia a partir de fontes oficiais e de confiança. Antes de se '
               'inscrever, confira as datas e os requisitos na página da instituição. Para filtrar por tema, horário ou '
               'duração, use a <a href="cursos.html">página de cursos</a>. Outros lugares e temas: '
-              '<a href="cursos-por-lugar.html">cursos por estado, cidade e tema</a>. Como funcionam os programas: '
+              '<a href="cursos-por-lugar.html">cursos por estado, cidade e tema</a>. Prazo perto do fim: '
+              f'<a href="{FICHEIRO_A_FECHAR}">inscrições que terminam nos próximos 7 dias</a>. Como funcionam os programas: '
               '<a href="guias.html">guias</a>.</p>')
     ficheiro_estado = {uf: f"{PREFIXO}{slug(n)}.html" for uf, n in estados.items()}
     ficheiro_cidade = {k: f"{PREFIXO}{slug(k[1])}-{k[0][3:].lower()}.html" for k in cidades}
@@ -422,10 +424,38 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                f"{titulo}{'' if tid == 'escola' else ' (também workshops e minicursos)'}: presenciais e gratuitos, com datas, "
                f"requisitos e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 
+    # inscrições que terminam nos próximos 7 dias (pedido do responsável, 30/11/2026): página refeita todo dia
+    fim_semana = (datetime.date.fromisoformat(hoje) + datetime.timedelta(days=7)).isoformat()
+    a_fechar = [c for c in cursos if hoje <= (prazo_do_curso(c, hoje) or "9999") <= fim_semana]
+    titulo_fecham = "Cursos e oficinas gratuitos com inscrições terminando nos próximos 7 dias"
+    partes = [f"<h1>{titulo_fecham}</h1>"]
+    if a_fechar:
+        on = [c for c in a_fechar if c.get("modalidade") == "online"]
+        pres = {}
+        for c in a_fechar:
+            if c.get("modalidade") != "online" and c.get("local") in estados:
+                pres.setdefault(c["local"], []).append(c)
+        partes.append(f"<p>Até {data_br(fim_semana)}, terminam as inscrições de {oportunidades(len(a_fechar), 'gratuitas')}: "
+                      f"{len(on)} on-line e {len(a_fechar) - len(on)} presenciais (atualizado em {hoje_br}). Os cursos estão "
+                      "por ordem de prazo: os primeiros fecham antes. Confirme o prazo na página da instituição.</p>")
+        if on:
+            partes.append(f"<h2>On-line, de qualquer lugar ({len(on)})</h2>" + lista_html(on, hoje, "online", chave_cidades))
+        for uf in sorted(pres, key=lambda u: estados[u]):
+            partes.append(f'<h2><a href="{ficheiro_estado[uf]}">{html.escape(estados[uf])}</a> ({len(pres[uf])})</h2>'
+                          + lista_html(pres[uf], hoje, uf, chave_cidades))
+    else:
+        partes.append(SEM_CURSOS.format(o_que="com prazo nos próximos 7 dias e", onde="no site"))
+    gravar(FICHEIRO_A_FECHAR, f"{titulo_fecham}" + (f": {num(len(a_fechar))}" if a_fechar else "") + f" | {nome_site}",
+           "Cursos, oficinas, workshops e minicursos gratuitos com inscrições terminando nos próximos 7 dias, on-line e "
+           "em cada estado do Brasil, por ordem de prazo e com o link oficial para se inscrever. Atualizado todo dia.",
+           "\n".join(partes) + "\n" + rodape)
+
     # índice: temas, estados e cidades, com o número de cursos abertos de cada um
     blocos = ["<h2>Por tema</h2><ul>" + "".join(
         f'<li><a href="{f}">{html.escape(t)}</a></li>' for f, t in TEMAS.values()) + "</ul>",
-        f'<h2>On-line</h2><p>{link_online}, que podem ser feitos de qualquer lugar.</p>', "<h2>Por estado e cidade</h2>"]
+        f'<h2>On-line</h2><p>{link_online}, que podem ser feitos de qualquer lugar.</p>',
+        f'<h2>Prazo terminando</h2><p><a href="{FICHEIRO_A_FECHAR}">Inscrições que terminam nos próximos 7 dias</a>.</p>',
+        "<h2>Por estado e cidade</h2>"]
     for uf in sorted(estados, key=lambda u: estados[u]):
         cid = sorted(((k[1], len(v)) for k, v in cidades.items() if k[0] == uf), key=lambda x: x[0])
         blocos.append(f'<h3><a href="{ficheiro_estado[uf]}">{html.escape(estados[uf])}</a> ({len(por_estado.get(uf, []))})</h3>'

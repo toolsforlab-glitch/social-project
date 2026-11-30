@@ -289,13 +289,14 @@ def gravar_dados_cidades():
     if os.path.exists(caminho("estado", "caged.json")):
         with open(caminho("estado", "caged.json"), encoding="utf-8") as f:
             caged = json.load(f)
-    nomes = caged.get("cbo", {})
+    with open(caminho("conteudo", "cbo2002_ocupacoes.json"), encoding="utf-8") as f:
+        nomes = json.load(f)["ocupacoes"]  # títulos oficiais da CBO 2002 (sem acentos cortados do layout do FTP)
     por_uf = {}
     for cod, (uf, nome, _la, _lo) in muns.items():
         r = (caged.get("municipios") or {}).get(cod)
         item = {}
         if r:
-            item = {"t": r["t"], "c": r["c"], "o": [[nomes.get(o, o), n] for o, n in r["o"]]}
+            item = {"t": r["t"], "c": r["c"], "o": [[nomes[o], n] for o, n in r["o"] if o in nomes]}
         por_uf.setdefault(uf, {})[nome] = item
     pasta = caminho("docs", "dados", "cidade")
     os.makedirs(pasta, exist_ok=True)

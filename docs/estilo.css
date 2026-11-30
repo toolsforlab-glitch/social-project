@@ -367,5 +367,6 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .escolha-cidade label { display:block; font-weight:700; margin-bottom:.25rem; }
 .escolha-cidade select { min-width:16rem; max-width:100%; font:inherit; padding:.4rem; }
 .info-bloco { margin:1.5rem 0; }
-.info-ocupacoes li { margin:.3rem 0; }
+.info-ocupacoes li { margin:.75rem 0; }
+.info-ocupacao { font-weight:700; }
 .info-cidade { margin:.75rem 0; }

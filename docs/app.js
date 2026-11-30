@@ -521,7 +521,7 @@
     return { quero: lista("quero"), onde: p.get("onde") || "", facilita: lista("facilita"),
              marca: marca === "cert-gratuito" ? "" : marca, cidade: p.get("cidade") || "",
              certificado: p.get("certificado") === "gratuito" || marca === "cert-gratuito",
-             duracao: p.get("duracao") || "", texto: p.get("texto") || "" };
+             duracao: p.get("duracao") || "", texto: p.get("texto") || "", soTitulo: p.get("em") === "titulo" };
   }
   // O curso entra nesta busca? (a mesma regra da lista de cursos e das buscas salvas)
   function passaBusca(c, f) {
@@ -538,7 +538,8 @@
     if (f.duracao && !naDuracao(c, f.duracao)) return false;
     if (f.cidade && !bateCidade(c, f.cidade)) return false;
     var t = semAcentos(f.texto.trim());
-    if (t && !bateBusca(semAcentos([c.titulo, c.descricao, c.entidade, c.cidade, c.regiao].join(" ")), t)) return false;
+    // «em=titulo» (links da página de informações, 30/11/2026): as palavras só contam no título do curso
+    if (t && !bateBusca(semAcentos(f.soTitulo ? c.titulo : [c.titulo, c.descricao, c.entidade, c.cidade, c.regiao].join(" ")), t)) return false;
     return true;
   }
 
@@ -780,6 +781,7 @@
     var onde = el("cursos-onde");
     var texto = el("cursos-texto");
     if (params.get("texto")) texto.value = params.get("texto").slice(0, 60);
+    var textoSoTitulo = params.get("em") === "titulo" ? texto.value : null;  // vale só enquanto o texto for o mesmo
     var lista = el("cursos-lista");
     var contagem = el("cursos-contagem");
     var todos = [];
@@ -1210,7 +1212,7 @@
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
                          certificado: !!(certificado && certificado.checked), duracao: duracao ? duracao.value : "",
-                         texto: texto.value };
+                         texto: texto.value, soTitulo: textoSoTitulo !== null && texto.value === textoSoTitulo };
       var res = todos.filter(function (c) { return passaBusca(c, buscaAtual); });
       // ordem: presenciais primeiro; dentro de cada grupo, o prazo de inscrição mais próximo primeiro; os cursos sem
       // prazo (ex.: on-line sob demanda) no fim, do mais recente na planilha para o mais antigo (22/11/2026)
@@ -1322,6 +1324,7 @@
       }
       if (cidade.value) q.set("cidade", cidade.value);
       if (texto.value.trim()) q.set("texto", texto.value.trim().slice(0, 60));
+      if (texto.value.trim() && textoSoTitulo !== null && texto.value === textoSoTitulo) q.set("em", "titulo");
       if (pagina > 1) q.set("pagina", pagina);
       desenharBuscasSalvas(q.toString());
       history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q.toString() : ""));
@@ -1896,15 +1899,54 @@
         h += "<p>Admissões com carteira assinada em " + e + (outras ? " e em " + outras + (outras === 1 ? " outra cidade" : " outras cidades") + " a até " + (dados.raio_km || 50) + " km" : "") +
           ", de " + mesExtenso((dados.meses || [])[0]) + " a " + mesExtenso((dados.meses || [])[1]) + ", segundo o Novo Caged, do Ministério do Trabalho e Emprego.</p>" +
           '<ol class="info-ocupacoes">' + info.o.map(function (x) {
-            return "<li>" + esc(x[0]) + ": <strong>" + x[1].toLocaleString("pt-BR") + "</strong> " + (x[1] === 1 ? "admissão" : "admissões") + "</li>"; }).join("") + "</ol>" +
-          '<p class="nota-pagina">É só uma informação sobre o trabalho com carteira assinada na região: não quer dizer que haja vagas abertas agora.</p>';
+            var adm = x[1], saldo = x[2], sal = x[3], pct = x[4], termos = x[5] || [];
+            var linhas = ["<strong>" + adm.toLocaleString("pt-BR") + "</strong> " + (adm === 1 ? "admissão" : "admissões")];
+            if (sal) linhas.push("salário médio de entrada: <strong>R$ " + sal.toLocaleString("pt-BR") + "</strong>");
+            var det = [];
+            if (pct !== null && pct !== undefined) det.push(pct + "% dos contratados tinham até o ensino médio");
+            if (saldo !== null && saldo !== undefined) det.push(saldo > 0 ? "mais contratações que demissões" : saldo < 0 ? "mais demissões que contratações" : "contratações e demissões iguais");
+            return '<li><span class="info-ocupacao">' + esc(x[0]) + "</span><br>" + linhas.join(" · ") +
+              (det.length ? '<br><span class="discreto">' + det.join(" · ") + "</span>" : "") +
+              (termos.length ? '<br><span class="info-cursos" data-termos="' + esc(termos.join("|")) + '"></span>' : "") + "</li>";
+          }).join("") + "</ol>" +
+          '<p class="nota-pagina">É só uma informação sobre o trabalho com carteira assinada na região: não quer dizer que haja vagas abertas agora. ' +
+          "O salário médio conta só contratos de 30 horas por semana ou mais. Os cursos ligados a cada ocupação vêm de uma busca por palavras no nome dos cursos do site: " +
+          "confira na página do curso o que ele ensina.</p>";
       } else {
         h += "<p>Ainda não há dados de contratações para " + e + ".</p>";
       }
       h += "</section>";
       h += '<p><a class="botao" href="' + cursosUrl + '">Ver os cursos gratuitos em ' + e + "</a></p>";
       saida.innerHTML = h;
+      ligarCursos(uf);
       medir("informacoes_cidade", { estado: uf, municipio: cid });
+    }
+    // «Procurar cursos»: para cada ocupação, conta com a mesma regra da página de cursos (buscaDe/passaBusca) os
+    // cursos abertos que têm as palavras dessa ocupação, no estado (presenciais) e on-line; mostra só o que existe.
+    function ligarCursos(uf) {
+      var alvos = saida.querySelectorAll(".info-cursos");
+      if (!alvos.length) return;
+      carregar("dados/cursos-web.json").then(function (d) {
+        var cursos = semFuturos(d.cursos);
+        function contar(onde, termo) {
+          var f = buscaDe(new URLSearchParams({ onde: onde, texto: termo, em: "titulo" }));
+          return cursos.filter(function (c) { return passaBusca(c, f); }).length;
+        }
+        alvos.forEach(function (a) {
+          var termos = a.getAttribute("data-termos").split("|"), melhor = null;
+          termos.forEach(function (t) {
+            var ne = contar(uf, t), no = contar("online", t);
+            if (ne + no > 0 && (!melhor || ne + no > melhor.ne + melhor.no)) melhor = { t: t, ne: ne, no: no };
+          });
+          if (!melhor) { a.textContent = ""; return; }
+          var partes = [];
+          if (melhor.ne) partes.push('<a href="cursos.html?onde=' + encodeURIComponent(uf) + "&texto=" + encodeURIComponent(melhor.t) + '&em=titulo">' +
+            melhor.ne + (melhor.ne === 1 ? " presencial" : " presenciais") + " em " + esc(nomeEstado(uf)) + "</a>");
+          if (melhor.no) partes.push('<a href="cursos.html?onde=online&texto=' + encodeURIComponent(melhor.t) + '&em=titulo">' +
+            melhor.no + " on-line</a>");
+          a.innerHTML = "Cursos gratuitos com «" + esc(melhor.t) + "» no nome: " + partes.join(" · ");
+        });
+      }).catch(function () {});
     }
     selE.addEventListener("change", function () { escolherEstado(selE.value); mostrar(); });
     selC.addEventListener("change", mostrar);

@@ -119,7 +119,7 @@ def turmas_das_tabelas(linhas):
     for row in linhas:
         cel = [c for c in row if c]
         i = next((k for k in range(len(cel) - 1) if SO_DATA.match(cel[k]) and SO_DATA.match(cel[k + 1])), None)
-        if i is None or i < 7 or not re.fullmatch(r"\d{1,4}", cel[i - 5]):
+        if i is None or i < 7 or not re.fullmatch(r"\d{1,4}\s*h?", cel[i - 5], re.I):
             continue
         vagas = cel[i + 2] if len(cel) > i + 2 and re.fullmatch(r"\d{1,4}", cel[i + 2]) else ""
         antes = cel[:i - 7]  # unidade e endereço (podem faltar quando a célula vem fundida com a linha de cima)
@@ -127,7 +127,7 @@ def turmas_das_tabelas(linhas):
             unidade, endereco = antes[0], antes[1]
         elif len(antes) == 1:
             unidade = antes[0]
-        out.append({"nome": cel[i - 7], "prerequisito": cel[i - 6], "carga": f"{int(cel[i - 5])} horas",
+        out.append({"nome": cel[i - 7], "prerequisito": cel[i - 6], "carga": f"{int(re.match(r'\d+', cel[i - 5]).group())} horas",
                     "formato": cel[i - 4], "turno": cel[i - 3], "horario": cel[i - 2], "dias": cel[i - 1],
                     "ini": iso(DATA.match(cel[i])), "fim": iso(DATA.match(cel[i + 1])), "vagas": vagas,
                     "unidade": unidade_propria(unidade), "endereco": endereco,

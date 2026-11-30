@@ -1,9 +1,16 @@
-import os, subprocess, collections
-os.environ["SECO"] = "1"
-for prog in ("firjan_senai.py",):
-    r = subprocess.run(["python3", prog], capture_output=True, text=True, timeout=280)
-    linhas = r.stdout.splitlines()
-    print("\n".join(l for l in linhas if not l.startswith("  ") or "ok" not in l.rsplit("|", 1)[-1])[:9000])
-    print("primeiras:"); print("\n".join(l for l in linhas if l.startswith("  "))[:2500])
-    print(collections.Counter(l.split(" | ")[2] for l in linhas if l.startswith("  ") and l.count(" | ") > 5).most_common(40))
-    print("ERR:", r.stderr[-3000:])
+import io, re, urllib.request, sys
+sys.path.insert(0, ".")
+import firjan_senai as F
+u = "https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf"
+texto, linhas = F.ler_pdf(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
+ok = 0
+for row in linhas:
+    cel = [c for c in row if c]
+    i = next((k for k in range(len(cel) - 1) if F.SO_DATA.match(cel[k]) and F.SO_DATA.match(cel[k + 1])), None)
+    if i is None: continue
+    if i < 7 or not re.fullmatch(r"\d{1,4}", cel[i - 5]):
+        print("FORA", i, len(row), [c[:25] for c in row])
+    else: ok += 1
+print("ok", ok)
+for t in F.turmas_das_tabelas(linhas):
+    if "Vicente" in t["unidade"]: print(t["unidade"], "|", t["endereco"], "|", F.auditar(dict(t, prazo="x"))); break

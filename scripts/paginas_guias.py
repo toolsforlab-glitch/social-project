@@ -14,6 +14,8 @@ import json
 import os
 import re
 
+import seo
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FICHEIRO_PROGRAMAS = os.path.join(AQUI, "..", "conteudo", "guias_programas.json")
 INDICE = "guias.html"
@@ -125,7 +127,7 @@ def pagina_planilha(g, outros):
     return "\n".join(partes)
 
 
-def gerar(montar, docs, guias_planilha, temas, nome_site):
+def gerar(montar, docs, guias_planilha, temas, nome_site, url_site=""):
     """Grava uma página por guia e o índice guias.html. Devolve a lista de ficheiros gravados."""
     for f in os.listdir(docs):
         if f.startswith("guia-") and f.endswith(".html"):
@@ -140,18 +142,24 @@ def gerar(montar, docs, guias_planilha, temas, nome_site):
 
     gravados = []
 
-    def gravar(f, titulo, descricao, conteudo):
+    def gravar(f, titulo, descricao, conteudo, guia=None):
+        # dados estruturados (regra M22): Article nos guias e migalhas
+        nome_pag = guia["titulo"] if guia else "Guias"
+        passos = [(nome_site, "index.html")] + ([("Guias", INDICE)] if guia else []) + [(nome_pag, None)]
+        conteudo += "\n" + seo.bloco(seo.migalhas(url_site, passos))
+        if guia:
+            conteudo += seo.bloco(seo.artigo(guia, url_site, f, nome_site))
         with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
             fh.write(montar(conteudo, e(titulo), descricao, f, pagina="antes"))
         gravados.append(f)
 
     for g in programas:
         f = ficheiro(g["id"])
-        gravar(f, f"{g['titulo']} | {nome_site}", g.get("resumo", ""), pagina_programa(g, temas, outros(f)))
+        gravar(f, f"{g['titulo']} | {nome_site}", g.get("resumo", ""), pagina_programa(g, temas, outros(f)), g)
     for g in guias_planilha:
         f = ficheiro(g["id"])
         gravar(f, f"{g['titulo']}: passo a passo | {nome_site}", (g.get("para_que") or g["titulo"])[:300],
-               pagina_planilha(g, outros(f)))
+               pagina_planilha(g, outros(f)), g)
 
     conteudo = ["<h1>Guias: como funcionam os cursos gratuitos e o que preparar</h1>",
                 "<p>Explicações curtas, em linguagem simples, conferidas nas páginas oficiais.</p>"]

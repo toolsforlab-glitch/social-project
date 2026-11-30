@@ -18,6 +18,7 @@ import re
 import unicodedata
 
 import paginas_guias
+import seo
 
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_cursos.json")
 PREFIXO = "curso-"
@@ -225,6 +226,18 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
             corpo = pagina_encerrada(info, nav(info), parecidos(info, f))
             titulo = f"{info.get('titulo', '')} – inscrições encerradas | {cfg['nome']}"
             desc = f"{info.get('titulo', '')}, de {info.get('entidade', '')}: inscrições encerradas. Veja cursos parecidos abertos."
+        # dados estruturados (regra M22): Course nas abertas, migalhas em todas
+        url_site = cfg.get("url_site", "")
+        uf = info.get("local", "")
+        passos = [(cfg["nome"], "index.html")]
+        if uf in ficheiro_estado:
+            passos.append((f"Cursos e oficinas {info['em_estado'] or 'no estado'}", ficheiro_estado[uf]))
+        elif uf == "online":
+            passos.append(("Cursos on-line", "cursos-gratuitos-online.html"))
+        passos.append((info.get("titulo", ""), None))
+        corpo += seo.bloco(seo.migalhas(url_site, passos))
+        if f in abertos:
+            corpo += seo.bloco(seo.curso(c, url_site, f, cid, c.get("descricao") or desc))
         with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
             fh.write(montar(corpo, e(titulo), desc, f))
         datas[f] = (info.get("ultimo") or hoje)[:10]

@@ -15,6 +15,7 @@ from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config,
 from comum import caminho, gravar_json
 import paginas_guias
 import paginas_lugar
+import seo
 from paginas import destino_fixo, ler_destino
 
 # descrição que os buscadores mostram por baixo do título (regra M17/M18 de nomes, 30/11/2026): «cursos e oficinas»
@@ -423,6 +424,7 @@ def main():
                        .replace("{{TITULO}}", titulo)
                        .replace("{{DESCRICAO}}", html.escape(descricao, quote=True))
                        .replace("{{CANONICO}}", html.escape(url_site + ("" if ficheiro == "index.html" else ficheiro)))
+                       .replace("{{IMAGEM}}", html.escape(url_site + "compartilhar.png"))
                        .replace("{{NOME}}", nome).replace("{{SLOGAN}}", slogan)
                        .replace("{{PAGINA}}", pagina).replace("{{VERSAO}}", versao)
                        .replace("{{GA}}", ga)
@@ -443,10 +445,12 @@ def main():
                     .replace("{{APOIAR}}", bloco_apoiar)
                     .replace("{{SUGESTOES}}", bloco_sugestoes)
                     .replace("{{TEMAS_LINKS}}", paginas_lugar.ligacoes_temas(cfg["cursos"]["necessidades"])))
+        if ficheiro == "index.html":  # dados estruturados do site (regra M22)
+            conteudo += "\n" + "".join(seo.bloco(o) for o in seo.site(url_site, cfg["nome"], DESCRICAO_GERAL))
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
             f.write(montar(conteudo, titulo.format(nome=nome), DESCRICAO_GERAL, ficheiro, pagina))
 
-    for estatico in ("estilo.css", "app.js"):
+    for estatico in ("estilo.css", "app.js", "compartilhar.png"):
         shutil.copyfile(caminho("site", estatico), os.path.join(docs, estatico))
     # fonte do site (Atkinson Hyperlegible) e a sua licença
     os.makedirs(os.path.join(docs, "fontes"), exist_ok=True)
@@ -469,7 +473,7 @@ def main():
     # guias em páginas próprias, também os da planilha que antes só o app.js mostrava (30/11/2026)
     with open(os.path.join(docs, "dados", "guias.json"), encoding="utf-8") as f:
         guias_planilha = json.load(f)["guias"]
-    guias = paginas_guias.gerar(montar, docs, guias_planilha, paginas_lugar.TEMAS, cfg["nome"])
+    guias = paginas_guias.gerar(montar, docs, guias_planilha, paginas_lugar.TEMAS, cfg["nome"], url_site)
     antes = os.path.join(docs, "antes.html")
     with open(antes, encoding="utf-8") as f:
         pagina_antes = f.read()

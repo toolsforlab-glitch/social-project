@@ -21,6 +21,7 @@ import re
 import unicodedata
 
 import paginas_guias
+import seo
 
 MIN_CURSOS_CIDADE = 3
 PREFIXO = "cursos-gratuitos-"
@@ -266,6 +267,13 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     gravados = []
 
     def gravar(ficheiro, titulo, descricao, conteudo):
+        # dados estruturados (regra M22): migalhas e a lista dos cursos ligados na página
+        nome_pagina = re.sub(r"\s*\|.*$", "", re.sub(r":\s*[\d.]+ abertos?", "", titulo))
+        conteudo += seo.bloco(seo.migalhas(cfg.get("url_site", ""), [(nome_site, "index.html"),
+                              ("Cursos por tema, estado e cidade", "cursos-por-lugar.html"), (nome_pagina, None)]))
+        lista = seo.lista_de_cursos(cfg.get("url_site", ""), conteudo, nome_pagina)
+        if lista:
+            conteudo += seo.bloco(lista)
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as fh:
             fh.write(montar(conteudo, html.escape(titulo), descricao, ficheiro))
         gravados.append(ficheiro)

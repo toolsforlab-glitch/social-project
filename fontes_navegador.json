@@ -345,7 +345,22 @@
    "regiao": "Pernambuco",
    "cidade": "",
    "entidade": "Senac Pernambuco (Programa Senac de Gratuidade)",
-   "nota": "Catalogada a 30/11/2026 (ronda de fontes novas MA/PE/SE). Portal em JavaScript (#/consulta-de-vagas): o GitHub não o lê. Em 2026 o Senac PE abriu editais do PSG várias vezes (ex.: 21/10/2026, 234 vagas em 13 municípios, inscrições até 22/10, «As vagas são preenchidas por ordem de inscrição»). A 30/11 a «Consulta de Vagas» dizia «Em breve!!!». Ver também as notícias em pe.senac.br (categoria Programa Senac de Gratuidade). Criar os cursos com o edital de cada oferta."
+   "nota": "Catalogada a 30/11/2026 (ronda de fontes novas MA/PE/SE). Portal em JavaScript (#/consulta-de-vagas): o GitHub não o lê. Em 2026 o Senac PE abriu editais do PSG várias vezes (ex.: 21/10/2026, 234 vagas em 13 municípios, inscrições até 22/10, «As vagas são preenchidas por ordem de inscrição»). A 30/11 a «Consulta de Vagas» dizia «Em breve!!!». Ver também as notícias em pe.senac.br (categoria Programa Senac de Gratuidade). Criar os cursos com o edital de cada oferta. Sondada de novo a 30/11/2026: a «Consulta de vagas» (partials/vagas.html) só tem um link para intranet.pe.senac.br/dr/nova/psgnet; sem lista legível por código."
+  },
+  {
+   "nome": "Senac Goiás – Programa Senac de Gratuidade (edital e aditivos)",
+   "url": "https://www.go.senac.br/programa-senac-de-gratuidade",
+   "nota": "Sondada a 30/11/2026 a partir do GitHub (abre). Edital PSG 001/2026 (matrículas desde 26/01/2026 «até o preenchimento das vagas», por ordem de inscrição, renda até 2 salários mínimos por pessoa) e 9 aditivos com tabelas legíveis por código (cidade, curso, carga, turno, vagas, unidade, pré-requisito), MAS sem datas de início das turmas: não dá para saber por código se a turma ainda tem matrícula aberta. Por isso não há leitor. Na ronda: ver aditivos novos e confirmar na unidade antes de criar. Atenção: há turmas «exclusivas» para associações (ex.: 9.º aditivo), que ficam fora."
+  },
+  {
+   "nome": "Senac Paraíba – Normas e Procedimentos do PSG por unidade",
+   "url": "https://pb.senac.br/programa-senac-de-gratuidade/",
+   "nota": "Sondada a 30/11/2026. Cerca de 89 documentos em 2026 (um por unidade e mês, ex.: psg2026-089.pdf), por ordem de chegada, renda até 2 salários mínimos; os cursos de Aperfeiçoamento pedem certificado ou experiência (ficam fora pela regra de pré-requisito). Os PDFs são imagens digitalizadas: o texto só sai com OCR (tesseract por, testado: o texto corrido sai bem; o cronograma e as turmas estão no Anexo, ainda por testar). Candidato a leitor por código com OCR."
+  },
+  {
+   "nome": "Senac Rio Grande do Norte – Portal PSG",
+   "url": "https://psg.rn.senac.br/",
+   "nota": "Sondada a 30/11/2026: «Nenhum processo publicado no momento»; as turmas só aparecem depois de entrar na área do candidato (conta), por isso não se lê. Ver os editais no site rn.senac.br quando houver processo."
   }
  ]
 }

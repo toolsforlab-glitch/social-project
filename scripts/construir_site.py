@@ -28,6 +28,7 @@ PAGINAS = {
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
     "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
+    "informacoes.html": ("informacoes", "Informações úteis na sua cidade: CadÚnico e contratações na região | {nome}"),
     "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
     "sobre.html": ("sobre", "Sobre | {nome}"),
 }
@@ -277,6 +278,54 @@ def gravar_versao_web(cursos, atualizado):
                    "destinos": destinos, "cursos": web}, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def gravar_dados_cidades():
+    """Dados da página «Informações úteis na sua cidade» (30/11/2026): um ficheiro por estado em docs/dados/cidade/,
+    com todas as cidades do IBGE e, quando há, as ocupações com mais admissões perto da cidade (estado/caged.json,
+    gerado por caged.py a partir do Novo Caged)."""
+    import json
+    with open(caminho("conteudo", "municipios_ibge.json"), encoding="utf-8") as f:
+        muns = json.load(f)["municipios"]
+    caged = {}
+    if os.path.exists(caminho("estado", "caged.json")):
+        with open(caminho("estado", "caged.json"), encoding="utf-8") as f:
+            caged = json.load(f)
+    nomes = caged.get("cbo", {})
+    por_uf = {}
+    for cod, (uf, nome, _la, _lo) in muns.items():
+        r = (caged.get("municipios") or {}).get(cod)
+        item = {}
+        if r:
+            item = {"t": r["t"], "c": r["c"], "o": [[nomes.get(o, o), n] for o, n in r["o"]]}
+        por_uf.setdefault(uf, {})[nome] = item
+    pasta = caminho("docs", "dados", "cidade")
+    os.makedirs(pasta, exist_ok=True)
+    for uf, cidades in por_uf.items():
+        with open(os.path.join(pasta, f"{uf}.json"), "w", encoding="utf-8") as f:
+            json.dump({"meses": caged.get("meses"), "raio_km": caged.get("raio_km", 50), "cidades": cidades},
+                      f, ensure_ascii=False, separators=(",", ":"))
+
+
+def gravar_calendario(cursos):
+    """Histórico de quando cada instituição abre cursos (30/11/2026): guarda, uma vez por curso, a instituição, o
+    lugar e o mês em que o curso apareceu no site (primeiro_visto). Só acumula; a página mostrará o calendário quando
+    houver pelo menos um ano de histórico. Em estado/calendario_aberturas.json (gravado pela rotina diária)."""
+    import json
+    arq = caminho("estado", "calendario_aberturas.json")
+    dados = {"cursos": {}}
+    if os.path.exists(arq):
+        with open(arq, encoding="utf-8") as f:
+            dados = json.load(f)
+    novos = 0
+    for c in cursos:
+        cid, visto = c.get("id"), (c.get("primeiro_visto") or "")[:7]
+        if cid and re.fullmatch(r"\d{4}-\d{2}", visto) and cid not in dados["cursos"]:
+            dados["cursos"][cid] = [c.get("entidade") or "", c.get("local") or "", visto]
+            novos += 1
+    if novos:
+        with open(arq, "w", encoding="utf-8") as f:
+            json.dump(dados, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+
+
 def gravar_coords_cidades(cursos):
     """Coordenadas (IBGE) só das cidades que aparecem nos cursos, para a busca mostrar «Também perto» (30/11/2026).
     Chave: «local|nome normalizado» (minúsculas, sem acentos, só letras e números), como em app.js/normCidade."""
@@ -455,6 +504,8 @@ def exportar_dados(base, cfg):
     gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
     gravar_versao_web(cursos, atualizado)
     gravar_coords_cidades(cursos)
+    gravar_dados_cidades()
+    gravar_calendario(cursos)
 
     # as notícias do setor social saíram do site a 29/11/2026 (pedido do responsável: focar nos cursos)
     return len(cursos), 0

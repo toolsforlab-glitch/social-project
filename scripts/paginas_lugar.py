@@ -15,6 +15,7 @@ na construção seguinte (os ficheiros antigos são apagados antes de gravar os 
 """
 import datetime
 import html
+import urllib.parse
 import json
 import os
 import re
@@ -433,6 +434,9 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         veja = (f'Veja também os cursos de <a href="{ficheiro_estado[uf]}">todo o estado {html.escape(de(estados[uf]))}</a> '
                 f'e os <a href="{PREFIXO}online.html">cursos on-line</a>.')
         perto = secao_perto(uf, cidade, por_cidade, lista, hoje) if len(lista) < MIN_CURSOS_CIDADE else ""
+        # página «Informações úteis na sua cidade» (CadÚnico e contratações; 30/11/2026)
+        perto += (f'<p class="info-cidade"><a href="informacoes.html?onde={uf}&amp;cidade={urllib.parse.quote(cidade)}">'
+                  f'Onde fazer o CadÚnico em {e_cid} e as ocupações com mais contratações na região</a></p>\n')
         if lista:
             conteudo = (cab + f"<p>Hoje há {oportunidades(len(lista), 'presenciais gratuitas')} com "
                         f"inscrições abertas em {e_cid} (atualizado em {hoje_br}).{frase_instituicoes(lista)} {veja}</p>\n"

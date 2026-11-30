@@ -1193,6 +1193,19 @@
         caixa.hidden = false;
       }).catch(function () { caixa.hidden = true; });
     }
+    // linha discreta com o link para «Informações úteis na sua cidade» quando há uma cidade escolhida (30/11/2026)
+    function mostrarInfoCidade(busca) {
+      var p = el("cursos-info");
+      if (!p) {
+        p = document.createElement("p");
+        p.id = "cursos-info"; p.className = "info-cidade"; p.hidden = true;
+        lista.insertAdjacentElement("beforebegin", p);
+      }
+      if (!busca.cidade || !/^BR-/.test(busca.onde || "")) { p.hidden = true; p.innerHTML = ""; return; }
+      p.innerHTML = '<a href="informacoes.html?onde=' + encodeURIComponent(busca.onde) + "&cidade=" + encodeURIComponent(busca.cidade) + '">' +
+        "Onde fazer o CadÚnico em " + esc(busca.cidade) + " e as ocupações com mais contratações na região</a>";
+      p.hidden = false;
+    }
     function filtrar() {
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
@@ -1280,6 +1293,7 @@
           : '<li class="vazio">Não há cursos com essas opções no momento. Tente escolher menos opções ou "Mostrar tudo" em "Onde você está?". A lista é atualizada todo dia.</li>');
 
       mostrarPerto(res, buscaAtual);
+      mostrarInfoCidade(buscaAtual);
 
       // «ler mais» só nas descrições que não cabem nas 2 linhas
       lista.querySelectorAll(".descricao.curta").forEach(function (p) {
@@ -1834,6 +1848,70 @@
     else if (escolha !== "nao") mostrarAviso(true);
   })();
 
+  // «Informações úteis na sua cidade» (30/11/2026): onde fazer o CadÚnico e as ocupações com mais admissões
+  // perto da cidade (Novo Caged, cidade e cidades a até 50 km). Dados por estado em dados/cidade/BR-XX.json.
+  var MESES_NOME = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  function mesExtenso(aaaamm) { return aaaamm ? MESES_NOME[parseInt(aaaamm.slice(4, 6), 10) - 1] + " de " + aaaamm.slice(0, 4) : ""; }
+  function informacoes(site) {
+    var selE = el("info-estado"), selC = el("info-cidade"), saida = el("info-resultado");
+    if (!selE) return;
+    var params = new URLSearchParams(location.search);
+    var estados = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
+      .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })
+      .sort(function (a, b) { return a.nome.localeCompare(b.nome, "pt"); });
+    selE.innerHTML = '<option value="">Escolha o estado</option>' + estados.map(function (e) {
+      return '<option value="' + esc(e.id) + '">' + esc(e.nome) + "</option>"; }).join("");
+    var dados = null;
+    function nomeEstado(id) { var e = estados.filter(function (x) { return x.id === id; })[0]; return e ? e.nome : id; }
+    function escolherEstado(uf, cidadeInicial) {
+      saida.innerHTML = ""; dados = null;
+      if (!uf) { selC.disabled = true; selC.innerHTML = '<option value="">Escolha primeiro o estado</option>'; return; }
+      selC.disabled = true; selC.innerHTML = "<option>Carregando…</option>";
+      carregar("dados/cidade/" + uf + ".json").then(function (d) {
+        if (selE.value !== uf) return;
+        dados = d;
+        var nomes = Object.keys(d.cidades || {}).sort(function (a, b) { return a.localeCompare(b, "pt"); });
+        selC.innerHTML = '<option value="">Escolha a cidade</option>' + nomes.map(function (n) {
+          return '<option value="' + esc(n) + '">' + esc(n) + "</option>"; }).join("");
+        selC.disabled = false;
+        if (cidadeInicial) {
+          var alvo = nomes.filter(function (n) { return semAcentos(n) === semAcentos(cidadeInicial); })[0];
+          if (alvo) { selC.value = alvo; mostrar(); }
+        }
+      }).catch(function () { selC.innerHTML = '<option value="">Não foi possível carregar as cidades</option>'; });
+    }
+    function mostrar() {
+      var uf = selE.value, cid = selC.value;
+      try { history.replaceState(null, "", "informacoes.html" + (uf ? "?onde=" + encodeURIComponent(uf) + (cid ? "&cidade=" + encodeURIComponent(cid) : "") : "")); } catch (e) {}
+      if (!dados || !cid) { saida.innerHTML = ""; return; }
+      var info = dados.cidades[cid] || {}, e = esc(cid);
+      var cursosUrl = "cursos.html?onde=" + encodeURIComponent(uf) + "&cidade=" + encodeURIComponent(cid);
+      var h = '<section class="info-bloco"><h2>Onde fazer o CadÚnico em ' + e + "</h2>" +
+        "<p>Muitos cursos gratuitos pedem o Cadastro Único (CadÚnico). Para se cadastrar, procure o CRAS (Centro de Referência de Assistência Social) de " + e +
+        " ou o setor do Cadastro Único da prefeitura. O cadastro é de graça: desconfie de quem cobra para «fazer por você».</p>" +
+        '<p><a href="guia-cadunico.html">Guia do CadÚnico: o que é, quem pode se cadastrar e como funciona</a></p></section>';
+      h += '<section class="info-bloco"><h2>Ocupações com mais contratações perto de ' + e + "</h2>";
+      if (info.o && info.o.length) {
+        var outras = Math.max(0, (info.c || 1) - 1);
+        h += "<p>Admissões com carteira assinada em " + e + (outras ? " e em " + outras + (outras === 1 ? " outra cidade" : " outras cidades") + " a até " + (dados.raio_km || 50) + " km" : "") +
+          ", de " + mesExtenso((dados.meses || [])[0]) + " a " + mesExtenso((dados.meses || [])[1]) + ", segundo o Novo Caged, do Ministério do Trabalho e Emprego.</p>" +
+          '<ol class="info-ocupacoes">' + info.o.map(function (x) {
+            return "<li>" + esc(x[0]) + ": <strong>" + x[1].toLocaleString("pt-BR") + "</strong> " + (x[1] === 1 ? "admissão" : "admissões") + "</li>"; }).join("") + "</ol>" +
+          '<p class="nota-pagina">É só uma informação sobre o trabalho com carteira assinada na região: não quer dizer que haja vagas abertas agora.</p>';
+      } else {
+        h += "<p>Ainda não há dados de contratações para " + e + ".</p>";
+      }
+      h += "</section>";
+      h += '<p><a class="botao" href="' + cursosUrl + '">Ver os cursos gratuitos em ' + e + "</a></p>";
+      saida.innerHTML = h;
+      medir("informacoes_cidade", { estado: uf, municipio: cid });
+    }
+    selE.addEventListener("change", function () { escolherEstado(selE.value); mostrar(); });
+    selC.addEventListener("change", mostrar);
+    var uf0 = params.get("onde") || "";
+    if (estados.some(function (x) { return x.id === uf0; })) { selE.value = uf0; escolherEstado(uf0, params.get("cidade") || ""); }
+  }
+
   // botão «Copiar a chave» (Pix, página Sobre)
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-copiar]");
@@ -1849,6 +1927,7 @@
     FORM = site.formulario || {};
     if (pagina === "numeros") { numeros(site); return; }
     if (pagina === "antes") { antes(); return; }
+    if (pagina === "informacoes") { informacoes(site); return; }
     if (pagina === "encaminhar") { encaminhar(site); return; }
     if (pagina === "inicio") inicio(site);
     else if (pagina === "cursos") cursos(site);

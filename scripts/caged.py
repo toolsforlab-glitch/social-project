@@ -6,8 +6,8 @@ Cada linha é uma movimentação com município (código IBGE de 6 dígitos), oc
 -1 = desligamento). Conta só as admissões dos últimos 12 meses publicados.
 
 Para cada município soma as admissões do próprio município e das cidades a até 50 km em linha reta (coordenadas do
-IBGE em conteudo/municipios_ibge.json) e guarda as 8 ocupações com mais admissões. Os nomes das ocupações vêm do
-ficheiro de layout oficial que está no mesmo FTP. É só informação: o site diz que não quer dizer que haja vagas abertas.
+IBGE em conteudo/municipios_ibge.json) e guarda as 8 ocupações com mais admissões. Os nomes das ocupações são os títulos
+oficiais da CBO 2002 (conteudo/cbo2002_ocupacoes.json). É só informação: o site diz que não quer dizer que haja vagas abertas.
 
 Corre todos os dias no fluxo caged.yml, mas só trabalha quando o Ministério publica um mês novo (o resto dos dias sai
 logo depois de ver a lista de meses). Resultado em estado/caged.json, lido por construir_site.py.
@@ -53,25 +53,13 @@ def meses_publicados(f):
     return sorted(meses)
 
 
-def nomes_cbo(f):
-    """Código CBO -> nome da ocupação, a partir do layout oficial (xlsx) na pasta do Novo Caged."""
-    import openpyxl
-    nome = next(x for x in f.nlst() if x.lower().startswith("layout") and "movimenta" in x.lower() and x.lower().endswith(".xlsx"))
-    buf = io.BytesIO()
-    f.retrbinary("RETR " + nome, buf.write)
-    wb = openpyxl.load_workbook(buf, read_only=True, data_only=True)
-    folha = next((wb[s] for s in wb.sheetnames if "cbo" in s.lower()), None)
-    if folha is None:
-        raise RuntimeError("folha da CBO não encontrada no layout: %s" % wb.sheetnames)
-    out = {}
-    for linha in folha.iter_rows(values_only=True):
-        if not linha or linha[0] is None or len(linha) < 2 or not linha[1]:
-            continue
-        cod = re.sub(r"\D", "", str(linha[0]))
-        if len(cod) == 6:
-            out[cod] = str(linha[1]).strip()
-    print(f"CBO: {len(out)} ocupações na folha «{folha.title}»")
-    return out
+def nomes_cbo():
+    """Código CBO -> título oficial da ocupação (CBO 2002, Ministério do Trabalho e Emprego), em
+    conteudo/cbo2002_ocupacoes.json. O ficheiro «Estrutura CBO (CSV)» só se baixa com verificação humana no site da
+    CBO, por isso está guardado no projeto (baixado pelo responsável a 30/11/2026). Códigos que não estão na tabela
+    oficial (por exemplo 999999, «não identificado») ficam de fora das listas."""
+    with open(caminho("conteudo", "cbo2002_ocupacoes.json"), encoding="utf-8") as fh:
+        return json.load(fh)["ocupacoes"]
 
 
 def contar_mes(f, mes, admissoes):
@@ -139,7 +127,7 @@ def main():
         return
     escolhidos = meses[-MESES:]
     print(f"Novo Caged: processar {escolhidos[0]} a {escolhidos[-1]}")
-    cbo = nomes_cbo(f)
+    cbo = nomes_cbo()
     admissoes = Counter()
     for mes in escolhidos:
         try:

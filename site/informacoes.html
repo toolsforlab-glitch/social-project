@@ -1,0 +1,17 @@
+<h1>Informações úteis na sua cidade</h1>
+<p>Escolha o estado e a cidade para ver onde fazer o CadÚnico e quais ocupações mais contrataram na região no último ano.</p>
+
+<form class="escolha-cidade" id="info-form" onsubmit="return false">
+  <p>
+    <label for="info-estado">Estado</label>
+    <select id="info-estado"><option value="">Escolha o estado</option></select>
+  </p>
+  <p>
+    <label for="info-cidade">Cidade</label>
+    <select id="info-cidade" disabled><option value="">Escolha primeiro o estado</option></select>
+  </p>
+</form>
+
+<div id="info-resultado" aria-live="polite"></div>
+
+<noscript><p>Esta página precisa de JavaScript para mostrar os dados da cidade. Veja o <a href="guia-cadunico.html">guia do CadÚnico</a> e a <a href="cursos-por-lugar.html">lista de cursos por estado e cidade</a>.</p></noscript>

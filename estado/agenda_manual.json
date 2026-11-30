@@ -252,6 +252,11 @@
    "tarefa": "Lembrar o responsável (só ele pode, com o CPF e a conta dele): estudedegraca.com.br NÃO está livre (consulta RDAP do Registro.br a 30/11/2026: registado por terceiro, vence a 04/12/2026; se não for renovado, passa por até 104 dias de congelamento e depois vai ao processo de liberação, por candidatura). O responsável escolheu estudedegraca.net.br (30/11/2026; livre nessa data; pode ser registado com CPF segundo as listas de categorias consultadas, o Registro.br confirma no registo). Outros livres a 30/11: estudedegraca.app.br, estudedegracabr.com.br, estudedegraca.net.br e estudedegraca.org.br (este costuma exigir CNPJ de entidade). Registar diretamente no Registro.br. Privacidade: na consulta pública do .br de pessoa física aparecem o nome, o CPF mascarado e o e-mail do contacto (visto no RDAP a 30/11); usar um e-mail próprio para o domínio. Se o .com.br for liberado em 2027, candidatar-se e redirecioná-lo. Depois do registo, ele diz no chat; o Claude explica como apontar o DNS para o GitHub Pages (registos A 185.199.108.153 a 185.199.111.153 e CNAME www), configura o domínio no repositório, muda url_site, põe o robots.txt na raiz e refaz o Search Console e o Bing com o endereço novo. A hospedagem continua grátis no GitHub Pages (servido a partir do Brasil pela Fastly); o Cloudflare Pages fica como alternativa se o tráfego crescer. Repetir o lembrete no relatório até ele dizer que fez ou que desistiu.",
    "precisa_do_responsavel": true,
    "feito": ""
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
+   "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois."
   }
  ]
 }

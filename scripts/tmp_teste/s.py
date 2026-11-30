@@ -1,20 +1,17 @@
-import re, urllib.request, html, ssl
+import re, urllib.request, html
 def get(u):
     try:
         r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40)
-        return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+        return r.status, r.read().decode("utf-8", "replace")
     except Exception as e:
-        return str(e)[:90], u, ""
-s, f, t = get("https://www.go.senac.br/programa-senac-de-gratuidade")
+        return str(e)[:90], ""
+def texto(t):
+    t = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", t)
+    return [" ".join(l.split()) for l in html.unescape(re.sub(r"<[^>]+>", "\n", t)).splitlines() if l.strip()]
+s, t = get("https://www.pe.senac.br/psg/partials/vagas.html"); print("===== PE vagas.html", s, len(t)); print("\n".join(texto(t))[:1500])
+for h in re.findall(r'href="([^"]+)"', t)[:30]: print("  L:", h)
+s, t = get("https://psg.rn.senac.br/"); print("===== RN", s); print("\n".join(texto(t))[:2500])
 for h, a in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
-    a = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", a)).split())
-    if re.search(r"consult", a, re.I): print("GO consultar:", a, "=>", h)
-for m in re.findall(r'(?i)<form[^>]*action="([^"]*)"', t): print("GO form:", m)
-s, f, t = get("https://www.pe.senac.br/psg/assets/js/appPSG.js"); print("===== PE appPSG.js\n", t[:2200])
-s, f, t = get("https://www.pe.senac.br/psg/"); print("===== PE psg html (scripts)"); print("\n".join(re.findall(r'<script[^>]*src="([^"]+)"', t)))
-s, f, t = get("https://psg.rn.senac.br/"); print("===== RN psg", s, len(t)); print("\n".join(re.findall(r'<script[^>]*src="([^"]+)"', t)))
-js = [x for x in re.findall(r'<script[^>]*src="([^"]+)"', t) if "main" in x]
-if js:
-    s2, f2, j = get("https://psg.rn.senac.br/" + js[0].lstrip("/"))
-    for m in sorted(set(re.findall(r'["\'`](https?://[^"\'`\s]*api[^"\'`\s]{0,100})["\'`]', j)))[:30]: print("  RN API:", m)
-    for m in sorted(set(re.findall(r'["\'`](/?api/[^"\'`\s]{2,90})["\'`]', j)))[:40]: print("  RN rota:", m)
+    a = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", a)).split()); print("  L:", a[:60], "=>", h[:140])
+s, j = get("https://psg.rn.senac.br/App_Themes/js/psg-landing.js?v=20261104-a5"); print("===== RN js", s, len(j))
+for m in sorted(set(re.findall(r'["\'`]([^"\'`\s]*(?:api|ashx|aspx|json|svc)[^"\'`\s]{0,100})["\'`]', j)))[:40]: print("  RN:", m)

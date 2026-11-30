@@ -234,6 +234,25 @@ def _marcas(entidade):
     return {p for p in re.findall(r"[a-zà-ú]{4,}", (entidade or "").lower()) if p not in _GENERICAS}
 
 
+# Pesquisas que quase não trazem cursos (medido em 30/11/2026: 6 dos 34 cursos novos em mais de metade do custo):
+# correm em rodízio, metade dos estados em cada pesquisa quinzenal, ou seja, uma vez por mês em cada estado
+# (decisão do responsável, 30/11/2026).
+RODIZIO = ("pcd", "idades", "igrejas-ongs", "publicos-prioritarios")
+
+
+def rodizio(tarefas, hoje=None):
+    hoje = hoje or datetime.date.today()
+    vez = (hoje.toordinal() // 14) % 2
+    estados = sorted({t["id"].split("-", 1)[0] for t in tarefas
+                      if re.fullmatch(r"[a-z]{2}-(" + "|".join(RODIZIO) + ")", t["id"])})
+    desta_vez = {e for i, e in enumerate(estados) if i % 2 == vez}
+    fora = [t["id"] for t in tarefas if re.fullmatch(r"[a-z]{2}-(" + "|".join(RODIZIO) + ")", t["id"])
+            and t["id"].split("-", 1)[0] not in desta_vez]
+    if fora:
+        print(f"Rodízio mensal: ficam para a próxima pesquisa {len(fora)} pesquisas ({', '.join(fora)}).")
+    return [t for t in tarefas if t["id"] not in fora]
+
+
 def main():
     base = Base()
     cfg_total = carregar_config(base)
@@ -251,6 +270,8 @@ def main():
     so = os.environ.get("TAREFAS", "").strip()
     if so:
         tarefas = [t for t in tarefas if t["id"] in so.split(",")]
+    else:
+        tarefas = rodizio(tarefas)
     print(f"Pesquisas ativas: {', '.join(t['id'] for t in tarefas) or 'nenhuma'}")
 
     hoje_txt = hoje_iso()

@@ -138,6 +138,7 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 ## Pesquisa com Claude quinzenal (30/11/2026)
 
 - Decisão do responsável, para baixar o custo da API (a pesquisa completa custa uns US$ 23: 197 pesquisas com até 4 buscas na web cada): na rotina semanal, o passo «Procurar cursos gratuitos» (`cursos.py`) só corre nas corridas agendadas se a última pesquisa completa foi há 13 dias ou mais. A data fica em `estado/pesquisa_quinzenal.json` (a de 30/11 foi feita em duas partes por causa do limite da API; a próxima é a 14/12). Os outros passos da rotina semanal continuam todas as semanas. Uma corrida manual com tarefas escolhidas corre sempre e não muda a data.
+- Rodízio mensal (decisão do responsável, 30/11/2026): as pesquisas `xx-pcd`, `xx-idades`, `xx-igrejas-ongs` e `xx-publicos-prioritarios` (as que menos trazem cursos: 6 dos 34 novos, com mais de metade do custo) correm em metade dos estados em cada pesquisa quinzenal, alternando; cada estado tem estas pesquisas uma vez por mês (`rodizio()` em `cursos.py`). Cada pesquisa completa passa de 197 para cerca de 145 pesquisas (uns US$ 17).
 
 ## Firjan SENAI (RJ) e SENAI Espírito Santo por código (30/11/2026)
 

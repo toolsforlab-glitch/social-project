@@ -323,7 +323,7 @@
    "regiao": "Rio de Janeiro",
    "cidade": "",
    "entidade": "Firjan SENAI (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026. O site da Firjan RECUSA A VPN DO BRASIL (403): desligar a VPN só para este site (T10). Procurar «cursos gratuitos»/«gratuidade» e o edital centralizado de qualificação profissional (milhares de vagas para baixa renda, inscrição na unidade ou pela internet; editais em firjan.com.br/data/files/…pdf). Cuidado: alguns editais da Petrobras (Autonomia e Renda) são só para moradores de certas áreas."
+   "nota": "Desde 30/11/2026 o edital de Qualificação Profissional gratuita (página «Editais gratuitos») é lido por código todos os dias (scripts/firjan_senai.py, turmas presenciais e semipresenciais). Na ronda manual, só olhar o que o leitor não lê: as turmas EaD 50%/100% on-line (o edital não diz se são só para o RJ) e o Programa de Qualificação Setorial (inscrição pelos sindicatos). Catalogada a 29/11/2026. O site da Firjan RECUSA A VPN DO BRASIL (403): desligar a VPN só para este site (T10). Procurar «cursos gratuitos»/«gratuidade» e o edital centralizado de qualificação profissional (milhares de vagas para baixa renda, inscrição na unidade ou pela internet; editais em firjan.com.br/data/files/…pdf). Cuidado: alguns editais da Petrobras (Autonomia e Renda) são só para moradores de certas áreas."
   },
   {
    "nome": "SENAI Amazonas – cursos gratuitos (gratuidade regimental)",

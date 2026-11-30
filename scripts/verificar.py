@@ -265,10 +265,10 @@ def main():
         except Pagina404 as e:
             contagem["encerrado"] += 1
             nota = f"{hoje_txt}: tirado do site — a página {e} dá erro 404 (regra: 404 é fora)."
-            alteracoes.append((r["_linha"], {"Estado": "Oculto", "Situação das inscrições": "Encerrado",
-                                             "Nota da verificação": nota,
-                                             "Notas": ((r.get("Notas") or "") + " " + nota).strip()[:900]}))
-            historico.append(registo_historico(r, "Link", "Oculto", "Oculto", nota))
+            depois = {"Estado": "Oculto", "Situação das inscrições": "Encerrado", "Nota da verificação": nota,
+                      "Notas": ((r.get("Notas") or "") + " " + nota).strip()[:900]}
+            alteracoes.append((r["_linha"], depois))
+            historico.append(registo_historico(r, "Link", "Oculto", depois, nota))
             print(f"  ✗ {r['Título']}: página 404, tirado do site")
             continue
         except Exception as e:  # noqa: BLE001

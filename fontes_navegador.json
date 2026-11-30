@@ -28,7 +28,8 @@
    "local": "BR-PI",
    "regiao": "Piauí",
    "cidade": "",
-   "entidade": "Secretaria da Educação do Piauí (Seduc PI)"
+   "entidade": "Secretaria da Educação do Piauí (Seduc PI)",
+   "nota": "30/11/2026: abriu no Chrome com a VPN do Brasil (só editais de provas)."
   },
   {
    "nome": "Cagece Capacita / Governo do Ceará (notícias)",
@@ -37,7 +38,8 @@
    "local": "BR-CE",
    "regiao": "Ceará",
    "cidade": "Fortaleza",
-   "entidade": "Cagece (Cagece Capacita)"
+   "entidade": "Cagece (Cagece Capacita)",
+   "nota": "30/11/2026: a pesquisa ?s= dá «erro crítico» do WordPress; usar fetch a /wp-json/wp/v2/posts?search=… numa página do site (funcionou com a VPN)."
   },
   {
    "nome": "Prefeitura de Boa Vista (notícias)",
@@ -87,7 +89,7 @@
    "regiao": "Sergipe",
    "cidade": "",
    "entidade": "Governo de Sergipe",
-   "nota": "A página inicial (www.se.gov.br/agencia) só mostra destaques; usar a pesquisa de notícias do portal com «cursos» e «qualificação»."
+   "nota": "A página inicial (www.se.gov.br/agencia) só mostra destaques; usar a pesquisa de notícias do portal com «cursos» e «qualificação». 30/11/2026: a pesquisa é um POST a /agencia/pesquisa (campos _token e pesq), feito com fetch na própria página."
   },
   {
    "nome": "Governo do Tocantins (notícias)",
@@ -97,7 +99,7 @@
    "regiao": "Tocantins",
    "cidade": "",
    "entidade": "Governo do Tocantins",
-   "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias."
+   "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias. 30/11/2026: www.to.gov.br/noticias e www.to.gov.br continuam a dar página de erro no Chrome com a VPN."
   },
   {
    "nome": "SESI Acre – Nova EJA Profissionalizante",
@@ -293,7 +295,7 @@
    "regiao": "Pernambuco",
    "cidade": "",
    "entidade": "SENAI Pernambuco (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026 (o GitHub abre a página, mas os editais em PDF têm formatos muito diferentes de escola para escola e um leitor por código não os lê com segurança). Ler só os «Edital de Abertura» recentes com «GRATUIDADE REGIMENTAL» e «bolsas integrais de estudo»; critério «pela ordem de inscrição» (I5). Ficam fora os editais de cursos técnicos PAGOS e os que têm prova. Período em «2.2 As inscrições estarão abertas entre os dias …» (às vezes «25/09 a 27/09/2026» ou «25 e 29/10/2026»; conferir com erratas da mesma escola). Escolas: Santo Amaro e Areias (Recife), Araripina, Caruaru, Petrolina, Paulista, Cabo, Goiana, Ipojuca. Inscrição pela internet, no link do Anexo I. Cuidado: alguns cursos são em unidades prisionais (não são abertos ao público)."
+   "nota": "Catalogada a 29/11/2026 (o GitHub abre a página, mas os editais em PDF têm formatos muito diferentes de escola para escola e um leitor por código não os lê com segurança). Ler só os «Edital de Abertura» recentes com «GRATUIDADE REGIMENTAL» e «bolsas integrais de estudo»; critério «pela ordem de inscrição» (I5). Ficam fora os editais de cursos técnicos PAGOS e os que têm prova. Período em «2.2 As inscrições estarão abertas entre os dias …» (às vezes «25/09 a 27/09/2026» ou «25 e 29/10/2026»; conferir com erratas da mesma escola). Escolas: Santo Amaro e Areias (Recife), Araripina, Caruaru, Petrolina, Paulista, Cabo, Goiana, Ipojuca. Inscrição pela internet, no link do Anexo I. Cuidado: alguns cursos são em unidades prisionais (não são abertos ao público). 30/11/2026: há editais de gratuidade abertos (Araripina, Caruaru, Petrolina…), mas sem a palavra «gratuito» (só «bolsas integrais de estudo»): decisão pedida ao responsável (pendência). Os PDFs leem-se com fetch e o leitor em JS na página pe.senai.br/editais."
   },
   {
    "nome": "SENAI Espírito Santo – editais e comunicados de gratuidade",
@@ -313,7 +315,7 @@
    "regiao": "Maranhão",
    "cidade": "",
    "entidade": "SENAI Maranhão (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026. Editais do Programa SENAI de Gratuidade Regimental em São Luís, Imperatriz, Caxias, Bacabal, Açailândia; inscrições muitas vezes presenciais na unidade. A lista é montada por JavaScript (o GitHub não a vê). Ver também as notícias do SENAI em https://www.fiema.org.br/senai."
+   "nota": "Catalogada a 29/11/2026. Editais do Programa SENAI de Gratuidade Regimental em São Luís, Imperatriz, Caxias, Bacabal, Açailândia; inscrições muitas vezes presenciais na unidade. A lista é montada por JavaScript (o GitHub não a vê). Ver também as notícias do SENAI em https://www.fiema.org.br/senai. 30/11/2026: a página de editais de alunos mostrou «Nenhum resultado foi encontrado»."
   },
   {
    "nome": "Firjan SENAI (RJ) – cursos gratuitos da gratuidade regimental",
@@ -333,7 +335,17 @@
    "regiao": "Amazonas",
    "cidade": "Manaus",
    "entidade": "SENAI Amazonas (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026: a página principal não mostrou lista de editais na leitura do GitHub. Procurar «gratuidade», «processo seletivo» ou «vagas gratuitas» no site e nas notícias."
+   "nota": "Catalogada a 29/11/2026: a página principal não mostrou lista de editais na leitura do GitHub. Procurar «gratuidade», «processo seletivo» ou «vagas gratuitas» no site e nas notícias. 30/11/2026: fieam.org.br/senai/chamada-publica/ deu 522 (Cloudflare, tempo esgotado)."
+  },
+  {
+   "nome": "Senac Pernambuco – Portal PSG (consulta de vagas e editais)",
+   "url": "https://www.pe.senac.br/psg",
+   "tipo": "lista",
+   "local": "BR-PE",
+   "regiao": "Pernambuco",
+   "cidade": "",
+   "entidade": "Senac Pernambuco (Programa Senac de Gratuidade)",
+   "nota": "Catalogada a 30/11/2026 (ronda de fontes novas MA/PE/SE). Portal em JavaScript (#/consulta-de-vagas): o GitHub não o lê. Em 2026 o Senac PE abriu editais do PSG várias vezes (ex.: 21/10/2026, 234 vagas em 13 municípios, inscrições até 22/10, «As vagas são preenchidas por ordem de inscrição»). A 30/11 a «Consulta de Vagas» dizia «Em breve!!!». Ver também as notícias em pe.senac.br (categoria Programa Senac de Gratuidade). Criar os cursos com o edital de cada oferta."
   }
  ]
 }

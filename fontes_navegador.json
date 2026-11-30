@@ -355,7 +355,7 @@
   {
    "nome": "Senac Paraíba – Normas e Procedimentos do PSG por unidade",
    "url": "https://pb.senac.br/programa-senac-de-gratuidade/",
-   "nota": "Sondada a 30/11/2026. Cerca de 89 documentos em 2026 (um por unidade e mês, ex.: psg2026-089.pdf), por ordem de chegada, renda até 2 salários mínimos; os cursos de Aperfeiçoamento pedem certificado ou experiência (ficam fora pela regra de pré-requisito). Os PDFs são imagens digitalizadas: o texto só sai com OCR (tesseract por, testado: o texto corrido sai bem; o cronograma e as turmas estão no Anexo, ainda por testar). Candidato a leitor por código com OCR."
+   "nota": "Desde 30/11/2026 lida pelo leitor de editais (senac_ma.py, fonte «Senac PB», OCR + Claude com citação conferida). Na ronda manual: ver as turmas que o OCR não deixou comprovar (documentos dos últimos dias) e criá-las à mão se valerem a pena. Sondada a 30/11/2026. Cerca de 89 documentos em 2026 (um por unidade e mês, ex.: psg2026-089.pdf), por ordem de chegada, renda até 2 salários mínimos; os cursos de Aperfeiçoamento pedem certificado ou experiência (ficam fora pela regra de pré-requisito). Os PDFs são imagens digitalizadas: o texto só sai com OCR (tesseract por, testado: o texto corrido sai bem; o cronograma e as turmas estão no Anexo, ainda por testar). Candidato a leitor por código com OCR."
   },
   {
    "nome": "Senac Rio Grande do Norte – Portal PSG",

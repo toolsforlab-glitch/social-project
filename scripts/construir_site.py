@@ -440,9 +440,9 @@ def main():
     import json
     with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:
         cursos_site = json.load(f)["cursos"]
-    lugares = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
-    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares)
-    print(f"Páginas por lugar e por tema: {len(lugares)} (estados, cidades, on-line, temas e índice).")
+    lugares, datas_cursos = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
+    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares, datas_cursos)
+    print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
         if os.path.exists(os.path.join(docs, antigo)):
             os.remove(os.path.join(docs, antigo))

@@ -83,11 +83,32 @@
     var p = iso.slice(0, 10).split("-");
     return parseInt(p[2], 10) + " de " + MESES[parseInt(p[1], 10) - 1] + " de " + p[0];
   }
+  // Cada ficheiro é pedido uma vez só; a lista de cursos começa a descer logo ao abrir a página (30/11/2026)
+  var PEDIDOS = {};
   function carregar(url) {
-    return fetch(url, { cache: "no-cache" }).then(function (r) {
-      if (!r.ok) throw new Error(url);
-      return r.json();
+    if (!PEDIDOS[url]) {
+      PEDIDOS[url] = fetch(url, { cache: "no-cache" }).then(function (r) {
+        if (!r.ok) throw new Error(url);
+        return r.json();
+      }).then(function (d) { return d && d.padrao_curso ? hidratar(d) : d; });
+      PEDIDOS[url].catch(function () { delete PEDIDOS[url]; });
+    }
+    return PEDIDOS[url];
+  }
+  // Versão leve dos cursos (construir_site.py/gravar_versao_web): repõe os campos vazios e os «destino» partilhados
+  function hidratar(d) {
+    function repor(r, padrao) {
+      for (var k in padrao) {
+        if (!(k in r)) r[k] = typeof padrao[k] === "object" && padrao[k] !== null ? JSON.parse(JSON.stringify(padrao[k])) : padrao[k];
+      }
+      if (typeof r.destino === "number") r.destino = d.destinos[r.destino];
+      return r;
+    }
+    d.cursos.forEach(function (c) {
+      repor(c, d.padrao_curso);
+      (c.turmas || []).forEach(function (t) { repor(t, d.padrao_turma); });
     });
+    return { atualizado: d.atualizado, cursos: d.cursos };
   }
   function el(id) { return document.getElementById(id); }
   // O dia muda à meia-noite de Brasília, não à meia-noite do relógio de quem abre o site (pedido do responsável, 28/11/2026)
@@ -617,7 +638,7 @@
       }).join("");
     }
     onde.addEventListener("change", desenharUltimos);
-    carregar("dados/cursos.json").then(function (d) {
+    carregar("dados/cursos-web.json").then(function (d) {
       todos = semFuturos(d.cursos);
       esconderSemCursos(el("inicio-opcoes"), "data-id", escolhidas, necessidadeTemCurso(todos));
       // buscas salvas neste aparelho, com os cursos novos de cada uma desde a última visita (25/11/2026)
@@ -657,7 +678,7 @@
       ["PR", 5, 2, "Paraná"], ["SP", 5, 3, "São Paulo"], ["RJ", 5, 4, "Rio de Janeiro"], ["ES", 5, 5, "Espírito Santo"],
       ["SC", 6, 2, "Santa Catarina"], ["RS", 7, 2, "Rio Grande do Sul"]];
     function horas(c) { var m = /(\d+(?:[.,]\d+)?)\s*(h\b|h\/|horas?)/i.exec(c.duracao || ""); return m ? parseFloat(m[1].replace(",", ".")) : null; }
-    carregar("dados/cursos.json").then(function (d) {
+    carregar("dados/cursos-web.json").then(function (d) {
       var todos = semFuturos(d.cursos).filter(function (c) {
         return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c);
       });
@@ -1411,7 +1432,7 @@
     }
 
     lista.innerHTML = '<li class="discreto">Carregando os cursos…</li>';
-    Promise.all([carregar("dados/cursos.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
+    Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
       todos = semFuturos(r[0].cursos);
       // link com uma marca que nenhum curso tem mais (ex.: todas as gratuidades já confirmadas): mostrar todos e dizer porquê
       if (marcaEscolhida && !todos.some(function (c) { return marcasDe(c).indexOf(marcaEscolhida) >= 0; })) {
@@ -1658,7 +1679,7 @@
     cidade.addEventListener("change", function () { if (cidade.value) medir("montar_lista", { cidade: cidade.value, municipio: cidade.value, estado: estadoDe(cidade.value) }); });
     comOnline.checked = params.get("online") !== "nao";
 
-    Promise.all([carregar("dados/cursos.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
+    Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
       todos = semFuturos(r[0].cursos); atualizado = r[0].atualizado ? dataCurta(r[0].atualizado.slice(0, 10)) + "/" + r[0].atualizado.slice(0, 4) : "";
       (r[1].guias || []).forEach(function (g) { guias[g.id] = g; });
       var cids = {};
@@ -1761,6 +1782,7 @@
     else window.prompt("Copie a chave Pix:", v);
     medir("copiar_pix", {});
   });
+  if (/^(inicio|cursos|numeros|encaminhar)$/.test(pagina || "")) carregar("dados/cursos-web.json").catch(function () {});
   carregar("dados/site.json").then(function (site) {
     FORM = site.formulario || {};
     if (pagina === "numeros") { numeros(site); return; }

@@ -360,3 +360,4 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 /* Cursos de cidades perto (30/11/2026): bloco à parte, para não se confundir com os cursos da própria cidade */
 .perto { margin-top: 2rem; padding: 1rem 1.25rem; border-left: 4px solid var(--anil, #1d3f8f); background: #f2f5fb; border-radius: 6px; }
 .perto h2 { margin-top: 0; }
+.perto .nota-pagina { font-size: 1rem; color: inherit; }

@@ -86,6 +86,24 @@ FONTES = [
              "(«Moda Costureiro» → curso «Costureiro»). "
              "Se no fim do texto houver COMUNICADOS, eles mudam o edital: usa as datas novas e, "
              "nessa informação, a frase do comunicado."},
+    {"nome": "Senac PB", "uf": "PB", "local": "BR-PB", "regiao": "Paraíba",
+     "entidade": "Senac Paraíba (Programa Senac de Gratuidade)", "estado": "estado/senac_pb.json",
+     "listar": "senac_pb", "lista": "https://pb.senac.br/programa-senac-de-gratuidade/",
+     "prefixo_turma": "https://pb.senac.br/wp-content/uploads/", "max_caracteres": 30000,
+     "nota": "O Senac Paraíba publica um documento por unidade e por mês: «Normas e Procedimentos para Inscrição e "
+             "Matrícula» do Programa Senac de Gratuidade. O PDF é digitalizado e o texto vem de OCR, com ruído nas "
+             "margens (letras soltas, «Fecomércio», nomes de quem assina): ignora esse ruído. No cabeçalho estão a "
+             "unidade e o «MUNICÍPIO DE REALIZAÇÃO DO CURSO». O ANEXO I tem o «Período de Inscrição / Matrícula», o "
+             "«Local de Inscrição / Matrícula» e o «Horário da Inscrição / Matrícula», e depois uma linha por turma: "
+             "local de realização (endereço), curso, carga horária, requisitos (escolaridade, idade mínima, documentos), "
+             "horário, número de vagas e período do curso (início e fim). No OCR a tabela sai misturada: as colunas de "
+             "uma turma podem vir em várias linhas e as datas do período do curso aparecem soltas («13/10/2026», "
+             "«30/11/2026»). Só devolve uma data se ela estiver escrita assim no texto, sem corrigir dígitos: se uma "
+             "data sair partida ou com dígitos a menos (ex.: «22/0/2026»), devolve null nesse campo. Em «curso» "
+             "escreve o nome certo; em «frase» copia o trecho exatamente como está no texto. A frase da gratuidade é "
+             "a do item 3 («ações educacionais com custo zero»); a seleção é «por ordem de chegada». Os cursos de "
+             "Aperfeiçoamento pedem certificado ou experiência profissional (item 3.5): escreve isso nos requisitos. "
+             "Se houver uma ERRATA no fim do texto, ela muda o documento: usa as datas novas e a frase da errata."},
     {"nome": "Senai AL", "uf": "AL", "local": "BR-AL", "regiao": "Alagoas",
      "entidade": "SENAI Alagoas (Edital de Gratuidade)", "estado": "estado/senai_al.json",
      "programa": "Gratuidade Regimental do SENAI", "listar": "senai_al",
@@ -783,6 +801,41 @@ def listar_senai_pi(fonte):
     return editais
 
 
+def listar_senac_pb(fonte):
+    """Senac Paraíba (30/11/2026): a página do PSG lista «NNN/ 2026 – Unidade» com o PDF de cada «Normas e
+    Procedimentos para Inscrição e Matrícula» (um por unidade e mês; ~89 em 2026) e as erratas («(Errata)»). Só os
+    publicados nos últimos 75 dias (pela pasta /AAAA/MM/ do ficheiro): a inscrição de cada um dura umas três semanas.
+    Os PDFs são digitalizados: o texto vem de OCR (texto_por_ocr)."""
+    html = baixar(fonte["lista"], timeout=60).decode("utf-8", "replace")
+    itens = re.findall(r'<a[^>]+href="(https://pb\.senac\.br/wp-content/uploads/(\d{4})/(\d{2})/[^"]+\.pdf)"[^>]*>(.*?)</a>',
+                       html, flags=re.S | re.I)
+    if not itens:
+        raise ValueError("nenhum documento do PSG na página")
+    limite = (datetime.date.fromisoformat(hoje_ceara()) - datetime.timedelta(days=75)).strftime("%Y/%m")
+    grupos = {}
+    for url, a, m, texto in itens:
+        titulo = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", texto))).strip()
+        n = re.match(r"0*(\d+)\s*/\s*(\d{4})", titulo)
+        if not n:
+            continue
+        g = grupos.setdefault((n.group(2), int(n.group(1))), {"edital": "", "titulo": "", "avisos": [], "pasta": ""})
+        if re.search(r"errata", titulo + url, flags=re.I):
+            g["avisos"].append(url)
+        elif not g["edital"]:
+            g["edital"], g["titulo"], g["pasta"] = url, titulo, f"{a}/{m}"
+    editais = []
+    for (ano, n), g in sorted(grupos.items(), reverse=True):
+        if not g["edital"] or g["pasta"] < limite:
+            continue
+        editais.append({"id": f"senac-pb-{ano}-{n}", "number": f"{n:03d}", "published_at": "",
+                        "updated_at": g["edital"].rsplit("/", 1)[-1] + f"|{len(g['avisos'])}",
+                        "title": "Programa Senac de Gratuidade – " + g["titulo"], "pagina": fonte["lista"],
+                        "padrao": re.escape(g["edital"]), "aditivo": False, "cancelado": False,
+                        "avisos": sorted(g["avisos"]),
+                        "documents": [{"type": "edital", "mime_type": "application/pdf", "url": g["edital"]}]})
+    return editais
+
+
 def listar_senac_al(fonte):
     """Senac Alagoas: a página «Editais» (psg.al.senac.br/editais) tem um cartão por edital (article.editais-item)
     com o título, o selo «EDITAL ABERTO»/«EDITAL ENCERRADO», o tipo (Qualificação, Técnico, Aprendizagem) e a
@@ -1292,7 +1345,7 @@ def correr(fonte):
     modelo = cfg.get("modelo_cursos") or "claude-haiku-5-5"
     estado = ler_json(fonte["estado"], {"tratados": {}})
     try:
-        editais = {"senai_ma": listar_senai_ma, "senac_pi": listar_senac_pi, "senai_pi": listar_senai_pi, "senai_pe": listar_senai_pe, "senac_al": listar_senac_al, "senai_al": listar_senai_al, "senai_ba": listar_senai_ba, "senac_am": listar_senac_am, "senai_am": listar_senai_am, "senac_ro": listar_senac_ro, "senac_ap": listar_senac_ap, "senai_ap": listar_senai_ap}.get(fonte.get("listar"), listar_ma if fonte.get("api") else listar_ac)(fonte)
+        editais = {"senai_ma": listar_senai_ma, "senac_pi": listar_senac_pi, "senai_pi": listar_senai_pi, "senai_pe": listar_senai_pe, "senac_al": listar_senac_al, "senac_pb": listar_senac_pb, "senai_al": listar_senai_al, "senai_ba": listar_senai_ba, "senac_am": listar_senac_am, "senai_am": listar_senai_am, "senac_ro": listar_senac_ro, "senac_ap": listar_senac_ap, "senai_ap": listar_senai_ap}.get(fonte.get("listar"), listar_ma if fonte.get("api") else listar_ac)(fonte)
     except Exception as e:  # noqa: BLE001
         print(f"{fonte['nome']}: a lista de editais não abriu ({type(e).__name__}: {e}). Nada alterado.")
         editais = []

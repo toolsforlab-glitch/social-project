@@ -1,0 +1,290 @@
+{
+ "sobre": "Palavras para procurar, na busca do site, cursos ligados a cada ocupação da página «Informações úteis na sua cidade» (30/11/2026). É só uma busca por palavras no título e na descrição dos cursos: o site não afirma que o curso dá acesso à ocupação. Ocupações sem palavras ficam sem link. As primeiras 70 ocupações mais frequentes nas listas cobrem 98% delas.",
+ "ocupacoes": {
+  "521110": [
+   "vendas",
+   "vendedor",
+   "varejo"
+  ],
+  "421125": [
+   "operador de caixa"
+  ],
+  "411005": [
+   "auxiliar administrativo",
+   "assistente administrativo",
+   "rotinas administrativas"
+  ],
+  "411010": [
+   "assistente administrativo",
+   "auxiliar administrativo",
+   "rotinas administrativas"
+  ],
+  "514320": [
+   "auxiliar de limpeza",
+   "limpeza e conservação"
+  ],
+  "514225": [
+   "auxiliar de limpeza",
+   "limpeza e conservação"
+  ],
+  "784205": [
+   "linha de produção",
+   "operador de produção",
+   "produção industrial"
+  ],
+  "782510": [
+   "caminhão",
+   "transporte de cargas"
+  ],
+  "783225": [
+   "transporte de cargas",
+   "logística"
+  ],
+  "717020": [
+   "construção civil",
+   "servente"
+  ],
+  "715315": [
+   "armador",
+   "construção civil"
+  ],
+  "521140": [
+   "atendimento ao cliente",
+   "atendente"
+  ],
+  "513435": [
+   "lanchonete",
+   "atendimento ao cliente"
+  ],
+  "521125": [
+   "repositor",
+   "supermercado",
+   "varejo"
+  ],
+  "621005": [
+   "agropecuária",
+   "trabalhador rural",
+   "agricultura"
+  ],
+  "622020": [
+   "agricultura",
+   "trabalhador rural",
+   "colheita"
+  ],
+  "715210": [
+   "pedreiro",
+   "alvenaria"
+  ],
+  "513505": [
+   "auxiliar de cozinha",
+   "manipulação de alimentos",
+   "cozinha"
+  ],
+  "513205": [
+   "cozinheiro",
+   "cozinha",
+   "culinária"
+  ],
+  "422310": [
+   "telemarketing",
+   "teleatendimento",
+   "call center"
+  ],
+  "422210": [
+   "telemarketing",
+   "teleatendimento",
+   "call center"
+  ],
+  "622110": [
+   "cana"
+  ],
+  "848520": [
+   "açougueiro",
+   "magarefe",
+   "carnes"
+  ],
+  "848505": [
+   "abate",
+   "magarefe"
+  ],
+  "848525": [
+   "açougueiro",
+   "carnes"
+  ],
+  "641015": [
+   "trator",
+   "tratorista"
+  ],
+  "641010": [
+   "máquinas agrícolas",
+   "operador de máquinas"
+  ],
+  "623110": [
+   "bovinos",
+   "pecuária de corte",
+   "gado de corte"
+  ],
+  "623015": [
+   "pecuária",
+   "bovinos"
+  ],
+  "414140": [
+   "logística",
+   "almoxarifado",
+   "estoque"
+  ],
+  "414110": [
+   "almoxarifado",
+   "armazenagem",
+   "estoque",
+   "logística"
+  ],
+  "783210": [
+   "logística",
+   "armazenagem"
+  ],
+  "622505": [
+   "fruticultura",
+   "frutas"
+  ],
+  "622510": [
+   "fruticultura",
+   "horticultura"
+  ],
+  "521135": [
+   "frentista"
+  ],
+  "764005": [
+   "calçados"
+  ],
+  "764115": [
+   "calçados"
+  ],
+  "622610": [
+   "cafeicultura",
+   "café"
+  ],
+  "763210": [
+   "costura",
+   "costureiro",
+   "corte e costura"
+  ],
+  "763215": [
+   "costura",
+   "costureiro",
+   "corte e costura"
+  ],
+  "763125": [
+   "costura",
+   "confecção"
+  ],
+  "632125": [
+   "florestal",
+   "motosserra"
+  ],
+  "632120": [
+   "motosserra"
+  ],
+  "422105": [
+   "recepcionista",
+   "recepção"
+  ],
+  "322205": [
+   "técnico em enfermagem",
+   "enfermagem"
+  ],
+  "784105": [
+   "embalagem",
+   "embalador"
+  ],
+  "623310": [
+   "avicultura",
+   "galinhas"
+  ],
+  "623305": [
+   "avicultura",
+   "frango"
+  ],
+  "724205": [
+   "estruturas metálicas",
+   "montador"
+  ],
+  "715125": [
+   "máquinas pesadas",
+   "operador de máquinas",
+   "retroescavadeira"
+  ],
+  "513405": [
+   "garçom",
+   "garçonete"
+  ],
+  "724315": [
+   "soldador",
+   "solda",
+   "soldagem"
+  ],
+  "513315": [
+   "camareira",
+   "camareiro",
+   "hotelaria"
+  ],
+  "911305": [
+   "mecânica",
+   "manutenção de máquinas",
+   "mecânico"
+  ],
+  "521130": [
+   "farmácia",
+   "balconista"
+  ],
+  "716405": [
+   "gesso",
+   "drywall",
+   "gesseiro"
+  ],
+  "828110": [
+   "cerâmica",
+   "olaria"
+  ],
+  "828105": [
+   "cerâmica",
+   "olaria"
+  ],
+  "516210": [
+   "cuidador de idosos",
+   "cuidador"
+  ],
+  "761005": [
+   "têxtil",
+   "tecelagem"
+  ],
+  "842120": [
+   "fumo",
+   "tabaco"
+  ],
+  "715505": [
+   "carpinteiro",
+   "carpintaria"
+  ],
+  "623215": [
+   "suinocultura",
+   "suínos"
+  ],
+  "841505": [
+   "laticínios",
+   "derivados do leite",
+   "queijos"
+  ],
+  "517330": [
+   "vigilante",
+   "segurança patrimonial"
+  ],
+  "517420": [
+   "porteiro",
+   "vigia"
+  ],
+  "622605": [
+   "cacau"
+  ]
+ }
+}

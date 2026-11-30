@@ -291,12 +291,18 @@ def gravar_dados_cidades():
             caged = json.load(f)
     with open(caminho("conteudo", "cbo2002_ocupacoes.json"), encoding="utf-8") as f:
         nomes = json.load(f)["ocupacoes"]  # títulos oficiais da CBO 2002 (sem acentos cortados do layout do FTP)
+    with open(caminho("conteudo", "ocupacoes_busca.json"), encoding="utf-8") as f:
+        busca = json.load(f)["ocupacoes"]
     por_uf = {}
     for cod, (uf, nome, _la, _lo) in muns.items():
         r = (caged.get("municipios") or {}).get(cod)
         item = {}
         if r:
-            item = {"t": r["t"], "c": r["c"], "o": [[nomes[o], n] for o, n in r["o"] if o in nomes]}
+            # cada ocupação: [título, admissões, saldo, salário médio, % até ao médio, palavras para procurar cursos]
+            # (estado/caged.json antigo, com [código, admissões], continua a funcionar)
+            item = {"t": r["t"], "c": r["c"],
+                    "o": [[nomes[x[0]]] + (list(x[1:]) + [None, None, None])[:4] + [busca.get(x[0], [])]
+                          for x in r["o"] if x[0] in nomes]}
         por_uf.setdefault(uf, {})[nome] = item
     pasta = caminho("docs", "dados", "cidade")
     os.makedirs(pasta, exist_ok=True)

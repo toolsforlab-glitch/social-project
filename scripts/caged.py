@@ -62,7 +62,46 @@ def nomes_cbo():
         return json.load(fh)["ocupacoes"]
 
 
-def contar_mes(f, mes, admissoes):
+def ler_layout(f):
+    """Do layout oficial (xlsx no FTP): os códigos do grau de instrução que vão até ao ensino médio completo, lidos
+    pelas descrições oficiais (não por suposição), e a descrição da coluna «salário», que fica no registo."""
+    import openpyxl
+    nome = next(x for x in f.nlst() if x.lower().startswith("layout") and "movimenta" in x.lower() and x.lower().endswith(".xlsx"))
+    buf = io.BytesIO()
+    f.retrbinary("RETR " + nome, buf.write)
+    wb = openpyxl.load_workbook(buf, read_only=True, data_only=True)
+    ate_medio, conhecidos = set(), set()
+    folha = next((wb[s] for s in wb.sheetnames if "instru" in s.lower()), None)
+    for linha in (folha.iter_rows(values_only=True) if folha else ()):
+        if not linha or linha[0] is None or len(linha) < 2 or not linha[1]:
+            continue
+        cod, desc = re.sub(r"\D", "", str(linha[0])), str(linha[1]).lower()
+        if not cod or "identificad" in desc or "ignorad" in desc:
+            continue
+        conhecidos.add(cod)
+        if "superior" not in desc and not re.search(r"mestrado|doutorado|p[óo]s", desc):
+            ate_medio.add(cod)
+        print(f"  instrução {cod}: {linha[1]}{' (até ao médio)' if cod in ate_medio else ''}")
+    for s in wb.sheetnames:  # descrição das colunas usadas, para conferir no registo
+        for linha in wb[s].iter_rows(values_only=True):
+            txt = " | ".join(str(x) for x in linha if x is not None)
+            if re.search(r"(?i)^(sal[áa]rio|horascontratuais)\b", txt):
+                print(f"  layout [{s}]: {txt[:200]}")
+    if not ate_medio:
+        print("  AVISO: folha do grau de instrução não lida; a escolaridade fica de fora")
+    return ate_medio, conhecidos
+
+
+def numero(t):
+    try:
+        return float(t.replace(".", "").replace(",", ".")) if "," in t else float(t)
+    except ValueError:
+        return None
+
+
+def contar_mes(f, mes, dados, ate_medio, conhecidos):
+    """dados[(município, ocupação)] = [admissões, saldo, soma dos salários, n salários, até ao médio, instrução conhecida].
+    Salário: só admissões de 30 horas semanais ou mais e valores entre 500 e 50.000 reais (tira erros de digitação)."""
     nome = f"CAGEDMOV{mes}.7z"
     with tempfile.TemporaryDirectory() as d:
         arq = os.path.join(d, nome)
@@ -71,17 +110,33 @@ def contar_mes(f, mes, admissoes):
         p = subprocess.Popen(["7z", "e", "-so", arq], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         texto = io.TextIOWrapper(p.stdout, encoding="utf-8", errors="replace")
         cab = texto.readline().strip().lower().split(";")
-        i_mun = next(i for i, c in enumerate(cab) if c.startswith("munic"))
-        i_saldo = next(i for i, c in enumerate(cab) if c.startswith("saldomovimenta"))
-        i_cbo = next(i for i, c in enumerate(cab) if c.startswith("cbo2002"))
-        corte = max(i_mun, i_saldo, i_cbo) + 1
+        col = lambda pre: next(i for i, c in enumerate(cab) if c.startswith(pre))
+        i_mun, i_saldo, i_cbo = col("munic"), col("saldomovimenta"), col("cbo2002")
+        i_inst, i_horas, i_sal = col("graudeinstru"), col("horascontratuais"), cab.index("salário")
         n = a = 0
         for linha in texto:
             n += 1
-            c = linha.split(";", corte)
-            if c[i_saldo] == "1":
-                admissoes[(c[i_mun], c[i_cbo])] += 1
+            c = linha.split(";")
+            saldo = c[i_saldo]
+            k = (c[i_mun], c[i_cbo])
+            v = dados.get(k)
+            if v is None:
+                v = dados[k] = [0, 0, 0.0, 0, 0, 0]
+            if saldo == "1":
                 a += 1
+                v[0] += 1
+                v[1] += 1
+                inst = c[i_inst]
+                if inst in conhecidos:
+                    v[5] += 1
+                    if inst in ate_medio:
+                        v[4] += 1
+                horas, sal = numero(c[i_horas]), numero(c[i_sal])
+                if horas and horas >= 30 and sal and 500 <= sal <= 50000:
+                    v[2] += sal
+                    v[3] += 1
+            elif saldo == "-1":
+                v[1] -= 1
         p.wait()
     print(f"{mes}: {n} movimentações, {a} admissões")
     if n == 0:
@@ -128,41 +183,54 @@ def main():
     escolhidos = meses[-MESES:]
     print(f"Novo Caged: processar {escolhidos[0]} a {escolhidos[-1]}")
     cbo = nomes_cbo()
-    admissoes = Counter()
+    ate_medio, conhecidos = ler_layout(f)
+    dados = {}
     for mes in escolhidos:
         try:
-            contar_mes(f, mes, admissoes)
+            contar_mes(f, mes, dados, ate_medio, conhecidos)
         except (ftplib.all_errors) as e:  # ligação caída: abrir outra e tentar uma vez
             print(f"{mes}: falha de FTP ({e}); nova tentativa")
             f = ftp()
-            contar_mes(f, mes, admissoes)
+            contar_mes(f, mes, dados, ate_medio, conhecidos)
     f.quit()
 
-    por_mun = defaultdict(Counter)
-    for (mun, ocup), n in admissoes.items():
-        por_mun[mun][ocup] += n
+    por_mun = defaultdict(dict)
+    for (mun, ocup), v in dados.items():
+        por_mun[mun][ocup] = v
     with open(caminho("conteudo", "municipios_ibge.json"), encoding="utf-8") as fh:
         muns = json.load(fh)["municipios"]
     viz = vizinhos(muns)
     regioes = {}
     for cod in muns:
-        soma = Counter()
+        soma = defaultdict(lambda: [0, 0, 0.0, 0, 0, 0])
         for outro in viz[cod]:
-            soma.update(por_mun.get(outro, {}))
-        validos = [(o, n) for o, n in soma.most_common() if o in cbo]
-        if not validos:
+            for ocup, v in por_mun.get(outro, {}).items():
+                if ocup in cbo:
+                    t = soma[ocup]
+                    for i in range(6):
+                        t[i] += v[i]
+        ordem = sorted((o for o in soma if soma[o][0] > 0), key=lambda o: -soma[o][0])
+        if not ordem:
             continue
-        regioes[cod] = {"t": sum(n for _, n in validos), "c": len(viz[cod]),
-                        "o": [[o, n] for o, n in validos[:TOP]]}
-    usados = {o for r in regioes.values() for o, _ in r["o"]}
-    sem_nome = sum(n for (m, o), n in admissoes.items() if o not in cbo)
+        lista = []
+        for o in ordem[:TOP]:
+            adm, saldo, ssum, sn, baixa, conh = soma[o]
+            lista.append([o, adm, saldo,
+                          round(ssum / sn / 10) * 10 if sn >= 10 else None,   # salário médio, em dezenas de reais
+                          round(100 * baixa / conh) if conh >= 10 else None])  # % dos contratados até ao ensino médio
+        regioes[cod] = {"t": sum(soma[o][0] for o in ordem), "c": len(viz[cod]), "o": lista}
+    usados = {x[0] for r in regioes.values() for x in r["o"]}
+    sem_nome = sum(v[0] for (m, o), v in dados.items() if o not in cbo)
     print(f"Municípios com dados: {len(regioes)}; ocupações nas listas: {len(usados)}; admissões sem nome de CBO: {sem_nome}")
     if len(regioes) < 4000:
         raise SystemExit(f"Só {len(regioes)} municípios com dados: algo correu mal, estado não gravado.")
     with open(ESTADO, "w", encoding="utf-8") as fh:
         json.dump({"ultimo": ultimo, "meses": [escolhidos[0], escolhidos[-1]],
                    "processado_em": datetime.date.today().isoformat(), "raio_km": RAIO_KM,
-                   "cbo": {o: cbo[o] for o in sorted(usados)}, "municipios": regioes},
+                   "cbo": {o: cbo[o] for o in sorted(usados)},
+                   "campos": ["ocupação (CBO)", "admissões", "saldo (admissões menos desligamentos)",
+                              "salário médio de admissão (30 h/semana ou mais)", "% dos contratados até ao ensino médio completo"],
+                   "municipios": regioes},
                   fh, ensure_ascii=False, separators=(",", ":"))
     print(f"Gravado {ESTADO} ({os.path.getsize(ESTADO) // 1024} KB)")
 

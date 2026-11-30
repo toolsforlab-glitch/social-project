@@ -6,3 +6,4 @@ qrcode
 pypdf
 cryptography
 pdfplumber
+openpyxl

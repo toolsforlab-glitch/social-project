@@ -1,0 +1,39 @@
+name: Contratações (Novo Caged)
+
+# Ocupações com mais contratações perto de cada cidade (30/11/2026). Corre todos os dias, mas scripts/caged.py só
+# trabalha quando o Ministério do Trabalho publica um mês novo; nos outros dias sai em segundos.
+# Não usa Claude nem a planilha: só o FTP público do Novo Caged. O site novo sai na rotina diária seguinte.
+on:
+  schedule:
+    - cron: "41 3 * * *"   # 03:41 UTC, antes da rotina diária das 09:17
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Refazer mesmo sem mês novo (sim/não)"
+        required: false
+        default: "não"
+
+permissions:
+  contents: write
+
+jobs:
+  caged:
+    if: ${{ vars.ROTINAS_ATIVAS == 'sim' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Ler o Novo Caged (só se houver mês novo)
+        run: cd scripts && python3 caged.py ${{ github.event.inputs.forcar == 'sim' && '--forcar' || '' }}
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado/caged.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "Novo Caged $(date -u +%F)" && bash scripts/enviar.sh)

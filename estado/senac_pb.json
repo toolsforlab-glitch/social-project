@@ -1,0 +1,76 @@
+{
+ "tratados": {
+  "senac-pb-2026-89|psg2026-089.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-11-03",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "senac-pb-2026-88|psg2026-088.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-10-26",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senac-pb-2026-87|psg2026-087.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "senac-pb-2026-86|psg2026-086.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-10-26",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senac-pb-2026-85|psg2026-085.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-09-29",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senac-pb-2026-84|psg2026-084.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-10-19",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "senac-pb-2026-83|psg2026-083.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-10-01",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "senac-pb-2026-82|psg2026-082.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-09-29",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senac-pb-2026-81|psg2026-081.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-10-05",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senac-pb-2026-80|psg2026-080.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "",
+   "cursos": 6,
+   "tentativas": 1
+  },
+  "senac-pb-2026-79|psg2026-079.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-11-10",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "senac-pb-2026-78|psg2026-078.pdf|0": {
+   "data": "2026-11-30",
+   "inscricao_ate": "2026-09-29",
+   "cursos": 1,
+   "tentativas": 1
+  }
+ }
+}

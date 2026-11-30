@@ -16,8 +16,12 @@ from comum import caminho, gravar_json
 import paginas_lugar
 from paginas import destino_fixo, ler_destino
 
+# descrição que os buscadores mostram por baixo do título (regra M17/M18 de nomes, 30/11/2026): «cursos e oficinas»
+# nos títulos; «cursos, oficinas, workshops e minicursos» nas descrições e na primeira frase das páginas
+DESCRICAO_GERAL = ("Cursos, oficinas, workshops e minicursos gratuitos, on-line e presenciais, em todo o Brasil, com datas, "
+                   "requisitos e o link oficial para se inscrever.")
 PAGINAS = {
-    "index.html": ("inicio", "{nome}: cursos, oficinas e formações gratuitas"),
+    "index.html": ("inicio", "{nome}: cursos e oficinas gratuitos, on-line e perto de você"),
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
     "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
@@ -415,7 +419,7 @@ def main():
                     .replace("{{SUGESTOES}}", bloco_sugestoes)
                     .replace("{{TEMAS_LINKS}}", paginas_lugar.ligacoes_temas(cfg["cursos"]["necessidades"])))
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
-            f.write(montar(conteudo, titulo.format(nome=nome), cfg["slogan"], ficheiro, pagina))
+            f.write(montar(conteudo, titulo.format(nome=nome), DESCRICAO_GERAL, ficheiro, pagina))
 
     for estatico in ("estilo.css", "app.js"):
         shutil.copyfile(caminho("site", estatico), os.path.join(docs, estatico))

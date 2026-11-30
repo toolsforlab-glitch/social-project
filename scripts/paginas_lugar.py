@@ -161,24 +161,36 @@ def frase_instituicoes(cursos):
             f" e {html.escape(primeiras[-1])}.") if total > 1 else ""
 
 
+def oportunidades(n, adjetivo="gratuitas"):
+    """«25 oportunidades presenciais gratuitas (cursos, oficinas, workshops e minicursos)»: a primeira frase de cada
+    página nomeia todos os formatos (regra de nomes de 30/11/2026)."""
+    singular = adjetivo.replace("presenciais", "presencial").replace("gratuitas", "gratuita")
+    return (plural(n, f"oportunidade {singular}", f"oportunidades {adjetivo}")
+            + " (cursos, oficinas, workshops e minicursos)")
+
+
+def num(n):
+    return f"{n:,}".replace(",", ".")
+
+
 def plural(n, um, varios):
     return f"{n:,}".replace(",", ".") + " " + (um if n == 1 else varios)
 
 
 # páginas por tema: uma para cada botão «O que você quer aprender?» (pedido do responsável, 29/11/2026)
 TEMAS = {
-    "digital": ("cursos-gratuitos-de-informatica.html", "Cursos gratuitos de informática e internet"),
-    "tecnologia": ("cursos-gratuitos-de-tecnologia.html", "Cursos gratuitos de tecnologia e programação"),
-    "portugues": ("cursos-gratuitos-de-portugues.html", "Cursos gratuitos de português"),
-    "linguas": ("cursos-gratuitos-de-idiomas.html", "Cursos gratuitos de idiomas"),
+    "digital": ("cursos-gratuitos-de-informatica.html", "Cursos e oficinas gratuitos de informática e internet"),
+    "tecnologia": ("cursos-gratuitos-de-tecnologia.html", "Cursos e oficinas gratuitos de tecnologia e programação"),
+    "portugues": ("cursos-gratuitos-de-portugues.html", "Cursos e oficinas gratuitos de português"),
+    "linguas": ("cursos-gratuitos-de-idiomas.html", "Cursos e oficinas gratuitos de idiomas"),
     "profissao": ("cursos-profissionalizantes-gratuitos.html", "Cursos profissionalizantes gratuitos"),
-    "mudar": ("cursos-gratuitos-de-desenvolvimento-pessoal.html", "Cursos gratuitos de desenvolvimento pessoal e no trabalho"),
+    "mudar": ("cursos-gratuitos-de-desenvolvimento-pessoal.html", "Cursos e oficinas gratuitos de desenvolvimento pessoal e no trabalho"),
     "escola": ("eja-gratuita-terminar-a-escola.html", "Terminar a escola de graça: EJA e cursos para concluir os estudos"),
-    "materias": ("cursos-gratuitos-de-materias-da-escola.html", "Cursos gratuitos de matérias da escola"),
-    "emprego": ("cursos-gratuitos-para-conseguir-emprego.html", "Cursos gratuitos para conseguir emprego"),
-    "negocio": ("cursos-gratuitos-de-empreendedorismo.html", "Cursos gratuitos para abrir o seu próprio negócio"),
-    "dinheiro": ("cursos-gratuitos-de-educacao-financeira.html", "Cursos gratuitos de educação financeira"),
-    "direitos": ("cursos-gratuitos-sobre-direitos.html", "Cursos gratuitos sobre direitos e cidadania"),
+    "materias": ("cursos-gratuitos-de-materias-da-escola.html", "Cursos e oficinas gratuitos de matérias da escola"),
+    "emprego": ("cursos-gratuitos-para-conseguir-emprego.html", "Cursos e oficinas gratuitos para conseguir emprego"),
+    "negocio": ("cursos-gratuitos-de-empreendedorismo.html", "Cursos e oficinas gratuitos para abrir o seu próprio negócio"),
+    "dinheiro": ("cursos-gratuitos-de-educacao-financeira.html", "Cursos e oficinas gratuitos de educação financeira"),
+    "direitos": ("cursos-gratuitos-sobre-direitos.html", "Cursos e oficinas gratuitos sobre direitos e cidadania"),
 }
 MAX_TEMA_ONLINE = 40   # numa página de tema, até 40 cursos on-line e 12 por estado (as páginas com milhares
 MAX_TEMA_ESTADO = 12   # de cursos ficariam pesadas para quem usa dados móveis); o resto, pelo link para a lista
@@ -266,16 +278,16 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             f'<a href="{ficheiro_cidade[(uf, n)]}">{html.escape(n)}</a> ({q})' for n, q in cid[:40]) + "." if cid else "")
         cab = f"<h1>Cursos e oficinas gratuitos {html.escape(em(nome_uf))}</h1>\n"
         if lista:
-            conteudo = (cab + f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
+            conteudo = (cab + f"<p>Hoje há {oportunidades(len(lista), 'presenciais gratuitas')} com "
                         f"inscrições abertas {html.escape(em(nome_uf))} (atualizado em {hoje_br}).{frase_instituicoes(lista)}{ligacoes} "
                         f"Há também {link_online}, que podem ser feitos de qualquer lugar.</p>\n"
                         + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
-            titulo = f"Cursos gratuitos {em(nome_uf)}: {len(lista)} com inscrições abertas | {nome_site}"
+            titulo = f"Cursos e oficinas gratuitos {em(nome_uf)}: {num(len(lista))} abertos | {nome_site}"
         else:
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=html.escape(em(nome_uf)))
                         + f"\n<p>Enquanto isso, veja os {link_online}, que podem ser feitos de qualquer lugar.</p>\n" + rodape)
-            titulo = f"Cursos gratuitos {em(nome_uf)} | {nome_site}"
-        gravar(ficheiro_estado[uf], titulo, f"Cursos e oficinas presenciais gratuitos {em(nome_uf)}, com datas, requisitos "
+            titulo = f"Cursos e oficinas gratuitos {em(nome_uf)} | {nome_site}"
+        gravar(ficheiro_estado[uf], titulo, f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais {em(nome_uf)}, com datas, requisitos "
                f"e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 
     for (uf, cidade), lista in sorted(cidades.items(), key=lambda x: (estados[x[0][0]], x[0][1])):
@@ -284,26 +296,26 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         veja = (f'Veja também os cursos de <a href="{ficheiro_estado[uf]}">todo o estado {html.escape(de(estados[uf]))}</a> '
                 f'e os <a href="{PREFIXO}online.html">cursos on-line</a>.')
         if lista:
-            conteudo = (cab + f"<p>Hoje há {plural(len(lista), 'curso presencial gratuito', 'cursos presenciais gratuitos')} com "
+            conteudo = (cab + f"<p>Hoje há {oportunidades(len(lista), 'presenciais gratuitas')} com "
                         f"inscrições abertas em {e_cid} (atualizado em {hoje_br}).{frase_instituicoes(lista)} {veja}</p>\n"
                         + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
-            titulo = f"Cursos gratuitos em {cidade} ({sigla}): {len(lista)} com inscrições abertas | {nome_site}"
+            titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}): {num(len(lista))} abertos | {nome_site}"
         else:
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=f"em {e_cid}") + f"\n<p>{veja}</p>\n" + rodape)
-            titulo = f"Cursos gratuitos em {cidade} ({sigla}) | {nome_site}"
+            titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"
         gravar(ficheiro_cidade[(uf, cidade)], titulo,
-               f"Cursos e oficinas presenciais gratuitos em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
+               f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
                f"se inscrever. Lista atualizada todo dia.", conteudo)
 
     cab = "<h1>Cursos e oficinas gratuitos on-line</h1>\n"
     if online:
-        conteudo = (cab + f"<p>Hoje há {plural(len(online), 'curso on-line gratuito', 'cursos on-line gratuitos')} com "
+        conteudo = (cab + f"<p>Hoje há {oportunidades(len(online), 'on-line gratuitas')} com "
                     f"inscrições abertas, que podem ser feitos de qualquer lugar do Brasil (atualizado em {hoje_br})."
                     f"{frase_instituicoes(online)}</p>\n" + lista_html(online, hoje, "online", chave_cidades) + "\n" + rodape)
     else:
         conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
-    gravar(f"{PREFIXO}online.html", f"Cursos gratuitos on-line" + (f": {len(online)} com inscrições abertas" if online else "")
-           + f" | {nome_site}", "Cursos e oficinas on-line gratuitos com inscrições abertas, com o link oficial para se "
+    gravar(f"{PREFIXO}online.html", f"Cursos e oficinas gratuitos on-line" + (f": {num(len(online))} abertos" if online else "")
+           + f" | {nome_site}", "Cursos, oficinas, workshops e minicursos on-line e gratuitos, com o link oficial para se "
            "inscrever. Lista atualizada todo dia.", conteudo)
 
     # páginas por tema
@@ -319,7 +331,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         if not do_tema:
             conteudo = cab + SEM_CURSOS.format(o_que="gratuitos deste tema", onde="hoje") + "\n" + rodape
         else:
-            partes = [cab + f"<p>Hoje há {plural(len(do_tema), 'curso ou oficina gratuita', 'cursos e oficinas gratuitos')} "
+            partes = [cab + f"<p>Hoje há {oportunidades(len(do_tema))} "
                       f"com inscrições abertas neste tema: {len(on)} on-line e {sum(len(v) for v in pres.values())} presenciais "
                       f"em {plural(len(pres), 'estado', 'estados')} (atualizado em {hoje_br}).{frase_instituicoes(do_tema)}</p>"]
             if on:
@@ -337,8 +349,8 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                                  f'{html.escape(em(estados[uf]))}</a> · <a href="{ficheiro_estado[uf]}">Todos os cursos '
                                  f'{html.escape(em(estados[uf]))}</a></p>' if len(v) > MAX_TEMA_ESTADO else ""))
             conteudo = "\n".join(partes) + "\n" + rodape
-        gravar(ficheiro, f"{titulo_tema}" + (f": {len(do_tema)} com inscrições abertas" if do_tema else "") + f" | {nome_site}",
-               f"{titulo_tema}, on-line e presenciais em todo o Brasil, com datas, requisitos e o link oficial para se "
+        gravar(ficheiro, f"{titulo_tema}" + (f": {num(len(do_tema))} abertos" if do_tema else "") + f" | {nome_site}",
+               f"{titulo_tema}{'' if tid == 'escola' else ' (também workshops e minicursos)'}, on-line e presenciais em todo o Brasil, com datas, requisitos e o link oficial para se "
                f"inscrever. Lista atualizada todo dia.", conteudo)
 
     # índice: temas, estados e cidades, com o número de cursos abertos de cada um
@@ -350,12 +362,12 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         blocos.append(f'<h3><a href="{ficheiro_estado[uf]}">{html.escape(estados[uf])}</a> ({len(por_estado.get(uf, []))})</h3>'
                       + ("<p>" + ", ".join(f'<a href="{ficheiro_cidade[(uf, n)]}">{html.escape(n)}</a> ({q})'
                                            for n, q in cid) + "</p>" if cid else ""))
-    conteudo = ("<h1>Cursos gratuitos por tema, estado e cidade</h1>\n"
-                f"<p>Cursos e oficinas gratuitos com inscrições abertas hoje ({hoje_br}). O número entre parênteses é o de "
+    conteudo = ("<h1>Cursos e oficinas gratuitos por tema, estado e cidade</h1>\n"
+                f"<p>Cursos, oficinas, workshops e minicursos gratuitos com inscrições abertas hoje ({hoje_br}). O número entre parênteses é o de "
                 f"cursos presenciais abertos.</p>\n" + "\n".join(blocos) + "\n" + rodape)
     with open(os.path.join(docs, "cursos-por-lugar.html"), "w", encoding="utf-8") as fh:
-        fh.write(montar(conteudo, html.escape(f"Cursos gratuitos por tema, estado e cidade | {nome_site}"),
-                        "Cursos e oficinas gratuitos com inscrições abertas por tema e em cada estado e cidade do Brasil.",
+        fh.write(montar(conteudo, html.escape(f"Cursos e oficinas gratuitos por tema, estado e cidade | {nome_site}"),
+                        "Cursos, oficinas, workshops e minicursos gratuitos com inscrições abertas por tema e em cada estado e cidade do Brasil.",
                         "cursos-por-lugar.html"))
     gravados.append("cursos-por-lugar.html")
     return gravados

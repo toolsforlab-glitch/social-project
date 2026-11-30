@@ -46,7 +46,7 @@ jobs:
     # As rotinas só correm depois de ligadas: variável ROTINAS_ATIVAS = sim (Settings > Secrets and variables > Actions > Variables)
     if: ${{ vars.ROTINAS_ATIVAS == 'sim' && needs.vez.outputs.salta != 'sim' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 130  # 30/11/2026: com 197 pesquisas, a pesquisa leva uns 50 min e a verificação uns 20; com 60 o teste do site foi cancelado
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
@@ -60,7 +60,7 @@ jobs:
       - run: pip install -q -r requirements.txt
 
       - name: Procurar cursos gratuitos
-        timeout-minutes: 30
+        timeout-minutes: 60  # 30/11/2026: 88 pesquisas levaram 24 min; as 197 não cabiam em 30
         env:
           TAREFAS: ${{ inputs.tarefas }}
         run: cd scripts && python3 cursos.py
@@ -72,7 +72,7 @@ jobs:
 
       - name: Verificar cursos e escrever o passo a passo
         if: ${{ always() }}
-        timeout-minutes: 20
+        timeout-minutes: 30  # 30/11/2026: levou 19,4 min
         run: cd scripts && python3 verificar.py
 
       - name: Verificar organizações e unidades (sem Claude)

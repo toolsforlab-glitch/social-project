@@ -13,6 +13,7 @@ import time
 
 from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
+import paginas_guias
 import paginas_lugar
 from paginas import destino_fixo, ler_destino
 
@@ -192,6 +193,30 @@ def exportar_turmas(base, unidades, municipios):
     return por_curso, leitura_recente
 
 
+MINUSCULAS = {"a", "à", "ao", "aos", "as", "às", "com", "da", "das", "de", "do", "dos", "e", "em", "na", "nas",
+              "no", "nos", "o", "os", "ou", "para", "por", "sem", "um", "uma"}
+
+
+def titulo_legivel(titulo):
+    """Acerta só a caixa do título no site (30/11/2026): a planilha fica como a fonte escreveu.
+    Primeira letra sempre maiúscula; título todo em maiúsculas passa a ter só a inicial de cada palavra
+    maiúscula, menos as ligações (de, da, e, na…) e as siglas de até 3 letras (NR, PGR, MDS)."""
+    t = " ".join((titulo or "").split())
+    letras = [c for c in t if c.isalpha()]
+    if len(letras) >= 6 and all(c.isupper() for c in letras):
+        palavras = []
+        for i, w in enumerate(t.split(" ")):
+            so_letras = "".join(c for c in w if c.isalpha())
+            if so_letras.lower() in MINUSCULAS and i > 0:
+                palavras.append(w.lower())
+            elif 2 <= len(so_letras) <= 3 and so_letras.lower() not in MINUSCULAS:
+                palavras.append(w)  # sigla
+            else:
+                palavras.append("-".join(p[:1] + p[1:].lower() for p in w.split("-")))
+        t = " ".join(palavras)
+    return t[:1].upper() + t[1:]
+
+
 def exportar_dados(base, cfg):
     locais = {l["id"] for l in cfg["cursos"]["locais"]}
     piloto = cfg.get("territorio_piloto", "")
@@ -246,7 +271,7 @@ def exportar_dados(base, cfg):
         so_futuro = bool(futuras) and not turmas  # só aparece quando o calendário escolhe dias do período
         turmas = turmas + futuras
         cursos.append({
-            "id": r.get("ID", ""), "titulo": r.get("Título", ""), "entidade": r.get("Entidade", ""),
+            "id": r.get("ID", ""), "titulo": titulo_legivel(r.get("Título", "")), "entidade": r.get("Entidade", ""),
             # o botão leva à página própria do curso quando ela foi encontrada e confirmada (paginas.py)
             "url": (r.get("Página do curso") or "").strip() or r["Link"],
             "pagina_propria": bool((r.get("Página do curso") or "").strip()), "local": r.get("Local", ""), "modalidade": r.get("Modalidade", ""),
@@ -441,8 +466,17 @@ def main():
     with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:
         cursos_site = json.load(f)["cursos"]
     lugares, datas_cursos = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
-    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares, datas_cursos)
-    print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}.")
+    # guias em páginas próprias, também os da planilha que antes só o app.js mostrava (30/11/2026)
+    with open(os.path.join(docs, "dados", "guias.json"), encoding="utf-8") as f:
+        guias_planilha = json.load(f)["guias"]
+    guias = paginas_guias.gerar(montar, docs, guias_planilha, paginas_lugar.TEMAS, cfg["nome"])
+    antes = os.path.join(docs, "antes.html")
+    with open(antes, encoding="utf-8") as f:
+        pagina_antes = f.read()
+    with open(antes, "w", encoding="utf-8") as f:
+        f.write(pagina_antes.replace("<!--GUIAS_ESTATICOS-->", paginas_guias.lista_estatica_antes(guias_planilha)))
+    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares + guias, datas_cursos)
+    print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
         if os.path.exists(os.path.join(docs, antigo)):
             os.remove(os.path.join(docs, antigo))

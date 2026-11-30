@@ -1,0 +1,343 @@
+{
+ "nota": "Guias sobre os programas de cursos gratuitos (pedido do responsável, 30/11/2026). Cada frase vem das fontes listadas em cada guia, consultadas a 30/11/2026. Só saem no site os guias com estado «Publicado»; para tirar um guia do ar, mude para «Rever». Para mudar o texto, edite este ficheiro: o site é refeito na publicação seguinte.",
+ "guias": [
+  {
+   "id": "programa-senac-de-gratuidade",
+   "titulo": "Programa Senac de Gratuidade (PSG): como funciona e quem tem direito",
+   "resumo": "O PSG oferece cursos do Senac sem custo para pessoas com renda familiar de até dois salários mínimos por pessoa. Veja quem pode participar, como calcular a renda e como se inscrever.",
+   "temas": [
+    "profissao",
+    "emprego"
+   ],
+   "secoes": [
+    {
+     "titulo": "O que é",
+     "texto": [
+      "O Programa Senac de Gratuidade (PSG) é a parte da oferta do Senac com cursos de custo zero para pessoas de baixa renda. Nasceu de um acordo do Senac com o Governo Federal em 2008, confirmado pelo Decreto nº 6.633/2008, e hoje o Senac deve comprometer dois terços da sua receita de contribuição compulsória líquida com essas vagas.",
+      "As vagas gratuitas são em cursos de qualificação (formação inicial e continuada), de aprendizagem e técnicos de nível médio."
+     ]
+    },
+    {
+     "titulo": "Quem tem direito",
+     "itens": [
+      "Pessoas com renda familiar mensal de até dois salários mínimos federais por pessoa.",
+      "Que sejam alunos ou ex-alunos da educação básica, ou trabalhadores de baixa renda, empregados ou desempregados.",
+      "Que cumpram os pré-requisitos do curso escolhido, como idade mínima e escolaridade, escritos no edital de cada curso."
+     ]
+    },
+    {
+     "titulo": "Como calcular a renda por pessoa",
+     "texto": [
+      "Some a renda bruta de todas as pessoas do grupo familiar e divida pelo número de pessoas do grupo. Se o resultado for até dois salários mínimos, você pode concorrer. A renda é informada por autodeclaração na inscrição."
+     ]
+    },
+    {
+     "titulo": "Como se inscrever",
+     "itens": [
+      "Cada Senac estadual publica os seus cursos gratuitos, numa página de vagas ou em editais. Neste site, os cursos do PSG aparecem com o nome «Programa Senac de Gratuidade» junto ao Senac do estado.",
+      "A inscrição pode ser pela internet ou na unidade do Senac, conforme o estado. As datas, os documentos e a forma de escolha dos alunos (ordem de inscrição, sorteio ou análise) estão no edital de cada curso.",
+      "Leia sempre o edital antes de ir: lá está o que levar no dia da matrícula."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Regulamento do Senac (Decreto nº 61.843/1967, com as mudanças do Decreto nº 6.633/2008 e do Decreto nº 9.364/2018)",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/D61843.htm"
+    },
+    {
+     "nome": "Senac São Paulo: Programa Senac de Gratuidade",
+     "url": "https://www.sp.senac.br/programa-senac-de-gratuidade"
+    },
+    {
+     "nome": "Diretrizes do Programa Senac de Gratuidade, versão 11 (Senac, Departamento Nacional, 2025)",
+     "url": "https://es.senac.br/assets/docs/diretrizes-psg-11.pdf"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "gratuidade-regimental-senai",
+   "titulo": "Gratuidade regimental do SENAI: o que é e quem tem direito",
+   "resumo": "Por regra do seu regimento, o SENAI usa dois terços da receita da contribuição compulsória em vagas gratuitas para pessoas de baixa renda. Veja como funciona e como encontrar as vagas.",
+   "temas": [
+    "profissao",
+    "emprego",
+    "tecnologia"
+   ],
+   "secoes": [
+    {
+     "titulo": "O que é",
+     "texto": [
+      "Desde 2008, o regimento do SENAI (alterado pelo Decreto nº 6.635/2008) obriga a instituição a vincular dois terços da receita líquida da sua contribuição compulsória geral a vagas gratuitas em cursos e programas de educação profissional. É a chamada gratuidade regimental.",
+      "As vagas gratuitas são em cursos de formação inicial e continuada (qualificação e aperfeiçoamento) e em cursos técnicos de nível médio. Programas de iniciação profissional e cursos superiores não fazem parte desse acordo."
+     ]
+    },
+    {
+     "titulo": "Quem tem direito",
+     "itens": [
+      "Pessoas de baixa renda, de preferência trabalhadores empregados ou desempregados, matriculados ou que já terminaram a educação básica.",
+      "A baixa renda é comprovada por autodeclaração: a pessoa declara a sua situação na inscrição.",
+      "Cada curso tem os seus requisitos de idade e escolaridade, escritos no edital."
+     ]
+    },
+    {
+     "titulo": "Como encontrar as vagas",
+     "itens": [
+      "Cada SENAI estadual publica os seus editais de gratuidade, muitas vezes por escola. Neste site, estes cursos aparecem como «Gratuidade Regimental» junto ao SENAI do estado.",
+      "A escolha dos alunos costuma ser por ordem de inscrição ou por sorteio; o site só mostra os cursos em que a vaga não depende de prova.",
+      "As inscrições costumam durar poucos dias: quando encontrar um curso, inscreva-se logo."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Decreto nº 6.635, de 5 de novembro de 2008 (Regimento do SENAI)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/D6635.htm"
+    },
+    {
+     "nome": "SENAI Ceará: Gratuidade Regimental (metodologia)",
+     "url": "https://arquivos.sfiec.org.br/senai-transparencia/files/files/Link_SENAI_Gratuidade%20Fase%201%20-%20Portal%20da%20indstria.pdf"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "eja-como-voltar-a-estudar",
+   "titulo": "EJA: como voltar a estudar e terminar a escola de graça",
+   "resumo": "A Educação de Jovens e Adultos (EJA) é para quem não terminou o ensino fundamental ou médio. Veja a idade mínima, onde se matricular, o CadEJA e o Encceja.",
+   "temas": [
+    "escola"
+   ],
+   "secoes": [
+    {
+     "titulo": "Quem pode",
+     "itens": [
+      "Ensino fundamental: a partir dos 15 anos.",
+      "Ensino médio: a partir dos 18 anos.",
+      "Estas idades mínimas estão nas Diretrizes Curriculares Nacionais para a EJA, do Conselho Nacional de Educação."
+     ]
+    },
+    {
+     "titulo": "Onde se matricular",
+     "itens": [
+      "Nas escolas públicas estaduais e municipais que têm turmas de EJA. A matrícula pode ser presencial na escola ou começar por uma pré-matrícula na internet, conforme o estado: veja a página da secretaria de educação do seu estado ou do seu município.",
+      "Pelo CadEJA, a plataforma do governo federal criada em 2026: você preenche os seus dados e espera o contato de uma pessoa que indica as oportunidades de matrícula perto de você.",
+      "Também há EJA junto com curso técnico (EJA profissional ou Proeja), por exemplo nos institutos federais."
+     ]
+    },
+    {
+     "titulo": "Quanto tempo leva",
+     "texto": [
+      "No Paraná, por exemplo, a fase final do ensino fundamental (6º ao 9º ano) na EJA leva pelo menos dois anos, e o ensino médio pode ser concluído em um ano e meio. A duração muda de estado para estado."
+     ]
+    },
+    {
+     "titulo": "E o Encceja?",
+     "texto": [
+      "Quem não quer ou não pode frequentar as aulas pode fazer o Encceja, um exame que, com a pontuação necessária, dá direito ao certificado de conclusão do ensino fundamental ou médio."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Conselho Nacional de Educação: Parecer CNE/CEB nº 6/2010 (idade mínima na EJA)",
+     "url": "https://www.gov.br/mec/pt-br/cne/pdf/pareceres-do-cne/ceb/2010/pceb006_10.pdf"
+    },
+    {
+     "nome": "Governo do Paraná: Matricular-se na Educação de Jovens e Adultos (EJA)",
+     "url": "https://www.parana.pr.gov.br/servicos/Educacao/Ensino-Fundamental-e-Medio/Matricular-se-na-Educacao-de-Jovens-e-Adultos-EJA-4EoVD53n"
+    },
+    {
+     "nome": "Agência Gov: EJA é ofertado em todo o país; veja como acessar (CadEJA)",
+     "url": "https://agenciagov.ebc.com.br/noticias/202609/pernambuco-mantem-taxa-de-analfabetismo"
+    },
+    {
+     "nome": "Conselho Estadual de Educação de Goiás: EJA e Encceja",
+     "url": "https://goias.gov.br/cee/?p=345"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "cursos-fic-institutos-federais",
+   "titulo": "Cursos FIC dos institutos federais: o que são e como entrar",
+   "resumo": "Os institutos federais oferecem cursos gratuitos de formação inicial e continuada (FIC), muitos sem prova. Veja o que são, quem pode fazer e como é a seleção.",
+   "temas": [
+    "profissao",
+    "linguas",
+    "tecnologia"
+   ],
+   "secoes": [
+    {
+     "titulo": "O que são",
+     "itens": [
+      "Formação inicial: cursos que preparam para começar a trabalhar numa profissão, com ou sem aumento da escolaridade. No IFRS, por exemplo, têm no mínimo 160 horas.",
+      "Formação continuada: cursos de atualização, para quem já trabalha ou já tem uma formação na área.",
+      "Os institutos federais também têm cursos técnicos (integrados ao ensino médio, subsequentes e EJA)."
+     ]
+    },
+    {
+     "titulo": "Quanto custa",
+     "texto": [
+      "Nada. No IFB, por exemplo, todos os cursos FIC, técnicos e superiores são gratuitos, sem taxa nem mensalidade. O mesmo vale para os outros institutos federais, que fazem parte da rede pública federal de educação profissional."
+     ]
+    },
+    {
+     "titulo": "Como é a seleção",
+     "itens": [
+      "Cada curso tem um edital com as datas, os requisitos e a forma de seleção.",
+      "Muitos cursos FIC não têm prova: no IFPR, por exemplo, a seleção é feita sem prova escrita nem outra avaliação de conhecimentos. Quando há mais inscritos do que vagas, é comum haver sorteio. Este site só mostra os cursos em que a vaga não depende de prova.",
+      "Alguns institutos têm plataformas de cursos on-line sem seleção: na plataforma +IFMG, por exemplo, o curso começa logo depois da inscrição."
+     ]
+    },
+    {
+     "titulo": "Quem pode",
+     "texto": [
+      "Depende do curso. No IFMG, por exemplo, os cursos FIC são para jovens e adultos com mais de 14 anos. A escolaridade mínima de cada curso está no edital."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "gov.br: Participar de processo seletivo para curso FIC – IFB",
+     "url": "https://www.gov.br/pt-br/servicos/participar-de-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-ifb"
+    },
+    {
+     "nome": "gov.br: Participar de processo seletivo para curso FIC – IFPR",
+     "url": "https://www.gov.br/pt-br/servicos/participar-de-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-ifpr"
+    },
+    {
+     "nome": "gov.br: Participar de processo seletivo para curso FIC – IFMG",
+     "url": "https://www.gov.br/pt-br/servicos/participar-de-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-ifmg"
+    },
+    {
+     "nome": "gov.br: Participar de processo seletivo para curso FIC – IFRS",
+     "url": "https://www.gov.br/pt-br/servicos/participar-de-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-ifrs"
+    },
+    {
+     "nome": "MEC: Institutos Federais, a cara do Brasil (cartilha)",
+     "url": "https://www.gov.br/mec/pt-br/assuntos/ept/rede-federal/institutos-federais-de-educacao-ciencia-e-tecnologia/AFCARTILHAIFs.pdf"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "senar-cursos-gratuitos-campo",
+   "titulo": "Senar: cursos gratuitos para quem vive e trabalha no campo",
+   "resumo": "O Senar oferece de graça cursos de formação profissional rural e de promoção social para produtores, trabalhadores rurais e as suas famílias, presenciais e on-line.",
+   "temas": [
+    "profissao",
+    "emprego"
+   ],
+   "secoes": [
+    {
+     "titulo": "O que oferece",
+     "itens": [
+      "Cursos de formação profissional para mais de 300 ocupações do campo, como operação de tratores, eletricista rural ou processamento de leite.",
+      "Cursos de promoção social, em áreas como saúde, alimentação e nutrição, para a qualidade de vida das famílias rurais.",
+      "Mais de 200 cursos on-line gratuitos e com certificado."
+     ]
+    },
+    {
+     "titulo": "Quem pode",
+     "texto": [
+      "Produtores rurais, trabalhadores rurais e as suas famílias, desde que cumpram os requisitos de idade e escolaridade de cada curso."
+     ]
+    },
+    {
+     "titulo": "Como se inscrever",
+     "itens": [
+      "Nos cursos presenciais, procure o sindicato rural do seu município ou o Senar do seu estado. Neste site estão as turmas abertas do Senar de vários estados, com a cidade e o sindicato.",
+      "Nos cursos on-line, a inscrição é feita na plataforma de ensino a distância do Senar."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "CNA/Senar: Perguntas frequentes",
+     "url": "https://cnabrasil.org.br/perguntas-frequentes"
+    },
+    {
+     "nome": "CNA/Senar: Formação profissional",
+     "url": "https://cnabrasil.org.br/formacao-profissional"
+    },
+    {
+     "nome": "CNA/Senar: Atividade de promoção social",
+     "url": "https://www.cnabrasil.org.br/atividade-de-promocao-social"
+    },
+    {
+     "nome": "CNA/Senar: Senar-SP, conhecimento e capacitação para o meio rural (exemplos de cursos)",
+     "url": "https://cnabrasil.org.br/noticias/senar-sp-conhecimento-e-capacitacao-para-o-meio-rural-12"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "cursos-online-gratuitos-com-certificado",
+   "titulo": "Cursos on-line gratuitos com certificado: Escola Virtual de Governo e outras plataformas públicas",
+   "resumo": "Há centenas de cursos on-line, gratuitos e com certificado, em plataformas públicas como a Escola Virtual de Governo. Veja como funcionam e como se inscrever.",
+   "temas": [
+    "digital",
+    "tecnologia",
+    "mudar",
+    "dinheiro",
+    "direitos"
+   ],
+   "secoes": [
+    {
+     "titulo": "Escola Virtual de Governo (EV.G)",
+     "itens": [
+      "A EV.G, mantida pela Escola Nacional de Administração Pública (Enap), reúne cursos de várias escolas de governo, para servidores públicos e para qualquer pessoa.",
+      "Os cursos são de autoinstrução, sem tutoria, gratuitos e com certificado. Depois de concluir o curso com o aproveitamento mínimo, o certificado é emitido de graça, em formato digital.",
+      "Para se inscrever, crie uma conta na plataforma ou entre com a sua conta gov.br."
+     ]
+    },
+    {
+     "titulo": "Outras plataformas públicas",
+     "itens": [
+      "Senar: mais de 200 cursos on-line gratuitos e com certificado sobre o campo.",
+      "Institutos federais: alguns têm plataformas de cursos FIC on-line sem seleção, como a +IFMG, em que o curso começa logo depois da inscrição."
+     ]
+    },
+    {
+     "titulo": "Antes de começar",
+     "texto": [
+      "Para muitos destes cursos é preciso ter e-mail ou CPF, e às vezes a conta gov.br. O guia «Criar a conta gov.br», na página Antes de começar, explica como fazer."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "UFPel: Escola Virtual de Governo (EV.G), cursos gratuitos",
+     "url": "https://wp.ufpel.edu.br/clhd/2023/09/19/escola-virtual-de-governo-ev-g-cursos-gratuitos/"
+    },
+    {
+     "nome": "gov.br: Inscrever-se em programas temáticos na Escola Virtual de Governo",
+     "url": "https://www.gov.br/pt-br/servicos/inscrever-se-em-programas-tematicos200b-na-escola-virtual-de-governo"
+    },
+    {
+     "nome": "CNA/Senar: Formação profissional (cursos on-line)",
+     "url": "https://cnabrasil.org.br/formacao-profissional"
+    },
+    {
+     "nome": "gov.br: Cursos FIC do IFMG (plataforma +IFMG)",
+     "url": "https://www.gov.br/pt-br/servicos/participar-de-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-ifmg"
+    }
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-11-30",
+   "revisto_por": "Claude (conferido com as fontes listadas)"
+  }
+ ]
+}

@@ -20,6 +20,8 @@ import os
 import re
 import unicodedata
 
+import paginas_guias
+
 MIN_CURSOS_CIDADE = 3
 PREFIXO = "cursos-gratuitos-"
 TODO_ESTADO = re.compile(r"^(todo o estado|todos os munic|em todo o|capital e interior|escolas .* capital)", re.I)
@@ -271,7 +273,8 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     rodape = ('<p class="nota-pagina">Lista atualizada todo dia a partir de fontes oficiais e de confiança. Antes de se '
               'inscrever, confira as datas e os requisitos na página da instituição. Para filtrar por tema, horário ou '
               'duração, use a <a href="cursos.html">página de cursos</a>. Outros lugares e temas: '
-              '<a href="cursos-por-lugar.html">cursos por estado, cidade e tema</a>.</p>')
+              '<a href="cursos-por-lugar.html">cursos por estado, cidade e tema</a>. Como funcionam os programas: '
+              '<a href="guias.html">guias</a>.</p>')
     ficheiro_estado = {uf: f"{PREFIXO}{slug(n)}.html" for uf, n in estados.items()}
     ficheiro_cidade = {k: f"{PREFIXO}{slug(k[1])}-{k[0][3:].lower()}.html" for k in cidades}
     link_online = f'<a href="{PREFIXO}online.html">{plural(len(online), "curso on-line", "cursos on-line")}</a>'
@@ -386,6 +389,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                                  f'{html.escape(em(estados[uf]))}</a> · <a href="{ficheiro_estado[uf]}">Todos os cursos '
                                  f'{html.escape(em(estados[uf]))}</a></p>' if len(v) > MAX_TEMA_ESTADO else ""))
             conteudo = "\n".join(partes) + "\n" + rodape
+        conteudo = conteudo.replace(rodape, paginas_guias.nota_tema(tid) + rodape)
         gravar(ficheiro, f"{titulo_tema}" + (f": {num(len(do_tema))} abertos" if do_tema else "") + f" | {nome_site}",
                f"{titulo_tema}{'' if tid == 'escola' else ' (também workshops e minicursos)'}, on-line e presenciais em todo o Brasil, com datas, requisitos e o link oficial para se "
                f"inscrever. Lista atualizada todo dia.", conteudo)
@@ -405,6 +409,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                         + lista_html(v, hoje, uf, chave_cidades) + "\n" + rodape)
         else:
             conteudo = cab + SEM_CURSOS.format(o_que="presenciais deste tema", onde=html.escape(em(nome_uf))) + f"\n<p>{veja}</p>\n" + rodape
+        conteudo = conteudo.replace(rodape, paginas_guias.nota_tema(tid) + rodape)
         gravar(fte, titulo + (f": {num(len(v))} abertos" if v else "") + f" | {nome_site}",
                f"{titulo}{'' if tid == 'escola' else ' (também workshops e minicursos)'}: presenciais e gratuitos, com datas, "
                f"requisitos e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)

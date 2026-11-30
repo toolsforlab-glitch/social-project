@@ -17,6 +17,8 @@ import os
 import re
 import unicodedata
 
+import paginas_guias
+
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_cursos.json")
 PREFIXO = "curso-"
 AVISO_GRATUIDADE = "A página oficial não diz por escrito que este curso é gratuito: confirme antes de se inscrever."
@@ -158,11 +160,13 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
         if f.startswith(PREFIXO) and f.endswith(".html"):
             os.remove(os.path.join(docs, f))
     registo = ler_registo()
+    # o endereço de um curso não muda se o título mudar (30/11/2026): a página já indexada continua a mesma
+    por_id = {info["id"]: f for f, info in sorted(registo.items(), key=lambda x: x[1].get("desde", ""), reverse=True) if info.get("id")}
     abertos = {}
     for c in cursos:
         if not c.get("id") or not c.get("titulo"):
             continue
-        f = ficheiro_de(c)
+        f = por_id.get(c["id"]) or ficheiro_de(c)
         cid = cidades_de(c) if c.get("modalidade") != "online" else []
         abertos[f] = (c, cid)
         r = registo.setdefault(f, {"desde": hoje})
@@ -210,7 +214,7 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
         info = dict(info, em_estado=em(estados[info["local"]]) if info.get("local") in estados else "")
         if f in abertos:
             c, cid = abertos[f]
-            corpo = pagina_aberta(c, hoje, cid, nav(info), parecidos(info, f))
+            corpo = pagina_aberta(c, hoje, cid, nav(info) + paginas_guias.nota_curso(c), parecidos(info, f))
             onde = "on-line" if c.get("modalidade") == "online" else (", ".join(cid[:3]) or c.get("regiao") or "")
             titulo = f"{c['titulo']} – curso gratuito" + (f" em {onde}" if onde and onde != "on-line" else " on-line") + \
                 f" | {cfg['nome']}"

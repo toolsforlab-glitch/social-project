@@ -1,25 +1,20 @@
-import io, re, urllib.request, pdfplumber
-for u in ["https://pb.senac.br/wp-content/uploads/2026/10/psg2026-089.pdf",
-          "https://pb.senac.br/wp-content/uploads/2026/10/psg2026-087.pdf",
-          "https://www.go.senac.br/wp-content/uploads/2026/10/9a-Aditivo_Vagas_Edital-PSG-001_2026_20_10_2026-1.pdf",
-          "https://www.go.senac.br/wp-content/uploads/2026/01/Edital_001_2026_SEDUC_e_Unidades.pdf"]:
+import re, urllib.request, html, ssl
+def get(u):
     try:
-        b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read()
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40)
+        return r.status, r.geturl(), r.read().decode("utf-8", "replace")
     except Exception as e:
-        print("=====", u, "ERRO", e); continue
-    print("=====", u, len(b))
-    with pdfplumber.open(io.BytesIO(b)) as pdf:
-        print("páginas", len(pdf.pages))
-        txt = [p.extract_text() or "" for p in pdf.pages]
-        print("\n".join(txt)[:3500])
-        n = 0
-        for i, p in enumerate(pdf.pages):
-            for t in p.extract_tables():
-                for row in t:
-                    n += 1
-                    if n <= 14: print("TAB", i, [" ".join((c or "").split())[:32] for c in row])
-        print("linhas de tabela:", n)
-        tudo = "\n".join(txt)
-        for pal in ["gratuit", "ordem de", "sorteio", "prova", "inscri[çc][õo]es", "per capita"]:
-            for m in list(re.finditer(pal, tudo, re.I))[:2]:
-                print(f"[{pal}]", " ".join(tudo[max(m.start()-100,0):m.end()+180].split()))
+        return str(e)[:90], u, ""
+s, f, t = get("https://www.go.senac.br/programa-senac-de-gratuidade")
+for h, a in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+    a = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", a)).split())
+    if re.search(r"consult", a, re.I): print("GO consultar:", a, "=>", h)
+for m in re.findall(r'(?i)<form[^>]*action="([^"]*)"', t): print("GO form:", m)
+s, f, t = get("https://www.pe.senac.br/psg/assets/js/appPSG.js"); print("===== PE appPSG.js\n", t[:2200])
+s, f, t = get("https://www.pe.senac.br/psg/"); print("===== PE psg html (scripts)"); print("\n".join(re.findall(r'<script[^>]*src="([^"]+)"', t)))
+s, f, t = get("https://psg.rn.senac.br/"); print("===== RN psg", s, len(t)); print("\n".join(re.findall(r'<script[^>]*src="([^"]+)"', t)))
+js = [x for x in re.findall(r'<script[^>]*src="([^"]+)"', t) if "main" in x]
+if js:
+    s2, f2, j = get("https://psg.rn.senac.br/" + js[0].lstrip("/"))
+    for m in sorted(set(re.findall(r'["\'`](https?://[^"\'`\s]*api[^"\'`\s]{0,100})["\'`]', j)))[:30]: print("  RN API:", m)
+    for m in sorted(set(re.findall(r'["\'`](/?api/[^"\'`\s]{2,90})["\'`]', j)))[:40]: print("  RN rota:", m)

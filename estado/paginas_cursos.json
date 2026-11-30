@@ -19379,7 +19379,27 @@
 "ultimo": "2026-11-27"
 },
 "curso-matricula-na-eja-semipresencial-dos-ceja-rede-estadual-do-ce-c-3c0037bb.html": {
-"cidades": [],
+"cidades": [
+"Fortaleza",
+"Itapipoca",
+"Acaraú",
+"Camocim",
+"Granja",
+"Tianguá",
+"Ipu",
+"Sobral",
+"Canindé",
+"Baturité",
+"Pacajus",
+"Limoeiro do Norte",
+"Jaguaribe",
+"Quixadá",
+"Crateús",
+"Senador Pompeu",
+"Tauá",
+"Iguatu",
+"Icó"
+],
 "desde": "2026-11-30",
 "entidade": "Secretaria da Educação do Ceará (Seduc)",
 "id": "C-3c0037bb",

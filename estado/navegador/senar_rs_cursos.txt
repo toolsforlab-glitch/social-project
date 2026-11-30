@@ -10,10 +10,13 @@ Artesanato - Material Reciclável
 Artesanato - Patchwork - Unindo Retalhos de Tecidos
 Artesanato - Porongo
 Artesanato - Tingimento e Pintura em Tecido
+Boas Práticas na Fabricação de Alimentos (BPF)
 Bolachas e Salgados Caseiros
 Básico de GPS - Sistema de Posicionamento Global
 Básico de Pequenos Frutos - Amora-preta, Framboesa, Mirtilo e Morango
 Básico de Plantas Medicinais, Condimentares e Aromáticas
+Cadastro Ambiental Rural - CAR
+Cercas Elétricas
 Compostagem, Húmus e Substratos
 Confecção com Lã Crua
 Drones na agricultura - presencial
@@ -24,10 +27,12 @@ Guasqueiro - Trabalhar o Couro
 Inclusão Digital Rural - Windows (kit móvel)
 Informática Básica - Gestão Rural
 Instalação de Motores Elétricos
+Irrigação localizada e fertirrigação
 Jardinagem
 Manejo Reprodutivo de Ovinos
 Manejo Sanitário de Bovinos de Corte
 Manejo da Ordenha e Qualidade do Leite
+Manejo da Terneira e da Novilha Leiteira
 Manejo de Equinos
 Motoniveladoras
 NR 31.12 - PREVENÇÃO DE ACIDENTES COM MÁQUINAS AGRÍCOLAS
@@ -51,3 +56,4 @@ Soldador Rural - Básico
 Suplementação e Confinamento de Bovinos de Corte
 Tortas e Docinhos Caseiros
 Tosquia de Ovinos - Método Tally-Hi
+Tratores Agrícolas - Manutenção e Operação

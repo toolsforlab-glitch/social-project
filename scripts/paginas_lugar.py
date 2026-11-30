@@ -108,11 +108,17 @@ def prazo_do_curso(c, hoje):
     return min(prazos) if prazos else ""
 
 
+def online_nacional(c):
+    """Curso on-line para todo o Brasil. Um curso on-line de uma instituição estadual (local BR-XX) fica só na página
+    do seu estado, com aviso (30/11/2026, turmas 100% on-line da Firjan SENAI)."""
+    return c.get("modalidade") == "online" and not str(c.get("local") or "").startswith("BR-")
+
+
 def item_html(c, hoje, onde, cidades):
     e = html.escape
     factos = []
     if c.get("modalidade") == "online":
-        factos.append("On-line")
+        factos.append("On-line" if online_nacional(c) else "On-line, oferta do estado (confirme se aceitam alunos de fora)")
     elif cidades:
         factos.append("Presencial em " + ", ".join(cidades[:6]) + (" e outras cidades" if len(cidades) > 6 else ""))
     else:
@@ -243,10 +249,10 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     estados = {l["id"]: re.sub(r"^Brasil\s*[–-]\s*", "", l.get("rotulo") or "") for l in cfg["cursos"]["locais"]
                if str(l.get("id", "")).startswith("BR-")}
     cursos = [c for c in cursos if not c.get("so_futuro")]
-    online = [c for c in cursos if c.get("modalidade") == "online"]
+    online = [c for c in cursos if online_nacional(c)]
     por_estado, por_cidade, chave_cidades = {}, {}, {}
     for c in cursos:
-        if c.get("modalidade") == "online" or c.get("local") not in estados:
+        if online_nacional(c) or c.get("local") not in estados:
             continue
         por_estado.setdefault(c["local"], []).append(c)
         cid = cidades_do_curso(c, hoje)
@@ -293,7 +299,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     tema_estado = {}
     for tid in TEMAS:
         for c in cursos:
-            if tid in (c.get("necessidades") or []) and c.get("modalidade") != "online" and c.get("local") in estados:
+            if tid in (c.get("necessidades") or []) and not online_nacional(c) and c.get("local") in estados:
                 tema_estado.setdefault((tid, c["local"]), []).append(c)
     reg_te = registo.setdefault("tema_estado", {})
     for (tid, uf), v in tema_estado.items():
@@ -370,10 +376,10 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     rotulos = {n.get("id"): n.get("rotulo", "") for n in cfg["cursos"].get("necessidades", [])}
     for tid, (ficheiro, titulo_tema) in TEMAS.items():
         do_tema = [c for c in cursos if tid in (c.get("necessidades") or [])]
-        on = [c for c in do_tema if c.get("modalidade") == "online"]
+        on = [c for c in do_tema if online_nacional(c)]
         pres = {}
         for c in do_tema:
-            if c.get("modalidade") != "online" and c.get("local") in estados:
+            if not online_nacional(c) and c.get("local") in estados:
                 pres.setdefault(c["local"], []).append(c)
         cab = (f"<h1>{html.escape(titulo_tema)}</h1>\n<p class=\"meta\">Tema do site: «{html.escape(rotulos.get(tid, ''))}».</p>\n")
         if not do_tema:
@@ -430,10 +436,10 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     titulo_fecham = "Cursos e oficinas gratuitos com inscrições terminando nos próximos 7 dias"
     partes = [f"<h1>{titulo_fecham}</h1>"]
     if a_fechar:
-        on = [c for c in a_fechar if c.get("modalidade") == "online"]
+        on = [c for c in a_fechar if online_nacional(c)]
         pres = {}
         for c in a_fechar:
-            if c.get("modalidade") != "online" and c.get("local") in estados:
+            if not online_nacional(c) and c.get("local") in estados:
                 pres.setdefault(c["local"], []).append(c)
         partes.append(f"<p>Até {data_br(fim_semana)}, terminam as inscrições de {oportunidades(len(a_fechar), 'gratuitas')}: "
                       f"{len(on)} on-line e {len(a_fechar) - len(on)} presenciais (atualizado em {hoje_br}). Os cursos estão "

@@ -13,8 +13,10 @@ Regras, com a frase do edital conferida por código a cada leitura (citacao_vali
 - escolha por ordem de inscrição (regra I5): «a ordem de inscrição»;
 - inscrições e matrículas no período do item 3.19 («Inscrições e Matrículas … até …»), presencialmente na unidade; cada
   turma fica aberta até ao primeiro dia de aula (ou até ao fim do período, se for antes), como no Senac AM;
-- entram as turmas presenciais e semipresenciais (EaD Semipresencial, com aulas práticas na unidade). As turmas «EaD 50%
-  online» e «EaD 100% online» ficam fora por agora: o edital não diz se são só para quem mora no estado;
+- entram todas as turmas (decisão do responsável, 30/11/2026): presenciais, «EaD Semipresencial» e «EaD 50% online»
+  (com aulas na unidade) e «EaD 100% online». Um curso só com turmas 100% on-line fica com modalidade on-line e local
+  BR-RJ: o site mostra-o só no Rio de Janeiro (não na lista nacional de cursos on-line), com o aviso de que o edital
+  não diz se aceita alunos de fora do estado;
 - o edital do Programa de Qualificação Setorial fica fora: a inscrição é feita pelos sindicatos (item 2.2);
 - a cidade vem do nome da unidade; se o endereço da turma não tiver essa cidade, a turma fica para rever.
 Os PDFs já lidos ficam em estado/firjan_senai.json.
@@ -47,7 +49,9 @@ REQUISITO_RENDA = "Renda familiar de até 1,5 salário mínimo por pessoa (autod
 ESTADO = caminho("estado", "firjan_senai.json")
 DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
 SO_DATA = re.compile(r"^\d{2}/\d{2}/\d{4}$")
-FORA = re.compile(r"EaD\s+(?:50|100)\s*%", re.I)
+ONLINE = re.compile(r"EaD\s+100\s*%", re.I)   # aulas todas pela internet
+A_DISTANCIA = re.compile(r"EaD", re.I)          # 50% on-line, semipresencial e 100% on-line
+LINK_EAD = re.compile(r"https?://\S*firjansenaisesi\S*", re.I)
 RIO = "Rio de Janeiro"
 # cidade de cada unidade (pelo nome da unidade; os bairros do Rio ficam «Rio de Janeiro»)
 CIDADE_UNIDADE = {"angra dos reis": "Angra dos Reis", "barra mansa": "Barra Mansa", "benfica": RIO,
@@ -181,13 +185,14 @@ def main():
     edital, info = None, None
     for url in urls:
         try:
-            if url not in estado:
+            if url not in estado or ("turmas" in estado[url] and "link_ead" not in estado[url]):
                 texto, linhas = ler_pdf(baixar(url, timeout=120))
                 if not citacao_valida(TITULO_EDITAL, texto):
                     estado[url] = {"outro": True}
                     continue
                 m = PERIODO.search(texto)
                 estado[url] = {"lido": hoje, "turmas": turmas_das_tabelas(linhas),
+                               "link_ead": (LINK_EAD.findall(texto.replace("\n", "")) or [""])[0].rstrip(".,;)"),
                                "periodo": [f"{m.group(3)}-{m.group(2)}-{m.group(1)}",
                                            f"{m.group(6)}-{m.group(5)}-{m.group(4)}"] if m else [],
                                "regras": {"gratuito": citacao_valida(FRASE_GRATUIDADE, texto),
@@ -210,10 +215,13 @@ def main():
     gratuito, renda, ordem = regras.get("gratuito"), regras.get("renda"), regras.get("ordem")
     insc_ini, insc_fim = (info.get("periodo") or ["", ""])
     turmas, fora = [], 0
+    link_ead = info.get("link_ead", "")
+    # 30/11/2026 (decisão do responsável): as turmas EaD também entram; as 100% on-line ficam só na página do RJ,
+    # com o aviso de que o edital não diz se aceitam alunos de fora do estado
+    so_online = {}
     for c in info["turmas"]:
-        if FORA.search(c["formato"]):
-            fora += 1
-            continue
+        so_online[chave(c["nome"])] = so_online.get(chave(c["nome"]), True) and bool(ONLINE.search(c["formato"]))
+    for c in info["turmas"]:
         prazo = min(x for x in (c["ini"], insc_fim) if x) if insc_fim and c["ini"] else ""
         if prazo and hoje > prazo:
             situacao = "Encerrada"
@@ -224,7 +232,7 @@ def main():
         turmas.append(dict(c, pdf=edital, prazo=prazo, insc_ini=insc_ini, situacao=situacao))
     abertas = [t for t in turmas if t["situacao"] == "Aberta"]
     print(f"Firjan SENAI: edital {edital}; inscrições {insc_ini or '?'} a {insc_fim or '?'}; {len(info['turmas'])} turmas "
-          f"no edital, {fora} on-line fora, {len(turmas)} presenciais ou semipresenciais, {len(abertas)} abertas; "
+          f"no edital ({sum(1 for t in turmas if ONLINE.search(t['formato']))} 100% on-line), {len(abertas)} abertas; "
           f"gratuidade {'conferida' if gratuito else 'NÃO conferida'}; renda {'conferida' if renda else 'não'}; "
           f"ordem de inscrição {'conferida' if ordem else 'não'}.")
     if seco:
@@ -261,19 +269,35 @@ def main():
         situacao = c["situacao"]
         idade = re.search(r"Idade m[íi]nima de (\d{2})", c["prerequisito"], re.I)
         esc = re.search(r"Escolaridade[^:]*:\s*(.+?)(?:\.\s|$)", c["prerequisito"], re.I)
-        semi = re.search(r"semipresencial", c["formato"], re.I)
+        online = bool(ONLINE.search(c["formato"]))
+        distancia = bool(A_DISTANCIA.search(c["formato"]))
+        if online:
+            como = (f"Curso 100% on-line, oferecido pelo {c['unidade'] or 'SENAI-RJ'}. O edital não diz se aceita alunos "
+                    f"de fora do estado do Rio de Janeiro: confirme antes de se inscrever. ")
+        elif re.search(r"50\s*%", c["formato"]):
+            como = f"Metade das aulas é pela internet e metade no {c['unidade'] or 'SENAI'}. "
+        elif distancia:
+            como = f"Curso a distância com 20% das aulas no {c['unidade'] or 'SENAI'}. "
+        else:
+            como = ""
+        if distancia:
+            insc = (f"Inscrição pela internet ({link_ead}), por ordem de inscrição, até {br(c['prazo'])} ou até "
+                    f"acabarem as vagas." if link_ead else
+                    f"Inscrição por ordem de inscrição até {br(c['prazo'])}; veja no edital (item 3) como se inscrever "
+                    f"nos cursos a distância.")
+        else:
+            insc = (f"Inscrição e matrícula presencial no {c['unidade'] or 'SENAI'} ({c['endereco']}), por ordem de "
+                    f"inscrição, até {br(c['prazo'])} ou até acabarem as vagas.")
         campos = {
             "Título na fonte": c["nome"], "Unidade na fonte": c["unidade"], "Unidade": "", "Cidade": c["cidade"],
-            "Link de matrícula": EDITAIS, "Início": c["ini"], "Fim": c["fim"],
+            "Link de matrícula": link_ead if distancia and link_ead else EDITAIS, "Início": c["ini"], "Fim": c["fim"],
             "Horário": " ".join(x for x in (c["turno"], c["horario"]) if x)[:80], "Dias": c["dias"][:200],
             "Carga horária": c["carga"], "Vagas": c["vagas"], "Prazo de inscrição": c["prazo"],
             "Idade mínima": idade.group(1) if idade else "", "Escolaridade": (esc.group(1).strip(" .") if esc else "")[:400],
             "Documentos": DOCUMENTOS if regras.get("documentos") else "",
-            "Mais informações": (f"Inscrição e matrícula presencial no {c['unidade'] or 'SENAI'} ({c['endereco']}), por "
-                                 f"ordem de inscrição, até {br(c['prazo'])} ou até acabarem as vagas."
-                                 + (" Curso a distância com 20% das aulas na unidade." if semi else "")
-                                 + (f" Pré-requisito: {c['prerequisito']}" if c["prerequisito"] else ""))[:900],
-            "Local na fonte": c["unidade"] or c["cidade"], "Modo de inscrição": "presencial", "Situação": situacao,
+            "Mais informações": (como + insc + (f" Pré-requisito: {c['prerequisito']}" if c["prerequisito"] else ""))[:900],
+            "Local na fonte": c["unidade"] or c["cidade"],
+            "Modo de inscrição": "online" if distancia and link_ead else "presencial", "Situação": situacao,
             "Última verificação": hoje, "Falhas seguidas": 0,
             "Evidência": f"quadro de vagas ({c['pdf']}): «{c['linha']}»"[:900],
             "Auditoria": (f"{hoje}: não passou: " + "; ".join(problemas) + ".") if problemas else
@@ -293,9 +317,12 @@ def main():
             if not curso:
                 novo = {
                     "ID": id_curso(EDITAIS, c["nome"]), "Estado": "Novo", "Título": c["nome"][:200], "Entidade": ENTIDADE,
-                    "Link": EDITAIS, "Local": "BR-RJ", "Modalidade": "presencial", "País": "BR",
+                    "Link": EDITAIS, "Local": "BR-RJ", "Modalidade": "online" if so_online.get(k) else "presencial",
+                    "País": "BR",
                     "Região": "Rio de Janeiro", "Cidade": "", "Descrição": "", "Origem da descrição": "",
-                    "Necessidades": necessidades("", c["nome"]), "Perfis": "todos", "Condição de acesso": "",
+                    "Necessidades": necessidades("", c["nome"]), "Perfis": "todos",
+                    "Condição de acesso": ("Oferta da Firjan SENAI para o Rio de Janeiro; o edital não diz se aceita alunos "
+                                           "de fora do estado: confirme antes de se inscrever." if so_online.get(k) else ""),
                     "Requisitos": REQUISITO_RENDA if renda else "",
                     "Certificado": "desconhecido", "Inscrições até": "", "Início": "", "Duração": c["carga"],
                     "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "turmas",

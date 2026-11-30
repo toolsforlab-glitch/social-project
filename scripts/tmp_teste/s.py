@@ -1,16 +1,21 @@
-import re, urllib.request, html
-def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40)
-    return r.read().decode("utf-8", "replace")
-u = "https://firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos"
-t = get(u)
-corpo = re.sub(r"(?s)<(script|style|header|footer|nav)[^>]*>.*?</\1>", " ", t)
-txt = html.unescape(re.sub(r"<[^>]+>", "\n", corpo))
-linhas = [" ".join(l.split()) for l in txt.splitlines() if l.strip()]
-i = next((k for k, l in enumerate(linhas) if "dital" in l), 0)
-print("\n".join(linhas[max(i-5,0):i+120]))
-print("----- LINKS")
-for h, a in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', corpo, re.S):
-    a = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", a)).split())
-    if re.search(r"pdf|edital|inscri|data/files|gratu", h + a, re.I):
-        print(a[:90], "=>", h[:160])
+import io, re, urllib.request, pdfplumber
+for u in ["https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf",
+          "https://www.firjansenai.com.br/sites/default/files/2026-11/Edital%20Programa%20Qualifica%C3%A7%C3%A3o%20Setorial%20SENAI-RJ%202026%20Vers%C3%A3o%209.0.pdf"]:
+    b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read()
+    print("=====", u, len(b))
+    with pdfplumber.open(io.BytesIO(b)) as pdf:
+        print("páginas", len(pdf.pages))
+        txt = [p.extract_text() or "" for p in pdf.pages]
+        print("\n".join(txt[:3])[:6000])
+        n = 0
+        for i, p in enumerate(pdf.pages):
+            for t in p.extract_tables():
+                for row in t:
+                    n += 1
+                    if n <= 30 or n % 50 == 0:
+                        print(i, [" ".join((c or "").split())[:40] for c in row])
+        print("linhas de tabela:", n)
+        tudo = "\n".join(txt)
+        for pal in ["gratuit", "sorteio", "ordem de", "inscri", "prova", "renda", "per capita"]:
+            for m in list(re.finditer(pal, tudo, re.I))[:3]:
+                print(f"[{pal}]", " ".join(tudo[max(m.start()-120,0):m.end()+160].split()))

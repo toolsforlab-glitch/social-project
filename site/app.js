@@ -1136,6 +1136,63 @@
         "Mato Grosso do Sul", "Pará", "Paraná", "Piauí", "Rio de Janeiro", "Rio Grande do Norte", "Rio Grande do Sul", "Tocantins"];
       return (no.indexOf(nome) >= 0 ? "no " : ["Bahia", "Paraíba"].indexOf(nome) >= 0 ? "na " : "em ") + nome;
     }
+    // «Também perto» (30/11/2026, decisão do responsável): com uma cidade escolhida e menos de 3 cursos presenciais,
+    // mostra à parte até 6 cursos de outras cidades do mesmo estado a até 50 km, com a cidade e a distância e o aviso
+    // de que NÃO são na cidade escolhida. A contagem e a lista principal não mudam. Coordenadas (IBGE) em
+    // dados/cidades-coords.json, só carregado quando é preciso.
+    function normCidade(t) { return semAcentos(t).replace(/[^a-z0-9]+/g, " ").trim(); }
+    function kmEntre(a, b) {
+      var r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r;
+      var h = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) * Math.sin(dLo / 2);
+      return 6371 * 2 * Math.asin(Math.sqrt(h));
+    }
+    function mostrarPerto(res, busca) {
+      var caixa = el("cursos-perto");
+      if (!caixa) {
+        caixa = document.createElement("section");
+        caixa.id = "cursos-perto"; caixa.className = "perto"; caixa.hidden = true;
+        lista.insertAdjacentElement("afterend", caixa);
+      }
+      var o = busca.onde, cid = busca.cidade;
+      var presenciais = res.filter(function (c) { return c.modalidade !== "online"; }).length;
+      if (!cid || !o || o === "online" || presenciais >= 3) { caixa.hidden = true; caixa.innerHTML = ""; return; }
+      carregar("dados/cidades-coords.json").then(function (coords) {
+        if (cidade.value !== cid || onde.value !== o) return;  // a escolha mudou entretanto
+        var centro = coords[o + "|" + normCidade(cid)];
+        if (!centro) { caixa.hidden = true; return; }
+        var semCidade = {};
+        for (var k in busca) semCidade[k] = busca[k];
+        semCidade.cidade = "";
+        var ja = res.filter(function () { return true; });
+        var perto = [];
+        todos.forEach(function (c) {
+          if (c.modalidade === "online" || c.local !== o || ja.indexOf(c) >= 0 || !passaBusca(c, semCidade)) return;
+          var melhor = null;
+          cidadesDe(c).forEach(function (x) {
+            if (normCidade(x) === normCidade(cid)) return;
+            var p = coords[o + "|" + normCidade(x)];
+            if (!p) return;
+            var km = kmEntre(centro, p);
+            if (km <= 50 && (!melhor || km < melhor.km)) melhor = { km: km, cidade: x };
+          });
+          if (melhor) perto.push({ c: c, km: melhor.km, cidade: melhor.cidade });
+        });
+        perto.sort(function (a, b) { return a.km - b.km || (prazoProximo(a.c) || "9999").localeCompare(prazoProximo(b.c) || "9999"); });
+        perto = perto.slice(0, 6);
+        if (!perto.length) { caixa.hidden = true; caixa.innerHTML = ""; return; }
+        caixa.innerHTML = "<h2>Também perto de " + esc(cid) + " (outras cidades, até 50 km)</h2>" +
+          '<p class="nota-pagina"><strong>Estes cursos não são em ' + esc(cid) + ":</strong> é preciso ir até à cidade indicada em cada um. " +
+          "A distância é em linha reta; pela estrada é maior.</p>" +
+          '<ul class="lista lista-estatica">' + perto.map(function (x) {
+            var p = prazoProximo(x.c);
+            var href = "cursos.html?onde=" + encodeURIComponent(o) + "&cidade=" + encodeURIComponent(x.cidade);
+            return '<li class="curso"><h3><a href="' + href + '">' + esc(x.c.titulo) + "</a></h3>" +
+              '<p class="meta"><strong>Em ' + esc(x.cidade) + ", a " + Math.round(x.km) + " km de " + esc(cid) + "</strong></p>" +
+              '<p class="meta">' + esc(x.c.entidade || "") + (p ? " · Inscrições até " + esc(p.slice(8, 10) + "/" + p.slice(5, 7) + "/" + p.slice(0, 4)) : "") + "</p></li>";
+          }).join("") + "</ul>";
+        caixa.hidden = false;
+      }).catch(function () { caixa.hidden = true; });
+    }
     function filtrar() {
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
@@ -1221,6 +1278,8 @@
             (cidade.value ? " em " + esc(cidade.value) : "") + (ativos.length ? " com estas escolhas" : "") +
             ' no momento. Os cursos on-line servem em qualquer lugar. <button type="button" class="filtro botao secundario pequeno" data-filtro="onde:online">Ver os cursos on-line</button></li>'
           : '<li class="vazio">Não há cursos com essas opções no momento. Tente escolher menos opções ou "Mostrar tudo" em "Onde você está?". A lista é atualizada todo dia.</li>');
+
+      mostrarPerto(res, buscaAtual);
 
       // «ler mais» só nas descrições que não cabem nas 2 linhas
       lista.querySelectorAll(".descricao.curta").forEach(function (p) {

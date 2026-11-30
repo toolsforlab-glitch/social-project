@@ -277,6 +277,34 @@ def gravar_versao_web(cursos, atualizado):
                    "destinos": destinos, "cursos": web}, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def gravar_coords_cidades(cursos):
+    """Coordenadas (IBGE) só das cidades que aparecem nos cursos, para a busca mostrar «Também perto» (30/11/2026).
+    Chave: «local|nome normalizado» (minúsculas, sem acentos, só letras e números), como em app.js/normCidade."""
+    import unicodedata
+    import paginas_lugar
+
+    def norm(t):
+        t = "".join(ch for ch in unicodedata.normalize("NFKD", (t or "").lower()) if not unicodedata.combining(ch))
+        return " ".join(re.sub(r"[^a-z0-9]+", " ", t).split())
+    out = {}
+    for c in cursos:
+        local = c.get("local") or ""
+        if not local.startswith("BR-"):
+            continue
+        nomes = [c.get("cidade")] + [t.get("cidade") for t in c.get("turmas") or []] + \
+                [u.get("municipio") for u in c.get("onde_inscrever") or [] if isinstance(u, dict)]
+        for bruto in nomes:
+            for nome in re.sub(r"\([^)]*\)", " ", bruto or "").split(","):
+                nome = nome.strip()
+                k = f"{local}|{norm(nome)}"
+                if nome and k not in out:
+                    pos = paginas_lugar.coordenadas(local, nome)
+                    if pos:
+                        out[k] = [round(pos[0], 3), round(pos[1], 3)]
+    with open(caminho("docs", "dados", "cidades-coords.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def exportar_dados(base, cfg):
     locais = {l["id"] for l in cfg["cursos"]["locais"]}
     piloto = cfg.get("territorio_piloto", "")
@@ -426,6 +454,7 @@ def exportar_dados(base, cfg):
     atualizado = time.strftime("%Y-%m-%dT%H:%M")
     gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
     gravar_versao_web(cursos, atualizado)
+    gravar_coords_cidades(cursos)
 
     # as notícias do setor social saíram do site a 29/11/2026 (pedido do responsável: focar nos cursos)
     return len(cursos), 0

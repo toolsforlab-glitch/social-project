@@ -138,6 +138,7 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 ## Cursos de cidades perto (30/11/2026)
 
 - Decisão do responsável: numa página de cidade com menos de 3 cursos (inclui as que dizem «volte em breve»), uma secção à parte, «Também perto de X (outras cidades, até 50 km)», mostra até 6 cursos de outras cidades do mesmo estado a até 50 km em linha reta. Cada curso tem em destaque «Em Y, a N km de X» e a secção começa por «Estes cursos não são em X». O título, a contagem e os dados estruturados (ItemList) da página só contam os cursos da própria cidade. Coordenadas dos municípios do IBGE em `conteudo/municipios.json` (via github.com/kelvins/municipios-brasileiros, licença MIT). Código em `paginas_lugar.py` (`secao_perto`); estilo `.perto` em `estilo.css`. A 30/11: 79 páginas com a secção.
+- Na busca do site (cursos.html) também: com uma cidade escolhida e menos de 3 cursos presenciais, aparece depois da lista a mesma secção «Também perto», com o mesmo aviso, até 6 cursos de outras cidades do estado a até 50 km que cumprem os outros filtros escolhidos; cada curso leva à busca filtrada na cidade dele. A contagem e a lista principal não mudam. Coordenadas só das cidades com cursos em `docs/dados/cidades-coords.json` (~40 KB, gerado por `gravar_coords_cidades` em `construir_site.py`, carregado só quando é preciso); `mostrarPerto` em `app.js`.
 
 ## Senac Paraíba no leitor de editais (30/11/2026)
 

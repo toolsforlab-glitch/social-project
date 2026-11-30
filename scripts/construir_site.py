@@ -5,6 +5,7 @@ Unidades e guias só saem com Estado = Publicado, dado pelas rotinas de auditori
 import collections
 import datetime
 import html
+import json
 import os
 import re
 import shutil
@@ -218,6 +219,64 @@ def titulo_legivel(titulo):
     return t[:1].upper() + t[1:]
 
 
+# Campos das turmas que o navegador não usa (só as rotinas): ficam fora da versão para o navegador
+TURMA_SO_ROTINAS = ("titulo_fonte", "regra_vagas", "reserva")
+VAZIOS = ("", None, False, [], {})
+
+
+def gravar_versao_web(cursos, atualizado):
+    """Versão leve de cursos.json para o navegador (30/11/2026; a busca demorava a carregar em celulares).
+    O cursos.json completo continua para as rotinas. Aqui: sem espaços, sem os campos vazios mais comuns (o app.js
+    repõe-nos a partir de «padrao»), e os «destino» repetidos em milhares de turmas guardados uma vez só («destinos»;
+    no curso e na turma fica o número). Volta a ser igual ao completo depois de app.js/hidratar()."""
+    def padrao_de(registos):
+        contagem = {}
+        for r in registos:
+            for k, v in r.items():
+                if any(v == x and type(v) is type(x) for x in VAZIOS):
+                    chave = (k, json.dumps(v))
+                    contagem[chave] = contagem.get(chave, 0) + 1
+        melhor = {}
+        for (k, v), n in contagem.items():
+            if n > melhor.get(k, (None, 0))[1]:
+                melhor[k] = (v, n)
+        return {k: json.loads(v) for k, (v, _) in melhor.items()}
+
+    turmas = [t for c in cursos for t in (c.get("turmas") or [])]
+    padrao_curso, padrao_turma = padrao_de(cursos), padrao_de(turmas)
+    destinos, indice = [], {}
+
+    def numero_destino(d):
+        if not isinstance(d, dict):
+            return d
+        chave = json.dumps(d, sort_keys=True, ensure_ascii=False)
+        if chave not in indice:
+            indice[chave] = len(destinos)
+            destinos.append(d)
+        return indice[chave]
+
+    def leve(r, padrao, tirar=()):
+        out = {}
+        for k, v in r.items():
+            if k in tirar or (k in padrao and v == padrao[k] and type(v) is type(padrao[k])):
+                continue
+            out[k] = v
+        if isinstance(out.get("destino"), dict):
+            out["destino"] = numero_destino(out["destino"])
+        return out
+
+    web = []
+    for c in cursos:
+        lc = leve(c, padrao_curso)
+        if lc.get("turmas"):
+            lc["turmas"] = [leve(t, padrao_turma, TURMA_SO_ROTINAS) for t in lc["turmas"]]
+        web.append(lc)
+    p = caminho("docs", "dados", "cursos-web.json")
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump({"atualizado": atualizado, "padrao_curso": padrao_curso, "padrao_turma": padrao_turma,
+                   "destinos": destinos, "cursos": web}, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def exportar_dados(base, cfg):
     locais = {l["id"] for l in cfg["cursos"]["locais"]}
     piloto = cfg.get("territorio_piloto", "")
@@ -364,7 +423,9 @@ def exportar_dados(base, cfg):
                                "Com menos de 4 horas, fica fora.", (r.get("Link") or "") + "#formato-curto", origem="construir_site.py")
         except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
             print("aviso: pendência de formato curto não registada:", e)
-    gravar_json("docs/dados/cursos.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "cursos": cursos})
+    atualizado = time.strftime("%Y-%m-%dT%H:%M")
+    gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
+    gravar_versao_web(cursos, atualizado)
 
     # as notícias do setor social saíram do site a 29/11/2026 (pedido do responsável: focar nos cursos)
     return len(cursos), 0

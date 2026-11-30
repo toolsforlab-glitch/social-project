@@ -117,6 +117,7 @@ FONTES = [
              "Se no fim do texto houver ERRATAS ou NOTAS DE CANCELAMENTO, elas mudam o edital: usa as datas novas e, "
              "nessa informação, a frase da errata."},
     {"nome": "Senac AM", "uf": "AM", "local": "BR-AM", "regiao": "Amazonas",
+     "desligado": "30/11/2026: o Senac AM passou a ser lido só por código, todos os dias, em senac_am.py (decisão do responsável)",
      "entidade": "Senac Amazonas (Programa Senac de Gratuidade)", "estado": "estado/senac_am.json",
      "listar": "senac_am", "lista": "https://am.senac.br/programa-senac-de-gratuidade/consulta-de-vaga/",
      "max_por_execucao": 20,  # muitas aberturas curtas, com inscrições de 1 a 3 dias
@@ -1275,6 +1276,9 @@ def numero_alterado(n):
 def main():
     so = os.environ.get("SO_FONTE")  # ex.: SO_FONTE="Senai AM" (ensaios)
     for fonte in FONTES:
+        if fonte.get("desligado") and fonte["nome"] != so:
+            print(f"{fonte['nome']}: desligado ({fonte['desligado']}).")
+            continue
         if not so or fonte["nome"] == so:
             correr(fonte)
     return 0

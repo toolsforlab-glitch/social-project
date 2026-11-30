@@ -5445,6 +5445,21 @@
 "titulo": "Casqueamento em Bovinos",
 "ultimo": "2026-11-30"
 },
+"curso-ceias-de-natal-e-reveillon-c-f127002a.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-11-30",
+"entidade": "Usinas da Paz (Governo do Pará)",
+"id": "C-f127002a",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao"
+],
+"titulo": "Ceias de Natal e Réveillon",
+"ultimo": "2026-11-30"
+},
 "curso-cercas-eletricas-c-bd73b6b2.html": {
 "cidades": [
 "Sapucaia do Sul"
@@ -8548,6 +8563,19 @@
 ],
 "titulo": "Cursos técnicos gratuitos do Senac RJ com o Governo do Estado (PROPAG), para quem já terminou o ensino médio",
 "ultimo": "2026-11-27"
+},
+"curso-cursos-tecnicos-gratuitos-tem-810-vagas-abertas-para-2027-c-91a35321.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Governo de Goiás (portal goias.gov.br)",
+"id": "C-91a35321",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos técnicos gratuitos têm 810 vagas abertas para 2027",
+"ultimo": "2026-11-30"
 },
 "curso-cursos-tecnicos-integrados-ao-ensino-medio-vagas-que-sobrara-c-960d4543.html": {
 "cidades": [
@@ -16559,7 +16587,7 @@
 "digital"
 ],
 "titulo": "Inteligência Artificial – Programa Municipal de Qualificação (PMQER) da Prefeitura de Belo Horizonte, na Obra Pavoniana",
-"ultimo": "2026-11-28"
+"ultimo": "2026-11-30"
 },
 "curso-inteligencia-emocional-c-8c745534.html": {
 "cidades": [],
@@ -28893,6 +28921,19 @@
 ],
 "titulo": "Scratch, suas extensões e computação física",
 "ultimo": "2026-11-29"
+},
+"curso-see-abre-processo-seletivo-com-mais-de-8-mil-vagas-para-curs-c-aad0b98e.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Secretaria de Educação de Pernambuco (SEE-PE)",
+"id": "C-aad0b98e",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"profissao"
+],
+"titulo": "SEE abre processo seletivo com mais de 8 mil vagas para cursos técnicos EaD",
+"ultimo": "2026-11-30"
 },
 "curso-seguranca-cipatr-c-8a00ccc5.html": {
 "cidades": [

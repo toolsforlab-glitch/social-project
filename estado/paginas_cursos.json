@@ -1080,11 +1080,12 @@
 "cidades": [
 "Itaguaí",
 "Macaé",
+"São Gonçalo",
+"Angra dos Reis",
 "Nova Iguaçu",
 "Rio de Janeiro",
 "Niterói",
 "Volta Redonda",
-"São Gonçalo",
 "Duque de Caxias"
 ],
 "desde": "2026-11-30",
@@ -3000,6 +3001,11 @@
 "Campos dos Goytacazes",
 "Itaguaí",
 "Niterói",
+"São Gonçalo",
+"Nova Friburgo",
+"Rio de Janeiro",
+"Petrópolis",
+"São Pedro da Aldeia",
 "Valença"
 ],
 "desde": "2026-11-30",
@@ -3012,6 +3018,20 @@
 "emprego"
 ],
 "titulo": "Assistente de Marketing Digital",
+"ultimo": "2026-11-30"
+},
+"curso-assistente-de-marketing-digital-ead-c-f04d3de8.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-f04d3de8",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Marketing Digital EAD",
 "ultimo": "2026-11-30"
 },
 "curso-assistente-de-marketing-e-vendas-c-16e20ef3.html": {
@@ -3068,6 +3088,8 @@
 "Campos dos Goytacazes",
 "Itaguaí",
 "Macaé",
+"Nova Friburgo",
+"São Pedro da Aldeia",
 "São Gonçalo",
 "Três Rios",
 "Barra Mansa",
@@ -3075,7 +3097,6 @@
 "Itaperuna",
 "Volta Redonda",
 "Angra dos Reis",
-"São Pedro da Aldeia",
 "Duque de Caxias"
 ],
 "desde": "2026-11-30",
@@ -7225,9 +7246,24 @@
 "titulo": "Contrata Mais Brasil na prática: guia para o MEI",
 "ultimo": "2026-11-30"
 },
+"curso-controlador-e-programador-da-producao-c-f3e776b6.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-f3e776b6",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controlador e Programador da Produção",
+"ultimo": "2026-11-30"
+},
 "curso-controlador-e-programador-de-producao-c-7dcb7c94.html": {
 "cidades": [
 "Itaguaí",
+"Macaé",
 "São Pedro da Aldeia",
 "São Gonçalo",
 "Santo Antônio de Pádua",
@@ -9981,7 +10017,8 @@
 },
 "curso-editor-de-video-c-592b39dd.html": {
 "cidades": [
-"Rio de Janeiro"
+"Rio de Janeiro",
+"Nova Friburgo"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -10608,6 +10645,7 @@
 },
 "curso-eletricista-instalador-residencial-c-62903a59.html": {
 "cidades": [
+"Macaé",
 "São Pedro da Aldeia"
 ],
 "desde": "2026-11-30",
@@ -20738,6 +20776,20 @@
 "titulo": "Montador de Andaime, Formas e Escoramento – SENAI São José dos Campos (noite) – Programa Autonomia e Renda Petrobras",
 "ultimo": "2026-11-28"
 },
+"curso-motion-designer-c-d2ec3d8e.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-d2ec3d8e",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Motion Designer",
+"ultimo": "2026-11-30"
+},
 "curso-motivacao-de-equipes-c-a641e1aa.html": {
 "cidades": [
 "Bauru",
@@ -22967,7 +23019,8 @@
 "curso-operador-de-sistemas-computacionais-em-rede-c-956106cf.html": {
 "cidades": [
 "Rio de Janeiro",
-"Santo Antônio de Pádua"
+"Santo Antônio de Pádua",
+"São Gonçalo"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -27276,7 +27329,9 @@
 "cidades": [
 "Rio de Janeiro",
 "Macaé",
-"Volta Redonda"
+"Nova Friburgo",
+"Volta Redonda",
+"São Gonçalo"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -27309,9 +27364,12 @@
 },
 "curso-programador-front-end-c-01dd4483.html": {
 "cidades": [
+"Nova Friburgo",
 "Petrópolis",
 "Valença",
-"Niterói"
+"Niterói",
+"Rio de Janeiro",
+"São Gonçalo"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -33425,6 +33483,20 @@
 ],
 "titulo": "Web Designer",
 "ultimo": "2026-11-28"
+},
+"curso-web-designer-ui-e-ux-c-e25a80f8.html": {
+"cidades": [],
+"desde": "2026-11-30",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e25a80f8",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Web Designer UI e UX",
+"ultimo": "2026-11-30"
 },
 "curso-whatsapp-business-para-produtores-rurais-c-2d5bdd01.html": {
 "cidades": [],

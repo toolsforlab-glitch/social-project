@@ -1,24 +1,19 @@
-# Sondagem temporária (30/11/2026): nomes da CBO com acentos. Apagada logo a seguir.
-import ftplib, io, re, requests, openpyxl
+# Sondagem temporária (30/11/2026): nomes da CBO com acentos (2). Apagada logo a seguir.
+import ftplib, io, re, requests, openpyxl, zipfile
+from html import unescape
 def p(*a): print(*a, flush=True)
 f = ftplib.FTP("ftp.mtps.gov.br", timeout=120); f.login(); f.encoding = "latin-1"
-for pasta in ("pdet/microdados/RAIS", "pdet/microdados/NOVO CAGED", "pdet/microdados/CAGED"):
-    try:
-        f.cwd("/" + pasta); nomes = f.nlst(); p(pasta, [n for n in nomes if not re.fullmatch(r"\d{4}", n)])
-        for n in nomes:
-            if n.lower().endswith(".xlsx") or n.lower().endswith(".xls"):
-                b = io.BytesIO(); f.retrbinary("RETR " + n, b.write)
-                try:
-                    wb = openpyxl.load_workbook(b, read_only=True)
-                    for s in wb.sheetnames:
-                        if "cbo" in s.lower() or "ocupa" in s.lower():
-                            rows = [r for _, r in zip(range(40), wb[s].iter_rows(values_only=True))]
-                            p("  ", n, s, [r for r in rows if r and r[1] and re.search(r"Vendedor|Produ|Escrit", str(r[1]))][:4])
-                except Exception as e: p("  ", n, "erro xlsx", e)
-    except Exception as e: p(pasta, "ERRO", e)
-for u in ["http://www.mtecbo.gov.br/cbosite/pages/downloads.jsf", "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads"]:
-    try:
-        r = requests.get(u, timeout=60, headers={"User-Agent": "Mozilla/5.0"}); p(u, r.status_code, len(r.text))
-        for h in sorted(set(re.findall(r'href=["\']([^"\']+)', r.text))):
-            if re.search(r"\.zip|\.csv|\.xls|download", h, re.I): p("   ", requests.compat.urljoin(u, h))
-    except Exception as e: p(u, "ERRO", repr(e)[:150])
+f.cwd("/pdet/microdados/RAIS/Layouts"); nomes = f.nlst(); p(nomes)
+for n in nomes:
+    if n.lower().endswith(".xlsx"):
+        b = io.BytesIO(); f.retrbinary("RETR " + n, b.write)
+        wb = openpyxl.load_workbook(b, read_only=True)
+        for s in wb.sheetnames:
+            rows = list(wb[s].iter_rows(values_only=True))
+            ach = [r for r in rows if r and any(re.search(r"Vendedor de Com|Alimentador de Linha", str(x or "")) for x in r)]
+            if ach: p("  ", n, s, len(rows), ach[:3])
+s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
+r = s.get("http://www.mtecbo.gov.br/cbosite/pages/downloads.jsf", timeout=60)
+t = r.text
+p(re.sub(r"\s+", " ", unescape(re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", t)))[:2500])
+for m in re.finditer(r"(?s)<form.*?</form>", t): p("FORM:", re.sub(r"\s+", " ", m.group(0))[:3000])

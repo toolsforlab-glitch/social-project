@@ -83,6 +83,9 @@
     var p = iso.slice(0, 10).split("-");
     return parseInt(p[2], 10) + " de " + MESES[parseInt(p[1], 10) - 1] + " de " + p[0];
   }
+  // On-line para todo o Brasil; um curso on-line de uma instituição estadual (local BR-XX) só aparece no seu estado
+  // (30/11/2026, turmas 100% on-line da Firjan SENAI)
+  function onlineNacional(c) { return c.modalidade === "online" && !/^BR-/.test(c.local || ""); }
   // Cada ficheiro é pedido uma vez só; a lista de cursos começa a descer logo ao abrir a página (30/11/2026)
   var PEDIDOS = {};
   function carregar(url) {
@@ -523,9 +526,9 @@
   // O curso entra nesta busca? (a mesma regra da lista de cursos e das buscas salvas)
   function passaBusca(c, f) {
     if (f.quero.length && !(c.necessidades || []).some(function (n) { return f.quero.indexOf(n) >= 0; })) return false;
-    if (f.onde === "online" && c.modalidade !== "online") return false;
+    if (f.onde === "online" && !onlineNacional(c)) return false;
     // estado escolhido: só os cursos presenciais desse estado; os on-line têm a opção própria «On-line»
-    if (f.onde && f.onde !== "online" && (c.modalidade === "online" || c.local !== f.onde)) return false;
+    if (f.onde && f.onde !== "online" && (onlineNacional(c) || c.local !== f.onde)) return false;
     if (!f.facilita.every(function (id) { return passaBarreira(c, id); })) return false;
     if (f.marca && marcasDe(c).indexOf(f.marca) < 0) return false;
     // calendário: o curso tem de ter inscrições abertas em algum dia do período (sem período: hoje)
@@ -618,9 +621,9 @@
       if (!todos) return;
       var o = onde.value;
       var ultimos = todos.filter(function (c) {
-        if (o === "online" && c.modalidade !== "online") return false;
+        if (o === "online" && !onlineNacional(c)) return false;
         // estado escolhido: só os cursos presenciais desse estado; os on-line têm a opção própria «On-line»
-        if (o && o !== "online" && (c.modalidade === "online" || c.local !== o)) return false;
+        if (o && o !== "online" && (onlineNacional(c) || c.local !== o)) return false;
         var n = diasAte(prazoProximo(c));
         return n !== null && n >= 0 && n <= 10;
       }).sort(function (a, b) { return prazoProximo(a).localeCompare(prazoProximo(b)); }).slice(0, 5);
@@ -688,7 +691,7 @@
       var soma = function (lista) { return lista.reduce(function (n, c) { return n + opcoesAbertas(c); }, 0); };
       var resultados = todos.length;
       var total = soma(todos);
-      var online = soma(todos.filter(function (c) { return c.modalidade === "online"; }));
+      var online = soma(todos.filter(function (c) { return onlineNacional(c); }));
       var cert = soma(todos.filter(function (c) { return c.certificado === "gratuito"; }));
       // uma casa decimal, para uma faixa com cursos nunca aparecer como 0% (pedido do responsável, 27/11/2026)
       var pct = function (n) {
@@ -871,7 +874,7 @@
       var factos = [];
       // marcas que filtram a lista quando se clica: data-filtro="tipo:valor" (onde, facilita ou marca)
       function marca(cls, txt, filtro) { return '<span class="' + cls + '" data-filtro="' + esc(filtro) + '">' + esc(txt) + "</span>"; }
-      if (c.modalidade === "online") factos.push(marca("local", "On-line", "onde:online"));
+      if (c.modalidade === "online") factos.push(onlineNacional(c) ? marca("local", "On-line", "onde:online") : marca("local", "On-line (" + (c.regiao || c.local) + ")", "onde:" + c.local));
       else {
         var partes = [c.cidade, c.regiao].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; });
         var sitio = partes.join(", ") || nomesLocal[c.local] || "";

@@ -283,7 +283,7 @@ a.lembrar::after { content: none !important; }
 .filtro-limpar { font: inherit; font-size: .92rem; background: none; border: 0; color: var(--anil); text-decoration: underline; cursor: pointer; padding: .3rem .4rem; }
 
 /* Aviso de cookies (Google Analytics só com consentimento; os dois botões com o mesmo destaque) */
-.aviso-cookies { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: #fff; border-top: 3px solid var(--anil);
+.aviso-cookies { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #fff; border-top: 3px solid var(--anil);
   box-shadow: 0 -2px 10px rgba(20, 45, 104, .15); max-height: 60vh; overflow-y: auto; }
 .aviso-cookies .dentro { padding-top: .8rem; padding-bottom: .8rem; }
 .aviso-cookies p { margin: 0 0 .6rem; font-size: 1rem; }
@@ -329,6 +329,19 @@ p.avisar a { color: var(--tinta-suave); }
 .filtros-caixa > summary::before { content: "▸ "; }
 .filtros-caixa[open] > summary::before { content: "▾ "; }
 @media (min-width: 64rem) { .filtros-caixa > summary { display: none; } }
+/* Celular com a lista à vista (1/12/2026): a caixa vira uma «orelha» fixa no rodapé; aberta, é uma folha por cima da lista */
+.filtros-rodape { display: none; }
+@media (max-width: 63.99rem) {
+  .filtros-caixa.flutuante:not([open]) > summary { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%); z-index: 40;
+    margin: 0; background: var(--anil); color: #fff; white-space: nowrap; box-shadow: 0 4px 16px rgba(20, 45, 104, .35); }
+  .filtros-caixa.flutuante[open] { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; max-height: 88vh; overflow-y: auto;
+    background: var(--cal); border-radius: 16px 16px 0 0; box-shadow: 0 -8px 28px rgba(20, 45, 104, .3); padding: 1rem 1.25rem 0; }
+  .filtros-caixa.flutuante[open] > summary { margin-bottom: .75rem; }
+  .filtros-caixa.flutuante .filtros-rodape { display: block; position: sticky; bottom: 0; background: var(--cal);
+    padding: .75rem 0 1rem; margin-top: 1rem; border-top: 1px solid var(--pedra); }
+  .filtros-rodape .botao { width: 100%; }
+  body.tem-orelha main { padding-bottom: 5rem; }
+}
 /* telefones clicáveis: área de toque maior */
 a.tel { white-space: nowrap; padding: .15rem 0; }
 /* Detalhes de cada turma na lista de cursos (fechados; abrem ao tocar) */

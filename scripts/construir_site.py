@@ -254,6 +254,66 @@ def terminam_em_breve(vis, dias=10, maximo=5):
     return lista[:maximo]
 
 
+ROBOS_IA = ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",
+            "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended"]
+
+
+def gravar_robots_llms(docs, url_site, nome):
+    """robots.txt e llms.txt (1/12/2026, pedido do responsável: preparar o site para os buscadores e os chatbots).
+    robots.txt libera tudo, nomeia os robôs de busca e de IA e aponta o sitemap. llms.txt é um resumo em texto simples
+    do site para os assistentes de IA (formato proposto em llmstxt.org), com os números do dia de resumo-busca.json."""
+    base = url_site.rstrip("/") + "/"
+    linhas = ["# " + nome + ": todos os robôs podem ler o site inteiro, incluindo os de busca e de inteligência artificial.", ""]
+    for r in ROBOS_IA:
+        linhas += [f"User-agent: {r}", "Allow: /", ""]
+    linhas += ["User-agent: *", "Allow: /", "", f"Sitemap: {base}sitemap.xml", ""]
+    with open(os.path.join(docs, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas))
+    try:
+        with open(os.path.join(docs, "dados", "resumo-busca.json"), encoding="utf-8") as f:
+            r = json.load(f)
+    except (OSError, ValueError):
+        r = {}
+    def n(x):
+        return f"{x:,}".replace(",", ".")
+    numeros = ""
+    if r.get("cursos"):
+        numeros = (f"\nEm {data_br_curta(r.get('atualizado', ''))}: {n(r['cursos'])} cursos e oficinas gratuitos com inscrições abertas, "
+                   f"{n(r.get('presenciais', 0))} presenciais (turmas em {n(r.get('cidades', 0))} cidades de {r.get('estados', 0)} estados) "
+                   f"e {n(r.get('online', 0))} on-line; {n(r.get('certificado_gratuito', 0))} com certificado gratuito.\n")
+    texto = f"""# {nome}
+
+> Lista gratuita e atualizada todo dia de cursos, oficinas, workshops e minicursos sem custo, on-line e presenciais, em todo o Brasil, para quem quer aprender, mudar de profissão ou voltar a estudar. Cada curso tem datas, requisitos e o link oficial para se inscrever.
+{numeros}
+Regras da lista: um curso só entra se a página oficial da instituição disser que ele é gratuito (e o certificado também), se as inscrições estiverem abertas e se a vaga não depender de prova, redação, nota do ENEM ou análise de currículo. As fontes são órgãos públicos, institutos federais, o Sistema S (como Senac, Senai e Sebrae), secretarias de educação, prefeituras e organizações sociais. A informação de cada curso vem da página oficial, que deve ser conferida antes da inscrição. O site não faz inscrições nem cobra nada.
+
+## Páginas principais
+
+- [Busca de cursos e oficinas gratuitos]({base}): por estado, cidade (com cidades até 50 km), tema, palavra, duração, horário e certificado gratuito. Os filtros vão no endereço, por exemplo {base}cursos.html?onde=BR-SP&cidade=Campinas
+- [Cursos e oficinas por tema, estado e cidade]({base}cursos-por-lugar.html): uma página fixa por estado, cidade e tema
+- [Guias]({base}guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
+- [Antes de começar]({base}antes.html): CPF, conta gov.br, CadÚnico e Jovem Aprendiz
+- [Informações úteis na sua cidade]({base}informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
+- [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por município
+- [Os números do site]({base}numeros.html)
+- [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
+
+## Dados
+
+- [Lista de cursos (JSON)]({base}dados/cursos-web.json): versão compacta usada pela busca; atualizada todo dia
+- [Mapa do site]({base}sitemap.xml): inclui uma página por curso
+"""
+    with open(os.path.join(docs, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(texto)
+
+
+def data_br_curta(iso):
+    try:
+        return datetime.date.fromisoformat((iso or "")[:10]).strftime("%d/%m/%Y")
+    except ValueError:
+        return "hoje"
+
+
 def gravar_resumo_busca(cursos, atualizado):
     """Números da entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os
     passos e estes números, e a lista completa (cursos-web.json, vários MB) só é baixada quando a pessoa escolhe
@@ -657,7 +717,7 @@ def main():
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
             f.write(montar(conteudo, titulo.format(nome=nome), DESCRICAO_GERAL, ficheiro, pagina))
 
-    for estatico in ("estilo.css", "app.js", "compartilhar.png"):
+    for estatico in ("estilo.css", "app.js", "compartilhar.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "icone-512.png"):
         shutil.copyfile(caminho("site", estatico), os.path.join(docs, estatico))
     # fonte do site (Atkinson Hyperlegible) e a sua licença
     os.makedirs(os.path.join(docs, "fontes"), exist_ok=True)
@@ -687,6 +747,7 @@ def main():
     with open(antes, "w", encoding="utf-8") as f:
         f.write(pagina_antes.replace("<!--GUIAS_ESTATICOS-->", paginas_guias.lista_estatica_antes(guias_planilha)))
     paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos)
+    gravar_robots_llms(docs, url_site, nome)
     print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
         if os.path.exists(os.path.join(docs, antigo)):

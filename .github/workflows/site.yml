@@ -67,4 +67,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs estado
-          git diff --cached --quiet || (git commit -q -m "Site atualizado" && bash scripts/enviar.sh)
+          git diff --cached --quiet || (git commit -q -m "Site atualizado" && bash scripts/enviar.sh && touch /tmp/publicado)
+      - name: Avisar os buscadores das páginas que mudaram (IndexNow; só avisa, nunca falha)
+        run: if [ -f /tmp/publicado ]; then python3 scripts/indexnow.py || true; fi

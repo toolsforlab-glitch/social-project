@@ -158,6 +158,7 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 - `robots.txt` e `llms.txt` gerados por `gravar_robots_llms` em `construir_site.py`: o primeiro libera tudo, nomeia os robôs de busca e de IA (Google, Bing, ChatGPT, Claude, Perplexity, Apple) e aponta o sitemap; o segundo é um resumo em texto simples para os assistentes de IA (formato llmstxt.org), com os números do dia e as regras da lista, só com o que a página Sobre já diz.
 - IndexNow: `scripts/indexnow.py` corre no fim do fluxo «Atualizar o site», só quando houve publicação, e avisa os buscadores que usam o IndexNow (Bing e outros; o Google não) das páginas `.html` que mudaram no último commit. A chave é pública por definição e fica em `docs/<chave>.txt`. Nunca falha a publicação.
 - Ícone do site: `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` e `icone-512.png` em `site/` (letra E em Atkinson Hyperlegible Bold sobre o anil do site, com a barra amarela), copiados por `construir_site.py`.
+- E-mail do site: contato@estudardegraca.com.br (Zoho Mail grátis, centro de dados da UE; MX, SPF e DKIM na zona do Registro.br). Aparece no rodapé, na página Sobre (#contato) e no `llms.txt`.
 - Falta (passos do responsável): Google Search Console (propriedade de domínio, verificação por TXT no Registro.br, enviar o sitemap, ligar ao Analytics) e Bing Webmaster Tools (importar do Search Console).
 
 ### «Este curso é para mim?», mapa, o que levar, WhatsApp e ouvir (1/12/2026, regra M24)

@@ -298,6 +298,8 @@ Regras da lista: um curso só entra se a página oficial da instituição disser
 - [Os números do site]({base}numeros.html)
 - [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
 
+Contato: contato@estudardegraca.com.br
+
 ## Dados
 
 - [Lista de cursos (JSON)]({base}dados/cursos-web.json): versão compacta usada pela busca; atualizada todo dia

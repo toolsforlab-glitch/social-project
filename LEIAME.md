@@ -1,4 +1,4 @@
-# Estude de Graça (antes «Projeto Social»)
+# Estudar de Graça (antes «Estude de Graça» e «Projeto Social»)
 
 Site com cursos, oficinas e formações gratuitas e informação útil, começando por um piloto no **Ceará** (mais cursos on-line do Brasil). Tudo é gerido numa planilha do Google Sheets e publicado sozinho pelo GitHub Actions, com o Claude (API da Anthropic) a pesquisar, verificar e escrever em linguagem simples.
 
@@ -192,7 +192,7 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 ## Dados estruturados e imagem de partilha (30/11/2026)
 
 - `scripts/seo.py` escreve os blocos JSON-LD (schema.org) das páginas fixas: WebSite/Organization (início), Course (cada curso aberto), BreadcrumbList (todas), ItemList (estado, cidade, tema) e Article (guias). Só usa o que a página já mostra. Regra M22.
-- `site/compartilhar.png` (1200×630, fonte Atkinson Hyperlegible e a faixa de azulejo do site) é a imagem que aparece quando alguém partilha um link do site. Tem o nome «Estude de Graça» escrito: se o nome mudar, refazer a imagem.
+- `site/compartilhar.png` (1200×630, fonte Atkinson Hyperlegible e a faixa de azulejo do site) é a imagem que aparece quando alguém partilha um link do site. Tem o nome do site escrito: se o nome mudar, refazer a imagem (refeita a 1/12/2026 para «Estudar de Graça», com a fonte Atkinson Hyperlegible Bold a 110 px, no mesmo lugar).
 - Falta para quando houver domínio próprio: robots.txt e llms.txt na raiz do domínio.
 
 ## Guias em páginas próprias e títulos em maiúsculas (30/11/2026)
@@ -209,7 +209,8 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 - **Página de cada curso e temas** (30/11, regras M19 e M20): `paginas_cursos.py` grava uma página por curso (2.036 a 30/11) e `paginas_lugar.py` uma por tema (12), por tema e estado com 3+ cursos presenciais, por estado (27, sempre) e por cidade. Nenhuma destas páginas sai do ar: as listas de páginas que já existiram ficam em `estado/paginas_lugar.json` e `estado/paginas_cursos.json`, e uma página sem cursos abertos diz para voltar em breve. Os botões «O que você quer aprender?» levam às páginas de tema quando o JavaScript não corre. A construção do site demora mais uns 25 segundos.
 - **Senac Amazonas** (`senac_am.py`, na rotina diária): lê a consulta de vagas do PSG (publicações «Inscrições abertas», umas 130) e o PDF de cada uma (cronograma e quadro de vagas). As inscrições duram 1 a 5 dias; as turmas entram como «Por abrir» antes do primeiro dia e ficam abertas até ao último (ou até ao primeiro dia de aula, se for antes). As publicações de parceria exclusiva com uma empresa ou instituição ficam fora (umas 47 a 29/11). Gratuidade pela frase do Edital 001/2026 do PSG do Senac AM; renda pela página do PSG. Os PDFs lidos ficam em `estado/senac_am_vagas.json`. Desde 30/11/2026 é o único leitor do Senac AM: a fonte «Senac AM» do `senac_ma.py` ficou desligada (decisão do responsável), para não gastar a API nem criar cursos repetidos. Os cursos novos entram como «Novo» e passam pela verificação normal.
 
-## Nome «Estude de Graça» e formatos curtos (29/11/2026)
+## Nome «Estudar de Graça» (1/12/2026; antes «Estude de Graça», 29/11/2026) e formatos curtos
+- 1/12/2026 (decisão do responsável): nome passa a «Estudar de Graça» e o domínio a estudardegraca.com.br (o responsável regista no Registro.br). Mudado na aba «Configuração» (nome e newsletter_remetente_nome), na imagem de compartilhamento e no calendário (.ics). O `url_site` só muda quando o domínio estiver a funcionar com HTTPS, para não quebrar os links.
 
 - **Notícias retiradas** (pedido do responsável, 29/11: «vamos focar no serviço de cursos e formação»): saíram o passo «Escolher e resumir as notícias» (`noticias.py`, apagado), a página `noticias.html`, o ficheiro `dados/noticias.json` e a secção de notícias do e-mail semanal. A rotina diária chama-se agora «Cursos do dia» (o ficheiro continua `noticias.yml`, porque o `vez.py` e as tarefas agendadas usam esse nome). O leitor de notícias oficiais de prefeituras e governos (`noticias_oficiais.py`) fica, porque serve para achar cursos.
 

@@ -188,7 +188,7 @@
     var fim = new Date(+p[0], +p[1] - 1, +p[2] + 1);
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estude de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estudar de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:abre-" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto("Abre a inscrição: " + titulo),
@@ -206,7 +206,7 @@
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     var resumo = "Último dia de inscrição: " + titulo;
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estude de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estudar de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto(resumo),

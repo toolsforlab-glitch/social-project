@@ -10,7 +10,7 @@ Lista única. Uma regra nova entra **primeiro aqui**, com a data e o código que
 
 Foco do site: só cursos e formações; as notícias do setor social saíram a 29/11 (decisão do responsável: «vamos focar no serviço de cursos e formação»).
 
-Nome do site: **Estude de Graça**, com o subtítulo «Cursos, oficinas e formações gratuitas perto de você» (decisão do responsável, 29/11; aba «Configuração» da planilha). A palavra «curso» fica no menu e nos títulos das páginas («Cursos e oficinas»), porque é a que as pessoas procuram.
+Nome do site: **Estudar de Graça** (antes «Estude de Graça»), com o subtítulo «Cursos, oficinas e formações gratuitas perto de você»; domínio **estudardegraca.com.br** (decisão do responsável, 1/12/2026: o verbo no infinitivo é como as pessoas buscam, e o .com.br é o que digitam por hábito; estudedegraca.com.br já tinha outro dono, e com o nome antigo quem o digitasse cairia noutro site). A palavra «curso» fica no menu e nos títulos das páginas («Cursos e oficinas»), porque é a que as pessoas procuram.
 
 ## 1. Quem pode ser fonte
 

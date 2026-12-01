@@ -266,9 +266,13 @@ def gravar_versao_web(cursos, atualizado):
             out["destino"] = numero_destino(out["destino"])
         return out
 
+    import requisitos
     web = []
     for c in cursos:
         lc = leve(c, padrao_curso)
+        pm = requisitos.resumo(c)  # requisitos curtos para o «Este curso é para mim?» (1/12/2026)
+        if pm:
+            lc["pm"] = pm
         if lc.get("turmas"):
             lc["turmas"] = [leve(t, padrao_turma, TURMA_SO_ROTINAS) for t in lc["turmas"]]
         web.append(lc)

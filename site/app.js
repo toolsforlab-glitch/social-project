@@ -233,6 +233,58 @@
     return ini < 12 ? "Manhã" : "Tarde";
   }
   function semAncora(u) { return String(u || "").split("#")[0]; }
+  // «Abrir no mapa» (1/12/2026): link de busca do Google Maps com o endereço que a fonte deu (não usa API nem chave)
+  function mapaHtml(endereco, uf) {
+    if (!endereco) return "";
+    var q = endereco + (uf && /^BR-/.test(uf) ? ", " + uf.slice(3) : "") + ", Brasil";
+    return ' <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(q) + '" rel="noopener">Abrir no mapa</a>';
+  }
+  // «O que levar» (1/12/2026): os documentos da fonte em itens para ir marcando (as marcas não se guardam)
+  function levarHtml(texto) {
+    var t = String(texto || "").replace(/\.$/, "").trim();
+    if (!t) return "";
+    // só se separa onde a fonte separou com «;» ou mudança de linha: separar por vírgulas mudava o sentido
+    // («Comprovante de RG, CPF e residência»)
+    var itens = t.split(/\s*(?:;|\n)\s*/);
+    itens = itens.map(function (x) { return x.replace(/^\s*e\s+/, "").trim(); }).filter(Boolean);
+    return '<div class="levar"><p class="levar-titulo">O que levar</p><ul>' + itens.map(function (x) {
+      return '<li><label><input type="checkbox"> ' + esc(x.charAt(0).toUpperCase() + x.slice(1)) + "</label></li>"; }).join("") + "</ul></div>";
+  }
+  // «Mandar para o meu WhatsApp» (1/12/2026): abre o WhatsApp com o texto pronto; a pessoa escolhe a quem mandar
+  // (pode ser a si mesma). Nada passa pelo site.
+  function whatsappHtml(c) {
+    var p = prazoProximo(c);
+    var txt = "Curso gratuito: " + c.titulo + (c.entidade ? " (" + c.entidade + ")" : "") +
+      (p ? ". Inscrições até " + dataBonita(p) : "") + ". Página oficial: " + c.url;
+    return '<a class="whatsapp-eu" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" rel="noopener">Mandar para o meu WhatsApp</a>';
+  }
+  // «Ouvir» (1/12/2026): lê o cartão em voz alta com a voz do próprio aparelho (speechSynthesis); sem custo
+  var VOZ = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+  function ouvirHtml() { return VOZ ? '<button type="button" class="ouvir" data-ouvir aria-pressed="false">Ouvir</button>' : ""; }
+  if (!VOZ) document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("[data-ouvir]").forEach(function (b) { b.remove(); }); });
+  if (VOZ) {
+    document.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-ouvir]");
+      if (!b) return;
+      var falando = b.getAttribute("aria-pressed") === "true";
+      window.speechSynthesis.cancel();
+      document.querySelectorAll("[data-ouvir][aria-pressed=true]").forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.textContent = "Ouvir"; });
+      if (falando) return;
+      var alvo = b.closest("li.curso, main, article") || document.body;
+      var partes = [];
+      alvo.querySelectorAll("h1, h2, .entidade, .factos li, .perfil-marca, .vagas-aviso, .requisitos li, .onde li > strong, .prazo, .info-bloco p, .info-ocupacoes li")
+        .forEach(function (n) { var t = n.innerText || n.textContent; if (t && partes.indexOf(t.trim()) < 0) partes.push(t.trim()); });
+      var u = new SpeechSynthesisUtterance(partes.join(". ").replace(/·/g, ",").replace(/R\$\s?/g, "reais ").slice(0, 3000));
+      u.lang = "pt-BR";
+      var vozes = window.speechSynthesis.getVoices().filter(function (v) { return /^pt(-|_)BR/i.test(v.lang); });
+      if (vozes.length) u.voice = vozes[0];
+      u.rate = 0.95;
+      u.onend = u.onerror = function () { b.setAttribute("aria-pressed", "false"); b.textContent = "Ouvir"; };
+      b.setAttribute("aria-pressed", "true"); b.textContent = "Parar";
+      window.speechSynthesis.speak(u);
+    });
+  }
+
   function turmaHtml(t, comBotao, tituloCurso, curso) {
     var l = ["<strong>" + esc(t.unidade || (t.local && t.local.nome) || "") + "</strong>" + (t.cidade ? " (" + esc(t.cidade) + ")" : "")];
     // «Dias» às vezes repete o período («23/11/2026 a 18/12/2026»), que já aparece no início da linha
@@ -250,16 +302,16 @@
     var det = [], tipos = [];
     if (t.info) det.push(esc(t.info));
     if (t.inscricao === "online") l.push(t.info ? "Inscrição pela internet." : "Aulas on-line ao vivo. Inscrição pela internet.");
-    if (t.inscricao === "presencial") l.push("Inscrição presencial" + (t.local_texto ? " em: " + esc(t.local_texto) : " na unidade"));
+    if (t.inscricao === "presencial") l.push("Inscrição presencial" + (t.local_texto ? " em: " + esc(t.local_texto) + (comBotao ? mapaHtml(t.local_texto, curso && curso.local) : "") : " na unidade"));
     if (t.inscricao !== "pagina" && t.telefone) { det.push("Dúvidas: " + telefones(t.telefone)); tipos.push("telefone"); }
     var reqs = requisitosDe(curso, t);
     if (reqs.length) l.push(requisitosHtml(reqs));
-    if (t.documentos) { det.push("Documentos: " + esc(t.documentos.replace(/\.$/, ""))); tipos.splice(tipos.indexOf("telefone") >= 0 ? tipos.length - 1 : tipos.length, 0, "documentos"); }
+    if (t.documentos) { det.push(comBotao ? levarHtml(t.documentos) : "Documentos: " + esc(t.documentos.replace(/\.$/, ""))); tipos.splice(tipos.indexOf("telefone") >= 0 ? tipos.length - 1 : tipos.length, 0, "documentos"); }
     // turma com local de inscrição próprio (Centec presencial): não mostrar também a morada da unidade
     var u = (t.inscricao === "presencial" && t.local_texto) ? null : t.local;
     if (u) {
       var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");
-      if (morada) { det.push(esc(morada)); tipos.push("endereço"); }
+      if (morada) { det.push(esc(morada) + (comBotao ? mapaHtml(morada, curso && curso.local) : "")); tipos.push("endereço"); }
       if (u.telefone) { det.push("Telefone " + telefones(u.telefone)); if (tipos.indexOf("telefone") < 0) tipos.push("telefone"); }
     }
     if (det.length && comBotao) {
@@ -856,6 +908,79 @@
 
     var TURNO = { "Manhã": "De manhã", "Tarde": "À tarde", "Noite": "À noite" };
 
+    // «Este curso é para mim?» (1/12/2026, pedido do responsável): respostas guardadas só neste aparelho
+    // (localStorage), comparadas com os requisitos curtos de cada curso (c.pm, de scripts/requisitos.py, lidos do
+    // texto oficial). Marca o cartão; não esconde nada, a não ser que a pessoa peça.
+    var NIVEIS_ESCOLA = ["Não sei ler e escrever", "Sei ler e escrever", "Terminei o 5º ano", "Terminei o 7º ano",
+      "Terminei o ensino fundamental (9º ano)", "Terminei o 1º ano do ensino médio", "Terminei o 2º ano do ensino médio",
+      "Terminei o ensino médio", "Terminei a faculdade"];
+    var EXIGE_ESCOLA = ["", "saber ler e escrever", "ter o 5º ano completo", "ter o 7º ano completo", "ter o ensino fundamental completo",
+      "ter o 1º ano do ensino médio completo", "ter o 2º ano do ensino médio completo", "ter o ensino médio completo", "ter faculdade completa"];
+    var CHAVE_PERFIL = "perfil-v1", perfil = {};
+    try { perfil = JSON.parse(localStorage.getItem(CHAVE_PERFIL) || "{}") || {}; } catch (e) { perfil = {}; }
+    function perfilAtivo() { return ["idade", "escola", "renda", "cad", "campo"].some(function (k) { return perfil[k] !== undefined && perfil[k] !== ""; }); }
+    function fracaoSM(v) { return v === 0.5 ? "meio salário mínimo" : String(v).replace(".", ",") + (v === 1 ? " salário mínimo" : v === 1.5 ? " salário mínimo" : " salários mínimos"); }
+    function avaliar(c) {
+      var pm = c.pm || {}, faltas = [], confira = [], testados = 0;
+      var idade = parseInt(perfil.idade, 10);
+      if (!isNaN(idade)) {
+        if (pm.i) { testados++; if (idade < pm.i) faltas.push("ter pelo menos " + pm.i + " anos"); }
+        if (pm.x) { testados++; if (idade > pm.x) faltas.push("ter até " + pm.x + " anos"); }
+      }
+      if (perfil.escola !== undefined && perfil.escola !== "") {
+        var esc = parseInt(perfil.escola, 10);
+        if (pm.ec) confira.push("a escolaridade");
+        else if (pm.e !== undefined) { testados++; if (esc < pm.e) faltas.push(EXIGE_ESCOLA[pm.e]); }
+      }
+      if (perfil.renda) {
+        var r = parseFloat(perfil.renda);
+        if (pm.rc) confira.push("a renda");
+        else if (pm.r) { testados++; if (r > pm.r) faltas.push("renda da família de até " + fracaoSM(pm.r) + " por pessoa"); }
+      }
+      if (pm.cad && perfil.cad) {
+        testados++;
+        if (perfil.cad === "nao") faltas.push("estar no CadÚnico");
+        else if (perfil.cad === "naosei") confira.push("o CadÚnico");
+      }
+      if (pm.rur && perfil.campo) { testados++; if (perfil.campo === "nao") faltas.push("trabalhar no campo (produtor ou trabalhador rural, ou da família)"); }
+      if (faltas.length) return { estado: "falta", faltas: faltas, confira: confira };
+      if (confira.length) return { estado: "confira", confira: confira };
+      if (testados) return { estado: "cumpre" };
+      return null;
+    }
+    function perfilHtml(c) {
+      if (!perfilAtivo()) return "";
+      var a = avaliar(c);
+      if (!a) return "";
+      if (a.estado === "falta") return '<p class="perfil-marca falta">Pelo que a página informa, para este curso falta: ' + esc(a.faltas.join("; ")) + ".</p>";
+      if (a.estado === "confira") return '<p class="perfil-marca confira">Confira na página do curso ' + esc(a.confira.join(" e ")) + " exigida" + (a.confira.length > 1 ? "s" : "") + ".</p>";
+      return '<p class="perfil-marca cumpre">Você cumpre os requisitos que a página informa.</p>';
+    }
+    (function montarPerfil() {
+      var caixa = el("perfil");
+      if (!caixa) return;
+      var campos = { idade: el("perfil-idade"), escola: el("perfil-escola"), renda: el("perfil-renda"), cad: el("perfil-cad"), campo: el("perfil-campo") };
+      campos.escola.innerHTML = '<option value="">Prefiro não dizer</option>' + NIVEIS_ESCOLA.map(function (n, i) { return '<option value="' + i + '">' + esc(n) + "</option>"; }).join("");
+      Object.keys(campos).forEach(function (k) { if (perfil[k] !== undefined) campos[k].value = perfil[k]; });
+      el("perfil-esconder").checked = !!perfil.esconder;
+      if (perfilAtivo()) caixa.open = false;
+      function gravar() {
+        Object.keys(campos).forEach(function (k) { perfil[k] = campos[k].value; });
+        perfil.esconder = el("perfil-esconder").checked;
+        try { localStorage.setItem(CHAVE_PERFIL, JSON.stringify(perfil)); } catch (e) {}
+        if (typeof filtrar === "function") { manterPagina = false; filtrar(); }
+      }
+      caixa.addEventListener("change", gravar);
+      el("perfil-idade").addEventListener("input", function () { clearTimeout(gravar.t); gravar.t = setTimeout(gravar, 500); });
+      el("perfil-apagar").addEventListener("click", function () {
+        perfil = {};
+        try { localStorage.removeItem(CHAVE_PERFIL); } catch (e) {}
+        Object.keys(campos).forEach(function (k) { campos[k].value = ""; });
+        el("perfil-esconder").checked = false;
+        manterPagina = false; filtrar();
+      });
+    })();
+
     function antesHtml(c) {
       var g = (c.antes || []).map(function (id) { return guiasPorId[id]; }).filter(Boolean);
       if (!g.length) return "";
@@ -926,10 +1051,10 @@
       frasesAcess.forEach(function (f) { condicoes.push("Sobre acessibilidade, a fonte diz: “" + esc(f.replace(/[.\s]+$/, "")) + "”"); });
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
       // com turmas, os documentos são os de cada turma
-      if (c.documentos && !temTurmas) condicoes.push("Documentos: " + esc(c.documentos.replace(/\.$/, "")));
+      var levarCurso = c.documentos && !temTurmas ? levarHtml(c.documentos) : "";
       // O título nunca é uma ligação (igual em todos os cursos): para ir ao site oficial usam-se os botões,
       // que dizem para onde levam.
-      return '<li class="curso" id="' + idCartao(c, i) + '"><h2>' + esc(c.titulo) + "</h2>" +
+      return '<li class="curso" id="' + idCartao(c, i) + '"><h2>' + esc(c.titulo) + "</h2>" + ouvirHtml() +
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         descricaoHtml(c, true) +
         // como se distribuem as vagas (regra de 24/11/2026: sorteio e ordem de inscrição entram, com aviso claro)
@@ -938,9 +1063,9 @@
         // cartão geral: quantas turmas reúne, com a data da contagem (28/11/2026)
         (c.turmas_abertas ? '<p class="turmas-geral">Inclui ' + c.turmas_abertas.toLocaleString("pt-BR") +
           " " + esc(c.turmas_unidade || "turmas") + " com inscrições abertas (contadas a " + esc(dataBonita(c.turmas_contadas_em)) + "). Escolha a sua na página oficial.</p>" : "") +
-        '<ul class="factos">' + factosHtml + "</ul>" +
+        '<ul class="factos">' + factosHtml + "</ul>" + perfilHtml(c) +
         (condicoes.length ? '<p class="condicao">' + condicoes.join(". ") + "</p>" : "") +
-        (temTurmas ? "" : requisitosHtml(requisitosDe(c, null))) + antesHtml(c) +
+        (temTurmas ? "" : requisitosHtml(requisitosDe(c, null))) + levarCurso + antesHtml(c) +
         (temTurmas ? '<div class="onde turmas"><p class="onde-titulo">Turmas com inscrições abertas</p><ul>' +
           turmas.map(function (t) { return turmaHtml(t, true, c.titulo, c); }).join("") + "</ul>" +
 "</div>" :
@@ -948,7 +1073,7 @@
           c.onde_inscrever.map(function (u) {
             var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
             var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");
-            if (morada) linhas.push(esc(morada));
+            if (morada) linhas.push(esc(morada) + mapaHtml(morada, c.local));
             if (u.horario) linhas.push("Atendimento: " + esc(u.horario));
             var contactos = [u.telefone ? "Telefone " + telefones(u.telefone) : "", u.whatsapp ? "WhatsApp " + telefones(u.whatsapp, true) : ""].filter(Boolean);
             if (contactos.length) linhas.push(contactos.join(" · "));
@@ -971,6 +1096,7 @@
                          '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
+        '<p class="partilhar">' + whatsappHtml(c) + "</p>" +
         '<p class="verificado">' + (c.verificado_em ? "Verificado em " + esc(c.verificado_em.slice(8, 10) + "/" + c.verificado_em.slice(5, 7) + "/" + c.verificado_em.slice(0, 4)) + ". " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }
@@ -1214,6 +1340,11 @@
                          certificado: !!(certificado && certificado.checked), duracao: duracao ? duracao.value : "",
                          texto: texto.value, soTitulo: textoSoTitulo !== null && texto.value === textoSoTitulo };
       var res = todos.filter(function (c) { return passaBusca(c, buscaAtual); });
+      var escondidosPerfil = 0;
+      if (perfilAtivo()) {
+        var falha = function (c) { var a = avaliar(c); return !!(a && a.estado === "falta"); };
+        if (perfil.esconder) { var antes = res.length; res = res.filter(function (c) { return !falha(c); }); escondidosPerfil = antes - res.length; }
+      }
       // ordem: presenciais primeiro; dentro de cada grupo, o prazo de inscrição mais próximo primeiro; os cursos sem
       // prazo (ex.: on-line sob demanda) no fim, do mais recente na planilha para o mais antigo (22/11/2026)
       res.sort(function (a, b) {
@@ -1224,6 +1355,17 @@
         if (!!xa !== !!xb) return xa ? -1 : 1;
         return (b.primeiro_visto || "").localeCompare(a.primeiro_visto || "");
       });
+      // com as respostas do «para mim», os cursos em que falta um requisito vão para o fim (a ordem dos outros fica)
+      if (perfilAtivo() && !perfil.esconder) {
+        var ok = [], nao = [];
+        res.forEach(function (c) { var a = avaliar(c); (a && a.estado === "falta" ? nao : ok).push(c); });
+        res = ok.concat(nao);
+      }
+      var notaPerfil = el("perfil-nota");
+      if (!notaPerfil) { notaPerfil = document.createElement("p"); notaPerfil.id = "perfil-nota"; notaPerfil.className = "discreto"; lista.insertAdjacentElement("beforebegin", notaPerfil); }
+      notaPerfil.textContent = escondidosPerfil ? escondidosPerfil + (escondidosPerfil === 1 ? " curso escondido" : " cursos escondidos") +
+        " porque falta um requisito, pelas suas respostas em «Este curso é para mim?»." : "";
+      notaPerfil.hidden = !escondidosPerfil;
       var presenciais = res.filter(function (c) { return c.modalidade !== "online"; }).length;
       var resumo = res.length === 1 ? "1 curso" : res.length + " cursos";
       if (o && o !== "online" && res.length) resumo += res.length === 1 ? " presencial" : " presenciais";

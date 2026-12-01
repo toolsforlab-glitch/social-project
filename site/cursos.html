@@ -62,6 +62,45 @@
 </details>
 </aside>
 <div class="cursos-resultados">
+<details class="perfil" id="perfil">
+<summary>Este curso é para mim? <span>Responda até 5 perguntas e veja em cada curso se você cumpre os requisitos</span></summary>
+<form id="perfil-form" onsubmit="return false">
+  <p class="discreto">As respostas ficam só neste aparelho. Não são enviadas ao site nem a ninguém. Todas as perguntas são opcionais.</p>
+  <div class="perfil-campos">
+    <div class="campo">
+      <label for="perfil-idade">Sua idade</label>
+      <input type="number" id="perfil-idade" min="10" max="99" inputmode="numeric" placeholder="Ex.: 19">
+    </div>
+    <div class="campo">
+      <label for="perfil-escola">Até onde você estudou?</label>
+      <select id="perfil-escola"><option value="">Prefiro não dizer</option></select>
+    </div>
+    <div class="campo">
+      <label for="perfil-renda">Renda da família por pessoa</label>
+      <select id="perfil-renda">
+        <option value="">Prefiro não dizer</option>
+        <option value="0.5">Até meio salário mínimo</option>
+        <option value="1">Até 1 salário mínimo</option>
+        <option value="1.5">Até 1 salário mínimo e meio</option>
+        <option value="2">Até 2 salários mínimos</option>
+        <option value="99">Mais de 2 salários mínimos</option>
+      </select>
+      <a class="pequeno" href="guia-programa-senac-de-gratuidade.html">Como calcular a renda por pessoa</a>
+    </div>
+    <div class="campo">
+      <label for="perfil-cad">Está no CadÚnico?</label>
+      <select id="perfil-cad"><option value="">Prefiro não dizer</option><option value="sim">Sim</option><option value="nao">Não</option><option value="naosei">Não sei</option></select>
+    </div>
+    <div class="campo">
+      <label for="perfil-campo">Você ou sua família trabalham no campo?</label>
+      <select id="perfil-campo"><option value="">Prefiro não dizer</option><option value="sim">Sim</option><option value="nao">Não</option></select>
+    </div>
+  </div>
+  <label class="caixa" for="perfil-esconder"><input type="checkbox" id="perfil-esconder"> Esconder os cursos em que falta um requisito</label>
+  <p><button type="button" class="botao secundario pequeno" id="perfil-apagar">Apagar minhas respostas</button></p>
+  <p class="discreto">O site compara as respostas com os requisitos escritos na página oficial de cada curso. Quando a página não diz um requisito de forma clara, aparece «confira na página do curso».</p>
+</form>
+</details>
 <p class="contagem" id="cursos-contagem" aria-live="polite"></p>
 <div class="filtros-ativos" id="cursos-ativos" hidden></div>
 <p class="marca-escolhida" id="cursos-marca" hidden></p>

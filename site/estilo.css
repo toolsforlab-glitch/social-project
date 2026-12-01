@@ -370,3 +370,24 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .info-ocupacoes li { margin:.75rem 0; }
 .info-ocupacao { font-weight:700; }
 .info-cidade { margin:.75rem 0; }
+
+/* «Este curso é para mim?», o que levar, mapa, WhatsApp e ouvir (1/12/2026) */
+.perfil { border:1px solid #c9d3e6; border-radius:.5rem; padding:.6rem .9rem; margin:0 0 1rem; background:#f6f8fc; }
+.perfil > summary { cursor:pointer; font-weight:700; }
+.perfil > summary span { font-weight:400; display:block; font-size:.95rem; }
+.perfil-campos { display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; }
+.perfil-campos .campo { min-width:14rem; }
+.perfil-campos label { display:block; font-weight:700; margin:.5rem 0 .2rem; }
+.perfil-campos input, .perfil-campos select { font:inherit; padding:.35rem; max-width:100%; }
+.perfil-campos a.pequeno { display:block; font-size:.9rem; margin-top:.2rem; }
+.perfil-marca { margin:.4rem 0; padding:.35rem .6rem; border-left:4px solid; border-radius:.25rem; }
+.perfil-marca.cumpre { border-color:#2e7d32; background:#eef7ef; }
+.perfil-marca.falta { border-color:#b3261e; background:#fbeeed; }
+.perfil-marca.confira { border-color:#a86b00; background:#fdf5e6; }
+.levar ul { list-style:none; padding-left:0; margin:.25rem 0; }
+.levar-titulo { font-weight:700; margin:.4rem 0 .1rem; }
+.levar label { cursor:pointer; }
+a.mapa, a.whatsapp-eu { white-space:nowrap; }
+.partilhar { margin:.5rem 0 0; }
+button.ouvir { font:inherit; font-size:.9rem; padding:.15rem .7rem; border:1px solid currentColor; border-radius:1rem; background:transparent; color:inherit; cursor:pointer; margin:.1rem 0 .3rem; }
+button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }

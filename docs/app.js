@@ -83,6 +83,15 @@
     var p = iso.slice(0, 10).split("-");
     return parseInt(p[2], 10) + " de " + MESES[parseInt(p[1], 10) - 1] + " de " + p[0];
   }
+  // Data e hora da última atualização da base (pedido do responsável, 1/12/2026). O «atualizado» dos JSON já vem no
+  // horário de Brasília (construir_site.py, BRASILIA).
+  function horaBrasilia(iso) {
+    return iso && iso.length >= 16 ? dataBonita(iso) + ", às " + iso.slice(11, 13) + "h" + iso.slice(14, 16) + " (horário de Brasília)" : "";
+  }
+  function marcarAtualizacao(iso) {
+    var s = document.getElementById("cursos-atualizado");
+    if (s && horaBrasilia(iso)) s.textContent = "; a última atualização foi em " + horaBrasilia(iso);
+  }
   // On-line para todo o Brasil; um curso on-line de uma instituição estadual (local BR-XX) só aparece no seu estado
   // (30/11/2026, turmas 100% on-line da Firjan SENAI)
   function onlineNacional(c) { return c.modalidade === "online" && !/^BR-/.test(c.local || ""); }
@@ -753,7 +762,7 @@
         return v < 0.05 ? "<0,1%" : v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%";
       };
       var quando = d.atualizado ? dataBonita(d.atualizado.slice(0, 10)) + ", às " + d.atualizado.slice(11, 16) : "";
-      el("numeros-data").textContent = "Lista atualizada em " + quando + ".";
+      el("numeros-data").textContent = "Lista atualizada em " + quando + " (horário de Brasília).";
       el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " resultados)"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")"], [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span></div>";
@@ -1736,6 +1745,7 @@
         .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })
         .sort(function (a, b) { return a.nome.localeCompare(b.nome, "pt"); });
       var desenharEntrada = function (r) {
+        if (r) marcarAtualizacao(r.atualizado);
         var pe = (r && r.por_estado) || {};
         selEntrada.innerHTML = '<option value="">Escolha o estado</option>' + estadosEntrada.map(function (e) {
           var n = pe[e.id];
@@ -1791,6 +1801,7 @@
     lista.innerHTML = '<li class="discreto">Carregando os cursos…</li>';
     Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
       dadosProntos = true;
+      marcarAtualizacao(r[0].atualizado);
       todos = semFuturos(r[0].cursos);
       // link com uma marca que nenhum curso tem mais (ex.: todas as gratuidades já confirmadas): mostrar todos e dizer porquê
       if (marcaEscolhida && !todos.some(function (c) { return marcasDe(c).indexOf(marcaEscolhida) >= 0; })) {
@@ -1861,8 +1872,10 @@
           (x.para_que ? "<p>" + esc(x.para_que) + "</p>" : "") +
           "<ol>" + x.passos.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol>" +
           (info.length ? '<ul class="guia-info">' + info.join("") + "</ul>" : "") +
-          '<p class="verificado">' + (x.verificado_em ? "Conferido em " + esc(dataBonita(x.verificado_em)) + " na " : "Fonte: ") +
-          '<a href="' + esc(x.fonte) + '" rel="noopener">página oficial</a>.</p></section>';
+          // link da fonte como botão grande (pedido do responsável, 1/12/2026)
+          (x.fonte ? '<p class="guia-fonte"><a class="botao" href="' + esc(x.fonte) + '" rel="noopener">Abrir a página oficial</a></p>' : "") +
+          (x.verificado_em ? '<p class="verificado">Conferido em ' + esc(dataBonita(x.verificado_em)) + " na página oficial.</p>" : "") +
+          "</section>";
       }).join("");
       if (location.hash) { var alvo = document.querySelector(location.hash); if (alvo) alvo.scrollIntoView(); }
     }).catch(function () { caixa.innerHTML = '<p class="vazio">Os guias aparecem aqui em breve.</p>'; });

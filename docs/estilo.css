@@ -158,6 +158,10 @@ select:focus, input[type="search"]:focus { border-color: var(--anil); }
 
 .passos { margin: 0 0 .9rem; }
 .verificado { margin: .6rem 0 0; font-size: .85rem; color: var(--tinta-suave); }
+/* link da fonte dos guias como botão grande (1/12/2026) */
+.guia-fonte { margin: 1.2rem 0 0; }
+.guia-fonte .botao { font-size: 1.15rem; padding: 1rem 1.8rem; }
+@media (max-width: 40rem) { .guia-fonte .botao { display: block; text-align: center; } }
 .passos summary { cursor: pointer; font-weight: 700; color: var(--tinta); padding: .3rem 0; }
 .passos ol { margin: .4rem 0 0; padding-left: 1.4rem; }
 .passos li { margin-bottom: .3rem; }

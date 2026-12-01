@@ -1688,8 +1688,7 @@
       if (ev.target.id !== "cursos-marca-limpar") return;
       marcaEscolhida = ""; marcaSumiu = ""; filtrar();
     });
-    // celular: quem chega já com uma escolha (da página inicial) vê logo a contagem e os cursos; os filtros ficam
-    // na caixa «Mudar a busca». Em telas largas, a caixa fica sempre aberta.
+    // a caixa «Mudar a busca» fica sempre aberta ao chegar, em qualquer tela (1/12/2026); no celular, a pessoa pode fechá-la.
     // ao imprimir a lista, os detalhes das turmas saem abertos
     window.addEventListener("beforeprint", function () {
       document.querySelectorAll(".turma-detalhes").forEach(function (d) { d.open = true; });
@@ -1697,8 +1696,8 @@
     var caixaFiltros = el("cursos-filtros-caixa");
     if (caixaFiltros && window.matchMedia) {
       var largo = window.matchMedia("(min-width: 64rem)");
-      var chegouComEscolha = ["quero", "onde", "facilita", "marca", "certificado", "duracao"].some(function (k) { return params.has(k); });
-      caixaFiltros.open = largo.matches || !chegouComEscolha;
+      // pedido do responsável (1/12/2026): a caixa vem sempre aberta, também no celular e com escolha no link
+      caixaFiltros.open = true;
       var ajustar = function () { if (largo.matches) caixaFiltros.open = true; };
       if (largo.addEventListener) largo.addEventListener("change", ajustar); else if (largo.addListener) largo.addListener(ajustar);
     }

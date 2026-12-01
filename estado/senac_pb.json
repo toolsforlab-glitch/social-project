@@ -82,19 +82,19 @@
    "data": "2026-12-01",
    "inscricao_ate": "2026-10-05",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-pb-2026-75|psg2026-075.pdf|0": {
    "data": "2026-12-01",
    "inscricao_ate": "2026-10-05",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-pb-2026-74|psg2026-074.pdf|0": {
    "data": "2026-12-01",
    "inscricao_ate": "2026-10-02",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senac-pb-2026-73|psg2026-073.pdf|0": {
    "data": "2026-12-01",
@@ -106,7 +106,7 @@
    "data": "2026-12-01",
    "inscricao_ate": "2026-09-30",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   }
  }
 }

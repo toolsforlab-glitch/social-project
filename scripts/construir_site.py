@@ -12,6 +12,9 @@ import shutil
 import sys
 import time
 
+# horário de Brasília (UTC-3, sem horário de verão desde 2019): a data e a hora da última atualização aparecem no site
+BRASILIA = datetime.timezone(datetime.timedelta(hours=-3))
+
 from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
 import paginas_guias
@@ -506,7 +509,7 @@ def exportar_dados(base, cfg):
                               "custo": g.get("Quanto custa", ""), "tempo": g.get("Quanto tempo leva", ""),
                               "fonte": g.get("Fonte", ""),
                               "verificado_em": (g.get("Revisto por pessoa") or g.get("Última verificação") or "")[:10]})
-    gravar_json("docs/dados/guias.json", {"atualizado": time.strftime("%Y-%m-%dT%H:%M"), "guias": guias})
+    gravar_json("docs/dados/guias.json", {"atualizado": datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M"), "guias": guias})
     ids_guias = {g["id"] for g in guias}
     # o município de uma unidade oficial pode aparecer mesmo antes de a unidade estar revista
     municipios = ({o["ID"].strip(): (o.get("Município") or "").strip() for o in base.tabela("Organizações") if o.get("ID")}
@@ -626,7 +629,7 @@ def exportar_dados(base, cfg):
                                "Com menos de 4 horas, fica fora.", (r.get("Link") or "") + "#formato-curto", origem="construir_site.py")
         except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
             print("aviso: pendência de formato curto não registada:", e)
-    atualizado = time.strftime("%Y-%m-%dT%H:%M")
+    atualizado = datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")  # horário de Brasília (1/12/2026)
     gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
     gravar_versao_web(cursos, atualizado)
     gravar_coords_cidades(cursos)
@@ -646,12 +649,6 @@ def main():
     docs = caminho("docs")
     os.makedirs(os.path.join(docs, "dados"), exist_ok=True)
 
-    if links.get("canal_whatsapp"):
-        bloco_wa = ('<div class="caminho"><h3><a href="{}" rel="noopener">Canal no WhatsApp</a></h3>'
-                    '<p>Receba os cursos novos toda semana no seu celular.</p></div>').format(html.escape(links["canal_whatsapp"]))
-    else:
-        bloco_wa = ('<div class="caminho breve"><h3>Canal no WhatsApp</h3>'
-                    '<p>Em breve: os cursos novos toda semana no seu celular.</p></div>')
     if links.get("formulario_parceiros"):
         bloco_parceiros = ('<div class="aviso"><p><strong>Sua organização oferece cursos ou oficinas gratuitos?</strong> '
                            '<a href="{}" rel="noopener">Envie o curso aqui</a> e ele pode aparecer nesta lista.</p></div>'
@@ -708,8 +705,6 @@ def main():
         with open(caminho("site", "cursos.html" if ficheiro == "index.html" else ficheiro), encoding="utf-8") as f:
             conteudo = f.read()
         conteudo = (conteudo.replace("{{NOME}}", nome)
-                    .replace("{{PLAYLIST_ONGS}}", html.escape(links.get("playlist_ongs") or "#"))
-                    .replace("{{CAMINHO_WHATSAPP}}", bloco_wa)
                     .replace("{{PARCEIROS}}", bloco_parceiros)
                     .replace("{{APOIAR}}", bloco_apoiar)
                     .replace("{{SUGESTOES}}", bloco_sugestoes)

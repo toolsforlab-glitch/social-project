@@ -1746,7 +1746,27 @@
             r.presenciais.toLocaleString("pt-BR") + " presenciais, com turmas em " + r.cidades.toLocaleString("pt-BR") + " cidades, e " +
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
         }
+        // «Inscrições terminam em breve» (antes na página inicial antiga; 1/12/2026): [título, lugar, prazo, onde, âncora]
+        var terminam = ((r && r.terminam) || []).filter(function (t) { var n = diasAte(t[2]); return n !== null && n >= 0; });
+        var caixaT = el("entrada-terminam");
+        if (caixaT) {
+          caixaT.hidden = !terminam.length;
+          el("entrada-terminam-lista").innerHTML = terminam.map(function (t) {
+            return '<li><a href="cursos.html' + (t[3] ? "?onde=" + encodeURIComponent(t[3]) : "") + "#" + esc(t[4]) + '">' + esc(t[0]) + "</a>" +
+              '<span class="meta">' + (t[1] ? esc(t[1]) + ". " : "") + "Inscrições até " + esc(dataBonita(t[2])) + "</span></li>";
+          }).join("");
+        }
       };
+      // buscas salvas neste aparelho: na entrada só os links (os cursos novos de cada uma aparecem ao abrir a busca)
+      var caixaB = el("entrada-buscas");
+      var desenharBuscasEntrada = function () { var h = buscasSalvasHtml(null, ""); caixaB.innerHTML = h; caixaB.hidden = !h; };
+      if (caixaB) {
+        desenharBuscasEntrada();
+        caixaB.addEventListener("click", function (ev) {
+          var i = ev.target.getAttribute("data-remover-busca");
+          if (i !== null) { var l = lerBuscas(); l.splice(+i, 1); gravarBuscas(l); desenharBuscasEntrada(); }
+        });
+      }
       desenharEntrada(null);
       carregar("dados/resumo-busca.json").then(desenharEntrada).catch(function () {});
       selEntrada.addEventListener("change", function () {

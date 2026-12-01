@@ -24,7 +24,7 @@ from paginas import destino_fixo, ler_destino
 DESCRICAO_GERAL = ("Cursos, oficinas, workshops e minicursos gratuitos, on-line e presenciais, em todo o Brasil, com datas, "
                    "requisitos e o link oficial para se inscrever.")
 PAGINAS = {
-    "index.html": ("inicio", "{nome}: cursos e oficinas gratuitos, on-line e perto de você"),
+    "index.html": ("cursos", "{nome}: cursos e oficinas gratuitos, on-line e perto de você"),
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
     "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
@@ -225,6 +225,35 @@ TURMA_SO_ROTINAS = ("titulo_fonte", "regra_vagas", "reserva")
 VAZIOS = ("", None, False, [], {})
 
 
+def terminam_em_breve(vis, dias=10, maximo=5):
+    """«Inscrições terminam em breve» na entrada da busca (1/12/2026; antes estava na página inicial antiga): os cursos
+    cujo prazo mais próximo (turma atual ou curso, como paginas_lugar.prazo_do_curso) acaba nos próximos 10 dias.
+    Cada um: [título, lugar, prazo AAAA-MM-DD, «onde» da busca, âncora do cartão]. O app.js volta a contar os dias."""
+    import paginas_lugar
+    hoje = datetime.date.today()
+    limite = (hoje + datetime.timedelta(days=dias)).isoformat()
+    lista = []
+    for c in vis:
+        prazo = paginas_lugar.prazo_do_curso(c, hoje.isoformat())
+        if not prazo or not (hoje.isoformat() <= prazo <= limite):
+            continue
+        online = c.get("modalidade") == "online"
+        uf = (c.get("local") or "")[3:] if (c.get("local") or "").startswith("BR-") else ""
+        cidades = sorted({t["cidade"] for t in paginas_lugar.turmas_atuais(c, hoje.isoformat()) if t.get("cidade")})
+        if online:
+            lugar = "On-line"
+        elif c.get("cidade") or len(cidades) == 1:
+            lugar = (c.get("cidade") or cidades[0]) + (f" ({uf})" if uf else "")
+        elif cidades:
+            lugar = f"{len(cidades)} cidades" + (f" ({uf})" if uf else "")
+        else:
+            lugar = c.get("regiao") or uf
+        onde = "online" if online else (c.get("local") or "")
+        lista.append([c.get("titulo", ""), lugar, prazo, onde, "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))])
+    lista.sort(key=lambda x: (x[2], x[0]))
+    return lista[:maximo]
+
+
 def gravar_resumo_busca(cursos, atualizado):
     """Números da entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os
     passos e estes números, e a lista completa (cursos-web.json, vários MB) só é baixada quando a pessoa escolhe
@@ -243,7 +272,7 @@ def gravar_resumo_busca(cursos, atualizado):
     out = {"atualizado": atualizado, "cursos": len(vis), "presenciais": len(pres),
            "online": len(vis) - len(pres), "cidades": len(cidades), "estados": len(por_estado),
            "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
-           "por_estado": por_estado}
+           "por_estado": por_estado, "terminam": terminam_em_breve(vis)}
     with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
 
@@ -599,7 +628,7 @@ def main():
         pagina_html = (modelo_base.replace("{{CONTEUDO}}", conteudo)
                        .replace("{{TITULO}}", titulo)
                        .replace("{{DESCRICAO}}", html.escape(descricao, quote=True))
-                       .replace("{{CANONICO}}", html.escape(url_site + ("" if ficheiro == "index.html" else ficheiro)))
+                       .replace("{{CANONICO}}", html.escape(url_site + ("" if ficheiro in ("index.html", "cursos.html") else ficheiro)))
                        .replace("{{IMAGEM}}", html.escape(url_site + "compartilhar.png"))
                        .replace("{{NOME}}", nome).replace("{{SLOGAN}}", slogan)
                        .replace("{{PAGINA}}", pagina).replace("{{VERSAO}}", versao)
@@ -612,7 +641,9 @@ def main():
         return pagina_html
 
     for ficheiro, (pagina, titulo) in PAGINAS.items():
-        with open(caminho("site", ficheiro), encoding="utf-8") as f:
+        # a página inicial é a busca (1/12/2026, decisão do responsável, regra M25): index.html sai de site/cursos.html;
+        # cursos.html continua a existir igual (links antigos, WhatsApp, buscas guardadas) e aponta para a raiz como canónica
+        with open(caminho("site", "cursos.html" if ficheiro == "index.html" else ficheiro), encoding="utf-8") as f:
             conteudo = f.read()
         conteudo = (conteudo.replace("{{NOME}}", nome)
                     .replace("{{PLAYLIST_ONGS}}", html.escape(links.get("playlist_ongs") or "#"))
@@ -655,7 +686,7 @@ def main():
         pagina_antes = f.read()
     with open(antes, "w", encoding="utf-8") as f:
         f.write(pagina_antes.replace("<!--GUIAS_ESTATICOS-->", paginas_guias.lista_estatica_antes(guias_planilha)))
-    paginas_lugar.gravar_sitemap(docs, url_site, list(PAGINAS) + lugares + guias, datas_cursos)
+    paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos)
     print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026
         if os.path.exists(os.path.join(docs, antigo)):

@@ -1,7 +1,8 @@
 {
  "vistas": {
   "Prefeitura do Natal – Semtas": {
-   "https://natal.rn.gov.br/news/post2/46141": "2026-11-23"
+   "https://natal.rn.gov.br/news/post2/46141": "2026-11-23",
+   "https://natal.rn.gov.br/news/post2/46225": "2026-12-01"
   },
   "Prefeitura de Maceió": {
    "https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-oferta-50-vagas-em-cursos-gratuitos-de-qualificacao-profissional-para-2027": "2026-11-23"
@@ -27,7 +28,8 @@
   },
   "Assembleia Legislativa de Roraima – Escolegis": {
    "https://al.rr.leg.br/2026/11/16/qualificacao-profissional-escolegis/": "2026-11-26",
-   "https://al.rr.leg.br/2026/11/07/escolegis-cursos/": "2026-11-26"
+   "https://al.rr.leg.br/2026/11/07/escolegis-cursos/": "2026-11-26",
+   "https://al.rr.leg.br/2026/11/30/escola-do-legislativo/": "2026-12-01"
   },
   "Governo de Rondônia – IDEP": {
    "https://rondonia.ro.gov.br/inscricoes-para-cursos-na-escola-movel-de-imagem-pessoal-estao-abertas-no-vale-do-paraiso-ate-dia-22/": "2026-11-26"
@@ -147,15 +149,19 @@
    "https://www.ifmg.edu.br/portal/noticias/processo-seletivo-2027-confira-o-resultado-preliminar-dos-cursos-tecnicos-subsequentes": "2026-11-29",
    "https://www.ifmg.edu.br/portal/@@busca?subject:list=Cursos%20t%C3%A9cnicos%20subsequentes": "2026-11-29",
    "https://www.ifmg.edu.br/portal/noticias/vagas-para-cursos-tecnicos-da-eja-em-contagem-e-joao-monlevade-serao-sorteadas-nesta-2a-feira": "2026-11-29",
-   "https://www.ifmg.edu.br/portal/noticias/comeca-o-prazo-de-comprovacao-de-cotas-para-cursos-tecnicos-do-ifmg-em-bom-despacho-contagem-e-joao-monlevade": "2026-11-29"
+   "https://www.ifmg.edu.br/portal/noticias/comeca-o-prazo-de-comprovacao-de-cotas-para-cursos-tecnicos-do-ifmg-em-bom-despacho-contagem-e-joao-monlevade": "2026-11-29",
+   "https://www.ifmg.edu.br/portal/noticias/cuidoteca-do-campus-arcos-garante-permanencia-de-maes-no-programa-mulheres-mil": "2026-12-01"
   },
-  "Agência Minas (Governo de MG) – RSS": {},
+  "Agência Minas (Governo de MG) – RSS": {
+   "https://www.agenciaminas.mg.gov.br/noticia/balanco-2023-2026-investimento-estadual-em-qualificacao-profissional-impulsiona-criacao-de-mais-de-1-milhao-de-empregos-em-minas": "2026-12-01"
+  },
   "Utramig – Fundação de Educação para o Trabalho de MG": {},
   "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações": {
    "https://www.faetec.rj.gov.br/faetec-abre-inscricoes-para-cursos-do-favo-de-mel-com-86-vagas-para-pessoas-com-deficiencia/": "2026-11-29"
   },
   "Prefeitura de Niterói": {
-   "https://niteroi.rj.gov.br/prefeitura-de-niteroi-abre-400-vagas-gratuitas-em-cursos-de-qualificacao-para-o-turismo/": "2026-11-29"
+   "https://niteroi.rj.gov.br/prefeitura-de-niteroi-abre-400-vagas-gratuitas-em-cursos-de-qualificacao-para-o-turismo/": "2026-11-29",
+   "https://niteroi.rj.gov.br/neltur-prorroga-as-inscricoes-para-os-cursos-gratuitos-da-escola-niteroiense-de-turismo-4-0/": "2026-12-01"
   },
   "Fundação Cecierj (Governo do RJ)": {},
   "Prefeitura de Nova Iguaçu": {},
@@ -168,14 +174,16 @@
    "https://www.agenciasp.sp.gov.br/desenvolvimento/qualifica-sp-vaga-terca-17/": "2026-11-29",
    "https://www.agenciasp.sp.gov.br/desenvolvimento/com-500-vagas-qualifica-sp-empreenda-traz-o-tema-gestao-financeira-para-os-participantes/": "2026-11-29",
    "https://www.agenciasp.sp.gov.br/social/carretas-13-mil-vagas-cursos/": "2026-11-29",
-   "https://www.agenciasp.sp.gov.br/transporte-e-transito/estacao-ferraz-de-vasconcelos-recebe-acao-de-divulgacao-de-cursos-gratuitos-e-vagas-de-emprego/": "2026-11-29"
+   "https://www.agenciasp.sp.gov.br/transporte-e-transito/estacao-ferraz-de-vasconcelos-recebe-acao-de-divulgacao-de-cursos-gratuitos-e-vagas-de-emprego/": "2026-11-29",
+   "https://www.agenciasp.sp.gov.br/social/caminho-da-capacitacao-abre-mais-de-11-mil-vagas-em-cursos-gratuitos-na-grande-sp/": "2026-12-01"
   },
   "Prefeitura de Osasco": {},
   "Secretaria de Estado da Educação do Maranhão (Seduc-MA)": {},
   "Prefeitura Municipal de Imperatriz": {
    "https://www.imperatriz.ma.gov.br/noticias/sedec-oferece-curso-gratuito-de-biscoitos-natalinos-em-imperatriz.html": "2026-11-29",
    "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-atendimento-em-bares-e-restaurantes-nesta-quarta-feira-18.html": "2026-11-29",
-   "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-oficina-de-vendas-digitais-voltada-a-maes-atipicas-em-imperatriz.html": "2026-11-29"
+   "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-oficina-de-vendas-digitais-voltada-a-maes-atipicas-em-imperatriz.html": "2026-11-29",
+   "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-marketing-digital-para-jovens.html": "2026-12-01"
   },
   "Secretaria da Assistência Social, Trabalho e Direitos Humanos do Piauí (SASC)": {},
   "Secretaria da Ciência, Tecnologia e Educação Superior do Ceará (Secitece)": {},

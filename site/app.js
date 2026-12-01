@@ -1739,7 +1739,8 @@
     if (semEscolha && entrada) {
       entrada.hidden = false;
       if (caixaPerfil) caixaPerfil.hidden = true;
-      if (caixaFiltros && window.matchMedia && !window.matchMedia("(min-width: 64rem)").matches) caixaFiltros.open = false;
+      // no celular, a caixa de filtros já vem aberta na entrada (pedido do responsável, 1/12/2026: evita um clique)
+      if (caixaFiltros) caixaFiltros.open = true;
       var selEntrada = el("entrada-onde");
       var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
         .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })

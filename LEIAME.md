@@ -159,7 +159,8 @@ Cerca de 0,03 USD por dia nas notícias e 1,5 USD por semana nos cursos e verifi
 - IndexNow: `scripts/indexnow.py` corre no fim do fluxo «Atualizar o site», só quando houve publicação, e avisa os buscadores que usam o IndexNow (Bing e outros; o Google não) das páginas `.html` que mudaram no último commit. A chave é pública por definição e fica em `docs/<chave>.txt`. Nunca falha a publicação.
 - Ícone do site: `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` e `icone-512.png` em `site/` (letra E em Atkinson Hyperlegible Bold sobre o anil do site, com a barra amarela), copiados por `construir_site.py`.
 - E-mail do site: contato@estudardegraca.com.br (Zoho Mail grátis, centro de dados da UE; MX, SPF e DKIM na zona do Registro.br). Aparece no rodapé, na página Sobre (#contato) e no `llms.txt`.
-- Falta (passos do responsável): Google Search Console (propriedade de domínio, verificação por TXT no Registro.br, enviar o sitemap, ligar ao Analytics) e Bing Webmaster Tools (importar do Search Console).
+- Google Search Console: propriedade de domínio verificada por TXT na zona do Registro.br (1/12/2026; não apagar esse TXT); sitemap enviado e lido no mesmo dia (2.654 páginas).
+- Bing Webmaster Tools: não usar (decisão do responsável, 1/12/2026: exige login numa conta Microsoft que ele não quer usar). O Bing continua a receber os avisos do IndexNow, que não precisam de conta.
 
 ### «Este curso é para mim?», mapa, o que levar, WhatsApp e ouvir (1/12/2026, regra M24)
 - Levantamento antes de fazer (1/12, 2.060 cursos visíveis): idade mínima informada em 41% das turmas presenciais e escrita em ~480 textos de requisitos; escolaridade em 36% das turmas e ~690 textos; renda por pessoa em 16% dos cursos; CadÚnico como exigência quase nunca; «só para quem trabalha no campo» em 14%; horário em 46% das turmas; ajuda de custo em 14 cursos; prazo conhecido em 19%; endereço da unidade em 98% das turmas presenciais.

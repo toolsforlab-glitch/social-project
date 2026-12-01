@@ -404,6 +404,12 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .entrada-passos { padding-left:1.4rem; }
 .entrada-passos li { margin:.6rem 0; }
 .entrada-passos select { display:block; font:inherit; padding:.4rem; margin:.4rem 0; max-width:100%; min-width:16rem; }
+.entrada-terminam[hidden], .entrada-buscas[hidden] { display:none; }
+.entrada-terminam, .entrada-buscas { border-top:1px solid #c9d3e6; margin-top:1rem; padding-top:.6rem; }
+.entrada-terminam h3, .entrada-buscas h2 { font-size:1.05rem; margin:.2rem 0 .4rem; }
+.entrada-terminam ul { list-style:none; padding:0; margin:0; }
+.entrada-terminam li { margin:.45rem 0; }
+.entrada-terminam .meta { display:block; font-size:.92rem; color:#4a5568; }
 .invisivel { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .so-largo { display:none; }
 @media (min-width: 64rem) { .so-largo { display:inline; } .so-celular { display:none; } }

@@ -996,6 +996,19 @@
 
     function cursoHtml(c, i) {
       var turmas = turmasAtuais(c);
+      // com uma cidade escolhida, o cartão mostra só as turmas dessa cidade; num curso de cidade vizinha («até 50 km»),
+      // só as turmas das cidades a até 50 km, da mais perto para a mais longe (1/12/2026: antes aparecia primeiro uma
+      // turma de outra região, ao lado de «Em São Vicente do Sul, a 26 km»)
+      if (cidade.value && turmas.length) {
+        var noPerto = pertoDe.get(c);
+        var alvo = noPerto ? noPerto.cidades : [{ cidade: cidade.value, km: 0 }];
+        var kmDe = {};
+        alvo.forEach(function (x) { kmDe[normCidade(x.cidade)] = x.km; });
+        var dali = turmas.filter(function (t) { return kmDe.hasOwnProperty(normCidade(t.cidade || (t.local && t.local.municipio) || "")); });
+        if (dali.length) turmas = dali.sort(function (a, b) {
+          return kmDe[normCidade(a.cidade || (a.local && a.local.municipio) || "")] - kmDe[normCidade(b.cidade || (b.local && b.local.municipio) || "")];
+        });
+      }
       // com um filtro de turno ligado, o cartão mostra só as turmas desse turno (25/11/2026)
       var turnosPedidos = barreiras.map(function (b) { return { manha: "Manhã", tarde: "Tarde", noite: "Noite" }[b]; }).filter(Boolean);
       if (turnosPedidos.length) {
@@ -1385,15 +1398,15 @@
             todos.forEach(function (c) {
               if (c.modalidade === "online" || c.local !== o || res.indexOf(c) >= 0 || !passaBusca(c, semCidade)) return;
               if (perfilAtivo() && perfil.esconder) { var av = avaliar(c); if (av && av.estado === "falta") return; }
-              var melhor = null;
+              var melhor = null, perto = [];
               cidadesDe(c).forEach(function (x) {
                 if (normCidade(x) === normCidade(cidade.value)) return;
                 var pc = coordsCidades[o + "|" + normCidade(x)];
                 if (!pc) return;
                 var km = kmEntre(centro, pc);
-                if (km <= 50 && (!melhor || km < melhor.km)) melhor = { km: km, cidade: x };
+                if (km <= 50) { perto.push({ cidade: x, km: km }); if (!melhor || km < melhor.km) melhor = { km: km, cidade: x }; }
               });
-              if (melhor) { pertoDe.set(c, melhor); vizinhos.push(c); }
+              if (melhor) { melhor.cidades = perto; pertoDe.set(c, melhor); vizinhos.push(c); }
             });
             vizinhos.sort(function (a, b) {
               return pertoDe.get(a).km - pertoDe.get(b).km || (prazoProximo(a) || "9999").localeCompare(prazoProximo(b) || "9999");

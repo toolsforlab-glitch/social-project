@@ -391,3 +391,7 @@ a.mapa, a.whatsapp-eu { white-space:nowrap; }
 .partilhar { margin:.5rem 0 0; }
 button.ouvir { font:inherit; font-size:.9rem; padding:.15rem .7rem; border:1px solid currentColor; border-radius:1rem; background:transparent; color:inherit; cursor:pointer; margin:.1rem 0 .3rem; }
 button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
+
+/* «Incluir cidades até 50 km» (1/12/2026) */
+.caixa.perto50 { display:block; margin-top:.4rem; font-weight:400; }
+.perto-marca { margin:.3rem 0; padding:.3rem .6rem; border-left:4px solid #1d3b72; background:#f2f5fb; font-weight:700; }

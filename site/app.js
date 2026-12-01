@@ -840,6 +840,11 @@
     // paginação: 10 cursos por página, para a lista não ficar pesada (pedido do responsável, 25/11/2026)
     var hashInicial = location.hash;  // o filtrar() reescreve o endereço sem o #curso-…: guardar o destino antes
     var POR_PAGINA = 10, pagina = Math.max(1, parseInt(params.get("pagina"), 10) || 1), manterPagina = true, ultimoRes = [];
+    // «Incluir cidades até 50 km» (1/12/2026, pedido do responsável): com uma cidade escolhida, junta à lista os
+    // cursos presenciais de outras cidades do mesmo estado a até 50 km em linha reta, depois dos da cidade, do mais
+    // perto para o mais longe, cada um com «Em Y, a N km de X». Coordenadas (IBGE) em dados/cidades-coords.json.
+    var perto50 = el("cursos-perto50"), perto50Rotulo = el("cursos-perto50-rotulo"), coordsCidades = null, pertoDe = new Map();
+    if (perto50 && params.get("perto") === "50") perto50.checked = true;
     // a mesma navegação aparece no começo e no fim da lista (pedido do responsável, 25/11/2026)
     var navsPaginas = ["acima", "abaixo"].map(function (onde) {
       var nav = document.createElement("nav");
@@ -1063,6 +1068,8 @@
         // cartão geral: quantas turmas reúne, com a data da contagem (28/11/2026)
         (c.turmas_abertas ? '<p class="turmas-geral">Inclui ' + c.turmas_abertas.toLocaleString("pt-BR") +
           " " + esc(c.turmas_unidade || "turmas") + " com inscrições abertas (contadas a " + esc(dataBonita(c.turmas_contadas_em)) + "). Escolha a sua na página oficial.</p>" : "") +
+        (pertoDe.has(c) ? '<p class="perto-marca">Em ' + esc(pertoDe.get(c).cidade) + ", a " + Math.round(pertoDe.get(c).km) + " km de " + esc(cidade.value) +
+          " (em linha reta). O curso não é em " + esc(cidade.value) + ".</p>" : "") +
         '<ul class="factos">' + factosHtml + "</ul>" + perfilHtml(c) +
         (condicoes.length ? '<p class="condicao">' + condicoes.join(". ") + "</p>" : "") +
         (temTurmas ? "" : requisitosHtml(requisitosDe(c, null))) + levarCurso + antesHtml(c) +
@@ -1282,6 +1289,7 @@
         lista.insertAdjacentElement("afterend", caixa);
       }
       var o = busca.onde, cid = busca.cidade;
+      if (perto50 && perto50.checked) { caixa.hidden = true; caixa.innerHTML = ""; return; }  // os vizinhos já estão na lista
       var presenciais = res.filter(function (c) { return c.modalidade !== "online"; }).length;
       if (!cid || !o || o === "online" || presenciais >= 3) { caixa.hidden = true; caixa.innerHTML = ""; return; }
       carregar("dados/cidades-coords.json").then(function (coords) {
@@ -1361,6 +1369,40 @@
         res.forEach(function (c) { var a = avaliar(c); (a && a.estado === "falta" ? nao : ok).push(c); });
         res = ok.concat(nao);
       }
+      pertoDe = new Map();
+      var nCidade = res.length, nVizinhos = 0;
+      if (perto50Rotulo) perto50Rotulo.hidden = !(cidade.value && /^BR-/.test(o));
+      if (perto50 && perto50.checked && cidade.value && /^BR-/.test(o)) {
+        if (!coordsCidades) {
+          carregar("dados/cidades-coords.json").then(function (d) { coordsCidades = d; manterPagina = true; filtrar(); }).catch(function () {});
+        } else {
+          var centro = coordsCidades[o + "|" + normCidade(cidade.value)];
+          if (centro) {
+            var semCidade = {};
+            for (var kk in buscaAtual) semCidade[kk] = buscaAtual[kk];
+            semCidade.cidade = "";
+            var vizinhos = [];
+            todos.forEach(function (c) {
+              if (c.modalidade === "online" || c.local !== o || res.indexOf(c) >= 0 || !passaBusca(c, semCidade)) return;
+              if (perfilAtivo() && perfil.esconder) { var av = avaliar(c); if (av && av.estado === "falta") return; }
+              var melhor = null;
+              cidadesDe(c).forEach(function (x) {
+                if (normCidade(x) === normCidade(cidade.value)) return;
+                var pc = coordsCidades[o + "|" + normCidade(x)];
+                if (!pc) return;
+                var km = kmEntre(centro, pc);
+                if (km <= 50 && (!melhor || km < melhor.km)) melhor = { km: km, cidade: x };
+              });
+              if (melhor) { pertoDe.set(c, melhor); vizinhos.push(c); }
+            });
+            vizinhos.sort(function (a, b) {
+              return pertoDe.get(a).km - pertoDe.get(b).km || (prazoProximo(a) || "9999").localeCompare(prazoProximo(b) || "9999");
+            });
+            nVizinhos = vizinhos.length;
+            res = res.concat(vizinhos);
+          }
+        }
+      }
       var notaPerfil = el("perfil-nota");
       if (!notaPerfil) { notaPerfil = document.createElement("p"); notaPerfil.id = "perfil-nota"; notaPerfil.className = "discreto"; lista.insertAdjacentElement("beforebegin", notaPerfil); }
       notaPerfil.textContent = escondidosPerfil ? escondidosPerfil + (escondidosPerfil === 1 ? " curso escondido" : " cursos escondidos") +
@@ -1375,6 +1417,10 @@
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
         resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
           (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";
+      }
+      if (nVizinhos && !res.some(function (c) { return c.turmas_abertas; })) {
+        resumo = (nCidade === 1 ? "1 curso" : nCidade + " cursos") + " em " + cidade.value + " e " +
+          (nVizinhos === 1 ? "1 em outra cidade" : nVizinhos + " em outras cidades") + " até 50 km";
       }
       contagem.textContent = res.length ? resumo : "";
       medirBusca(texto.value, res.length);
@@ -1391,6 +1437,7 @@
       if (duracao && duracao.value) ativos.push(["duracao", duracao.options[duracao.selectedIndex].text]);
       if (certificado && certificado.checked) ativos.push(["certificado", "Certificado gratuito"]);
       if (cidade.value) ativos.push(["cidade", cidade.value]);
+      if (cidade.value && perto50 && perto50.checked && /^BR-/.test(o)) ativos.push(["perto50", "E cidades até 50 km"]);
       if (periodo) ativos.push(["periodo", periodo.ini === periodo.fim ? "Inscrições em " + dataBonita(periodo.ini)
                                                                        : "Inscrições de " + dataBonita(periodo.ini) + " a " + dataBonita(periodo.fim)]);
       if (texto.value.trim()) ativos.push(["texto", "“" + texto.value.trim() + "”"]);
@@ -1465,6 +1512,7 @@
           marcaSumiu ? "Nenhum curso tem mais a marca <strong>" + esc(marcaSumiu) + "</strong>, por isso mostramos todos os cursos." : "";
       }
       if (cidade.value) q.set("cidade", cidade.value);
+      if (cidade.value && perto50 && perto50.checked) q.set("perto", "50");
       if (texto.value.trim()) q.set("texto", texto.value.trim().slice(0, 60));
       if (texto.value.trim() && textoSoTitulo !== null && texto.value === textoSoTitulo) q.set("em", "titulo");
       if (pagina > 1) q.set("pagina", pagina);
@@ -1533,6 +1581,10 @@
       filtrar();
     });
     cidade.addEventListener("change", filtrar);
+    if (perto50) perto50.addEventListener("change", function () {
+      manterPagina = false; filtrar();
+      if (perto50.checked) medir("filtro", { filtro: "perto50", valor: cidade.value, estado: nomeOpcao(onde) });
+    });
     // Medição: o que as pessoas procuram (e não encontram) e que filtros usam
     var ultimaBusca = "", relogioBusca = null;
     function medirBusca(valor, n) {
@@ -1577,6 +1629,7 @@
       else if (tipo === "duracao" && duracao) duracao.value = "";
       else if (tipo === "certificado" && certificado) certificado.checked = false;
       else if (tipo === "cidade") cidade.value = "";
+      else if (tipo === "perto50" && perto50) perto50.checked = false;
       else if (tipo === "periodo") { periodo = null; calendarioRedesenhar(); }
       else if (tipo === "texto") texto.value = "";
       else if (tipo === "tudo") {

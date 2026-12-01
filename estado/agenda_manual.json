@@ -83,7 +83,7 @@
    "titulo": "API: limite mensal e cursos novos do Norte/Nordeste",
    "tarefa": "O limite mensal de gastos da API da Anthropic recomeça hoje ($20 por mês). Conferir nos registos do noticias.yml de hoje que os passos que usam o Claude correram sem erros (senac_ma.py e afins, verificação, pesquisa semanal). Conferir os cursos «Novo» com Origem «notícia oficial» das fontes de 26/11 e 27/11 (Escolegis/ALE-RR, IDEP/Rondônia, Governo de Roraima, Prefeituras de Porto Velho, Palmas e Manaus): verificados e publicados, ou fora com motivo? Contar os cursos presenciais novos em MA, PE, AM, AC, PI, RO, RR e TO.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "2026-12-01: o noticias.yml de hoje (Cursos do dia, 09:42 UTC; a corrida das 03:57 foi cancelada) correu sem erros nos passos com o Claude (verificação de 8 cursos, 0,26 USD; Senac PB 0,20 USD; EV.G, Bradesco, FGV e Escola do Trabalhador responderam). A rotina semanal de hoje (05:28 UTC) usou o Claude (1,32 USD), mas falhou no push final por conflito com outro commit. Fontes de 26-27/11: Escola Barão de Parima (RR) Expirado; Escolegis 240 vagas (C-9de3e8ed) Oculto; cerimonialista da Câmara de Manaus (C-aecfdf2b) Novo, turma já começada; IDEP, Governo de RR, Porto Velho e Manaus sem notícias novas; Palmas não abriu no GitHub. Presenciais publicados (total; novos desde 26/11): MA 5 (2), PE 5 (1), AM 7 (1), AC 22 (10), PI 2 (2), RO 3 (3), RR 1 (1), TO 2 (2)."
   },
   {
    "data": "2026-12-10",

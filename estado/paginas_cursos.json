@@ -383,7 +383,6 @@
 },
 "curso-administracao-gestao-financeira-c-76347dc1.html": {
 "cidades": [
-"Machacalis",
 "Perdões",
 "Careaçu"
 ],
@@ -496,7 +495,6 @@
 },
 "curso-administracao-rural-nocoes-basicas-c-b50b1982.html": {
 "cidades": [
-"Ouroeste",
 "Cerquilho"
 ],
 "desde": "2026-11-30",
@@ -807,7 +805,6 @@
 },
 "curso-agricultura-de-precisao-qgis-para-o-setor-rural-c-8de7383d.html": {
 "cidades": [
-"Bandeirantes",
 "Borrazópolis",
 "Cornélio Procópio",
 "Querência do Norte",
@@ -860,7 +857,6 @@
 },
 "curso-agrodigital-word-excel-e-mail-e-internet-c-cfa0f8bf.html": {
 "cidades": [
-"Loanda",
 "Cianorte",
 "Barbosa Ferraz"
 ],
@@ -1429,9 +1425,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-apicultura-meliponicultura-c-b5377924.html": {
-"cidades": [
-"Curitibanos"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-b5377924",
@@ -1446,7 +1440,6 @@
 },
 "curso-apicultura-polen-propolis-e-cera-alveolada-c-0ef2933c.html": {
 "cidades": [
-"Quedas do Iguaçu",
 "Palmas"
 ],
 "desde": "2026-11-30",
@@ -1463,7 +1456,6 @@
 },
 "curso-apicultura-producao-de-geleia-real-c-bea71654.html": {
 "cidades": [
-"Porto Vera Cruz",
 "Santa Vitória do Palmar"
 ],
 "desde": "2026-11-30",
@@ -1480,7 +1472,6 @@
 },
 "curso-apicultura-producao-de-propolis-c-d078de6b.html": {
 "cidades": [
-"Salto de Pirapora",
 "Apiai"
 ],
 "desde": "2026-11-30",
@@ -1496,9 +1487,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-apicultura-producao-de-propolis-modulo-v-c-1f65f86a.html": {
-"cidades": [
-"Barra do Turvo"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-1f65f86a",
@@ -1529,9 +1518,6 @@
 },
 "curso-aplicacao-correta-e-segura-de-defensivos-agricolas-nr-31-c-b059f286.html": {
 "cidades": [
-"Serafina Corrêa",
-"Fortaleza dos Valos",
-"Palmeira das Missões",
 "Jaguarão",
 "Arroio Grande",
 "Santo Augusto"
@@ -1834,9 +1820,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-aproveitamento-integral-dos-alimentos-c-06865d7b.html": {
-"cidades": [
-"Cassia dos Coqueiros"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-06865d7b",
@@ -2015,7 +1999,6 @@
 },
 "curso-artesanato-bonecos-de-pano-c-107e499c.html": {
 "cidades": [
-"Pejuçara",
 "Cacequi"
 ],
 "desde": "2026-11-30",
@@ -2047,9 +2030,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-com-cabaca-utilitarios-e-decorativos-c-b14ee0d2.html": {
-"cidades": [
-"Lorena"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-b14ee0d2",
@@ -2096,7 +2077,6 @@
 },
 "curso-artesanato-com-fios-variados-macrame-c-b9416fc7.html": {
 "cidades": [
-"Fernao",
 "Monte Aprazivel",
 "Piedade"
 ],
@@ -2113,10 +2093,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-com-folhas-decorativos-c-c6014d9e.html": {
-"cidades": [
-"Capao Bonito",
-"Itupeva"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-c6014d9e",
@@ -2179,8 +2156,6 @@
 },
 "curso-artesanato-com-pintura-c-446ed283.html": {
 "cidades": [
-"Canoinhas",
-"Imbuia",
 "Água Doce",
 "Imaruí",
 "Meleiro",
@@ -2235,9 +2210,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html": {
-"cidades": [
-"Ibirubá"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-bb4c31f3",
@@ -2252,9 +2225,6 @@
 },
 "curso-artesanato-de-bordado-c-2c222651.html": {
 "cidades": [
-"Araranguá",
-"Zortéa",
-"São Joaquim",
 "Irineópolis"
 ],
 "desde": "2026-11-30",
@@ -2271,8 +2241,6 @@
 },
 "curso-artesanato-de-costura-em-tecidos-c-518c3db5.html": {
 "cidades": [
-"Santa Rosa do Sul",
-"Tubarão",
 "Araquari",
 "Campo Belo do Sul",
 "Laguna",
@@ -2293,7 +2261,6 @@
 },
 "curso-artesanato-de-croche-e-trico-c-6348c556.html": {
 "cidades": [
-"Herval do Oeste",
 "Santiago do Sul"
 ],
 "desde": "2026-11-30",
@@ -2372,9 +2339,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-em-bucha-vegetal-utilitarios-e-decorativos-c-8549c45c.html": {
-"cidades": [
-"Uchoa"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-8549c45c",
@@ -2388,9 +2353,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-em-couro-c-a97ef295.html": {
-"cidades": [
-"Paulo Lopes"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-a97ef295",
@@ -2418,10 +2381,7 @@
 "ultimo": "2026-11-29"
 },
 "curso-artesanato-em-couro-utilitarios-e-decorativos-c-86828919.html": {
-"cidades": [
-"Junqueiropolis",
-"Pirassununga"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-86828919",
@@ -2435,9 +2395,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-em-couro-utilitarios-e-decorativos-c-9b1c3ba9.html": {
-"cidades": [
-"Auriflama"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-9b1c3ba9",
@@ -2468,7 +2426,6 @@
 },
 "curso-artesanato-em-palha-de-milho-decorativos-c-61008dc0.html": {
 "cidades": [
-"Piedade",
 "Adamantina"
 ],
 "desde": "2026-11-30",
@@ -2564,9 +2521,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-em-taboa-utilitarios-e-decorativos-c-7bb98380.html": {
-"cidades": [
-"Pirapozinho"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-7bb98380",
@@ -2598,7 +2553,6 @@
 },
 "curso-artesanato-macrame-c-e74a1bf1.html": {
 "cidades": [
-"Santana da Boa Vista",
 "Santo Ângelo",
 "Tavares",
 "Muitos Capões"
@@ -2617,7 +2571,6 @@
 },
 "curso-artesanato-material-reciclavel-c-54124ea4.html": {
 "cidades": [
-"Santo Augusto",
 "Arroio Grande"
 ],
 "desde": "2026-11-30",
@@ -2634,8 +2587,6 @@
 },
 "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html": {
 "cidades": [
-"Barão de Cotegipe",
-"Piratini",
 "Estrela",
 "Tapera",
 "Triunfo"
@@ -3461,9 +3412,7 @@
 "ultimo": "2026-11-29"
 },
 "curso-autolideranca-protagonismo-profissional-c-18cb21cf.html": {
-"cidades": [
-"Redenção"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Pará (Programa Senac de Gratuidade)",
 "id": "C-18cb21cf",
@@ -3726,9 +3675,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-avv-fase-2-programa-assistencia-gerencial-no-spr-modulo-2-c-22a0cb3e.html": {
-"cidades": [
-"São João Batista do Glória"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-22a0cb3e",
@@ -3805,7 +3752,6 @@
 },
 "curso-barista-c-2ca84601.html": {
 "cidades": [
-"Capelinha",
 "Espera Feliz",
 "Mata Verde",
 "Jacuí",
@@ -3864,7 +3810,6 @@
 },
 "curso-basico-de-plantas-medicinais-condimentares-e-aromaticas-c-43f56df0.html": {
 "cidades": [
-"Pântano Grande",
 "Muçum",
 "Mata",
 "Não-me-toque",
@@ -3944,9 +3889,7 @@
 "ultimo": "2026-11-29"
 },
 "curso-beneficiamento-de-verduras-e-legumes-c-91e2ab9b.html": {
-"cidades": [
-"Fernandes Tourinho"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-91e2ab9b",
@@ -3960,9 +3903,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-beneficiamento-e-conservacao-de-pescado-c-76709ee1.html": {
-"cidades": [
-"Palhoça"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-76709ee1",
@@ -4073,8 +4014,6 @@
 },
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-79041bf1.html": {
 "cidades": [
-"Palhoça",
-"Tubarão",
 "São João Batista",
 "Florianópolis",
 "Praia Grande",
@@ -4313,7 +4252,6 @@
 },
 "curso-bordado-com-patchcolagem-c-bcd002aa.html": {
 "cidades": [
-"São José",
 "Ituporanga",
 "Jaborá",
 "Leoberto Leal",
@@ -4494,9 +4432,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-bovinocultura-de-leite-intensificacao-de-pastagens-c-6cce7896.html": {
-"cidades": [
-"Ituverava"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-6cce7896",
@@ -4768,7 +4704,6 @@
 },
 "curso-bovinos-leite-casqueamento-c-3023591c.html": {
 "cidades": [
-"Alpinópolis",
 "Crucilândia",
 "Piranguinho"
 ],
@@ -4801,9 +4736,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-bpf-lacteos-e-produtos-derivados-c-25283b08.html": {
-"cidades": [
-"São José do Goiabal"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-25283b08",
@@ -4943,7 +4876,6 @@
 },
 "curso-cafe-adubacao-manual-c-bc9524f2.html": {
 "cidades": [
-"Lajinha",
 "Campestre"
 ],
 "desde": "2026-11-30",
@@ -4959,9 +4891,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-cafe-amostragem-do-solo-c-64b5fd25.html": {
-"cidades": [
-"Caconde"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-64b5fd25",
@@ -5006,8 +4936,8 @@
 },
 "curso-cafe-instalacao-da-lavoura-c-00f321f2.html": {
 "cidades": [
-"Sao Jose do Rio Preto",
 "Sao Joao da Boa Vista",
+"Sao Jose do Rio Preto",
 "Sao Jose do Rio Pardo"
 ],
 "desde": "2026-11-30",
@@ -5023,9 +4953,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-cafe-poda-manual-c-f79f082c.html": {
-"cidades": [
-"Baependi"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-f79f082c",
@@ -5430,7 +5358,6 @@
 },
 "curso-casqueamento-e-ferrageamento-de-equideos-c-1f793cce.html": {
 "cidades": [
-"Curitibanos",
 "Lages",
 "Bela Vista do Toldo",
 "Monte Castelo",
@@ -5681,7 +5608,6 @@
 },
 "curso-classificacao-e-degustacao-de-cafes-especiais-c-e346ecb5.html": {
 "cidades": [
-"Camacho",
 "Elói Mendes"
 ],
 "desde": "2026-11-30",
@@ -5881,9 +5807,7 @@
 "ultimo": "2026-11-24"
 },
 "curso-comercializacao-na-propriedade-rural-c-b2517dda.html": {
-"cidades": [
-"Arabutã"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-b2517dda",
@@ -6613,7 +6537,6 @@
 },
 "curso-compostagem-humus-e-substratos-c-c5bd08cf.html": {
 "cidades": [
-"Agudo",
 "Capão da Canoa"
 ],
 "desde": "2026-11-30",
@@ -6759,8 +6682,6 @@
 },
 "curso-comunicacao-eficaz-tecnicas-e-praticas-para-falar-bem-c-f26c62fb.html": {
 "cidades": [
-"Marialva",
-"Maringá",
 "Engenheiro Beltrão"
 ],
 "desde": "2026-11-30",
@@ -6805,9 +6726,7 @@
 "ultimo": "2026-11-29"
 },
 "curso-comunicacao-expressao-oral-e-corporal-c-cb103e3a.html": {
-"cidades": [
-"Caçador"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Santa Catarina (Programa Senac de Gratuidade)",
 "id": "C-cb103e3a",
@@ -6997,9 +6916,6 @@
 },
 "curso-confeitaria-c-e3a2ce95.html": {
 "cidades": [
-"Canoinhas",
-"Santiago do Sul",
-"Bandeirante",
 "Iporã do Oeste",
 "Ponte Serrada",
 "São Miguel da Boa Vista",
@@ -7020,9 +6936,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-confeitaria-classica-c-ad575a64.html": {
-"cidades": [
-"Dourados"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Mato Grosso do Sul (Programa Senac de Gratuidade)",
 "id": "C-ad575a64",
@@ -7036,9 +6950,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-confeitaria-natalina-c-0e8d7454.html": {
-"cidades": [
-"Três Lagoas"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Mato Grosso do Sul (Programa Senac de Gratuidade)",
 "id": "C-0e8d7454",
@@ -7131,9 +7043,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-conservacao-do-solo-c-b645b5de.html": {
-"cidades": [
-"Capivari de Baixo"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-b645b5de",
@@ -7148,9 +7058,6 @@
 },
 "curso-conservas-de-frutas-hortalicas-e-temperos-c-18324e6a.html": {
 "cidades": [
-"Anita Garibaldi",
-"Frei Rogério",
-"Xaxim",
 "Lages",
 "Benedito Novo",
 "Luiz Alves",
@@ -7613,7 +7520,6 @@
 },
 "curso-cosmetica-natural-a-base-de-mel-e-derivados-c-bcbb42a9.html": {
 "cidades": [
-"Serrania",
 "Porteirinha",
 "Josenópolis",
 "Camanducaia"
@@ -7709,9 +7615,7 @@
 "ultimo": "2026-11-24"
 },
 "curso-cozinha-regional-c-b01eb1bd.html": {
-"cidades": [
-"Quixadá"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-b01eb1bd",
@@ -7852,9 +7756,7 @@
 "ultimo": "2026-11-29"
 },
 "curso-criador-de-peixes-tanque-suspenso-c-3e5cbc50.html": {
-"cidades": [
-"Poté"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-3e5cbc50",
@@ -8135,7 +8037,6 @@
 },
 "curso-culinaria-de-peixes-e-frutos-do-mar-c-d91a838d.html": {
 "cidades": [
-"Palhoça",
 "Itapema",
 "Garopaba"
 ],
@@ -8250,7 +8151,6 @@
 },
 "curso-cultivo-de-plantas-medicinais-c-f3e44f71.html": {
 "cidades": [
-"Campo Alegre",
 "Canoinhas",
 "Águas Mornas",
 "Rio das Antas",
@@ -8779,9 +8679,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-defensivo-agricola-manual-20-horas-c-1aea31be.html": {
-"cidades": [
-"Pompéu"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-1aea31be",
@@ -8861,7 +8759,6 @@
 },
 "curso-defensivo-agricola-polvilhadora-e-distribuidor-manual-de-isc-c-33ce38c1.html": {
 "cidades": [
-"Tombos",
 "João Pinheiro"
 ],
 "desde": "2026-11-30",
@@ -9484,9 +9381,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-digital-skills-inteligencia-artificial-e-chatgpt-c-fdcc1eac.html": {
-"cidades": [
-"São Bento do Sul"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAI Santa Catarina (Gratuidade Regimental)",
 "id": "C-fdcc1eac",
@@ -9772,9 +9667,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-doma-de-novilhas-para-ordenha-c-1fd86858.html": {
-"cidades": [
-"Carmo do Cajuru"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-1fd86858",
@@ -9899,7 +9792,6 @@
 },
 "curso-drones-na-agricultura-presencial-c-25346660.html": {
 "cidades": [
-"Santo Ângelo",
 "Rio Grande"
 ],
 "desde": "2026-11-30",
@@ -10421,7 +10313,6 @@
 },
 "curso-eletricista-acionamento-de-motores-eletricos-trifasicos-em-b-c-3103b80c.html": {
 "cidades": [
-"Jau",
 "Ibiuna"
 ],
 "desde": "2026-11-30",
@@ -10626,7 +10517,6 @@
 },
 "curso-eletricista-instalacoes-eletricas-baixa-tensao-c-71f7d71d.html": {
 "cidades": [
-"Espirito Santo do Turvo",
 "Leme",
 "Tarabai",
 "Campina do Monte Alegre"
@@ -10736,7 +10626,6 @@
 },
 "curso-eletricista-rural-c-976ec637.html": {
 "cidades": [
-"Coluna",
 "Jordânia",
 "Capelinha",
 "Tapira"
@@ -10755,7 +10644,6 @@
 },
 "curso-embutidos-e-defumados-carne-de-frango-c-b480e726.html": {
 "cidades": [
-"Guaxupé",
 "Ouro Fino",
 "Araporã"
 ],
@@ -10790,9 +10678,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-embutidos-e-defumados-produtos-especiais-c-22f4b0fd.html": {
-"cidades": [
-"Congonhas"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-22f4b0fd",
@@ -10846,8 +10732,8 @@
 "curso-emissao-de-nota-fiscal-eletronica-do-produtor-rural-c-4bb249a0.html": {
 "cidades": [
 "Joinville",
-"Canoinhas",
 "Itapema",
+"Canoinhas",
 "Bombinhas",
 "Biguaçu",
 "Imbuia",
@@ -11155,7 +11041,6 @@
 },
 "curso-energia-solar-fotovoltaica-c-71e00c40.html": {
 "cidades": [
-"Valparaiso",
 "Tupa",
 "Tiete",
 "Leme",
@@ -11352,9 +11237,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-equideocultura-manejo-de-potros-c-f0a1b480.html": {
-"cidades": [
-"Mirassol"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-f0a1b480",
@@ -11369,7 +11252,6 @@
 },
 "curso-equideocultura-preparo-do-animal-para-a-lida-com-o-gado-bovi-c-a6d6eff6.html": {
 "cidades": [
-"Mirassol",
 "Angatuba",
 "Assis",
 "Pindamonhangaba"
@@ -11484,8 +11366,6 @@
 },
 "curso-equitacao-c-6144fbc9.html": {
 "cidades": [
-"Esmeraldas",
-"Indaiabira",
 "Caratinga",
 "Machacalis",
 "Itaguara",
@@ -12150,7 +12030,6 @@
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
 "cidades": [
-"Pirapó",
 "Santo Antônio da Patrulha",
 "Palmares do Sul"
 ],
@@ -12667,9 +12546,7 @@
 "ultimo": "2026-11-28"
 },
 "curso-ferrageamento-de-equideos-c-e0e63cea.html": {
-"cidades": [
-"Bagé"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-e0e63cea",
@@ -12804,7 +12681,6 @@
 },
 "curso-fibras-flexiveis-pecas-utilitarias-e-decorativas-c-dac42585.html": {
 "cidades": [
-"Belo Oriente",
 "Piracema"
 ],
 "desde": "2026-11-30",
@@ -12943,7 +12819,6 @@
 },
 "curso-floricultura-producao-de-flores-e-plantas-ornamentais-c-ca7d20d6.html": {
 "cidades": [
-"Itaiópolis",
 "Bela Vista do Toldo",
 "Rio das Antas",
 "Videira"
@@ -13032,9 +12907,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-fluxo-de-caixa-da-atividade-rural-c-89e3bf63.html": {
-"cidades": [
-"São Lourenço do Oeste"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-89e3bf63",
@@ -13325,9 +13198,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-fruticultura-basica-c-3ad88b22.html": {
-"cidades": [
-"Chapadão do Lageado"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-3ad88b22",
@@ -13390,7 +13261,6 @@
 },
 "curso-fruticultura-basica-manejo-tratos-culturais-e-colheita-c-5b89744c.html": {
 "cidades": [
-"Echapora",
 "Euclides da Cunha Paulista",
 "Gastao Vidigal"
 ],
@@ -13445,9 +13315,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-fruticultura-implantacao-do-pomar-c-abcf02d3.html": {
-"cidades": [
-"Siderópolis"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-abcf02d3",
@@ -14303,9 +14171,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-gestao-financeira-analise-de-resultados-para-negocios-susten-c-e46bb5e3.html": {
-"cidades": [
-"Cornélio Procópio"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-e46bb5e3",
@@ -14571,9 +14437,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-guasqueiro-recortes-e-tipos-de-couros-etapa-2-c-7813db5f.html": {
-"cidades": [
-"Papanduva"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-7813db5f",
@@ -14681,10 +14545,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-hidraulica-rede-de-esgoto-modulo-ii-c-24c1c7dc.html": {
-"cidades": [
-"Lavrinhas",
-"Torre de Pedra"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-24c1c7dc",
@@ -15317,9 +15178,6 @@
 },
 "curso-inclusao-digital-rural-informatica-basica-2-c-1f28624b.html": {
 "cidades": [
-"Gravatal",
-"Sombrio",
-"Salete",
 "São Miguel da Boa Vista",
 "Rio do Sul",
 "Quilombo",
@@ -15339,9 +15197,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-inclusao-digital-rural-iniciacao-a-informatica-c-7962401b.html": {
-"cidades": [
-"Guaraciaba"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-7962401b",
@@ -16074,10 +15930,9 @@
 },
 "curso-inseminacao-artificial-em-bovinos-c-fc60bb01.html": {
 "cidades": [
-"Araranguá",
 "Joinville",
-"Xanxerê",
-"Água Doce"
+"Água Doce",
+"Araranguá"
 ],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
@@ -16107,7 +15962,6 @@
 },
 "curso-inseminador-c-840d1fc5.html": {
 "cidades": [
-"Campina Verde",
 "Itamarandiba",
 "Lagoa Grande",
 "Serranos",
@@ -16223,9 +16077,7 @@
 "ultimo": "2026-11-28"
 },
 "curso-instalacoes-hidraulicas-e-sanitarias-c-0d47909a.html": {
-"cidades": [
-"Quixadá"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-0d47909a",
@@ -16658,8 +16510,6 @@
 },
 "curso-inteligencia-emocional-c-bc990286.html": {
 "cidades": [
-"Santana da Vargem",
-"Nova Era",
 "Candeias",
 "Lamim",
 "Conquista",
@@ -17404,9 +17254,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-jardinagem-manejo-de-jardins-c-904ee790.html": {
-"cidades": [
-"Campo Bonito"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-904ee790",
@@ -17437,10 +17285,6 @@
 },
 "curso-jardineiro-c-654ef3c6.html": {
 "cidades": [
-"Araquari",
-"Campo Belo do Sul",
-"Curitibanos",
-"Imbuia",
 "Balneário Barra do Sul",
 "Alto Bela Vista",
 "Camboriú",
@@ -17465,8 +17309,6 @@
 },
 "curso-jardineiro-conducao-manutencao-e-reforma-c-50ace374.html": {
 "cidades": [
-"Itarare",
-"Laranjal Paulista",
 "Atibaia",
 "Tiete",
 "Porto Feliz",
@@ -17493,9 +17335,6 @@
 },
 "curso-jardineiro-implantacao-do-jardim-c-4dc5f89f.html": {
 "cidades": [
-"Campinas",
-"Itupeva",
-"Monte Aprazivel",
 "Atibaia",
 "Caiua",
 "Sao Sebastiao da Grama",
@@ -17806,7 +17645,6 @@
 },
 "curso-lideranca-de-equipes-c-36420303.html": {
 "cidades": [
-"Brotas",
 "Piratininga"
 ],
 "desde": "2026-11-30",
@@ -17955,9 +17793,7 @@
 "ultimo": "2026-11-24"
 },
 "curso-limpeza-de-pele-c-040f3b7a.html": {
-"cidades": [
-"Campo Grande"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senac Mato Grosso do Sul (Programa Senac de Gratuidade)",
 "id": "C-040f3b7a",
@@ -18278,8 +18114,6 @@
 },
 "curso-manejo-de-abelhas-sem-ferrao-c-3a07c773.html": {
 "cidades": [
-"Araucária",
-"Nova Tebas",
 "Terra Roxa",
 "Centenário do Sul"
 ],
@@ -18312,9 +18146,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-manejo-de-bovinos-de-corte-c-878b155d.html": {
-"cidades": [
-"Maringá"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-878b155d",
@@ -18358,9 +18190,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-manejo-de-gado-leiteiro-c-24c8b854.html": {
-"cidades": [
-"Águas Mornas"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-24c8b854",
@@ -18417,8 +18247,6 @@
 },
 "curso-manejo-e-ordenha-boas-praticas-e-cuidados-com-o-rebanho-c-5f8a7240.html": {
 "cidades": [
-"Ampére",
-"Moreira Sales",
 "Marilena",
 "Santa Mônica"
 ],
@@ -18638,7 +18466,6 @@
 },
 "curso-manutencao-de-sistemas-de-refrigeracao-em-maquinas-automotri-c-ba9db5af.html": {
 "cidades": [
-"Corinto",
 "Senador Modestino Gonçalves"
 ],
 "desde": "2026-11-30",
@@ -18655,10 +18482,8 @@
 },
 "curso-manutencao-de-tratores-agricolas-c-d6e41555.html": {
 "cidades": [
-"Nova Independencia",
-"Dracena",
-"Miguelopolis",
 "Junqueiropolis",
+"Nova Independencia",
 "Buritizal",
 "Capao Bonito",
 "Inubia Paulista",
@@ -18811,9 +18636,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-manutencao-preventiva-preditiva-e-analise-de-falhas-c-3fec93df.html": {
-"cidades": [
-"São Bento do Sul"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAI Santa Catarina (Gratuidade Regimental)",
 "id": "C-3fec93df",
@@ -18935,7 +18758,6 @@
 },
 "curso-maracuja-manejo-e-tratos-culturais-c-b6816b91.html": {
 "cidades": [
-"Florinea",
 "Monte Mor"
 ],
 "desde": "2026-11-30",
@@ -19927,7 +19749,6 @@
 },
 "curso-mel-na-gastronomia-c-fdaa7b1e.html": {
 "cidades": [
-"São Jorge D'Oeste",
 "Lunardelli"
 ],
 "desde": "2026-11-30",
@@ -19958,9 +19779,6 @@
 },
 "curso-meliponicultura-criacao-de-abelhas-sem-ferrao-c-ecccd8a6.html": {
 "cidades": [
-"Boituva",
-"Artur Nogueira",
-"Rio Claro",
 "Jacarei",
 "Sao Bento do Sapucai",
 "Monte Mor",
@@ -20827,10 +20645,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-motoniveladoras-c-cea5cc4e.html": {
-"cidades": [
-"Boa Vista do Cadeado",
-"Dom Pedrito"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-cea5cc4e",
@@ -20845,7 +20660,6 @@
 },
 "curso-motosserra-operacao-e-manutencao-c-54e6271e.html": {
 "cidades": [
-"Lima Duarte",
 "Formiga",
 "Viçosa",
 "Uberaba",
@@ -21158,7 +20972,6 @@
 },
 "curso-nota-fiscal-avulsa-eletronica-nfa-e-c-83b97c16.html": {
 "cidades": [
-"Tupandi",
 "Seberi"
 ],
 "desde": "2026-11-30",
@@ -21592,7 +21405,6 @@
 },
 "curso-olericultura-basica-c-e461d945.html": {
 "cidades": [
-"Campo Alegre",
 "Garopaba"
 ],
 "desde": "2026-11-30",
@@ -21659,7 +21471,6 @@
 },
 "curso-olericultura-basica-instalacao-da-lavoura-c-9b3271df.html": {
 "cidades": [
-"Itupeva",
 "Mirandopolis",
 "Uchoa",
 "Agudos"
@@ -21711,9 +21522,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-olericultura-basica-planejamento-de-producao-c-a7a57c53.html": {
-"cidades": [
-"Taquaritinga"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-a7a57c53",
@@ -21782,8 +21591,6 @@
 },
 "curso-olericultura-organica-c-5a6976fa.html": {
 "cidades": [
-"Vidal Ramos",
-"Ipuaçu",
 "Campo Alegre",
 "Mafra"
 ],
@@ -21847,7 +21654,6 @@
 },
 "curso-operacao-de-caminhao-guindauto-munck-c-88f322e3.html": {
 "cidades": [
-"Ariranha",
 "Guaira"
 ],
 "desde": "2026-11-30",
@@ -21939,9 +21745,6 @@
 },
 "curso-operacao-de-drones-c-c0457849.html": {
 "cidades": [
-"Cianorte",
-"Ivaté",
-"Laranjeiras do Sul",
 "Umuarama",
 "Marialva",
 "Querência do Norte",
@@ -21968,7 +21771,6 @@
 },
 "curso-operacao-de-empilhadeira-c-594e318e.html": {
 "cidades": [
-"Pedregulho",
 "Vista Alegre do Alto"
 ],
 "desde": "2026-11-30",
@@ -22070,7 +21872,6 @@
 },
 "curso-operacao-de-ordenhadeira-mecanica-c-c722a196.html": {
 "cidades": [
-"Paulo de Faria",
 "Sao Paulo"
 ],
 "desde": "2026-11-30",
@@ -22111,7 +21912,6 @@
 },
 "curso-operacao-de-retroescavadeira-c-2c6c5972.html": {
 "cidades": [
-"Sao Carlos",
 "Bauru",
 "Itapirapua Paulista",
 "Guaraci",
@@ -22309,7 +22109,6 @@
 },
 "curso-operacao-e-manutencao-de-motosserra-c-a76fbe98.html": {
 "cidades": [
-"Bernardino de Campos",
 "Birigui",
 "Avare",
 "Bebedouro",
@@ -22332,8 +22131,6 @@
 },
 "curso-operacao-e-manutencao-de-motosserra-c-f8f202f9.html": {
 "cidades": [
-"Santa Maria",
-"Santiago",
 "Piratini",
 "Itaqui",
 "Rosário do Sul",
@@ -22416,8 +22213,6 @@
 },
 "curso-operacao-e-manutencao-de-rocadeiras-c-508423e4.html": {
 "cidades": [
-"Palhoça",
-"Seara",
 "São Francisco do Sul",
 "Massaranduba",
 "Urubici"
@@ -22512,7 +22307,6 @@
 },
 "curso-operador-de-aeronaves-nao-tripuladas-drone-asa-rotativa-oper-c-8cd8c2ad.html": {
 "cidades": [
-"Guaranésia",
 "Capelinha",
 "Delfinópolis",
 "São João do Manhuaçu",
@@ -22531,7 +22325,8 @@
 "Mutum",
 "Salinas",
 "Ubaí",
-"Centralina"
+"Centralina",
+"Juiz de Fora"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -22707,7 +22502,6 @@
 },
 "curso-operador-de-empilhadeira-c-e0549e6a.html": {
 "cidades": [
-"Guarda-mor",
 "Perdizes",
 "Ouro Branco",
 "Conceição das Alagoas",
@@ -23226,7 +23020,6 @@
 },
 "curso-orquidea-c-cede0be0.html": {
 "cidades": [
-"Maracai",
 "Cesario Lange",
 "Sao Miguel Arcanjo",
 "Santa Rita do Passa Quatro",
@@ -23420,7 +23213,6 @@
 },
 "curso-panificacao-rural-c-3ee976fe.html": {
 "cidades": [
-"Goioxim",
 "Laranjal",
 "Rio Bonito do Iguaçu",
 "Ortigueira",
@@ -23575,7 +23367,6 @@
 },
 "curso-pedreiro-construcoes-rurais-c-98c1fc6c.html": {
 "cidades": [
-"Indaiabira",
 "São João do Paraíso",
 "Malacacheta",
 "Buritizeiro",
@@ -23677,7 +23468,6 @@
 },
 "curso-pedreiro-revestimento-e-piso-modulo-iv-c-a68e39c5.html": {
 "cidades": [
-"Galia",
 "Divinolandia"
 ],
 "desde": "2026-11-30",
@@ -23879,7 +23669,6 @@
 },
 "curso-piscicultura-cultivo-em-tanque-escavado-c-fd33853f.html": {
 "cidades": [
-"Itirapua",
 "Piraju",
 "Aguas de Lindoia",
 "Mirante do Paranapanema"
@@ -23913,9 +23702,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-piscicultura-producao-intensiva-sanidade-e-gestao-sustentave-c-87337d3f.html": {
-"cidades": [
-"Jaraguá do Sul"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-87337d3f",
@@ -23946,7 +23733,6 @@
 },
 "curso-piscicultura-sistemas-de-cultivo-c-67b96b51.html": {
 "cidades": [
-"Goioxim",
 "Nova Santa Rosa"
 ],
 "desde": "2026-11-30",
@@ -24628,7 +24414,6 @@
 },
 "curso-ppsc-animais-peconhentos-especies-prevencao-de-acidentes-e-p-c-3b7fbf2d.html": {
 "cidades": [
-"Socorro",
 "Mogi das Cruzes",
 "Braganca Paulista"
 ],
@@ -24693,7 +24478,6 @@
 },
 "curso-ppsc-primeiros-socorros-c-5cb555d3.html": {
 "cidades": [
-"Sao Manuel",
 "Capivari",
 "Sao Jose do Rio Pardo",
 "Juquia",
@@ -25183,9 +24967,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-prevencao-de-acidentes-e-assedio-nr-05-cipa-c-0ffd0d84.html": {
-"cidades": [
-"Maringá"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-0ffd0d84",
@@ -25199,9 +24981,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-prevencao-de-acidentes-e-doencas-relacionadas-ao-trabalho-ru-c-257f64e6.html": {
-"cidades": [
-"Jaraguá do Sul"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-257f64e6",
@@ -25230,11 +25010,6 @@
 },
 "curso-prevencao-de-acidentes-e-nocoes-basicas-de-primeiros-socorro-c-34c8c575.html": {
 "cidades": [
-"São Domingos das Dores",
-"Ibertioga",
-"Unaí",
-"Nova Era",
-"Três Corações",
 "Vazante",
 "Extrema",
 "Ibiá",
@@ -25289,14 +25064,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-prevencao-de-saude-no-campo-modulo-x-c-969880d1.html": {
-"cidades": [
-"Batatais",
-"Caiua",
-"Capao Bonito",
-"Cardoso",
-"Mineiros do Tiete",
-"Penapolis"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-969880d1",
@@ -25437,7 +25205,6 @@
 },
 "curso-primeiros-socorros-c-fa3508c8.html": {
 "cidades": [
-"Douradina",
 "Irati",
 "Jaguariaíva",
 "Paraíso do Norte",
@@ -25496,10 +25263,9 @@
 },
 "curso-primeiros-socorros-trabalhadores-em-servicos-de-promocao-e-a-c-ff6e6371.html": {
 "cidades": [
-"Joinville",
-"Florianópolis",
 "São Francisco do Sul",
 "São Pedro de Alcântara",
+"Joinville",
 "Praia Grande",
 "Araquari"
 ],
@@ -25688,7 +25454,6 @@
 },
 "curso-processamento-caseiro-de-banana-verde-biomassa-c-b5a938fb.html": {
 "cidades": [
-"Florida Paulista",
 "Ibiuna",
 "Rio Claro"
 ],
@@ -25706,7 +25471,6 @@
 },
 "curso-processamento-caseiro-de-carne-bovina-c-a561b0d0.html": {
 "cidades": [
-"Sagres",
 "Braganca Paulista"
 ],
 "desde": "2026-11-30",
@@ -25895,8 +25659,6 @@
 },
 "curso-processamento-caseiro-de-massas-e-molhos-c-1babfa5b.html": {
 "cidades": [
-"Ibitinga",
-"Santa Rita do Passa Quatro",
 "Uniao Paulista",
 "Onda Verde",
 "Monte Mor",
@@ -25937,7 +25699,6 @@
 },
 "curso-processamento-caseiro-de-paes-c-6c29f8e4.html": {
 "cidades": [
-"Socorro",
 "Ribeira",
 "Candido Mota",
 "Fartura",
@@ -25960,7 +25721,6 @@
 },
 "curso-processamento-caseiro-de-paes-c-ac57f2a7.html": {
 "cidades": [
-"Mirandopolis",
 "Dourado",
 "Bebedouro",
 "Santo Antonio da Alegria",
@@ -25985,7 +25745,6 @@
 },
 "curso-processamento-caseiro-de-produtos-de-higiene-e-limpeza-c-0ba59003.html": {
 "cidades": [
-"Arealva",
 "Pindamonhangaba",
 "Presidente Epitacio",
 "Junqueiropolis",
@@ -26031,7 +25790,6 @@
 },
 "curso-processamento-caseiro-de-salgados-massas-fermentadas-e-nao-f-c-f6388def.html": {
 "cidades": [
-"Sao Joao da Boa Vista",
 "Charqueada",
 "Monte Aprazivel",
 "Patrocinio Paulista",
@@ -26163,10 +25921,6 @@
 },
 "curso-processamento-de-carne-de-frango-c-24ff44e7.html": {
 "cidades": [
-"Joinville",
-"Dionísio Cerqueira",
-"Presidente Getúlio",
-"São Pedro de Alcântara",
 "Gaspar",
 "Tubarão",
 "Rio das Antas",
@@ -26208,7 +25962,6 @@
 },
 "curso-processamento-de-carne-suina-c-4b41c5a1.html": {
 "cidades": [
-"Rio das Antas",
 "Mafra",
 "Bela Vista do Toldo",
 "Chapecó",
@@ -26244,7 +25997,6 @@
 },
 "curso-processamento-de-frutas-c-a695c575.html": {
 "cidades": [
-"Seberi",
 "Humaitá"
 ],
 "desde": "2026-11-30",
@@ -26260,9 +26012,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-processamento-de-hortalicas-c-75370d0e.html": {
-"cidades": [
-"Catuípe"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-75370d0e",
@@ -26372,7 +26122,6 @@
 },
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
 "cidades": [
-"Ubaporanga",
 "Desterro de Entre Rios"
 ],
 "desde": "2026-11-30",
@@ -26422,7 +26171,6 @@
 },
 "curso-producao-artesanal-de-polpa-de-frutas-c-88d26284.html": {
 "cidades": [
-"Porteirinha",
 "Santa Rita do Itueto"
 ],
 "desde": "2026-11-30",
@@ -26461,7 +26209,6 @@
 },
 "curso-producao-artesanal-de-salgados-doces-e-bolos-festivos-c-661153df.html": {
 "cidades": [
-"Rio Pardo de Minas",
 "Coimbra",
 "Luz",
 "Várzea da Palma",
@@ -26481,7 +26228,6 @@
 },
 "curso-producao-caseira-da-mandioca-e-seus-derivados-c-7b5ffe2c.html": {
 "cidades": [
-"Erechim",
 "São Miguel das Missões",
 "Palmeira das Missões"
 ],
@@ -26499,8 +26245,6 @@
 },
 "curso-producao-caseira-de-massas-para-congelamento-c-f4d0d36d.html": {
 "cidades": [
-"Capinzal",
-"Dionísio Cerqueira",
 "Jaborá",
 "Jaguaruna",
 "Quilombo"
@@ -26519,7 +26263,6 @@
 },
 "curso-producao-caseira-de-paes-e-biscoitos-c-26d99cb9.html": {
 "cidades": [
-"Canoinhas",
 "Abelardo Luz",
 "Joinville",
 "Nova Veneza",
@@ -26712,9 +26455,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-producao-de-geleia-real-e-rainha-c-e34645b6.html": {
-"cidades": [
-"Araguari"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-e34645b6",
@@ -26728,9 +26469,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-producao-de-geleias-e-doces-c-70aad0c1.html": {
-"cidades": [
-"Laranjeiras do Sul"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-70aad0c1",
@@ -26744,9 +26483,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-producao-de-hortalicas-basico-c-4ebc28f5.html": {
-"cidades": [
-"Novo Hamburgo"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-4ebc28f5",
@@ -27108,8 +26845,6 @@
 },
 "curso-programa-agente-do-turismo-rural-comercializacao-de-produtos-c-d2a1f97a.html": {
 "cidades": [
-"Ubá",
-"Rio Piracicaba",
 "Inconfidentes",
 "Santa Rita de Jacutinga",
 "Curvelo",
@@ -27129,9 +26864,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-programa-agente-do-turismo-rural-meios-de-hospedagem-e-servi-c-de4ac9a0.html": {
-"cidades": [
-"Inconfidentes"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-de4ac9a0",
@@ -27223,9 +26956,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-programa-viola-caipira-modulo-v-c-3b48db85.html": {
-"cidades": [
-"Gastao Vidigal"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-3b48db85",
@@ -27559,7 +27290,6 @@
 },
 "curso-protecao-e-combate-a-incendio-nr-23-c-b95a9a16.html": {
 "cidades": [
-"Bauru",
 "Espirito Santo do Pinhal",
 "Itapolis",
 "Guaira"
@@ -28182,9 +27912,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-redes-eletricas-diagnosticos-energeticos-das-propriedades-ru-c-37b3ad68.html": {
-"cidades": [
-"Santa Terezinha do Progresso"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-37b3ad68",
@@ -28581,8 +28309,8 @@
 },
 "curso-rocadeira-operacao-e-manutencao-nr-31-12-c-1db47a7a.html": {
 "cidades": [
-"Palmas",
 "Santo Antônio do Paraíso",
+"Palmas",
 "São João do Triunfo"
 ],
 "desde": "2026-11-30",
@@ -28758,7 +28486,6 @@
 },
 "curso-saude-bucal-c-36a1b76b.html": {
 "cidades": [
-"Vazante",
 "Uberaba"
 ],
 "desde": "2026-11-30",
@@ -28788,7 +28515,6 @@
 },
 "curso-saude-da-mulher-c-a2a746fe.html": {
 "cidades": [
-"Monte Formoso",
 "Carmo da Mata",
 "Machacalis"
 ],
@@ -28819,7 +28545,6 @@
 },
 "curso-saude-e-atencao-ao-idoso-c-0b4a49fc.html": {
 "cidades": [
-"Miravânia",
 "Rio Pomba",
 "São João Evangelista",
 "Monte Formoso"
@@ -29177,7 +28902,6 @@
 },
 "curso-seguranca-no-trabalho-em-espaco-confinado-nr-33-supervisor-c-17d06fe2.html": {
 "cidades": [
-"Fartura",
 "Ourinhos"
 ],
 "desde": "2026-11-30",
@@ -29211,7 +28935,6 @@
 },
 "curso-seguranca-no-trabalho-em-maquinas-equipamentos-e-implementos-c-6c6a7e4a.html": {
 "cidades": [
-"Sao Carlos",
 "Boa Esperanca do Sul",
 "Valparaiso",
 "Guara",
@@ -29250,9 +28973,6 @@
 },
 "curso-seguranca-no-uso-correto-de-agrotoxicos-nr-31-7-c-963b6847.html": {
 "cidades": [
-"Serrana",
-"Sao Joao da Boa Vista",
-"Sao Miguel Arcanjo",
 "Fartura",
 "Sao Joaquim da Barra",
 "Altinopolis",
@@ -29341,7 +29061,6 @@
 },
 "curso-seguranca-nr20-c-b41f3b2f.html": {
 "cidades": [
-"Santo Antônio do Amparo",
 "Pedrinópolis",
 "Araxá"
 ],
@@ -29390,7 +29109,6 @@
 },
 "curso-seguranca-trabalho-em-altura-c-ba544cd7.html": {
 "cidades": [
-"São Vicente de Minas",
 "Ibiá",
 "Santa Rita do Sapucaí",
 "Perdizes",
@@ -29502,7 +29220,6 @@
 },
 "curso-seleiro-c-e353eca1.html": {
 "cidades": [
-"Santa Rosa de Viterbo",
 "Iacri",
 "Dois Corregos"
 ],
@@ -29937,7 +29654,6 @@
 },
 "curso-solda-a-arco-eletrico-eletrodo-revestido-c-ae006b92.html": {
 "cidades": [
-"Janaúba",
 "João Pinheiro",
 "Belo Oriente",
 "Chalé",
@@ -29956,7 +29672,8 @@
 "Arinos",
 "Jequitaí",
 "Campo Belo",
-"Rio Paranaíba"
+"Rio Paranaíba",
+"Rio Pardo de Minas"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -29988,8 +29705,6 @@
 },
 "curso-soldador-arco-eletrico-com-eletrodo-revestido-c-c4b35dcc.html": {
 "cidades": [
-"Catanduvas",
-"Anchieta",
 "Campos Novos",
 "Curitibanos",
 "Água Doce",
@@ -30131,8 +29846,6 @@
 },
 "curso-soldagem-a-arco-eletrico-com-eletrodo-revestido-c-f24e3d41.html": {
 "cidades": [
-"Catanduva",
-"Sao Roque",
 "Riolandia",
 "Bauru",
 "Miracatu",
@@ -32250,7 +31963,6 @@
 },
 "curso-tortas-e-docinhos-caseiros-c-805c6de8.html": {
 "cidades": [
-"Piratini",
 "Unistalda",
 "São Luiz Gonzaga",
 "Tenente Portela",
@@ -32336,8 +32048,6 @@
 },
 "curso-trabalhador-com-turismo-rural-condutor-de-turismo-c-d89f50fa.html": {
 "cidades": [
-"São João Batista do Glória",
-"Alterosa",
 "Brumadinho"
 ],
 "desde": "2026-11-30",
@@ -32470,7 +32180,6 @@
 },
 "curso-trabalhador-na-manutencao-e-operacao-de-motocicletas-c-e3daf4d2.html": {
 "cidades": [
-"Espera Feliz",
 "Frei Gaspar",
 "Ubá",
 "Salto da Divisa",
@@ -32574,11 +32283,11 @@
 },
 "curso-trabalho-em-altura-nr-35-c-b9595964.html": {
 "cidades": [
-"Ivaté",
-"Paranacity",
 "Marechal Cândido Rondon",
 "Ponta Grossa",
+"Paranacity",
 "Cidade Gaúcha",
+"Ivaté",
 "Tapejara",
 "Andirá",
 "Ortigueira",
@@ -32727,7 +32436,6 @@
 },
 "curso-transporte-de-animais-vivos-legislacao-seguranca-e-bem-estar-c-79f7ef07.html": {
 "cidades": [
-"Anita Garibaldi",
 "Palmitos",
 "Pouso Redondo",
 "Rio das Antas"
@@ -32856,7 +32564,6 @@
 },
 "curso-tratores-e-implementos-agricolas-operacao-e-manutencao-c-7a16c8ea.html": {
 "cidades": [
-"Ouro Verde",
 "São José do Cerrito",
 "Três Barras"
 ],
@@ -32888,7 +32595,6 @@
 },
 "curso-tratorista-nr-31-12-c-5c8317d5.html": {
 "cidades": [
-"Paraíso do Norte",
 "Alvorada do Sul",
 "Centenário do Sul",
 "Congonhinhas",
@@ -32961,7 +32667,6 @@
 },
 "curso-turismo-rural-acolhida-no-meio-rural-c-491b3684.html": {
 "cidades": [
-"Angelina",
 "Curitibanos"
 ],
 "desde": "2026-11-30",
@@ -32978,10 +32683,6 @@
 },
 "curso-turismo-rural-consolidacao-do-programa-modulo-x-c-17aab464.html": {
 "cidades": [
-"Castilho",
-"Campina do Monte Alegre",
-"Sao Manuel",
-"Sarapui",
 "Piracicaba",
 "Dracena",
 "Luiz Antonio",
@@ -33022,9 +32723,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-turismo-rural-hospedagem-c-de4c0b2f.html": {
-"cidades": [
-"Porto Rico"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-de4c0b2f",
@@ -33069,9 +32768,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-turismo-rural-planejamento-e-implantacao-de-negocios-c-ede829c4.html": {
-"cidades": [
-"São Domingos"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais)",
 "id": "C-ede829c4",
@@ -33230,9 +32927,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-uva-producao-de-mudas-c-32f92e9e.html": {
-"cidades": [
-"Bofete"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-32f92e9e",
@@ -33278,9 +32973,7 @@
 "ultimo": "2026-11-30"
 },
 "curso-vaqueiro-cria-e-recria-de-bezerros-praticas-zootecnicas-e-sa-c-755b0cd6.html": {
-"cidades": [
-"Jesuânia"
-],
+"cidades": [],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-755b0cd6",

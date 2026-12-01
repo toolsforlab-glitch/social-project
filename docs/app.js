@@ -1446,6 +1446,8 @@
           (nVizinhos === 1 ? "1 em outra cidade" : nVizinhos + " em outras cidades") + " até 50 km";
       }
       contagem.textContent = res.length ? resumo : "";
+      var botaoVer = el("cursos-ver-lista");
+      if (botaoVer) botaoVer.textContent = res.length ? "Ver " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") : "Fechar (nenhum curso com essas opções)";
       medirBusca(texto.value, res.length);
       // filtros ativos, visíveis no topo da lista (na coluna da esquerda podem ficar fora da vista), cada um com ✕
       var ativos = [];
@@ -1698,7 +1700,10 @@
       var largo = window.matchMedia("(min-width: 64rem)");
       // pedido do responsável (1/12/2026): a caixa vem sempre aberta, também no celular e com escolha no link
       caixaFiltros.open = true;
-      var ajustar = function () { if (largo.matches) caixaFiltros.open = true; };
+      var ajustar = function () {
+        if (!largo.matches) return;
+        caixaFiltros.open = true; caixaFiltros.classList.remove("flutuante"); document.body.classList.remove("tem-orelha");
+      };
       if (largo.addEventListener) largo.addEventListener("change", ajustar); else if (largo.addListener) largo.addListener(ajustar);
     }
     botoesOpcoes(el("cursos-opcoes"), site.necessidades, escolhidas, filtrar);
@@ -1734,12 +1739,28 @@
     var semEscolha = !location.search.replace(/^\?/, "") && !/^#curso-/.test(hashInicial || "");
     // «Este curso é para mim?» só aparece com a lista (1/12/2026, pedido do responsável): na entrada, a pessoa ainda não viu cursos
     var caixaPerfil = el("perfil");
-    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; }
+    // Celular (pedido do responsável, 1/12/2026): com a lista à vista, os filtros saem do caminho e viram uma «orelha»
+    // fixa no rodapé da tela («Mudar a busca»); um toque abre a folha de filtros por cima da lista, e «Ver … resultados»
+    // fecha-a e leva ao início da lista. Na entrada (sem nada escolhido) os filtros continuam abertos no lugar.
+    function flutuarFiltros() {
+      if (!caixaFiltros || !window.matchMedia || window.matchMedia("(min-width: 64rem)").matches) return;
+      caixaFiltros.classList.add("flutuante"); document.body.classList.add("tem-orelha");
+      caixaFiltros.open = false;
+    }
+    var verLista = el("cursos-ver-lista");
+    if (verLista) verLista.addEventListener("click", function () {
+      caixaFiltros.open = false;
+      contagem.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && caixaFiltros && caixaFiltros.classList.contains("flutuante") && caixaFiltros.open) caixaFiltros.open = false;
+    });
+    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; flutuarFiltros(); }
     if (semEscolha && entrada) {
       entrada.hidden = false;
       if (caixaPerfil) caixaPerfil.hidden = true;
       // no celular, a caixa de filtros já vem aberta na entrada (pedido do responsável, 1/12/2026: evita um clique)
-      if (caixaFiltros) caixaFiltros.open = true;
+      if (caixaFiltros) { caixaFiltros.open = true; caixaFiltros.classList.remove("flutuante"); document.body.classList.remove("tem-orelha"); }
       var selEntrada = el("entrada-onde");
       var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
         .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })

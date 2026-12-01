@@ -225,6 +225,29 @@ TURMA_SO_ROTINAS = ("titulo_fonte", "regra_vagas", "reserva")
 VAZIOS = ("", None, False, [], {})
 
 
+def gravar_resumo_busca(cursos, atualizado):
+    """Números da entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os
+    passos e estes números, e a lista completa (cursos-web.json, vários MB) só é baixada quando a pessoa escolhe
+    alguma coisa. Ficheiro de poucos KB: totais e cursos presenciais por estado."""
+    vis = [c for c in cursos if not c.get("so_futuro")]
+    pres = [c for c in vis if c.get("modalidade") != "online"]
+    por_estado, cidades = {}, set()
+    for c in pres:
+        if (c.get("local") or "").startswith("BR-"):
+            por_estado[c["local"]] = por_estado.get(c["local"], 0) + 1
+        for t in c.get("turmas") or []:
+            if t.get("cidade"):
+                cidades.add((c.get("local"), t["cidade"]))
+        if c.get("cidade"):
+            cidades.add((c.get("local"), c["cidade"]))
+    out = {"atualizado": atualizado, "cursos": len(vis), "presenciais": len(pres),
+           "online": len(vis) - len(pres), "cidades": len(cidades), "estados": len(por_estado),
+           "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
+           "por_estado": por_estado}
+    with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def gravar_versao_web(cursos, atualizado):
     """Versão leve de cursos.json para o navegador (30/11/2026; a busca demorava a carregar em celulares).
     O cursos.json completo continua para as rotinas. Aqui: sem espaços, sem os campos vazios mais comuns (o app.js
@@ -276,6 +299,7 @@ def gravar_versao_web(cursos, atualizado):
         if lc.get("turmas"):
             lc["turmas"] = [leve(t, padrao_turma, TURMA_SO_ROTINAS) for t in lc["turmas"]]
         web.append(lc)
+    gravar_resumo_busca(cursos, atualizado)
     p = caminho("docs", "dados", "cursos-web.json")
     with open(p, "w", encoding="utf-8") as f:
         json.dump({"atualizado": atualizado, "padrao_curso": padrao_curso, "padrao_turma": padrao_turma,

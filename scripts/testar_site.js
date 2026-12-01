@@ -9,7 +9,8 @@ const erros = [];
 const vc = new VirtualConsole();
 vc.on("jsdomError", (e) => erros.push("JS: " + e.message + " " + ((e.detail && e.detail.stack) || "").split("\n").slice(0, 3).join(" | ")));
 const dom = new JSDOM(fs.readFileSync(path.join(dir, "cursos.html"), "utf8"),
-  { runScripts: "outside-only", url: "https://teste/social-project/cursos.html", virtualConsole: vc });
+  // «?onde=» (Mostrar tudo): sem nada no endereço, a busca mostra a entrada e só baixa a lista quando se escolhe (1/12/2026)
+  { runScripts: "outside-only", url: "https://teste/social-project/cursos.html?onde=", virtualConsole: vc });
 const w = dom.window;
 const ler = (u) => fs.readFileSync(path.join(dir, String(u).replace(/^https:\/\/teste\/social-project\//, "").split("?")[0]), "utf8");
 w.fetch = (u) => Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve(JSON.parse(ler(u))), text: () => Promise.resolve(ler(u)) });

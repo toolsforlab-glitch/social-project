@@ -394,6 +394,7 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 
 /* «Incluir cidades até 50 km» (1/12/2026) */
 .caixa.perto50 { display:block; margin-top:.4rem; font-weight:400; }
+.caixa.perto50[hidden], .entrada-busca[hidden] { display:none; }
 .perto-marca { margin:.3rem 0; padding:.3rem .6rem; border-left:4px solid #1d3b72; background:#f2f5fb; font-weight:700; }
 
 /* entrada da busca (1/12/2026) */

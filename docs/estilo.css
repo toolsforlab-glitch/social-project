@@ -372,6 +372,7 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .info-cidade { margin:.75rem 0; }
 
 /* «Este curso é para mim?», o que levar, mapa, WhatsApp e ouvir (1/12/2026) */
+.perfil[hidden] { display:none; }
 .perfil { border:1px solid #c9d3e6; border-radius:.5rem; padding:.6rem .9rem; margin:0 0 1rem; background:#f6f8fc; }
 .perfil > summary { cursor:pointer; font-weight:700; }
 .perfil > summary span { font-weight:400; display:block; font-size:.95rem; }

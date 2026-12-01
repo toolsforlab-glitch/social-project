@@ -1724,9 +1724,12 @@
     // Quem chega com uma escolha no link (Google, páginas de cidade, WhatsApp, buscas guardadas) vai direto à lista.
     var dadosProntos = false, aCarregar = false, entrada = el("cursos-entrada");
     var semEscolha = !location.search.replace(/^\?/, "") && !/^#curso-/.test(hashInicial || "");
-    function sairDaEntrada() { if (entrada) entrada.hidden = true; }
+    // «Este curso é para mim?» só aparece com a lista (1/12/2026, pedido do responsável): na entrada, a pessoa ainda não viu cursos
+    var caixaPerfil = el("perfil");
+    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; }
     if (semEscolha && entrada) {
       entrada.hidden = false;
+      if (caixaPerfil) caixaPerfil.hidden = true;
       if (caixaFiltros && window.matchMedia && !window.matchMedia("(min-width: 64rem)").matches) caixaFiltros.open = false;
       var selEntrada = el("entrada-onde");
       var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })

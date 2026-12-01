@@ -1356,6 +1356,7 @@
       p.hidden = false;
     }
     function filtrar() {
+      if (!dadosProntos) { carregarCursos(); return; }
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
                          certificado: !!(certificado && certificado.checked), duracao: duracao ? duracao.value : "",
@@ -1718,8 +1719,55 @@
       });
     }
 
+    // Entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os passos e os
+    // números (dados/resumo-busca.json, poucos KB); a lista completa só é baixada quando escolhe alguma coisa.
+    // Quem chega com uma escolha no link (Google, páginas de cidade, WhatsApp, buscas guardadas) vai direto à lista.
+    var dadosProntos = false, aCarregar = false, entrada = el("cursos-entrada");
+    var semEscolha = !location.search.replace(/^\?/, "") && !/^#curso-/.test(hashInicial || "");
+    function sairDaEntrada() { if (entrada) entrada.hidden = true; }
+    if (semEscolha && entrada) {
+      entrada.hidden = false;
+      if (caixaFiltros && window.matchMedia && !window.matchMedia("(min-width: 64rem)").matches) caixaFiltros.open = false;
+      var selEntrada = el("entrada-onde");
+      var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
+        .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })
+        .sort(function (a, b) { return a.nome.localeCompare(b.nome, "pt"); });
+      var desenharEntrada = function (r) {
+        var pe = (r && r.por_estado) || {};
+        selEntrada.innerHTML = '<option value="">Escolha o estado</option>' + estadosEntrada.map(function (e) {
+          var n = pe[e.id];
+          return '<option value="' + esc(e.id) + '">' + esc(e.nome) + (n ? " (" + n.toLocaleString("pt-BR") + (n === 1 ? " curso presencial)" : " cursos presenciais)") : "") + "</option>";
+        }).join("");
+        if (r && r.cursos) {
+          el("entrada-numeros").innerHTML = "<strong>" + r.cursos.toLocaleString("pt-BR") + " cursos e oficinas gratuitos</strong> com inscrições abertas: " +
+            r.presenciais.toLocaleString("pt-BR") + " presenciais, com turmas em " + r.cidades.toLocaleString("pt-BR") + " cidades, e " +
+            r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
+        }
+      };
+      desenharEntrada(null);
+      carregar("dados/resumo-busca.json").then(desenharEntrada).catch(function () {});
+      selEntrada.addEventListener("change", function () {
+        if (!selEntrada.value) return;
+        onde.value = selEntrada.value;
+        medir("entrada_busca", { escolha: "estado", estado: selEntrada.value });
+        sairDaEntrada(); carregarCursos();
+      });
+      el("entrada-online").addEventListener("click", function () {
+        onde.value = "online"; medir("entrada_busca", { escolha: "online" }); sairDaEntrada(); carregarCursos();
+      });
+      el("entrada-tudo").addEventListener("click", function () { medir("entrada_busca", { escolha: "tudo" }); sairDaEntrada(); carregarCursos(); });
+      lista.innerHTML = "";
+    } else {
+      carregarCursos();
+    }
+
+    function carregarCursos() {
+    if (dadosProntos || aCarregar) return;
+    aCarregar = true;
+    sairDaEntrada();
     lista.innerHTML = '<li class="discreto">Carregando os cursos…</li>';
     Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
+      dadosProntos = true;
       todos = semFuturos(r[0].cursos);
       // link com uma marca que nenhum curso tem mais (ex.: todas as gratuidades já confirmadas): mostrar todos e dizer porquê
       if (marcaEscolhida && !todos.some(function (c) { return marcasDe(c).indexOf(marcaEscolhida) >= 0; })) {
@@ -1741,7 +1789,9 @@
       if (hashInicial && /^#curso-/.test(hashInicial)) irParaCurso(hashInicial.slice(1));
     }).catch(function () {
       lista.innerHTML = '<li class="vazio">Não foi possível carregar os cursos. Atualize a página daqui a pouco.</li>';
+      aCarregar = false;
     });
+    }
   }
 
   // ------------------------------------------------------------ Notícias
@@ -2172,7 +2222,9 @@
     else window.prompt("Copie a chave Pix:", v);
     medir("copiar_pix", {});
   });
-  if (/^(inicio|cursos|numeros|encaminhar)$/.test(pagina || "")) carregar("dados/cursos-web.json").catch(function () {});
+  // na busca aberta sem nada escolhido, a lista só é baixada quando a pessoa escolhe (entrada da busca, 1/12/2026)
+  var buscaSemEscolha = pagina === "cursos" && !location.search.replace(/^\?/, "") && !/^#curso-/.test(location.hash || "");
+  if (/^(inicio|cursos|numeros|encaminhar)$/.test(pagina || "") && !buscaSemEscolha) carregar("dados/cursos-web.json").catch(function () {});
   carregar("dados/site.json").then(function (site) {
     FORM = site.formulario || {};
     if (pagina === "numeros") { numeros(site); return; }

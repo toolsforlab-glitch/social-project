@@ -395,3 +395,13 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 /* «Incluir cidades até 50 km» (1/12/2026) */
 .caixa.perto50 { display:block; margin-top:.4rem; font-weight:400; }
 .perto-marca { margin:.3rem 0; padding:.3rem .6rem; border-left:4px solid #1d3b72; background:#f2f5fb; font-weight:700; }
+
+/* entrada da busca (1/12/2026) */
+.entrada-busca { border:1px solid #c9d3e6; border-radius:.5rem; padding:.9rem 1.1rem; margin:0 0 1.25rem; background:#f6f8fc; }
+.entrada-busca h2 { margin-top:0; }
+.entrada-passos { padding-left:1.4rem; }
+.entrada-passos li { margin:.6rem 0; }
+.entrada-passos select { display:block; font:inherit; padding:.4rem; margin:.4rem 0; max-width:100%; min-width:16rem; }
+.invisivel { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.so-largo { display:none; }
+@media (min-width: 64rem) { .so-largo { display:inline; } .so-celular { display:none; } }

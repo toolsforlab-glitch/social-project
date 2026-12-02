@@ -1,5 +1,6 @@
 {
  "cidades": {
+  "BR-AC|Cruzeiro do Sul": "2026-12-02",
   "BR-AC|Porto Walter": "2026-11-29",
   "BR-AC|Rio Branco": "2026-11-29",
   "BR-AL|Maceió": "2026-11-29",
@@ -58,6 +59,7 @@
   "BR-MG|Francisco Sá": "2026-11-29",
   "BR-MG|Guanhães": "2026-11-29",
   "BR-MG|Guarda-mor": "2026-11-29",
+  "BR-MG|Guaxupé": "2026-12-02",
   "BR-MG|Ibiá": "2026-11-29",
   "BR-MG|Indaiabira": "2026-11-29",
   "BR-MG|Indianópolis": "2026-11-29",
@@ -85,7 +87,9 @@
   "BR-MG|Monte Sião": "2026-11-29",
   "BR-MG|Montes Claros": "2026-11-29",
   "BR-MG|Mutum": "2026-11-29",
+  "BR-MG|Ninheira": "2026-12-02",
   "BR-MG|Nova Ponte": "2026-11-29",
+  "BR-MG|Nova Resende": "2026-12-02",
   "BR-MG|Ouro Fino": "2026-11-29",
   "BR-MG|Paracatu": "2026-11-29",
   "BR-MG|Passa Quatro": "2026-11-29",
@@ -107,6 +111,7 @@
   "BR-MG|Santa Rita do Sapucaí": "2026-11-29",
   "BR-MG|Santo Antônio do Amparo": "2026-11-29",
   "BR-MG|Silveirânia": "2026-11-29",
+  "BR-MG|São Gotardo": "2026-12-02",
   "BR-MG|São João da Ponte": "2026-11-29",
   "BR-MG|São João do Manhuaçu": "2026-11-29",
   "BR-MG|Tapira": "2026-11-29",

@@ -305,6 +305,11 @@ DESTINOS_FONTES = [
         "tipo": "curso", "nome": "Senar São Paulo",
         "nota": "Na página do curso, abra o separador «Próximas Turmas»: data, horário, município e sindicato rural. "
                 "Para se inscrever, fale com o sindicato rural da turma ou use o botão «Contato»."}),
+    # Senac São Paulo, bolsas integrais lidas no Chrome turma a turma (senac_sp_navegador.py, 1/12/2026)
+    (r"^https://www\.sp\.senac\.br/", {
+        "tipo": "curso", "nome": "Senac São Paulo",
+        "nota": "Na página do curso, escolha a unidade e a turma e clique em «Bolsa de estudo». As bolsas abrem às 12h "
+                "do primeiro dia de inscrição e são preenchidas por ordem de inscrição: inscreva-se cedo."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

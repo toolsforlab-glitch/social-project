@@ -212,7 +212,8 @@ def main():
             continue
         parceiro = ", ".join(d["parceiros"])
         dur = (f"{d['carga']} horas" if d["carga"] else "") + \
-              (f" ({'aulas ' if d['carga'] else 'Aulas '}de {br(d['ini'])} a {br(d['fim'])})" if d["ini"] else "")
+              (f" (aulas de {br(d['ini'])} a {br(d['fim'])})" if d["ini"] and d["carga"] else
+               (f"Aulas de {br(d['ini'])} a {br(d['fim'])}" if d["ini"] else ""))
         linha = {"Título": titulo, "Duração": dur}
         problemas = []
         if not prazo:

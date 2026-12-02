@@ -348,7 +348,9 @@
   "Prefeitura de Pelotas – notícias": {},
   "Agência Estadual de Notícias do Paraná (AEN)": {},
   "Prefeitura de Belo Horizonte – notícias": {},
-  "Prefeitura de Contagem – notícias": {},
+  "Prefeitura de Contagem – notícias": {
+   "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85173/estao-abertas-inscricoes-para-cursos-profissionais-na-area-da-beleza/": "2026-12-02"
+  },
   "Prefeitura de Montes Claros – notícias": {},
   "Prefeitura de São João de Meriti – notícias": {},
   "Prefeitura de Mauá – notícias": {},
@@ -374,6 +376,11 @@
    "https://www.fundosocial.sp.gov.br/escolas-de-qualificacao-profissional-em-araras/": "2026-12-02",
    "https://www.fundosocial.sp.gov.br/caminho-da-capacitacao-abre-mais-de-11-mil-vagas-em-cursos-gratuitos-na-grande-sp-e-na-capital/": "2026-12-02"
   },
-  "Prefeitura de São Vicente – notícias": {}
+  "Prefeitura de São Vicente – notícias": {},
+  "Prefeitura de Campina Grande": {
+   "https://campinagrande.pb.gov.br/prefeitura-de-campina-grande-realiza-festival-estrelas-da-borborema-com-alunos-dos-cursos-gratuitos-de-arte-educacao/": "2026-12-02"
+  },
+  "Prefeitura do Paulista": {},
+  "Prefeitura de Salvador (portal salvador.ba.gov.br)": {}
  }
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T11:34",
+ "atualizado": "2026-12-02T11:58",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -340631,6 +340631,71 @@
    "renda": "",
    "cadunico": "",
    "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-8341a8a1",
+   "titulo": "Curso Manejo de Jardins (Senar) – Fazenda Urbana da CIC, Curitiba",
+   "entidade": "Prefeitura de Curitiba (Secretaria Municipal de Segurança Alimentar e Nutricional), com o Senar",
+   "url": "https://guia.curitiba.pr.gov.br/evento/manejo-de-jardins-senar/11371",
+   "pagina_propria": true,
+   "local": "BR-PR",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Paraná",
+   "cidade": "Curitiba",
+   "descricao": "Curso gratuito de dois dias sobre manutenção de jardins: adubação, irrigação, cobertura do solo, compostagem, pragas, doenças e plantas daninhas, ferramentas e uso seguro de produtos e EPIs. É na Fazenda Urbana da CIC (Rua Maria Lúcia Locher de Athayde, 7974), a 7 e 8 de dezembro de 2026, das 8h às 12h e das 13h às 17h, para pessoas a partir de 18 anos. O curso só acontece se houver pelo menos 10 inscritos até 48 horas antes.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "Ter 18 anos ou mais",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "2026-12-06",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-02",
+   "inicio": "2026-12-07",
+   "duracao": "15 horas (7 e 8/12, das 8h às 12h e das 13h às 17h)",
+   "matricula": "",
+   "primeiro_visto": "2026-12-02",
+   "como_me_inscrever": [
+    "Abra a página do curso no Guia Curitiba e clique em «Inscrições: clique aqui».",
+    "Inscreva-se até 6 de dezembro.",
+    "Vá à Fazenda Urbana da CIC (Rua Maria Lúcia Locher de Athayde, 7974) a 7 e 8 de dezembro, às 8h."
+   ],
+   "antes": [],
+   "idade_minima": 18,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "manhã e tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",

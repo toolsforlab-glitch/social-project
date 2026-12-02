@@ -279,14 +279,6 @@
    "feito": "",
    "notas": "",
    "precisa_do_responsavel": false
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "FUNDEC Duque de Caxias: editais de cursos gratuitos (FIC) da prefeitura",
-   "tarefa": "Pedido do responsável (2/12/2026): cobrir a Baixada Fluminense (Duque de Caxias tinha 6 cursos; Belford Roxo e São João de Meriti, 0). A FUNDEC (fundação da Prefeitura de Duque de Caxias, https://fundec.rj.gov.br) abre editais de cursos de qualificação gratuitos (em 2026: mais de 17 mil vagas; editais em /arquivos/2026/edital/). O site não abre a partir do GitHub (o nome não resolve). No Chrome, ver se há edital com inscrições abertas e criar os cursos que cumprem as regras; anotar em fontes_navegador.json a página onde aparecem os editais. Editais que selecionam por currículo ou entrevista ficam fora (E4).",
-   "feito": "",
-   "notas": "",
-   "precisa_do_responsavel": false
   }
  ]
 }

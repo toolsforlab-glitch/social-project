@@ -85,8 +85,12 @@
         const k = lista[i++];
         const [uep, tc] = k.split("-");
         try {
-          const h = await fetch("/cursos/?uep=" + uep + "&tc=" + tc, { credentials: "include" }).then(r => r.text());
-          const r = ler(h);
+          let r = {};
+          for (let tentativa = 0; tentativa < 3 && !r.titulo; tentativa++) {
+            if (tentativa) await new Promise(ok => setTimeout(ok, 1500));
+            const h = await fetch("/cursos/?uep=" + uep + "&tc=" + tc, { credentials: "include" }).then(x => x.text());
+            r = ler(h);
+          }
           if (r.gratis && !gratis) gratis = r.gratis;
           if (r.titulo) {
             saida.push(["T", uep, tc, r.titulo, r.unidade, r.cidade, r.ini, r.fim, r.horario, r.dias, r.carga, r.vagas,
@@ -97,7 +101,7 @@
         await new Promise(r => setTimeout(r, 150));
       }
     }
-    await Promise.all([trabalhador(), trabalhador(), trabalhador(), trabalhador()]);
+    await Promise.all([trabalhador(), trabalhador(), trabalhador()]);
     saida.splice(1, 0, "#GRATIS|" + limpa(gratis));
     window.__saida = saida.join("\n");
     await fetch("/cursos/?uep=0", { credentials: "include" });

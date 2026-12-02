@@ -65,7 +65,11 @@ def ler():
         elif p[0] == "#GRATIS":
             gratis = "|".join(p[1:])
         elif p[0] == "T" and len(p) >= 18:
-            turmas.append(dict(zip(campos, p[1:18])))
+            t = dict(zip(campos, p[1:18]))
+            # requisitos: só idade e escolaridade (a lista da página continua com a grade do curso e o local)
+            t["req"] = " ; ".join(x.strip() for x in t["req"].split(";")
+                                  if re.search(r"^\s*\d{2}\s*anos\s*$|ano do Ensino|Ensino (Fundamental|Médio|Superior)|alfabetizad", x, re.I))
+            turmas.append(t)
     return lido, gratis, turmas
 
 

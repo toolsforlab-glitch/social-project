@@ -5,8 +5,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://gorecife.recife.pe.gov.br
-          curl -sS -L -m 60 $B/assets/index-bc3bbc61.js -o /tmp/a.js
-          grep -oE '\.(get|post|put)\([`"'"'"']/[a-z][^`"'"'"']{0,100}' /tmp/a.js | sort -u | head -150
-          echo ----
-          grep -oE '.{60}(curso|turma)s?[/?`].{60}' /tmp/a.js | grep -v 'router\|path:' | head -25
+          B=https://gorecife.recife.pe.gov.br/api
+          curl -sS -m 40 -A "Mozilla/5.0" -w "\nHTTP %{http_code}\n" "$B/cursos?page=1&course_status__iexact=aberto" -o /tmp/c.json; tail -c 50 /tmp/c.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open('/tmp/c.json'))
+          print(type(d), list(d.keys())[:10] if isinstance(d,dict) else len(d))
+          r=d.get('results',d) if isinstance(d,dict) else d
+          print('count', d.get('count') if isinstance(d,dict) else '')
+          if r: 
+              x=r[0]; print(json.dumps(x,ensure_ascii=False)[:2500])
+              for c in r[:20]: print('|', c.get('nome'), '|', c.get('course_status'), '|', (c.get('location') or {}).get('name') if isinstance(c.get('location'),dict) else c.get('location'), '|', c.get('start_date'), c.get('end_date'), c.get('subscription_end') )
+          PY

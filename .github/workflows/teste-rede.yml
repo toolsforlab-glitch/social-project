@@ -1,9 +1,0 @@
-name: teste-rede
-on: workflow_dispatch
-jobs:
-  t:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          for u in "https://www.trampolim.sp.gov.br/api/v1/courses/search/?smart_filter=false&q=&type=course&order_by=latest&page=1&page_limit=5&status=available" "https://www.trampolim.sp.gov.br/pt/curso/1d972cff-4ad2-f111-a05b-7ced8da822c0/" "https://www.caminhodacapacitacao.sp.gov.br/" "https://www.escoladeouro.com.br/" "https://www.maua.sp.gov.br/" "https://www.guarulhos.sp.gov.br/" "https://www.saobernardo.sp.gov.br/" "https://www.osasco.sp.gov.br/"; do
-            code=$(curl -s -o /tmp/o -w "%{http_code}" -m 25 -A "Mozilla/5.0" "$u"); echo "$code $(wc -c </tmp/o) ${u:0:70}"; head -c 300 /tmp/o | tr -d '\n'; echo; done

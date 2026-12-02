@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 27
+   "cursos_presenciais": 70
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 24
   },
   {
    "posicao": 9,
@@ -84,21 +84,21 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 17
+   "cursos_presenciais": 19
   },
   {
    "posicao": 13,
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 14,
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 15,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 22,
@@ -175,14 +175,14 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 11
   },
   {
    "posicao": 26,
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 27,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 8
   },
   {
    "posicao": 30,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 6
   },
   {
    "posicao": 38,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 46,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 12
   },
   {
    "posicao": 51,
@@ -378,7 +378,7 @@
    "cidade": "Piracicaba",
    "uf": "SP",
    "populacao": 423323,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 55,
@@ -399,7 +399,7 @@
    "cidade": "Mauá",
    "uf": "SP",
    "populacao": 418261,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 58,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 12
   },
   {
    "posicao": 62,
@@ -441,7 +441,7 @@
    "cidade": "Diadema",
    "uf": "SP",
    "populacao": 393237,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 64,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 13
   },
   {
    "posicao": 67,
@@ -483,14 +483,14 @@
    "cidade": "Itaquaquecetuba",
    "uf": "SP",
    "populacao": 369275,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 70,
    "cidade": "Rio Branco",
    "uf": "AC",
    "populacao": 364756,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 5
   },
   {
    "posicao": 71,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 73,
@@ -546,7 +546,7 @@
    "cidade": "Cascavel",
    "uf": "PR",
    "populacao": 348051,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 6
   },
   {
    "posicao": 79,
@@ -595,7 +595,7 @@
    "cidade": "São José dos Pinhais",
    "uf": "PR",
    "populacao": 329628,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 4
   },
   {
    "posicao": 86,
@@ -679,7 +679,7 @@
    "cidade": "Foz do Iguaçu",
    "uf": "PR",
    "populacao": 285415,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 98,

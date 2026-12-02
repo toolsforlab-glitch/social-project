@@ -275,7 +275,7 @@
    "regiao": "Minas Gerais",
    "cidade": "Uberlândia",
    "entidade": "Prefeitura de Uberlândia",
-   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Oferta mensal de cursos profissionalizantes gratuitos (ex.: 29/10/2026, 26 cursos e mais de 1,1 mil vagas em novembro). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos gratuitos (pedido da mesma origem); criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Oferta mensal de cursos profissionalizantes gratuitos (ex.: 29/10/2026, 26 cursos e mais de 1,1 mil vagas em novembro). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos gratuitos (pedido da mesma origem); criar o curso só com a página oficial de inscrição. 2/12/2026: abre no Chrome mesmo sem a VPN do Brasil; a oferta mensal de dezembro ainda não tinha saído (a de novembro saiu a 29/10)."
   },
   {
    "nome": "Prefeitura de Curitiba (Vale-Qualificação, Liceus, cursos com Senac e SENAI)",
@@ -285,7 +285,7 @@
    "regiao": "Paraná",
    "cidade": "Curitiba",
    "entidade": "Prefeitura de Curitiba",
-   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Muitas notícias por dia; o RSS (/rss/noticias.xml) só guarda cerca de 2 dias. Procurar «Vale-Qualificação», «Liceu», «cursos gratuitos» (ex.: 25/09/2026, 1.185 vagas gratuitas com o SENAI). 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Muitas notícias por dia; o RSS (/rss/noticias.xml) só guarda cerca de 2 dias. Procurar «Vale-Qualificação», «Liceu», «cursos gratuitos» (ex.: 25/09/2026, 1.185 vagas gratuitas com o SENAI). 2/12/2026: abre no Chrome mesmo sem a VPN do Brasil; lida à tarde (entrou o curso Manejo de Jardins da Fazenda Urbana da CIC). O Guia Curitiba (guia.curitiba.pr.gov.br, categoria «Cursos e workshops», marca «Gratuito» ou «Pago») também lista oficinas e cursos da Prefeitura."
   },
   {
    "nome": "SENAI Pernambuco – editais de gratuidade (bolsas integrais)",

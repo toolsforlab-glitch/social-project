@@ -29,7 +29,7 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
 
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
 - **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`).
-- Os lembretes soltos antigos (EJA, IFB, SENAI ES e AM, Cetam, UFPI, Seduc PI, IFFar/IFC, IFSP, chave da API) estão desligados desde 28/11 e repetidos na agenda; podem ser apagados (decisão do responsável).
+- Os 17 lembretes soltos antigos do Projeto Social (desligados desde 28/11, repetidos na agenda) foram apagados a 2/12/2026 (decisão do responsável).
 - Disparo de segurança da rotina diária (todos os dias, 09:41 em Lisboa) e da semanal (segundas, 08:47 UTC). Só disparam se o GitHub ainda não a correu.
 - **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam a correr e a publicar.
 - Ronda semanal de fontes novas (tarefa do trabalho manual, às segundas): desde 29/11/2026 procura também «oficina gratuita», «workshop gratuito» e «minicurso gratuito» por capital e estado, e as oficinas do Sebrae e do Senac, centros culturais, bibliotecas, Sesc, CRAS e casas do trabalhador (regra I11: 4 horas ou mais).
@@ -82,7 +82,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 **Não abrem a partir do GitHub** (lidos pela tarefa diária no Chrome; lista e nota de cada um em `fontes_navegador.json`, contagem na secção 3). As que estão «pendentes de VPN» (Guarulhos, São Bernardo, Diadema, Juiz de Fora, FUNDEC) e o Senac RJ turma a turma esperam o computador do responsável no Brasil.
 
-**Retirado**: SENAI Play (`senai_play.py`, 24/11): o certificado é pago (regra E1).
+**Retirado**: SENAI Play (24/11: o certificado é pago, regra E1; o script `senai_play.py` foi apagado a 2/12/2026, decisão do responsável; fica no histórico do git).
 
 <!-- mapa:inicio -->
 
@@ -193,12 +193,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
 
-### Sem uso (1)
-
-| Script | Onde corre | Claude | O que faz |
-|---|---|---|---|
-| `senai_play.py` | — | sim | Cursos gratuitos on-line do SENAI Play (play.senai.br), com prova por código. |
-
 ### Listas de fontes
 
 | Lista | Quantas |
@@ -209,9 +203,5 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 48 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 27 |
-
-### Avisos do mapa
-
-- senai_play.py: nenhum workflow, tarefa ou script o usa (candidato a sair; decide o responsável)
 
 <!-- mapa:fim -->

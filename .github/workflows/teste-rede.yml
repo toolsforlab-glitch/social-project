@@ -1,0 +1,20 @@
+name: teste-rede (temporário)
+on: workflow_dispatch
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            https://gorecife.recife.pe.gov.br/ \
+            https://gorecife.recife.pe.gov.br/cursos \
+            https://www.go.senac.br/programa-senac-de-gratuidade/ \
+            https://www.cursofussp.sp.gov.br/ \
+            https://www2.natal.rn.gov.br/semtas/ \
+            https://www.joaopessoa.pb.gov.br/servico/qualifica-joao-pessoa/ \
+            https://www.recife.pe.gov.br/ ; do
+            code=$(curl -sS -L -A "Mozilla/5.0" -m 30 -o /tmp/p.html -w "%{http_code} %{url_effective}" "$u" 2>&1 || true)
+            echo "== $u -> $code $(wc -c < /tmp/p.html 2>/dev/null) bytes"
+            grep -oiE '(api|/v[0-9]/|graphql|json|cursos?[^"<]{0,60})' /tmp/p.html 2>/dev/null | sort -u | head -15
+            head -c 600 /tmp/p.html | tr '\n' ' '; echo
+          done

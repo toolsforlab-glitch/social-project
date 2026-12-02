@@ -225,7 +225,7 @@
    "regiao": "Minas Gerais",
    "cidade": "",
    "entidade": "Senac em Minas (Programa Senac de Gratuidade)",
-   "nota": "No Chrome, na página mg.senac.br/psg: fetch('/o/curso-aggregator-headless/v1.0/cidades-unidades') dá as 37 unidades; para cada uma, fetch('/o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2?pageSize=100&page=1&tipoDeGratuidade=2&unidade=ID') dá os cursos PSG com inscrição aberta (tipoDeGratuidade=1 são os pagos). Fazer os pedidos em paralelo (em série o Chrome trava). A 28/11 não havia nenhum. Quando houver, criar um cartão geral com a contagem (M12)."
+   "nota": "Lida no Chrome a 2/12/2026. API (abre também a partir do GitHub): /o/curso-aggregator-headless/v1.0/cidades-unidades?pageSize=2000 (850 cidades, 37 unidades ativas, campo chvUnidadeNegocio) e /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2?unidade=<id>&tipoDeGratuidade=2&pageSize=50&page=1 (sem «unidade» devolve 0). tipoDeGratuidade 2 = PSG, 1 = Senac+. Cada item só traz curso, área, carga horária e tipo; as turmas estão em «Veja Turmas Disponíveis». A 2/12/2026: PSG 0 em todas as unidades (o PSG costuma abrir em janeiro); Senac+ 447 cursos em 37 unidades, mas no Senac+ a pessoa não se inscreve sozinha: «A instituição indica candidatos para cursos compatíveis com vagas disponíveis» (empresas do comércio, sindicatos empresariais e associações de inclusão social credenciadas; mg.senac.br/web/guest/senac-mais). Por isso o Senac+ não entra sem decisão do responsável. Quando aparecer PSG, ler as turmas no Chrome e montar o leitor senac_mg.py."
   },
   {
    "nome": "Senac Paraná – Programa Senac de Gratuidade (editais e anexos em PDF)",
@@ -365,7 +365,7 @@
   {
    "nome": "Senac Minas – busca de cursos com o filtro «Programa Senac de Gratuidade»",
    "url": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
-   "nota": "Acrescentada a 2/12/2026 (cobertura de MG: BH, Contagem, Betim, Uberlândia, Juiz de Fora, Montes Claros…). A página lê /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2 (abre a partir do GitHub, mas sem os parâmetros certos devolve 0 cursos). Ler no Chrome: cada curso PSG com inscrição aberta, cidade, unidade, início e turno; o PSG é para renda familiar por pessoa de até 2 salários mínimos (escrito em mg.senac.br/web/guest/psg). Anotar nesta nota os parâmetros do pedido de rede (read_network_requests, «listar-cursos») para o leitor automático."
+   "nota": "Lida no Chrome a 2/12/2026. API (abre também a partir do GitHub): /o/curso-aggregator-headless/v1.0/cidades-unidades?pageSize=2000 (850 cidades, 37 unidades ativas, campo chvUnidadeNegocio) e /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2?unidade=<id>&tipoDeGratuidade=2&pageSize=50&page=1 (sem «unidade» devolve 0). tipoDeGratuidade 2 = PSG, 1 = Senac+. Cada item só traz curso, área, carga horária e tipo; as turmas estão em «Veja Turmas Disponíveis». A 2/12/2026: PSG 0 em todas as unidades (o PSG costuma abrir em janeiro); Senac+ 447 cursos em 37 unidades, mas no Senac+ a pessoa não se inscreve sozinha: «A instituição indica candidatos para cursos compatíveis com vagas disponíveis» (empresas do comércio, sindicatos empresariais e associações de inclusão social credenciadas; mg.senac.br/web/guest/senac-mais). Por isso o Senac+ não entra sem decisão do responsável. Quando aparecer PSG, ler as turmas no Chrome e montar o leitor senac_mg.py."
   },
   {
    "nome": "FUNDEC – Prefeitura de Duque de Caxias (editais de cursos gratuitos)",

@@ -268,7 +268,7 @@
    "data": "2026-12-03",
    "titulo": "Senac MG: descobrir no Chrome como a busca de cursos pede a lista (Programa Senac de Gratuidade)",
    "tarefa": "Pedido do responsável (2/12/2026): cobrir MG. A busca de cursos do Senac em Minas (https://mg.senac.br/web/guest/buscar-cursos, filtro «Programa Senac de Gratuidade» = tipoDeGratuidade=2) lê a API /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2, que abre a partir do GitHub mas devolve 0 cursos sem os parâmetros certos (sonda de 2/12/2026). No Chrome, com a VPN, abrir a busca com o filtro PSG, ler os pedidos de rede (read_network_requests, padrão «listar-cursos») e anotar em «notas» o endereço completo e os nomes dos campos de um curso (título, cidade, unidade, datas, vagas). Com isso, o Claude monta o leitor senac_mg.py numa sessão com o responsável. Não criar cursos à mão a partir desta busca.",
-   "feito": "",
+   "feito": "2026-12-02: feito no Chrome com o responsável: parâmetros anotados em fontes_navegador.json; PSG sem turmas abertas; Senac+ depende de indicação por instituição credenciada (decisão do responsável).",
    "notas": "",
    "precisa_do_responsavel": false
   },
@@ -276,6 +276,14 @@
    "data": "2027-01-05",
    "titulo": "FAETEC (RJ): editais de cursos FIC 2027.1 (presencial e a distância)",
    "tarefa": "Em 2026 a FAETEC abriu o edital FIC a distância a 08/01 (inscrições de 12 a 25/01, ordem de inscrição, 15 mil vagas, aberto a todo o Brasil) e o FIC presencial em julho (sorteio, vagas em todo o estado do RJ). Ver em https://www.faetec.rj.gov.br/concursos-selecoes/ e nas publicações se saíram os editais 2027.1; criar os cursos que cumprem as regras (I8: sorteio ou ordem de inscrição entram). Se ainda não saíram, adiar uma semana (até 31/01).",
+   "feito": "",
+   "notas": "",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
+   "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
    "feito": "",
    "notas": "",
    "precisa_do_responsavel": false

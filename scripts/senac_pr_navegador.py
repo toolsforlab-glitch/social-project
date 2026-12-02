@@ -136,6 +136,7 @@ def main():
         else:
             situacao = "Aberta"
         cidade = re.sub(r"\s*-\s*.*$", "", t["cidade"] or t["unidade"]).strip()
+        cidade = re.sub(r"\s+Unidade M[óo]vel.*$", "", cidade).strip()  # «Pato Branco Unidade Móvel de Inovação…»
         unidade = f"Senac {t['unidade'] or cidade}"
         m_idade = re.search(r"(\d{2})\s*anos", t["req"])
         escolaridade = next((x.strip() for x in t["req"].split(";") if re.search(r"ano|ensino|fundamental|médio|superior", x, re.I)

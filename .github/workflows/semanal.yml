@@ -131,6 +131,12 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 vigiar_spam.py
 
+      - name: Mapa das rotinas em dia? (ROTINAS.md, só avisa)
+        if: ${{ always() }}
+        timeout-minutes: 2
+        run: |
+          python3 scripts/mapa_rotinas.py --verificar || echo "::warning::O mapa do ROTINAS.md está desatualizado, corra python3 scripts/mapa_rotinas.py"
+
       - name: Atualizar o site
         if: ${{ always() }}
         run: cd scripts && python3 construir_site.py

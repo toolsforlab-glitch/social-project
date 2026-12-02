@@ -1,0 +1,110 @@
+"""Cobertura das maiores cidades: quantos cursos presenciais abertos tem cada uma das 100 cidades mais populosas do país.
+
+Porquê (1/12/2026): o responsável viu que Guarulhos, a segunda maior cidade de SP, não tinha nenhum curso, e ninguém o
+tinha avisado. Este script corre depois de cada geração do site (site.yml) e:
+1. lê a população dos municípios no Censo 2022 do IBGE (API SIDRA, tabela 4709) e guarda as 300 maiores em
+   estado/populacao_municipios.json (só volta a pedir ao IBGE se o ficheiro faltar);
+2. conta os cursos presenciais abertos de cada cidade com a mesma regra das páginas por cidade
+   (paginas_lugar.cidades_do_curso, sobre docs/dados/cursos.json);
+3. grava estado/cobertura.json e abre (ou atualiza) uma pendência com as cidades entre as 100 maiores que têm menos de
+   LIMIAR cursos presenciais — a pendência aparece no relatório da tarefa diária do trabalho manual.
+Os cursos on-line para todo o Brasil não contam aqui (servem a todos, mas a falha que se quer ver é a presencial).
+"""
+import datetime
+import json
+import os
+import re
+import sys
+import unicodedata
+import urllib.request
+
+import paginas_lugar
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.join(AQUI, "..")
+POP = os.path.join(RAIZ, "estado", "populacao_municipios.json")
+SAIDA = os.path.join(RAIZ, "estado", "cobertura.json")
+SIDRA = "https://apisidra.ibge.gov.br/values/t/4709/n6/all/v/93/p/2022"
+UF_SIGLA = {"Acre": "AC", "Alagoas": "AL", "Amapá": "AP", "Amazonas": "AM", "Bahia": "BA", "Ceará": "CE",
+            "Distrito Federal": "DF", "Espírito Santo": "ES", "Goiás": "GO", "Maranhão": "MA", "Mato Grosso": "MT",
+            "Mato Grosso do Sul": "MS", "Minas Gerais": "MG", "Pará": "PA", "Paraíba": "PB", "Paraná": "PR",
+            "Pernambuco": "PE", "Piauí": "PI", "Rio de Janeiro": "RJ", "Rio Grande do Norte": "RN",
+            "Rio Grande do Sul": "RS", "Rondônia": "RO", "Roraima": "RR", "Santa Catarina": "SC", "São Paulo": "SP",
+            "Sergipe": "SE", "Tocantins": "TO"}
+SIGLAS = set(UF_SIGLA.values())
+TOP = 100
+LIMIAR = 3
+LINK = "https://estudardegraca.com.br/#cobertura"
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    return " ".join("".join(c for c in s if not unicodedata.combining(c)).replace("-", " ").replace("'", " ").split())
+
+
+def populacao():
+    if os.path.exists(POP):
+        return json.load(open(POP, encoding="utf-8"))
+    req = urllib.request.Request(SIDRA, headers={"User-Agent": "Mozilla/5.0 (estudardegraca.com.br)"})
+    dados = json.load(urllib.request.urlopen(req, timeout=60))
+    out = []
+    for r in dados[1:]:
+        # o nome do município vem como «Guarulhos - SP» (normalmente em D1N; procura-se nas outras colunas por segurança)
+        nome = next((v for k, v in r.items() if k.endswith("N") and re.search(r" - [A-Z]{2}$", str(v))), "")
+        if " - " not in nome or not str(r.get("V", "")).isdigit():
+            continue
+        cidade, uf = nome.rsplit(" - ", 1)
+        if uf in SIGLAS:
+            out.append({"cidade": cidade.strip(), "uf": uf, "populacao": int(r["V"])})
+    out.sort(key=lambda x: -x["populacao"])
+    out = out[:300]
+    with open(POP, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    return out
+
+
+def main():
+    try:
+        pop = populacao()
+    except Exception as e:  # noqa: BLE001
+        print(f"Cobertura: não consegui ler a população do IBGE ({type(e).__name__}); nada feito.")
+        return 0
+    cursos = json.load(open(os.path.join(RAIZ, "docs", "dados", "cursos.json"), encoding="utf-8"))["cursos"]
+    hoje = datetime.date.today().isoformat()
+    conta = {}
+    for c in cursos:
+        if c.get("so_futuro") or paginas_lugar.online_nacional(c) or not str(c.get("local", "")).startswith("BR-"):
+            continue
+        uf = c["local"][3:5]
+        for cid in paginas_lugar.cidades_do_curso(c, hoje):
+            conta[(uf, norm(cid))] = conta.get((uf, norm(cid)), 0) + 1
+    tabela = []
+    for i, m in enumerate(pop[:TOP], 1):
+        n = conta.get((m["uf"], norm(m["cidade"])), 0)
+        tabela.append({"posicao": i, "cidade": m["cidade"], "uf": m["uf"], "populacao": m["populacao"], "cursos_presenciais": n})
+    fracas = [t for t in tabela if t["cursos_presenciais"] < LIMIAR]
+    with open(SAIDA, "w", encoding="utf-8") as f:
+        json.dump({"atualizado": hoje, "limiar": LIMIAR, "cidades": tabela}, f, ensure_ascii=False, indent=1)
+    lista = "; ".join(f"{t['cidade']} ({t['uf']}): {t['cursos_presenciais']}" for t in fracas)
+    print(f"Cobertura: das {TOP} maiores cidades, {len(fracas)} têm menos de {LIMIAR} cursos presenciais abertos"
+          + (f": {lista}." if fracas else "."))
+    if fracas and os.environ.get("GOOGLE_CREDENTIALS"):
+        try:
+            from base import PENDENCIAS, Base, registar_pendencia, sim
+            base = Base()
+            problema = f"Cobertura: {len(fracas)} das {TOP} maiores cidades com menos de {LIMIAR} cursos presenciais abertos."
+            verificar = "Procurar fontes para estas cidades (Senac, SENAI, prefeitura, programas do estado): " + lista
+            abertas = [r for r in base.tabela(PENDENCIAS) if not sim(r.get("Feito")) and (r.get("Link 1") or "") == LINK]
+            if abertas:  # uma só pendência, com a lista do dia
+                base.atualizar(PENDENCIAS, [(abertas[0]["_linha"], {"Problema": problema, "O que verificar": verificar[:500],
+                                                                    "Visto pela última vez": hoje})])
+            else:
+                registar_pendencia(base, problema, verificar, LINK, origem="cobertura.py")
+            base.guardar()
+        except Exception as e:  # noqa: BLE001
+            print(f"Cobertura: não consegui registar a pendência ({type(e).__name__}).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

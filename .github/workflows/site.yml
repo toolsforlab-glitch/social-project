@@ -56,6 +56,9 @@ jobs:
 
       - name: Gerar o site a partir da planilha
         run: cd scripts && python3 construir_site.py
+      - name: Cobertura das 100 maiores cidades (só avisa, com uma pendência; nunca falha)
+        timeout-minutes: 5
+        run: cd scripts && python3 cobertura.py || true
       - name: Auditoria dos requisitos (repetições, termos técnicos, texto cortado; só avisa)
         run: node scripts/auditar_requisitos.js || true
       - name: Testar o site antes de publicar (lista de cursos num navegador simulado; se falhar, não publica)

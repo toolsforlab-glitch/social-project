@@ -46,10 +46,18 @@
       r.carga = ic >= 0 ? ((L[ic].match(/(\d+)\s*h/) || [])[1] || "") : "";
       if (ic >= 0) {
         r.cidade = L[ic + 1] || "";
-        const m = (L[ic + 2] || "").match(/(\d{2}\/\d{2}\/\d{4})\s*a\s*(\d{2}\/\d{2}\/\d{4})/);
+        // 2/12/2026: 60 de 209 turmas vieram sem datas (a linha das datas nem sempre é a segunda depois da carga):
+        // procura a primeira «dd/mm/aaaa a dd/mm/aaaa» nas 8 linhas seguintes, e o horário e os dias logo depois.
+        let id = -1, m = null;
+        for (let k = ic + 1; k <= ic + 8 && k < L.length; k++) {
+          m = L[k].match(/(\d{2}\/\d{2}\/\d{4})\s*(?:a|até|-)\s*(\d{2}\/\d{2}\/\d{4})/);
+          if (m) { id = k; break; }
+        }
         r.ini = m ? m[1] : ""; r.fim = m ? m[2] : "";
-        r.horario = /\d{1,2}h/.test(L[ic + 3] || "") ? L[ic + 3] : "";
-        r.dias = /\b(seg|ter|qua|qui|sex|sáb|sab|dom)\b/i.test(L[ic + 4] || "") ? L[ic + 4] : "";
+        const base = id >= 0 ? id : ic + 2;
+        r.horario = /\d{1,2}h/.test(L[base + 1] || "") ? L[base + 1] : "";
+        r.dias = /\b(seg|ter|qua|qui|sex|sáb|sab|dom)\b/i.test(L[base + 2] || "") ? L[base + 2] : "";
+        r.amostra = id >= 0 ? "" : L.slice(ic, ic + 9).join(" / ");
       }
       const it = at(/^trocar cidade$/);
       r.unidade = it > 0 ? L[it - 1] : "";
@@ -77,8 +85,8 @@
       return r;
     }
 
-    const saida = ["#LIDO|" + hoje];
-    let gratis = "";
+    const saida = ["#LIDO|" + hoje + "|busca=" + lista.length];
+    let gratis = "", amostras = 0;
     let i = 0;
     async function trabalhador() {
       while (i < lista.length) {
@@ -92,16 +100,18 @@
             r = ler(h);
           }
           if (r.gratis && !gratis) gratis = r.gratis;
+          if (!r.titulo) saida.push(["#FALHA", uep, tc, "sem título depois de 3 tentativas"].join("|"));
+          if (r.titulo && r.amostra && amostras < 5) { amostras++; saida.push(["#SEMDATA", uep, tc, limpa(r.amostra)].join("|")); }
           if (r.titulo) {
             saida.push(["T", uep, tc, r.titulo, r.unidade, r.cidade, r.ini, r.fim, r.horario, r.dias, r.carga, r.vagas,
               r.de || "", r.ate || "", r.cursoPsg, r.presencial, r.indisp, r.req].map(limpa).join("|"));
           }
-        } catch (e) { /* turma que não abriu: fica de fora nesta leitura */ }
+        } catch (e) { saida.push(["#FALHA", uep, tc, limpa(e && e.message || e)].join("|")); }
         P.n++;
         await new Promise(r => setTimeout(r, 150));
       }
     }
-    await Promise.all([trabalhador(), trabalhador(), trabalhador()]);
+    await Promise.all([trabalhador(), trabalhador()]);  // 2 em paralelo (2/12/2026: menos pedidos ao mesmo tempo, para não perder turmas)
     saida.splice(1, 0, "#GRATIS|" + limpa(gratis));
     window.__saida = saida.join("\n");
     await fetch("/cursos/?uep=0", { credentials: "include" });

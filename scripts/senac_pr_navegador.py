@@ -52,6 +52,9 @@ def titulo_bonito(t):
                     for i, p in enumerate(t.lower().split(" ")))
 
 
+DIAG = {"busca": None, "falhas": 0}  # diagnóstico da leitura (2/12/2026): turmas na busca e páginas que não abriram
+
+
 def ler():
     if not os.path.exists(FICHEIRO):
         return None
@@ -62,6 +65,10 @@ def ler():
         p = [x.strip() for x in linha.split("|")]
         if p[0] == "#LIDO" and len(p) > 1:
             lido = p[1]
+            m = re.search(r"busca=(\d+)", linha)
+            DIAG["busca"] = int(m.group(1)) if m else None
+        elif p[0] == "#FALHA":
+            DIAG["falhas"] += 1
         elif p[0] == "#GRATIS":
             gratis = "|".join(p[1:])
         elif p[0] == "T" and len(p) >= 18:
@@ -95,7 +102,10 @@ def main():
         base.guardar()
         return 0
     gratuito = citacao_valida(FRASE_GRATIS, texto_gratis)
-    print(f"Senac PR: leitura do Chrome de {dia}: {len(turmas)} turmas; gratuidade {'conferida' if gratuito else 'NÃO conferida'}.")
+    sem_datas = sum(1 for t in turmas if not t.get("ini"))
+    print(f"Senac PR: leitura do Chrome de {dia}: {len(turmas)} turmas"
+          + (f" de {DIAG['busca']} na busca ({DIAG['falhas']} páginas não abriram)" if DIAG["busca"] else "")
+          + f"; {sem_datas} sem datas de aula; gratuidade {'conferida' if gratuito else 'NÃO conferida'}.")
     if len(turmas) < 20:
         print("Senac PR: poucas turmas na leitura; nada alterado.")
         return 0

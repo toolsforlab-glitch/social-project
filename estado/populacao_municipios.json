@@ -1,0 +1,1502 @@
+[
+ {
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "populacao": 11451999
+ },
+ {
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "populacao": 6211223
+ },
+ {
+  "cidade": "Brasília",
+  "uf": "DF",
+  "populacao": 2817381
+ },
+ {
+  "cidade": "Fortaleza",
+  "uf": "CE",
+  "populacao": 2428708
+ },
+ {
+  "cidade": "Salvador",
+  "uf": "BA",
+  "populacao": 2417678
+ },
+ {
+  "cidade": "Belo Horizonte",
+  "uf": "MG",
+  "populacao": 2315560
+ },
+ {
+  "cidade": "Manaus",
+  "uf": "AM",
+  "populacao": 2063689
+ },
+ {
+  "cidade": "Curitiba",
+  "uf": "PR",
+  "populacao": 1773718
+ },
+ {
+  "cidade": "Recife",
+  "uf": "PE",
+  "populacao": 1488920
+ },
+ {
+  "cidade": "Goiânia",
+  "uf": "GO",
+  "populacao": 1437366
+ },
+ {
+  "cidade": "Porto Alegre",
+  "uf": "RS",
+  "populacao": 1332845
+ },
+ {
+  "cidade": "Belém",
+  "uf": "PA",
+  "populacao": 1303403
+ },
+ {
+  "cidade": "Guarulhos",
+  "uf": "SP",
+  "populacao": 1291771
+ },
+ {
+  "cidade": "Campinas",
+  "uf": "SP",
+  "populacao": 1139047
+ },
+ {
+  "cidade": "São Luís",
+  "uf": "MA",
+  "populacao": 1037775
+ },
+ {
+  "cidade": "Maceió",
+  "uf": "AL",
+  "populacao": 957916
+ },
+ {
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "populacao": 898100
+ },
+ {
+  "cidade": "São Gonçalo",
+  "uf": "RJ",
+  "populacao": 896744
+ },
+ {
+  "cidade": "Teresina",
+  "uf": "PI",
+  "populacao": 866300
+ },
+ {
+  "cidade": "João Pessoa",
+  "uf": "PB",
+  "populacao": 833932
+ },
+ {
+  "cidade": "São Bernardo do Campo",
+  "uf": "SP",
+  "populacao": 810729
+ },
+ {
+  "cidade": "Duque de Caxias",
+  "uf": "RJ",
+  "populacao": 808161
+ },
+ {
+  "cidade": "Nova Iguaçu",
+  "uf": "RJ",
+  "populacao": 785867
+ },
+ {
+  "cidade": "Natal",
+  "uf": "RN",
+  "populacao": 751300
+ },
+ {
+  "cidade": "Santo André",
+  "uf": "SP",
+  "populacao": 748919
+ },
+ {
+  "cidade": "Osasco",
+  "uf": "SP",
+  "populacao": 728615
+ },
+ {
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "populacao": 723682
+ },
+ {
+  "cidade": "Uberlândia",
+  "uf": "MG",
+  "populacao": 713224
+ },
+ {
+  "cidade": "Ribeirão Preto",
+  "uf": "SP",
+  "populacao": 698642
+ },
+ {
+  "cidade": "São José dos Campos",
+  "uf": "SP",
+  "populacao": 697054
+ },
+ {
+  "cidade": "Cuiabá",
+  "uf": "MT",
+  "populacao": 650877
+ },
+ {
+  "cidade": "Jaboatão dos Guararapes",
+  "uf": "PE",
+  "populacao": 644037
+ },
+ {
+  "cidade": "Contagem",
+  "uf": "MG",
+  "populacao": 621863
+ },
+ {
+  "cidade": "Joinville",
+  "uf": "SC",
+  "populacao": 616317
+ },
+ {
+  "cidade": "Feira de Santana",
+  "uf": "BA",
+  "populacao": 616272
+ },
+ {
+  "cidade": "Aracaju",
+  "uf": "SE",
+  "populacao": 602757
+ },
+ {
+  "cidade": "Londrina",
+  "uf": "PR",
+  "populacao": 555965
+ },
+ {
+  "cidade": "Juiz de Fora",
+  "uf": "MG",
+  "populacao": 540756
+ },
+ {
+  "cidade": "Florianópolis",
+  "uf": "SC",
+  "populacao": 537211
+ },
+ {
+  "cidade": "Aparecida de Goiânia",
+  "uf": "GO",
+  "populacao": 527796
+ },
+ {
+  "cidade": "Serra",
+  "uf": "ES",
+  "populacao": 520653
+ },
+ {
+  "cidade": "Campos dos Goytacazes",
+  "uf": "RJ",
+  "populacao": 483540
+ },
+ {
+  "cidade": "Belford Roxo",
+  "uf": "RJ",
+  "populacao": 483087
+ },
+ {
+  "cidade": "Niterói",
+  "uf": "RJ",
+  "populacao": 481749
+ },
+ {
+  "cidade": "São José do Rio Preto",
+  "uf": "SP",
+  "populacao": 480393
+ },
+ {
+  "cidade": "Ananindeua",
+  "uf": "PA",
+  "populacao": 478778
+ },
+ {
+  "cidade": "Vila Velha",
+  "uf": "ES",
+  "populacao": 467722
+ },
+ {
+  "cidade": "Caxias do Sul",
+  "uf": "RS",
+  "populacao": 463501
+ },
+ {
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "populacao": 460434
+ },
+ {
+  "cidade": "Mogi das Cruzes",
+  "uf": "SP",
+  "populacao": 451505
+ },
+ {
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "populacao": 443221
+ },
+ {
+  "cidade": "Macapá",
+  "uf": "AP",
+  "populacao": 442933
+ },
+ {
+  "cidade": "São João de Meriti",
+  "uf": "RJ",
+  "populacao": 440962
+ },
+ {
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "populacao": 423323
+ },
+ {
+  "cidade": "Campina Grande",
+  "uf": "PB",
+  "populacao": 419379
+ },
+ {
+  "cidade": "Santos",
+  "uf": "SP",
+  "populacao": 418608
+ },
+ {
+  "cidade": "Mauá",
+  "uf": "SP",
+  "populacao": 418261
+ },
+ {
+  "cidade": "Montes Claros",
+  "uf": "MG",
+  "populacao": 414240
+ },
+ {
+  "cidade": "Boa Vista",
+  "uf": "RR",
+  "populacao": 413486
+ },
+ {
+  "cidade": "Betim",
+  "uf": "MG",
+  "populacao": 411846
+ },
+ {
+  "cidade": "Maringá",
+  "uf": "PR",
+  "populacao": 409657
+ },
+ {
+  "cidade": "Anápolis",
+  "uf": "GO",
+  "populacao": 398869
+ },
+ {
+  "cidade": "Diadema",
+  "uf": "SP",
+  "populacao": 393237
+ },
+ {
+  "cidade": "Carapicuíba",
+  "uf": "SP",
+  "populacao": 386984
+ },
+ {
+  "cidade": "Petrolina",
+  "uf": "PE",
+  "populacao": 386791
+ },
+ {
+  "cidade": "Bauru",
+  "uf": "SP",
+  "populacao": 379146
+ },
+ {
+  "cidade": "Caruaru",
+  "uf": "PE",
+  "populacao": 378048
+ },
+ {
+  "cidade": "Vitória da Conquista",
+  "uf": "BA",
+  "populacao": 370879
+ },
+ {
+  "cidade": "Itaquaquecetuba",
+  "uf": "SP",
+  "populacao": 369275
+ },
+ {
+  "cidade": "Rio Branco",
+  "uf": "AC",
+  "populacao": 364756
+ },
+ {
+  "cidade": "Blumenau",
+  "uf": "SC",
+  "populacao": 361261
+ },
+ {
+  "cidade": "Ponta Grossa",
+  "uf": "PR",
+  "populacao": 358371
+ },
+ {
+  "cidade": "Caucaia",
+  "uf": "CE",
+  "populacao": 355679
+ },
+ {
+  "cidade": "Cariacica",
+  "uf": "ES",
+  "populacao": 353491
+ },
+ {
+  "cidade": "Franca",
+  "uf": "SP",
+  "populacao": 352536
+ },
+ {
+  "cidade": "Olinda",
+  "uf": "PE",
+  "populacao": 349976
+ },
+ {
+  "cidade": "Praia Grande",
+  "uf": "SP",
+  "populacao": 349935
+ },
+ {
+  "cidade": "Cascavel",
+  "uf": "PR",
+  "populacao": 348051
+ },
+ {
+  "cidade": "Canoas",
+  "uf": "RS",
+  "populacao": 347657
+ },
+ {
+  "cidade": "Paulista",
+  "uf": "PE",
+  "populacao": 342167
+ },
+ {
+  "cidade": "Uberaba",
+  "uf": "MG",
+  "populacao": 337836
+ },
+ {
+  "cidade": "Santarém",
+  "uf": "PA",
+  "populacao": 331942
+ },
+ {
+  "cidade": "São Vicente",
+  "uf": "SP",
+  "populacao": 329911
+ },
+ {
+  "cidade": "Ribeirão das Neves",
+  "uf": "MG",
+  "populacao": 329794
+ },
+ {
+  "cidade": "São José dos Pinhais",
+  "uf": "PR",
+  "populacao": 329628
+ },
+ {
+  "cidade": "Pelotas",
+  "uf": "RS",
+  "populacao": 325685
+ },
+ {
+  "cidade": "Vitória",
+  "uf": "ES",
+  "populacao": 322869
+ },
+ {
+  "cidade": "Barueri",
+  "uf": "SP",
+  "populacao": 316473
+ },
+ {
+  "cidade": "Taubaté",
+  "uf": "SP",
+  "populacao": 310739
+ },
+ {
+  "cidade": "Suzano",
+  "uf": "SP",
+  "populacao": 307429
+ },
+ {
+  "cidade": "Palmas",
+  "uf": "TO",
+  "populacao": 302692
+ },
+ {
+  "cidade": "Camaçari",
+  "uf": "BA",
+  "populacao": 300372
+ },
+ {
+  "cidade": "Várzea Grande",
+  "uf": "MT",
+  "populacao": 300078
+ },
+ {
+  "cidade": "Limeira",
+  "uf": "SP",
+  "populacao": 291869
+ },
+ {
+  "cidade": "Guarujá",
+  "uf": "SP",
+  "populacao": 287634
+ },
+ {
+  "cidade": "Juazeiro do Norte",
+  "uf": "CE",
+  "populacao": 286120
+ },
+ {
+  "cidade": "Foz do Iguaçu",
+  "uf": "PR",
+  "populacao": 285415
+ },
+ {
+  "cidade": "Sumaré",
+  "uf": "SP",
+  "populacao": 279545
+ },
+ {
+  "cidade": "Petrópolis",
+  "uf": "RJ",
+  "populacao": 278881
+ },
+ {
+  "cidade": "Cotia",
+  "uf": "SP",
+  "populacao": 274413
+ },
+ {
+  "cidade": "Taboão da Serra",
+  "uf": "SP",
+  "populacao": 273542
+ },
+ {
+  "cidade": "Imperatriz",
+  "uf": "MA",
+  "populacao": 273110
+ },
+ {
+  "cidade": "Santa Maria",
+  "uf": "RS",
+  "populacao": 271735
+ },
+ {
+  "cidade": "São José",
+  "uf": "SC",
+  "populacao": 270299
+ },
+ {
+  "cidade": "Parauapebas",
+  "uf": "PA",
+  "populacao": 267836
+ },
+ {
+  "cidade": "Marabá",
+  "uf": "PA",
+  "populacao": 266533
+ },
+ {
+  "cidade": "Gravataí",
+  "uf": "RS",
+  "populacao": 265074
+ },
+ {
+  "cidade": "Mossoró",
+  "uf": "RN",
+  "populacao": 264577
+ },
+ {
+  "cidade": "Itajaí",
+  "uf": "SC",
+  "populacao": 264054
+ },
+ {
+  "cidade": "Volta Redonda",
+  "uf": "RJ",
+  "populacao": 261563
+ },
+ {
+  "cidade": "Governador Valadares",
+  "uf": "MG",
+  "populacao": 257171
+ },
+ {
+  "cidade": "Indaiatuba",
+  "uf": "SP",
+  "populacao": 255748
+ },
+ {
+  "cidade": "São Carlos",
+  "uf": "SP",
+  "populacao": 254857
+ },
+ {
+  "cidade": "Chapecó",
+  "uf": "SC",
+  "populacao": 254785
+ },
+ {
+  "cidade": "Parnamirim",
+  "uf": "RN",
+  "populacao": 252716
+ },
+ {
+  "cidade": "Embu das Artes",
+  "uf": "SP",
+  "populacao": 250691
+ },
+ {
+  "cidade": "Macaé",
+  "uf": "RJ",
+  "populacao": 246391
+ },
+ {
+  "cidade": "Rondonópolis",
+  "uf": "MT",
+  "populacao": 244911
+ },
+ {
+  "cidade": "São José de Ribamar",
+  "uf": "MA",
+  "populacao": 244579
+ },
+ {
+  "cidade": "Dourados",
+  "uf": "MS",
+  "populacao": 243367
+ },
+ {
+  "cidade": "Araraquara",
+  "uf": "SP",
+  "populacao": 242228
+ },
+ {
+  "cidade": "Jacareí",
+  "uf": "SP",
+  "populacao": 240275
+ },
+ {
+  "cidade": "Juazeiro",
+  "uf": "BA",
+  "populacao": 237821
+ },
+ {
+  "cidade": "Marília",
+  "uf": "SP",
+  "populacao": 237627
+ },
+ {
+  "cidade": "Americana",
+  "uf": "SP",
+  "populacao": 237240
+ },
+ {
+  "cidade": "Hortolândia",
+  "uf": "SP",
+  "populacao": 236641
+ },
+ {
+  "cidade": "Arapiraca",
+  "uf": "AL",
+  "populacao": 234696
+ },
+ {
+  "cidade": "Maracanaú",
+  "uf": "CE",
+  "populacao": 234509
+ },
+ {
+  "cidade": "Itapevi",
+  "uf": "SP",
+  "populacao": 232297
+ },
+ {
+  "cidade": "Colombo",
+  "uf": "PR",
+  "populacao": 232212
+ },
+ {
+  "cidade": "Divinópolis",
+  "uf": "MG",
+  "populacao": 231091
+ },
+ {
+  "cidade": "Magé",
+  "uf": "RJ",
+  "populacao": 228127
+ },
+ {
+  "cidade": "Ipatinga",
+  "uf": "MG",
+  "populacao": 227731
+ },
+ {
+  "cidade": "Novo Hamburgo",
+  "uf": "RS",
+  "populacao": 227646
+ },
+ {
+  "cidade": "Sete Lagoas",
+  "uf": "MG",
+  "populacao": 227397
+ },
+ {
+  "cidade": "Rio Verde",
+  "uf": "GO",
+  "populacao": 225696
+ },
+ {
+  "cidade": "Águas Lindas de Goiás",
+  "uf": "GO",
+  "populacao": 225693
+ },
+ {
+  "cidade": "Presidente Prudente",
+  "uf": "SP",
+  "populacao": 225668
+ },
+ {
+  "cidade": "Itaboraí",
+  "uf": "RJ",
+  "populacao": 224267
+ },
+ {
+  "cidade": "Viamão",
+  "uf": "RS",
+  "populacao": 224112
+ },
+ {
+  "cidade": "Palhoça",
+  "uf": "SC",
+  "populacao": 222598
+ },
+ {
+  "cidade": "Cabo Frio",
+  "uf": "RJ",
+  "populacao": 222161
+ },
+ {
+  "cidade": "Santa Luzia",
+  "uf": "MG",
+  "populacao": 219132
+ },
+ {
+  "cidade": "São Leopoldo",
+  "uf": "RS",
+  "populacao": 217409
+ },
+ {
+  "cidade": "Criciúma",
+  "uf": "SC",
+  "populacao": 214493
+ },
+ {
+  "cidade": "Luziânia",
+  "uf": "GO",
+  "populacao": 209129
+ },
+ {
+  "cidade": "Passo Fundo",
+  "uf": "RS",
+  "populacao": 206215
+ },
+ {
+  "cidade": "Cabo de Santo Agostinho",
+  "uf": "PE",
+  "populacao": 203440
+ },
+ {
+  "cidade": "Lauro de Freitas",
+  "uf": "BA",
+  "populacao": 203331
+ },
+ {
+  "cidade": "Sobral",
+  "uf": "CE",
+  "populacao": 203023
+ },
+ {
+  "cidade": "Rio Claro",
+  "uf": "SP",
+  "populacao": 201418
+ },
+ {
+  "cidade": "Araçatuba",
+  "uf": "SP",
+  "populacao": 200124
+ },
+ {
+  "cidade": "Valparaíso de Goiás",
+  "uf": "GO",
+  "populacao": 198861
+ },
+ {
+  "cidade": "Maricá",
+  "uf": "RJ",
+  "populacao": 197277
+ },
+ {
+  "cidade": "Sinop",
+  "uf": "MT",
+  "populacao": 196312
+ },
+ {
+  "cidade": "Nossa Senhora do Socorro",
+  "uf": "SE",
+  "populacao": 192330
+ },
+ {
+  "cidade": "Castanhal",
+  "uf": "PA",
+  "populacao": 192256
+ },
+ {
+  "cidade": "Rio Grande",
+  "uf": "RS",
+  "populacao": 191900
+ },
+ {
+  "cidade": "Nova Friburgo",
+  "uf": "RJ",
+  "populacao": 189939
+ },
+ {
+  "cidade": "Alvorada",
+  "uf": "RS",
+  "populacao": 187315
+ },
+ {
+  "cidade": "Itabuna",
+  "uf": "BA",
+  "populacao": 186708
+ },
+ {
+  "cidade": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "populacao": 185786
+ },
+ {
+  "cidade": "Santa Bárbara d'Oeste",
+  "uf": "SP",
+  "populacao": 183347
+ },
+ {
+  "cidade": "Jaraguá do Sul",
+  "uf": "SC",
+  "populacao": 182660
+ },
+ {
+  "cidade": "Guarapuava",
+  "uf": "PR",
+  "populacao": 182093
+ },
+ {
+  "cidade": "Ferraz de Vasconcelos",
+  "uf": "SP",
+  "populacao": 179198
+ },
+ {
+  "cidade": "Ilhéus",
+  "uf": "BA",
+  "populacao": 178649
+ },
+ {
+  "cidade": "Bragança Paulista",
+  "uf": "SP",
+  "populacao": 176811
+ },
+ {
+  "cidade": "Timon",
+  "uf": "MA",
+  "populacao": 174465
+ },
+ {
+  "cidade": "Araguaína",
+  "uf": "TO",
+  "populacao": 171301
+ },
+ {
+  "cidade": "Ibirité",
+  "uf": "MG",
+  "populacao": 170537
+ },
+ {
+  "cidade": "Barra Mansa",
+  "uf": "RJ",
+  "populacao": 169894
+ },
+ {
+  "cidade": "Porto Seguro",
+  "uf": "BA",
+  "populacao": 168326
+ },
+ {
+  "cidade": "Itu",
+  "uf": "SP",
+  "populacao": 168240
+ },
+ {
+  "cidade": "Angra dos Reis",
+  "uf": "RJ",
+  "populacao": 167434
+ },
+ {
+  "cidade": "Mesquita",
+  "uf": "RJ",
+  "populacao": 167127
+ },
+ {
+  "cidade": "Linhares",
+  "uf": "ES",
+  "populacao": 166786
+ },
+ {
+  "cidade": "São Caetano do Sul",
+  "uf": "SP",
+  "populacao": 165655
+ },
+ {
+  "cidade": "Pindamonhangaba",
+  "uf": "SP",
+  "populacao": 165428
+ },
+ {
+  "cidade": "Francisco Morato",
+  "uf": "SP",
+  "populacao": 165139
+ },
+ {
+  "cidade": "Teresópolis",
+  "uf": "RJ",
+  "populacao": 165123
+ },
+ {
+  "cidade": "Lages",
+  "uf": "SC",
+  "populacao": 164981
+ },
+ {
+  "cidade": "Poços de Caldas",
+  "uf": "MG",
+  "populacao": 163742
+ },
+ {
+  "cidade": "Parnaíba",
+  "uf": "PI",
+  "populacao": 162159
+ },
+ {
+  "cidade": "Barreiras",
+  "uf": "BA",
+  "populacao": 159734
+ },
+ {
+  "cidade": "Patos de Minas",
+  "uf": "MG",
+  "populacao": 159235
+ },
+ {
+  "cidade": "Jequié",
+  "uf": "BA",
+  "populacao": 158813
+ },
+ {
+  "cidade": "Atibaia",
+  "uf": "SP",
+  "populacao": 158647
+ },
+ {
+  "cidade": "Itapecerica da Serra",
+  "uf": "SP",
+  "populacao": 158522
+ },
+ {
+  "cidade": "Abaetetuba",
+  "uf": "PA",
+  "populacao": 158188
+ },
+ {
+  "cidade": "Itapetininga",
+  "uf": "SP",
+  "populacao": 157790
+ },
+ {
+  "cidade": "Caxias",
+  "uf": "MA",
+  "populacao": 156973
+ },
+ {
+  "cidade": "Rio das Ostras",
+  "uf": "RJ",
+  "populacao": 156491
+ },
+ {
+  "cidade": "Senador Canedo",
+  "uf": "GO",
+  "populacao": 155635
+ },
+ {
+  "cidade": "Santana de Parnaíba",
+  "uf": "SP",
+  "populacao": 154105
+ },
+ {
+  "cidade": "Mogi Guaçu",
+  "uf": "SP",
+  "populacao": 153658
+ },
+ {
+  "cidade": "Pouso Alegre",
+  "uf": "MG",
+  "populacao": 152217
+ },
+ {
+  "cidade": "Araucária",
+  "uf": "PR",
+  "populacao": 151666
+ },
+ {
+  "cidade": "Alagoinhas",
+  "uf": "BA",
+  "populacao": 151055
+ },
+ {
+  "cidade": "Toledo",
+  "uf": "PR",
+  "populacao": 150470
+ },
+ {
+  "cidade": "Santa Rita",
+  "uf": "PB",
+  "populacao": 149910
+ },
+ {
+  "cidade": "Fazenda Rio Grande",
+  "uf": "PR",
+  "populacao": 148873
+ },
+ {
+  "cidade": "Camaragibe",
+  "uf": "PE",
+  "populacao": 147771
+ },
+ {
+  "cidade": "Nilópolis",
+  "uf": "RJ",
+  "populacao": 146774
+ },
+ {
+  "cidade": "Paranaguá",
+  "uf": "PR",
+  "populacao": 145829
+ },
+ {
+  "cidade": "Paço do Lumiar",
+  "uf": "MA",
+  "populacao": 145643
+ },
+ {
+  "cidade": "Teixeira de Freitas",
+  "uf": "BA",
+  "populacao": 145216
+ },
+ {
+  "cidade": "Botucatu",
+  "uf": "SP",
+  "populacao": 145155
+ },
+ {
+  "cidade": "Franco da Rocha",
+  "uf": "SP",
+  "populacao": 144849
+ },
+ {
+  "cidade": "Garanhuns",
+  "uf": "PE",
+  "populacao": 142506
+ },
+ {
+  "cidade": "Trindade",
+  "uf": "GO",
+  "populacao": 142431
+ },
+ {
+  "cidade": "Brusque",
+  "uf": "SC",
+  "populacao": 141385
+ },
+ {
+  "cidade": "Queimados",
+  "uf": "RJ",
+  "populacao": 140523
+ },
+ {
+  "cidade": "Balneário Camboriú",
+  "uf": "SC",
+  "populacao": 139155
+ },
+ {
+  "cidade": "Teófilo Otoni",
+  "uf": "MG",
+  "populacao": 137418
+ },
+ {
+  "cidade": "Varginha",
+  "uf": "MG",
+  "populacao": 136467
+ },
+ {
+  "cidade": "Campo Largo",
+  "uf": "PR",
+  "populacao": 136327
+ },
+ {
+  "cidade": "Cachoeirinha",
+  "uf": "RS",
+  "populacao": 136258
+ },
+ {
+  "cidade": "Caraguatatuba",
+  "uf": "SP",
+  "populacao": 134873
+ },
+ {
+  "cidade": "Salto",
+  "uf": "SP",
+  "populacao": 134319
+ },
+ {
+  "cidade": "Cametá",
+  "uf": "PA",
+  "populacao": 134184
+ },
+ {
+  "cidade": "Vitória de Santo Antão",
+  "uf": "PE",
+  "populacao": 134084
+ },
+ {
+  "cidade": "Jaú",
+  "uf": "SP",
+  "populacao": 133497
+ },
+ {
+  "cidade": "Santa Cruz do Sul",
+  "uf": "RS",
+  "populacao": 133230
+ },
+ {
+  "cidade": "Três Lagoas",
+  "uf": "MS",
+  "populacao": 132152
+ },
+ {
+  "cidade": "Sapucaia do Sul",
+  "uf": "RS",
+  "populacao": 132107
+ },
+ {
+  "cidade": "Conselheiro Lafaiete",
+  "uf": "MG",
+  "populacao": 131621
+ },
+ {
+  "cidade": "Itapipoca",
+  "uf": "CE",
+  "populacao": 131123
+ },
+ {
+  "cidade": "Crato",
+  "uf": "CE",
+  "populacao": 131050
+ },
+ {
+  "cidade": "Araras",
+  "uf": "SP",
+  "populacao": 130866
+ },
+ {
+  "cidade": "Apucarana",
+  "uf": "PR",
+  "populacao": 130134
+ },
+ {
+  "cidade": "Araruama",
+  "uf": "RJ",
+  "populacao": 129671
+ },
+ {
+  "cidade": "Resende",
+  "uf": "RJ",
+  "populacao": 129612
+ },
+ {
+  "cidade": "Sabará",
+  "uf": "MG",
+  "populacao": 129380
+ },
+ {
+  "cidade": "Vespasiano",
+  "uf": "MG",
+  "populacao": 129246
+ },
+ {
+  "cidade": "Votorantim",
+  "uf": "SP",
+  "populacao": 127923
+ },
+ {
+  "cidade": "Pinhais",
+  "uf": "PR",
+  "populacao": 127019
+ },
+ {
+  "cidade": "Sertãozinho",
+  "uf": "SP",
+  "populacao": 126887
+ },
+ {
+  "cidade": "Barcarena",
+  "uf": "PA",
+  "populacao": 126650
+ },
+ {
+  "cidade": "Valinhos",
+  "uf": "SP",
+  "populacao": 126373
+ },
+ {
+  "cidade": "Altamira",
+  "uf": "PA",
+  "populacao": 126279
+ },
+ {
+  "cidade": "Barbacena",
+  "uf": "MG",
+  "populacao": 125317
+ },
+ {
+  "cidade": "Guarapari",
+  "uf": "ES",
+  "populacao": 124656
+ },
+ {
+  "cidade": "Ji-Paraná",
+  "uf": "RO",
+  "populacao": 124333
+ },
+ {
+  "cidade": "Tatuí",
+  "uf": "SP",
+  "populacao": 123942
+ },
+ {
+  "cidade": "São Mateus",
+  "uf": "ES",
+  "populacao": 123752
+ },
+ {
+  "cidade": "Itaituba",
+  "uf": "PA",
+  "populacao": 123314
+ },
+ {
+  "cidade": "Bento Gonçalves",
+  "uf": "RS",
+  "populacao": 123151
+ },
+ {
+  "cidade": "Bragança",
+  "uf": "PA",
+  "populacao": 123082
+ },
+ {
+  "cidade": "Barretos",
+  "uf": "SP",
+  "populacao": 122485
+ },
+ {
+  "cidade": "Itatiba",
+  "uf": "SP",
+  "populacao": 121590
+ },
+ {
+  "cidade": "Colatina",
+  "uf": "ES",
+  "populacao": 120033
+ },
+ {
+  "cidade": "Almirante Tamandaré",
+  "uf": "PR",
+  "populacao": 119825
+ },
+ {
+  "cidade": "Arapongas",
+  "uf": "PR",
+  "populacao": 119138
+ },
+ {
+  "cidade": "Birigui",
+  "uf": "SP",
+  "populacao": 118979
+ },
+ {
+  "cidade": "Piraquara",
+  "uf": "PR",
+  "populacao": 118730
+ },
+ {
+  "cidade": "Sarandi",
+  "uf": "PR",
+  "populacao": 118455
+ },
+ {
+  "cidade": "Jandira",
+  "uf": "SP",
+  "populacao": 118045
+ },
+ {
+  "cidade": "Guaratinguetá",
+  "uf": "SP",
+  "populacao": 118044
+ },
+ {
+  "cidade": "Bagé",
+  "uf": "RS",
+  "populacao": 117938
+ },
+ {
+  "cidade": "Araguari",
+  "uf": "MG",
+  "populacao": 117808
+ },
+ {
+  "cidade": "Uruguaiana",
+  "uf": "RS",
+  "populacao": 117210
+ },
+ {
+  "cidade": "Umuarama",
+  "uf": "PR",
+  "populacao": 117095
+ },
+ {
+  "cidade": "Itaguaí",
+  "uf": "RJ",
+  "populacao": 116841
+ },
+ {
+  "cidade": "Formosa",
+  "uf": "GO",
+  "populacao": 115901
+ },
+ {
+  "cidade": "São Gonçalo do Amarante",
+  "uf": "RN",
+  "populacao": 115838
+ },
+ {
+  "cidade": "Catanduva",
+  "uf": "SP",
+  "populacao": 115791
+ },
+ {
+  "cidade": "Várzea Paulista",
+  "uf": "SP",
+  "populacao": 115771
+ },
+ {
+  "cidade": "Ribeirão Pires",
+  "uf": "SP",
+  "populacao": 115559
+ },
+ {
+  "cidade": "Igarassu",
+  "uf": "PE",
+  "populacao": 115196
+ },
+ {
+  "cidade": "Simões Filho",
+  "uf": "BA",
+  "populacao": 114559
+ },
+ {
+  "cidade": "Catalão",
+  "uf": "GO",
+  "populacao": 114427
+ },
+ {
+  "cidade": "Codó",
+  "uf": "MA",
+  "populacao": 114275
+ },
+ {
+  "cidade": "Eunápolis",
+  "uf": "BA",
+  "populacao": 113710
+ },
+ {
+  "cidade": "Itabira",
+  "uf": "MG",
+  "populacao": 113343
+ },
+ {
+  "cidade": "Paulo Afonso",
+  "uf": "BA",
+  "populacao": 112870
+ },
+ {
+  "cidade": "Cubatão",
+  "uf": "SP",
+  "populacao": 112476
+ },
+ {
+  "cidade": "Itanhaém",
+  "uf": "SP",
+  "populacao": 112476
+ },
+ {
+  "cidade": "Passos",
+  "uf": "MG",
+  "populacao": 111939
+ },
+ {
+  "cidade": "Marituba",
+  "uf": "PA",
+  "populacao": 111785
+ },
+ {
+  "cidade": "Nova Lima",
+  "uf": "MG",
+  "populacao": 111697
+ },
+ {
+  "cidade": "Araxá",
+  "uf": "MG",
+  "populacao": 111691
+ },
+ {
+  "cidade": "São Lourenço da Mata",
+  "uf": "PE",
+  "populacao": 111249
+ },
+ {
+  "cidade": "Sorriso",
+  "uf": "MT",
+  "populacao": 110635
+ },
+ {
+  "cidade": "Paulínia",
+  "uf": "SP",
+  "populacao": 110537
+ },
+ {
+  "cidade": "Tubarão",
+  "uf": "SC",
+  "populacao": 110088
+ },
+ {
+  "cidade": "Itumbiara",
+  "uf": "GO",
+  "populacao": 107970
+ },
+ {
+  "cidade": "Luís Eduardo Magalhães",
+  "uf": "BA",
+  "populacao": 107909
+ },
+ {
+  "cidade": "Santana",
+  "uf": "AP",
+  "populacao": 107618
+ },
+ {
+  "cidade": "Cambé",
+  "uf": "PR",
+  "populacao": 107208
+ },
+ {
+  "cidade": "Breves",
+  "uf": "PA",
+  "populacao": 106968
+ },
+ {
+  "cidade": "Açailândia",
+  "uf": "MA",
+  "populacao": 106550
+ },
+ {
+  "cidade": "Tangará da Serra",
+  "uf": "MT",
+  "populacao": 106434
+ },
+ {
+  "cidade": "Jataí",
+  "uf": "GO",
+  "populacao": 105729
+ },
+ {
+  "cidade": "Erechim",
+  "uf": "RS",
+  "populacao": 105705
+ },
+ {
+  "cidade": "Nova Serrana",
+  "uf": "MG",
+  "populacao": 105552
+ },
+ {
+  "cidade": "Paragominas",
+  "uf": "PA",
+  "populacao": 105550
+ },
+ {
+  "cidade": "Maranguape",
+  "uf": "CE",
+  "populacao": 105093
+ },
+ {
+  "cidade": "Planaltina",
+  "uf": "GO",
+  "populacao": 105031
+ },
+ {
+  "cidade": "Lavras",
+  "uf": "MG",
+  "populacao": 104761
+ }
+]

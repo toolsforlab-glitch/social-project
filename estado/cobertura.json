@@ -1,0 +1,706 @@
+{
+ "atualizado": "2026-12-02",
+ "limiar": 3,
+ "cidades": [
+  {
+   "posicao": 1,
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "populacao": 11451999,
+   "cursos_presenciais": 27
+  },
+  {
+   "posicao": 2,
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "populacao": 6211223,
+   "cursos_presenciais": 55
+  },
+  {
+   "posicao": 3,
+   "cidade": "Brasília",
+   "uf": "DF",
+   "populacao": 2817381,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 4,
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "populacao": 2428708,
+   "cursos_presenciais": 9
+  },
+  {
+   "posicao": 5,
+   "cidade": "Salvador",
+   "uf": "BA",
+   "populacao": 2417678,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 6,
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "populacao": 2315560,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 7,
+   "cidade": "Manaus",
+   "uf": "AM",
+   "populacao": 2063689,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 8,
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "populacao": 1773718,
+   "cursos_presenciais": 14
+  },
+  {
+   "posicao": 9,
+   "cidade": "Recife",
+   "uf": "PE",
+   "populacao": 1488920,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 10,
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "populacao": 1437366,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 11,
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "populacao": 1332845,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 12,
+   "cidade": "Belém",
+   "uf": "PA",
+   "populacao": 1303403,
+   "cursos_presenciais": 17
+  },
+  {
+   "posicao": 13,
+   "cidade": "Guarulhos",
+   "uf": "SP",
+   "populacao": 1291771,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 14,
+   "cidade": "Campinas",
+   "uf": "SP",
+   "populacao": 1139047,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 15,
+   "cidade": "São Luís",
+   "uf": "MA",
+   "populacao": 1037775,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 16,
+   "cidade": "Maceió",
+   "uf": "AL",
+   "populacao": 957916,
+   "cursos_presenciais": 18
+  },
+  {
+   "posicao": 17,
+   "cidade": "Campo Grande",
+   "uf": "MS",
+   "populacao": 898100,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 18,
+   "cidade": "São Gonçalo",
+   "uf": "RJ",
+   "populacao": 896744,
+   "cursos_presenciais": 18
+  },
+  {
+   "posicao": 19,
+   "cidade": "Teresina",
+   "uf": "PI",
+   "populacao": 866300,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 20,
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "populacao": 833932,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 21,
+   "cidade": "São Bernardo do Campo",
+   "uf": "SP",
+   "populacao": 810729,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 22,
+   "cidade": "Duque de Caxias",
+   "uf": "RJ",
+   "populacao": 808161,
+   "cursos_presenciais": 6
+  },
+  {
+   "posicao": 23,
+   "cidade": "Nova Iguaçu",
+   "uf": "RJ",
+   "populacao": 785867,
+   "cursos_presenciais": 11
+  },
+  {
+   "posicao": 24,
+   "cidade": "Natal",
+   "uf": "RN",
+   "populacao": 751300,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 25,
+   "cidade": "Santo André",
+   "uf": "SP",
+   "populacao": 748919,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 26,
+   "cidade": "Osasco",
+   "uf": "SP",
+   "populacao": 728615,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 27,
+   "cidade": "Sorocaba",
+   "uf": "SP",
+   "populacao": 723682,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 28,
+   "cidade": "Uberlândia",
+   "uf": "MG",
+   "populacao": 713224,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 29,
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "populacao": 698642,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 30,
+   "cidade": "São José dos Campos",
+   "uf": "SP",
+   "populacao": 697054,
+   "cursos_presenciais": 5
+  },
+  {
+   "posicao": 31,
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "populacao": 650877,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 32,
+   "cidade": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "populacao": 644037,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 33,
+   "cidade": "Contagem",
+   "uf": "MG",
+   "populacao": 621863,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 34,
+   "cidade": "Joinville",
+   "uf": "SC",
+   "populacao": 616317,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 35,
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "populacao": 616272,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 36,
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "populacao": 602757,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 37,
+   "cidade": "Londrina",
+   "uf": "PR",
+   "populacao": 555965,
+   "cursos_presenciais": 8
+  },
+  {
+   "posicao": 38,
+   "cidade": "Juiz de Fora",
+   "uf": "MG",
+   "populacao": 540756,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 39,
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "populacao": 537211,
+   "cursos_presenciais": 6
+  },
+  {
+   "posicao": 40,
+   "cidade": "Aparecida de Goiânia",
+   "uf": "GO",
+   "populacao": 527796,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 41,
+   "cidade": "Serra",
+   "uf": "ES",
+   "populacao": 520653,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 42,
+   "cidade": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "populacao": 483540,
+   "cursos_presenciais": 8
+  },
+  {
+   "posicao": 43,
+   "cidade": "Belford Roxo",
+   "uf": "RJ",
+   "populacao": 483087,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 44,
+   "cidade": "Niterói",
+   "uf": "RJ",
+   "populacao": 481749,
+   "cursos_presenciais": 18
+  },
+  {
+   "posicao": 45,
+   "cidade": "São José do Rio Preto",
+   "uf": "SP",
+   "populacao": 480393,
+   "cursos_presenciais": 6
+  },
+  {
+   "posicao": 46,
+   "cidade": "Ananindeua",
+   "uf": "PA",
+   "populacao": 478778,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 47,
+   "cidade": "Vila Velha",
+   "uf": "ES",
+   "populacao": 467722,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 48,
+   "cidade": "Caxias do Sul",
+   "uf": "RS",
+   "populacao": 463501,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 49,
+   "cidade": "Porto Velho",
+   "uf": "RO",
+   "populacao": 460434,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 50,
+   "cidade": "Mogi das Cruzes",
+   "uf": "SP",
+   "populacao": 451505,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 51,
+   "cidade": "Jundiaí",
+   "uf": "SP",
+   "populacao": 443221,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 52,
+   "cidade": "Macapá",
+   "uf": "AP",
+   "populacao": 442933,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 53,
+   "cidade": "São João de Meriti",
+   "uf": "RJ",
+   "populacao": 440962,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 54,
+   "cidade": "Piracicaba",
+   "uf": "SP",
+   "populacao": 423323,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 55,
+   "cidade": "Campina Grande",
+   "uf": "PB",
+   "populacao": 419379,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 56,
+   "cidade": "Santos",
+   "uf": "SP",
+   "populacao": 418608,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 57,
+   "cidade": "Mauá",
+   "uf": "SP",
+   "populacao": 418261,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 58,
+   "cidade": "Montes Claros",
+   "uf": "MG",
+   "populacao": 414240,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 59,
+   "cidade": "Boa Vista",
+   "uf": "RR",
+   "populacao": 413486,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 60,
+   "cidade": "Betim",
+   "uf": "MG",
+   "populacao": 411846,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 61,
+   "cidade": "Maringá",
+   "uf": "PR",
+   "populacao": 409657,
+   "cursos_presenciais": 13
+  },
+  {
+   "posicao": 62,
+   "cidade": "Anápolis",
+   "uf": "GO",
+   "populacao": 398869,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 63,
+   "cidade": "Diadema",
+   "uf": "SP",
+   "populacao": 393237,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 64,
+   "cidade": "Carapicuíba",
+   "uf": "SP",
+   "populacao": 386984,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 65,
+   "cidade": "Petrolina",
+   "uf": "PE",
+   "populacao": 386791,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 66,
+   "cidade": "Bauru",
+   "uf": "SP",
+   "populacao": 379146,
+   "cursos_presenciais": 8
+  },
+  {
+   "posicao": 67,
+   "cidade": "Caruaru",
+   "uf": "PE",
+   "populacao": 378048,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 68,
+   "cidade": "Vitória da Conquista",
+   "uf": "BA",
+   "populacao": 370879,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 69,
+   "cidade": "Itaquaquecetuba",
+   "uf": "SP",
+   "populacao": 369275,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 70,
+   "cidade": "Rio Branco",
+   "uf": "AC",
+   "populacao": 364756,
+   "cursos_presenciais": 8
+  },
+  {
+   "posicao": 71,
+   "cidade": "Blumenau",
+   "uf": "SC",
+   "populacao": 361261,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 72,
+   "cidade": "Ponta Grossa",
+   "uf": "PR",
+   "populacao": 358371,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 73,
+   "cidade": "Caucaia",
+   "uf": "CE",
+   "populacao": 355679,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 74,
+   "cidade": "Cariacica",
+   "uf": "ES",
+   "populacao": 353491,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 75,
+   "cidade": "Franca",
+   "uf": "SP",
+   "populacao": 352536,
+   "cursos_presenciais": 3
+  },
+  {
+   "posicao": 76,
+   "cidade": "Olinda",
+   "uf": "PE",
+   "populacao": 349976,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 77,
+   "cidade": "Praia Grande",
+   "uf": "SP",
+   "populacao": 349935,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 78,
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "populacao": 348051,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 79,
+   "cidade": "Canoas",
+   "uf": "RS",
+   "populacao": 347657,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 80,
+   "cidade": "Paulista",
+   "uf": "PE",
+   "populacao": 342167,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 81,
+   "cidade": "Uberaba",
+   "uf": "MG",
+   "populacao": 337836,
+   "cursos_presenciais": 7
+  },
+  {
+   "posicao": 82,
+   "cidade": "Santarém",
+   "uf": "PA",
+   "populacao": 331942,
+   "cursos_presenciais": 15
+  },
+  {
+   "posicao": 83,
+   "cidade": "São Vicente",
+   "uf": "SP",
+   "populacao": 329911,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 84,
+   "cidade": "Ribeirão das Neves",
+   "uf": "MG",
+   "populacao": 329794,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 85,
+   "cidade": "São José dos Pinhais",
+   "uf": "PR",
+   "populacao": 329628,
+   "cursos_presenciais": 2
+  },
+  {
+   "posicao": 86,
+   "cidade": "Pelotas",
+   "uf": "RS",
+   "populacao": 325685,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 87,
+   "cidade": "Vitória",
+   "uf": "ES",
+   "populacao": 322869,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 88,
+   "cidade": "Barueri",
+   "uf": "SP",
+   "populacao": 316473,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 89,
+   "cidade": "Taubaté",
+   "uf": "SP",
+   "populacao": 310739,
+   "cursos_presenciais": 4
+  },
+  {
+   "posicao": 90,
+   "cidade": "Suzano",
+   "uf": "SP",
+   "populacao": 307429,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 91,
+   "cidade": "Palmas",
+   "uf": "TO",
+   "populacao": 302692,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 92,
+   "cidade": "Camaçari",
+   "uf": "BA",
+   "populacao": 300372,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 93,
+   "cidade": "Várzea Grande",
+   "uf": "MT",
+   "populacao": 300078,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 94,
+   "cidade": "Limeira",
+   "uf": "SP",
+   "populacao": 291869,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 95,
+   "cidade": "Guarujá",
+   "uf": "SP",
+   "populacao": 287634,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 96,
+   "cidade": "Juazeiro do Norte",
+   "uf": "CE",
+   "populacao": 286120,
+   "cursos_presenciais": 0
+  },
+  {
+   "posicao": 97,
+   "cidade": "Foz do Iguaçu",
+   "uf": "PR",
+   "populacao": 285415,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 98,
+   "cidade": "Sumaré",
+   "uf": "SP",
+   "populacao": 279545,
+   "cursos_presenciais": 1
+  },
+  {
+   "posicao": 99,
+   "cidade": "Petrópolis",
+   "uf": "RJ",
+   "populacao": 278881,
+   "cursos_presenciais": 11
+  },
+  {
+   "posicao": 100,
+   "cidade": "Cotia",
+   "uf": "SP",
+   "populacao": 274413,
+   "cursos_presenciais": 0
+  }
+ ]
+}

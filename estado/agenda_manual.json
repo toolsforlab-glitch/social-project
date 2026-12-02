@@ -263,6 +263,30 @@
    "titulo": "Completar a aba «Divulgação» da planilha: secretaria estadual de educação e conselho estadual de educação de cada estado",
    "tarefa": "Pedido do responsável (1/12/2026): uma lista de divulgação com 3 ou 4 entidades de educação por estado, nos 27 estados. Já estão as 26 seccionais da Undime (undime.org.br/seccionais), os conselhos estaduais de educação de BA, CE e GO e as secretarias estaduais de educação de AC, AP, AM, BA, ES, GO, MA, MT, PB, PI, PR, RJ, SC e TO (estas 13 últimas, de 1/12/2026, foram achadas em resultados de pesquisa que mostravam o e-mail na página oficial: abrir cada fonte, confirmar o e-mail e escrever «página aberta em <data>» nas Notas; se o e-mail não estiver lá, dizer no relatório e não apagar a linha). Faltam as secretarias de AL, CE, DF, MG, MS, PA, PE, RN, RO, RR, RS, SE e SP (MG não publica e-mail na página Fale conosco, só formulário) e os conselhos dos estados que faltam. Em cada dia, completar 4 estados que faltam (por ordem alfabética da UF): a secretaria estadual de educação (de preferência o e-mail da coordenação de EJA; senão o do gabinete ou do atendimento ao público) e o conselho estadual de educação; no DF, a secretaria de educação e o conselho de educação do DF. Regras: só e-mails institucionais que a própria entidade publica para atendimento (nada de e-mails com nome de pessoa, nada de formulários), sempre com o link da página onde o e-mail aparece, aberta no dia (não vale só o resumo da pesquisa); colunas UF | Entidade | Tipo | E-mail | Fonte | Conferido em (data de hoje) | 1.º envio, Resposta, Não quer receber vazios | Notas. Escrever na primeira linha vazia da aba, sem mexer nas linhas existentes. Quando não houver e-mail publicado, uma linha com E-mail vazio e a nota «não publica e-mail» (para não procurar de novo). Adiar a data um dia até todos os estados estarem completos; no fim, marcar feito e dizer no relatório quantas linhas tem a aba. Nenhum e-mail é enviado por esta tarefa (regra T9).",
    "precisa_do_responsavel": false
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "Senac MG: descobrir no Chrome como a busca de cursos pede a lista (Programa Senac de Gratuidade)",
+   "tarefa": "Pedido do responsável (2/12/2026): cobrir MG. A busca de cursos do Senac em Minas (https://mg.senac.br/web/guest/buscar-cursos, filtro «Programa Senac de Gratuidade» = tipoDeGratuidade=2) lê a API /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2, que abre a partir do GitHub mas devolve 0 cursos sem os parâmetros certos (sonda de 2/12/2026). No Chrome, com a VPN, abrir a busca com o filtro PSG, ler os pedidos de rede (read_network_requests, padrão «listar-cursos») e anotar em «notas» o endereço completo e os nomes dos campos de um curso (título, cidade, unidade, datas, vagas). Com isso, o Claude monta o leitor senac_mg.py numa sessão com o responsável. Não criar cursos à mão a partir desta busca.",
+   "feito": "",
+   "notas": "",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "FAETEC (RJ): editais de cursos FIC 2027.1 (presencial e a distância)",
+   "tarefa": "Em 2026 a FAETEC abriu o edital FIC a distância a 08/01 (inscrições de 12 a 25/01, ordem de inscrição, 15 mil vagas, aberto a todo o Brasil) e o FIC presencial em julho (sorteio, vagas em todo o estado do RJ). Ver em https://www.faetec.rj.gov.br/concursos-selecoes/ e nas publicações se saíram os editais 2027.1; criar os cursos que cumprem as regras (I8: sorteio ou ordem de inscrição entram). Se ainda não saíram, adiar uma semana (até 31/01).",
+   "feito": "",
+   "notas": "",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "FUNDEC Duque de Caxias: editais de cursos gratuitos (FIC) da prefeitura",
+   "tarefa": "Pedido do responsável (2/12/2026): cobrir a Baixada Fluminense (Duque de Caxias tinha 6 cursos; Belford Roxo e São João de Meriti, 0). A FUNDEC (fundação da Prefeitura de Duque de Caxias, https://fundec.rj.gov.br) abre editais de cursos de qualificação gratuitos (em 2026: mais de 17 mil vagas; editais em /arquivos/2026/edital/). O site não abre a partir do GitHub (o nome não resolve). No Chrome, ver se há edital com inscrições abertas e criar os cursos que cumprem as regras; anotar em fontes_navegador.json a página onde aparecem os editais. Editais que selecionam por currículo ou entrevista ficam fora (E4).",
+   "feito": "",
+   "notas": "",
+   "precisa_do_responsavel": false
   }
  ]
 }

@@ -1,22 +1,18 @@
-import re, urllib.request, ssl, html
+import re, urllib.request, ssl, json
 ctx = ssl.create_default_context()
 def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30, context=ctx)
-    return r.read().decode("utf-8", "replace")
-t = get("https://mg.senac.br/web/guest/buscar-cursos")
-js = sorted(set(re.findall(r'["\'](/o/busca-de-cursos/[^"\']+\.js[^"\']*)', t)))
-print("JS:", js)
-for j in js[:3]:
-    c = get("https://mg.senac.br" + j)
-    print("==", j, len(c))
-    for m in sorted(set(re.findall(r'["`\'](/(?:o|api)/[A-Za-z0-9_\-/{}.$]+)', c)))[:60]:
-        print("   path", m)
-    for m in sorted(set(re.findall(r'https?://[A-Za-z0-9.\-]+/[A-Za-z0-9_\-/{}.$]*', c)))[:40]:
-        print("   url", m)
-    for k in ["gratuit", "psg", "PSG", "fetch(", "graphql", "headless"]:
-        for mm in list(re.finditer(re.escape(k), c))[:3]:
-            print(f"   [{k}] " + re.sub(r"\s+", " ", c[max(0, mm.start()-150):mm.start()+150]))
-p = get("https://mg.senac.br/web/guest/psg")
-txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", p)))
-i = txt.find("Gratuidade")
-print("PSG:", txt[i:i+2500])
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}), timeout=40, context=ctx)
+    return r.status, r.read().decode("utf-8", "replace")
+c = urllib.request.urlopen(urllib.request.Request("https://mg.senac.br/o/busca-de-cursos/js/main.9-qluitO.js", headers={"User-Agent": "Mozilla/5.0"}), timeout=40, context=ctx).read().decode("utf-8","replace")
+i = c.find("function xp(")
+print("XP:", re.sub(r"\s+"," ", c[i:i+700]))
+for k in ["NumPagina", "tipoDeGratuidade", "TamanhoPagina", "w.set(", "new URLSearchParams"]:
+    for mm in list(re.finditer(re.escape(k), c))[:4]:
+        print(f"[{k}] " + re.sub(r"\s+", " ", c[max(0, mm.start()-200):mm.start()+200]))
+B = "https://mg.senac.br/o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2"
+for q in ["", "?tipoDeGratuidade=2", "?tipoDeGratuidade=2&NumPagina=1", "?tipoDeGratuidade=1"]:
+    try:
+        s, t = get(B + q)
+        print("==", s, len(t), q, t[:1500])
+    except Exception as e:
+        print("== ERRO", q, type(e).__name__, str(e)[:200])

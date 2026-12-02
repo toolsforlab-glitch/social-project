@@ -361,6 +361,26 @@
    "nome": "Senac Rio Grande do Norte – Portal PSG",
    "url": "https://psg.rn.senac.br/",
    "nota": "Sondada a 30/11/2026: «Nenhum processo publicado no momento»; as turmas só aparecem depois de entrar na área do candidato (conta), por isso não se lê. Ver os editais no site rn.senac.br quando houver processo."
+  },
+  {
+   "nome": "Senac Minas – busca de cursos com o filtro «Programa Senac de Gratuidade»",
+   "url": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
+   "nota": "Acrescentada a 2/12/2026 (cobertura de MG: BH, Contagem, Betim, Uberlândia, Juiz de Fora, Montes Claros…). A página lê /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2 (abre a partir do GitHub, mas sem os parâmetros certos devolve 0 cursos). Ler no Chrome: cada curso PSG com inscrição aberta, cidade, unidade, início e turno; o PSG é para renda familiar por pessoa de até 2 salários mínimos (escrito em mg.senac.br/web/guest/psg). Anotar nesta nota os parâmetros do pedido de rede (read_network_requests, «listar-cursos») para o leitor automático."
+  },
+  {
+   "nome": "FUNDEC – Prefeitura de Duque de Caxias (editais de cursos gratuitos)",
+   "url": "https://fundec.rj.gov.br/",
+   "nota": "Acrescentada a 2/12/2026 (Baixada Fluminense). Não abre a partir do GitHub (o nome não resolve). Editais de cursos FIC gratuitos em /arquivos/AAAA/edital/ (PDF: ler com fetch e o leitor de PDF em JS, nunca abrir numa aba). Entram os de inscrição por ordem ou sorteio; os PSS de professores e os que selecionam por currículo ficam fora."
+  },
+  {
+   "nome": "SENAI Rio Grande do Sul – cursos gratuitos",
+   "url": "https://www.senairs.org.br/cursos",
+   "nota": "Acrescentada a 2/12/2026 (cobertura do RS: Porto Alegre tinha 3 cursos presenciais; Caxias do Sul, Canoas e Pelotas, 0). Recusa o GitHub (403). Procurar no Chrome os cursos de qualificação gratuitos (Gratuidade Regimental, Carretas do Saber, parcerias com o Governo do RS e prefeituras), com cidade e prazo. Aprendizagem industrial (Jovem Aprendiz) e cursos com prova ficam fora."
+  },
+  {
+   "nome": "Senac Paraná – cursos do Programa Senac de Gratuidade",
+   "url": "https://www.pr.senac.br/cursos/",
+   "nota": "Acrescentada a 2/12/2026 (cobertura do PR). Recusa o GitHub (403). O PSG do Senac PR tem edital por semestre (pr.senac.br/cursos/contratos/…/Edital_PSG_…pdf) e vagas por ordem de inscrição; renda familiar por pessoa até 2 salários mínimos, morar no Paraná. Ler no Chrome as turmas PSG abertas (cidade, unidade, início). A parceria com a Prefeitura de Curitiba (até mil vagas em 2026, inscrição nas unidades do Sine) entra pelo mesmo caminho."
   }
  ]
 }

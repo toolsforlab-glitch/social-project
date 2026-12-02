@@ -235,7 +235,7 @@
    "regiao": "Paraná",
    "cidade": "",
    "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
-   "nota": "O site pr.senac.br recusa o GitHub (403) e, com a VPN, as páginas de cursos dão «An error occurred on the server.»; os PDFs abrem. NÃO abrir o PDF numa aba (T18): numa página de pr.senac.br (mesmo a de erro), fetch('/cursos/contratos/2027_01/<ficheiro>') e ler com o leitor de PDF em JavaScript (as strings vêm em texto simples, sem mapas ToUnicode). Ficheiros do 1.º semestre de 2027: Edital_PSG_2027-1.pdf e Anexo_IV_PSG_2027-1.pdf (edital 004/2026, 100% PSG, 11 turmas) e Edital_misto_2027-1.pdf e Anexo_IV_misto_2027-1.pdf (edital 003/2026, 2 vagas gratuitas por turma, 68 turmas; as especializações técnicas pedem o Técnico em Enfermagem concluído e ficam fora). Inscrições até 12/03/2027 (matrículas até 26/02/2027). 15 cursos e 73 turmas criados a 28/11/2026. Ver se o anexo mudou (turmas novas ou retiradas) e, a partir de abril de 2027, procurar 2027_02/Edital_PSG_2027-2.pdf e Anexo_IV_PSG_2027-2.pdf (o de 2026/2 saiu a 12/05/2026). Para ver se mudaram sem os ler: pedido HEAD (Last-Modified e tamanho). A 29/11/2026 os quatro continuavam com Last-Modified de 09/10/2026 (Anexo_IV_PSG 140.099 bytes; Anexo_IV_misto 263.311 bytes): sem mudança; 2027_02 ainda dá 404."
+   "nota": "Desde 2/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_pr.js no Chrome → estado/navegador/senac_pr.txt → senac_pr_navegador.py). Primeira leitura: 292 turmas com vagas PSG em 38 unidades. Não tratar aqui."
   },
   {
    "nome": "SENAI Rio Grande do Sul – cursos gratuitos (Qualifica Indústria, bolsas técnicas, Carretas do Saber)",
@@ -245,7 +245,7 @@
    "regiao": "Rio Grande do Sul",
    "cidade": "",
    "entidade": "SENAI Rio Grande do Sul",
-   "nota": "senairs.org.br recusa o GitHub (403); abre no Chrome com a VPN. Visto a 28/11/2026: «Qualifica Indústria» (senairs.org.br/qualifica-industria; edital_qualifica_industria_2026.pdf, lido com fetch e o leitor de PDF em JS, T18): 1.843 vagas gratuitas em 2026 (oferta de 01/01 a 31/12/2026), mais de 18 anos e autodeclaração de baixa renda, matrícula na unidade; o anexo lista escola, curso, horas e vagas, mas NÃO tem datas de turma (as datas são divulgadas pelas escolas), por isso nada foi criado. No catálogo cursos.senairs.org.br as turmas mostram preço (ex.: Ajustador Mecânico, Porto Alegre, 10 x R$ 169,90), sem marca de gratuidade. «Bolsas de estudos» técnicas 2027/1 (senairs.org.br/bolsas): inscrições de 02/10 a 08/11/2026, com prova on-line (fora pela regra das provas). Procurar: o edital do Qualifica Indústria 2027 (janeiro) e se ele ou as escolas publicam turmas com datas; Carretas do Saber (senairs.org.br/programa-carretas-do-saber), com inscrição pelas prefeituras."
+   "nota": "Visto no Chrome a 2/12/2026: o catálogo (cursos.senairs.org.br) é de cursos pagos e não marca vagas gratuitas; não criar cursos a partir dele. Os cursos gratuitos do SENAI-RS vêm de programas com o Governo do RS e prefeituras (Carretas do Saber, RS Qualificação) e saem como notícia (estado.rs.gov.br, prefeituras): procurar esses programas."
   },
   {
    "nome": "Programa Autonomia e Renda Petrobras – editais (todos os estados)",
@@ -375,12 +375,12 @@
   {
    "nome": "SENAI Rio Grande do Sul – cursos gratuitos",
    "url": "https://www.senairs.org.br/cursos",
-   "nota": "Acrescentada a 2/12/2026 (cobertura do RS: Porto Alegre tinha 3 cursos presenciais; Caxias do Sul, Canoas e Pelotas, 0). Recusa o GitHub (403). Procurar no Chrome os cursos de qualificação gratuitos (Gratuidade Regimental, Carretas do Saber, parcerias com o Governo do RS e prefeituras), com cidade e prazo. Aprendizagem industrial (Jovem Aprendiz) e cursos com prova ficam fora."
+   "nota": "Visto no Chrome a 2/12/2026: o catálogo (cursos.senairs.org.br) é de cursos pagos e não marca vagas gratuitas; não criar cursos a partir dele. Os cursos gratuitos do SENAI-RS vêm de programas com o Governo do RS e prefeituras (Carretas do Saber, RS Qualificação) e saem como notícia (estado.rs.gov.br, prefeituras): procurar esses programas."
   },
   {
    "nome": "Senac Paraná – cursos do Programa Senac de Gratuidade",
    "url": "https://www.pr.senac.br/cursos/",
-   "nota": "Acrescentada a 2/12/2026 (cobertura do PR). Recusa o GitHub (403). O PSG do Senac PR tem edital por semestre (pr.senac.br/cursos/contratos/…/Edital_PSG_…pdf) e vagas por ordem de inscrição; renda familiar por pessoa até 2 salários mínimos, morar no Paraná. Ler no Chrome as turmas PSG abertas (cidade, unidade, início). A parceria com a Prefeitura de Curitiba (até mil vagas em 2026, inscrição nas unidades do Sine) entra pelo mesmo caminho."
+   "nota": "Desde 2/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_pr.js no Chrome → estado/navegador/senac_pr.txt → senac_pr_navegador.py). Primeira leitura: 292 turmas com vagas PSG em 38 unidades. Não tratar aqui."
   }
  ]
 }

@@ -225,9 +225,11 @@ def main():
 
     def pode_publicar(r):
         return (r.get("Estado") == "Novo" and r.get("Origem") == "turmas" and not sim(r.get("Mudança a rever"))
-                and "Aberta" in por_curso.get(str(r.get("ID", "")).strip(), []) and gratuito and ordem
+                # com turma aberta ou por abrir: o site mostra a turma por abrir no calendário e abre-a sozinho no dia
+                # da abertura das bolsas (abertura_da_turma / app.js), mesmo antes da leitura seguinte
+                and {"Aberta", "Por abrir"} & set(por_curso.get(str(r.get("ID", "")).strip(), [])) and gratuito and ordem
                 and "gratuito" in (r.get("Campos comprovados") or ""))
-    nota = (f"{hoje}: publicado automaticamente: turma com bolsa aberta na página oficial (lida no Chrome a {dia}), "
+    nota = (f"{hoje}: publicado automaticamente: turma com bolsa aberta ou com data de abertura na página oficial (lida no Chrome a {dia}), "
             "gratuidade e ordem de inscrição escritas na página Bolsas de estudo.")
     for n in cursos_novos:
         if pode_publicar(n):
@@ -240,7 +242,8 @@ def main():
         campos = {}
         if pode_publicar(r):
             campos.update({"Estado": "Publicado", "Nota da verificação": nota})
-        nova = "Aberto" if n_abertas else "Encerrado"
+        n_por_abrir = por_curso.get(r["ID"].strip(), []).count("Por abrir")
+        nova = "Aberto" if n_abertas else ("Por confirmar" if n_por_abrir else "Encerrado")
         if nova != (r.get("Situação das inscrições") or ""):
             campos["Situação das inscrições"] = nova
         if n_abertas:

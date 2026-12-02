@@ -421,6 +421,26 @@
    "cidade": "Juiz de Fora",
    "entidade": "Prefeitura de Juiz de Fora",
    "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+  },
+  {
+   "nome": "Prefeitura de João Pessoa (Sedest, Qualifica João Pessoa, Centro Cultural de Mangabeira)",
+   "url": "https://www.joaopessoa.pb.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-PB",
+   "regiao": "Paraíba",
+   "cidade": "João Pessoa",
+   "entidade": "Prefeitura de João Pessoa",
+   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura do Jaboatão dos Guararapes (cursos com o SENAI, cursos para mulheres)",
+   "url": "https://viver.jaboatao.pe.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-PE",
+   "regiao": "Pernambuco",
+   "cidade": "Jaboatão dos Guararapes",
+   "entidade": "Prefeitura do Jaboatão dos Guararapes",
+   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição."
   }
  ]
 }

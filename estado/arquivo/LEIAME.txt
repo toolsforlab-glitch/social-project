@@ -1,0 +1,3 @@
+Registos antigos, guardados só para consulta (housekeeping de 2/12/2026). Nenhum script lê estes ficheiros.
+- auditoria4..7_chatgpt_*.md e resposta_chatgpt_auditoria3/4_*.txt: pedidos e respostas das auditorias do ChatGPT de 27 e 28/11/2026 (ver HISTORICO.md).
+- noticias-vistas.json: notícias já vistas pela antiga rotina «Notícias do dia», que deixou de publicar notícias a 29/11/2026.

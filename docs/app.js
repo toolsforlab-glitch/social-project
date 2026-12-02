@@ -146,12 +146,20 @@
     return ini <= periodo.fim && fim >= periodo.ini;
   }
   // opções abertas de um cartão: as turmas atuais; num cartão geral (ex.: Senac SP), as turmas que reúne; senão 1 (28/11/2026)
-  function opcoesAbertas(c) { return (c.turmas || []).length ? turmasAtuais(c).length : (c.turmas_abertas || 1); }
+  function opcoesAbertas(c) { return (c.turmas || []).length ? turmasAtuais(c).filter(function (t) { return !turmaAbreEmBreve(t); }).length : (c.turmas_abertas || 1); }
+  // Busca por cidade (pedido do responsável, 2/12/2026): mostra também as turmas cuja inscrição abre nos próximos
+  // DIAS_POR_ABRIR dias, com a data de abertura em destaque, para quem procura na sua cidade não achar a lista vazia.
+  // Só a lista de cursos liga isto (comPorAbrir), e só sem período escolhido no calendário.
+  var comPorAbrir = false;
+  function turmaAbreEmBreve(t) {
+    return comPorAbrir && !periodo && !!t.por_abrir && !!t.abertura && t.abertura > hojeIso() && diasAte(t.abertura) <= DIAS_POR_ABRIR;
+  }
   function turmasAtuais(c) {
     var h = hojeIso();
     return (c.turmas || []).filter(function (t) {
       if (t.prazo ? t.prazo < h : (t.inicio && t.inicio <= h)) return false;
       if (t.por_abrir && !t.abertura) return false;  // inscrição futura sem data de abertura: não se mostra
+      if (turmaAbreEmBreve(t)) return true;
       return abertaNoPeriodo(t.por_abrir ? t.abertura : "", t.prazo || t.inicio || "");
     });
   }
@@ -173,7 +181,7 @@
     return Math.round((d - h) / 864e5);
   }
   function prazoProximo(c) {
-    var turmas = turmasAtuais(c);
+    var turmas = turmasAtuais(c).filter(function (t) { return !turmaAbreEmBreve(t); });
     var prazos = (c.turmas || []).length ? turmas.map(function (t) { return t.prazo; }).filter(Boolean)
                                           : (c.inscricoes_ate ? [c.inscricoes_ate] : []);
     prazos = prazos.filter(function (x) { var n = diasAte(x); return n !== null && n >= 0; }).sort();
@@ -845,7 +853,7 @@
     var textoSoTitulo = params.get("em") === "titulo" ? texto.value : null;  // vale só enquanto o texto for o mesmo
     var lista = el("cursos-lista");
     var contagem = el("cursos-contagem");
-    var todos = [];
+    var todos = [], todosComFuturos = [];
     // paginação: 10 cursos por página, para a lista não ficar pesada (pedido do responsável, 25/11/2026)
     var hashInicial = location.hash;  // o filtrar() reescreve o endereço sem o #curso-…: guardar o destino antes
     var POR_PAGINA = 10, pagina = Math.max(1, parseInt(params.get("pagina"), 10) || 1), manterPagina = true, ultimoRes = [];
@@ -1049,8 +1057,15 @@
       if (novosDesde && (c.primeiro_visto || "").slice(0, 10) > novosDesde) factos.unshift('<span class="novo">Novo desde a sua última visita</span>');
       else if (recente(c)) factos.unshift(marca("novo", "Novo!", "facilita:recente"));
       if (breve) factos.unshift(marca("urgente", quandoTermina(prazoProximo(c)), "facilita:fecha_breve"));
-      if (temTurmas) {
-        factos.push('<span class="bom">' + (turmas.length === 1 ? "1 turma com inscrições abertas" : turmas.length + " turmas com inscrições abertas") + "</span>");
+      var turmasJa = turmas.filter(function (t) { return !turmaAbreEmBreve(t); });
+      var turmasBreve = turmas.filter(turmaAbreEmBreve);
+      if (temTurmas && !turmasJa.length && turmasBreve.length) {
+        var abreEm = turmasBreve.map(function (t) { return t.abertura; }).sort()[0];
+        factos.push('<span class="atencao">Inscrições abrem em ' + esc(dataBonita(abreEm)) + "</span>");
+        if (turmasBreve.length > 1) factos.push(turmasBreve.length + " turmas a abrir");
+      } else if (temTurmas) {
+        factos.push('<span class="bom">' + (turmasJa.length === 1 ? "1 turma com inscrições abertas" : turmasJa.length + " turmas com inscrições abertas") + "</span>");
+        if (turmasBreve.length) factos.push(turmasBreve.length === 1 ? "e 1 a abrir em breve" : "e " + turmasBreve.length + " a abrir em breve");
       } else {
         if (porAbrir(c)) factos.push('<span class="atencao">Inscrições abrem em ' + esc(dataBonita(c.abertura)) + (c.inscricoes_ate ? " e vão até " + esc(dataBonita(c.inscricoes_ate)) : "") + "</span>");
         else if (c.inscricoes_ate && !breve) factos.push('<span class="atencao">Inscrições até ' + esc(dataBonita(c.inscricoes_ate)) + "</span>");
@@ -1364,13 +1379,24 @@
         "Onde fazer o CadÚnico em " + esc(busca.cidade) + " e as ocupações com mais contratações na região</a>";
       p.hidden = false;
     }
+    // turmas que contam para a cidade escolhida (se nenhuma for dela, todas: cursos de «todo o estado» ou vizinhos)
+    function turmasDaCidade(c) {
+      var ts = turmasAtuais(c);
+      if (!cidade.value) return ts;
+      var d = ts.filter(function (t) { return normCidade(t.cidade || (t.local && t.local.municipio) || "") === normCidade(cidade.value); });
+      return d.length ? d : ts;
+    }
+    // o curso só aparece por causa de turmas que ainda vão abrir (2/12/2026)
+    function soAbreEmBreve(c) { var ts = turmasDaCidade(c); return ts.length > 0 && ts.every(turmaAbreEmBreve); }
+    function aberturaNaCidade(c) { return turmasDaCidade(c).map(function (t) { return t.abertura || ""; }).sort()[0] || ""; }
     function filtrar() {
       if (!dadosProntos) { carregarCursos(); return; }
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
                          certificado: !!(certificado && certificado.checked), duracao: duracao ? duracao.value : "",
                          texto: texto.value, soTitulo: textoSoTitulo !== null && texto.value === textoSoTitulo };
-      var res = todos.filter(function (c) { return passaBusca(c, buscaAtual); });
+      comPorAbrir = !!cidade.value;
+      var res = (comPorAbrir ? todosComFuturos : todos).filter(function (c) { return passaBusca(c, buscaAtual); });
       var escondidosPerfil = 0;
       if (perfilAtivo()) {
         var falha = function (c) { var a = avaliar(c); return !!(a && a.estado === "falta"); };
@@ -1381,6 +1407,9 @@
       res.sort(function (a, b) {
         var pa = a.modalidade === "online" ? 1 : 0, pb = b.modalidade === "online" ? 1 : 0;
         if (pa !== pb) return pa - pb;
+        var fa = soAbreEmBreve(a) ? 1 : 0, fb = soAbreEmBreve(b) ? 1 : 0;  // os que ainda vão abrir vêm depois dos abertos
+        if (fa !== fb) return fa - fb;
+        if (fa) return aberturaNaCidade(a).localeCompare(aberturaNaCidade(b));
         var xa = prazoProximo(a), xb = prazoProximo(b);
         if (xa && xb && xa !== xb) return xa.localeCompare(xb);
         if (!!xa !== !!xb) return xa ? -1 : 1;
@@ -1440,6 +1469,12 @@
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
         resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
           (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";
+      }
+      var nBreve = res.filter(soAbreEmBreve).length;
+      if (nBreve && !nVizinhos) {
+        var nAgora = res.length - nBreve;
+        resumo = (nAgora === 1 ? "1 curso com inscrições abertas" : nAgora + " cursos com inscrições abertas") + " em " + cidade.value +
+          " e " + (nBreve === 1 ? "1 com inscrições a abrir" : nBreve + " com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";
       }
       if (nVizinhos && !res.some(function (c) { return c.turmas_abertas; })) {
         resumo = (nCidade === 1 ? "1 curso" : nCidade + " cursos") + " em " + cidade.value + " e " +
@@ -1720,10 +1755,12 @@
       // cursos on-line não têm cidade: o campo Cidade some e deixa de filtrar
       cidade.closest(".campo").hidden = o === "online";
       if (o === "online") escolhida = "";
-      todos.forEach(function (c) {
+      var antesPA = comPorAbrir; comPorAbrir = true;  // a lista de cidades inclui as que só têm turmas a abrir em breve
+      (todosComFuturos.length ? todosComFuturos : todos).forEach(function (c) {
         if (c.modalidade === "online" || (o && o !== "online" && c.local !== o)) return;
         cidadesDe(c).forEach(function (x) { cidades[x] = 1; if (c.local) (estadosDaCidade[x] = estadosDaCidade[x] || {})[c.local] = 1; });
       });
+      comPorAbrir = antesPA;
       cidade.innerHTML = '<option value="">Qualquer cidade</option>';
       ordenarCidades(Object.keys(cidades)).forEach(function (x) {
         var op = document.createElement("option"); op.value = x; op.textContent = x;
@@ -1824,6 +1861,7 @@
       dadosProntos = true;
       marcarAtualizacao(r[0].atualizado);
       todos = semFuturos(r[0].cursos);
+      todosComFuturos = r[0].cursos || [];
       // link com uma marca que nenhum curso tem mais (ex.: todas as gratuidades já confirmadas): mostrar todos e dizer porquê
       if (marcaEscolhida && !todos.some(function (c) { return marcasDe(c).indexOf(marcaEscolhida) >= 0; })) {
         marcaSumiu = textoMarca(marcaEscolhida); marcaEscolhida = "";

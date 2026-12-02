@@ -1145,7 +1145,7 @@
 "emprego"
 ],
 "titulo": "Almoxarife",
-"ultimo": "2026-11-24"
+"ultimo": "2026-12-02"
 },
 "curso-almoxarife-c-33ecb263.html": {
 "cidades": [
@@ -1453,7 +1453,6 @@
 "Cachoeira da Prata",
 "Carmo da Cachoeira",
 "Conceição das Pedras",
-"Conselheiro Pena",
 "Pedralva"
 ],
 "desde": "2026-11-30",
@@ -6121,6 +6120,22 @@
 "emprego"
 ],
 "titulo": "Cerqueiro - Cerca elétrica",
+"ultimo": "2026-12-02"
+},
+"curso-chocolates-bombons-e-presentes-comestiveis-de-natal-tarde-07-c-57fbb122.html": {
+"cidades": [
+"Santo André"
+],
+"desde": "2026-12-02",
+"entidade": "Prefeitura de Santo André – Escola de Ouro Andreense (Fundo Social de Solidariedade)",
+"id": "C-57fbb122",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Chocolates, Bombons e Presentes Comestíveis de Natal (Tarde) 07/12/2026 a 18/12/2026 - CRAISA - CARRETA",
 "ultimo": "2026-12-02"
 },
 "curso-ciberseguranca-anatomia-classica-de-um-ciberataque-c-eb37c21d.html": {
@@ -10840,6 +10855,22 @@
 "titulo": "Do Plano à Entrega | Organize Projetos com Microsoft 365",
 "ultimo": "2026-11-24"
 },
+"curso-doces-e-sobremesas-natalinas-manha-07-12-2026-a-18-12-2026-c-c-066c967f.html": {
+"cidades": [
+"Santo André"
+],
+"desde": "2026-12-02",
+"entidade": "Prefeitura de Santo André – Escola de Ouro Andreense (Fundo Social de Solidariedade)",
+"id": "C-066c967f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Doces e Sobremesas Natalinas (Manhã) 07/12/2026 a 18/12/2026 - CRAISA - CARRETA",
+"ultimo": "2026-12-02"
+},
 "curso-doces-finos-preparo-e-decoracao-c-127b0b6b.html": {
 "cidades": [
 "Mogi Guaçu"
@@ -11057,6 +11088,62 @@
 "dinheiro"
 ],
 "titulo": "Dropshipping",
+"ultimo": "2026-12-02"
+},
+"curso-dynamics-365-configure-e-trabalhe-com-analises-e-relatorios-c-5a01aa01.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft)",
+"id": "C-5a01aa01",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Dynamics 365: Configure e trabalhe com análises e relatórios em aplicativos do ERP Microsoft",
+"ultimo": "2026-12-02"
+},
+"curso-dynamics-365-configure-e-trabalhe-com-gerenciamento-de-depos-c-92080488.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft)",
+"id": "C-92080488",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"digital"
+],
+"titulo": "Dynamics 365: Configure e trabalhe com Gerenciamento de Depósito e Estoque",
+"ultimo": "2026-12-02"
+},
+"curso-dynamics-365-configure-e-use-funcoes-de-contabilidade-no-erp-c-1d7803ca.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft)",
+"id": "C-1d7803ca",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Dynamics 365: Configure e use funções de contabilidade no ERP Microsoft",
+"ultimo": "2026-12-02"
+},
+"curso-dynamics-365-configure-e-use-manufatura-otimizada-no-modulo-c-19b8ecc9.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft)",
+"id": "C-19b8ecc9",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Dynamics 365: Configure e use manufatura otimizada no módulo de Cadeia de Suprimentos",
 "ultimo": "2026-12-02"
 },
 "curso-dynamics-365-fundamentos-de-crm-certificacao-mb-910-c-fea53751.html": {
@@ -11746,7 +11833,7 @@
 "emprego"
 ],
 "titulo": "Eletricista Industrial",
-"ultimo": "2026-11-24"
+"ultimo": "2026-12-02"
 },
 "curso-eletricista-industrial-c-4dfd6e5b.html": {
 "cidades": [
@@ -11893,7 +11980,8 @@
 "cidades": [
 "Jordânia",
 "Capelinha",
-"Tapira"
+"Tapira",
+"Oliveira"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -19321,6 +19409,20 @@
 "titulo": "Introdução ao Orçamento Público",
 "ultimo": "2026-12-02"
 },
+"curso-introducao-ao-processo-de-inovacao-c-32595ef3.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "FGV (Cursos gratuitos, Open Education Global)",
+"id": "C-32595ef3",
+"local": "online",
+"regiao": "",
+"temas": [
+"negocio",
+"mudar"
+],
+"titulo": "Introdução ao Processo de Inovação",
+"ultimo": "2026-12-02"
+},
 "curso-introducao-ao-scratch-linguagem-de-programacao-na-computacao-c-cac01d3d.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -22684,7 +22786,7 @@
 "emprego"
 ],
 "titulo": "Metrologia Automotiva",
-"ultimo": "2026-11-24"
+"ultimo": "2026-12-02"
 },
 "curso-metrologia-dimensional-c-e0c9eb08.html": {
 "cidades": [
@@ -23608,6 +23710,19 @@
 "titulo": "Mudanças Climáticas e Agricultura",
 "ultimo": "2026-12-02"
 },
+"curso-mudancas-climaticas-e-gestao-organizacional-conceitos-basico-c-31b243e7.html": {
+"cidades": [],
+"desde": "2026-12-02",
+"entidade": "FGV (Cursos gratuitos, Open Education Global)",
+"id": "C-31b243e7",
+"local": "online",
+"regiao": "",
+"temas": [
+"negocio"
+],
+"titulo": "Mudanças Climáticas e Gestão Organizacional: Conceitos Básicos",
+"ultimo": "2026-12-02"
+},
 "curso-mulheres-do-agro-inteligencia-emocional-c-921cada1.html": {
 "cidades": [
 "Canoinhas",
@@ -24494,9 +24609,9 @@
 "curso-olericultura-convencional-implantacao-c-de140d51.html": {
 "cidades": [
 "Salinas",
-"Virgolândia",
 "Diamantina",
 "Bom Sucesso",
+"Virgolândia",
 "Arinos"
 ],
 "desde": "2026-11-30",
@@ -25114,6 +25229,7 @@
 "Bonfim",
 "Jampruca",
 "Varginha",
+"Conselheiro Pena",
 "Bom Jesus do Galho",
 "Machacalis",
 "Carmo do Cajuru",
@@ -26454,7 +26570,7 @@
 "emprego"
 ],
 "titulo": "Pedreiro de Alvenaria",
-"ultimo": "2026-11-24"
+"ultimo": "2026-12-02"
 },
 "curso-pedreiro-de-alvenaria-de-vedacao-c-85617b79.html": {
 "cidades": [
@@ -29325,7 +29441,8 @@
 },
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
 "cidades": [
-"Desterro de Entre Rios"
+"Desterro de Entre Rios",
+"Oliveira"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -31952,6 +32069,22 @@
 "emprego"
 ],
 "titulo": "Salgadeiro",
+"ultimo": "2026-12-02"
+},
+"curso-salgados-petiscos-e-tabuas-para-festas-noite-07-12-2026-a-18-c-180452a8.html": {
+"cidades": [
+"Santo André"
+],
+"desde": "2026-12-02",
+"entidade": "Prefeitura de Santo André – Escola de Ouro Andreense (Fundo Social de Solidariedade)",
+"id": "C-180452a8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Salgados, petiscos e tábuas para festas (Noite) 07/12/2026 a 18/12/2026 - CRAISA - CARRETA",
 "ultimo": "2026-12-02"
 },
 "curso-saneamento-basico-no-meio-rural-c-9505b627.html": {

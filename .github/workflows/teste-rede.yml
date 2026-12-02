@@ -6,12 +6,7 @@ jobs:
     steps:
       - run: |
           B=https://gorecife.recife.pe.gov.br
-          curl -sS -L -A "Mozilla/5.0" -m 30 $B/ -o /tmp/i.html
-          grep -oE '(src|href)="[^"]+\.(js|json)"' /tmp/i.html
-          for s in $(grep -oE 'src="[^"]+\.js"' /tmp/i.html | sed 's/src="//;s/"$//'); do
-            case "$s" in http*) u="$s";; *) u="$B$s";; esac
-            curl -sS -L -m 60 "$u" -o /tmp/a.js; echo "== $u $(wc -c </tmp/a.js)"
-            grep -oE 'https?://[a-zA-Z0-9._/-]+' /tmp/a.js | sort -u | grep -viE 'w3.org|reactjs|mozilla|github|google|fb.me|npmjs|schema' | head -40
-            grep -oE '"/[a-zA-Z0-9_/-]*(curso|turma|qualifica|inscric)[a-zA-Z0-9_/-]*"' /tmp/a.js | sort -u | head -40
-            grep -oE '[a-zA-Z0-9_]*(baseURL|BASE_URL|apiUrl|API_URL)[^,;]{0,120}' /tmp/a.js | head -10
-          done
+          curl -sS -L -m 60 $B/assets/index-bc3bbc61.js -o /tmp/a.js
+          grep -oE '\.(get|post|put)\([`"'"'"'][^`"'"'"']{1,120}' /tmp/a.js | sort -u | head -120
+          echo ----
+          grep -oE '.{80}cursos?/.{80}' /tmp/a.js | head -20

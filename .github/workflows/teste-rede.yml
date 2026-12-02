@@ -5,16 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in \
-            https://gorecife.recife.pe.gov.br/ \
-            https://gorecife.recife.pe.gov.br/cursos \
-            https://www.go.senac.br/programa-senac-de-gratuidade/ \
-            https://www.cursofussp.sp.gov.br/ \
-            https://www2.natal.rn.gov.br/semtas/ \
-            https://www.joaopessoa.pb.gov.br/servico/qualifica-joao-pessoa/ \
-            https://www.recife.pe.gov.br/ ; do
-            code=$(curl -sS -L -A "Mozilla/5.0" -m 30 -o /tmp/p.html -w "%{http_code} %{url_effective}" "$u" 2>&1 || true)
-            echo "== $u -> $code $(wc -c < /tmp/p.html 2>/dev/null) bytes"
-            grep -oiE '(api|/v[0-9]/|graphql|json|cursos?[^"<]{0,60})' /tmp/p.html 2>/dev/null | sort -u | head -15
-            head -c 600 /tmp/p.html | tr '\n' ' '; echo
+          B=https://gorecife.recife.pe.gov.br
+          curl -sS -L -A "Mozilla/5.0" -m 30 $B/ -o /tmp/i.html
+          grep -oE '(src|href)="[^"]+\.(js|json)"' /tmp/i.html
+          for s in $(grep -oE 'src="[^"]+\.js"' /tmp/i.html | sed 's/src="//;s/"$//'); do
+            case "$s" in http*) u="$s";; *) u="$B$s";; esac
+            curl -sS -L -m 60 "$u" -o /tmp/a.js; echo "== $u $(wc -c </tmp/a.js)"
+            grep -oE 'https?://[a-zA-Z0-9._/-]+' /tmp/a.js | sort -u | grep -viE 'w3.org|reactjs|mozilla|github|google|fb.me|npmjs|schema' | head -40
+            grep -oE '"/[a-zA-Z0-9_/-]*(curso|turma|qualifica|inscric)[a-zA-Z0-9_/-]*"' /tmp/a.js | sort -u | head -40
+            grep -oE '[a-zA-Z0-9_]*(baseURL|BASE_URL|apiUrl|API_URL)[^,;]{0,120}' /tmp/a.js | head -10
           done

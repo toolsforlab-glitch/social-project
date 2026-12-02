@@ -94,6 +94,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 salvador_tpe.py
 
+      - name: Cursos do Qualifica PG / Prefeitura de Praia Grande (página do programa e notícias, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 qualifica_pg.py
+
       - name: Turmas do Programa Senac de Gratuidade no Pará (portal do PSG, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

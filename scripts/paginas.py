@@ -310,6 +310,12 @@ DESTINOS_FONTES = [
         "tipo": "curso", "nome": "Senac São Paulo",
         "nota": "Na página do curso, escolha a unidade e a turma e clique em «Bolsa de estudo». As bolsas abrem às 12h "
                 "do primeiro dia de inscrição e são preenchidas por ordem de inscrição: inscreva-se cedo."}),
+    # SENAI-SP, cursos livres gratuitos lidos no Chrome turma a turma (senai_sp_navegador.py, 2/12/2026)
+    (r"^https://www\.sp\.senai\.br/curso/", {
+        "tipo": "curso", "nome": "SENAI-SP",
+        "nota": "Na página do curso, clique em «Ver unidades», escolha a escola da sua cidade e clique em «Ver turmas». "
+                "As turmas gratuitas têm a marca «BOLSA». Em muitas, a matrícula é presencial na secretaria da escola, "
+                "por ordem de chegada, enquanto houver vagas."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

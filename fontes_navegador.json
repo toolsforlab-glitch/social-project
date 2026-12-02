@@ -185,7 +185,7 @@
    "regiao": "São Paulo",
    "cidade": "",
    "entidade": "SENAI São Paulo (Gratuidade Regimental)",
-   "nota": "Cartão geral C-97c84bf3 (27/11). A lista e as perguntas frequentes abrem no GitHub; as turmas vêm de um POST a /cursosturmas/ (nomeCurso, cursoId, escolaId, estrategia, bolsa=1, gratuito=1, turno=0, pos=0) que recusa o GitHub (403) e só funciona no Chrome. A distância: filtro modalidade=3 (121 cursos a 27/11, autoinstrucionais, «21 dias a partir da data de inscrição»); falta confirmar se qualquer pessoa do Brasil se pode inscrever antes de os pôr como on-line."
+   "nota": "Desde 2/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senai_sp.js no Chrome → estado/navegador/senai_sp.txt → senai_sp_navegador.py). O resultado geral C-97c84bf3 fica oculto quando houver 30 ou mais turmas abertas publicadas. Não tratar aqui. Os cursos a distância (filtro modalidade=3) ainda não entram."
   },
   {
    "nome": "Senac Rio de Janeiro – Programa Senac de Gratuidade (turmas)",

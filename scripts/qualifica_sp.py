@@ -35,6 +35,8 @@ INICIO = SITE + "/pt/"
 ENTIDADE = "Governo de São Paulo – Qualifica SP (Portal Trampolim)"
 FRASE_GRATIS = "A utilização da Plataforma bem como seus benefícios são gratuitos para qualquer cidadão"
 FONTE = "qualifica_sp"
+# aviso das páginas dos cursos Empreenda (lido a 2/12/2026): o perfil do empreendedor conta para a chamada
+PRIORIDADE = "é um dos critérios de priorização para chamada nos cursos"
 
 
 def json_de(url):
@@ -82,7 +84,12 @@ def requisitos_da_pagina(url):
     texto = texto_de_html(baixar(url, timeout=40))
     m = re.search(r"Requisitos para participar\s*(.*?)\s*(?:Perfil d|Turno Selecione|Selecione um|Inscreva-se|Vagas de emprego)",
                   texto, re.S)
-    return texto, (m.group(1).strip() if m else "")
+    return texto, limpar_requisitos(m.group(1).strip() if m else "")
+
+
+def limpar_requisitos(t):
+    """Os requisitos acabam antes do aviso do formulário («Atenção! Você está se inscrevendo…»), que não é requisito."""
+    return re.split(r"\s*Atenção!", t or "", maxsplit=1)[0].strip()
 
 
 def br(d):
@@ -125,8 +132,14 @@ def main():
             continue
         c = abertos.get(link)
         prazo = (c or {}).get("inscription_ends_at") or ""
+        conserto = {}
+        for col in ("Condição de acesso", "Requisitos"):
+            if "Atenção!" in (r.get(col) or ""):
+                conserto[col] = limpar_requisitos(r[col])
+        if "Atenção!" in (r.get("Evidência") or ""):
+            conserto["Evidência"] = re.sub(r"\s*Atenção!.*?»", "»", r["Evidência"], flags=re.S)
         situacao = "Aberto" if c and (not prazo or prazo >= hoje) else "Encerrado"
-        campos = {}
+        campos = dict(conserto)
         if situacao != r.get("Situação das inscrições"):
             campos["Situação das inscrições"] = situacao
         if c:
@@ -159,6 +172,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  ! {titulo[:60]}: a página do curso não abriu ({type(e).__name__}).")
             continue
+        prioridade = PRIORIDADE if citacao_valida(PRIORIDADE, texto) else ""
         if not citacao_valida(titulo, texto):
             print(f"  ! {titulo[:60]}: o título não está na página do curso; fica para depois.")
             continue
@@ -173,9 +187,11 @@ def main():
                 f"duração: «Carga Horária {horas} horas» ({link})" if horas and citacao_valida(f"{horas} horas", texto) else "",
                 f"turno: «{turno}» ({link})" if turno else "",
                 f"escolaridade: «{m_esc.group(0)}» ({link})" if m_esc else "",
-                f"público: «{reside}» ({link})" if reside else ""]
+                f"público: «{reside}» ({link})" if reside else "",
+                f"seleção: «{prioridade}» ({link}; aviso do formulário do empreendedor)" if prioridade else ""]
         comp = [x for x, ok in [("gratuito", gratuito), ("data", bool(prazo)), ("duração", bool(evid[2])),
-                                ("turno", bool(turno)), ("escolaridade", bool(m_esc)), ("público", bool(reside))] if ok]
+                                ("turno", bool(turno)), ("escolaridade", bool(m_esc)), ("público", bool(reside)),
+                                ("seleção", bool(prioridade))] if ok]
         onde = ", ".join(cidades) if cidades else "on-line, para quem mora no estado de São Paulo"
         linha = {
             "ID": "C-" + hashlib.sha1(f"{link}|{titulo.lower()}".encode()).hexdigest()[:8],
@@ -201,7 +217,10 @@ def main():
             "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",
             "Evidência": " | ".join(x for x in evid if x)[:1500], "Campos comprovados": ", ".join(comp),
             "Página do curso": link, "Destino do link": "curso",
-            "O que falta confirmar": "A página não diz como as vagas são preenchidas nem se o certificado tem custo.",
+            "O que falta confirmar": ("A página não diz se o certificado tem custo." if prioridade else
+                                      "A página não diz como as vagas são preenchidas nem se o certificado tem custo."),
+            "Matrícula (como o edital diz)": ("O perfil do empreendedor (formulário opcional na inscrição) "
+                                              f"«{prioridade}»." if prioridade else ""),
             "Mudança a rever": "FALSE", "Antes de começar": "govbr",
         }
         novos.append(linha)

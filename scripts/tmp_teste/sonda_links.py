@@ -1,18 +1,16 @@
-import re, urllib.request, ssl, json
+import re, urllib.request, ssl, json, http.cookiejar
 ctx = ssl.create_default_context()
-def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}), timeout=40, context=ctx)
-    return r.status, r.read().decode("utf-8", "replace")
-c = urllib.request.urlopen(urllib.request.Request("https://mg.senac.br/o/busca-de-cursos/js/main.9-qluitO.js", headers={"User-Agent": "Mozilla/5.0"}), timeout=40, context=ctx).read().decode("utf-8","replace")
-i = c.find("function xp(")
-print("XP:", re.sub(r"\s+"," ", c[i:i+700]))
-for k in ["NumPagina", "tipoDeGratuidade", "TamanhoPagina", "w.set(", "new URLSearchParams"]:
-    for mm in list(re.finditer(re.escape(k), c))[:4]:
-        print(f"[{k}] " + re.sub(r"\s+", " ", c[max(0, mm.start()-200):mm.start()+200]))
+cj = http.cookiejar.CookieJar()
+op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj), urllib.request.HTTPSHandler(context=ctx))
+pg = op.open(urllib.request.Request("https://mg.senac.br/web/guest/buscar-cursos", headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read().decode("utf-8","replace")
+tok = re.search(r"Liferay\.authToken = '([^']+)'", pg)
+tok = tok.group(1) if tok else ""
+print("TOKEN", bool(tok), "COOKIES", len(cj))
 B = "https://mg.senac.br/o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2"
-for q in ["", "?tipoDeGratuidade=2", "?tipoDeGratuidade=2&NumPagina=1", "?tipoDeGratuidade=1"]:
+for q, h in [("?pageSize=12&page=1", {}), ("?pageSize=12&page=1&tipoDeGratuidade=2", {}), ("?pageSize=12&page=1&tipoDeGratuidade=2", {"x-csrf-token": tok}), ("?pageSize=12&page=1", {"x-csrf-token": tok})]:
     try:
-        s, t = get(B + q)
-        print("==", s, len(t), q, t[:1500])
+        r = op.open(urllib.request.Request(B + q, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json", **h}), timeout=40)
+        t = r.read().decode("utf-8", "replace")
+        print("==", r.status, len(t), q, bool(h), re.sub(r"\s+", " ", t[:1200]))
     except Exception as e:
         print("== ERRO", q, type(e).__name__, str(e)[:200])

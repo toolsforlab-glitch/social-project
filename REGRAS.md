@@ -70,6 +70,7 @@ Lista única das regras do Estudar de Graça. As rotinas e as fontes estão em [
 | E11 | É curso superior (graduação) ou pós-graduação (especialização, mestrado) | prática desde o início; escrito a 27/11 |
 | E12 | Cobra taxa de inscrição e já não dá para pedir a isenção (o prazo do pedido fechou, ou o edital não prevê isenção). Se a isenção ainda pode ser pedida, o curso entra, com no cartão o valor da taxa, quem tem direito à isenção (frase do edital) e o prazo do pedido; sai quando esse prazo fecha | decisão do responsável, 28/11 (IFSP) |
 | E13 | É Jovem Aprendiz com contrato de aprendizagem com uma empresa (a vaga depende de ser contratado): não entra como curso; o tema aparece como guia de orientação. A aprendizagem aberta à comunidade sem contrato segue a I4 | decisão do responsável (perfis por idade); escrito a 28/11 |
+| E14 | A pessoa não se pode inscrever sozinha: a vaga só existe por indicação de uma empresa, sindicato ou associação credenciada (ex.: Senac+ do Senac MG, «A instituição indica candidatos para cursos compatíveis com vagas disponíveis»; 447 cursos a 2/12/2026). Não entra como curso nem como nota | decisão do responsável, 2/12/2026 (opção A) |
 
 ## 4. Como se mostra
 

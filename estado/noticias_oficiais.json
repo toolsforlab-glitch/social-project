@@ -36,7 +36,8 @@
   },
   "Governo de Roraima": {},
   "Prefeitura de Porto Velho": {
-   "https://www.portovelho.ro.gov.br/noticias/59095": "2026-12-02"
+   "https://www.portovelho.ro.gov.br/noticias/59095": "2026-12-02",
+   "https://www.portovelho.ro.gov.br/noticias/59101": "2026-12-02"
   },
   "Prefeitura de Palmas": {},
   "IEMA – editais de cursos FIC": {
@@ -357,6 +358,22 @@
   "Prefeitura de Queimados": {
    "https://queimados.rj.gov.br/casa-da-inovacao-abre-inscricoes-para-cursos-gratuitos-de-tecnologia-e-inteligencia-artificial/": "2026-12-02",
    "https://queimados.rj.gov.br/casa-da-inovacao-ziraldo-abre-inscricoes-para-11o-ciclo-de-cursos-gratuitos/": "2026-12-02"
-  }
+  },
+  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
+   "https://fgtas.rs.gov.br/espaco-qualificacao-profissional": "2026-12-02"
+  },
+  "Prefeitura de Porto Alegre – tema «qualificação profissional»": {
+   "https://prefeitura.poa.br/smidh/noticias/ultimo-dia-de-inscricoes-para-cursos-gratuitos-do-programa-rs-qualificacao-recomecar": "2026-12-02",
+   "https://prefeitura.poa.br/smidh/noticias/curso-de-qualificacao-em-auxiliar-administrativo-forma-46-alunos-na-capital": "2026-12-02",
+   "https://prefeitura.poa.br/smidh/noticias/programa-fatilab-abre-2-mil-vagas-em-cursos-gratuitos-de-design-e-programacao": "2026-12-02"
+  },
+  "Prefeitura de Suzano": {},
+  "Prefeitura de Jundiaí": {},
+  "Prefeitura de Canoas": {},
+  "Fundo Social de São Paulo – página inicial (Escolas de Qualificação Profissional, Caminho da Capacitação)": {
+   "https://www.fundosocial.sp.gov.br/escolas-de-qualificacao-profissional-em-araras/": "2026-12-02",
+   "https://www.fundosocial.sp.gov.br/caminho-da-capacitacao-abre-mais-de-11-mil-vagas-em-cursos-gratuitos-na-grande-sp-e-na-capital/": "2026-12-02"
+  },
+  "Prefeitura de São Vicente – notícias": {}
  }
 }

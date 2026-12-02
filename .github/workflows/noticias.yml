@@ -248,6 +248,11 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 qualifica_sp.py || echo 'Qualifica SP não lido'
 
+      - name: Cursos da Escola de Ouro, Santo André (lista pública do portal, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 escola_ouro.py || echo 'Escola de Ouro não lida'
+
       - name: Cursos gratuitos da FGV (API oficial do portal, prova por código)
         if: ${{ always() }}
         timeout-minutes: 15

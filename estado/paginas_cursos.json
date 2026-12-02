@@ -13,6 +13,23 @@
 "titulo": "3 passos para o sucesso em compras governamentais",
 "ultimo": "2026-12-02"
 },
+"curso-5s-c-833bc26e.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-833bc26e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "5S",
+"ultimo": "2026-12-02"
+},
 "curso-a-arte-de-se-comunicar-e-de-vender-mais-c-b91e56bc.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -345,6 +362,23 @@
 "titulo": "Administração de propriedades de Economia Familiar",
 "ultimo": "2026-12-02"
 },
+"curso-administracao-de-sistemas-servicenow-csa-c-83d5eabf.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-83d5eabf",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Administração de Sistemas ServiceNow - CSA",
+"ultimo": "2026-12-02"
+},
 "curso-administracao-de-vendas-conceitos-iniciais-c-410f33f8.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -623,6 +657,22 @@
 ],
 "titulo": "Administrando Banco de Dados",
 "ultimo": "2026-11-24"
+},
+"curso-adobe-illustrator-c-89e861e3.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-89e861e3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Adobe Illustrator",
+"ultimo": "2026-12-02"
 },
 "curso-adubacao-foliar-c-bbc87693.html": {
 "cidades": [],
@@ -1020,6 +1070,22 @@
 "emprego"
 ],
 "titulo": "AI-900 - Fundamentos de IA no Azure",
+"ultimo": "2026-12-02"
+},
+"curso-ajustador-mecanico-c-ca40f779.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-ca40f779",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Ajustador mecânico",
 "ultimo": "2026-12-02"
 },
 "curso-alcance-seu-cliente-melhorando-a-divulgacao-do-seu-negocio-c-d104312d.html": {
@@ -2953,6 +3019,23 @@
 "titulo": "Assistente de Controle da Qualidade",
 "ultimo": "2026-11-24"
 },
+"curso-assistente-de-controle-da-qualidade-c-f53834d0.html": {
+"cidades": [
+"São Paulo",
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-f53834d0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Controle da Qualidade",
+"ultimo": "2026-12-02"
+},
 "curso-assistente-de-gestao-ambiental-c-8dfe7737.html": {
 "cidades": [
 "Juruti"
@@ -3255,6 +3338,22 @@
 "titulo": "Assistente de Recursos Humanos",
 "ultimo": "2026-11-23"
 },
+"curso-assistente-de-recursos-humanos-c-66025bcc.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-66025bcc",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Recursos Humanos",
+"ultimo": "2026-12-02"
+},
 "curso-assistente-de-secretaria-escolar-c-f5a3e3d7.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -3310,6 +3409,22 @@
 "profissao",
 "emprego",
 "negocio"
+],
+"titulo": "Assistente Financeiro",
+"ultimo": "2026-12-02"
+},
+"curso-assistente-financeiro-c-b1e9da01.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-b1e9da01",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
 ],
 "titulo": "Assistente Financeiro",
 "ultimo": "2026-12-02"
@@ -3580,6 +3695,39 @@
 "titulo": "Auriculoterapia",
 "ultimo": "2026-12-02"
 },
+"curso-autocad-2d-aplicado-a-construcao-civil-c-b36a23f5.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-b36a23f5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "AutoCAD 2D Aplicado à Construção Civil",
+"ultimo": "2026-12-02"
+},
+"curso-autocad-2d-c-b581e618.html": {
+"cidades": [
+"São Caetano do Sul",
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-b581e618",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "AutoCAD 2D",
+"ultimo": "2026-12-02"
+},
 "curso-autocad-c-7c5ea763.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -3649,6 +3797,56 @@
 "titulo": "Automação Industrial – Introdução à Pneumática",
 "ultimo": "2026-11-28"
 },
+"curso-automacao-residencial-dispositivos-inteligentes-c-386ec29b.html": {
+"cidades": [
+"Rafard"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-386ec29b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Automação Residencial - Dispositivos Inteligentes",
+"ultimo": "2026-12-02"
+},
+"curso-auxiliar-administrativo-c-800eab19.html": {
+"cidades": [
+"São Paulo",
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-800eab19",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar Administrativo",
+"ultimo": "2026-12-02"
+},
+"curso-auxiliar-da-qualidade-em-laboratorios-c-ec4ec657.html": {
+"cidades": [
+"São Paulo",
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-ec4ec657",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar da Qualidade em Laboratórios",
+"ultimo": "2026-12-02"
+},
 "curso-auxiliar-de-cozinha-c-bd799020.html": {
 "cidades": [
 "Rio de Janeiro"
@@ -3694,6 +3892,22 @@
 "titulo": "Auxiliar de Laboratório de Ciências da Natureza: Química",
 "ultimo": "2026-11-28"
 },
+"curso-auxiliar-de-laboratorio-fisico-quimico-e-microbiologico-c-aaa4f504.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-aaa4f504",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
+"ultimo": "2026-12-02"
+},
 "curso-auxiliar-de-padaria-e-confeitaria-c-b179a138.html": {
 "cidades": [
 "Rio de Janeiro",
@@ -3732,6 +3946,22 @@
 "emprego"
 ],
 "titulo": "Auxiliar de plataforma",
+"ultimo": "2026-12-02"
+},
+"curso-auxiliar-de-producao-c-221533f2.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-221533f2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Produção",
 "ultimo": "2026-12-02"
 },
 "curso-auxiliar-em-saude-animal-c-33755345.html": {
@@ -3958,6 +4188,22 @@
 ],
 "titulo": "Banana / Tratos Culturais, Colheita e Pós-Colheita",
 "ultimo": "2026-11-29"
+},
+"curso-banco-de-dados-para-data-science-c-6701b993.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-6701b993",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Banco de Dados para Data Science",
+"ultimo": "2026-12-02"
 },
 "curso-barbeiro-c-ef13e624.html": {
 "cidades": [
@@ -4250,6 +4496,38 @@
 "emprego"
 ],
 "titulo": "Boas práticas de conservação da vegetação nativa III: Planejamento",
+"ultimo": "2026-12-02"
+},
+"curso-boas-praticas-de-fabricacao-de-medicamentos-bpfm-c-69943ebc.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-69943ebc",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Boas Práticas de Fabricação de Medicamentos (bpfm)",
+"ultimo": "2026-12-02"
+},
+"curso-boas-praticas-de-laboratorio-bpl-c-9d607d00.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-9d607d00",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Boas Práticas de Laboratório - BPL",
 "ultimo": "2026-12-02"
 },
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-79041bf1.html": {
@@ -5668,6 +5946,38 @@
 "titulo": "Casqueamento em Bovinos",
 "ultimo": "2026-12-02"
 },
+"curso-ccna-v7-introduction-to-networks-c-2b60622e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-2b60622e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Ccna V7: Introduction TO Networks",
+"ultimo": "2026-12-02"
+},
+"curso-ccna-v7-switching-routing-and-wireless-essentials-c-e38ad1a7.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-e38ad1a7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Ccna V7: Switching, Routing AND Wireless Essentials",
+"ultimo": "2026-12-02"
+},
 "curso-ceias-de-natal-e-reveillon-c-f127002a.html": {
 "cidades": [
 "Belém"
@@ -5780,6 +6090,22 @@
 ],
 "titulo": "Cibersegurança: Anatomia Clássica de um Ciberataque",
 "ultimo": "2026-11-24"
+},
+"curso-ciberseguranca-na-nuvem-c-341add29.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-341add29",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cibersegurança na Nuvem",
+"ultimo": "2026-12-02"
 },
 "curso-ciberseguranca-sem-misterio-seguranca-digital-essencial-c-d16b7365.html": {
 "cidades": [],
@@ -6823,6 +7149,22 @@
 "titulo": "Componente Vegetal nos Sistemas de ILPF",
 "ultimo": "2026-12-02"
 },
+"curso-componentes-da-rede-de-media-tensao-c-03517437.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-03517437",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Componentes da Rede de Média Tensão",
+"ultimo": "2026-12-02"
+},
 "curso-comportamento-do-consumidor-pos-crise-c-3bf6a09e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -7464,6 +7806,22 @@
 "titulo": "Conservas, Molhos e Temperos",
 "ultimo": "2026-12-02"
 },
+"curso-construcao-de-times-c-899b4acd.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-899b4acd",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Construção de Times",
+"ultimo": "2026-12-02"
+},
 "curso-construindo-minha-protecao-financeira-c-2f35790c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -7744,6 +8102,22 @@
 "titulo": "Controle de Pragas na Cultura da Banana",
 "ultimo": "2026-12-02"
 },
+"curso-controle-de-producao-c-aab74477.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-aab74477",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controle de Produção",
+"ultimo": "2026-12-02"
+},
 "curso-controle-de-qualidade-no-transporte-do-leite-c-36ba4747.html": {
 "cidades": [
 "Ipumirim"
@@ -7786,6 +8160,23 @@
 "emprego"
 ],
 "titulo": "Controle de Verminoses em Ovinos e Caprinos",
+"ultimo": "2026-12-02"
+},
+"curso-controle-e-acompanhamento-de-desempenho-em-redes-sociais-c-6e3fa1cd.html": {
+"cidades": [
+"Ourinhos",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-6e3fa1cd",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controle e acompanhamento de desempenho em redes sociais",
 "ultimo": "2026-12-02"
 },
 "curso-controle-organico-de-pragas-e-doencas-c-e5aae595.html": {
@@ -8116,6 +8507,22 @@
 "negocio"
 ],
 "titulo": "Crescimento planejado e orientado para resultados",
+"ultimo": "2026-12-02"
+},
+"curso-criacao-de-agentes-de-ia-com-o-microsoft-ai-foundry-c-35039737.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-35039737",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Criação de Agentes de IA com o Microsoft AI Foundry",
 "ultimo": "2026-12-02"
 },
 "curso-criacao-de-conteudo-para-midias-digitais-c-a497afcc.html": {
@@ -9122,6 +9529,38 @@
 "titulo": "Dados e sensores no campo: a base da IA",
 "ultimo": "2026-12-02"
 },
+"curso-dashboards-com-google-looker-studio-c-713e268e.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-713e268e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Dashboards com Google Looker Studio",
+"ultimo": "2026-12-02"
+},
+"curso-deep-learning-e-inteligencia-artificial-generativa-aplicada-c-a8e19ad4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a8e19ad4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Deep Learning e Inteligência Artificial Generativa Aplicada",
+"ultimo": "2026-12-02"
+},
 "curso-defensivo-agricola-automotriz-c-6ac9e4c0.html": {
 "cidades": [
 "Campina Verde",
@@ -9452,6 +9891,22 @@
 "titulo": "Desenhista Mecânico",
 "ultimo": "2026-11-24"
 },
+"curso-desenhista-tecnico-mecanico-c-7baa4b44.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-7baa4b44",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenhista Técnico Mecânico",
+"ultimo": "2026-12-02"
+},
 "curso-desenho-tecnico-leitura-e-interpretacao-c-8180de22.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -9571,6 +10026,22 @@
 "titulo": "Desenvolver Aplicações Web",
 "ultimo": "2026-12-01"
 },
+"curso-desenvolvimento-de-agentes-com-ia-103-c-0e0e7cb8.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-0e0e7cb8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvimento de Agentes com IA - 103",
+"ultimo": "2026-12-02"
+},
 "curso-desenvolvimento-de-equipes-c-beb439ab.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -9644,6 +10115,22 @@
 "mudar"
 ],
 "titulo": "Desenvolvimento Profissional",
+"ultimo": "2026-12-02"
+},
+"curso-design-de-marca-c-e40b0c19.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-e40b0c19",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design de Marca",
 "ultimo": "2026-12-02"
 },
 "curso-design-de-mechas-e-de-cor-c-5e90e2b4.html": {
@@ -9785,6 +10272,38 @@
 "titulo": "Design Thinking: melhore seus resultados nas mídias sociais",
 "ultimo": "2026-12-02"
 },
+"curso-design-ux-e-ui-c-5a98fa4b.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-5a98fa4b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design UX e UI",
+"ultimo": "2026-12-02"
+},
+"curso-designer-de-interface-web-c-020fb29f.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-020fb29f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Designer de Interface Web",
+"ultimo": "2026-12-02"
+},
 "curso-designer-grafico-de-embalagens-c-12349ce7.html": {
 "cidades": [
 "Rio de Janeiro"
@@ -9817,6 +10336,22 @@
 "titulo": "Designer Gráfico Editorial",
 "ultimo": "2026-12-02"
 },
+"curso-destinacao-de-residuos-na-industria-quimica-c-527fb130.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-527fb130",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Destinação de Resíduos na Indústria Química",
+"ultimo": "2026-12-02"
+},
 "curso-devolucao-legal-de-embalagens-de-defensivos-agricolas-c-f4e2c787.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -9829,6 +10364,22 @@
 "emprego"
 ],
 "titulo": "Devolução Legal de Embalagens de Defensivos Agrícolas",
+"ultimo": "2026-12-02"
+},
+"curso-diagnostico-por-meio-de-osciloscopio-e-scanner-automotivo-c-dda5c8e2.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-dda5c8e2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Diagnóstico por meio de Osciloscópio e Scanner Automotivo",
 "ultimo": "2026-12-02"
 },
 "curso-diagramacao-e-montagem-de-fotolivros-c-b8fc9e6e.html": {
@@ -9888,6 +10439,22 @@
 ],
 "titulo": "Digital Skills: Inteligência Artificial e ChatGPT",
 "ultimo": "2026-11-30"
+},
+"curso-dimensionamento-de-sistemas-de-aterramentos-eletricos-c-d9543517.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-d9543517",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
+"ultimo": "2026-12-02"
 },
 "curso-dinamicas-de-grupo-com-foco-em-competencias-c-c0465475.html": {
 "cidades": [
@@ -10395,6 +10962,22 @@
 ],
 "titulo": "Dynamics 365: Fundamentos de ERP (Certificação MB-920)",
 "ultimo": "2026-11-28"
+},
+"curso-e-commerce-construcao-e-operacionalizacao-c-0439cb42.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-0439cb42",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "E-commerce - Construção e Operacionalização",
+"ultimo": "2026-12-02"
 },
 "curso-e-commerce-nocoes-de-tecnologia-seguranca-e-operacionalizaca-c-93b14e9d.html": {
 "cidades": [],
@@ -10970,6 +11553,22 @@
 "titulo": "Eletricista de Manutenção Industrial",
 "ultimo": "2026-11-24"
 },
+"curso-eletricista-de-manutencao-industrial-c-d4f5aa35.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-d4f5aa35",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Manutenção Industrial",
+"ultimo": "2026-12-02"
+},
 "curso-eletricista-de-obras-c-e175a436.html": {
 "cidades": [
 "Rio de Janeiro",
@@ -11184,6 +11783,38 @@
 "titulo": "Eletricista Rural",
 "ultimo": "2026-12-02"
 },
+"curso-eletronica-embarcada-automotiva-c-9c28108d.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-9c28108d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletrônica Embarcada Automotiva",
+"ultimo": "2026-12-02"
+},
+"curso-eletropneumatica-c-08e7df9b.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-08e7df9b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletropneumática",
+"ultimo": "2026-12-02"
+},
 "curso-embutidos-e-defumados-carne-de-frango-c-b480e726.html": {
 "cidades": [
 "Ouro Fino",
@@ -11304,6 +11935,23 @@
 "tecnologia"
 ],
 "titulo": "Emissor NF-e Sebrae",
+"ultimo": "2026-12-02"
+},
+"curso-empreendedorismo-c-7f850c4f.html": {
+"cidades": [
+"Rafard"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-7f850c4f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Empreendedorismo",
 "ultimo": "2026-12-02"
 },
 "curso-empreendedorismo-c-8512536a.html": {
@@ -11598,6 +12246,23 @@
 "emprego"
 ],
 "titulo": "Energia solar fotovoltaica",
+"ultimo": "2026-12-02"
+},
+"curso-energia-solar-fotovoltaica-tecnologias-e-aplicacoes-c-a610477f.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a610477f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Energia Solar Fotovoltaica - Tecnologias e Aplicações",
 "ultimo": "2026-12-02"
 },
 "curso-energia-solar-fundamentos-viabilidade-e-projeto-basico-de-si-c-03870110.html": {
@@ -12448,6 +13113,22 @@
 "titulo": "Espanhol para turismo e hospitalidade I",
 "ultimo": "2026-11-28"
 },
+"curso-espectroscopia-ultravioleta-visivel-c-170edf34.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-170edf34",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Espectroscopia Ultravioleta - Visível",
+"ultimo": "2026-12-02"
+},
 "curso-estatistica-conceitos-e-representacoes-c-aba501de.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12726,6 +13407,22 @@
 "titulo": "Excel Avançado",
 "ultimo": "2026-11-24"
 },
+"curso-excel-avancado-c-e5ff5e0e.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-e5ff5e0e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Excel Avançado",
+"ultimo": "2026-12-02"
+},
 "curso-excel-avancado-tecnicas-para-analise-de-dados-c-49d1a68f.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12740,6 +13437,23 @@
 "titulo": "Excel Avançado: Técnicas para Análise de Dados",
 "ultimo": "2026-11-28"
 },
+"curso-excel-basico-c-164a6235.html": {
+"cidades": [
+"São Paulo",
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-164a6235",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Excel Básico",
+"ultimo": "2026-12-02"
+},
 "curso-excel-basico-c-b6b1db4b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12752,6 +13466,28 @@
 "emprego"
 ],
 "titulo": "Excel Básico",
+"ultimo": "2026-12-02"
+},
+"curso-excel-basico-com-ia-generativa-c-f8f6b078.html": {
+"cidades": [
+"Ribeirão Preto",
+"Votuporanga",
+"São Paulo",
+"Piracicaba",
+"São Caetano do Sul",
+"Mogi das Cruzes",
+"Bauru"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-f8f6b078",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Excel Básico com IA Generativa",
 "ultimo": "2026-12-02"
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
@@ -13062,6 +13798,38 @@
 "emprego"
 ],
 "titulo": "Fabricação de Doce de Leite",
+"ultimo": "2026-12-02"
+},
+"curso-fabricacao-de-ovos-de-pascoa-c-5f8b2186.html": {
+"cidades": [
+"Santa Bárbara d´Oeste"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-5f8b2186",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fabricação de Ovos de Páscoa",
+"ultimo": "2026-12-02"
+},
+"curso-fabricacao-de-paes-especiais-c-9bbdc670.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-9bbdc670",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fabricação de Pães Especiais",
 "ultimo": "2026-12-02"
 },
 "curso-fabricacao-de-pizzas-artesanais-c-ebe370bf.html": {
@@ -13950,6 +14718,22 @@
 "titulo": "Fotografia Comercial com Celular",
 "ultimo": "2026-12-01"
 },
+"curso-fotografia-digital-c-a13ef388.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a13ef388",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fotografia Digital",
+"ultimo": "2026-12-02"
+},
 "curso-fotografia-para-redes-sociais-c-121e02c3.html": {
 "cidades": [
 "Guaratinguetá"
@@ -14279,6 +15063,22 @@
 "titulo": "Fundamentos da Lei Geral de Proteção de Dados (LGPD)",
 "ultimo": "2026-12-02"
 },
+"curso-fundamentos-da-mecatronica-c-42e2efcb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-42e2efcb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fundamentos da Mecatrônica",
+"ultimo": "2026-12-02"
+},
 "curso-fundamentos-da-medicina-tradicional-chinesa-c-160357c7.html": {
 "cidades": [],
 "desde": "2026-12-02",
@@ -14335,6 +15135,38 @@
 "titulo": "Fundamentos de Computação e Informática",
 "ultimo": "2026-11-25"
 },
+"curso-fundamentos-de-inteligencia-artificial-e-analise-de-dados-c-a5171c30.html": {
+"cidades": [
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a5171c30",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fundamentos de Inteligência Artificial e Análise de Dados",
+"ultimo": "2026-12-02"
+},
+"curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
+"cidades": [
+"Bauru"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-f8f3aad3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fundamentos de Inteligência Artificial Generativa - Google Cloud",
+"ultimo": "2026-12-02"
+},
 "curso-fundamentos-de-logica-teoria-dos-numeros-e-criptografia-c-7b538b6b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -14375,6 +15207,22 @@
 ],
 "titulo": "Fundamentos de Power BI",
 "ultimo": "2026-11-28"
+},
+"curso-fundamentos-de-seguranca-em-nuvem-microsoft-sc-900-c-fa9dfa0f.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-fa9dfa0f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fundamentos de Segurança em Nuvem - Microsoft - SC-900",
+"ultimo": "2026-12-02"
 },
 "curso-fundamentos-de-ti-hardware-e-software-c-8c0f4123.html": {
 "cidades": [],
@@ -14429,6 +15277,23 @@
 ],
 "titulo": "Fundamentos do Neurobusiness",
 "ultimo": "2026-11-26"
+},
+"curso-fundamentos-do-python-1-c-de878b7e.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-de878b7e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fundamentos do Python 1",
+"ultimo": "2026-12-02"
 },
 "curso-fundamentos-e-diretrizes-do-sus-c-51fbcb2d.html": {
 "cidades": [],
@@ -14671,6 +15536,22 @@
 "titulo": "Gerenciamento de Conflitos - UNIFESO",
 "ultimo": "2026-12-02"
 },
+"curso-gerenciamento-de-energia-eletrica-c-91096206.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-91096206",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gerenciamento de Energia Elétrica",
+"ultimo": "2026-12-02"
+},
 "curso-gerenciamento-de-producao-operacional-logistico-c-4dcf9540.html": {
 "cidades": [
 "Marabá"
@@ -14702,6 +15583,22 @@
 ],
 "titulo": "Gerenciamento de Produção Operacional Logístico",
 "ultimo": "2026-11-24"
+},
+"curso-gerenciamento-de-projetos-ageis-c-37e580db.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-37e580db",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gerenciamento de Projetos Ágeis",
+"ultimo": "2026-12-02"
 },
 "curso-gerenciamento-do-tempo-c-2b852105.html": {
 "cidades": [
@@ -14841,6 +15738,22 @@
 ],
 "titulo": "Gestão de Documentos e Organização Escolar",
 "ultimo": "2026-11-29"
+},
+"curso-gestao-de-energia-e-eficiencia-energetica-para-pequenas-e-me-c-1ef4857f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-1ef4857f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas",
+"ultimo": "2026-12-02"
 },
 "curso-gestao-de-equipes-c-5396828e.html": {
 "cidades": [
@@ -16066,6 +16979,56 @@
 "titulo": "Implantação de Pomares",
 "ultimo": "2026-11-24"
 },
+"curso-implantacao-de-rede-wireless-c-c73a2a6c.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-c73a2a6c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Implantação de Rede Wireless",
+"ultimo": "2026-12-02"
+},
+"curso-implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-c-32f72929.html": {
+"cidades": [
+"São Caetano do Sul",
+"Bauru"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-32f72929",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901",
+"ultimo": "2026-12-02"
+},
+"curso-implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foun-c-799705ec.html": {
+"cidades": [
+"São Caetano do Sul",
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-799705ec",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational",
+"ultimo": "2026-12-02"
+},
 "curso-implantacao-do-creep-feeding-em-propriedades-de-bovino-de-co-c-ca8f64cb.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -17029,6 +17992,38 @@
 "titulo": "Inserção da Árvore na Propriedade Rural do Bioma Mata Atlântica",
 "ultimo": "2026-12-02"
 },
+"curso-inspecoes-para-laudos-de-instalacoes-eletricas-c-595c62bf.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-595c62bf",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inspeções para Laudos de Instalações Elétricas",
+"ultimo": "2026-12-02"
+},
+"curso-inspetor-de-qualidade-c-78950767.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-78950767",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inspetor de Qualidade",
+"ultimo": "2026-12-02"
+},
 "curso-instagram-para-produtores-rurais-c-8749b0dd.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -17058,6 +18053,22 @@
 "emprego"
 ],
 "titulo": "Instalação de Motores Elétricos",
+"ultimo": "2026-12-02"
+},
+"curso-instalacao-e-manutencao-de-redes-de-agua-fria-c-589ae57c.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-589ae57c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalação e Manutenção de Redes de Água Fria",
 "ultimo": "2026-12-02"
 },
 "curso-instalacao-e-manutencao-de-redes-eletricas-c-36a38a14.html": {
@@ -17332,6 +18343,22 @@
 ],
 "titulo": "Inteligência Artificial Aplicada aos Processos de RH",
 "ultimo": "2026-12-01"
+},
+"curso-inteligencia-artificial-aplicada-na-inspecao-de-edificacoes-c-2642a98a.html": {
+"cidades": [
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-2642a98a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM",
+"ultimo": "2026-12-02"
 },
 "curso-inteligencia-artificial-com-adobe-express-c-444d26e2.html": {
 "cidades": [
@@ -17622,6 +18649,39 @@
 "emprego"
 ],
 "titulo": "Inteligência Emocional - Trilhas de conhecimento",
+"ultimo": "2026-12-02"
+},
+"curso-inteligencias-artificiais-generativas-aplicada-a-programacao-c-cc6e7f64.html": {
+"cidades": [
+"São Paulo",
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-cc6e7f64",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT",
+"ultimo": "2026-12-02"
+},
+"curso-interpretacao-de-tolerancia-geometrica-gd-e-t-norma-iso-1101-c-a5cda693.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a5cda693",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Interpretação de Tolerância Geométrica GD e T - Norma ISO 1101",
 "ultimo": "2026-12-02"
 },
 "curso-interpretacoes-do-brasil-c-29e4c935.html": {
@@ -18004,6 +19064,22 @@
 ],
 "titulo": "Introdução ao Marketing Digital | Conectando Produtores e Clientes",
 "ultimo": "2026-11-29"
+},
+"curso-introducao-ao-microsoft-365-e-a-administracao-de-inteligenci-c-44b4451e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-44b4451e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Introdução ao Microsoft 365 e à Administração de Inteligência Artificial ? Microsoft AB-900",
+"ultimo": "2026-12-02"
 },
 "curso-introducao-ao-orcamento-empresarial-c-0d941988.html": {
 "cidades": [],
@@ -18657,6 +19733,23 @@
 "titulo": "Leitura e Interpretação de Desenho Técnico e Metrologia Industrial",
 "ultimo": "2026-12-02"
 },
+"curso-leitura-e-interpretacao-de-projetos-mecanicos-c-21354a27.html": {
+"cidades": [
+"São Caetano do Sul",
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-21354a27",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Leitura e Interpretação de Projetos Mecânicos",
+"ultimo": "2026-12-02"
+},
 "curso-letramento-digital-c-5e81f1d0.html": {
 "cidades": [
 "Itaporanga"
@@ -18838,6 +19931,22 @@
 ],
 "titulo": "Liderança e Trabalho em Equipe",
 "ultimo": "2026-11-24"
+},
+"curso-lideranca-inovacao-e-gestao-de-mudancas-c-ae97a2f8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-ae97a2f8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Liderança - Inovação e Gestão de Mudanças",
+"ultimo": "2026-12-02"
 },
 "curso-lideranca-na-era-das-competencias-c-c81aaf35.html": {
 "cidades": [],
@@ -19131,6 +20240,22 @@
 ],
 "titulo": "Lógica de Programação",
 "ultimo": "2026-12-01"
+},
+"curso-logica-de-programacao-com-arduino-c-bcc52df1.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-bcc52df1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Lógica de Programação com Arduíno",
+"ultimo": "2026-12-02"
 },
 "curso-logistica-de-transportes-c-b27b7ed8.html": {
 "cidades": [
@@ -20098,6 +21223,25 @@
 "titulo": "Marketing de Conteúdo em Redes Sociais com Inteligência Artificial",
 "ultimo": "2026-12-01"
 },
+"curso-marketing-digital-com-inteligencia-artificial-c-8ae0d83e.html": {
+"cidades": [
+"São Paulo",
+"Ribeirão Preto",
+"Bauru",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-8ae0d83e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Marketing Digital com Inteligência Artificial",
+"ultimo": "2026-12-02"
+},
 "curso-marketing-digital-e-redes-sociais-c-d7a84cf1.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -20759,6 +21903,22 @@
 "titulo": "Mecânico de Freios, Suspensão e Direção - Veículos Leves",
 "ultimo": "2026-11-24"
 },
+"curso-mecanico-de-injecao-eletronica-de-veiculos-leves-c-b53ed82f.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-b53ed82f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Injeção Eletrônica de Veículos Leves",
+"ultimo": "2026-12-02"
+},
 "curso-mecanico-de-manutencao-c-2b78c226.html": {
 "cidades": [
 "São Gonçalo",
@@ -21298,6 +22458,22 @@
 "titulo": "Metrologia Dimensional",
 "ultimo": "2026-11-24"
 },
+"curso-metrologia-industrial-aplicada-a-projetos-mecanicos-c-c8a9ba96.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-c8a9ba96",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Metrologia Industrial Aplicada à Projetos Mecânicos",
+"ultimo": "2026-12-02"
+},
 "curso-microbiologia-c-e18af8ac.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -21452,6 +22628,70 @@
 "emprego"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o Teams",
+"ultimo": "2026-12-02"
+},
+"curso-microsoft-office-excel-c-01d82450.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-01d82450",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Microsoft Office Excel",
+"ultimo": "2026-12-02"
+},
+"curso-microsoft-office-specialist-associate-c-caa58011.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-caa58011",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Microsoft Office Specialist Associate",
+"ultimo": "2026-12-02"
+},
+"curso-microsoft-power-bi-c-523dbd14.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-523dbd14",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Microsoft Power BI",
+"ultimo": "2026-12-02"
+},
+"curso-microsoft-power-platform-fundamentals-pl-900-c-85d32e81.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-85d32e81",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Microsoft Power Platform Fundamentals - PL-900",
 "ultimo": "2026-12-02"
 },
 "curso-microsoft-powerpoint-2016-16-horas-trilhas-de-conhecimento-c-7a2fd0ca.html": {
@@ -21924,6 +23164,22 @@
 "titulo": "Montador de Andaime, Formas e Escoramento – SENAI São José dos Campos (noite) – Programa Autonomia e Renda Petrobras",
 "ultimo": "2026-11-28"
 },
+"curso-montador-de-paineis-eletricos-industriais-c-071c3625.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-071c3625",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montador de Painéis Elétricos Industriais",
+"ultimo": "2026-12-02"
+},
 "curso-montador-e-reparador-de-computadores-c-a6384955.html": {
 "cidades": [
 "Maceió"
@@ -21939,6 +23195,38 @@
 ],
 "titulo": "Montador e Reparador de Computadores",
 "ultimo": "2026-11-23"
+},
+"curso-montagem-de-painel-e-sanca-em-drywall-c-5336cb65.html": {
+"cidades": [
+"Paulínia"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-5336cb65",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montagem de Painel e Sanca em Drywall",
+"ultimo": "2026-12-02"
+},
+"curso-montagem-e-manutencao-de-microcomputadores-c-a28a6316.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a28a6316",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montagem e Manutenção de Microcomputadores",
+"ultimo": "2026-12-02"
 },
 "curso-motion-designer-c-d2ec3d8e.html": {
 "cidades": [],
@@ -24012,6 +25300,22 @@
 "titulo": "Operador de Infraestrutura de Redes",
 "ultimo": "2026-12-02"
 },
+"curso-operador-de-logistica-c-290ae645.html": {
+"cidades": [
+"Paulínia"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-290ae645",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de logística",
+"ultimo": "2026-12-02"
+},
 "curso-operador-de-logistica-portuaria-c-63268992.html": {
 "cidades": [
 "Santarém"
@@ -24195,6 +25499,22 @@
 "emprego"
 ],
 "titulo": "Operador de Processamento de Bebidas",
+"ultimo": "2026-12-02"
+},
+"curso-operador-de-producao-farmaceutica-c-1b908872.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-1b908872",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Produção Farmacêutica",
 "ultimo": "2026-12-02"
 },
 "curso-operador-de-producao-industrial-c-7aab82d9.html": {
@@ -24604,6 +25924,22 @@
 "titulo": "Pacote Office 2016 - Trilhas de conhecimento",
 "ultimo": "2026-12-02"
 },
+"curso-pacote-office-c-da0ed6ea.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-da0ed6ea",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pacote Office",
+"ultimo": "2026-12-02"
+},
 "curso-padeiro-c-7024c9fb.html": {
 "cidades": [
 "Campos dos Goytacazes",
@@ -24685,6 +26021,22 @@
 "negocio"
 ],
 "titulo": "Para onde vai meu dinheiro?",
+"ultimo": "2026-12-02"
+},
+"curso-parametrizacao-de-controladores-para-grupos-geradores-c-2655d0c5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-2655d0c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Parametrização de Controladores para Grupos Geradores",
 "ultimo": "2026-12-02"
 },
 "curso-particularidades-dos-sistemas-ilpf-nos-biomas-brasileiros-c-95a9f960.html": {
@@ -25110,6 +26462,22 @@
 "titulo": "Pintor Industrial – SENAI Porto Alegre (noite) – Programa Autonomia e Renda Petrobras",
 "ultimo": "2026-11-28"
 },
+"curso-pintura-digital-com-photoshop-c-0fcec3b5.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-0fcec3b5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pintura Digital com Photoshop",
+"ultimo": "2026-12-02"
+},
 "curso-piscicultura-cultivo-em-tanque-escavado-c-fd33853f.html": {
 "cidades": [
 "Piraju",
@@ -25362,6 +26730,22 @@
 ],
 "titulo": "Planejamento do gerenciamento e identificação de riscos em projetos",
 "ultimo": "2026-11-24"
+},
+"curso-planejamento-e-dimensionamento-de-redes-de-computadores-c-a713465b.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a713465b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Planejamento e Dimensionamento de Redes de Computadores",
+"ultimo": "2026-12-02"
 },
 "curso-planejamento-e-organizacao-pessoal-no-trabalho-c-813ae9b5.html": {
 "cidades": [],
@@ -25871,6 +27255,26 @@
 "digital"
 ],
 "titulo": "Potencialize suas vendas entendendo a jornada do consumidor",
+"ultimo": "2026-12-02"
+},
+"curso-power-bi-e-analise-de-dados-com-ia-c-9123b4ae.html": {
+"cidades": [
+"Ribeirão Preto",
+"São Caetano do Sul",
+"São Paulo",
+"Bauru",
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-9123b4ae",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Power BI e Análise de Dados com IA",
 "ultimo": "2026-12-02"
 },
 "curso-powerpoint-na-pratica-c-ca06b6d3.html": {
@@ -27842,6 +29246,22 @@
 "titulo": "Produção de Alimentos em Sistemas Orgânicos",
 "ultimo": "2026-12-02"
 },
+"curso-producao-de-bioprodutos-microbianos-c-f67bd9f0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-f67bd9f0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produção de Bioprodutos Microbianos",
+"ultimo": "2026-12-02"
+},
 "curso-producao-de-biscoitos-e-bolachas-c-b46246ca.html": {
 "cidades": [
 "Chopinzinho",
@@ -28540,6 +29960,22 @@
 "titulo": "Programa viola caipira - Módulo v",
 "ultimo": "2026-11-30"
 },
+"curso-programacao-cam-para-torno-cnc-c-3c9e67ed.html": {
+"cidades": [
+"Rafard"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-3c9e67ed",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação CAM para torno CNC",
+"ultimo": "2026-12-02"
+},
 "curso-programacao-com-arduino-c-db5d4139.html": {
 "cidades": [
 "Americana"
@@ -28569,6 +30005,55 @@
 "titulo": "Programação com Python",
 "ultimo": "2026-12-02"
 },
+"curso-programacao-de-clp-em-linguagem-ladder-c-7dd16d3c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-7dd16d3c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação de CLP em linguagem Ladder",
+"ultimo": "2026-12-02"
+},
+"curso-programacao-em-c-c-e3e430a6.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-e3e430a6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação em C#",
+"ultimo": "2026-12-02"
+},
+"curso-programacao-em-inteligencia-artificial-generativa-c-a749ee1e.html": {
+"cidades": [
+"São Paulo",
+"Campinas"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-a749ee1e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação em Inteligência Artificial Generativa",
+"ultimo": "2026-12-02"
+},
 "curso-programacao-em-java-c-24bc2a69.html": {
 "cidades": [
 "Brusque"
@@ -28583,6 +30068,24 @@
 "emprego"
 ],
 "titulo": "Programação em Java",
+"ultimo": "2026-12-02"
+},
+"curso-programacao-em-python-c-57d9fa41.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul",
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-57d9fa41",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação em Python",
 "ultimo": "2026-12-02"
 },
 "curso-programacao-net-basico-c-76a9e5a7.html": {
@@ -28613,6 +30116,22 @@
 "emprego"
 ],
 "titulo": "Programação para Robótica",
+"ultimo": "2026-12-02"
+},
+"curso-programacao-preparacao-e-operacao-de-centro-de-usinagem-cnc-c-90b1273f.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-90b1273f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação, Preparação e Operação de Centro de Usinagem CNC",
 "ultimo": "2026-12-02"
 },
 "curso-programacao-vba-para-excel-modulo-1-c-ae68aca9.html": {
@@ -29835,6 +31354,22 @@
 "titulo": "Renegociação de dívidas",
 "ultimo": "2026-12-02"
 },
+"curso-reparacao-em-instalacoes-eletricas-c-d66afe61.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-d66afe61",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Reparação em Instalações Elétricas",
+"ultimo": "2026-12-02"
+},
 "curso-reproducao-animal-c-ec8943a0.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -29877,6 +31412,22 @@
 "emprego"
 ],
 "titulo": "Reprodução e Genética em Bovinocultura de Leite",
+"ultimo": "2026-12-02"
+},
+"curso-requisitos-e-modelagem-de-software-c-280c20ab.html": {
+"cidades": [
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-280c20ab",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Requisitos e modelagem de Software",
 "ultimo": "2026-12-02"
 },
 "curso-resiliencia-c-d02b4264.html": {
@@ -31236,6 +32787,23 @@
 "titulo": "Sistema de Produção de Leite em Compost Barn",
 "ultimo": "2026-12-02"
 },
+"curso-sistemas-de-armazenamento-de-energia-eletrica-tecnologias-e-c-bd3a6537.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-bd3a6537",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Sistemas de Armazenamento de Energia Elétrica - Tecnologias e Aplicações",
+"ultimo": "2026-12-02"
+},
 "curso-sistemas-de-cultivo-da-seringueira-e-producao-de-latex-c-9e3ede85.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -31685,6 +33253,23 @@
 "titulo": "Soluções de IA no GitHub",
 "ultimo": "2026-12-02"
 },
+"curso-solucoes-de-inteligencia-artificial-generativa-utilizando-se-c-c6ae3824.html": {
+"cidades": [
+"São Paulo",
+"São Caetano do Sul"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-c6ae3824",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soluções de Inteligência Artificial Generativa utilizando serviços AWS",
+"ultimo": "2026-12-02"
+},
 "curso-sql-structured-query-language-c-1bce4408.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -31901,6 +33486,22 @@
 "titulo": "Técnicas Avançadas de Vendas e Atendimento",
 "ultimo": "2026-11-27"
 },
+"curso-tecnicas-de-analises-fisico-quimicas-c-bd6cc160.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-bd6cc160",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Análises Físico-químicas",
+"ultimo": "2026-12-02"
+},
 "curso-tecnicas-de-atendimento-em-bares-e-restaurantes-c-069a14ae.html": {
 "cidades": [
 "Florianópolis"
@@ -31964,6 +33565,22 @@
 ],
 "titulo": "Técnicas de Diagnóstico e Manutenção dos Sistemas Eletrônicos de Motocicletas",
 "ultimo": "2026-11-24"
+},
+"curso-tecnicas-de-laboratorio-microbiologico-c-b54ef761.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-b54ef761",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Laboratório Microbiológico",
+"ultimo": "2026-12-02"
 },
 "curso-tecnicas-de-lubrificacao-industrial-c-90d6c841.html": {
 "cidades": [
@@ -32177,6 +33794,22 @@
 "titulo": "Técnicas em Saúde, Segurança do Trabalho e Meio Ambiente",
 "ultimo": "2026-11-24"
 },
+"curso-tecnicas-para-assentamento-de-revestimentos-ceramicos-c-e6f3fe17.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-e6f3fe17",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas para Assentamento de Revestimentos Cerâmicos",
+"ultimo": "2026-12-02"
+},
 "curso-tecnicas-para-confeitaria-producoes-sem-gluten-e-sem-lactose-c-75f22c60.html": {
 "cidades": [
 "São Paulo"
@@ -32192,6 +33825,38 @@
 ],
 "titulo": "Técnicas para Confeitaria: produções sem glúten e sem lactose",
 "ultimo": "2026-12-01"
+},
+"curso-tecnicas-para-elevacao-de-alvenaria-com-funcao-estrutural-c-9a1fa662.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-9a1fa662",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas para Elevação de Alvenaria com Função Estrutural",
+"ultimo": "2026-12-02"
+},
+"curso-tecnicas-para-pintura-predial-c-6c59830d.html": {
+"cidades": [
+"Mogi das Cruzes"
+],
+"desde": "2026-12-02",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-6c59830d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas para Pintura Predial",
+"ultimo": "2026-12-02"
 },
 "curso-tecnico-em-administracao-c-2d462e9a.html": {
 "cidades": [

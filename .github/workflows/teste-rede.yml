@@ -5,12 +5,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://gorecife.recife.pe.gov.br/api
-          curl -sS -m 40 -A "Mozilla/5.0" -w "\nHTTP %{http_code}\n" "$B/cursos?page=1&course_status__iexact=aberto" -o /tmp/c.json; tail -c 50 /tmp/c.json
           python3 - <<'PY'
-          import json
-          d=json.load(open('/tmp/c.json'))
-          for c in d['results']:
-              loc=c.get('location') or {}
-              print(json.dumps({k:c.get(k) for k in ('id','name','vacancies','modality','registration_deadline','workload','minimum_age','maximum_age','start_date','end_date','start_time','end_time','time','summary','link','classification','is_active')}|{'org':(c.get('organization') or {}).get('name'),'loc':{k:loc.get(k) for k in ('name','street','neighborhood','number','city')} if isinstance(loc,dict) else loc,'loc_enr':c.get('location_enrollments'),'desc':(c.get('description') or '')[:300]},ensure_ascii=False))
+          import json, urllib.request, collections
+          B="https://gorecife.recife.pe.gov.br/api/cursos?page="
+          todos=[]; pg=1
+          while pg<=40:
+              try:
+                  r=urllib.request.urlopen(urllib.request.Request(B+str(pg),headers={"User-Agent":"Mozilla/5.0"}),timeout=40)
+                  d=json.load(r)
+              except Exception as e:
+                  print("pg",pg,e); break
+              todos+=d.get("results",[])
+              if pg==1: print("count", d.get("count"))
+              if not d.get("next"): break
+              pg+=1
+          print("lidos", len(todos))
+          print(collections.Counter((c.get("course_status"),c.get("modality")) for c in todos))
+          rec=sorted(todos,key=lambda c:c.get("updated_on") or "",reverse=True)[:25]
+          for c in rec:
+              loc=c.get("location") or {}
+              print("|",c.get("id"),c.get("course_status"),c.get("modality"),"|",c.get("name")[:60],"|",loc.get("name") if isinstance(loc,dict) else loc,"|",c.get("registration_deadline"),c.get("start_date"),c.get("end_date"),"| vagas",c.get("vacancies"),"| idade",c.get("minimum_age"),"|",(c.get("organization") or {}).get("name"),"| upd",(c.get("updated_on") or "")[:10])
           PY

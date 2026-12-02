@@ -196,7 +196,7 @@ VIGIAS = [
      "verificar": "Notícia nova do IF Baiano sobre inscrições. Se for curso para a comunidade (FIC, Mulheres Mil, "
                   "subsequente, EJA), abra o edital: entra se for gratuito, sem prova e com inscrições abertas (costumam "
                   "durar dois ou três dias). Peça ao Claude para criar o curso."},
-    # OSCs aprovadas pelos critérios de histórico (regra do responsável, 25/11/2026; ver LEIAME). Não publicam as turmas
+    # OSCs aprovadas pelos critérios de histórico (regra do responsável, 25/11/2026; ver HISTORICO.md). Não publicam as turmas
     # num site: a inscrição é feita no município, pela própria OSC. Se o Google Notícias tiver notícias recentes de cursos
     # ou inscrições com o nome delas, abre-se uma pendência (uma por mês e por OSC). Os cursos só entram com página
     # oficial da turma (datas e gratuidade).
@@ -205,7 +205,7 @@ VIGIAS = [
      "titulo": r"curso|inscri|qualifica|capacita|vagas|forma[çc][ãa]o", "dias": 14,
      "link": "https://news.google.com/search?q=%22Funda%C3%A7%C3%A3o+Esperan%C3%A7a%22+Barreiras&hl=pt-BR&gl=BR&ceid=BR:pt-419",
      "resumo": "notícias recentes de cursos ou inscrições",
-     "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
+     "verificar": "OSC aprovada pelos critérios de histórico (HISTORICO.md). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
     {"nome": "Associação Central de Cidadania (Serrinha, BA)",
@@ -213,7 +213,7 @@ VIGIAS = [
      "titulo": r"curso|inscri|qualifica|capacita|vagas|forma[çc][ãa]o", "dias": 14,
      "link": "https://news.google.com/search?q=%22Associa%C3%A7%C3%A3o+Central+de+Cidadania%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
      "resumo": "notícias recentes de cursos ou inscrições",
-     "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
+     "verificar": "OSC aprovada pelos critérios de histórico (HISTORICO.md). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
     {"nome": "Instituto Casa da Cidadania (Vitória da Conquista, BA)",
@@ -221,7 +221,7 @@ VIGIAS = [
      "titulo": r"curso|inscri|qualifica|capacita|vagas|forma[çc][ãa]o", "dias": 14,
      "link": "https://news.google.com/search?q=%22Casa+da+Cidadania%22+%22Vit%C3%B3ria+da+Conquista%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
      "resumo": "notícias recentes de cursos ou inscrições",
-     "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
+     "verificar": "OSC aprovada pelos critérios de histórico (HISTORICO.md). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
     {"nome": "MOC – Movimento de Organização Comunitária (Feira de Santana, BA)",
@@ -229,7 +229,7 @@ VIGIAS = [
      "titulo": r"curso|inscri|qualifica|capacita|vagas|forma[çc][ãa]o", "dias": 14,
      "link": "https://news.google.com/search?q=%22Movimento+de+Organiza%C3%A7%C3%A3o+Comunit%C3%A1ria%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
      "resumo": "notícias recentes de cursos ou inscrições",
-     "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
+     "verificar": "OSC aprovada pelos critérios de histórico (HISTORICO.md). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
     {"nome": "OELA – Oficina Escola de Lutheria da Amazônia (AM/AP)",
@@ -237,7 +237,7 @@ VIGIAS = [
      "titulo": r"curso|inscri|qualifica|capacita|vagas|forma[çc][ãa]o", "dias": 14,
      "link": "https://news.google.com/search?q=%22Lutheria+da+Amaz%C3%B4nia%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
      "resumo": "notícias recentes de cursos ou inscrições",
-     "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
+     "verificar": "OSC aprovada pelos critérios de histórico (HISTORICO.md). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
     # Senac Minas (Programa Senac de Gratuidade): a busca de cursos (mg.senac.br/web/guest/buscar-cursos) lê uma API pública

@@ -1,7 +1,7 @@
 """Cursos on-line abertos do Moodle do IFRS («Cursos Gratuitos e Abertos, inscreva-se já!»), com prova por código (29/11/2026).
 
 Decisão do responsável (29/11/2026): os cursos entram, apesar de o site ter links de apostas escondidos (sinal de
-invasão; ver LEIAME e o vigia `vigiar_spam.py`). É o mesmo formato da Aprenda Mais (Moodle com «Course information»):
+invasão; ver HISTORICO.md e o vigia `vigiar_spam.py`). É o mesmo formato da Aprenda Mais (Moodle com «Course information»):
 a categoria 38 tem uma subcategoria por área (sem «Turmas Anteriores» nem «Turmas via Parceria – Acesso Restrito»);
 cada curso sai por semestre («Turma 2026B») com «Conclusão do curso: até DD/MM/AAAA».
 

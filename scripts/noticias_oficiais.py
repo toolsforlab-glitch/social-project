@@ -117,7 +117,7 @@ FONTES = [
     # Catalogação de 29/11/2026 (pedido do responsável: «catalogar o máximo para depois automaticamente correr as rondas»):
     # 61 fontes oficiais procuradas estado a estado e testadas a partir do GitHub (sonda temporária, regra T8). As que
     # têm pesquisa por data (API do WordPress) criam já as notícias dos últimos 20 dias (regra T12); as páginas sem datas
-    # só marcam como vistas na primeira leitura. Lista e resultado da sonda: LEIAME, «Catalogação de fontes (29/11)».
+    # só marcam como vistas na primeira leitura. Lista e resultado da sonda: HISTORICO.md, «Catalogação de fontes (29/11)».
     {"nome": "Governo de Goiás (portal goias.gov.br)", "local": "BR-GO", "regiao": "Goiás", "cidade": "", "entidade": "Governo de Goiás (portal goias.gov.br)", "api": "https://goias.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "qualificação", "inscrições abertas", "vagas"], "primeira_leitura_cria": True},
     {"nome": "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)", "local": "BR-GO", "regiao": "Goiás", "cidade": "", "entidade": "Governo de Goiás", "api": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["vagas", "cursos gratuitos", "inscrições"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Goiânia (inclui Sine Goiânia)", "local": "BR-GO", "regiao": "Goiás", "cidade": "Goiânia", "entidade": "Prefeitura de Goiânia (inclui Sine Goiânia)", "api": "https://www.goiania.go.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação"], "primeira_leitura_cria": True},

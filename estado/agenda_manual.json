@@ -186,7 +186,7 @@
   {
    "data": "2027-01-12",
    "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)",
-   "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do LEIAME).",
+   "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do HISTORICO.md).",
    "precisa_do_responsavel": false,
    "feito": ""
   },
@@ -214,7 +214,7 @@
   {
    "data": "2027-04-06",
    "titulo": "Senar e-Tec 2027/2: técnicos gratuitos (EaD e presenciais, quase todos os estados)",
-   "tarefa": "O processo 2027/1 fechou a 24/11/2026 (etec.senar.org.br/processo-seletivo). Quando abrir o 2027/2 (em 2026 abriu a 07/04), ler o edital: se a classificação for por ordem de inscrição, sorteio ou só critérios sociais (prioridade a produtores rurais e familiares), os cursos entram, um por polo (cidade); se houver notas, prova ou análise de histórico, ficam fora (E3). Registar a decisão no LEIAME.",
+   "tarefa": "O processo 2027/1 fechou a 24/11/2026 (etec.senar.org.br/processo-seletivo). Quando abrir o 2027/2 (em 2026 abriu a 07/04), ler o edital: se a classificação for por ordem de inscrição, sorteio ou só critérios sociais (prioridade a produtores rurais e familiares), os cursos entram, um por polo (cidade); se houver notas, prova ou análise de histórico, ficam fora (E3). Registar a decisão no HISTORICO.md.",
    "precisa_do_responsavel": false,
    "feito": false
   },

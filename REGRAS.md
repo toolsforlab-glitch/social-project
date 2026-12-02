@@ -1,12 +1,12 @@
 # Regras do site (em vigor)
 
-Lista única das regras do Estudar de Graça. As rotinas e as fontes estão em [ROTINAS.md](ROTINAS.md); o LEIAME guarda o histórico e o detalhe de cada fonte.
+Lista única das regras do Estudar de Graça. As rotinas e as fontes estão em [ROTINAS.md](ROTINAS.md); o LEIAME explica o funcionamento e o HISTORICO.md (continuação do LEIAME, desde 2/12/2026) guarda o histórico e o detalhe de cada fonte.
 
 Última revisão: 01/12/2026 (arrumação a pedido do responsável: «organize todas as regras internas para que não vire um caos»). As regras foram agrupadas por assunto, cada grupo por ordem de número; o texto das regras não mudou, salvo a T9, dividida em itens, a M24, com a opção do filtro, e as regras novas T24 a T26 (domínio, e-mail, buscadores). Revisões anteriores: 29/11 (M14, EJA estadual) e 28/11 (arrumação depois do Sul).
 
 ## Como usar este ficheiro
 
-- **Ordem de prioridade quando duas fontes de regras não batem**: 1.º uma decisão do responsável escrita aqui; 2.º este ficheiro; 3.º o LEIAME (histórico, pode ter práticas antigas); 4.º os resumos de conversa e as instruções das tarefas agendadas, que têm de ser corrigidos para ficarem iguais a este ficheiro. Quem achar uma diferença corrige a fonte de nível mais baixo, ou, se for dúvida, põe-na na secção 6.
+- **Ordem de prioridade quando duas fontes de regras não batem**: 1.º uma decisão do responsável escrita aqui; 2.º este ficheiro; 3.º o LEIAME e o HISTORICO.md (histórico, pode ter práticas antigas); 4.º os resumos de conversa e as instruções das tarefas agendadas, que têm de ser corrigidos para ficarem iguais a este ficheiro. Quem achar uma diferença corrige a fonte de nível mais baixo, ou, se for dúvida, põe-na na secção 6.
 - **Regra nova**: entra primeiro aqui, no grupo do seu assunto, com a data, quem decidiu e o código que a aplica; só depois na secção da fonte, no LEIAME e no ROTINAS. Recebe o número seguinte da sua letra (F, I, E, M, T), mesmo que fique arrumada noutro grupo; os números nunca mudam nem se reaproveitam. Uma regra que deixa de valer não se apaga: fica com «(retirada a …, motivo)».
 - **Regra só de uma fonte** (ex.: no SENAI Play, só cursos com 16 horas ou mais, já retirado) fica na secção da fonte, no LEIAME.
 - **Antes de mudar alguma coisa no site ou nas rotinas**, ver no mapa abaixo se há regra sobre o assunto.
@@ -128,7 +128,7 @@ Lista única das regras do Estudar de Graça. As rotinas e as fontes estão em [
 - **T3. Leitores sem Claude sempre que a fonte é estruturada** (listas, APIs, editais com modelo fixo). O Claude só escolhe ou resume, nunca prova.
 - **T4. Se a API da Anthropic falhar**, as notícias novas com data próxima são revistas à mão («Revisto por pessoa»), com as mesmas regras (26/11). Antes de supor que está parada, confirmar nos registos da rotina (T16).
 - **T5. O ChatGPT da assinatura ajuda a procurar e a auditar, sem API** (22/11; revisto a 27/11). O ChatGPT só aponta a frase e o link; quem prova é o código ou o Claude, na página oficial. Frase vista só no resumo da pesquisa (versão indexada), sem a página abrir, não conta (auditoria 3, 27/11). Quando o ChatGPT e a página oficial discordam (ex.: cidade de um curso), vale a página. Três tipos: dúvidas de cursos (`consultar_gpt.py` → `estado/resposta_chatgpt.txt` → `aplicar_chatgpt.py`); certificado por entidade (`chatgpt_certificado.py` → `estado/resposta_certificado.txt` → `aplicar_certificado.py`); revisão e procura escritas à mão (auditorias 3 a 5 de 27/11, guardadas em `estado/`), conferidas pelo Claude uma a uma.
-- **T6. Antes de escrever um leitor novo, procurar se já existe** (`grep -ril <site> scripts/ LEIAME.md .github/workflows/`; 26/11).
+- **T6. Antes de escrever um leitor novo, procurar se já existe** (`grep -ril <site> scripts/ LEIAME.md HISTORICO.md ROTINAS.md .github/workflows/`; 26/11).
 - **T12. Fonte nova de notícias oficiais entra com `primeira_leitura_cria`** quando ninguém tratou ainda as notícias recentes: a primeira leitura cria os cursos das notícias dos últimos 20 dias, em vez de as marcar como vistas (27/11: a fonte «Governo de Roraima» perdeu assim os cursos técnicos da Escola Barão de Parima). Sem essa opção, a primeira leitura só marca como vistas.
 
 ### 5c. Navegador, VPN e sites que bloqueiam
@@ -188,7 +188,7 @@ Nenhuma de momento (P4, os concomitantes, virou a I9 a 28/11).
 6. **Prova de cada frase** (I1, I7, T10, T18): conferida por código (`citacao_valida`) ou no Chrome; segunda leitura; o que a fonte não diz fica vazio.
 7. **Como se mostra** (secção 4a): requisitos com o texto da fonte, um por linha; descrição em linguagem simples com «Em resumo»; datas só com prova; link para a página do curso ou o edital; todas as cidades, uma por item; necessidade certa.
 8. **Linha na folha** (T13): Evidência «campo: «frase» (url)», Campos comprovados, Notas (como foi achado), Nota da verificação, Situação das inscrições, «O que falta confirmar» para o que ficou em dúvida.
-9. **Depois** (T22): publicar o site, confirmar no `cursos.json`, documentar a fonte no LEIAME e no ROTINAS, copiar para o Drive, apagar temporários (T8); datas futuras vão para a agenda (T1).
+9. **Depois** (T22): publicar o site, confirmar no `cursos.json`, documentar a fonte no HISTORICO e no ROTINAS (e correr `python3 scripts/mapa_rotinas.py`), copiar para o Drive, apagar temporários (T8); datas futuras vão para a agenda (T1).
 
 ## Correspondência com a numeração antiga (até 26/11)
 

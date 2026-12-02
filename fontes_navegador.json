@@ -175,7 +175,7 @@
    "regiao": "São Paulo",
    "cidade": "",
    "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
-   "nota": "O site recusa o GitHub (403). Há um cartão geral (C-bddefc48, decisão do responsável de 27/11). Conferir que a página https://www.sp.senac.br/bolsas-de-estudo continua a dizer «Sem taxas de matrícula e gratuitos…» e «São preenchidas por ordem de inscrição, sem provas e taxas»; se mudar, pôr o cartão em Rever. A API do site (ver LEIAME, «Senac São Paulo») dá as turmas uma a uma, para quando se decidir publicá-las. Regra M12: a cada leitura, contar as turmas com inscrição de bolsa aberta e escrever o número em «Turmas abertas (cartão geral)» e a data em «Turmas contadas em» (linha do C-bddefc48)."
+   "nota": "Desde 2/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_sp.js no Chrome → estado/navegador/senac_sp.txt → senac_sp_navegador.py). O resultado geral C-bddefc48 ficou oculto. Não tratar aqui."
   },
   {
    "nome": "SENAI-SP – cursos livres gratuitos (Gratuidade Regimental)",

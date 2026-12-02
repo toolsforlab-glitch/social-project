@@ -275,7 +275,7 @@
    "regiao": "Minas Gerais",
    "cidade": "Uberlândia",
    "entidade": "Prefeitura de Uberlândia",
-   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Oferta mensal de cursos profissionalizantes gratuitos (ex.: 29/10/2026, 26 cursos e mais de 1,1 mil vagas em novembro). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos gratuitos (pedido da mesma origem); criar o curso só com a página oficial de inscrição."
+   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Oferta mensal de cursos profissionalizantes gratuitos (ex.: 29/10/2026, 26 cursos e mais de 1,1 mil vagas em novembro). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos gratuitos (pedido da mesma origem); criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
   },
   {
    "nome": "Prefeitura de Curitiba (Vale-Qualificação, Liceus, cursos com Senac e SENAI)",
@@ -285,7 +285,7 @@
    "regiao": "Paraná",
    "cidade": "Curitiba",
    "entidade": "Prefeitura de Curitiba",
-   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Muitas notícias por dia; o RSS (/rss/noticias.xml) só guarda cerca de 2 dias. Procurar «Vale-Qualificação», «Liceu», «cursos gratuitos» (ex.: 25/09/2026, 1.185 vagas gratuitas com o SENAI)."
+   "nota": "Catalogada a 29/11/2026: recusa o GitHub (403). Muitas notícias por dia; o RSS (/rss/noticias.xml) só guarda cerca de 2 dias. Procurar «Vale-Qualificação», «Liceu», «cursos gratuitos» (ex.: 25/09/2026, 1.185 vagas gratuitas com o SENAI). 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
   },
   {
    "nome": "SENAI Pernambuco – editais de gratuidade (bolsas integrais)",
@@ -370,7 +370,7 @@
   {
    "nome": "FUNDEC – Prefeitura de Duque de Caxias (editais de cursos gratuitos)",
    "url": "https://fundec.rj.gov.br/",
-   "nota": "Acrescentada a 2/12/2026 (Baixada Fluminense). Não abre a partir do GitHub (o nome não resolve). Editais de cursos FIC gratuitos em /arquivos/AAAA/edital/ (PDF: ler com fetch e o leitor de PDF em JS, nunca abrir numa aba). Entram os de inscrição por ordem ou sorteio; os PSS de professores e os que selecionam por currículo ficam fora."
+   "nota": "Acrescentada a 2/12/2026 (Baixada Fluminense). Não abre a partir do GitHub (o nome não resolve). Editais de cursos FIC gratuitos em /arquivos/AAAA/edital/ (PDF: ler com fetch e o leitor de PDF em JS, nunca abrir numa aba). Entram os de inscrição por ordem ou sorteio; os PSS de professores e os que selecionam por currículo ficam fora. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
   },
   {
    "nome": "SENAI Rio Grande do Sul – cursos gratuitos",
@@ -381,6 +381,46 @@
    "nome": "Senac Paraná – cursos do Programa Senac de Gratuidade",
    "url": "https://www.pr.senac.br/cursos/",
    "nota": "Desde 2/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_pr.js no Chrome → estado/navegador/senac_pr.txt → senac_pr_navegador.py). Primeira leitura: 292 turmas com vagas PSG em 38 unidades. Não tratar aqui."
+  },
+  {
+   "nome": "Prefeitura de Guarulhos (cursos gratuitos, Casa do Trabalhador)",
+   "url": "https://www.guarulhos.sp.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Guarulhos",
+   "entidade": "Prefeitura de Guarulhos",
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+  },
+  {
+   "nome": "Prefeitura de São Bernardo do Campo (cursos gratuitos de qualificação)",
+   "url": "https://www.saobernardo.sp.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São Bernardo do Campo",
+   "entidade": "Prefeitura de São Bernardo do Campo",
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+  },
+  {
+   "nome": "Prefeitura de Diadema (cursos gratuitos de qualificação)",
+   "url": "https://portal.diadema.sp.gov.br/noticias/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Diadema",
+   "entidade": "Prefeitura de Diadema",
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+  },
+  {
+   "nome": "Prefeitura de Juiz de Fora (cursos gratuitos de qualificação)",
+   "url": "https://www.pjf.mg.gov.br/noticias/",
+   "tipo": "noticias",
+   "local": "BR-MG",
+   "regiao": "Minas Gerais",
+   "cidade": "Juiz de Fora",
+   "entidade": "Prefeitura de Juiz de Fora",
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
   }
  ]
 }

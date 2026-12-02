@@ -10,10 +10,7 @@ jobs:
           python3 - <<'PY'
           import json
           d=json.load(open('/tmp/c.json'))
-          print(type(d), list(d.keys())[:10] if isinstance(d,dict) else len(d))
-          r=d.get('results',d) if isinstance(d,dict) else d
-          print('count', d.get('count') if isinstance(d,dict) else '')
-          if r: 
-              x=r[0]; print(json.dumps(x,ensure_ascii=False)[:2500])
-              for c in r[:20]: print('|', c.get('nome'), '|', c.get('course_status'), '|', (c.get('location') or {}).get('name') if isinstance(c.get('location'),dict) else c.get('location'), '|', c.get('start_date'), c.get('end_date'), c.get('subscription_end') )
+          for c in d['results']:
+              loc=c.get('location') or {}
+              print(json.dumps({k:c.get(k) for k in ('id','name','vacancies','modality','registration_deadline','workload','minimum_age','maximum_age','start_date','end_date','start_time','end_time','time','summary','link','classification','is_active')}|{'org':(c.get('organization') or {}).get('name'),'loc':{k:loc.get(k) for k in ('name','street','neighborhood','number','city')} if isinstance(loc,dict) else loc,'loc_enr':c.get('location_enrollments'),'desc':(c.get('description') or '')[:300]},ensure_ascii=False))
           PY

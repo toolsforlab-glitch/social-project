@@ -7,6 +7,6 @@ jobs:
       - run: |
           B=https://gorecife.recife.pe.gov.br
           curl -sS -L -m 60 $B/assets/index-bc3bbc61.js -o /tmp/a.js
-          grep -oE '\.(get|post|put)\([`"'"'"'][^`"'"'"']{1,120}' /tmp/a.js | sort -u | head -120
+          grep -oE '\.(get|post|put)\([`"'"'"']/[a-z][^`"'"'"']{0,100}' /tmp/a.js | sort -u | head -150
           echo ----
-          grep -oE '.{80}cursos?/.{80}' /tmp/a.js | head -20
+          grep -oE '.{60}(curso|turma)s?[/?`].{60}' /tmp/a.js | grep -v 'router\|path:' | head -25

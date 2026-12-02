@@ -240,6 +240,13 @@ VIGIAS = [
      "verificar": "OSC aprovada pelos critérios de histórico (LEIAME). Abra as notícias, procure a página oficial da "
                   "turma (datas de inscrição e gratuidade explícita) e peça ao Claude para criar o curso. Sem página "
                   "oficial, o curso não entra."},
+    # Senac Minas (Programa Senac de Gratuidade): a busca de cursos (mg.senac.br/web/guest/buscar-cursos) lê uma API pública
+    # que só responde por unidade; a 2/12/2026 nenhuma das 37 unidades tinha cursos PSG (o Senac+ ficou fora pela E14).
+    # Conta os cursos PSG de todas as unidades; quando houver, abre uma pendência para montar o leitor (agenda de 7/01/2027).
+    {"nome": "Senac Minas (Programa Senac de Gratuidade)", "senac_mg": True,
+     "link": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
+     "verificar": "Apareceram cursos do Programa Senac de Gratuidade no Senac Minas: abrir a busca com o filtro PSG no Chrome, "
+                  "ver as turmas («Veja Turmas Disponíveis») e pedir ao Claude o leitor senac_mg.py (API anotada em fontes_navegador.json)."},
 ]
 
 # EJA (Educação de Jovens e Adultos) na varredura dos estados (pedido do responsável, 25/11/2026). A matrícula na
@@ -339,6 +346,39 @@ def vigiar_rss(base, v):
                        v["verificar"], v["link"] + "#" + hoje.strftime("%Y-%m"), origem="vigiar.py")
 
 
+def vigiar_senac_mg(base, v):
+    """Conta os cursos PSG abertos em todas as unidades do Senac Minas (API pública da busca de cursos)."""
+    api = "https://mg.senac.br/o/curso-aggregator-headless/v1.0/"
+    try:
+        cidades = json.loads(baixar(api + "cidades-unidades?pageSize=2000", timeout=40).decode("utf-8", "replace"))["items"]
+    except Exception as e:  # noqa: BLE001
+        print(f"{v['nome']}: a lista de unidades não abriu ({type(e).__name__}); fica para amanhã.")
+        return
+    unidades = {}
+    for c in cidades:
+        for u in c.get("unidades") or []:
+            if u.get("flgAtiva"):
+                unidades[u["chvUnidadeNegocio"]] = u.get("nomUnidadeNegocio", "")
+    total, com = 0, []
+    for uid, nome in unidades.items():
+        try:
+            r = json.loads(baixar(f"{api}listar-cursos-inscricoes-abertas-v2?unidade={uid}&tipoDeGratuidade=2&pageSize=50&page=1",
+                                  timeout=40).decode("utf-8", "replace"))
+        except Exception:  # noqa: BLE001
+            continue
+        n = int(r.get("totalCount") or 0)
+        if n:
+            total += n
+            com.append(f"{nome} ({n})")
+    if not total:
+        print(f"{v['nome']}: continua sem cursos PSG ({len(unidades)} unidades).")
+        return
+    print(f"{v['nome']}: {total} cursos PSG em {len(com)} unidades: {', '.join(com[:10])}.")
+    if base is not None:
+        registar_pendencia(base, f"{v['nome']}: apareceram {total} cursos PSG ({', '.join(com[:6])}).", v["verificar"],
+                           v["link"], origem="vigiar.py")
+
+
 def vigiar_wp(base, v):
     """Páginas novas de um site WordPress (lista pública), comparadas com as da leitura anterior."""
     import datetime
@@ -429,6 +469,9 @@ def main():
             continue
         if v.get("itens"):
             vigiar_itens(base, v)
+            continue
+        if v.get("senac_mg"):
+            vigiar_senac_mg(base, v)
             continue
         try:
             html = baixar(v["url"], timeout=40).decode("utf-8", "replace")

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02",
+ "atualizado": "2026-12-03",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 70
+   "cursos_presenciais": 69
   },
   {
    "posicao": 2,
@@ -28,14 +28,14 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 5,
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 25
+   "cursos_presenciais": 29
   },
   {
    "posicao": 9,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 17
   },
   {
    "posicao": 13,
@@ -175,7 +175,7 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 9
   },
   {
    "posicao": 26,
@@ -189,7 +189,7 @@
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 28,
@@ -231,7 +231,7 @@
    "cidade": "Contagem",
    "uf": "MG",
    "populacao": 621863,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 3
   },
   {
    "posicao": 34,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 6
   },
   {
    "posicao": 46,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 11
   },
   {
    "posicao": 51,
@@ -420,7 +420,7 @@
    "cidade": "Betim",
    "uf": "MG",
    "populacao": 411846,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 61,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 8
   },
   {
    "posicao": 67,
@@ -525,7 +525,7 @@
    "cidade": "Franca",
    "uf": "SP",
    "populacao": 352536,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 76,
@@ -539,7 +539,7 @@
    "cidade": "Praia Grande",
    "uf": "SP",
    "populacao": 349935,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 78,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 6
   },
   {
    "posicao": 82,
@@ -630,7 +630,7 @@
    "cidade": "Suzano",
    "uf": "SP",
    "populacao": 307429,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 91,

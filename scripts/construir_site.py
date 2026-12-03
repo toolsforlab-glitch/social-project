@@ -714,7 +714,7 @@ def main():
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as f:
             f.write(montar(conteudo, titulo.format(nome=nome), DESCRICAO_GERAL, ficheiro, pagina))
 
-    for estatico in ("estilo.css", "app.js", "compartilhar.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "icone-512.png"):
+    for estatico in ("estilo.css", "app.js", "compartilhar.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "icone-512.png", "icone-192.png"):
         shutil.copyfile(caminho("site", estatico), os.path.join(docs, estatico))
     # fonte do site (Atkinson Hyperlegible) e a sua licença
     os.makedirs(os.path.join(docs, "fontes"), exist_ok=True)

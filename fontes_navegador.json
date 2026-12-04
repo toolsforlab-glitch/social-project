@@ -205,7 +205,7 @@
    "regiao": "Rio de Janeiro",
    "cidade": "",
    "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
-   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui."
+   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui. 2026-12-04: 11 turmas subsequentes novas com início a 07/12/2026 (Nova Friburgo, Marechal Floriano, Santo Antônio de Pádua, Três Rios, Santa Luzia): C-65877a6d reaberto com prazo 06/12."
   },
   {
    "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",
@@ -355,7 +355,7 @@
   {
    "nome": "Senac Paraíba – Normas e Procedimentos do PSG por unidade",
    "url": "https://pb.senac.br/programa-senac-de-gratuidade/",
-   "nota": "Desde 30/11/2026 lida pelo leitor de editais (senac_ma.py, fonte «Senac PB», OCR + Claude com citação conferida). Na ronda manual: ver as turmas que o OCR não deixou comprovar (documentos dos últimos dias) e criá-las à mão se valerem a pena. Sondada a 30/11/2026. Cerca de 89 documentos em 2026 (um por unidade e mês, ex.: psg2026-089.pdf), por ordem de chegada, renda até 2 salários mínimos; os cursos de Aperfeiçoamento pedem certificado ou experiência (ficam fora pela regra de pré-requisito). Os PDFs são imagens digitalizadas: o texto só sai com OCR (tesseract por, testado: o texto corrido sai bem; o cronograma e as turmas estão no Anexo, ainda por testar). Candidato a leitor por código com OCR."
+   "nota": "Desde 30/11/2026 lida pelo leitor de editais (senac_ma.py, fonte «Senac PB», OCR + Claude com citação conferida). Na ronda manual: ver as turmas que o OCR não deixou comprovar (documentos dos últimos dias) e criá-las à mão se valerem a pena. Sondada a 30/11/2026. Cerca de 89 documentos em 2026 (um por unidade e mês, ex.: psg2026-089.pdf), por ordem de chegada, renda até 2 salários mínimos; os cursos de Aperfeiçoamento pedem certificado ou experiência (ficam fora pela regra de pré-requisito). Os PDFs são imagens digitalizadas: o texto só sai com OCR (tesseract por, testado: o texto corrido sai bem; o cronograma e as turmas estão no Anexo, ainda por testar). Candidato a leitor por código com OCR. 2026-12-04: os editais PSG 2027 (01 a 07/2027) estão na plataforma cloud.plataforma.senac.br/senacingressoacademico; o texto completo de cada edital lê-se no Chrome com fetch a /portaisserver/api/PortalCandidato/inscricao/obter-dados-iniciais-inscricao/<id> (ids 97 a 103; campos detalhesEdital.* em HTML, inscricaoIndisponivel). Criados 7 resultados, um por edital (inscrições até 08/01/2027)."
   },
   {
    "nome": "Senac Rio Grande do Norte – Portal PSG",
@@ -440,7 +440,7 @@
    "regiao": "Pernambuco",
    "cidade": "Jaboatão dos Guararapes",
    "entidade": "Prefeitura do Jaboatão dos Guararapes",
-   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição. 2026-12-04: viver.jaboatao.pe.gov.br passou a ser o site da Secretaria de Turismo e Cultura (Next.js; /wp-json dá 404, também em jaboatao.pe.gov.br): procurar o novo endereço das notícias da Prefeitura."
   }
  ]
 }

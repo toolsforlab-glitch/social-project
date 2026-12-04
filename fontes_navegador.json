@@ -384,13 +384,13 @@
   },
   {
    "nome": "Prefeitura de Guarulhos (cursos gratuitos, Casa do Trabalhador)",
-   "url": "https://www.guarulhos.sp.gov.br/noticias",
+   "url": "https://www.guarulhos.sp.gov.br/index.php/todas-noticias",
    "tipo": "noticias",
    "local": "BR-SP",
    "regiao": "São Paulo",
    "cidade": "Guarulhos",
    "entidade": "Prefeitura de Guarulhos",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-04: /noticias dá 404; a lista de todas as notícias está em /index.php/todas-noticias (o GitHub continua sem acesso: tempo esgotado)."
   },
   {
    "nome": "Prefeitura de São Bernardo do Campo (cursos gratuitos de qualificação)",
@@ -441,6 +441,146 @@
    "cidade": "Jaboatão dos Guararapes",
    "entidade": "Prefeitura do Jaboatão dos Guararapes",
    "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição. 2026-12-04: viver.jaboatao.pe.gov.br passou a ser o site da Secretaria de Turismo e Cultura (Next.js; /wp-json dá 404, também em jaboatao.pe.gov.br): procurar o novo endereço das notícias da Prefeitura."
+  },
+  {
+   "nome": "Prefeitura de Itaquaquecetuba (cursos gratuitos de qualificação)",
+   "url": "https://www.itaquaquecetuba.sp.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Itaquaquecetuba",
+   "entidade": "Prefeitura de Itaquaquecetuba",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura do Guarujá (cursos gratuitos de qualificação)",
+   "url": "https://www.guaruja.sp.gov.br/noticias/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Guarujá",
+   "entidade": "Prefeitura do Guarujá",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Limeira (cursos gratuitos de qualificação)",
+   "url": "https://www.limeira.sp.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Limeira",
+   "entidade": "Prefeitura de Limeira",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Franca (cursos gratuitos de qualificação)",
+   "url": "https://www.franca.sp.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Franca",
+   "entidade": "Prefeitura de Franca",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: rede inalcançável). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Cariacica (cursos gratuitos de qualificação)",
+   "url": "https://www.cariacica.es.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-ES",
+   "regiao": "Espírito Santo",
+   "cidade": "Cariacica",
+   "entidade": "Prefeitura de Cariacica",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Vila Velha (cursos gratuitos de qualificação)",
+   "url": "https://www.vilavelha.es.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-ES",
+   "regiao": "Espírito Santo",
+   "cidade": "Vila Velha",
+   "entidade": "Prefeitura de Vila Velha",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Foz do Iguaçu (cursos gratuitos de qualificação)",
+   "url": "https://www.pmfi.pr.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-PR",
+   "regiao": "Paraná",
+   "cidade": "Foz do Iguaçu",
+   "entidade": "Prefeitura de Foz do Iguaçu",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Caxias do Sul (cursos gratuitos de qualificação)",
+   "url": "https://caxias.rs.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-RS",
+   "regiao": "Rio Grande do Sul",
+   "cidade": "Caxias do Sul",
+   "entidade": "Prefeitura de Caxias do Sul",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Camaçari (cursos gratuitos de qualificação)",
+   "url": "https://www.camacari.ba.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-BA",
+   "regiao": "Bahia",
+   "cidade": "Camaçari",
+   "entidade": "Prefeitura de Camaçari",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Petrolina (cursos gratuitos de qualificação)",
+   "url": "https://petrolina.pe.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-PE",
+   "regiao": "Pernambuco",
+   "cidade": "Petrolina",
+   "entidade": "Prefeitura de Petrolina",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página monta a lista por JavaScript; /wp-json pede login). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Ribeirão das Neves (cursos gratuitos de qualificação)",
+   "url": "https://www.ribeiraodasneves.mg.gov.br/src/pages/noticias.html",
+   "tipo": "noticias",
+   "local": "BR-MG",
+   "regiao": "Minas Gerais",
+   "cidade": "Ribeirão das Neves",
+   "entidade": "Prefeitura de Ribeirão das Neves",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página monta a lista por JavaScript). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Barueri (cursos gratuitos de qualificação)",
+   "url": "https://portal.barueri.sp.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Barueri",
+   "entidade": "Prefeitura de Barueri",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página inicial não traz os títulos das notícias no HTML). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura de Feira de Santana (cursos gratuitos de qualificação)",
+   "url": "https://www.feiradesantana.ba.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-BA",
+   "regiao": "Bahia",
+   "cidade": "Feira de Santana",
+   "entidade": "Prefeitura de Feira de Santana",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página inicial não traz as notícias no HTML). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Prefeitura da Serra (cursos gratuitos de qualificação)",
+   "url": "https://www.serra.es.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-ES",
+   "regiao": "Espírito Santo",
+   "cidade": "Serra",
+   "entidade": "Prefeitura da Serra",
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
   }
  ]
 }

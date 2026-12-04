@@ -74,6 +74,8 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 **Notícias oficiais** (`noticias_oficiais.py`, lista `FONTES`; o número atual está na secção 3; catalogação de 29/11/2026 no HISTORICO «Catalogação de fontes (29/11)» e em `estado/catalogo_fontes.json`): leem a página, o feed RSS ou a pesquisa do site oficial; uma notícia nova sobre cursos vira um curso «Novo», que a verificação (Claude) ou uma pessoa confere antes de publicar.
 
+**Cidades grandes com pouca cobertura** (regra T27, 4/12/2026): sondadas a partir do GitHub as prefeituras das cidades do top 100 com menos de 3 cursos presenciais e sem fonte. Entraram nas notícias oficiais (lidas todos os dias): Jundiaí (pesquisa «cursos gratuitos»), Belford Roxo (pesquisa do WordPress), Cuiabá, Olinda, Carapicuíba, Blumenau, Juazeiro do Norte e Caucaia. As que recusam o GitHub ou montam a lista por JavaScript foram para `fontes_navegador.json` (tarefa diária no Chrome): Itaquaquecetuba, Guarujá, Limeira, Franca, Cariacica, Vila Velha, Foz do Iguaçu, Caxias do Sul, Camaçari, Petrolina, Ribeirão das Neves, Barueri, Feira de Santana e Serra; Guarulhos ficou com o endereço certo da lista de notícias. Sem página utilizável: Ananindeua (as notícias saem num site de fora do domínio da prefeitura), Caruaru e Sumaré.
+
 **Vigias** (`vigiar.py`): fontes ainda fechadas ou sem lista legível. Avisam nas Pendências quando a página muda. Os vigias do Google Notícias fazem uma pausa de 4 s entre pedidos; num erro 429 esperam e tentam de novo (30, 60, 120 s) e, se o bloqueio continuar, os restantes ficam para o dia seguinte (27/11: 36 falhas numa só rodada antes da correção).
 
 **Não abrem a partir do GitHub** (lidos pela tarefa diária no Chrome; lista e nota de cada um em `fontes_navegador.json`, contagem na secção 3). As marcadas «pendentes de VPN» (Guarulhos, São Bernardo, Diadema, Juiz de Fora, FUNDEC) já podem ser lidas com o responsável no Brasil (desde 2/12); a 4/12 a lista de notícias de Guarulhos estava em guarulhos.sp.gov.br/index.php/todas-noticias. O Senac RJ turma a turma passou ao passo 3b a 4/12.
@@ -194,10 +196,10 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Lista | Quantas |
 |---|---|
-| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 97 |
+| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 105 |
 | Vigias (`vigiar.py`, lista `VIGIAS`) | 52 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 48 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 62 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 29 |
 

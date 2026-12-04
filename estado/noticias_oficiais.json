@@ -309,7 +309,8 @@
    "https://www.ifto.edu.br/noticias/cursos-tecnicos-gratuitos-edital-abre-165-vagas-para-quem-ja-concluiu-o-ensino-medio": "2026-11-29"
   },
   "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
-   "https://www.ifto.edu.br/cursos/fic/": "2026-11-29"
+   "https://www.ifto.edu.br/cursos/fic/": "2026-11-29",
+   "https://www.ifto.edu.br/araguatins/campus-araguatins/seletivos/edital-no-43-2026-processo-seletivo-simplificado-para-ingresso-em-2027-1-do-curso-tecnico-em-agropecuaria-na-modalidade-subsequente-ao-ensino-medio-para-o-campus-araguatins": "2026-12-04"
   },
   "Prefeitura Municipal de Gurupi": {},
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
@@ -342,7 +343,9 @@
    "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_2026_2_idiomas_ordem-de-inscricao_ciclo_3": "2026-11-29",
    "https://www.ifsc.edu.br/editais-eja": "2026-11-29",
    "https://www.ifsc.edu.br/web/guest/qualificacao-profissional": "2026-11-29",
-   "https://www.ifsc.edu.br/web/guest/eja": "2026-11-29"
+   "https://www.ifsc.edu.br/web/guest/eja": "2026-11-29",
+   "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-": "2026-12-04",
+   "https://www.ifsc.edu.br/documents/d/ingresso/edital-28_deing_2027_1-ordem-de-inscricao-tec-concomitante-2-": "2026-12-04"
   },
   "Prefeitura Municipal de Joinville": {},
   "Instituto Federal do Rio Grande do Sul (IFRS) – portal da Reitoria": {},
@@ -352,7 +355,8 @@
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/48908-inscrições-para-cursos-técnicos-da-eja-ept-vão-até-29-de-janeiro": "2026-11-29",
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/48783-sorteio-dos-cursos-técnicos-subsequentes-do-iffar-ocorre-nesta-segunda-feira-9": "2026-11-29",
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/48505-iffar-divulga-lista-de-convocados-para-a-heteroidentificação-dos-cursos-técnicos-subsequentes": "2026-11-29",
-   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/48254-iffar-publica-lista-preliminar-de-inscritos-no-processo-seletivo-2027-dos-cursos-técnicos-integrados-ao-ensino-médio": "2026-11-29"
+   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/48254-iffar-publica-lista-preliminar-de-inscritos-no-processo-seletivo-2027-dos-cursos-técnicos-integrados-ao-ensino-médio": "2026-11-29",
+   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49194-iffar-promove-jornada-formativa-sobre-educação-popular-e-formação-docente-na-eja": "2026-12-04"
   },
   "Prefeitura de Porto Alegre – notícias": {},
   "Prefeitura de Pelotas – notícias": {},
@@ -395,6 +399,25 @@
    "https://campinagrande.pb.gov.br/prefeitura-de-campina-grande-realiza-festival-estrelas-da-borborema-com-alunos-dos-cursos-gratuitos-de-arte-educacao/": "2026-12-02"
   },
   "Prefeitura do Paulista": {},
-  "Prefeitura de Salvador (portal salvador.ba.gov.br)": {}
+  "Prefeitura de Salvador (portal salvador.ba.gov.br)": {},
+  "Prefeitura de Jundiaí – pesquisa «cursos gratuitos»": {
+   "https://jundiai.sp.gov.br/noticias/2026/11/10/fundo-social-abre-inscricoes-para-cursos-gratuitos-na-area-da-beleza/": "2026-12-04",
+   "https://jundiai.sp.gov.br/noticias/2026/10/28/centro-de-linguas-abre-inscricoes-para-cursos-gratuitos-de-quatro-idiomas-em-jundiai/": "2026-12-04",
+   "https://jundiai.sp.gov.br/noticias/2026/10/28/jornada-empreendedora-oferece-cursos-gratuitos-de-marketing-digital-e-design-grafico-em-jundiai/": "2026-12-04",
+   "https://jundiai.sp.gov.br/noticias/2026/09/10/panetone-sobremesas-e-artesanato-estao-entre-os-cursos-gratuitos-do-fundo-social-em-outubro/": "2026-12-04",
+   "https://jundiai.sp.gov.br/noticias/2026/08/19/fundo-social-abre-100-vagas-para-cursos-gratuitos-de-qualificacao-profissional-em-setembro-inscricoes-ja-estao-abertas/": "2026-12-04"
+  },
+  "Prefeitura de Belford Roxo": {
+   "https://prefeituradebelfordroxo.rj.gov.br/2026/11/25/projeto-atelie-criativo-oferece-oficinas-gratuitas-em-belford-roxo/": "2026-12-04"
+  },
+  "Prefeitura de Cuiabá – notícias": {},
+  "Prefeitura de Olinda – notícias": {},
+  "Prefeitura de Carapicuíba – notícias": {},
+  "Prefeitura de Blumenau – notícias": {
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-04",
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/138010": "2026-12-04"
+  },
+  "Prefeitura de Juazeiro do Norte – notícias": {},
+  "Prefeitura de Caucaia – notícias": {}
  }
 }

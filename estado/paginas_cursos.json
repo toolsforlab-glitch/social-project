@@ -694,7 +694,7 @@
 "emprego"
 ],
 "titulo": "Administrador de Banco de Dados",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-administrador-de-bancos-de-dados-c-6d8f8de7.html": {
 "cidades": [
@@ -1541,7 +1541,7 @@
 "emprego"
 ],
 "titulo": "Analista Fiscal",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-animais-peconhentos-e-venenosos-c-045a3c9f.html": {
 "cidades": [
@@ -1576,7 +1576,7 @@
 "emprego"
 ],
 "titulo": "Aperfeiçoamento para Manicure e Pedicure",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-aperfeicoamento-profissional-com-inteligencia-artificial-c-1fa8ba31.html": {
 "cidades": [],
@@ -1861,7 +1861,7 @@
 "negocio"
 ],
 "titulo": "Aplicação de Inteligência Artificial para Negócios",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-aplicacao-de-medicamentos-em-peixes-via-alimentacao-e-imersa-c-d5844245.html": {
 "cidades": [],
@@ -1926,7 +1926,6 @@
 },
 "curso-aplicativos-basicos-em-informatica-ms-office-c-f871cdaa.html": {
 "cidades": [
-"Campo Mourão",
 "Arapongas",
 "Palmas"
 ],
@@ -1940,7 +1939,7 @@
 "emprego"
 ],
 "titulo": "Aplicativos Básicos em Informática: Ms Office",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-aplicativos-basicos-em-informatica-ms-office-c-fed016af.html": {
 "cidades": [
@@ -2100,7 +2099,7 @@
 "emprego"
 ],
 "titulo": "Apresentação, Comunicação e Atendimento",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-apresentacao-de-produtos-rurais-c-f794c410.html": {
 "cidades": [],
@@ -2311,7 +2310,7 @@
 "emprego"
 ],
 "titulo": "Aromaterapia",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-arquetipos-de-marca-c-b1e5da6d.html": {
 "cidades": [],
@@ -2663,7 +2662,7 @@
 "emprego"
 ],
 "titulo": "Artesanato e Decoração Natalina",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-artesanato-em-bambu-utilitarios-c-12eed45c.html": {
 "cidades": [
@@ -3042,7 +3041,7 @@
 "emprego"
 ],
 "titulo": "Artesão de Pintura em Tecido",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-arvores-frutiferas-tratos-culturais-colheita-e-pos-colheita-c-65a426c7.html": {
 "cidades": [
@@ -3133,7 +3132,7 @@
 "emprego"
 ],
 "titulo": "Aspectos Legais do Atendimento ao Cliente",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-assinatura-digital-c-565e4bd1.html": {
 "cidades": [],
@@ -3211,7 +3210,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-assistente-administrativo-c-60205147.html": {
 "cidades": [
@@ -3643,7 +3642,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-assistente-de-recursos-humanos-c-66025bcc.html": {
 "cidades": [
@@ -3704,7 +3703,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Suporte de TI",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-828e167a.html": {
 "cidades": [
@@ -3724,7 +3723,23 @@
 "emprego"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
+},
+"curso-assistente-em-seguranca-cibernetica-de-computadores-c-722f5272.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-04",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-722f5272",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente em Segurança Cibernética de Computadores",
+"ultimo": "2026-12-04"
 },
 "curso-assistente-escolar-c-a8b5372f.html": {
 "cidades": [],
@@ -3873,7 +3888,7 @@
 "emprego"
 ],
 "titulo": "Atendimento à Parada Cardiorrespiratória",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-atendimento-a-parada-cardiorrespiratoria-protocolos-e-diretr-c-78bfb230.html": {
 "cidades": [
@@ -3889,7 +3904,7 @@
 "emprego"
 ],
 "titulo": "Atendimento à Parada Cardiorrespiratória: protocolos e diretrizes",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-atendimento-ao-cliente-c-c5b4e85d.html": {
 "cidades": [],
@@ -4009,7 +4024,7 @@
 "negocio"
 ],
 "titulo": "Atitude Empreendedora",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-atitude-empreendedora-c-dab317a0.html": {
 "cidades": [
@@ -4026,7 +4041,7 @@
 "negocio"
 ],
 "titulo": "Atitude Empreendedora",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-atividade-fisica-e-saude-c-2ba7cd0a.html": {
 "cidades": [
@@ -4073,7 +4088,7 @@
 "emprego"
 ],
 "titulo": "Atualização em Maquiagem",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-atualizacao-em-primeiros-socorros-c-dde238bd.html": {
 "cidades": [
@@ -4106,7 +4121,7 @@
 "emprego"
 ],
 "titulo": "Atualização No Tratamento de Feridas e Curativos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-audiovisual-na-escola-c-1918c71e.html": {
 "cidades": [],
@@ -4283,7 +4298,7 @@
 "emprego"
 ],
 "titulo": "Automaquiagem para Pele Madura - Valorização da Beleza",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-auxiliar-administrativo-c-800eab19.html": {
 "cidades": [
@@ -4335,7 +4350,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Confeitaria",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-auxiliar-de-cozinha-c-a4498252.html": {
 "cidades": [
@@ -4352,7 +4367,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Cozinha",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-auxiliar-de-cozinha-c-bd799020.html": {
 "cidades": [
@@ -4449,7 +4464,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Padeiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-auxiliar-de-plataforma-c-be7dfe99.html": {
 "cidades": [
@@ -4776,7 +4791,7 @@
 "emprego"
 ],
 "titulo": "Barbeiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-barbeiro-programa-municipal-de-qualificacao-pmqer-da-prefeit-c-5c516a2e.html": {
 "cidades": [
@@ -4835,7 +4850,7 @@
 "emprego"
 ],
 "titulo": "Bases da Cozinha",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-basico-de-gps-sistema-de-posicionamento-global-c-585ae80d.html": {
 "cidades": [
@@ -4917,7 +4932,7 @@
 "emprego"
 ],
 "titulo": "Básico em Trancista",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-bem-viver-indigena-caminhos-para-a-cidadania-e-o-futuro-do-p-c-750f9494.html": {
 "cidades": [],
@@ -5962,7 +5977,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro Assistente",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-cabeleireiro-c-50b5f5d6.html": {
 "cidades": [
@@ -5998,7 +6013,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-cabeleireiro-c-b9207e6a.html": {
 "cidades": [
@@ -6465,7 +6480,7 @@
 "emprego"
 ],
 "titulo": "Cardápio Italiano",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-carpinteiro-construcao-de-moveis-rusticos-com-aproveitamento-c-bbe267fc.html": {
 "cidades": [],
@@ -6738,7 +6753,7 @@
 "emprego"
 ],
 "titulo": "Chocolate e Doces à Base de Chocolate",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-chocolates-bombons-e-presentes-comestiveis-de-natal-tarde-07-c-57fbb122.html": {
 "cidades": [
@@ -6770,7 +6785,7 @@
 "emprego"
 ],
 "titulo": "Churrasco: Molhos e Acompanhamentos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ciberseguranca-anatomia-classica-de-um-ciberataque-c-eb37c21d.html": {
 "cidades": [],
@@ -7002,7 +7017,7 @@
 "emprego"
 ],
 "titulo": "Coleta de Exames Laboratoriais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-3baf8a24.html": {
 "cidades": [
@@ -7018,7 +7033,7 @@
 "emprego"
 ],
 "titulo": "Coleta de Sangue em Hemoterapia: doador e paciente",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-b3d6e7e8.html": {
 "cidades": [
@@ -7223,9 +7238,9 @@
 },
 "curso-comida-natalina-c-967f00fb.html": {
 "cidades": [
-"Curitiba",
 "Santo Antônio da Platina",
 "Campo Largo",
+"Curitiba",
 "Ivaiporã",
 "Jacarezinho"
 ],
@@ -7239,7 +7254,7 @@
 "emprego"
 ],
 "titulo": "Comida Natalina",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-comida-natalina-escola-de-gastronomia-social-mercado-municip-c-172d1d63.html": {
 "cidades": [
@@ -7469,7 +7484,7 @@
 "emprego"
 ],
 "titulo": "Como Falar em Público",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-como-fazer-investimentos-1-c-ef2cb607.html": {
 "cidades": [],
@@ -8097,7 +8112,9 @@
 "curso-comunicacao-assertiva-c-7d990e29.html": {
 "cidades": [
 "Prudentópolis",
-"Castro"
+"Castro",
+"Rebouças",
+"Rio Azul"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -8109,7 +8126,7 @@
 "emprego"
 ],
 "titulo": "Comunicação Assertiva",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-comunicacao-assertiva-oratoria-retorica-e-tecnicas-de-aprese-c-c581c764.html": {
 "cidades": [],
@@ -8370,7 +8387,7 @@
 "emprego"
 ],
 "titulo": "Conceitos e Práticas em Destinos Turísticos Inteligentes",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-conceitos-iniciais-de-logistica-e-cadeia-de-suprimentos-c-3e31beb5.html": {
 "cidades": [],
@@ -8498,7 +8515,7 @@
 "emprego"
 ],
 "titulo": "Confeitaria Fina",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-confeitaria-natalina-c-0e8d7454.html": {
 "cidades": [],
@@ -8548,13 +8565,14 @@
 },
 "curso-confeitaria-natalina-preparo-de-panetones-bolos-e-roscas-c-36a7958e.html": {
 "cidades": [
-"Castro",
-"Curitiba",
 "Mandirituba",
+"Curitiba",
 "Londrina",
 "Marechal Cândido Rondon",
+"Campo Largo",
 "Pinhais",
 "Ivaiporã",
+"Rio Negro",
 "Tijucas do Sul"
 ],
 "desde": "2026-12-02",
@@ -8567,7 +8585,7 @@
 "emprego"
 ],
 "titulo": "Confeitaria Natalina: Preparo de Panetones, Bolos e Roscas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-confeiteiro-c-9cd7d9df.html": {
 "cidades": [
@@ -8717,7 +8735,6 @@
 },
 "curso-construindo-competencias-para-insercao-no-mercado-de-trabalh-c-2b121735.html": {
 "cidades": [
-"Curitiba",
 "Cambará"
 ],
 "desde": "2026-12-02",
@@ -8730,7 +8747,7 @@
 "emprego"
 ],
 "titulo": "Construindo Competências para Inserção No Mercado de Trabalho",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-construindo-minha-protecao-financeira-c-2f35790c.html": {
 "cidades": [],
@@ -8789,7 +8806,7 @@
 "emprego"
 ],
 "titulo": "Contador de Histórias",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-contrata-mais-brasil-na-pratica-guia-para-o-mei-c-d1cdf480.html": {
 "cidades": [],
@@ -8959,7 +8976,7 @@
 "emprego"
 ],
 "titulo": "Controle de Custos Fixos e Variáveis",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-controle-de-gastos-no-comercio-c-2ad9948b.html": {
 "cidades": [],
@@ -9249,7 +9266,7 @@
 "emprego"
 ],
 "titulo": "Corte Feminino e Escova",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-cosmetica-natural-a-base-de-mel-e-derivados-c-bcbb42a9.html": {
 "cidades": [
@@ -9300,7 +9317,7 @@
 "emprego"
 ],
 "titulo": "Cosmetologia Aplicada para Cabeleireiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-costura-criativa-de-natal-manha-07-12-26-a-18-12-2026-cpfp-a-c-1cb32f21.html": {
 "cidades": [
@@ -9459,7 +9476,7 @@
 "emprego"
 ],
 "titulo": "Cozinheiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-credito-fundiario-na-pratica-c-f57338f8.html": {
 "cidades": [],
@@ -9576,7 +9593,7 @@
 "emprego"
 ],
 "titulo": "Criação de Mídias para Redes Sociais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-criacao-de-novos-produtos-c-57de3c52.html": {
 "cidades": [],
@@ -9840,7 +9857,7 @@
 "emprego"
 ],
 "titulo": "Cuidador de Idoso",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-cuidador-de-idosos-c-a567335e.html": {
 "cidades": [
@@ -9885,7 +9902,7 @@
 "emprego"
 ],
 "titulo": "Cuidador Infantil",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-cuidados-com-tuberculose-brucelose-e-tripanossomose-em-bovin-c-8be51bc3.html": {
 "cidades": [],
@@ -10920,7 +10937,7 @@
 "emprego"
 ],
 "titulo": "Depilação Facial com Linha",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-depilador-c-11bd372c.html": {
 "cidades": [
@@ -10938,7 +10955,7 @@
 "emprego"
 ],
 "titulo": "Depilador",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-derivados-de-leite-c-a0cf43a4.html": {
 "cidades": [
@@ -11225,7 +11242,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de Líderes",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-desenvolvimento-de-sistemas-web-css-e-html-c-18ac0a23.html": {
 "cidades": [],
@@ -11689,7 +11706,7 @@
 "emprego"
 ],
 "titulo": "Dinâmicas de Grupo com Foco em Competências",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-direcao-lideranca-e-motivacao-na-empresa-rural-c-b3c9ec77.html": {
 "cidades": [],
@@ -11949,7 +11966,7 @@
 "emprego"
 ],
 "titulo": "Doceiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-doces-e-sobremesas-natalinas-manha-07-12-2026-a-18-12-2026-c-c-066c967f.html": {
 "cidades": [
@@ -11985,6 +12002,7 @@
 "cidades": [
 "Apucarana",
 "São José dos Pinhais",
+"Curitiba",
 "Prudentópolis",
 "Francisco Beltrão"
 ],
@@ -11998,7 +12016,7 @@
 "emprego"
 ],
 "titulo": "Doces para Festas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-doencas-reprodutivas-em-bovinos-c-c40b8c08.html": {
 "cidades": [],
@@ -12089,7 +12107,7 @@
 "emprego"
 ],
 "titulo": "Drenagem Linfática Manual: estética e pós-operatório",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-dress-code-empresarial-etiqueta-profissional-c-cd28375e.html": {
 "cidades": [
@@ -12105,7 +12123,7 @@
 "emprego"
 ],
 "titulo": "Dress Code Empresarial - Etiqueta Profissional",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-drone-asa-rotativa-manutencao-basica-de-drone-agricola-c-70f55227.html": {
 "cidades": [
@@ -13515,7 +13533,7 @@
 "emprego"
 ],
 "titulo": "Empreender com As Redes Sociais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-empreender-na-pratica-c-b60adf9c.html": {
 "cidades": [],
@@ -13751,7 +13769,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Administração",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ensino-medio-tecnico-em-informatica-c-c8327377.html": {
 "cidades": [
@@ -13778,7 +13796,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Informática",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ensino-medio-tecnico-em-inteligencia-artificial-c-b1473173.html": {
 "cidades": [
@@ -13795,7 +13813,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Inteligência Artificial",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ensino-medio-tecnico-em-multimidia-c-065fa44b.html": {
 "cidades": [
@@ -13821,11 +13839,12 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Multimídia",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ensino-medio-tecnico-em-publicidade-c-e63c7ef2.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Santos"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -13837,7 +13856,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Publicidade",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-entenda-como-a-ia-afeta-voce-e-o-seu-governo-c-76cd0fee.html": {
 "cidades": [],
@@ -14194,7 +14213,6 @@
 },
 "curso-escova-modelagem-dos-cabelos-c-767305a7.html": {
 "cidades": [
-"Apucarana",
 "São Mateus do Sul"
 ],
 "desde": "2026-12-02",
@@ -14207,7 +14225,7 @@
 "emprego"
 ],
 "titulo": "Escova - Modelagem dos Cabelos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-escreva-melhor-oficina-de-lingua-portuguesa-c-a2f08d54.html": {
 "cidades": [
@@ -14223,7 +14241,7 @@
 "emprego"
 ],
 "titulo": "Escreva Melhor: oficina de língua portuguesa",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-esg-conceitos-basicos-c-bfdd0f29.html": {
 "cidades": [],
@@ -14279,7 +14297,7 @@
 "emprego"
 ],
 "titulo": "Esmaltação em Gel",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-espaco-confinado-nr-33-atualizacao-c-92533151.html": {
 "cidades": [
@@ -14313,7 +14331,7 @@
 "emprego"
 ],
 "titulo": "Espaços Confinados para Vigias e Trabalhadores Autorizados",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-espanhol-1-c-0258d2fd.html": {
 "cidades": [],
@@ -14624,7 +14642,7 @@
 "emprego"
 ],
 "titulo": "Estratégias de Negociação para o Vendedor",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-estrategias-de-vendas-para-comercio-eletronico-c-d31a9a26.html": {
 "cidades": [],
@@ -14961,7 +14979,7 @@
 "emprego"
 ],
 "titulo": "Excel - criando planilhas interativas e dashboard",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-excel-fundamental-c-9c162f2e.html": {
 "cidades": [
@@ -15417,7 +15435,7 @@
 "emprego"
 ],
 "titulo": "Farmácia Hospitalar: a dispensação e a segurança do paciente",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-farmacia-veterinaria-na-propriedade-rural-c-6d573241.html": {
 "cidades": [],
@@ -15552,7 +15570,7 @@
 "emprego"
 ],
 "titulo": "Ferramenta Colaborativa Canva",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ferramentas-de-gestao-de-saude-e-seguranca-do-trabalho-c-6be7c786.html": {
 "cidades": [
@@ -15670,7 +15688,7 @@
 "emprego"
 ],
 "titulo": "Ferramentas para Liderança",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-fertilidade-do-solo-amostragem-e-calagem-c-a643d730.html": {
 "cidades": [
@@ -15846,7 +15864,7 @@
 "emprego"
 ],
 "titulo": "Flex",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-florestas-plantadas-c-fd3fcf24.html": {
 "cidades": [],
@@ -16208,7 +16226,7 @@
 "emprego"
 ],
 "titulo": "Fotografia Comercial com Celular",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-fotografia-digital-c-a13ef388.html": {
 "cidades": [
@@ -16240,7 +16258,7 @@
 "emprego"
 ],
 "titulo": "Fotografia para Redes Sociais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-fotografo-c-413d8852.html": {
 "cidades": [
@@ -16882,7 +16900,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-garcom-c-9647ecc2.html": {
 "cidades": [
@@ -17117,7 +17135,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento do Tempo",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-gerente-de-fazenda-c-5ae40131.html": {
 "cidades": [
@@ -17151,7 +17169,7 @@
 "emprego"
 ],
 "titulo": "Gestão Administrativa em Empresas - PSG",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-gestao-agroindustrial-c-c7a98299.html": {
 "cidades": [],
@@ -17365,7 +17383,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Estoque e Armazenagem",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-gestao-de-estoques-c-6c7cdebc.html": {
 "cidades": [
@@ -17381,7 +17399,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Estoques",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-gestao-de-financas-pessoais-c-2204a779.html": {
 "cidades": [],
@@ -18010,7 +18028,7 @@
 "emprego"
 ],
 "titulo": "Hambúrguer Gourmet",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-harmonizacao-de-alimentos-e-bebidas-c-719ba369.html": {
 "cidades": [
@@ -18026,7 +18044,7 @@
 "emprego"
 ],
 "titulo": "Harmonização de Alimentos e Bebidas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-hidratacao-corte-e-escova-c-98c3fe10.html": {
 "cidades": [],
@@ -18720,7 +18738,7 @@
 "emprego"
 ],
 "titulo": "Impressão de Objetos em 3d",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-incendio-prevencao-e-combate-no-campo-c-3fe4b209.html": {
 "cidades": [],
@@ -19130,7 +19148,7 @@
 "digital"
 ],
 "titulo": "Informática Básica - Windows e Pacote Office",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-informatica-basica-word-c-8b52c121.html": {
 "cidades": [
@@ -19191,7 +19209,7 @@
 "emprego"
 ],
 "titulo": "Informática - Windows, Office, Internet e Mídias Digitais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-ingles-1-c-9fad6f3b.html": {
 "cidades": [],
@@ -19721,7 +19739,7 @@
 "negocio"
 ],
 "titulo": "Instagram para Negócios",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-instagram-para-produtores-rurais-c-8749b0dd.html": {
 "cidades": [],
@@ -20040,7 +20058,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial Aplicada aos Processos de RH",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-inteligencia-artificial-aplicada-na-inspecao-de-edificacoes-c-2642a98a.html": {
 "cidades": [
@@ -20072,7 +20090,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial com Adobe Express",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-inteligencia-artificial-com-excel-c-1c6aeef6.html": {
 "cidades": [
@@ -20088,7 +20106,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial com Excel",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-inteligencia-artificial-conceitos-e-praticas-c-b13ecb60.html": {
 "cidades": [
@@ -20104,7 +20122,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial: conceitos e práticas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-inteligencia-artificial-em-ambientes-educacionais-c-e1c9f134.html": {
 "cidades": [],
@@ -21713,7 +21731,7 @@
 "emprego"
 ],
 "titulo": "Liderança Situacional",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-liderando-pessoas-unifeso-c-ef8268a3.html": {
 "cidades": [],
@@ -21817,7 +21835,7 @@
 "emprego"
 ],
 "titulo": "Limpeza de Pele para Iniciantes",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-lingua-portuguesa-para-estrangeiros-nivel-basico-c-c39fb018.html": {
 "cidades": [],
@@ -22086,7 +22104,7 @@
 "emprego"
 ],
 "titulo": "Macarons",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-macroeconomia-c-c3159bfd.html": {
 "cidades": [],
@@ -22513,7 +22531,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-manipulacao-de-formulas-veterinarias-para-caes-e-gatos-c-33eaaa82.html": {
 "cidades": [
@@ -22529,7 +22547,7 @@
 "emprego"
 ],
 "titulo": "Manipulação de Fórmulas Veterinárias para Cães e Gatos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-manipulacao-de-medicamentos-homeopaticos-e-florais-c-e5f97c6b.html": {
 "cidades": [
@@ -22545,7 +22563,7 @@
 "emprego"
 ],
 "titulo": "Manipulação de Medicamentos Homeopáticos e Florais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-mantendo-o-estoque-em-dia-c-a5700d85.html": {
 "cidades": [],
@@ -22906,7 +22924,7 @@
 "emprego"
 ],
 "titulo": "Maquiador",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-maquiagem-produtos-c-977d210e.html": {
 "cidades": [],
@@ -22937,7 +22955,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Social",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-maquiagem-social-c-e4568c1f.html": {
 "cidades": [
@@ -22955,7 +22973,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Social",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-maracuja-colheita-e-comercializacao-c-8d0a71bc.html": {
 "cidades": [
@@ -23079,7 +23097,7 @@
 "emprego"
 ],
 "titulo": "Marketing de Conteúdo em Redes Sociais com Inteligência Artificial",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-marketing-digital-com-inteligencia-artificial-c-8ae0d83e.html": {
 "cidades": [
@@ -23319,7 +23337,7 @@
 "emprego"
 ],
 "titulo": "Massagem com Óleos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-massagem-com-pantalas-c-2183caf9.html": {
 "cidades": [
@@ -23335,7 +23353,7 @@
 "emprego"
 ],
 "titulo": "Massagem com Pantalas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-massagem-relaxante-c-b027c86f.html": {
 "cidades": [
@@ -23351,7 +23369,7 @@
 "emprego"
 ],
 "titulo": "Massagem Relaxante",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-massagista-c-a6af4946.html": {
 "cidades": [
@@ -23384,7 +23402,7 @@
 "emprego"
 ],
 "titulo": "Massagista",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-matematica-analise-combinatoria-e-probabilidade-c-591c177d.html": {
 "cidades": [],
@@ -24844,7 +24862,7 @@
 "emprego"
 ],
 "titulo": "Modelagem e Henna para Sobrancelhas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-modelista-c-12332cd2.html": {
 "cidades": [
@@ -25177,7 +25195,7 @@
 "emprego"
 ],
 "titulo": "Montador e Reparador de Computador",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-montador-e-reparador-de-computadores-c-a6384955.html": {
 "cidades": [
@@ -25209,7 +25227,7 @@
 "emprego"
 ],
 "titulo": "Montagem, Configuração e Manutenção de Computadores",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-montagem-de-painel-e-sanca-em-drywall-c-5336cb65.html": {
 "cidades": [
@@ -25364,7 +25382,7 @@
 "emprego"
 ],
 "titulo": "Ms Excel: Operações Essenciais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-mudancas-climaticas-e-agricultura-c-69ec994f.html": {
 "cidades": [],
@@ -25467,7 +25485,7 @@
 "emprego"
 ],
 "titulo": "Nail Art: decoração de unhas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-negociacao-c-a14b4ff7.html": {
 "cidades": [],
@@ -25813,7 +25831,7 @@
 "emprego"
 ],
 "titulo": "NR 35 - segurança no trabalho em altura",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-nutricao-animal-c-89a0661e.html": {
 "cidades": [],
@@ -28223,7 +28241,7 @@
 "emprego"
 ],
 "titulo": "Pedras Quentes e Pindas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-pedreiro-construcoes-rurais-c-98c1fc6c.html": {
 "cidades": [
@@ -28671,7 +28689,7 @@
 "emprego"
 ],
 "titulo": "Pizzaiolo",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-pizzaiolo-c-b93b5d2b.html": {
 "cidades": [
@@ -28706,7 +28724,7 @@
 "emprego"
 ],
 "titulo": "Pizzas Artesanais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-pizzas-doces-e-salgadas-c-83784e23.html": {
 "cidades": [
@@ -29091,7 +29109,7 @@
 "emprego"
 ],
 "titulo": "Podologia Esportiva",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-por-que-devo-entender-o-que-e-formalizacao-e-como-me-prepara-c-4e6d0b66.html": {
 "cidades": [],
@@ -29877,7 +29895,6 @@
 },
 "curso-preparo-de-bolos-e-tortas-c-dc3d00a8.html": {
 "cidades": [
-"Cornélio Procópio",
 "Prudentópolis"
 ],
 "desde": "2026-12-02",
@@ -29890,7 +29907,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Bolos e Tortas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-preparo-de-massas-frescas-e-recheadas-c-465909ea.html": {
 "cidades": [
@@ -29909,7 +29926,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Massas Frescas e Recheadas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-preparo-de-massas-frescas-e-recheadas-c-47a74001.html": {
 "cidades": [
@@ -29942,7 +29959,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Pizzas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-preparo-de-sushis-e-sashimis-c-4e134dee.html": {
 "cidades": [
@@ -29958,7 +29975,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Sushis e Sashimis",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-presenca-digital-como-construir-a-sua-e-qual-a-importancia-c-06aa0adb.html": {
 "cidades": [],
@@ -30331,7 +30348,7 @@
 "emprego"
 ],
 "titulo": "Primeiros Socorros",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-primeiros-socorros-c-fa3508c8.html": {
 "cidades": [
@@ -30475,7 +30492,7 @@
 "emprego"
 ],
 "titulo": "Procedimentos de Enfermagem e Protocolos de Aplicabilidade na Prática Clínica",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-processamento-agroindustrial-de-cachaca-c-9424417a.html": {
 "cidades": [
@@ -31855,7 +31872,7 @@
 "emprego"
 ],
 "titulo": "Produção de Tortas Doces e Salgadas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-producao-de-video-mobile-c-aa81266b.html": {
 "cidades": [
@@ -31871,7 +31888,7 @@
 "emprego"
 ],
 "titulo": "Produção de Vídeo Mobile",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-producao-e-comercializacao-da-carne-ovina-c-e91973e4.html": {
 "cidades": [],
@@ -32208,7 +32225,7 @@
 "emprego"
 ],
 "titulo": "Programação com Arduino",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-programacao-com-python-c-debe292b.html": {
 "cidades": [],
@@ -32446,7 +32463,7 @@
 "emprego"
 ],
 "titulo": "Programador de Sistemas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-programador-front-end-c-01dd4483.html": {
 "cidades": [
@@ -32497,7 +32514,7 @@
 "emprego"
 ],
 "titulo": "Programador Web",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-programador-web-c-ebdc2c0f.html": {
 "cidades": [
@@ -32915,7 +32932,7 @@
 "emprego"
 ],
 "titulo": "Qualidade e Eficiência na Coleta de Sangue",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-qualidade-e-produtividade-c-eb1dc3c5.html": {
 "cidades": [],
@@ -33286,7 +33303,7 @@
 "emprego"
 ],
 "titulo": "Recepcionista de Eventos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-recepcionista-em-meios-de-hospedagem-c-3c0511a6.html": {
 "cidades": [
@@ -33331,7 +33348,7 @@
 "emprego"
 ],
 "titulo": "Reciclagem para Bombeiro Civil",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-recria-intensiva-a-pasto-c-33b2b08a.html": {
 "cidades": [],
@@ -33419,7 +33436,7 @@
 "emprego"
 ],
 "titulo": "Redação Publicitária",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-redeas-c-10e37233.html": {
 "cidades": [
@@ -33465,6 +33482,22 @@
 "titulo": "Redes Sociais: Conceitos e Organização",
 "ultimo": "2026-11-24"
 },
+"curso-redes-sociais-para-empreendimentos-e-profissionais-de-turism-c-f6a12b34.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-04",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-f6a12b34",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Redes Sociais para Empreendimentos e Profissionais de Turismo: como desenvolver páginas de impacto",
+"ultimo": "2026-12-04"
+},
 "curso-referenciais-estrategicos-das-organizacoes-c-30a8a4e9.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -33492,7 +33525,7 @@
 "emprego"
 ],
 "titulo": "Reflexologia das Mãos e Pés",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-reforma-tributaria-c-6b953f32.html": {
 "cidades": [],
@@ -33592,7 +33625,7 @@
 "emprego"
 ],
 "titulo": "Reiki - master",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-reiki-nivel-3-c-66694a66.html": {
 "cidades": [
@@ -33608,7 +33641,7 @@
 "emprego"
 ],
 "titulo": "Reiki - nível 3",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-relacao-entre-coaching-e-mentoring-c-f6715824.html": {
 "cidades": [],
@@ -33992,7 +34025,7 @@
 "emprego"
 ],
 "titulo": "Rotulagem de Alimentos Embalados",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-rua-gerson-chernicharo-1319-da-luz-nova-iguacu-rj-cep-26263-c-0d37afad.html": {
 "cidades": [
@@ -34024,7 +34057,7 @@
 "emprego"
 ],
 "titulo": "Salgadeiro",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
@@ -34317,7 +34350,7 @@
 "emprego"
 ],
 "titulo": "Saúde Mental: cuidado interprofissional na atenção psicossocial",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-saude-mental-no-ambiente-de-trabalho-c-576e2f02.html": {
 "cidades": [],
@@ -34515,7 +34548,7 @@
 "emprego"
 ],
 "titulo": "Segurança do Trabalho para o eSocial",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-seguranca-do-trabalho-riscos-ambientais-e-prevencao-de-acide-c-ee6f340c.html": {
 "cidades": [],
@@ -35743,7 +35776,7 @@
 "emprego"
 ],
 "titulo": "Storytelling e Storydoing como Estratégia de Comunicação",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-storytelling-e-tecnicas-de-apresentacao-conceitos-gerais-de-c-643c4eba.html": {
 "cidades": [],
@@ -35917,7 +35950,7 @@
 "emprego"
 ],
 "titulo": "Técnica All Scissor para Barbearia",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-avancadas-de-vendas-e-atendimento-c-332a4050.html": {
 "cidades": [
@@ -35997,7 +36030,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Confeitaria",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-cozinha-quente-buffet-para-eventos-c-751bc548.html": {
 "cidades": [],
@@ -36027,7 +36060,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Cozinha Quente: canapés, finger foods e salgadinhos",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-diagnostico-e-manutencao-dos-sistemas-eletronico-c-2e81d34b.html": {
 "cidades": [
@@ -36092,7 +36125,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Macramê",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-maquiagem-c-35c7644f.html": {
 "cidades": [
@@ -36110,7 +36143,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Maquiagem",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-massagem-epicraniana-para-lavatorio-c-d4d95252.html": {
 "cidades": [
@@ -36126,7 +36159,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Massagem Epicraniana para Lavatório",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-negociacao-c-1f0a2cfd.html": {
 "cidades": [],
@@ -36174,7 +36207,6 @@
 },
 "curso-tecnicas-de-petiscos-e-comida-de-boteco-c-524bbbc8.html": {
 "cidades": [
-"Ivaiporã",
 "Paranaguá",
 "Curitiba"
 ],
@@ -36188,7 +36220,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Petiscos e Comida de Boteco",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-producao-da-silagem-de-capim-c-5a35a0ab.html": {
 "cidades": [],
@@ -36219,7 +36251,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Produção de Biscoitos Finos e Artesanais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-producao-de-sobremesas-c-aa8e425d.html": {
 "cidades": [
@@ -36297,11 +36329,12 @@
 "emprego"
 ],
 "titulo": "Técnicas de Velas Artesanais",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-vendas-c-81d12710.html": {
 "cidades": [
-"Nova Londrina"
+"Nova Londrina",
+"Rio Negro"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -36313,7 +36346,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Vendas",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-tecnicas-de-video-marketing-c-4483697e.html": {
 "cidades": [],
@@ -38593,7 +38626,7 @@
 "emprego"
 ],
 "titulo": "Tranças e Penteados",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-trancista-programa-municipal-de-qualificacao-pmqer-da-prefei-c-b788951f.html": {
 "cidades": [
@@ -38913,7 +38946,7 @@
 "emprego"
 ],
 "titulo": "Turismo Gastronômico: Experiências Culinárias em Viagens",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-turismo-rural-acolhida-no-meio-rural-c-491b3684.html": {
 "cidades": [
@@ -39479,7 +39512,7 @@
 "emprego"
 ],
 "titulo": "Webwriting: Conteúdos para Internet",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-04"
 },
 "curso-whatsapp-business-para-produtores-rurais-c-2d5bdd01.html": {
 "cidades": [],

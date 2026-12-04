@@ -1527,6 +1527,8 @@
             '<span class="discreto">' + (sitio ? esc(sitio) + ". " : "") + esc(quandoTermina(prazoProximo(c)).replace(/^Últimos? dias?: i/, "I")) + "</span></li>";
         }).join("");
       }
+      // Medição: combinação de filtros que não deu nenhum curso (uma vez por combinação, 1,5 s depois da última mudança)
+      medirListaVazia(res.length, buscaAtual);
       // qualquer mudança de filtro volta à página 1; só os botões da paginação (e os links #curso-…) mantêm a página
       ultimoRes = res;
       var itens = agrupar(res);
@@ -1658,6 +1660,26 @@
         if (!n) medir("busca_sem_resultado", { termo: termo, estado: onde.value || "todos" });
       }, 1500);
     }
+    var ultimaVazia = "", relogioVazia = null;
+    function medirListaVazia(n, b) {
+      clearTimeout(relogioVazia);
+      if (n) return;
+      relogioVazia = setTimeout(function () {
+        var filtros = [];
+        if (b.quero && b.quero.length) filtros.push("tema");
+        if (b.facilita && b.facilita.length) filtros.push("facilita");
+        if (b.marca) filtros.push("marca");
+        if (b.cidade) filtros.push("cidade");
+        if (b.certificado) filtros.push("certificado");
+        if (b.duracao) filtros.push("duracao");
+        if (b.texto) filtros.push("texto");
+        if (perto50 && perto50.checked) filtros.push("perto50");
+        var chave = (b.onde || "todos") + "|" + filtros.join(",") + "|" + (b.cidade || "");
+        if (chave === ultimaVazia) return;
+        ultimaVazia = chave;
+        medir("lista_vazia", { estado: nomeOpcao(onde), municipio: b.cidade || "", filtros: filtros.join(", ") || "nenhum" });
+      }, 1500);
+    }
     function nomeOpcao(sel) { var o = sel.options[sel.selectedIndex]; return o ? o.textContent.trim() : sel.value; }
     onde.addEventListener("change", function () { medir("filtro", { filtro: "estado", valor: nomeOpcao(onde) }); });
     cidade.addEventListener("change", function () { if (cidade.value) medir("filtro", { filtro: "cidade", valor: cidade.value, estado: nomeOpcao(onde) }); });
@@ -1672,6 +1694,7 @@
       var b = ev.target.closest("button[data-tirar]");
       if (!b) return;
       var partes = b.getAttribute("data-tirar").split(":"), tipo = partes.shift(), valor = partes.join(":");
+      medir("tirar_filtro", { filtro: tipo === "quero" ? "tema" : tipo });
       var tirarQuero = function (id) {
         var i = escolhidas.indexOf(id);
         if (i >= 0) escolhidas.splice(i, 1);
@@ -1710,6 +1733,7 @@
       var partes = f.getAttribute("data-filtro").split(":"), tipo = partes.shift(), valor = partes.join(":");
       // botão «Ver os cursos on-line» de um estado sem cursos presenciais (medir antes de mudar o filtro)
       if (f.classList.contains("botao") && valor === "online") medir("ver_online_sem_presencial", { estado: nomeOpcao(onde) });
+      else medir("filtro", { filtro: "marca", valor: tipo === "marca" ? textoMarca(valor) : tipo === "onde" ? (valor === "online" ? "On-line" : "Presencial: " + valor) : valor.slice(0, 80) });
       if (tipo === "onde") { onde.value = valor; preencherCidades(""); }
       else if (tipo === "facilita") {
         if (barreiras.indexOf(valor) < 0) barreiras.push(valor);
@@ -1742,6 +1766,11 @@
       if (largo.addEventListener) largo.addEventListener("change", ajustar); else if (largo.addListener) largo.addListener(ajustar);
     }
     botoesOpcoes(el("cursos-opcoes"), site.necessidades, escolhidas, filtrar);
+    // Medição (4/12/2026, pedido do responsável): que temas as pessoas escolhem
+    el("cursos-opcoes").addEventListener("click", function (ev) {
+      var b = ev.target.closest("button.opcao");
+      if (b && b.getAttribute("aria-pressed") === "true") medir("filtro", { filtro: "tema", valor: b.textContent.trim().slice(0, 80), estado: nomeOpcao(onde) });
+    });
     // ao entrar na busca sem filtros no link, o padrão é «Mostrar tudo» (pedido do responsável, 22/11/2026)
     preencherOnde(onde, site.locais, params.has("onde") ? params.get("onde") : "");
     onde.addEventListener("change", function () { preencherCidades(cidade.value); filtrar(); });
@@ -2199,6 +2228,15 @@
       // os botões da página «Para quem encaminha» (imprimir, WhatsApp, link, ficha) são medidos em encaminhar(),
       // no evento «encaminhar_botao», com o município e o estado
     });
+    // Medição (4/12/2026): que partes do curso as pessoas abrem («Como se inscrever», detalhes da turma, «Sobre este curso»…)
+    document.addEventListener("toggle", function (ev) {
+      var d = ev.target;
+      if (!window.__gaLigado || !d || d.tagName !== "DETAILS" || !d.open || d.id === "cursos-filtros-caixa") return;  // a caixa de filtros abre sozinha
+      var tipo = d.classList.contains("passos") ? "como_se_inscrever" : d.classList.contains("turma-detalhes") ? "detalhes_turma"
+        : d.classList.contains("grupo-descricao") ? "sobre_o_curso" : (d.className || d.id || "outro").split(" ")[0];
+      var c = d.closest(".curso, .ficha"), h = c && c.querySelector("h2, h3");
+      medir("abrir_detalhes", { tipo: tipo, curso: h ? h.textContent.trim().slice(0, 100) : "" });
+    }, true);
     var escolha = ler();
     if (escolha === "sim") ligar();
     else if (escolha !== "nao") mostrarAviso(true);

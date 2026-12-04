@@ -312,6 +312,22 @@
    "feito": "",
    "notas": "2026-12-04: posto em Rever a pedido do responsável; o leitor passou a marcar nomes cortados ou com endereço para rever.",
    "precisa_do_responsavel": false
+  },
+  {
+   "data": "2026-12-05",
+   "titulo": "Ceprocamp: o edital tem só Administração e Enfermagem, ou também os outros 4 técnicos?",
+   "tarefa": "No site do Ceprocamp/Fumec (o site recusa o GitHub; abrir no Chrome com a VPN do Brasil), ler o edital dos cursos técnicos do 1.º semestre de 2027 (inscrições de 01 a 15/12/2026). A notícia do Correio da Manhã de novembro fala de 240 vagas em 6 cursos técnicos (Administração, Enfermagem, Informática, Logística, Química e Segurança do Trabalho na unidade Centro, mais Administração no Satélite Íris e no Campo Grande), mas o resultado C-e0d84aaf tem só Administração e Enfermagem (4 turmas). Se os outros cursos forem do mesmo edital e com as mesmas regras, acrescentá-los ao título, à descrição e às cidades/unidades, e atualizar a contagem M12 (Turmas abertas, Turmas contadas em, O que se contou). Se forem de outro edital, criar o resultado próprio com prova por frase. Deixar a frase na Evidência.",
+   "feito": "",
+   "notas": "2026-12-04: achado na revisão da folha sem o computador ligado.",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2026-12-05",
+   "titulo": "Contagens M12 que deixam de contar (cartões gerais)",
+   "tarefa": "Recontar no Chrome, como manda a regra M12, os cartões gerais cuja contagem tem mais de 7 dias: Acredita no Primeiro Passo / FADEX, PI (C-1fba6d23; 8 cursos a 27/11; ver também se o prazo do edital 29/2026 continua aberto), Senac RJ – Programa Senac de Gratuidade (C-16e96bdf; 55 turmas a 27/11) e, até 6/12, SENAI DF (C-6cbf89e6; 260 ofertas a 29/11). A Jornada da Mulher Trabalhadora do DF (C-f928d51a) e o IF Baiano de Santo Estêvão (C-bbd64b5d) não precisam: o prazo terminou (30/11 e 4/12) e expiram sozinhos. O IF Baiano de Ruy Barbosa e Remanso e a Fundação Paulistana foram recontados a 4/12 sem o Chrome (notas na coluna Notas).",
+   "feito": "",
+   "notas": "2026-12-04: revisão da folha sem o computador ligado.",
+   "precisa_do_responsavel": false
   }
  ]
 }

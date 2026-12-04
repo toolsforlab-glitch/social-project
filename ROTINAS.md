@@ -88,7 +88,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (60)
+### Rotinas do GitHub (61)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -107,6 +107,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `escola_ouro.py` | Cursos do dia |  | Cursos gratuitos da Escola de Ouro Andreense (Fundo Social de Solidariedade e Prefeitura de Santo André), lidos da lista pública do portal, sem Claude. |
 | `escola_trabalhador.py` | Cursos do dia | sim | Trilhas gratuitas on-line da Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft), com prova por código. |
 | `evg.py` | Cursos do dia | sim | Cursos on-line da Escola Virtual de Governo (EV.G), lidos da API pública oficial (api-evg.enap.gov.br), sem páginas. |
+| `expirar.py` | Cursos do dia |  | Expira todos os dias os cursos cujo prazo de inscrição já passou. |
 | `fgv.py` | Cursos do dia | sim | Cursos gratuitos on-line da FGV (cursosgratuitos.fgv.br, consórcio Open Education Global), com prova por código. |
 | `firjan_senai.py` | Cursos do dia |  | Turmas gratuitas da Firjan SENAI (Rio de Janeiro, Gratuidade Regimental), lidas do edital oficial, sem Claude (30/11/2026, pedido do responsável: mais cursos nos… |
 | `gorecife.py` | Cursos do dia |  | Turmas presenciais do Qualifica Recife (Prefeitura do Recife, Secretaria de Trabalho e Qualificação Profissional), lidas da lista pública da plataforma GO Recife, sem… |
@@ -201,6 +202,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 62 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 29 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 31 |
 
 <!-- mapa:fim -->

@@ -39,7 +39,7 @@ jobs:
     # As rotinas só correm depois de ligadas: variável ROTINAS_ATIVAS = sim (Settings > Secrets and variables > Actions > Variables)
     if: ${{ vars.ROTINAS_ATIVAS == 'sim' && needs.vez.outputs.salta != 'sim' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 90  # 25/11/2026: com as fontes novas do Norte a rotina passou dos 25 minutos e foi cancelada; 29/11/2026: com os leitores do Senar (PR, MG, RS e SP) passou dos 55 e foi cancelada antes de publicar o site
+    timeout-minutes: 120  # 25/11/2026: com as fontes novas do Norte a rotina passou dos 25 minutos e foi cancelada; 29/11/2026: com os leitores do Senar (PR, MG, RS e SP) passou dos 55 e foi cancelada antes de publicar o site; 4/12/2026: a 3/12 durou 88 minutos e a 4/12 85, perto dos 90
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
@@ -186,7 +186,7 @@ jobs:
 
       - name: Notícias oficiais de cursos das prefeituras e governos (sem Claude) e verificação das novas
         if: ${{ always() }}
-        timeout-minutes: 15
+        timeout-minutes: 25  # 4/12/2026: com 105 fontes durava 13 a 14,5 minutos, perto dos 15
         env:
           VERIFICAR_ORIGEM: "notícia oficial"
           MAX_VERIFICACOES: "8"
@@ -293,17 +293,25 @@ jobs:
         timeout-minutes: 20
         run: cd scripts && python3 sebrae.py || echo 'Sebrae não lido'
 
+      - name: Expirar os cursos com o prazo de inscrição já passado (sem Claude; a regra completa corre à segunda em cursos.py)
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 expirar.py
+
       - name: Atualizar o site a partir da planilha
         if: ${{ always() }}
         run: cd scripts && python3 construir_site.py
 
       - name: Testar o site antes de publicar (lista de cursos num navegador simulado; se falhar, não publica)
+        id: teste
         run: |
           npm i --no-save --no-audit --no-fund --silent jsdom@24
           node scripts/testar_site.js || { git checkout -- docs && git clean -fdq docs; echo "::error::O site novo não passou no teste; fica publicada a versão anterior."; exit 1; }
       - name: Publicar
         if: ${{ always() }}
         run: |
+          # 4/12/2026: se o teste do site não passou, foi cancelado (tempo esgotado) ou nem correu, guarda-se só o estado
+          if [ "${{ steps.teste.outcome }}" != "success" ]; then git checkout -- docs && git clean -fdq docs; echo "Teste do site: ${{ steps.teste.outcome }}; o site fica como estava."; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs estado

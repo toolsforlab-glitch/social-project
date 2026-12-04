@@ -9,7 +9,7 @@ on:
       passo:
         description: "Passo para rodar"
         type: choice
-        options: [verificar.py, evg.py, consultar_gpt.py, aplicar_chatgpt.py, turmas.py, senac_ma.py, centec.py, oxetech.py, caminhos_digitais.py, gorecife.py, qualifica_pg.py, salvador_tpe.py, senac_pa.py, senai_pa.py, senac_ba.py, senac_rr.py, senac_to.py, senac_ms.py, ifro_fic.py, ifrn_fic.py, senai_rn.py, senai_ro.py, matricula_edital.py, cetam.py, noticias_oficiais.py, vigiar.py, pt_br.py, bradesco.py, fgv.py, escola_trabalhador.py, aprenda_mais.py, sebrae.py, gpt_sebrae.py, gpt_certificado.py, catalogo.py, chatgpt_certificado.py, aplicar_certificado.py, chatgpt_eja.py, aplicar_eja.py, moodle_abertos.py, senac_rs.py, senac_sc.py, senai_sc.py, vigiar_spam.py, vixcursos.py, senar_play.py, senar_sc.py, ifrs_moodle.py, senar_pr.py, senar_mg.py, senar_navegador.py, senac_sp_navegador.py, senai_sp_navegador.py, senac_pr_navegador.py, guia_curitiba_navegador.py, uberlandia_navegador.py, senac_rj_navegador.py, qualifica_sp.py, escola_ouro.py, senac_am.py, senai_es.py, firjan_senai.py]
+        options: [verificar.py, evg.py, consultar_gpt.py, aplicar_chatgpt.py, turmas.py, senac_ma.py, centec.py, oxetech.py, caminhos_digitais.py, gorecife.py, qualifica_pg.py, salvador_tpe.py, senac_pa.py, senai_pa.py, senac_ba.py, senac_rr.py, senac_to.py, senac_ms.py, ifro_fic.py, ifrn_fic.py, senai_rn.py, senai_ro.py, matricula_edital.py, cetam.py, noticias_oficiais.py, vigiar.py, pt_br.py, bradesco.py, fgv.py, escola_trabalhador.py, aprenda_mais.py, sebrae.py, gpt_sebrae.py, gpt_certificado.py, catalogo.py, chatgpt_certificado.py, aplicar_certificado.py, chatgpt_eja.py, aplicar_eja.py, moodle_abertos.py, senac_rs.py, senac_sc.py, senai_sc.py, vigiar_spam.py, vixcursos.py, senar_play.py, senar_sc.py, ifrs_moodle.py, senar_pr.py, senar_mg.py, senar_navegador.py, senac_sp_navegador.py, senai_sp_navegador.py, senac_pr_navegador.py, guia_curitiba_navegador.py, uberlandia_navegador.py, senac_rj_navegador.py, qualifica_sp.py, escola_ouro.py, senac_am.py, senai_es.py, firjan_senai.py, expirar.py]
         default: verificar.py
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
   verificar:
     needs: vez
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 70  # 4/12/2026: noticias_oficiais.py (13 min) mais o teste do site (19 a 30 min) passou dos 40 e o site não foi publicado
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
@@ -57,12 +57,15 @@ jobs:
         run: cd scripts && python3 construir_site.py
 
       - name: Testar o site antes de publicar (lista de cursos num navegador simulado; se falhar, não publica)
+        id: teste
         run: |
           npm i --no-save --no-audit --no-fund --silent jsdom@24
           node scripts/testar_site.js || { git checkout -- docs && git clean -fdq docs; echo "::error::O site novo não passou no teste; fica publicada a versão anterior."; exit 1; }
       - name: Publicar
         if: ${{ always() }}
         run: |
+          # 4/12/2026: se o teste do site não passou, foi cancelado (tempo esgotado) ou nem correu, guarda-se só o estado
+          if [ "${{ steps.teste.outcome }}" != "success" ]; then git checkout -- docs && git clean -fdq docs; echo "Teste do site: ${{ steps.teste.outcome }}; o site fica como estava."; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs estado

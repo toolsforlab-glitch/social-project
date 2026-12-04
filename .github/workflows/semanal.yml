@@ -150,12 +150,15 @@ jobs:
         run: cd scripts && python3 semanal.py
 
       - name: Testar o site antes de publicar (lista de cursos num navegador simulado; se falhar, não publica)
+        id: teste
         run: |
           npm i --no-save --no-audit --no-fund --silent jsdom@24
           node scripts/testar_site.js || { git checkout -- docs && git clean -fdq docs; echo "::error::O site novo não passou no teste; fica publicada a versão anterior."; exit 1; }
       - name: Publicar
         if: ${{ always() }}
         run: |
+          # 4/12/2026: se o teste do site não passou, foi cancelado (tempo esgotado) ou nem correu, guarda-se só o estado
+          if [ "${{ steps.teste.outcome }}" != "success" ]; then git checkout -- docs && git clean -fdq docs; echo "Teste do site: ${{ steps.teste.outcome }}; o site fica como estava."; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs semanal estado

@@ -2091,7 +2091,7 @@
         if (notaSimples(c.destino, false)) l.push(notaSimples(c.destino, false));
         l.push("");
       });
-      l.push("Veja todos e se pode se inscrever: " + base + "cursos.html?cidade=" + encodeURIComponent(cidade.value));
+      l.push("Veja todos e se pode se inscrever: " + base + "cursos.html?cidade=" + encodeURIComponent(cidade.value) + "&de=zap");
       l.push("Confirme na unidade ou na página do curso antes de ir.");
       return l.join("\n");
     }
@@ -2127,7 +2127,10 @@
     }
     el("kit-imprimir").addEventListener("click", function () { medirBotao("imprimir_lista"); window.print(); });
     el("kit-whatsapp").addEventListener("click", function () { medirBotao("copiar_texto_whatsapp"); copiar(textoWhatsapp(), "Texto copiado. Cole no WhatsApp."); });
-    el("kit-link").addEventListener("click", function () { medirBotao("copiar_link_lista"); copiar(location.href, "Link copiado."); });
+    el("kit-link").addEventListener("click", function () {
+      medirBotao("copiar_link_lista");
+      copiar(location.href + (location.search ? "&" : "?") + "de=link", "Link copiado.");  // «de=link»: conta quem abre o link partilhado
+    });
     lista.addEventListener("click", function (ev) {
       var b = ev.target.closest("button[data-ficha]"); if (!b) return;
       var f = b.closest(".ficha"), hf = f.querySelector("h2, h3");
@@ -2137,7 +2140,25 @@
     });
     cidade.addEventListener("change", mostrar);
     comOnline.addEventListener("change", mostrar);
-    cidade.addEventListener("change", function () { if (cidade.value) medir("montar_lista", { cidade: cidade.value, municipio: cidade.value, estado: estadoDe(cidade.value) }); });
+    // Medição da página (4/12/2026, prioridade do responsável): que municípios pedem listas, quantos cursos têm, onde não há nada
+    function medirLista(motivo) {
+      if (!cidade.value) return;
+      var sel = selecionados(), pres = sel.filter(function (c) { return c.modalidade !== "online"; }).length;
+      var d = { municipio: cidade.value, cidade: cidade.value, estado: estadoDe(cidade.value), com_online: comOnline.checked ? "sim" : "nao",
+                cursos: sel.length, presenciais: pres, motivo: motivo };
+      medir("montar_lista", d);
+      if (!sel.length) medir("encaminhar_lista_vazia", d);
+      else if (!pres) medir("encaminhar_sem_presencial", d);
+    }
+    cidade.addEventListener("change", function () { medirLista("municipio"); });
+    comOnline.addEventListener("change", function () { medirLista(comOnline.checked ? "com_online" : "sem_online"); });
+    estado.addEventListener("change", function () { if (estado.value) medir("encaminhar_estado", { estado: nomeLocal[estado.value] || estado.value }); });
+    lista.addEventListener("click", function (ev) {
+      var a = ev.target.closest(".ficha a[href]"); if (!a) return;
+      var f = a.closest(".ficha"), hf = f && f.querySelector("h2, h3"), dest = "";
+      try { dest = new URL(a.href, location.href).hostname; } catch (e) {}
+      medirBotao("abrir_link_ficha", { curso: hf ? hf.textContent.trim().slice(0, 100) : "", destino: dest });
+    });
     comOnline.checked = params.get("online") !== "nao";
 
     Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
@@ -2237,8 +2258,19 @@
       var c = d.closest(".curso, .ficha"), h = c && c.querySelector("h2, h3");
       medir("abrir_detalhes", { tipo: tipo, curso: h ? h.textContent.trim().slice(0, 100) : "" });
     }, true);
+    // Medição (4/12/2026): visitas que chegam por uma lista partilhada na página «Para quem encaminha»
+    var origemPartilha = (new URLSearchParams(location.search).get("de") || "").replace(/[^a-z]/g, "").slice(0, 10), chegadaMedida = false;
+    function medirChegada() {
+      if (!origemPartilha || chegadaMedida || !window.__gaLigado) return;
+      chegadaMedida = true;
+      var q = new URLSearchParams(location.search);
+      medir("chegada_partilhada", { origem: origemPartilha, municipio: q.get("cidade") || "", pagina_destino: location.pathname.split("/").pop() || "index.html" });
+      q.delete("de");  // tira a marca do endereço, para não contar outra vez se a pessoa recarregar ou passar o link adiante
+      history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q.toString() : "") + location.hash);
+    }
+    document.addEventListener("click", function (ev) { var b = ev.target.closest('[data-cookies="sim"]'); if (b) setTimeout(medirChegada, 300); });
     var escolha = ler();
-    if (escolha === "sim") ligar();
+    if (escolha === "sim") { ligar(); setTimeout(medirChegada, 300); }
     else if (escolha !== "nao") mostrarAviso(true);
   })();
 

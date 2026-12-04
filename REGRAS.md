@@ -182,6 +182,7 @@ Lista única das regras do Estudar de Graça. As rotinas e as fontes estão em [
 ## 6. Práticas em uso, por confirmar pelo responsável
 
 - **P5. Assinatura dos e-mails de divulgação** (4/12/2026): a T25 diz que os e-mails são assinados «Estudar de Graça», mas a assinatura automática do Zoho acrescenta o nome do responsável, e os 21 e-mails aos portais de 4/12 saíram assim. Falta o responsável dizer se a assinatura fica com o nome dele ou só «Estudar de Graça» (a mudança faz-se nas definições do Zoho, por ele).
+- **P6. Cartão geral da Firjan SENAI** (4/12/2026): o resultado geral do edital (C-b454c3ac, 456 turmas contadas a 27/11) continua Publicado ao lado das ~450 turmas que `firjan_senai.py` lê uma a uma desde 30/11, por isso a Firjan aparece duas vezes na lista do Rio de Janeiro. No Senac SP, o cartão geral foi escondido quando as turmas passaram a entrar uma a uma (pedido do responsável, 1/12). Falta o responsável dizer se o da Firjan também fica Oculto.
 
 (P4, os concomitantes, virou a I9 a 28/11.)
 

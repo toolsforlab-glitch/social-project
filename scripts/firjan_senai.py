@@ -47,7 +47,8 @@ DOCUMENTOS = ("Documento de identificação oficial com foto e CPF; comprovante 
               "autodeclaração de baixa renda (modelo no Anexo I do edital); menores de idade vão com o responsável legal")
 REQUISITO_RENDA = "Renda familiar de até 1,5 salário mínimo por pessoa (autodeclaração na matrícula)"
 ESTADO = caminho("estado", "firjan_senai.json")
-VERSAO_LEITOR = 2   # sobe quando a leitura da tabela muda: o edital já lido volta a ser lido (2: colunas pela posição, 4/12/2026)
+VERSAO_LEITOR = 3   # sobe quando a leitura da tabela muda: o edital já lido volta a ser lido (2: colunas pela posição; 3: só quando o
+#                     nome do curso está na posição esperada, senão o modo antigo; 4/12/2026)
 DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
 SO_DATA = re.compile(r"^\d{2}/\d{2}/\d{4}$")
 ONLINE = re.compile(r"EaD\s+100\s*%", re.I)   # aulas todas pela internet
@@ -127,11 +128,12 @@ def turmas_das_tabelas(linhas):
     for row in linhas:
         row = [c or "" for c in row]
         j = next((k for k in range(len(row) - 1) if SO_DATA.match(row[k]) and SO_DATA.match(row[k + 1])), None)
-        if j is not None and j >= 7 and re.fullmatch(r"\d{1,4}\s*h?", row[j - 5], re.I):
+        if j is not None and j >= 7 and re.fullmatch(r"\d{1,4}\s*h?", row[j - 5], re.I) and row[j - 7]:
             campos = row[j - 7:j]
             resto = [c for c in row[j + 2:] if c]
             antes = [c for c in row[:j - 7] if c]
-        else:  # linha com colunas a mais ou a menos: posição contada sem as células vazias (como até 4/12/2026)
+        else:  # linha com colunas a mais ou a menos (ex.: SENAI Niterói, com o nome do curso vazio na posição esperada):
+            # posição contada sem as células vazias, como até 4/12/2026
             cel = [c for c in row if c]
             j = next((k for k in range(len(cel) - 1) if SO_DATA.match(cel[k]) and SO_DATA.match(cel[k + 1])), None)
             if j is None or j < 7 or not re.fullmatch(r"\d{1,4}\s*h?", cel[j - 5], re.I):

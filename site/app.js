@@ -2193,6 +2193,22 @@
     var aviso = document.getElementById("aviso-cookies");
     var mudar = document.querySelectorAll('[data-cookies="mudar"]');
     if (!/^G-[A-Z0-9]+$/.test(id) || !aviso) { mudar.forEach(function (b) { b.hidden = true; }); return; }
+    // Visitas internas (4/12/2026, pedido do responsável): abrir o site uma vez com «?interno=1» marca este navegador
+    // e ele deixa de contar no Analytics (o responsável e as tarefas que correm no Chrome dele); «?interno=0» desfaz.
+    try {
+      var marcaInterna = new URLSearchParams(location.search).get("interno");
+      if (marcaInterna === "1") localStorage.setItem("visita-interna", "1");
+      if (marcaInterna === "0") localStorage.removeItem("visita-interna");
+      if (marcaInterna !== null) {
+        var qi = new URLSearchParams(location.search); qi.delete("interno");
+        history.replaceState(null, "", location.pathname + (qi.toString() ? "?" + qi.toString() : "") + location.hash);
+      }
+      if (localStorage.getItem("visita-interna") === "1") {
+        window["ga-disable-" + id] = true; window.__gaLigado = false;
+        mudar.forEach(function (b) { b.hidden = true; });
+        return;
+      }
+    } catch (e) {}
     var CHAVE = "cookies-analytics";
     function ler() { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } }
     function gravar(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }

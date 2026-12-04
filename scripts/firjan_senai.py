@@ -47,6 +47,7 @@ DOCUMENTOS = ("Documento de identificação oficial com foto e CPF; comprovante 
               "autodeclaração de baixa renda (modelo no Anexo I do edital); menores de idade vão com o responsável legal")
 REQUISITO_RENDA = "Renda familiar de até 1,5 salário mínimo por pessoa (autodeclaração na matrícula)"
 ESTADO = caminho("estado", "firjan_senai.json")
+VERSAO_LEITOR = 2   # sobe quando a leitura da tabela muda: o edital já lido volta a ser lido (2: colunas pela posição, 4/12/2026)
 DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
 SO_DATA = re.compile(r"^\d{2}/\d{2}/\d{4}$")
 ONLINE = re.compile(r"EaD\s+100\s*%", re.I)   # aulas todas pela internet
@@ -117,32 +118,55 @@ def ler_pdf(dados):
 
 
 def turmas_das_tabelas(linhas):
-    """[turma] da tabela do item 4.1. Linha de turma: sem as células vazias, as duas últimas datas seguidas são início e
-    fim, depois vêm as vagas; antes: dias, horário, turno, formato, carga, pré-requisito, curso, endereço e unidade."""
+    """[turma] da tabela do item 4.1. Colunas: unidade, endereço, curso, pré-requisito, carga, formato, turno, horário,
+    dias, início, fim e vagas. A linha de turma acha-se pelas duas datas seguidas (início e fim); os outros campos leem-se
+    pela posição em relação a elas na linha tal como veio do PDF, com as células vazias no lugar (4/12/2026: um
+    pré-requisito vazio, com as vazias tiradas, punha o endereço como nome do curso em Nova Iguaçu). Unidade e endereço
+    vazios (célula fundida com a linha de cima) herdam os da linha anterior."""
     out, unidade, endereco = [], "", ""
     for row in linhas:
-        cel = [c for c in row if c]
-        i = next((k for k in range(len(cel) - 1) if SO_DATA.match(cel[k]) and SO_DATA.match(cel[k + 1])), None)
-        if i is None or i < 7 or not re.fullmatch(r"\d{1,4}\s*h?", cel[i - 5], re.I):
-            continue
-        vagas = cel[i + 2] if len(cel) > i + 2 and re.fullmatch(r"\d{1,4}", cel[i + 2]) else ""
-        antes = cel[:i - 7]  # unidade e endereço (podem faltar quando a célula vem fundida com a linha de cima)
+        row = [c or "" for c in row]
+        j = next((k for k in range(len(row) - 1) if SO_DATA.match(row[k]) and SO_DATA.match(row[k + 1])), None)
+        if j is not None and j >= 7 and re.fullmatch(r"\d{1,4}\s*h?", row[j - 5], re.I):
+            campos = row[j - 7:j]
+            resto = [c for c in row[j + 2:] if c]
+            antes = [c for c in row[:j - 7] if c]
+        else:  # linha com colunas a mais ou a menos: posição contada sem as células vazias (como até 4/12/2026)
+            cel = [c for c in row if c]
+            j = next((k for k in range(len(cel) - 1) if SO_DATA.match(cel[k]) and SO_DATA.match(cel[k + 1])), None)
+            if j is None or j < 7 or not re.fullmatch(r"\d{1,4}\s*h?", cel[j - 5], re.I):
+                continue
+            campos, resto, antes, row = cel[j - 7:j], cel[j + 2:], cel[:j - 7], cel
+        vagas = resto[0] if resto and re.fullmatch(r"\d{1,4}", resto[0]) else ""
         if len(antes) >= 2:
             unidade, endereco = antes[0], antes[1]
         elif len(antes) == 1:
             unidade = antes[0]
-        out.append({"nome": cel[i - 7], "prerequisito": cel[i - 6], "carga": f"{int(re.match(r'\d+', cel[i - 5]).group())} horas",
-                    "formato": cel[i - 4], "turno": cel[i - 3], "horario": cel[i - 2], "dias": cel[i - 1],
-                    "ini": iso(DATA.match(cel[i])), "fim": iso(DATA.match(cel[i + 1])), "vagas": vagas,
+        nome, prereq, carga, formato, turno, horario, dias = campos
+        out.append({"nome": nome, "prerequisito": prereq, "carga": f"{int(re.match(r'\d+', carga).group())} horas",
+                    "formato": formato, "turno": turno, "horario": horario, "dias": dias,
+                    "ini": iso(DATA.match(row[j])), "fim": iso(DATA.match(row[j + 1])), "vagas": vagas,
                     "unidade": unidade_propria(unidade), "endereco": endereco,
-                    "cidade": cidade_da_unidade(unidade), "linha": " | ".join(cel)[:300]})
+                    "cidade": cidade_da_unidade(unidade), "linha": " | ".join(c for c in row if c)[:300]})
     return out
+
+
+NOME_CORTADO = re.compile(r"\b(de|da|do|das|dos|e|em|para|com|a|o)$", re.I)
+PARECE_ENDERECO = re.compile(r"\bCEP\b|\d{5}-?\s?\d{3}|^(rua|av\.?|avenida|estrada|rodovia|travessa|pra[çc]a)\b", re.I)
+
+
+def chave_simples(s):
+    return re.sub(r"[^a-z0-9]", "", sem_acentos(s))
 
 
 def auditar(c):
     p = []
     if len(c["nome"]) < 4:
         p.append("a turma não tem nome")
+    elif PARECE_ENDERECO.search(c["nome"]) or (c["endereco"] and chave_simples(c["nome"]) == chave_simples(c["endereco"])):
+        p.append(f"o nome do curso («{c['nome'][:60]}») parece um endereço")
+    elif NOME_CORTADO.search(c["nome"]):
+        p.append(f"o nome do curso («{c['nome']}») parece cortado no edital")
     if not c["ini"]:
         p.append("sem data de início")
     elif c["fim"] < c["ini"]:
@@ -185,13 +209,13 @@ def main():
     edital, info = None, None
     for url in urls:
         try:
-            if url not in estado or ("turmas" in estado[url] and "link_ead" not in estado[url]):
+            if url not in estado or ("turmas" in estado[url] and estado[url].get("versao") != VERSAO_LEITOR):
                 texto, linhas = ler_pdf(baixar(url, timeout=120))
                 if not citacao_valida(TITULO_EDITAL, texto):
                     estado[url] = {"outro": True}
                     continue
                 m = PERIODO.search(texto)
-                estado[url] = {"lido": hoje, "turmas": turmas_das_tabelas(linhas),
+                estado[url] = {"lido": hoje, "versao": VERSAO_LEITOR, "turmas": turmas_das_tabelas(linhas),
                                "link_ead": (LINK_EAD.findall(texto.replace("\n", "")) or [""])[0].rstrip(".,;)"),
                                "periodo": [f"{m.group(3)}-{m.group(2)}-{m.group(1)}",
                                            f"{m.group(6)}-{m.group(5)}-{m.group(4)}"] if m else [],

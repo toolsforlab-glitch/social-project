@@ -304,6 +304,14 @@
    "feito": "",
    "notas": "2026-12-04: abrir_inscricao e encaminhar_botao já marcados como principais; este só pode ser marcado depois de acontecer pela primeira vez.",
    "precisa_do_responsavel": false
+  },
+  {
+   "data": "2026-12-05",
+   "titulo": "Firjan SENAI: nome completo do curso «Mecânico de» (SENAI Niterói)",
+   "tarefa": "No edital de Qualificação Profissional gratuita da Firjan SENAI (PDF ligado em https://firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos), ler no Chrome, pelo leitor de PDF dentro da página (T18), o nome completo do curso de 180 horas do SENAI Niterói que a tabela mostra só como «Mecânico de» (6 turmas, início 05/01/2027 e 15/03/2027). Se o nome completo estiver no PDF, escrevê-lo no Título do curso C-5403b4f5 na aba Cursos, com a frase na Evidência, e voltar o Estado a Publicado. Se o PDF também estiver cortado, deixar em Rever e pôr em «Precisa de você».",
+   "feito": "",
+   "notas": "2026-12-04: posto em Rever a pedido do responsável; o leitor passou a marcar nomes cortados ou com endereço para rever.",
+   "precisa_do_responsavel": false
   }
  ]
 }

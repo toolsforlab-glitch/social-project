@@ -51,6 +51,9 @@ def pedir(dados):
         return r.read().decode("utf-8", "replace")
 
 
+HORARIO_NO_TITULO = re.compile(r"^\d{1,2}\s*[:h]\s*\d{0,2}\s*h?\s*(?:às|as|a|até)\s*\d{1,2}\s*[:h]?\s*\d{0,2}\s*h?$", re.I)
+
+
 def titulo_legivel(t):
     palavras = []
     for i, p in enumerate(limpo(t).split()):
@@ -79,6 +82,8 @@ def ler_cartoes(bloco_html, online):
         botao = re.search(r"(?s)<a\s([^>]*)>\s*Inscreva-se", b)
         atributos = dict(re.findall(r'([\w-]+)="([^"]*)"', botao.group(1))) if botao else {}
         partes = [p.strip() for p in re.split(r"\s+-\s+", nome)]
+        while len(partes) > 1 and HORARIO_NO_TITULO.match(partes[0]):  # «8:00 às 10:30h - CURSO - CVT …» (4/12/2026)
+            partes = partes[1:]
         i_un = next((i for i, p in enumerate(partes) if re.match(r"(CVT|CVTEC|FATEC)\b", p, re.I)), None)
         carga = re.search(r'(?s)<div class="title-card">.*?<p>(.*?)</p>', b)
         cartoes.append({

@@ -32,6 +32,7 @@ CHROME = {
     "senac_pr_navegador.py": ("navegador/senac_pr.js", "diária (3b)", "https://www.pr.senac.br/busca/?p=psg"),
     "guia_curitiba_navegador.py": ("navegador/guia_curitiba.js", "diária (3b)", "https://guia.curitiba.pr.gov.br/evento/listar"),
     "uberlandia_navegador.py": ("navegador/uberlandia.js", "diária (3b)", "https://www.uberlandia.mg.gov.br/"),
+    "senac_rj_navegador.py": ("navegador/senac_rj.js", "diária (3b)", "https://www.rj.senac.br/curso-tecnico-gratuito/turmas"),
     "senar_navegador.py": ("navegador/senar_rs.js + senar_sp.js", "semanal (segundas)", "https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/"),
 }
 # Passos que só se correm à mão, a pedido (auditorias do ChatGPT, conversões): não são órfãos.

@@ -205,7 +205,7 @@
    "regiao": "Rio de Janeiro",
    "cidade": "",
    "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
-   "nota": "Recusa o GitHub. As turmas estão num «var DATA = [...]» dentro da página (u=unidade, c=curso, i=início, p=S subsequente / C concomitante). Cartão C-65877a6d só para a subsequente (prazo = véspera do início). Quando aparecerem turmas novas com início futuro, atualizar o prazo, o início e a contagem (M12); a concomitante fechou a 30/10/2026."
+   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui."
   },
   {
    "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",

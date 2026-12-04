@@ -1,0 +1,98 @@
+#LIDO|2026-12-04|https://www.rj.senac.br|atualizado=01/12/2026|turmas=11
+F|principal|Curso Técnico Gratuito UMA PARCERIA DO GOVERNO DO ESTADO.Curso gratuito com Certificado SenacBolsa Permanência de R$ 400Prêmio Conclusão de R$ 1.000Consulte turmas abertas
+F|principal|Curso Técnico Gratuito
+F|principal|Curso gratuito com Certificado Senac
+F|principal|Curso gratuito
+F|principal|Bolsa Permanência de R$ 400
+F|principal|Bolsa Permanência
+F|principal|Escolha a sua opção, preencha o formulário e finalize sua matrícula na unidade Senac RJ, levando os documentos exigidos.
+F|principal|GRATUITO> Você está no Ensino Médio?Estudantes do 1º, 2º ou 3º ano do Ensino Médio da rede pública e privadaEducação de Jovens e Adultos (EJA)Bolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac Novas turmas em Março de 2027
+F|principal|GRATUITO
+F|principal|> Você está no Ensino Médio?Estudantes do 1º, 2º ou 3º ano do Ensino Médio da rede pública e privadaEducação de Jovens e Adultos (EJA)Bolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac Novas turmas em Março de 2027
+F|principal|Estudantes do 1º, 2º ou 3º ano do Ensino Médio da rede pública e privadaEducação de Jovens e Adultos (EJA)Bolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac
+F|principal|Bolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000
+F|principal|GRATUITO> Você já concluiu o Ensino Médio?Ensino médio concluídoFormação em Escola Pública ou ParticularBolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac Já concluí o Ensino Médio
+F|principal|> Você já concluiu o Ensino Médio?Ensino médio concluídoFormação em Escola Pública ou ParticularBolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac Já concluí o Ensino Médio
+F|principal|> Você já concluiu o Ensino Médio?
+F|principal|Ensino médio concluídoFormação em Escola Pública ou ParticularBolsa Permanência de R$ 400 + Prêmio Conclusão de R$ 1.000Certificado Senac
+F|principal|Ensino médio concluído
+F|principal|Uma parceria que amplia oportunidades por meio da Educação.O Governo do Estado do Rio e o Senac RJ se uniram para ampliar o acesso à educação profissional. Parte do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), a iniciativa oferece cursos técnicos gratuitos para alunos e ex-alunos do Ensino Médio, com certificado reconhecido em todo o país.
+F|principal|O Governo do Estado do Rio e o Senac RJ se uniram para ampliar o acesso à educação profissional. Parte do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), a iniciativa oferece cursos técnicos gratuitos para alunos e ex-alunos do Ensino Médio, com certificado reconhecido em todo o país.
+F|principal|O que é o PROPAG? O PROPAG (Programa de Pleno Pagamento de Dívidas dos Estados) é um programa do Governo do Estado do Rio de Janeiro, em parceria com a SEEDUC, a FAETEC e o Senac RJ, que amplia o acesso à Educação Profissional Técnica de Nível Médio. O programa oferece cursos técnicos gratuitos, alinhados às demandas do mercado de trabalho, em diferentes regiões do estado.
+F|principal|O PROPAG (Programa de Pleno Pagamento de Dívidas dos Estados) é um programa do Governo do Estado do Rio de Janeiro, em parceria com a SEEDUC, a FAETEC e o Senac RJ, que amplia o acesso à Educação Profissional Técnica de Nível Médio. O programa oferece cursos técnicos gratuitos, alinhados às demandas do mercado de trabalho, em diferentes regiões do estado.
+F|principal|Qual a diferença entre as modalidades Concomitante e Subsequente?
+F|principal|O PROPAG oferece cursos técnicos em duas modalidades: Concomitante: para quem ainda está cursando o Ensino Médio. O aluno faz o curso técnico no contraturno da escola e termina o Ensino Médio já com uma formação profissional. Subsequente: para quem já concluiu o Ensino Médio e quer uma formação técnica para entrar no mercado de trabalho ou se qualificar.
+F|principal|Subsequente: para quem já concluiu o Ensino Médio e quer uma formação técnica para entrar no mercado de trabalho ou se qualificar.
+F|principal|Subsequente:
+F|principal|para quem já concluiu o Ensino Médio e quer uma formação técnica para entrar no mercado de trabalho ou se qualificar.
+F|principal|Os cursos são gratuitos? Sim. Os cursos são totalmente gratuitos e não têm mensalidade, nas duas modalidades.
+F|principal|Os cursos são gratuitos?
+F|principal|Sim. Os cursos são totalmente gratuitos e não têm mensalidade, nas duas modalidades.
+F|principal|O programa oferece algum auxílio para os alunos? Sim. O aluno pode receber a Bolsa Permanência de R$ 400 e o Prêmio de Conclusão de Curso de R$ 1.000, de acordo com as diretrizes do programa EDUTEC.
+F|principal|Sim. O aluno pode receber a Bolsa Permanência de R$ 400 e o Prêmio de Conclusão de Curso de R$ 1.000, de acordo com as diretrizes do programa EDUTEC.
+F|principal|Quem pode participar? Concomitante: estudantes do 1º, 2º e 3º ano do Ensino Médio da rede pública, privada ou da EJA (Educação de Jovens e Adultos).Subsequente: quem já concluiu o Ensino Médio, em escola pública ou particular.
+F|principal|Concomitante: estudantes do 1º, 2º e 3º ano do Ensino Médio da rede pública, privada ou da EJA (Educação de Jovens e Adultos).Subsequente: quem já concluiu o Ensino Médio, em escola pública ou particular.
+F|principal|Subsequente: quem já concluiu o Ensino Médio, em escola pública ou particular.
+F|principal|quem já concluiu o Ensino Médio, em escola pública ou particular.
+F|principal|Já concluí o Ensino Médio. Posso participar? Sim, pela modalidade Subsequente, que é voltada para quem já terminou o Ensino Médio, em escola pública ou particular.
+F|principal|Já concluí o Ensino Médio. Posso participar?
+F|principal|Sim, pela modalidade Subsequente, que é voltada para quem já terminou o Ensino Médio, em escola pública ou particular.
+F|principal|Estudo ou estudei em escola particular. Posso participar? Concomitante: as vagas são destinadas a estudantes da rede pública, privada ou da EJA. Subsequente: sim. Quem concluiu o Ensino Médio em escola particular pode se inscrever normalmente.
+F|principal|Concomitante: as vagas são destinadas a estudantes da rede pública, privada ou da EJA. Subsequente: sim. Quem concluiu o Ensino Médio em escola particular pode se inscrever normalmente.
+F|principal|as vagas são destinadas a estudantes da rede
+F|principal|Subsequente: sim. Quem concluiu o Ensino Médio em escola particular pode se inscrever normalmente.
+F|principal|sim. Quem concluiu o Ensino Médio em escola particular pode se inscrever normalmente.
+F|principal|Subsequente: os 12 cursos, com carga horária de 800 a 1.600 horas.
+F|principal|Os cursos são presenciais ou a distância? Todos os cursos são presenciais. Não há oferta de cursos a distância (EAD).
+F|principal|Os cursos são presenciais ou a distância?
+F|principal|Todos os cursos são presenciais. Não há oferta de cursos a distância (EAD).
+F|principal|Todos os cursos são presenciais. Não há oferta de cursos
+F|principal|Subsequente: as aulas acontecem nas unidades de ensino participantes do programa, de acordo com o curso e a turma escolhida.
+F|principal|Em quais turnos as aulas acontecem? Concomitante: o curso é feito no contraturno da escola. Assim, o aluno não precisa deixar de frequentar o Ensino Médio. Subsequente: há turmas em diferentes turnos, com muitas opções no turno da noite, ideais para quem trabalha durante o dia e quer se qualificar.
+F|principal|Concomitante: o curso é feito no contraturno da escola. Assim, o aluno não precisa deixar de frequentar o Ensino Médio. Subsequente: há turmas em diferentes turnos, com muitas opções no turno da noite, ideais para quem trabalha durante o dia e quer se qualificar.
+F|principal|Subsequente: há turmas em diferentes turnos, com muitas opções no turno da noite, ideais para quem trabalha durante o dia e quer se qualificar.
+F|principal|Posso escolher qualquer curso e unidade? Você pode escolher entre os cursos com vagas disponíveis na sua região, de acordo com a unidade e o turno.
+F|principal|Você pode escolher entre os cursos com vagas disponíveis na sua região, de acordo com a unidade e o turno.
+F|principal|Posso fazer mais de um curso? Não. A matrícula pode ser feita em apenas um curso.
+F|principal|Não. A matrícula pode ser feita em apenas um curso.
+F|principal|matrícula
+F|principal|Como faço para me inscrever? Há dois caminhos: fazer a inscrição pelo formulário disponível nesta página; ou ir direto à unidade Senac RJ que oferece o curso escolhido. Em ambos os casos, a matrícula é concluída presencialmente na unidade do curso escolhido, com os documentos exigidos.
+F|principal|Há dois caminhos: fazer a inscrição pelo formulário disponível nesta página; ou ir direto à unidade Senac RJ que oferece o curso escolhido. Em ambos os casos, a matrícula é concluída presencialmente na unidade do curso escolhido, com os documentos exigidos.
+F|principal|Em ambos os casos, a matrícula é concluída presencialmente na unidade do curso escolhido, com os documentos exigidos.
+F|principal|Até quando posso me matricular? Concomitante: as matrículas estão abertas até 30/10/2026, enquanto houver vagas. Subsequente: as matrículas estão abertas desde 21/10/2026, enquanto houver vagas. As vagas são limitadas. Como as primeiras turmas começam em 26/10 e 03/11, o ideal é não deixar para depois.
+F|principal|Até quando posso me matricular?
+F|principal|Concomitante: as matrículas estão abertas até 30/10/2026, enquanto houver vagas. Subsequente: as matrículas estão abertas desde 21/10/2026, enquanto houver vagas. As vagas são limitadas. Como as primeiras turmas começam em 26/10 e 03/11, o ideal é não deixar para depois.
+F|principal|Concomitante: as matrículas estão abertas até 30/10/2026, enquanto houver vagas.
+F|principal|as matrículas estão abertas até 30/10/2026, enquanto houver vagas.
+F|principal|Subsequente: as matrículas estão abertas desde 21/10/2026, enquanto houver vagas.
+F|principal|as matrículas estão abertas desde 21/10/2026, enquanto houver vagas.
+F|principal|As vagas são limitadas. Como as primeiras turmas começam em 26/10 e 03/11, o ideal é não deixar para depois.
+F|principal|Tem prova ou sorteio? Não. Não há prova nem sorteio. Basta se inscrever pelo formulário ou ir direto à unidade e concluir a matrícula presencialmente com os documentos exigidos, enquanto houver vagas.
+F|principal|Tem prova ou sorteio?
+F|principal|Não. Não há prova nem sorteio. Basta se inscrever pelo formulário ou ir direto à unidade e concluir a matrícula presencialmente com os documentos exigidos, enquanto houver vagas.
+F|principal|A inscrição garante minha vaga? A inscrição pelo formulário é o primeiro passo. Para garantir a vaga, é preciso concluir a matrícula presencialmente na unidade do curso escolhido, com os documentos exigidos, enquanto houver vagas na turma.
+F|principal|A inscrição pelo formulário é o primeiro passo. Para garantir a vaga, é preciso concluir a matrícula presencialmente na unidade do curso escolhido, com os documentos exigidos, enquanto houver vagas na turma.
+F|principal|Quais documentos preciso levar para a matrícula?
+F|principal|declaração de matrícula no Ensino Médio.
+F|principal|Subsequente
+F|principal|comprovante de escolaridade: certificado ou diploma de conclusão do Ensino Médio, histórico escolar do Ensino Médio, declaração de conclusão do Ensino Médio (original) ou certidão de conclusão do Ensino Médio. Também é aceito diploma ou histórico de graduação com os dados da escolaridade anterior.
+F|principal|Os cursos são reconhecidos? Sim. Os cursos técnicos do Senac RJ têm reconhecimento nacional e são aceitos como formação técnica em concursos públicos, processos seletivos e vagas de emprego em todo o país, de acordo com os requisitos de cada instituição ou edital.
+F|principal|Sim. Os cursos técnicos do Senac RJ têm reconhecimento nacional e são aceitos como formação técnica em concursos públicos, processos seletivos e vagas de emprego em todo o país, de acordo com os requisitos de cada instituição ou edital.
+F|turmas|Senac RJEncontre seu curso técnico gratuito
+F|turmas|Encontre seu curso técnico gratuito
+F|turmas|gratuito
+F|turmas|Estou no Ensino Médio 1º, 2º ou 3º ano da rede pública ou privada, ou EJA Já concluí o Ensino Médio Em escola pública ou particular
+F|turmas|Já concluí o Ensino Médio Em escola pública ou particular
+F|turmas|Já concluí o Ensino Médio
+F|turmas|Todas as turmas acontecem de segunda a sexta-feira. Datas, horários e unidades sujeitos a alteração. Vagas limitadas. Atualizado em 01/12/2026.
+T|Senac Nova Friburgo|Técnico em Administração|800|2026-12-07|2027-11-10|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Nova Friburgo|Técnico em Desenvolvimento de Sistemas|1200|2026-12-07|2028-04-20|Noite|18h às 22h|Seg a Sex|S
+T|Senac Nova Friburgo|Técnico em Desenvolvimento de Sistemas|1200|2026-12-07|2028-04-20|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Marechal Floriano|Técnico em Logística|800|2026-12-07|2027-11-10|Noite|18h às 22h|Seg a Sex|S
+T|Senac Santo Antônio Pádua|Técnico em Logística|800|2026-12-07|2027-10-29|Tarde|13h às 17h|Seg a Sex|S
+T|Senac Três Rios|Técnico em Guia de Turismo|800|2026-12-07|2027-10-06|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Santa Luzia|Técnico em Administração|800|2026-12-07|2027-11-03|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Santa Luzia|Técnico em Administração|800|2026-12-07|2027-11-03|Tarde|13h às 17h|Seg a Sex|S
+T|Senac Santa Luzia|Técnico em Logística|800|2026-12-07|2027-11-03|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Santa Luzia|Técnico em Guia de Turismo|800|2026-12-07|2027-11-03|Manhã|08h às 12h|Seg a Sex|S
+T|Senac Santa Luzia|Técnico em Guia de Turismo|800|2026-12-07|2027-11-03|Tarde|13h às 17h|Seg a Sex|S

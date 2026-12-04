@@ -124,15 +124,25 @@
   }
   function el(id) { return document.getElementById(id); }
   // O dia muda à meia-noite de Brasília, não à meia-noite do relógio de quem abre o site (pedido do responsável, 28/11/2026)
+  // 4/12/2026: o formatador e o resultado ficam guardados um minuto. Criar um Intl.DateTimeFormat a cada chamada
+  // (milhares por página da lista, uma por curso e por turma) ocupava ~90% do tempo de desenhar a lista.
+  var fmtHoje = null, hojeGuardado = "", hojeValidoAte = 0;
   function hojeIso() {
+    var agora = Date.now();
+    if (hojeGuardado && agora < hojeValidoAte) return hojeGuardado;
+    var v = "";
     try {
+      if (!fmtHoje) fmtHoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" });
       var p = {};
-      new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" })
-        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
-      if (p.year && p.month && p.day) return p.year + "-" + p.month + "-" + p.day;
+      fmtHoje.formatToParts(new Date(agora)).forEach(function (x) { p[x.type] = x.value; });
+      if (p.year && p.month && p.day) v = p.year + "-" + p.month + "-" + p.day;
     } catch (e) { /* navegador antigo: usa o relógio do aparelho */ }
-    var d = new Date();
-    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    if (!v) {
+      var d = new Date(agora);
+      v = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    }
+    hojeGuardado = v; hojeValidoAte = agora + 60000;
+    return v;
   }
   function dataCurtaG(iso) { var p = (iso || "").slice(0, 10).split("-"); return p.length === 3 ? p[2] + "/" + p[1] : ""; }
   // Turmas lidas das páginas oficiais: some quando passa o prazo ou, sem prazo, quando a turma começa

@@ -32,7 +32,8 @@ jobs:
     # As rotinas só correm depois de ligadas: variável ROTINAS_ATIVAS = sim (Settings > Secrets and variables > Actions > Variables)
     if: ${{ vars.ROTINAS_ATIVAS == 'sim' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # 4/12/2026: 25 → 45 min; o teste do site já leva 14 a 20 min e cresce com o número de cursos (uma publicação foi cortada a meio)
+    timeout-minutes: 45
     env:
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
       FOLHA_ID: ${{ secrets.FOLHA_ID }}

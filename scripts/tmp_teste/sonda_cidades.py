@@ -29,57 +29,26 @@ def ver(u):
     print("HTML", u, len(b), re.findall(r"<title>([^<]{0,60})", b)[:1], "links25:", len(links), "relevantes:", len(rel))
     for l, t in list(links.items())[:3]: print("     ex:", t[:70], "|", l[:90])
     for l, t in rel[:5]: print("     REL:", t[:80], "|", l[:90])
-U = """https://www2.recife.pe.gov.br/noticias
-https://www2.recife.pe.gov.br/feed
-https://www.cuiaba.mt.gov.br/noticias
-https://www.cuiaba.mt.gov.br/feed
-https://www.serra.es.gov.br/noticias
-https://olinda.pe.gov.br/noticias
-https://olinda.pe.gov.br/feed/
-https://www.feiradesantana.ba.gov.br/
-https://www.feiradesantana.ba.gov.br/secom/contagem.asp?idsomar=67
-https://prefeituradebelfordroxo.rj.gov.br/feed/
-https://prefeituradebelfordroxo.rj.gov.br/wp-json/wp/v2/posts?per_page=3&_fields=date,link,title
-https://www.ananindeua.pa.gov.br/noticias
-https://www.ananindeua.pa.gov.br/feed/
-https://jundiai.sp.gov.br/noticias/
-https://jundiai.sp.gov.br/feed/
-https://jundiai.sp.gov.br/wp-json/wp/v2/posts?per_page=3&_fields=date,link,title
-https://www.carapicuiba.sp.gov.br/noticias
-https://www.itaquaquecetuba.sp.gov.br/noticias
-https://www.itaquaquecetuba.sp.gov.br/feed/
-https://www.blumenau.sc.gov.br/noticias
-https://www.franca.sp.gov.br/noticias
-https://www.franca.sp.gov.br/feed/
-https://www.ribeiraodasneves.mg.gov.br/noticias
-https://www.ribeiraodasneves.mg.gov.br/feed/
-https://portal.barueri.sp.gov.br/noticias
-https://www.limeira.sp.gov.br/sitenovo/noticias.php
-https://www.limeira.sp.gov.br/
-https://www.guaruja.sp.gov.br/feed/
-https://www.guaruja.sp.gov.br/noticias/
-https://www.sumare.sp.gov.br/
-https://www.vilavelha.es.gov.br/noticias
-https://caxias.rs.gov.br/noticias
-https://www.juazeirodonorte.ce.gov.br/noticias
-https://www.caucaia.ce.gov.br/noticias
-https://www.cariacica.es.gov.br/noticias
-https://www.cariacica.es.gov.br/feed/
-https://www.pmfi.pr.gov.br/noticias
-https://petrolina.pe.gov.br/noticias
-https://petrolina.pe.gov.br/feed/
-https://caruaru.pe.gov.br/noticias
-https://caruaru.pe.gov.br/feed/
-https://www.pmvc.ba.gov.br/feed/
-https://www.pmvc.ba.gov.br/noticias/
-https://www.camacari.ba.gov.br/feed/
-https://www.teresina.pi.gov.br/feed/
-https://www.teresina.pi.gov.br/wp-json/wp/v2/posts?search=cursos&per_page=3&_fields=date,link,title
-https://www.saoluis.ma.gov.br/noticias
-https://www.aracaju.se.gov.br/noticias
-https://www.guarulhos.sp.gov.br/index.php/todas-noticias
-https://www.guarulhos.sp.gov.br/rss.xml
-https://portal.diadema.sp.gov.br/feed/
-https://www.pjf.mg.gov.br/noticias/
-https://www.saobernardo.sp.gov.br/noticias""".split()
+    nt = sorted({urllib.parse.urljoin(u, H.unescape(h)) for h in re.findall(r'href="([^"#]*not[ií]c[^"#]*)"', b, re.I)})[:8]
+    if nt: print("     NOTICIAS:", nt)
+U = """https://www.carapicuiba.sp.gov.br/
+https://www.carapicuiba.sp.gov.br/wp-json/wp/v2/posts?per_page=2&_fields=date,link,title
+https://www.blumenau.sc.gov.br/
+https://www.ribeiraodasneves.mg.gov.br/
+https://www.ribeiraodasneves.mg.gov.br/wp-json/wp/v2/posts?per_page=2&_fields=date,link,title
+https://portal.barueri.sp.gov.br/
+https://www.juazeirodonorte.ce.gov.br/
+https://www.caucaia.ce.gov.br/
+https://caruaru.pe.gov.br/
+https://caruaru.pe.gov.br/wp-json/wp/v2/posts?per_page=2&_fields=date,link,title
+https://www.ananindeua.pa.gov.br/
+https://petrolina.pe.gov.br/wp-json/wp/v2/posts?per_page=2&_fields=date,link,title
+https://www.pmvc.ba.gov.br/wp-json/wp/v2/posts?per_page=2&_fields=date,link,title
+https://www.pmvc.ba.gov.br/category/noticias/
+https://www.serra.es.gov.br/
+https://www.sumare.sp.gov.br/Noticias.php
+https://olinda.pe.gov.br/noticias?categoria=desenvolvimento-economico
+https://www.cuiaba.mt.gov.br/noticias?busca=curso
+https://jundiai.sp.gov.br/?s=curso
+https://prefeituradebelfordroxo.rj.gov.br/wp-json/wp/v2/posts?search=curso&per_page=5&_fields=date,link,title""".split()
 for u in U: ver(u)

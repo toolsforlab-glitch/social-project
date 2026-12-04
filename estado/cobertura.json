@@ -7,14 +7,14 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 65
+   "cursos_presenciais": 66
   },
   {
    "posicao": 2,
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 55
+   "cursos_presenciais": 56
   },
   {
    "posicao": 3,
@@ -28,7 +28,7 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 10
   },
   {
    "posicao": 5,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 36
+   "cursos_presenciais": 33
   },
   {
    "posicao": 9,
@@ -140,7 +140,7 @@
    "cidade": "João Pessoa",
    "uf": "PB",
    "populacao": 833932,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 4
   },
   {
    "posicao": 21,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 13
   },
   {
    "posicao": 51,
@@ -385,14 +385,14 @@
    "cidade": "Campina Grande",
    "uf": "PB",
    "populacao": 419379,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 56,
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 57,

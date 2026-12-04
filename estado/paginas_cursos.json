@@ -46,6 +46,22 @@
 "titulo": "5S",
 "ultimo": "2026-12-04"
 },
+"curso-8-00-as-10-30h-introducao-ao-chatgpt-e-aplicacoes-de-ia-gene-c-14c2794a.html": {
+"cidades": [
+"Santa Quitéria"
+],
+"desde": "2026-12-04",
+"entidade": "Instituto Centec (Rede CVT)",
+"id": "C-14c2794a",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "8:00 às 10:30h - Introdução ao ChatGPT e Aplicações de IA Generativa",
+"ultimo": "2026-12-04"
+},
 "curso-a-arte-de-recrutar-selecionar-e-desenvolver-talentos-c-7a68a11f.html": {
 "cidades": [
 "Santarém"
@@ -10442,6 +10458,66 @@
 "profissao"
 ],
 "titulo": "Cursos gratuitos do Programa Senac de Gratuidade – Edital 03/2027 – Centro de Educação Profissional de Cajazeiras",
+"ultimo": "2026-12-04"
+},
+"curso-cursos-gratuitos-do-programa-senac-de-gratuidade-edital-04-2-c-557b8fde.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-04",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-557b8fde",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos gratuitos do Programa Senac de Gratuidade – Edital 04/2027 – Centro de Educação Profissional de João Pessoa (CEP/JP)",
+"ultimo": "2026-12-04"
+},
+"curso-cursos-gratuitos-do-programa-senac-de-gratuidade-edital-05-2-c-8ffecc4d.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-04",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-8ffecc4d",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos gratuitos do Programa Senac de Gratuidade – Edital 05/2027 – Centro de Educação Profissional de Campina Grande (CEP/CG)",
+"ultimo": "2026-12-04"
+},
+"curso-cursos-gratuitos-do-programa-senac-de-gratuidade-edital-06-2-c-14bda146.html": {
+"cidades": [
+"Patos"
+],
+"desde": "2026-12-04",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-14bda146",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos gratuitos do Programa Senac de Gratuidade – Edital 06/2027 – Centro de Educação Profissional de Patos (CEP/Patos)",
+"ultimo": "2026-12-04"
+},
+"curso-cursos-gratuitos-do-programa-senac-de-gratuidade-edital-07-2-c-43c7e177.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-04",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-43c7e177",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos gratuitos do Programa Senac de Gratuidade – Edital 07/2027 – Escola Senac Dom Ulrico",
 "ultimo": "2026-12-04"
 },
 "curso-cursos-gratuitos-do-programa-senac-de-gratuidade-no-senac-ri-c-16e96bdf.html": {
@@ -25303,6 +25379,23 @@
 "emprego"
 ],
 "titulo": "Montagem e Manutenção de Microcomputadores",
+"ultimo": "2026-12-04"
+},
+"curso-montagem-e-manutencao-de-notebooks-c-3970a85a.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-04",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-3970a85a",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Montagem e Manutenção de Notebooks",
 "ultimo": "2026-12-04"
 },
 "curso-motion-designer-c-d2ec3d8e.html": {

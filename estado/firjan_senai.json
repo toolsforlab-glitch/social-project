@@ -1,6 +1,7 @@
 {
  "https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf": {
-  "lido": "2026-11-30",
+  "lido": "2026-12-04",
+  "versao": 2,
   "turmas": [
    {
     "nome": "Assistente de Operações em Logística",
@@ -3587,7 +3588,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-260 | Eletricista Predial | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 400 | Presencial | Tarde | 13h às 17h | segunda a sexta-feira | 05/01/2027 | 31/05/2027 | 25"
    },
    {
-    "nome": "Eletricista Predial",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "400 horas",
     "formato": "Presencial",
@@ -3603,7 +3604,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-261 | Eletricista Predial | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 400 | Presencial | Noite | 18h às 22h | segunda a sexta-feira | 05/01/2027 | 31/05/2027 | 25"
    },
    {
-    "nome": "Mecânico de Motocicleta",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio.",
     "carga": "240 horas",
     "formato": "Presencial",
@@ -3619,7 +3620,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-261 | Mecânico de Motocicleta | Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio. | 240 | Presencial | Manhã | 08h às 12h | segunda a sexta-feira | 05/01/2027 | 01/03/2027 | 25"
    },
    {
-    "nome": "Mecânico de Motocicleta",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio.",
     "carga": "240 horas",
     "formato": "Presencial",
@@ -3635,7 +3636,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-262 | Mecânico de Motocicleta | Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio. | 240 | Presencial | Manhã | 08h às 12h | segunda a sexta-feira | 05/04/2027 | 01/07/2027 | 25"
    },
    {
-    "nome": "Mecânico de Motocicleta",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio.",
     "carga": "241 horas",
     "formato": "Presencial",
@@ -3651,7 +3652,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-263 | Mecânico de Motocicleta | Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio. | 241 | Presencial | Tarde | 13h às 17h | segunda a sexta-feira | 05/04/2027 | 01/07/2027 | 25"
    },
    {
-    "nome": "Mecânico de Motocicleta",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio.",
     "carga": "240 horas",
     "formato": "Presencial",
@@ -3667,7 +3668,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-262 | Mecânico de Motocicleta | Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio. | 240 | Presencial | Tarde | 08h às 12h | segunda a sexta-feira | 05/01/2027 | 01/03/2027 | 25"
    },
    {
-    "nome": "Mecânico de Motocicleta",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio.",
     "carga": "241 horas",
     "formato": "Presencial",
@@ -3683,7 +3684,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-263 | Mecânico de Motocicleta | Idade mínima de 16 anos. Escolaridade mínima desejável: cursando o Ensino Médio. | 241 | Presencial | Noite | 18h às 22h | segunda a sexta-feira | 16/02/2027 | 12/05/2027 | 25"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "180 horas",
     "formato": "Presencial",
@@ -3699,7 +3700,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-260 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 180 | Presencial | Manhã | 13h às 17h | segunda a sexta-feira | 05/01/2027 | 09/03/2027 | 20"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "180 horas",
     "formato": "Presencial",
@@ -3715,7 +3716,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-261 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 180 | Presencial | Tarde | 13h às 17h | segunda a sexta-feira | 05/01/2027 | 09/03/2027 | 20"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "180 horas",
     "formato": "Presencial",
@@ -3731,7 +3732,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-262 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 180 | Presencial | Noite | 18h às 22h | segunda a sexta-feira | 05/01/2027 | 09/03/2027 | 20"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "180 horas",
     "formato": "Presencial",
@@ -3747,7 +3748,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-263 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 180 | Presencial | Noite | 18h às 22h | segunda a sexta-feira | 15/03/2027 | 19/05/2027 | 20"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "181 horas",
     "formato": "Presencial",
@@ -3763,7 +3764,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-264 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 181 | Presencial | Manhã | 08h às 12h | segunda a sexta-feira | 15/03/2027 | 19/05/2027 | 20"
    },
    {
-    "nome": "Mecânico de",
+    "nome": "",
     "prerequisito": "Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "182 horas",
     "formato": "Presencial",
@@ -3779,7 +3780,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-265 | Mecânico de | Idade mínima de 18 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 182 | Presencial | Tarde | 13h às 17h | segunda a sexta-feira | 15/03/2027 | 19/05/2027 | 20"
    },
    {
-    "nome": "Mecânico de Motores Ciclo Otto",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "240 horas",
     "formato": "Presencial",
@@ -3795,7 +3796,7 @@
     "linha": "SENAI Niterói | Rua General Castrioto, Nº 460 - Niterói, Rio de Janeiro - RJ, CEP 2110-264 | Mecânico de Motores Ciclo Otto | Idade mínima de 16 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental | 240 | Presencial | Manhã | 08h às 12h | segunda a sexta-feira | 15/02/2027 | 12/05/2027 "
    },
    {
-    "nome": "Mecânico de Motores Ciclo Otto",
+    "nome": "",
     "prerequisito": "Idade mínima de 16 anos. Escolaridade mínima desejável: 5 ano do ensino fundamental",
     "carga": "240 horas",
     "formato": "Presencial",
@@ -4131,8 +4132,8 @@
     "linha": "SENAI Nova Iguaçu | Rua Gerson Chernicharo, 1319 - Da Luz Nova Iguaçu - RJ CEP: 26263-150 | Eletricista de Automóveis | Idade mínima de 18 anos. Escolaridade mínima desejável: 5º ano do Ensino Fundamental. | 160 | Presencial | Noite | 18h às 22h | segunda a sexta-feira | 26/04/2027 | 23/06/2027 | 25"
    },
    {
-    "nome": "Rua Gerson Chernicharo, 1319 - Da Luz Nova Iguaçu - RJ CEP: 26263-150",
-    "prerequisito": "Mecânico de Manutenção",
+    "nome": "Mecânico de Manutenção",
+    "prerequisito": "",
     "carga": "580 horas",
     "formato": "Presencial",
     "turno": "Noite",

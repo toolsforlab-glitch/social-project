@@ -279,7 +279,7 @@
    "erro": "",
    "exemplo_recente": "2026-11-29 – Curso gratuito de panetone e colomba será realizado nas Moreninhas",
    "frequencia": "media",
-   "notas": "Links /cgnoticias/noticia/<slug>/. WP API de posts está quase vazia (custom post type não exposto); busca ?s= não funciona. Funsat/Sejuv publicam aqui.",
+   "notas": "Links /cgnoticias/noticia/<slug>/. As notícias saem pela API WordPress no tipo «sec-noticias» (/cgnoticias/wp-json/wp/v2/sec-noticias?search=); os «posts» estão quase vazios. Funsat (Escola Funsat) e Sejuv publicam aqui. Lida pela API desde 5/12/2026.",
    "github": "abriu",
    "itens_github": 4,
    "relevantes_github": 1,

@@ -1,27 +1,26 @@
-#LIDO|2026-12-04|busca=285
+#LIDO|2026-12-05|busca=286
 #GRATIS|Se você se enquadra nas regras e condições do programa, então poderá se candidatar à uma vaga gratuita.
 T|12|202600190|QUALIDADE NO ATENDIMENTO AO CLIENTE|Paranaguá|Paranaguá|14/12/2026|17/12/2026|13h30 às 17h30|seg ter qua qui|15|12|28/08/2026|02/12/2026|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 T|1|202700054|TÉCNICAS DE PETISCOS E COMIDA DE BOTECO|Curitiba - Centro|Curitiba|11/01/2027|15/01/2027|14h00 às 17h00|seg ter qua qui sex|15|14|14/12/2026|12/01/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 T|55|202700010|TÉCNICAS PARA BARTENDER|Curitiba - Prado Velho|Curitiba - Prado Velho|11/01/2027|27/01/2027|15h00 às 18h00|seg ter qua qui sex|39|12|21/12/2026|12/01/2027|1|0|1|18 anos ; 7º ano do Ensino Fundamental
 #FALHA|57|202700007|sem título depois de 3 tentativas
+T|17|202700022|PRÁTICAS DE TRABALHO DA MANICURE E PEDICURE|Irati|Irati|14/01/2027|25/02/2027|17h00 às 20h00|seg qua qui sex|72|15|02/12/2026|13/01/2027|0|1|0|16 anos ; 6º ano do Ensino Fundamental ; Profissionais da área de Beleza (manicure e pedicure).
 T|55|202700005|HAMBÚRGUER GOURMET|Curitiba - Prado Velho|Curitiba - Prado Velho|18/01/2027|22/01/2027|14h30 às 17h30|seg ter qua qui sex|15|12|21/12/2026|19/01/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 T|1|202700055|GARÇOM|Curitiba - Centro|Curitiba|01/02/2027|30/04/2027|09h30 às 13h30|seg ter qua qui sex|240|15|14/12/2026|04/02/2027|1|0|1|18 anos ; Ensino Fundamental completo ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 #FALHA|57|202700005|sem título depois de 3 tentativas
 T|12|202700019|ASSISTENTE ADMINISTRATIVO|Paranaguá|Paranaguá|02/02/2027|02/04/2027|13h30 às 17h30|seg ter qua qui sex|160|25|07/12/2026|05/02/2027|1|0|1|15 anos ; 1º ano do Ensino Médio
 T|1|202700056|AUXILIAR DE CONFEITARIA|Curitiba - Centro|Curitiba|15/02/2027|27/04/2027|14h00 às 18h00|seg ter qua qui sex|200|14|11/01/2027|18/02/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
-T|55|202700008|PREPARAÇÃO DE OVOS DE PÁSCOA|Curitiba - Prado Velho|Curitiba - Prado Velho|15/02/2027|23/02/2027|14h30 às 17h30|seg ter qua qui sex|21|12|01/02/2027|16/02/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 #FALHA|57|202700008|sem título depois de 3 tentativas
 T|55|202700011|PREPARO DE BEBIDA À BASE DE CAFÉ|Curitiba - Prado Velho|Curitiba - Prado Velho|15/02/2027|23/02/2027|15h00 às 18h00|seg ter qua qui sex|20|12|01/02/2027|16/02/2027|1|0|1|18 anos ; 5º ano do Ensino Fundamental ; Preparo de bebidas à base de café ; 20h
+T|55|202700008|PREPARAÇÃO DE OVOS DE PÁSCOA|Curitiba - Prado Velho|Curitiba - Prado Velho|15/02/2027|23/02/2027|14h30 às 17h30|seg ter qua qui sex|21|12|01/02/2027|16/02/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 T|55|202700007|DOCES PARA FESTAS|Curitiba - Prado Velho|Curitiba - Prado Velho|01/03/2027|05/03/2027|14h30 às 17h30|seg ter qua qui sex|15|12|15/02/2027|02/03/2027|1|0|1|16 anos ; 5º ano do Ensino Fundamental
 T|29|202700024|ATITUDE EMPREENDEDORA|São Mateus do Sul|São Mateus do Sul|02/03/2027|14/04/2027|19h00 às 22h00|ter qua|40|20|30/11/2026|02/03/2027|0|1|0|14 anos ; 5º ano do Ensino Fundamental
 #FALHA|57|202700006|sem título depois de 3 tentativas
 T|55|202700006|CONFEITARIA PARA RESTAURANTES|Curitiba - Prado Velho|Curitiba - Prado Velho|15/03/2027|02/04/2027|14h30 às 17h30|seg ter qua qui sex|40|12|01/03/2027|16/03/2027|1|0|1|16 anos ; 6º ano do Ensino Fundamental ; Preparar bases e finalizar produções de confeitaria para restaurantes ; 40h
 T|29|202700015|TÉCNICA ALL SCISSOR PARA BARBEARIA|São Mateus do Sul|São Mateus do Sul|21/06/2027|05/07/2027|19h00 às 22h00|seg ter qua|21|20|12/11/2026|22/06/2027|0|1|0|16 anos ; 2º ano do Ensino Médio
-T|30|202600211|PREPARO DE BOLOS E TORTAS|Cornélio Procópio|Cornélio Procópio|03/12/2026|16/12/2026|13h00 às 17h00|seg ter qua qui sex|36||04/11/2026|07/12/2026|0|0|0|16 anos ; 5º ano do Ensino Fundamental ; Elaborar produções de bolos e tortas ; 36h
-T|47|202600224|TÉCNICAS DE VENDAS|Nova Londrina|Nova Londrina|04/12/2026|10/12/2026|19h00 às 22h00|seg ter qua qui sex|15|7|10/11/2026|07/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|21|202600133|COMIDA NATALINA|Santo Antonio da Platina|Santo Antônio da Platina|05/12/2026|12/12/2026|08h00 às 12h00 13h00 às 17h00|sáb|15||10/11/2026|05/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|5|202600270|DOCES PARA FESTAS|Apucarana|Apucarana|07/12/2026|10/12/2026|13h00 às 17h00|seg ter qua qui|15||02/09/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|48|202600179|ATUALIZAÇÃO EM MAQUIAGEM|Arapongas|Arapongas|07/12/2026|18/12/2026|14h00 às 17h00|seg ter qua qui sex|30||27/10/2026|08/12/2026|1|0|0|15 anos ; 5º ano do Ensino Fundamental
+T|48|202600179|ATUALIZAÇÃO EM MAQUIAGEM|Arapongas|Arapongas|07/12/2026|18/12/2026|14h00 às 17h00|seg ter qua qui sex|30|1|27/10/2026|08/12/2026|1|0|0|15 anos ; 5º ano do Ensino Fundamental
 T|19|202600208|CONSTRUINDO COMPETÊNCIAS PARA INSERÇÃO NO MERCADO DE TRABALHO|Jacarezinho|Cambará|07/12/2026|11/12/2026|19h00 às 22h00|seg ter qua qui sex|15|12|21/10/2026|14/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|54|202600100|COMIDA NATALINA|Campo Largo - Outlet Premium|Campo Largo|07/12/2026|11/12/2026|09h00 às 12h00|seg ter qua qui sex|15||11/09/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|54|202600115|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Campo Largo - Outlet Premium|Campo Largo|07/12/2026|11/12/2026|14h00 às 17h00|seg ter qua qui sex|15||14/10/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
@@ -31,7 +30,7 @@ T|1|202601405|COMIDA NATALINA|Curitiba - Centro|Curitiba|07/12/2026|15/12/2026|1
 T|1|202601049|CONCEITOS E PRÁTICAS EM DESTINOS TURÍSTICOS INTELIGENTES|Curitiba - Centro|Curitiba|07/12/2026|15/12/2026|14h00 às 17h00|seg ter qua|15||28/09/2026|08/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
 T|55|202600076|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Curitiba - Prado Velho|Curitiba - Prado Velho|07/12/2026|11/12/2026|14h30 às 17h30|seg ter qua qui sex|15||16/11/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
 T|1|202601368|CONTROLE DE CUSTOS FIXOS E VARIÁVEIS|Curitiba - Centro|Curitiba|07/12/2026|14/12/2026|09h00 às 12h00|seg ter qua qui sex|18|6|13/10/2026|10/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
-T|1|202601488|MAQUIADOR|Curitiba - Centro|Curitiba|07/12/2026|19/03/2027|14h00 às 17h00|seg ter qua qui sex|160|1|13/11/2026|10/12/2026|1|0|0|16 anos ; 6º ano do Ensino Fundamental
+T|1|202601488|MAQUIADOR|Curitiba - Centro|Curitiba|07/12/2026|19/03/2027|14h00 às 17h00|seg ter qua qui sex|160||13/11/2026|10/12/2026|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|1|202601482|MAQUIAGEM SOCIAL|Curitiba - Centro|Curitiba|07/12/2026|11/12/2026|09h15 às 12h15|seg ter qua qui sex|15||12/11/2026|07/12/2026|1|0|0|15 anos ; 5º ano do Ensino Fundamental
 T|1|202601339|MASSAGISTA|Curitiba - Centro|Curitiba|07/12/2026|30/03/2027|14h00 às 18h00|seg ter qua qui sex|240||07/10/2026|10/12/2026|1|0|0|18 anos ; Ensino Fundamental completo
 T|1|202601387|MS EXCEL: OPERAÇÕES ESSENCIAIS|Curitiba - Centro|Curitiba|07/12/2026|11/12/2026|13h30 às 17h30|seg ter qua qui sex|20||15/10/2026|07/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
@@ -41,28 +40,27 @@ T|1|202601342|TÉCNICAS DE PETISCOS E COMIDA DE BOTECO|Curitiba - Centro|Curitib
 T|1|202601501|TÉCNICAS DE PRODUÇÃO DE BISCOITOS FINOS E ARTESANAIS|Curitiba - Centro|Curitiba|07/12/2026|11/12/2026|08h30 às 11h30|seg ter qua qui sex|15||23/11/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601500|TÉCNICAS DE PRODUÇÃO DE BISCOITOS FINOS E ARTESANAIS|Curitiba - Centro|Curitiba|07/12/2026|11/12/2026|13h30 às 16h30|seg ter qua qui sex|15||23/11/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601480|TRANÇAS E PENTEADOS|Curitiba - Centro|Curitiba|07/12/2026|11/12/2026|09h15 às 12h15|seg ter qua qui sex|15||10/11/2026|07/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Tranças e Pentados ; 15h ; Material ; Obs.: O aluno deverá aguardar as orientações do instrutor no início do curso para adquirir os materiais. ; Uniforme: guarda-pó (branco) e calçado fechado. ; Secador. ; Escovas.
-T|22|202600235|ARTESANATO E DECORAÇÃO NATALINA|Ivaiporã|Ivaiporã|07/12/2026|14/12/2026|08h00 às 12h00|seg ter qui|15|2|30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|22|202600235|ARTESANATO E DECORAÇÃO NATALINA|Ivaiporã|Ivaiporã|07/12/2026|14/12/2026|08h00 às 12h00|seg ter qui|15||30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|22|202600233|COMIDA NATALINA|Ivaiporã|Ivaiporã|07/12/2026|16/12/2026|13h30 às 17h30|seg qua sex|15|11|30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|22|202600234|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Ivaiporã|Ivaiporã|07/12/2026|11/12/2026|13h30 às 16h30|seg ter qua qui sex|15||30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
-T|22|202600232|MODELAGEM E HENNA PARA SOBRANCELHAS|Ivaiporã|Ivaiporã|07/12/2026|15/12/2026|13h30 às 16h30|seg ter qua qui sex|21|4|30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Acuidade visual e coordenação motora fina.
+T|22|202600232|MODELAGEM E HENNA PARA SOBRANCELHAS|Ivaiporã|Ivaiporã|07/12/2026|15/12/2026|13h30 às 16h30|seg ter qua qui sex|21|3|30/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Acuidade visual e coordenação motora fina.
 T|42|202600244|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Londrina - Norte|Londrina|07/12/2026|11/12/2026|13h30 às 16h30|seg ter qua qui sex|15||14/08/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
-T|46|202601420|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Curitiba - Portão|Mandirituba|07/12/2026|14/12/2026|13h30 às 16h30|seg ter qui sex|15|8|30/11/2026|07/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h ; Parceria Mandiritiba ; Local: Cozinha da Entidade Social Filiada no CONSESP ; Rua Pedro Batista Barbosa, 35 Centro - Mandirituba - PR
+T|46|202601420|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Curitiba - Portão|Mandirituba|07/12/2026|14/12/2026|13h30 às 16h30|seg ter qui sex|15|7|30/11/2026|07/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h ; Parceria Mandiritiba ; Local: Cozinha da Entidade Social Filiada no CONSESP ; Rua Pedro Batista Barbosa, 35 Centro - Mandirituba - PR
 T|37|202600388|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Marechal Cândido Rondon|Marechal Cândido Rondon|07/12/2026|11/12/2026|19h00 às 22h00|seg ter qua qui sex|15|1|01/12/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h ; Local de realização: Colégio Est. Frentino Sacksher ; Instrutora: Eliane
 T|3|202600358|GESTÃO DE ESTOQUE E ARMAZENAGEM|Maringá|Maringá|07/12/2026|11/12/2026|08h30 às 11h30|seg ter qua qui sex|15|12|20/08/2026|08/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
 T|34|202600307|TURISMO GASTRONÔMICO: EXPERIÊNCIAS CULINÁRIAS EM VIAGENS|Caiobá|Matinhos|07/12/2026|11/12/2026|14h00 às 17h00|seg ter qua qui sex|15||11/11/2026|09/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
-T|36|202600183|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Medianeira|Medianeira|07/12/2026|18/12/2026|08h00 às 12h00|seg ter qua qui sex|40|3|11/11/2026|09/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|47|202600232|CRIAÇÃO DE MÍDIAS PARA REDES SOCIAIS|Nova Londrina|Nova Londrina|07/12/2026|16/12/2026|13h30 às 17h30|seg ter qua qui sex|24|10|16/11/2026|11/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Conhecimentos básicos em informática.
-T|31|202600078|APLICATIVOS BÁSICOS EM INFORMÁTICA: MS OFFICE|Palmas|Palmas|07/12/2026|14/12/2026|13h30 às 16h30|seg ter qua qui sex|15|1|29/10/2026|09/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|36|202600183|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Medianeira|Medianeira|07/12/2026|18/12/2026|08h00 às 12h00|seg ter qua qui sex|40||11/11/2026|10/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|31|202600078|APLICATIVOS BÁSICOS EM INFORMÁTICA: MS OFFICE|Palmas|Palmas|07/12/2026|11/12/2026|13h30 às 16h30|seg ter qua qui sex|15|1|29/10/2026|09/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|31|202600082|TÉCNICAS DE MAQUIAGEM|Palmas|Palmas|07/12/2026|22/01/2027|18h30 às 21h30|seg ter qua qui sex|45||25/11/2026|10/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|12|202600113|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Paranaguá|Paranaguá|07/12/2026|09/03/2027|13h30 às 17h30|seg ter qua qui sex|200|6|07/11/2026|09/12/2026|1|0|0|15 anos ; Ensino Fundamental completo
+T|12|202600113|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Paranaguá|Paranaguá|07/12/2026|09/03/2027|13h30 às 17h30|seg ter qua qui sex|200|5|07/11/2026|09/12/2026|1|0|0|15 anos ; Ensino Fundamental completo
 T|12|202600170|TÉCNICAS DE PETISCOS E COMIDA DE BOTECO|Paranaguá|Paranaguá|07/12/2026|11/12/2026|09h00 às 12h00|seg ter qua qui sex|15||30/07/2026|08/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|9|202600192|TÉCNICAS DE VELAS ARTESANAIS|Pato Branco|Pato Branco|07/12/2026|15/12/2026|14h00 às 17h00|seg ter qua|15|15|27/10/2026|08/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|9|202600192|TÉCNICAS DE VELAS ARTESANAIS|Pato Branco|Pato Branco|07/12/2026|15/12/2026|14h00 às 17h00|seg ter qua|15|13|27/10/2026|08/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|1|202600811|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Curitiba - Centro|Pinhais|07/12/2026|14/12/2026|19h00 às 22h00|seg ter qua qui sex|15|2|07/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h ; TURMA PARCERIA FUNDAÇÃO WEISS SCARPA - Lar Adelaide ; INSCRIÇÕES: mais informações pelo telefone: 41 30336600
 T|1|202600810|HAMBÚRGUER GOURMET|Curitiba - Centro|Pinhais|07/12/2026|14/12/2026|18h30 às 21h30|seg ter qua qui sex|15||02/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601207|HAMBÚRGUER GOURMET|Curitiba - Centro|Pinhais|07/12/2026|11/12/2026|14h00 às 17h00|seg ter qua qui sex|15||07/11/2001|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601198|PREPARO DE MASSAS FRESCAS E RECHEADAS|Curitiba - Centro|Pinhais|07/12/2026|11/12/2026|09h00 às 12h00|seg ter qua qui sex|15||07/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|8|202600325|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Ponta Grossa|Ponta Grossa|07/12/2026|18/12/2026|13h30 às 17h30|seg ter qua qui sex|40||27/11/2026|16/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|34|202600308|TURISMO GASTRONÔMICO: EXPERIÊNCIAS CULINÁRIAS EM VIAGENS|Caiobá|Pontal do Paraná|07/12/2026|11/12/2026|18h30 às 21h30|seg ter qua qui sex|15|7|11/11/2026|09/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
+T|8|202600325|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Ponta Grossa|Ponta Grossa|07/12/2026|18/12/2026|13h30 às 17h30|seg ter qua qui sex|40|2|27/11/2026|16/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|34|202600308|TURISMO GASTRONÔMICO: EXPERIÊNCIAS CULINÁRIAS EM VIAGENS|Caiobá|Pontal do Paraná|07/12/2026|11/12/2026|18h30 às 21h30|seg ter qua qui sex|15|8|11/11/2026|09/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
 T|38|202600131|TÉCNICAS DE VENDAS|Rio Negro|Rio Negro|07/12/2026|11/12/2026|19h00 às 22h00|seg ter qua qui sex|15|25|04/12/2026|07/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|39|202600249|DOCES PARA FESTAS|São José dos Pinhais|São José dos Pinhais|07/12/2026|11/12/2026|14h00 às 17h00|seg ter qua qui sex|15|1|15/10/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|39|202600257|LIMPEZA DE PELE PARA INICIANTES|São José dos Pinhais|São José dos Pinhais|07/12/2026|11/12/2026|18h30 às 21h30|seg ter qua qui sex|15||21/10/2026|07/12/2026|1|0|0|16 anos ; 2º ano do Ensino Médio
@@ -71,34 +69,35 @@ T|39|202600251|PROGRAMADOR DE SISTEMAS|São José dos Pinhais|São José dos Pin
 T|39|202600254|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|São José dos Pinhais|Tijucas do Sul|07/12/2026|11/12/2026|18h30 às 21h30|seg ter qua qui sex|15||20/10/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
 T|48|202600172|APLICATIVOS BÁSICOS EM INFORMÁTICA: MS OFFICE|Arapongas|Arapongas|08/12/2026|16/12/2026|14h00 às 18h00|seg ter qua|15|7|09/10/2026|08/12/2026|1|0|0|40 anos ; 5º ano do Ensino Fundamental
 T|48|202600170|TÉCNICAS DE MASSAGEM EPICRANIANA PARA LAVATÓRIO|Arapongas|Arapongas|08/12/2026|17/12/2026|09h00 às 12h00|ter qua qui|15|11|11/10/2026|09/12/2026|1|0|0|16 anos ; 2º ano do Ensino Médio
-T|36|202600187|DESENVOLVIMENTO DE LÍDERES|Medianeira|Medianeira|08/12/2026|17/12/2026|13h30 às 17h30|ter qui|20|15|11/11/2026|10/12/2026|1|0|0|17 anos ; 3º ano do Ensino Médio
+T|36|202600187|DESENVOLVIMENTO DE LÍDERES|Medianeira|Medianeira|08/12/2026|17/12/2026|13h30 às 17h30|ter qui|20|17|11/11/2026|10/12/2026|1|0|0|17 anos ; 3º ano do Ensino Médio
 T|36|202600199|MODELAGEM E HENNA PARA SOBRANCELHAS|Medianeira|Medianeira|08/12/2026|16/12/2026|08h00 às 12h00|seg ter qua qui|21|2|18/11/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Acuidade visual e coordenação motora fina.
-T|28|202600240|COMUNICAÇÃO ASSERTIVA|Prudentópolis|Prudentópolis|08/12/2026|15/12/2026|18h00 às 22h00|seg ter qui|15|18|27/11/2026|09/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|47|202600232|CRIAÇÃO DE MÍDIAS PARA REDES SOCIAIS|Nova Londrina|Nova Londrina|08/12/2026|16/12/2026|13h30 às 17h30|seg ter qua qui sex|24|7|16/11/2026|11/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Conhecimentos básicos em informática.
+T|28|202600240|COMUNICAÇÃO ASSERTIVA|Prudentópolis|Prudentópolis|08/12/2026|15/12/2026|18h00 às 22h00|seg ter qui|15|16|27/11/2026|09/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|5|202600336|APRESENTAÇÃO, COMUNICAÇÃO E ATENDIMENTO|Apucarana|Apucarana|09/12/2026|17/12/2026|19h00 às 22h00|seg ter qua qui|15|18|01/12/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|14|202600154|COMUNICAÇÃO ASSERTIVA|Castro|Castro|09/12/2026|14/12/2026|08h15 às 12h15|seg ter qua qui sex|15|20|20/08/2026|10/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|1|202600777|DOCES PARA FESTAS|Curitiba - Centro|Curitiba|09/12/2026|15/12/2026|09h00 às 12h00|seg ter qua qui sex|15|6|01/11/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|1|202600777|DOCES PARA FESTAS|Curitiba - Centro|Curitiba|09/12/2026|15/12/2026|09h00 às 12h00|seg ter qua qui sex|15||01/11/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|19|202600203|COMIDA NATALINA|Jacarezinho|Jacarezinho|09/12/2026|15/12/2026|14h00 às 17h00|seg ter qua qui sex|15||20/10/2026|09/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|36|202600184|APERFEIÇOAMENTO PARA MANICURE E PEDICURE|Medianeira|Medianeira|09/12/2026|29/01/2027|08h00 às 12h00|seg ter qua qui sex|50|9|11/11/2026|14/12/2026|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|11|202600373|ARTESANATO E DECORAÇÃO NATALINA|Campo Mourão|Campo Mourão|10/12/2026|16/12/2026|14h00 às 17h00|seg ter qua qui sex|15||18/11/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601234|DRESS CODE EMPRESARIAL - ETIQUETA PROFISSIONAL|Curitiba - Centro|Curitiba|10/12/2026|18/12/2026|14h00 às 17h00|seg ter qua qui sex|21|1|05/10/2026|11/12/2026|1|0|0|16 anos ; 2º ano do Ensino Médio
-T|9|202600194|IMPRESSÃO DE OBJETOS EM 3D|Pato Branco|Pato Branco Unidade Móvel de Inovação e Inteligência Artificia|10/12/2026|16/12/2026|13h30 às 16h30|seg ter qua qui sex|15||28/10/2026|11/12/2026|1|0|0|14 anos ; Ensino Fundamental completo ; Informática Básica (Windows e Internet) / Desejável noções de modelagem 3D.
-T|1|202601498|ESMALTAÇÃO EM GEL|Curitiba - Centro|Pinhais|10/12/2026|16/12/2026|13h30 às 16h30|seg ter qua qui sex|15|1|10/11/2026|14/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|9|202600194|IMPRESSÃO DE OBJETOS EM 3D|Pato Branco|Pato Branco Unidade Móvel de Inovação e Inteligência Artificia|10/12/2026|16/12/2026|13h30 às 16h30|seg ter qua qui sex|15|1|28/10/2026|11/12/2026|1|0|0|14 anos ; Ensino Fundamental completo ; Informática Básica (Windows e Internet) / Desejável noções de modelagem 3D.
+T|1|202601498|ESMALTAÇÃO EM GEL|Curitiba - Centro|Pinhais|10/12/2026|16/12/2026|13h30 às 16h30|seg ter qua qui sex|15||10/11/2026|14/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202601497|ESMALTAÇÃO EM GEL|Curitiba - Centro|Pinhais|10/12/2026|16/12/2026|09h00 às 12h00|seg ter qua qui sex|15||10/11/2026|14/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|38|202600130|CONFEITARIA NATALINA: PREPARO DE PANETONES, BOLOS E ROSCAS|Rio Negro|Rio Negro|10/12/2026|16/12/2026|13h30 às 17h30|ter qua qui sex|15||03/12/2026|10/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Confeitaria Natalina: Panetones, Bolos e Roscas ; 15h
-T|47|202600228|GESTÃO ADMINISTRATIVA EM EMPRESAS - PSG|Nova Londrina|Nova Londrina|11/12/2026|17/12/2026|19h00 às 22h00|seg ter qua qui sex|15|1|16/11/2026|14/12/2026|1|0|0|15 anos ; Ensino Fundamental completo ; Gestão Administrativa em Empresas ; 15h
-T|1|202601492|PRIMEIROS SOCORROS|Curitiba - Centro|Pinhais|11/12/2026|18/12/2026|19h00 às 22h00|seg ter qua qui sex|16|5|11/11/2026|15/12/2026|1|0|0|18 anos ; Ensino Fundamental completo
+T|47|202600228|GESTÃO ADMINISTRATIVA EM EMPRESAS - PSG|Nova Londrina|Nova Londrina|11/12/2026|17/12/2026|19h00 às 22h00|seg ter qua qui sex|15|5|16/11/2026|14/12/2026|1|0|0|15 anos ; Ensino Fundamental completo ; Gestão Administrativa em Empresas ; 15h
+T|1|202601492|PRIMEIROS SOCORROS|Curitiba - Centro|Pinhais|11/12/2026|18/12/2026|19h00 às 22h00|seg ter qua qui sex|16|3|11/11/2026|15/12/2026|1|0|0|18 anos ; Ensino Fundamental completo
 T|48|202600174|FERRAMENTA COLABORATIVA CANVA|Arapongas|Arapongas|14/12/2026|18/12/2026|09h00 às 12h00|seg ter qua qui sex|15|17|09/10/2026|15/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|1|202601388|MS EXCEL: OPERAÇÕES ESSENCIAIS|Curitiba - Centro|Curitiba|14/12/2026|18/12/2026|08h00 às 12h00|seg ter qua qui sex|20||15/10/2026|14/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|45|202600032|PREPARO DE PIZZAS|Londrina - Cadeião|Londrina - Cadeião|14/12/2026|18/12/2026|09h00 às 12h00|seg ter qua qui sex|15|10|04/11/2026|15/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|2|202600391|TRANÇAS E PENTEADOS|Londrina - Centro|Londrina - Centro|14/12/2026|18/12/2026|14h00 às 17h00|seg ter qua qui sex|15|7|13/11/2026|15/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Tranças e Pentados ; 15h ; Material ; Obs.: O aluno deverá aguardar as orientações do instrutor no início do curso para adquirir os materiais. ; Uniforme: guarda-pó (branco) e calçado fechado. ; Secador. ; Escovas.
+T|2|202600391|TRANÇAS E PENTEADOS|Londrina - Centro|Londrina - Centro|14/12/2026|18/12/2026|14h00 às 17h00|seg ter qua qui sex|15|6|13/11/2026|15/12/2026|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Tranças e Pentados ; 15h ; Material ; Obs.: O aluno deverá aguardar as orientações do instrutor no início do curso para adquirir os materiais. ; Uniforme: guarda-pó (branco) e calçado fechado. ; Secador. ; Escovas.
 T|28|202600221|TÉCNICAS DE PRODUÇÃO DE BISCOITOS FINOS E ARTESANAIS|Prudentópolis|Prudentópolis|14/12/2026|17/12/2026|seg 08h00 às 12h00 ter 08h00 às 12h00 qua 08h00 às 12h00 qui 08h00 às 11h00||15||07/10/2026|14/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|28|202600222|TÉCNICAS DE PRODUÇÃO DE BISCOITOS FINOS E ARTESANAIS|Prudentópolis|Prudentópolis|14/12/2026|17/12/2026|13h00 às 17h00|seg ter qua qui|15||07/10/2026|14/12/2026|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|21|202600129|ASPECTOS LEGAIS DO ATENDIMENTO AO CLIENTE|Santo Antonio da Platina|Santo Antônio da Platina|14/12/2026|18/12/2026|18h30 às 21h30|seg ter qua qui sex|15|24|10/11/2026|14/12/2026|1|0|0|16 anos ; Ensino Fundamental completo
-T|1|202700147|ATUALIZAÇÃO NO TRATAMENTO DE FERIDAS E CURATIVOS|Curitiba - Centro|Curitiba|11/01/2027|25/01/2027|09h00 às 12h00|seg ter qui sex|36|12|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Médio completo ; Ter cursado ou estar cursando Ensino Superior ou Técnico na área de Enfermagem.
-T|1|202700143|CUIDADOR DE IDOSO|Curitiba - Centro|Curitiba|11/01/2027|17/03/2027|08h00 às 12h00|seg ter qua qui sex|160|19|02/12/2026|01/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
-T|1|202700142|Flex|Curitiba - Centro|Curitiba|11/01/2027|06/04/2027|14h00 às 17h00|seg ter qua qui sex|160|17|02/12/2026|31/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
+T|1|202700147|ATUALIZAÇÃO NO TRATAMENTO DE FERIDAS E CURATIVOS|Curitiba - Centro|Curitiba|11/01/2027|25/01/2027|09h00 às 12h00|seg ter qui sex|36|10|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Médio completo ; Ter cursado ou estar cursando Ensino Superior ou Técnico na área de Enfermagem.
+T|1|202700143|CUIDADOR DE IDOSO|Curitiba - Centro|Curitiba|11/01/2027|17/03/2027|08h00 às 12h00|seg ter qua qui sex|160|17|02/12/2026|01/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
+T|1|202700142|Flex|Curitiba - Centro|Curitiba|11/01/2027|06/04/2027|14h00 às 17h00|seg ter qua qui sex|160|16|02/12/2026|31/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|1|202700148|CUIDADOR INFANTIL|Curitiba - Centro|Curitiba|11/01/2027|02/04/2027|14h00 às 17h00|seg ter qua qui sex|160|13|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
-T|1|202700144|PRIMEIROS SOCORROS|Curitiba - Centro|Curitiba|11/01/2027|18/01/2027|09h00 às 12h00|seg ter qua qui sex|16|9|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
+T|1|202700144|PRIMEIROS SOCORROS|Curitiba - Centro|Curitiba|11/01/2027|18/01/2027|09h00 às 12h00|seg ter qua qui sex|16|2|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|16|202700013|HAMBÚRGUER GOURMET|Francisco Beltrão|Francisco Beltrão|11/01/2027|20/01/2027|14h00 às 17h00|seg qua sex|15||24/11/2026|14/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|17|202700009|CABELEIREIRO|Irati|Irati|11/01/2027|17/05/2027|08h00 às 12h00|seg ter qua qui|280|1|13/10/2026|13/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|17|202700008|CUIDADOR DE IDOSO|Irati|Irati|11/01/2027|15/04/2027|19h00 às 22h00|seg ter qua qui|160|16|08/10/2026|13/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
@@ -114,43 +113,43 @@ T|17|202700017|BASES DA COZINHA|Irati|Irati|12/01/2027|03/02/2027|08h00 às 12h0
 T|17|202700010|DEPILADOR|Irati|Irati|12/01/2027|24/03/2027|13h00 às 17h00|seg ter qua qui|160|8|13/10/2026|14/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|17|202700012|ASSISTENTE ADMINISTRATIVO|Irati|Inácio Martins|13/01/2027|25/03/2027|19h15 às 22h15|seg ter qua qui|160|15|15/10/2026|16/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|17|202700014|PROGRAMADOR WEB|Irati|Irati|13/01/2027|20/04/2027|13h00 às 17h00|seg ter qua qui sex|240|15|15/10/2026|16/01/2027|1|0|0|16 anos ; 1º ano do Ensino Médio
-T|19|202700014|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Jacarezinho|Jacarezinho|13/01/2027|30/03/2027|14h00 às 18h00|seg ter qua qui sex|200|16|22/10/2026|18/01/2027|1|0|0|15 anos ; Ensino Fundamental completo
+T|19|202700014|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Jacarezinho|Jacarezinho|13/01/2027|30/03/2027|14h00 às 18h00|seg ter qua qui sex|200|17|22/10/2026|18/01/2027|1|0|0|15 anos ; Ensino Fundamental completo
 T|17|202700015|ASSISTENTE DE RECURSOS HUMANOS|Irati|Mallet|13/01/2027|19/04/2027|19h15 às 22h15|seg ter qua qui|160|2|15/10/2026|16/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
-T|28|202700020|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Prudentópolis|Prudentópolis|13/01/2027|26/01/2027|08h00 às 12h00|seg ter qua qui sex|40|6|11/11/2026|14/01/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|28|202700020|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Prudentópolis|Prudentópolis|13/01/2027|26/01/2027|08h00 às 12h00|seg ter qua qui sex|40|5|11/11/2026|14/01/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|28|202700028|MONTAGEM, CONFIGURAÇÃO E MANUTENÇÃO DE COMPUTADORES|Prudentópolis|Prudentópolis|13/01/2027|26/01/2027|13h00 às 17h00|seg ter qua qui sex|42||19/11/2026|15/01/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Conhecimentos básicos em Windows.
 T|17|202700011|AUXILIAR DE CONFEITARIA|Irati|Rebouças|13/01/2027|20/04/2027|19h00 às 22h00|seg ter qua qui sex|200|18|15/10/2026|16/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
-T|21|202700014|Flex|Santo Antonio da Platina|Santo Antônio da Platina|13/01/2027|02/04/2027|19h00 às 22h00|seg ter qua qui sex|160|18|07/10/2026|18/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
+T|21|202700014|Flex|Santo Antonio da Platina|Santo Antônio da Platina|13/01/2027|02/04/2027|19h00 às 22h00|seg ter qua qui sex|160|17|07/10/2026|18/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|21|202700004|Flex|Santo Antonio da Platina|Santo Antônio da Platina|13/01/2027|15/03/2027|13h30 às 17h30|seg ter qua qui sex|160|11|06/10/2026|18/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|21|202700015|MONTADOR E REPARADOR DE COMPUTADOR|Santo Antonio da Platina|Santo Antônio da Platina|13/01/2027|16/03/2027|13h30 às 17h30|seg ter qua qui sex|168|17|13/10/2026|18/01/2027|1|0|0|15 anos ; Ensino Fundamental completo
-T|1|202700150|COLETA DE EXAMES LABORATORIAIS|Curitiba - Centro|Curitiba|14/01/2027|22/01/2027|14h00 às 17h00|seg ter qua qui sex|21|9|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Médio completo ; Profissionais da área da saúde com formação: auxiliar, técnico e graduação.
 T|17|202700020|MAQUIADOR|Irati|Irati|14/01/2027|02/04/2027|19h00 às 22h00|seg ter qua qui sex|160|14|01/12/2026|18/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
+T|1|202700150|COLETA DE EXAMES LABORATORIAIS|Curitiba - Centro|Curitiba|14/01/2027|22/01/2027|14h00 às 17h00|seg ter qua qui sex|21|7|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Médio completo ; Profissionais da área da saúde com formação: auxiliar, técnico e graduação.
 T|19|202700008|DEPILADOR|Jacarezinho|Jacarezinho|14/01/2027|16/03/2027|13h00 às 17h00|seg ter qua qui sex|160|11|16/10/2026|19/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|31|202700004|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|Palmas|Palmas|16/01/2027|08/05/2027|09h00 às 12h00|sáb|40|14|02/12/2026|30/01/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|1|202700125|CABELEIREIRO|Curitiba - Centro|Curitiba|18/01/2027|05/05/2027|08h30 às 12h30|seg ter qua qui sex|280||01/12/2026|20/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
-T|1|202700151|MANICURE E PEDICURE|Curitiba - Centro|Curitiba|18/01/2027|12/04/2027|09h00 às 12h00|seg ter qua qui sex|160|1|02/12/2026|21/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
+T|1|202700151|MANICURE E PEDICURE|Curitiba - Centro|Curitiba|18/01/2027|12/04/2027|09h00 às 12h00|seg ter qua qui sex|160||02/12/2026|21/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|1|202700145|PRIMEIROS SOCORROS|Curitiba - Centro|Curitiba|18/01/2027|25/01/2027|14h00 às 17h00|seg ter qua qui sex|16|10|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|29|202700005|BARBEIRO|São Mateus do Sul|São Mateus do Sul|18/01/2027|14/06/2027|18h30 às 21h30|seg ter qua|180||06/11/2026|22/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|29|202700006|CABELEIREIRO|São Mateus do Sul|São Mateus do Sul|18/01/2027|15/09/2027|08h30 às 11h30|seg ter qua|280|5|06/11/2026|22/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
-T|29|202700011|EMPREENDER COM AS REDES SOCIAIS|São Mateus do Sul|São Mateus do Sul|18/01/2027|22/02/2027|19h00 às 22h00|seg|15|15|10/11/2026|21/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
+T|29|202700011|EMPREENDER COM AS REDES SOCIAIS|São Mateus do Sul|São Mateus do Sul|18/01/2027|22/02/2027|19h00 às 22h00|seg|15|14|10/11/2026|21/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|18|202700004|CABELEIREIRO|União da Vitória|União da Vitória|18/01/2027|13/07/2027|09h00 às 12h00|seg ter qua qui|280|17|21/10/2026|19/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|18|202700005|MAQUIADOR|União da Vitória|União da Vitória|18/01/2027|04/05/2027|13h30 às 17h30|seg ter qua|160|15|21/10/2026|19/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|19|202700009|BARBEIRO|Jacarezinho|Cambará|20/01/2027|22/04/2027|19h00 às 22h00|seg ter qua qui sex|180|9|16/10/2026|25/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
-T|19|202700010|CABELEIREIRO ASSISTENTE|Jacarezinho|Cambará|20/01/2027|23/03/2027|13h30 às 17h30|seg ter qua qui sex|160|13|16/10/2026|25/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|19|202700010|CABELEIREIRO ASSISTENTE|Jacarezinho|Cambará|20/01/2027|23/03/2027|13h30 às 17h30|seg ter qua qui sex|160|12|16/10/2026|25/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|17|202700024|COMUNICAÇÃO ASSERTIVA|Irati|Rebouças|20/01/2027|27/01/2027|ter 14h00 às 18h00 qua 14h00 às 17h00 qui 14h00 às 18h00||15|20|03/12/2026|21/01/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|21|202700005|ARTESÃO DE PINTURA EM TECIDO|Santo Antonio da Platina|Santo Antônio da Platina|20/01/2027|19/03/2027|08h00 às 12h00|seg ter qua qui sex|160|7|06/10/2026|25/01/2027|1|0|0|15 anos ; 4º ano do Ensino Fundamental
 T|21|202700006|AUXILIAR DE COZINHA|Santo Antonio da Platina|Santo Antônio da Platina|20/01/2027|19/04/2027|14h00 às 18h00|seg ter qua qui sex|240|14|06/10/2026|25/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 T|29|202700007|MANICURE E PEDICURE|São Mateus do Sul|São Mateus do Sul|20/01/2027|26/05/2027|13h30 às 16h30|seg ter qua|160|14|06/11/2026|27/01/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|1|202700124|BARBEIRO|Curitiba - Centro|Curitiba|21/01/2027|26/04/2027|14h00 às 17h00|seg ter qua qui sex|180||01/12/2026|29/01/2027|1|0|0|18 anos ; Ensino Fundamental completo
-T|19|202700011|TÉCNICAS DE CONFEITARIA|Jacarezinho|Jacarezinho|21/01/2027|15/02/2027|14h00 às 18h00|seg ter qua qui sex|60||16/10/2026|25/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Conhecimento na área de Confeitaria ou experiência profissional.
 T|29|202700019|ATUALIZAÇÃO EM MAQUIAGEM|São Mateus do Sul|São Mateus do Sul|21/01/2027|25/03/2027|19h00 às 22h00|qui|30|7|17/11/2026|22/01/2027|1|0|0|15 anos ; 5º ano do Ensino Fundamental
+T|19|202700011|TÉCNICAS DE CONFEITARIA|Jacarezinho|Jacarezinho|21/01/2027|15/02/2027|14h00 às 18h00|seg ter qua qui sex|60||16/10/2026|25/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; Conhecimento na área de Confeitaria ou experiência profissional.
 T|29|202700008|ESCOVA - MODELAGEM DOS CABELOS|São Mateus do Sul|São Mateus do Sul|21/01/2027|04/02/2027|13h15 às 16h15|qui sex|15|19|06/11/2026|18/01/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|8|202700011|ASSISTENTE ADMINISTRATIVO|Ponta Grossa|Ponta Grossa|22/01/2027|23/03/2027|13h30 às 17h30|seg ter qua qui sex|160|25|12/11/2026|29/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
+T|8|202700011|ASSISTENTE ADMINISTRATIVO|Ponta Grossa|Ponta Grossa|22/01/2027|23/03/2027|13h30 às 17h30|seg ter qua qui sex|160|22|12/11/2026|29/01/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|29|202700021|WEBWRITING: CONTEÚDOS PARA INTERNET|São Mateus do Sul|São Mateus do Sul|25/01/2027|29/01/2027|13h30 às 16h30|seg ter qua qui sex|15|18|18/11/2026|25/01/2027|1|0|0|15 anos ; Ensino Fundamental completo ; Curso(s) pré-requisito(s) ; NEGOCIAÇÃO EM VENDA; ; Criar texto, para internet, que atenda os princípios do Webwriting ; 15h
 T|29|202700009|MAQUIAGEM SOCIAL|São Mateus do Sul|São Mateus do Sul|27/01/2027|04/02/2027|13h15 às 16h15|qua qui sex|15|15|09/11/2026|27/01/2027|1|0|0|15 anos ; 5º ano do Ensino Fundamental
 T|19|202700017|APRESENTAÇÃO, COMUNICAÇÃO E ATENDIMENTO|Jacarezinho|Cambará|01/02/2027|12/03/2027|19h00 às 22h00|seg ter qua qui sex|80|29|22/10/2026|04/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|30|202700011|AUXILIAR DE CONFEITARIA|Cornélio Procópio|Cornélio Procópio|01/02/2027|15/04/2027|08h00 às 12h00|seg ter qua qui sex|200|12|02/12/2026|04/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 T|1|202700146|ATENDIMENTO À PARADA CARDIORRESPIRATÓRIA|Curitiba - Centro|Curitiba|01/02/2027|05/02/2027|14h00 às 17h00|seg ter qua qui sex|16|15|02/12/2026|30/01/2027|1|0|0|18 anos ; Ensino Médio completo ; Ter cursado ou estar cursando Técnico ou Superior em Enfermagem.
-T|16|202700016|AUXILIAR DE CONFEITARIA|Francisco Beltrão|Francisco Beltrão|01/02/2027|06/05/2027|13h30 às 17h30|seg ter qua qui|200|14|24/11/2026|04/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
+T|16|202700016|AUXILIAR DE CONFEITARIA|Francisco Beltrão|Francisco Beltrão|01/02/2027|06/05/2027|13h30 às 17h30|seg ter qua qui|200|12|24/11/2026|04/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 T|16|202700014|MANICURE E PEDICURE|Francisco Beltrão|Francisco Beltrão|01/02/2027|13/05/2027|13h30 às 17h30|seg ter qui|160|9|24/11/2026|04/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|19|202700016|RECEPCIONISTA DE EVENTOS|Jacarezinho|Jacarezinho|01/02/2027|04/05/2027|19h00 às 22h00|seg ter qua qui sex|160|25|22/10/2026|28/01/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|28|202700021|Flex|Prudentópolis|Prudentópolis|01/02/2027|31/03/2027|08h00 às 12h00|seg ter qua qui sex|160|14|13/11/2026|03/02/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
@@ -158,21 +157,21 @@ T|28|202700023|DEPILADOR|Prudentópolis|Prudentópolis|01/02/2027|01/04/2027|13h
 T|28|202700015|DOCES PARA FESTAS|Prudentópolis|Prudentópolis|01/02/2027|04/02/2027|08h00 às 12h00|seg ter qua qui|15|5|11/11/2026|01/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|28|202700016|DOCES PARA FESTAS|Prudentópolis|Prudentópolis|01/02/2027|04/02/2027|seg 13h00 às 17h00 ter 13h00 às 17h00 qua 13h00 às 17h00 qui 13h00 às 16h00||15|4|11/11/2026|01/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|30|202700010|AUXILIAR DE PADEIRO|Cornélio Procópio|Santa Mariana|01/02/2027|08/04/2027|13h00 às 17h00|seg ter qua qui sex|180|15|01/12/2026|05/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|29|202700013|ASSISTENTE ADMINISTRATIVO|São Mateus do Sul|São Mateus do Sul|01/02/2027|08/06/2027|19h00 às 22h00|seg ter qui|160|14|10/11/2026|03/02/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
+T|29|202700013|ASSISTENTE ADMINISTRATIVO|São Mateus do Sul|São Mateus do Sul|01/02/2027|08/06/2027|19h00 às 22h00|seg ter qui|160|13|10/11/2026|03/02/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|18|202700006|MANICURE E PEDICURE|União da Vitória|União da Vitória|01/02/2027|09/06/2027|09h00 às 12h00|seg ter qua|160|6|21/10/2026|03/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|18|202700012|PIZZAIOLO|União da Vitória|União da Vitória|01/02/2027|10/05/2027|09h00 às 12h00|seg ter qua qui|160|12|30/10/2026|03/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 T|18|202700013|PRODUÇÃO DE TORTAS DOCES E SALGADAS|União da Vitória|União da Vitória|01/02/2027|07/04/2027|14h00 às 17h00|seg ter qua|80||30/10/2026|02/02/2027|1|0|0|18 anos ; 6º ano do Ensino Fundamental
-T|29|202700020|APLICAÇÃO DE INTELIGÊNCIA ARTIFICIAL PARA NEGÓCIOS|São Mateus do Sul|São Mateus do Sul|02/02/2027|18/02/2027|19h00 às 22h00|ter qui|15|18|18/11/2026|02/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|29|202700020|APLICAÇÃO DE INTELIGÊNCIA ARTIFICIAL PARA NEGÓCIOS|São Mateus do Sul|São Mateus do Sul|02/02/2027|18/02/2027|19h00 às 22h00|ter qui|15|17|18/11/2026|02/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|1|202700126|CABELEIREIRO|Curitiba - Centro|Curitiba|03/02/2027|18/05/2027|13h30 às 17h30|seg ter qua qui sex|280||01/12/2026|05/02/2027|1|0|0|16 anos ; Ensino Fundamental completo
 T|16|202700018|CRIAÇÃO DE MÍDIAS PARA REDES SOCIAIS|Francisco Beltrão|Francisco Beltrão|03/02/2027|12/02/2027|13h30 às 17h30|qua qui sex|24|11|24/11/2026|06/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental ; Conhecimentos básicos em informática.
 T|16|202700017|DOCES PARA FESTAS|Francisco Beltrão|Francisco Beltrão|03/02/2027|12/02/2027|08h30 às 11h30|qua qui sex|15|13|24/11/2026|06/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|18|202700008|ADMINISTRADOR DE BANCO DE DADOS|União da Vitória|União da Vitória|03/02/2027|16/07/2027|09h00 às 12h00|qua qui sex|200|20|21/10/2026|03/02/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
 T|18|202700009|INFORMÁTICA - WINDOWS, OFFICE, INTERNET E MÍDIAS DIGITAIS|União da Vitória|União da Vitória|03/02/2027|22/04/2027|14h00 às 17h00|qua qui sex|96|17|21/10/2026|05/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|18|202700011|DOCEIRO|União da Vitória|União da Vitória|04/02/2027|13/08/2027|14h00 às 17h00|qui sex|160|11|30/10/2026|11/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
-T|4|202700026|MANICURE E PEDICURE|Cascavel|Cascavel|11/02/2027|17/06/2027|13h45 às 16h45|qua qui sex|160|13|01/12/2026|12/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
+T|4|202700026|MANICURE E PEDICURE|Cascavel|Cascavel|11/02/2027|17/06/2027|13h45 às 16h45|qua qui sex|160|11|01/12/2026|12/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|29|202700023|COSMETOLOGIA APLICADA PARA CABELEIREIRO|São Mateus do Sul|São Mateus do Sul|11/02/2027|25/03/2027|13h30 às 16h30|qui|21|20|30/11/2026|15/02/2027|1|0|0|16 anos ; 2º ano do Ensino Médio
 T|4|202700028|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Cascavel|Cascavel|15/02/2027|14/06/2027|13h30 às 17h30|seg qua sex|200|16|01/12/2026|19/02/2027|1|0|0|15 anos ; Ensino Fundamental completo
-T|4|202700027|CORTE FEMININO E ESCOVA|Cascavel|Cascavel|15/02/2027|22/03/2027|09h00 às 12h00|seg ter sex|48|12|01/12/2026|19/02/2027|1|0|0|16 anos ; 7º ano do Ensino Fundamental
+T|4|202700027|CORTE FEMININO E ESCOVA|Cascavel|Cascavel|15/02/2027|22/03/2027|09h00 às 12h00|seg ter sex|48|9|01/12/2026|19/02/2027|1|0|0|16 anos ; 7º ano do Ensino Fundamental
 T|4|202700031|Flex|Cascavel|Cascavel|15/02/2027|18/05/2027|13h30 às 17h30|seg ter qua|160|24|01/12/2026|17/02/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|16|202700020|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Francisco Beltrão|Francisco Beltrão|15/02/2027|18/06/2027|13h30 às 17h30|seg qui sex|200|13|24/11/2026|18/02/2027|1|0|0|15 anos ; Ensino Fundamental completo
 T|28|202700018|CONFEITARIA FINA|Prudentópolis|Guamiranga|15/02/2027|12/03/2027|13h00 às 17h00|seg ter qua qui sex|80||11/11/2026|17/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
@@ -181,19 +180,19 @@ T|28|202700022|ASSISTENTE DE TECNOLOGIAS DA INFORMAÇÃO|Prudentópolis|Prudent�
 T|28|202700024|Flex|Prudentópolis|Prudentópolis|15/02/2027|12/04/2027|18h00 às 22h00|seg ter qua qui sex|160|8|13/11/2026|15/02/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|28|202700026|PIZZAIOLO|Prudentópolis|Prudentópolis|15/02/2027|12/04/2027|13h00 às 17h00|seg ter qua qui sex|160|12|13/11/2026|17/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
 T|29|202700010|TÉCNICAS DE MAQUIAGEM|São Mateus do Sul|Antônio Olinto|16/02/2027|06/04/2027|13h30 às 16h30|ter qui|45|4|10/11/2026|16/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|4|202700025|AUXILIAR DE COZINHA|Cascavel|Cascavel|16/02/2027|03/06/2027|13h30 às 17h30|ter qua qui sex|240|7|01/12/2026|18/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
-T|4|202700029|Flex|Cascavel|Cascavel|16/02/2027|23/06/2027|13h45 às 16h45|ter qua qui|160|15|01/12/2026|18/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
+T|4|202700025|AUXILIAR DE COZINHA|Cascavel|Cascavel|16/02/2027|03/06/2027|13h30 às 17h30|ter qua qui sex|240|6|01/12/2026|18/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental ; REALIZAÇÃO DE EXAMES MÉDICOS/LABORATORIAIS.
+T|4|202700029|Flex|Cascavel|Cascavel|16/02/2027|23/06/2027|13h45 às 16h45|ter qua qui|160|13|01/12/2026|18/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|29|202700016|CUIDADOR DE IDOSO|São Mateus do Sul|São Mateus do Sul|16/02/2027|22/06/2027|19h00 às 22h00|ter qua qui|160|16|12/11/2026|18/02/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|29|202700018|AUTOMAQUIAGEM PARA PELE MADURA - VALORIZAÇÃO DA BELEZA|São Mateus do Sul|Antônio Olinto|17/02/2027|17/03/2027|13h15 às 16h15|qua|15|20|17/11/2026|18/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|19|202700012|CUIDADOR DE IDOSO|Jacarezinho|Cambará|17/02/2027|14/04/2027|13h00 às 17h00|seg ter qua qui sex|160|25|16/10/2026|22/02/2027|1|0|0|18 anos ; Ensino Fundamental completo
 T|11|202700025|PREPARO DE MASSAS FRESCAS E RECHEADAS|Campo Mourão|Goioerê|17/02/2027|17/03/2027|14h00 às 17h00|qua|15|15|17/11/2026|24/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|11|202700018|TÉCNICAS DE MACRAMÊ|Campo Mourão|Mamborê|17/02/2027|25/02/2027|14h00 às 17h00|qua qui sex|15|15|16/11/2026|18/02/2027|1|0|0|14 anos ; 3º ano do Ensino Fundamental
 T|17|202700023|COMUNICAÇÃO ASSERTIVA|Irati|Rio Azul|17/02/2027|24/02/2027|ter 14h00 às 18h00 qua 14h00 às 17h00 qui 14h00 às 18h00||15|20|03/12/2026|18/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|29|202700012|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|São Mateus do Sul|São Mateus do Sul|17/02/2027|19/05/2027|19h00 às 22h00|qua|40|6|10/11/2026|18/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|29|202700022|MAQUIAGEM SOCIAL|São Mateus do Sul|São João do Triunfo|18/02/2027|18/03/2027|13h00 às 16h00|qui|15|4|30/11/2026|19/02/2027|1|0|0|15 anos ; 5º ano do Ensino Fundamental
+T|29|202700012|INFORMÁTICA BÁSICA - WINDOWS E PACOTE OFFICE|São Mateus do Sul|São Mateus do Sul|17/02/2027|19/05/2027|19h00 às 22h00|qua|40|5|10/11/2026|18/02/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
+T|29|202700022|MAQUIAGEM SOCIAL|São Mateus do Sul|São João do Triunfo|18/02/2027|18/03/2027|13h00 às 16h00|qui|15|1|30/11/2026|19/02/2027|1|0|0|15 anos ; 5º ano do Ensino Fundamental
 T|16|202700021|CHOCOLATE E DOCES À BASE DE CHOCOLATE|Francisco Beltrão|Francisco Beltrão|19/02/2027|26/02/2027|09h00 às 12h00 13h00 às 17h00|sex|15|16|24/11/2026|22/02/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|29|202700017|MAQUIADOR|São Mateus do Sul|São Mateus do Sul|22/02/2027|23/06/2027|19h00 às 22h00|seg ter qua|160|14|16/11/2026|24/02/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
-T|28|202700019|CONFEITARIA FINA|Prudentópolis|Prudentópolis|01/03/2027|06/04/2027|08h00 às 11h00|seg ter qua qui sex|80|10|11/11/2026|03/03/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
+T|28|202700019|CONFEITARIA FINA|Prudentópolis|Prudentópolis|01/03/2027|06/04/2027|08h00 às 11h00|seg ter qua qui sex|80|9|11/11/2026|03/03/2027|1|0|0|16 anos ; 5º ano do Ensino Fundamental
 T|11|202700023|BÁSICO EM TRANCISTA|Campo Mourão|Jussara|02/03/2027|23/03/2027|14h00 às 17h00|seg ter qui|30|15|16/11/2026|03/03/2027|1|0|0|16 anos ; 2º ano do Ensino Médio
 T|11|202700019|TÉCNICAS DE VELAS ARTESANAIS|Campo Mourão|Mamborê|02/03/2027|10/03/2027|14h00 às 17h00|seg ter qua|15|15|16/11/2026|03/03/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
 T|11|202700014|ASSISTENTE ADMINISTRATIVO|Campo Mourão|Janiópolis|03/03/2027|08/07/2027|14h00 às 17h00|qua qui sex|160|18|16/11/2026|04/03/2027|1|0|0|15 anos ; 1º ano do Ensino Médio
@@ -215,11 +214,12 @@ T|11|202700014|ASSISTENTE ADMINISTRATIVO|Campo Mourão|Janiópolis|03/03/2027|08
 #FALHA|1|202700045|sem título depois de 3 tentativas
 #FALHA|46|202700018|sem título depois de 3 tentativas
 #FALHA|1|202700050|sem título depois de 3 tentativas
-#FALHA|46|202700020|sem título depois de 3 tentativas
 #FALHA|1|202700046|sem título depois de 3 tentativas
+#FALHA|46|202700020|sem título depois de 3 tentativas
 #FALHA|1|202700047|sem título depois de 3 tentativas
 #FALHA|1|202700052|sem título depois de 3 tentativas
 #FALHA|1|202700048|sem título depois de 3 tentativas
+#FALHA|1|202700049|sem título depois de 3 tentativas
 #FALHA|46|202700019|sem título depois de 3 tentativas
 #FALHA|6|202700002|sem título depois de 3 tentativas
 #FALHA|6|202700003|sem título depois de 3 tentativas
@@ -256,8 +256,8 @@ T|11|202700014|ASSISTENTE ADMINISTRATIVO|Campo Mourão|Janiópolis|03/03/2027|08
 #FALHA|9|202700006|sem título depois de 3 tentativas
 #FALHA|9|202700007|sem título depois de 3 tentativas
 #FALHA|8|202700001|sem título depois de 3 tentativas
-#FALHA|8|202700002|sem título depois de 3 tentativas
 #FALHA|8|202700003|sem título depois de 3 tentativas
+#FALHA|8|202700002|sem título depois de 3 tentativas
 #FALHA|8|202700004|sem título depois de 3 tentativas
 #FALHA|28|202700012|sem título depois de 3 tentativas
 #FALHA|28|202700011|sem título depois de 3 tentativas
@@ -275,8 +275,9 @@ T|11|202700014|ASSISTENTE ADMINISTRATIVO|Campo Mourão|Janiópolis|03/03/2027|08
 #FALHA|10|202700017|sem título depois de 3 tentativas
 #FALHA|18|202700003|sem título depois de 3 tentativas
 T|11|202700017|TÉCNICAS DE VELAS ARTESANAIS|Campo Mourão|Goioerê|16/03/2027|24/03/2027|14h00 às 17h00|seg ter qua|15|15|16/11/2026|17/03/2027|1|0|0|14 anos ; 5º ano do Ensino Fundamental
-T|21|202700007|MANICURE E PEDICURE|Santo Antonio da Platina|Santo Antônio da Platina|17/03/2027|13/05/2027|13h30 às 17h30|seg ter qua qui sex|160|10|06/10/2026|22/03/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 #FALHA|18|202700002|sem título depois de 3 tentativas
+T|36|202700016|TRANÇAS E PENTEADOS|Medianeira|Medianeira|16/03/2027|25/03/2027|13h30 às 17h30|ter qui|15|14|04/12/2026|19/03/2027|0|0|0|14 anos ; 5º ano do Ensino Fundamental ; Tranças e Pentados ; 15h ; Material ; Obs.: O aluno deverá aguardar as orientações do instrutor no início do curso para adquirir os materiais. ; Uniforme: guarda-pó (branco) e calçado fechado. ; Secador. ; Escovas.
+T|21|202700007|MANICURE E PEDICURE|Santo Antonio da Platina|Santo Antônio da Platina|17/03/2027|13/05/2027|13h30 às 17h30|seg ter qua qui sex|160|10|06/10/2026|22/03/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|19|202700019|ARTESÃO DE PINTURA EM TECIDO|Jacarezinho|Cambará|22/03/2027|18/05/2027|13h30 às 17h30|seg ter qua qui sex|160|15|22/10/2026|25/03/2027|1|0|0|15 anos ; 4º ano do Ensino Fundamental
 T|19|202700013|MAQUIADOR|Jacarezinho|Cambará|22/03/2027|18/05/2027|13h30 às 17h30|seg ter qua qui sex|160|15|16/10/2026|25/03/2027|1|0|0|16 anos ; 6º ano do Ensino Fundamental
 T|21|202700008|CABELEIREIRO|Santo Antonio da Platina|Santo Antônio da Platina|22/03/2027|01/07/2027|13h00 às 17h00|seg ter qua qui sex|280|13|06/10/2026|25/03/2027|1|0|0|16 anos ; Ensino Fundamental completo

@@ -37,6 +37,9 @@ _DO = {"Acre", "Amapá", "Amazonas", "Ceará", "Distrito Federal", "Espírito Sa
 _DA = {"Bahia", "Paraíba"}
 
 
+POR_PAGINA_ONLINE = 200
+
+
 def em(estado):
     """«no Ceará», «na Bahia», «em São Paulo»."""
     return ("no " if estado in _DO else "na " if estado in _DA else "em ") + estado
@@ -352,6 +355,17 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         uf, cidade = k.split("|", 1)
         if uf in estados:
             cidades[(uf, cidade)] = por_cidade.get((uf, cidade), [])
+    # o mesmo lugar com e sem acento no registo («Sao Carlos» e «São Carlos», 29/11 e 2/12) dava o mesmo ficheiro duas
+    # vezes no sitemap (Ahrefs, 5/12/2026): fica uma entrada, com o nome acentuado e os cursos das duas
+    por_ficheiro = {}
+    for k in sorted(cidades, key=lambda k: (k[1].isascii(), k[1])):
+        por_ficheiro.setdefault((k[0], slug(k[1])), []).append(k)
+    for chaves in por_ficheiro.values():
+        if len(chaves) > 1:
+            fica, ids = chaves[0], {id(c) for c in cidades[chaves[0]]}
+            for outra in chaves[1:]:
+                cidades[fica] = cidades[fica] + [c for c in cidades.pop(outra) if id(c) not in ids]
+                ids |= {id(c) for c in cidades[fica]}
     if guardar_registo:
         with open(REGISTO, "w", encoding="utf-8") as f:
             json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
@@ -450,16 +464,29 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
                f"se inscrever. Lista atualizada todo dia.", conteudo)
 
-    cab = "<h1>Cursos e oficinas gratuitos on-line</h1>\n"
-    if online:
-        conteudo = (cab + f"<p>Hoje há {oportunidades(len(online), 'on-line gratuitas')} com "
-                    f"inscrições abertas, que podem ser feitos de qualquer lugar do Brasil (atualizado em {hoje_br})."
-                    f"{frase_instituicoes(online)}</p>\n" + lista_html(online, hoje, "online", chave_cidades) + "\n" + rodape)
-    else:
-        conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
-    gravar(f"{PREFIXO}online.html", f"Cursos e oficinas gratuitos on-line" + (f": {num(len(online))} abertos" if online else "")
-           + f" | {nome_site}", "Cursos, oficinas, workshops e minicursos on-line e gratuitos, com o link oficial para se "
-           "inscrever. Lista atualizada todo dia.", conteudo)
+    # a lista on-line passou de 600 KB (988 cursos a 5/12/2026; o Ahrefs marcou a página como lenta): vai em páginas
+    # de POR_PAGINA_ONLINE cursos, por ordem de prazo; a primeira mantém o endereço de sempre
+    em_ordem = sorted(online, key=lambda c: (prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))
+    partes = [em_ordem[i:i + POR_PAGINA_ONLINE] for i in range(0, len(em_ordem), POR_PAGINA_ONLINE)] or [[]]
+    nomes = [f"{PREFIXO}online.html"] + [f"{PREFIXO}online-{n}.html" for n in range(2, len(partes) + 1)]
+    for n, parte in enumerate(partes, 1):
+        cab = "<h1>Cursos e oficinas gratuitos on-line" + (f" (página {n})" if n > 1 else "") + "</h1>\n"
+        navegar = ""
+        if len(partes) > 1:
+            navegar = ('<p class="paginas">Páginas: ' + " · ".join(
+                f"<strong>{k}</strong>" if k == n else f'<a href="{nomes[k - 1]}">{k}</a>' for k in range(1, len(partes) + 1))
+                + f" (cursos {(n - 1) * POR_PAGINA_ONLINE + 1} a {(n - 1) * POR_PAGINA_ONLINE + len(parte)}, por ordem de prazo).</p>\n")
+        if online:
+            conteudo = (cab + f"<p>Hoje há {oportunidades(len(online), 'on-line gratuitas')} com "
+                        f"inscrições abertas, que podem ser feitos de qualquer lugar do Brasil (atualizado em {hoje_br})."
+                        f"{frase_instituicoes(online)}</p>\n" + navegar + lista_html(parte, hoje, "online", chave_cidades)
+                        + "\n" + navegar + rodape)
+        else:
+            conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
+        gravar(nomes[n - 1], "Cursos e oficinas gratuitos on-line" + (f": {num(len(online))} abertos" if online else "")
+               + (f", página {n}" if n > 1 else "") + f" | {nome_site}",
+               "Cursos, oficinas, workshops e minicursos on-line e gratuitos, com o link oficial para se "
+               "inscrever. Lista atualizada todo dia." + (f" Página {n}." if n > 1 else ""), conteudo)
 
     # páginas por tema
     rotulos = {n.get("id"): n.get("rotulo", "") for n in cfg["cursos"].get("necessidades", [])}
@@ -571,7 +598,7 @@ def gravar_sitemap(docs, url_site, ficheiros, datas=None):
     """datas: {ficheiro: AAAA-MM-DD da última mudança real} (as páginas dos cursos); as outras levam a data de hoje."""
     hoje = datetime.date.today().isoformat()
     datas = datas or {}
-    ficheiros = list(ficheiros) + [f for f in datas if f not in ficheiros]
+    ficheiros = list(dict.fromkeys(list(ficheiros) + [f for f in datas if f not in ficheiros]))
     base = url_site.rstrip("/") + "/"
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for f in ficheiros:

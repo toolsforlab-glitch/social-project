@@ -134,7 +134,8 @@ FONTES = [
     {"nome": "Qualificar ES – editais presenciais 2026 (Secti)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Qualificar ES – editais presenciais 2026 (Secti)", "pagina": "https://qualificar.es.gov.br/edital-2026-presencial", "incluir": "qualificar es|oferta.{0,40}presencial"},
     {"nome": "Senac Espírito Santo – cursos com gratuidade", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Senac Espírito Santo – cursos com gratuidade", "pagina": "https://www.es.senac.br/cursos?gratuidade=1"},
     {"nome": "Prefeitura de Linhares (Qualifica Linhares)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "Linhares", "entidade": "Prefeitura de Linhares (Qualifica Linhares)", "api": "https://linhares.es.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["qualificação", "curso gratuito", "Qualifica Linhares", "EJA"], "primeira_leitura_cria": True},
-    {"nome": "Agência Brasília (GDF) – notícias", "local": "BR-DF", "regiao": "Distrito Federal", "cidade": "Brasília", "entidade": "Agência Brasília (GDF) – notícias", "pagina": "https://www.agenciabrasilia.df.gov.br/noticias"},
+    # 5/12/2026: nas fontes com «buscas», a página de notícias só mostrava as últimas (0 notícias de cursos em 30 dias); passa a ler-se a busca do próprio site
+    {"nome": "Agência Brasília (GDF) – notícias", "local": "BR-DF", "regiao": "Distrito Federal", "cidade": "Brasília", "entidade": "Agência Brasília (GDF) – notícias", "pagina": "https://www.agenciabrasilia.df.gov.br/noticias", "buscas": ["https://www.agenciabrasilia.df.gov.br/busca?q=cursos+gratuitos", "https://www.agenciabrasilia.df.gov.br/busca?q=qualifica%C3%A7%C3%A3o+profissional"]},
     {"nome": "Instituto Federal de Minas Gerais (IFMG) – notícias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "", "entidade": "Instituto Federal de Minas Gerais (IFMG) – notícias", "pagina": "https://www.ifmg.edu.br/portal/noticias", "incluir": INCLUIR_EDITAIS},
     {"nome": "Agência Minas (Governo de MG) – RSS", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "", "entidade": "Agência Minas (Governo de MG) – RSS", "pagina": "https://www.agenciaminas.mg.gov.br/rss"},
     {"nome": "Utramig – Fundação de Educação para o Trabalho de MG", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Belo Horizonte", "entidade": "Utramig – Fundação de Educação para o Trabalho de MG", "api": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "Mulheres Mil", "inscrições", "processo seletivo"], "primeira_leitura_cria": True},
@@ -148,15 +149,15 @@ FONTES = [
     # 2/12/2026 (cobertura de Grande SP, RJ, MG e Sul): listas de notícias em HTML que abrem a partir do GitHub (sonda de 2/12)
     {"nome": "Prefeitura de Porto Alegre – notícias", "pagina": "https://prefeitura.poa.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Prefeitura de Porto Alegre"},
     {"nome": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias", "pagina": "https://fgtas.rs.gov.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS)"},
-    {"nome": "Prefeitura de Pelotas – notícias", "pagina": "https://www.pelotas.com.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Pelotas", "entidade": "Prefeitura de Pelotas"},
+    {"nome": "Prefeitura de Pelotas – notícias", "pagina": "https://www.pelotas.com.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Pelotas", "entidade": "Prefeitura de Pelotas", "buscas": ["https://www.pelotas.com.br/listar-noticias?pesquisa=cursos", "https://www.pelotas.com.br/listar-noticias?pesquisa=qualifica%C3%A7%C3%A3o", "https://www.pelotas.com.br/listar-noticias"]},
     {"nome": "Agência Estadual de Notícias do Paraná (AEN)", "pagina": "https://www.aen.pr.gov.br/Noticias", "local": "BR-PR", "regiao": "Paraná", "cidade": "", "entidade": "Governo do Paraná"},
-    {"nome": "Prefeitura de Belo Horizonte – notícias", "pagina": "https://prefeitura.pbh.gov.br/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Belo Horizonte", "entidade": "Prefeitura de Belo Horizonte"},
+    {"nome": "Prefeitura de Belo Horizonte – notícias", "pagina": "https://prefeitura.pbh.gov.br/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Belo Horizonte", "entidade": "Prefeitura de Belo Horizonte", "buscas": ["https://prefeitura.pbh.gov.br/noticias?combine_noticias=curso+gratuito", "https://prefeitura.pbh.gov.br/noticias?combine_noticias=qualifica%C3%A7%C3%A3o+profissional", "https://prefeitura.pbh.gov.br/noticias?combine_noticias=inscri%C3%A7%C3%B5es+cursos"]},
     {"nome": "Prefeitura de Contagem – notícias", "pagina": "https://portal.contagem.mg.gov.br/portal/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Contagem", "entidade": "Prefeitura de Contagem"},
     {"nome": "Prefeitura de Montes Claros – notícias", "pagina": "https://portal.montesclaros.mg.gov.br/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Montes Claros", "entidade": "Prefeitura de Montes Claros"},
-    {"nome": "Prefeitura de São João de Meriti – notícias", "pagina": "https://meriti.rj.gov.br/noticias/", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "São João de Meriti", "entidade": "Prefeitura de São João de Meriti"},
+    {"nome": "Prefeitura de São João de Meriti – notícias", "pagina": "https://meriti.rj.gov.br/noticias/", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "São João de Meriti", "entidade": "Prefeitura de São João de Meriti", "buscas": ["https://meriti.rj.gov.br/inicio/?s=cursos", "https://meriti.rj.gov.br/inicio/?s=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Mauá – notícias", "pagina": "https://www.maua.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Mauá", "entidade": "Prefeitura de Mauá"},
     {"nome": "Prefeitura de Mogi das Cruzes – notícias", "pagina": "https://www.mogidascruzes.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Mogi das Cruzes", "entidade": "Prefeitura de Mogi das Cruzes"},
-    {"nome": "Prefeitura de São José dos Campos – notícias", "pagina": "https://www.sjc.sp.gov.br/noticias/", "local": "BR-SP", "regiao": "São Paulo", "cidade": "São José dos Campos", "entidade": "Prefeitura de São José dos Campos"},
+    {"nome": "Prefeitura de São José dos Campos – notícias", "pagina": "https://www.sjc.sp.gov.br/noticias/", "local": "BR-SP", "regiao": "São Paulo", "cidade": "São José dos Campos", "entidade": "Prefeitura de São José dos Campos", "buscas": ["https://www.sjc.sp.gov.br/noticias/?pesquisa=cursos", "https://www.sjc.sp.gov.br/noticias/?pesquisa=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Porto Alegre – tema «qualificação profissional»", "pagina": "https://prefeitura.poa.br/taxonomy/term/4231", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Prefeitura de Porto Alegre (Sine Municipal)"},
     {"nome": "Prefeitura de Cotia", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Cotia", "entidade": "Prefeitura de Cotia", "api": "https://www.cotia.sp.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação", "inscrições"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Queimados", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "Queimados", "entidade": "Prefeitura de Queimados", "api": "https://www.queimados.rj.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação", "inscrições"], "primeira_leitura_cria": True},
@@ -167,7 +168,7 @@ FONTES = [
     {"nome": "Prefeitura de Salvador (portal salvador.ba.gov.br)", "local": "BR-BA", "regiao": "Bahia", "cidade": "Salvador", "entidade": "Prefeitura de Salvador", "api": "https://www.salvador.ba.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "qualificação", "capacitação"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Suzano", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Suzano", "entidade": "Prefeitura de Suzano", "api": "https://www.suzano.sp.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação", "inscrições"], "primeira_leitura_cria": True},
     {"nome": "Fundo Social de São Paulo – página inicial (Escolas de Qualificação Profissional, Caminho da Capacitação)", "pagina": "https://www.fundosocial.sp.gov.br/", "local": "BR-SP", "regiao": "São Paulo", "cidade": "", "entidade": "Fundo Social de São Paulo (Governo do Estado)"},
-    {"nome": "Prefeitura de São Vicente – notícias", "pagina": "https://www.saovicente.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "São Vicente", "entidade": "Prefeitura de São Vicente"},
+    {"nome": "Prefeitura de São Vicente – notícias", "pagina": "https://www.saovicente.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "São Vicente", "entidade": "Prefeitura de São Vicente", "buscas": ["https://www.saovicente.sp.gov.br/@@search?SearchableText=cursos&sort_on=Date&sort_order=reverse", "https://www.saovicente.sp.gov.br/@@search?SearchableText=qualifica%C3%A7%C3%A3o&sort_on=Date&sort_order=reverse"]},
     {"nome": "Prefeitura de Osasco", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Osasco", "entidade": "Prefeitura de Osasco", "api": "https://www.osasco.sp.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "EJA", "qualificação", "inscrições"], "primeira_leitura_cria": True},
     {"nome": "Secretaria de Estado da Educação do Maranhão (Seduc-MA)", "local": "BR-MA", "regiao": "Maranhão", "cidade": "", "entidade": "Secretaria de Estado da Educação do Maranhão (Seduc-MA)", "api": "https://www.educacao.ma.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação profissional", "Maranhão Profissionalizado", "Qualifica Maranhão"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura Municipal de Imperatriz", "local": "BR-MA", "regiao": "Maranhão", "cidade": "Imperatriz", "entidade": "Prefeitura Municipal de Imperatriz", "pagina": "https://www.imperatriz.ma.gov.br/noticias"},
@@ -180,7 +181,7 @@ FONTES = [
     {"nome": "Instituto Federal de Pernambuco (IFPE) – reitoria e campi", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "", "entidade": "Instituto Federal de Pernambuco (IFPE) – reitoria e campi", "api": "https://portal.ifpe.edu.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["curso gratuito", "cursos gratuitos", "qualificação profissional", "FIC"], "primeira_leitura_cria": True, "incluir": INCLUIR_EDITAIS},
     {"nome": "Prefeitura de Arapiraca", "local": "BR-AL", "regiao": "Alagoas", "cidade": "Arapiraca", "entidade": "Prefeitura de Arapiraca", "api": "https://web.arapiraca.al.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["profissionalizantes", "cursos gratuitos", "qualificação", "inscrições abertas"], "primeira_leitura_cria": True},
     {"nome": "Instituto Federal de Alagoas (IFAL) – Pró-Reitoria de Extensão, editais 2026", "local": "BR-AL", "regiao": "Alagoas", "cidade": "", "entidade": "Instituto Federal de Alagoas (IFAL)", "pagina": "https://www2.ifal.edu.br/o-ifal/extensao/editais/editais-2026", "incluir": INCLUIR_EDITAIS},
-    {"nome": "Prefeitura de Nossa Senhora do Socorro", "local": "BR-SE", "regiao": "Sergipe", "cidade": "Nossa Senhora do Socorro", "entidade": "Prefeitura de Nossa Senhora do Socorro", "pagina": "https://socorro.se.gov.br/noticias"},
+    {"nome": "Prefeitura de Nossa Senhora do Socorro", "local": "BR-SE", "regiao": "Sergipe", "cidade": "Nossa Senhora do Socorro", "entidade": "Prefeitura de Nossa Senhora do Socorro", "pagina": "https://socorro.se.gov.br/noticias", "buscas": ["https://socorro.se.gov.br/search/node?keys=cursos", "https://socorro.se.gov.br/search/node?keys=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Secretaria da Educação da Bahia (SEC-BA) – educação profissional, Pronatec e EJA", "local": "BR-BA", "regiao": "Bahia", "cidade": "", "entidade": "Secretaria da Educação da Bahia (SEC-BA)", "pagina": "https://www.ba.gov.br/educacao/noticias?title=cursos", "incluir": INCLUIR_EDITAIS},
     {"nome": "Secretaria do Trabalho, Emprego, Renda e Esporte da Bahia (SETRE) – SineBahia, Qualifica Bahia, Funtrad", "local": "BR-BA", "regiao": "Bahia", "cidade": "", "entidade": "Secretaria do Trabalho, Emprego, Renda e Esporte da Bahia (SETRE)", "pagina": "https://www.ba.gov.br/trabalho/noticias?title=qualifica"},
     {"nome": "Governo do Estado do Acre – Agência de Notícias do Acre", "local": "BR-AC", "regiao": "Acre", "cidade": "Rio Branco", "entidade": "Governo do Estado do Acre – Agência de Notícias do Acre", "api": "https://agencia.ac.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "inscrições cursos", "qualificação profissional", "Mulheres Mil"], "primeira_leitura_cria": True},
@@ -207,8 +208,8 @@ FONTES = [
     # notícias que o GitHub abre, com uma notícia por link; a primeira leitura só marca como vistas.
     {"nome": "Prefeitura de Jundiaí – pesquisa «cursos gratuitos»", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Jundiaí", "entidade": "Prefeitura de Jundiaí (Fundo Social, Centro de Línguas, Jornada Empreendedora)", "pagina": "https://jundiai.sp.gov.br/?s=cursos+gratuitos"},
     {"nome": "Prefeitura de Belford Roxo", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "Belford Roxo", "entidade": "Prefeitura de Belford Roxo", "api": "https://prefeituradebelfordroxo.rj.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "oficinas gratuitas", "inscrições"], "incluir": r"gratuit|cursos?\s+de\s+gera[çc][ãa]o\s+de\s+renda|(?:abre|inscri[çc][õo]es|vagas|polo).{0,60}cursos?", "primeira_leitura_cria": True},
-    {"nome": "Prefeitura de Cuiabá – notícias", "local": "BR-MT", "regiao": "Mato Grosso", "cidade": "Cuiabá", "entidade": "Prefeitura de Cuiabá", "pagina": "https://www.cuiaba.mt.gov.br/noticias"},
-    {"nome": "Prefeitura de Olinda – notícias", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "Olinda", "entidade": "Prefeitura de Olinda", "pagina": "https://olinda.pe.gov.br/noticias"},
+    {"nome": "Prefeitura de Cuiabá – notícias", "local": "BR-MT", "regiao": "Mato Grosso", "cidade": "Cuiabá", "entidade": "Prefeitura de Cuiabá", "pagina": "https://www.cuiaba.mt.gov.br/noticias", "buscas": ["https://www.cuiaba.mt.gov.br/busca/noticias?s=cursos", "https://www.cuiaba.mt.gov.br/busca/noticias?s=qualifica%C3%A7%C3%A3o"]},
+    {"nome": "Prefeitura de Olinda – notícias", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "Olinda", "entidade": "Prefeitura de Olinda", "pagina": "https://olinda.pe.gov.br/noticias", "buscas": ["https://olinda.pe.gov.br/noticias?q=cursos", "https://olinda.pe.gov.br/noticias?q=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Carapicuíba – notícias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Carapicuíba", "entidade": "Prefeitura de Carapicuíba", "pagina": "https://www.carapicuiba.sp.gov.br/portal/noticias"},
     {"nome": "Prefeitura de Blumenau – notícias", "local": "BR-SC", "regiao": "Santa Catarina", "cidade": "Blumenau", "entidade": "Prefeitura de Blumenau", "pagina": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"},
     {"nome": "Prefeitura de Juazeiro do Norte – notícias", "local": "BR-CE", "regiao": "Ceará", "cidade": "Juazeiro do Norte", "entidade": "Prefeitura de Juazeiro do Norte", "pagina": "https://www.juazeirodonorte.ce.gov.br/informa.php"},
@@ -258,6 +259,72 @@ def noticias_da_pagina(fonte):
     return achadas
 
 
+MESES = {"janeiro": 1, "fevereiro": 2, "marco": 3, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
+         "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
+_DATA_NUM = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})\b")
+_DATA_EXT = re.compile(r"\b(\d{1,2})\s+de\s+(janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
+                       r"\s+de\s+(\d{4})", re.I)
+_DATA_URL = re.compile(r"/(20\d{2})/(\d{1,2}|janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
+                       r"(?:/(\d{1,2}))?/", re.I)
+
+
+def data_de(texto, link=""):
+    """Primeira data achada no texto à volta do link ou no próprio link (ISO), ou "" se não houver."""
+    try:
+        m = _DATA_URL.search(link)
+        if m:
+            mes = int(m.group(2)) if m.group(2).isdigit() else MESES[m.group(2).lower()]
+            return datetime.date(int(m.group(1)), mes, int(m.group(3) or 1)).isoformat()
+        m = _DATA_EXT.search(texto)
+        if m:
+            return datetime.date(int(m.group(3)), MESES[m.group(2).lower().replace("ç", "c")], int(m.group(1))).isoformat()
+        m = _DATA_NUM.search(texto)
+        if m:
+            ano = int(m.group(3)) + (2000 if len(m.group(3)) == 2 else 0)
+            return datetime.date(ano, int(m.group(2)), int(m.group(1))).isoformat()
+    except (ValueError, KeyError):
+        pass
+    return ""
+
+
+def titulo_de_busca(t):
+    """Tira das listas de resultados as datas e rótulos colados ao título (Olinda: «Educação 11 de agosto de 2026Olinda abre…»,
+    «Notícia · 21/10/2026 …»; Agência Brasília: «… 04/12/26 às 19:05, …»)."""
+    t = re.sub(r"^.{0,40}?\b\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\s*", "", t)
+    t = re.sub(r"^(?:Not[íi]cia\s*·\s*)?\d{1,2}/\d{1,2}/\d{2,4}\s*", "", t)
+    t = re.sub(r"\s+\d{1,2}/\d{1,2}/\d{2,4}(?:\s+às\s+\d{1,2}[h:]\d{2})?.*$", "", t)
+    return t.strip(" .,")
+
+
+def noticias_das_buscas(fonte, hoje):
+    """Fontes com «buscas» (5/12/2026): a página de notícias só mostra as últimas, por isso lê-se a busca do próprio
+    site (uma ou mais URLs). Notícias com data mais antiga que DIAS_API ficam de fora. Devolve {link: título} e o
+    conjunto dos links sem data reconhecível."""
+    limite = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=DIAS_API)).isoformat()
+    achadas, sem_data = {}, set()
+    for url in fonte["buscas"]:
+        html = baixar(url, timeout=40).decode("utf-8", "replace")
+        host = urllib.parse.urlparse(url).netloc.lower()
+        for m in re.finditer(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, flags=re.S):
+            bruto = limpar_titulo(m.group(2))
+            titulo = titulo_de_busca(bruto)
+            if len(titulo) < 25:
+                continue
+            link = urllib.parse.urljoin(url, _html.unescape(m.group(1)))
+            partes = urllib.parse.urlparse(link)
+            if partes.netloc.split(":")[0].lower() != host or partes.query:
+                continue
+            # a data do próprio resultado: no texto do link, no endereço ou logo a seguir ao link
+            data = data_de(bruto, link) or data_de(limpar_titulo(html[m.end():m.end() + 400]))
+            if data and data < limite:
+                continue
+            if len(titulo) > len(achadas.get(link, "")):
+                achadas[link] = titulo
+            if not data:
+                sem_data.add(link)
+    return achadas, sem_data
+
+
 def noticias_da_api(fonte, hoje):
     achadas = {}
     limite = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=DIAS_API)).isoformat()
@@ -278,16 +345,24 @@ def main():
     novos = []
     for f in FONTES:
         try:
-            achadas = noticias_da_api(f, hoje) if f.get("api") else noticias_da_pagina(f)
+            sem_data = set()
+            if f.get("buscas"):
+                achadas, sem_data = noticias_das_buscas(f, hoje)
+            else:
+                achadas = noticias_da_api(f, hoje) if f.get("api") else noticias_da_pagina(f)
         except Exception as e:  # noqa: BLE001
             print(f"{f['nome']}: a página não abriu ({type(e).__name__}); fica para amanhã.")
             # regra T10 (26/11/2026): o que o GitHub não abre é tentado no Chrome do responsável pela tarefa diária
             registar_pendencia(base, f"{f['nome']}: a página não abriu a partir do GitHub ({type(e).__name__}).",
                                "A tarefa diária do navegador tenta ler esta página no Chrome (regra T10).",
-                               f.get("pagina") or f["api"].split("?")[0], origem="noticias_oficiais.py")
+                               f.get("pagina") or (f.get("buscas") or [""])[0] or f["api"].split("?")[0],
+                               origem="noticias_oficiais.py")
             continue
         primeira = f["nome"] not in estado["vistas"]
         vistas = estado["vistas"].setdefault(f["nome"], {})
+        # primeira leitura pela busca do site (5/12/2026): as notícias com data recente criam curso; as sem data ficam
+        # só marcadas como vistas, para não entrarem notícias antigas de uma vez
+        primeira_busca = bool(f.get("buscas")) and f["nome"] not in estado.setdefault("lidas_pela_busca", [])
         incluir = re.compile(f["incluir"], re.I) if f.get("incluir") else INCLUIR
         relevantes = {l: t for l, t in achadas.items() if incluir.search(t) and not EXCLUIR.search(t)}
         n_novas = 0
@@ -296,6 +371,8 @@ def main():
                 continue
             vistas[link] = hoje
             if (primeira and not f.get("primeira_leitura_cria")) or link.rstrip("/") in links_na_base:
+                continue
+            if primeira_busca and link in sem_data:
                 continue
             n_novas += 1
             # a mesma notícia pode vir de duas fontes (ex.: notícias da Prefeitura de Fortaleza e Fortaleza Inclusiva,
@@ -307,11 +384,13 @@ def main():
                 "Descrição": "", "Necessidades": "profissao", "Perfis": "todos", "Condição de acesso": "", "Requisitos": "",
                 "Certificado": "desconhecido", "Inscrições até": "", "Início": "", "Duração": "", "Link verificado": "SIM",
                 "Primeiro visto": hoje, "Última verificação": "", "Origem": ORIGEM,
-                "Notas": f"{hoje}: notícia nova na página oficial «{f['nome']}» ({f.get('pagina') or 'pesquisa do portal'}).",
+                "Notas": f"{hoje}: notícia nova na página oficial «{f['nome']}» ({f.get('pagina') or ('busca do site' if f.get('buscas') else 'pesquisa do portal')}).",
                 "Como me inscrever": "", "Nota da verificação": "", **VERIFICACAO_INICIAL,
                 "Situação das inscrições": "Por confirmar", "Verificar automaticamente": "TRUE",
             })
             print(f"  + {f['nome']}: {titulo[:90]}")
+        if primeira_busca:
+            estado["lidas_pela_busca"].append(f["nome"])
         print(f"{f['nome']}: {len(achadas)} links, {len(relevantes)} sobre cursos, "
               + ("primeira leitura (marcadas como vistas)." if primeira else f"{n_novas} notícias novas."))
     if novos:

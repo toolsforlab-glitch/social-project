@@ -62,7 +62,9 @@
    "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-e-grande-rede-de-supermercados-firmam-parceria-para-ofertar-mais-de-500-vagas-de-emprego-e-oportunidades-de-qualificacao-profissional": "2026-12-04"
   },
   "Prefeitura de Aparecida de Goiânia": {},
-  "Prefeitura de Anápolis (inclui Sine Anápolis)": {},
+  "Prefeitura de Anápolis (inclui Sine Anápolis)": {
+   "https://www.anapolis.go.gov.br/prefeitura-abre-inscricoes-para-duas-novas-turmas-de-oficina-de-panetone/": "2026-12-05"
+  },
   "Prefeitura de Senador Canedo": {},
   "Prefeitura de Rio Verde": {},
   "Instituto Federal de Mato Grosso (IFMT) – reitoria e campi": {
@@ -114,7 +116,17 @@
    "https://www.varzeagrande.mt.gov.br/conteudo/21620/prorrogadas-inscrições-para-cursos-profissionalizantes-em-várzea-grande": "2026-11-29",
    "https://www.varzeagrande.mt.gov.br/conteudo/21584/assistência-social-abre-inscrições-para-cursos-gratuitos-de-capacitação": "2026-11-29",
    "https://www.varzeagrande.mt.gov.br/conteudo/21346/várzea-grande-abre-inscrições-para-cinco-cursos-gratuitos-de-qualificação-profissional": "2026-11-29",
-   "https://www.varzeagrande.mt.gov.br/conteudo/21188/assistência-social-abre-inscrições-para-curso-gratuito-de-robótica-para-jovens": "2026-11-29"
+   "https://www.varzeagrande.mt.gov.br/conteudo/21188/assistência-social-abre-inscrições-para-curso-gratuito-de-robótica-para-jovens": "2026-11-29",
+   "https://www.varzeagrande.mt.gov.br/conteudo/25944/várzea-grande-abre-semana-da-cultura-com-oficinas-apresentações-e-programação-gratuita": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/25329/cras-santa-maria-e-são-mateus-iniciam-curso-de-impulso-digital-nesta-semana": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/24761/escola-realiza-dia-da-família-e-promove-oficinas-e-recreação ": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/24424/semana-do-mei-oferece-oficinas-consultorias-e-mutirão-gratuito-para-empreendedores-em-várzea-grande": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/23711/várzea-grande-abre-inscrições-para-curso-de-condutor-de-turismo-de-pesca-esportiva ": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/23626/inscrições-prorrogadas-para-curso-de-revestimento-em-cerâmica": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/23513/sine-de-várzea-grande-abre-20-vagas-para-curso-de-revestimento-em-cerâmica": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/22183/previvag-promove-curso-e-reforça-compromisso-com-transparência-na-gestão-pública": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/22077/educação-promove-oficina-de-tecnologia-para-alunos-da-rede-municipal": "2026-12-05",
+   "https://www.varzeagrande.mt.gov.br/conteudo/21794/prefeitura-de-várzea-grande-promove-curso-de-inteligência-artificial-voltado-à-gestão-pública": "2026-12-05"
   },
   "Governo de Mato Grosso do Sul – Agência de Notícias": {
    "https://agenciadenoticias.ms.gov.br/qualificacao-profissional-e-ampliada-para-mais-de-180-mil-pessoas-em-ms/": "2026-12-04"
@@ -129,7 +141,8 @@
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/sejuv-abre-inscricoes-para-cursos-gratuitos-de-beleza-e-recursos-humanos/": "2026-12-05",
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/fac-oferece-cursos-gratuitos-para-preparar-ceia-de-natal/": "2026-12-05",
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/oficinas-gratuitas-de-panetone-estao-com-inscricoes-abertas-em-campo-grande/": "2026-12-05",
-   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/semu-abre-inscricoes-para-cursos-de-artesanato-e-vendas-digitais/": "2026-12-05"
+   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/semu-abre-inscricoes-para-cursos-de-artesanato-e-vendas-digitais/": "2026-12-05",
+   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/com-receitas-de-peru-farofa-e-salpicao-curso-do-fac-de-ceia-natalina-comeca-amanha/": "2026-12-05"
   },
   "Funtrab – Fundação do Trabalho de MS": {},
   "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)": {
@@ -202,7 +215,9 @@
    "https://www.agenciasp.sp.gov.br/desenvolvimento/com-500-vagas-qualifica-sp-empreenda-traz-o-tema-gestao-financeira-para-os-participantes/": "2026-11-29",
    "https://www.agenciasp.sp.gov.br/social/carretas-13-mil-vagas-cursos/": "2026-11-29",
    "https://www.agenciasp.sp.gov.br/transporte-e-transito/estacao-ferraz-de-vasconcelos-recebe-acao-de-divulgacao-de-cursos-gratuitos-e-vagas-de-emprego/": "2026-11-29",
-   "https://www.agenciasp.sp.gov.br/social/caminho-da-capacitacao-abre-mais-de-11-mil-vagas-em-cursos-gratuitos-na-grande-sp/": "2026-12-01"
+   "https://www.agenciasp.sp.gov.br/social/caminho-da-capacitacao-abre-mais-de-11-mil-vagas-em-cursos-gratuitos-na-grande-sp/": "2026-12-01",
+   "https://www.agenciasp.sp.gov.br/social/fundo-social-cursos-natal/": "2026-12-05",
+   "https://www.agenciasp.sp.gov.br/desenvolvimento/ultimos-dias-para-empreendedores-se-inscreverem-em-cursos/": "2026-12-05"
   },
   "Prefeitura de Osasco": {},
   "Secretaria de Estado da Educação do Maranhão (Seduc-MA)": {},
@@ -248,7 +263,9 @@
   "Instituto Federal de Pernambuco (IFPE) – reitoria e campi": {
    "https://portal.ifpe.edu.br/noticias/mec-e-fnde-abrem-inscricoes-para-curso-de-capacitacao-para-merendeiras/": "2026-12-04"
   },
-  "Prefeitura de Arapiraca": {},
+  "Prefeitura de Arapiraca": {
+   "https://web.arapiraca.al.gov.br/2026/11/prefeitura-de-arapiraca-inicia-primeira-turma-do-curso-de-excel-do-basico-ao-avancado/": "2026-12-05"
+  },
   "Instituto Federal de Alagoas (IFAL) – Pró-Reitoria de Extensão, editais 2026": {
    "https://www2.ifal.edu.br/o-ifal/extensao/editais/arquivos/2026/copy_of_RESULTADOFINALEDITAL28CUIDADOS.pdf": "2026-11-29",
    "https://www2.ifal.edu.br/o-ifal/extensao/editais/arquivos/2026/RESULTADOPRELIMINAREDITAL28CUIDADOS.pdf": "2026-11-29",
@@ -307,10 +324,13 @@
    "http://www.ba.gov.br/trabalho/noticias/2026-05/6286/setre-anuncia-1400-vagas-de-qualificacao-profissional-para-obras-da-ponte": "2026-11-29",
    "http://www.ba.gov.br/trabalho/noticias/2026-03/6233/qualificacao-profissional-cerca-de-450-trabalhadores-sao-certificados-em": "2026-11-29",
    "http://www.ba.gov.br/trabalho/noticias/2025-07/6069/setre-anuncia-cursos-de-qualificacao-voltados-ao-parque-industrial-e": "2026-11-29",
-   "http://www.ba.gov.br/trabalho/noticias/2025-01/5818/setre-impulsiona-inclusao-social-e-qualificacao-profissional-com-acoes-do": "2026-11-29"
+   "http://www.ba.gov.br/trabalho/noticias/2025-01/5818/setre-impulsiona-inclusao-social-e-qualificacao-profissional-com-acoes-do": "2026-11-29",
+   "http://www.ba.gov.br/trabalho/noticias/2025-09/6117/garimpo-legal-setre-e-cbpm-promovem-curso-para-qualificacao-da-atividade": "2026-12-05",
+   "http://www.ba.gov.br/trabalho/noticias/2024-10/5732/jornalista-do-futuro-programa-qualifica-bahia-promove-curso-inedito-em": "2026-12-05"
   },
   "Governo do Estado do Acre – Agência de Notícias do Acre": {
-   "https://agencia.ac.gov.br/estado-certifica-custodiados-apos-conclusao-de-cursos-profissionalizantes-na-unidade-penal-de-senador-guiomard/": "2026-11-29"
+   "https://agencia.ac.gov.br/estado-certifica-custodiados-apos-conclusao-de-cursos-profissionalizantes-na-unidade-penal-de-senador-guiomard/": "2026-11-29",
+   "https://agencia.ac.gov.br/governo-do-acre-oferta-60-vagas-para-populacao-de-placido-de-castro-nos-cursos-do-ieptec-de-produtor-de-licor-aquicultor-e-criador-de-peixes/": "2026-12-05"
   },
   "Prefeitura Municipal de Rio Branco": {},
   "Câmara Municipal de Manaus – Escola do Legislativo": {
@@ -321,11 +341,16 @@
    "https://www.agenciapara.com.br/noticia/79788/sedeme-avanca-com-cursos-de-qualificacao-profissional-nas-usinas-da-paz": "2026-11-29",
    "https://www.agenciapara.com.br/noticia/79726/fundacao-parapaz-realiza-curso-gratuito-de-educacao-financeira-e-oficina-de-customizacao": "2026-11-29",
    "https://www.agenciapara.com.br/noticia/80789/usinas-da-paz-inscrevem-para-cursos-gratuitos-de-gastronomia-com-foco-nas-ceias-de-natal-e-reveillon": "2026-12-05",
-   "https://www.agenciapara.com.br/noticia/80949/usinas-da-paz-promovem-oficinas-de-qualificacao-profissional-voltadas-a-geracao-de-renda-no-fim-de-ano": "2026-12-05"
+   "https://www.agenciapara.com.br/noticia/80949/usinas-da-paz-promovem-oficinas-de-qualificacao-profissional-voltadas-a-geracao-de-renda-no-fim-de-ano": "2026-12-05",
+   "https://www.agenciapara.com.br/noticia/80845/semas-promove-oficinas-de-reaproveitamento-de-residuos-em-maraba-e-santa-izabel-do-para": "2026-12-05"
   },
   "Prefeitura Municipal de Parauapebas": {},
   "Senar Pará (Sistema FAEPA) – notícias": {},
-  "Senac Rondônia": {},
+  "Senac Rondônia": {
+   "https://www.ro.senac.br/senac-promove-curso-de-panetone-e-incentiva-empreendedorismo-para-o-periodo-natalino/": "2026-12-05",
+   "https://www.ro.senac.br/senac-em-parceria-com-o-programa-vencer-amplia-oferta-de-qualificacao-profissional-com-cursos-de-padeiro-e-pizzaiolo-em-dois-municipios-de-rondonia/": "2026-12-05",
+   "https://www.ro.senac.br/sistema-fecomercio-ro-e-sinfarmacia-firmam-parceria-para-a-oferta-de-curso-de-atendente-de-farmacia-por-meio-do-senac/": "2026-12-05"
+  },
   "Instituto Federal de Roraima (IFRR) – Seletivos e Editais": {
    "https://www.ifrr.edu.br/cursos/qualificacao-profissional/": "2026-11-29",
    "https://www.ifrr.edu.br/seletivos/fic-programa-mulheres-mil-cuidados/": "2026-11-29",
@@ -381,7 +406,9 @@
    "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-": "2026-12-04",
    "https://www.ifsc.edu.br/documents/d/ingresso/edital-28_deing_2027_1-ordem-de-inscricao-tec-concomitante-2-": "2026-12-04"
   },
-  "Prefeitura Municipal de Joinville": {},
+  "Prefeitura Municipal de Joinville": {
+   "https://www.joinville.sc.gov.br/noticias/prefeitura-de-joinville-oferece-cursos-sobre-atendimento-ao-cliente-vendas-online-e-compras-publicas-para-empreendedores/": "2026-12-05"
+  },
   "Instituto Federal do Rio Grande do Sul (IFRS) – portal da Reitoria": {},
   "Prefeitura Municipal de Canoas": {},
   "Instituto Federal Farroupilha (IFFar)": {
@@ -413,7 +440,9 @@
    "https://meriti.rj.gov.br/inicio/guarda-civil-municipal-participa-de-curso-de-capacitacao-em-libras/": "2026-12-05"
   },
   "Prefeitura de Mauá – notícias": {},
-  "Prefeitura de Mogi das Cruzes – notícias": {},
+  "Prefeitura de Mogi das Cruzes – notícias": {
+   "https://www.mogidascruzes.sp.gov.br/noticia/praca-da-cidadania-tem-inscricoes-abertas-para-tres-novos-cursos-natalinos": "2026-12-05"
+  },
   "Prefeitura de São José dos Campos – notícias": {},
   "Prefeitura de Cotia": {},
   "Prefeitura de Queimados": {
@@ -429,7 +458,9 @@
    "https://prefeitura.poa.br/smidh/noticias/programa-fatilab-abre-2-mil-vagas-em-cursos-gratuitos-de-design-e-programacao": "2026-12-02"
   },
   "Prefeitura de Suzano": {
-   "https://suzano.sp.gov.br/saspe-tem-mais-60-vagas-em-cursos-de-beleza-e-estetica-pelo-caminho-da-capacitacao/": "2026-12-03"
+   "https://suzano.sp.gov.br/saspe-tem-mais-60-vagas-em-cursos-de-beleza-e-estetica-pelo-caminho-da-capacitacao/": "2026-12-03",
+   "https://suzano.sp.gov.br/caminho-da-capacitacao-oferece-45-vagas-para-curso-de-banho-e-tosa-em-suzano/": "2026-12-05",
+   "https://suzano.sp.gov.br/saspe-abre-mais-30-vagas-para-workshop-panificacao-de-natal-na-proxima-terca-feira/": "2026-12-05"
   },
   "Prefeitura de Jundiaí": {},
   "Prefeitura de Canoas": {},
@@ -443,7 +474,9 @@
   "Prefeitura de Campina Grande": {
    "https://campinagrande.pb.gov.br/prefeitura-de-campina-grande-realiza-festival-estrelas-da-borborema-com-alunos-dos-cursos-gratuitos-de-arte-educacao/": "2026-12-02"
   },
-  "Prefeitura do Paulista": {},
+  "Prefeitura do Paulista": {
+   "https://paulista.pe.gov.br/capacita-paulista-prefeitura-inicia-curso-de-unhas-em-gel-com-certificado-do-senac-e-entrega-de-kit-profissional/": "2026-12-05"
+  },
   "Prefeitura de Salvador (portal salvador.ba.gov.br)": {},
   "Prefeitura de Jundiaí – pesquisa «cursos gratuitos»": {
    "https://jundiai.sp.gov.br/noticias/2026/11/10/fundo-social-abre-inscricoes-para-cursos-gratuitos-na-area-da-beleza/": "2026-12-04",

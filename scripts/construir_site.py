@@ -49,6 +49,47 @@ FONTES_COM_TURMAS = ("psg.ce.senac.br", "centec.org.br/cursos-formacao-inicial-c
                                                  "cursos-nivel-medio-senai-gratuidade", "senaies.com.br/editais", "firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos")
 
 
+
+TITULO_MAX = 60      # diagnóstico do Ahrefs (5/12/2026): títulos e descrições compridos demais em ~2.500 páginas
+DESCRICAO_MAX = 155
+
+
+def cortar_palavra(texto, maximo):
+    """Corta no fim de uma palavra, com reticências, sem passar de «maximo» caracteres."""
+    if len(texto) <= maximo:
+        return texto
+    return texto[:maximo - 1].rsplit(" ", 1)[0].rstrip(" ,.;:–-") + "…"
+
+
+def titulo_curto(titulo, nome):
+    """Título até TITULO_MAX: tira o nome do site, depois deixa só a primeira cidade da lista, depois o que vem antes
+    de « – », e só no fim corta palavras."""
+    t = titulo
+    if len(t) > TITULO_MAX:
+        t = re.sub(r"\s*\|\s*" + re.escape(nome) + r"\s*$", "", t)
+    if len(t) > TITULO_MAX:
+        t = re.sub(r"( em [^,|–]+?)(?:, [^|–]+)+$", r"\1", t)
+    if len(t) > TITULO_MAX and " – " in t and len(t.split(" – ")[0]) >= 20:
+        t = t.split(" – ")[0]
+    return cortar_palavra(t, TITULO_MAX)
+
+
+def descricao_curta(descricao):
+    """Descrição até DESCRICAO_MAX: corta no fim da última frase que caiba; se nenhuma couber, no fim de uma palavra."""
+    if len(descricao) <= DESCRICAO_MAX:
+        return descricao
+    descricao = re.sub(r"\s*\([^()]{3,80}\)", "", descricao)  # «SENAR Minas (Sistema FAEMG, …)» → «SENAR Minas»
+    if len(descricao) <= DESCRICAO_MAX:
+        return descricao
+    frases = re.split(r"(?<=[.!?])\s+", descricao)
+    out = ""
+    for fr in frases:
+        if len(out) + len(fr) + (1 if out else 0) > DESCRICAO_MAX:
+            break
+        out = (out + " " + fr).strip()
+    return out if len(out) >= 60 else cortar_palavra(descricao, DESCRICAO_MAX)
+
+
 def regra_vagas(texto):
     """«sorteio», «ordem» (ordem de inscrição/chegada) ou "" (24/11/2026). Só a partir de frases da fonte."""
     if re.search(r"\bsorte(?:io|ad[ao]s?|ar)\b", texto or "", re.I):
@@ -684,6 +725,8 @@ def main():
 
     def montar(conteudo, titulo, descricao, ficheiro, pagina="lugar"):
         """A página completa no modelo do site (base.html), com o endereço canónico (29/11/2026)."""
+        titulo = html.escape(titulo_curto(html.unescape(titulo), nome), quote=False)
+        descricao = descricao_curta(descricao)
         pagina_html = (modelo_base.replace("{{CONTEUDO}}", conteudo)
                        .replace("{{TITULO}}", titulo)
                        .replace("{{DESCRICAO}}", html.escape(descricao, quote=True))

@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 21
+   "cursos_presenciais": 22
   },
   {
    "posicao": 13,
@@ -301,7 +301,7 @@
    "cidade": "Belford Roxo",
    "uf": "RJ",
    "populacao": 483087,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 44,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 73,

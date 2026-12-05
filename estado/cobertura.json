@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 65
+   "cursos_presenciais": 71
   },
   {
    "posicao": 2,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 14
   },
   {
    "posicao": 51,
@@ -672,7 +672,7 @@
    "cidade": "Juazeiro do Norte",
    "uf": "CE",
    "populacao": 286120,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 97,

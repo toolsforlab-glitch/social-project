@@ -36,7 +36,7 @@ INCLUIR_EDITAIS = (r"forma[çc][ãa]o inicial|\bFICs?\b|proeja|\bEJA\b|jovens e 
 
 FONTES = [
     {"nome": "Prefeitura do Natal – Semtas", "pagina": "https://natal.rn.gov.br/semtas", "local": "BR-RN",
-     "regiao": "Rio Grande do Norte", "cidade": "Natal", "entidade": "Prefeitura do Natal (Semtas)"},
+     "regiao": "Rio Grande do Norte", "cidade": "Natal", "entidade": "Prefeitura do Natal (Semtas)", "buscas": ["https://natal.rn.gov.br/semtas/noticias"]},
     {"nome": "Prefeitura de Maceió", "pagina": "https://maceio.al.gov.br/noticias", "local": "BR-AL",
      "regiao": "Alagoas", "cidade": "Maceió", "entidade": "Prefeitura de Maceió", "buscas": ["https://maceio.al.gov.br/busca?q=cursos", "https://maceio.al.gov.br/busca?q=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Fortaleza", "pagina": "https://www.fortaleza.ce.gov.br/noticias", "local": "BR-CE",
@@ -90,7 +90,7 @@ FONTES = [
      "incluir": r"gratuit|(?:vagas|inscri[çc][õo]es|matr[íi]culas).{0,60}(?:cursos?|qualifica)"},
     {"nome": "SENAI MT – notícias", "pagina": "https://www.senaimt.ind.br/noticias", "local": "BR-MT",
      "regiao": "Mato Grosso", "cidade": "", "entidade": "SENAI Mato Grosso",
-     "incluir": r"gratuit|ser fam[íi]lia|(?:vagas|inscri[çc][õo]es|matr[íi]culas).{0,60}(?:cursos?|qualifica)"},
+     "incluir": r"gratuit|ser fam[íi]lia|(?:vagas|inscri[çc][õo]es|matr[íi]culas).{0,60}(?:cursos?|qualifica)", "buscas": ["https://senaimt.ind.br/noticias/pesquisa?qs=gratuito", "https://senaimt.ind.br/noticias/pesquisa?qs=cursos+gratuitos"]},
     {"nome": "Prefeitura de Porto Velho", "pagina": "https://www.portovelho.ro.gov.br/noticias", "local": "BR-RO",
      "regiao": "Rondônia", "cidade": "Porto Velho", "entidade": "Prefeitura de Porto Velho", "buscas": ["https://www.portovelho.ro.gov.br/noticias?busca=cursos+gratuitos", "https://www.portovelho.ro.gov.br/noticias?busca=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Palmas", "pagina": "https://www.palmas.to.gov.br/core/noticias/", "local": "BR-TO",
@@ -212,7 +212,7 @@ FONTES = [
     {"nome": "Prefeitura de Cuiabá – notícias", "local": "BR-MT", "regiao": "Mato Grosso", "cidade": "Cuiabá", "entidade": "Prefeitura de Cuiabá", "pagina": "https://www.cuiaba.mt.gov.br/noticias", "buscas": ["https://www.cuiaba.mt.gov.br/busca/noticias?s=cursos", "https://www.cuiaba.mt.gov.br/busca/noticias?s=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Olinda – notícias", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "Olinda", "entidade": "Prefeitura de Olinda", "pagina": "https://olinda.pe.gov.br/noticias", "buscas": ["https://olinda.pe.gov.br/noticias?q=cursos", "https://olinda.pe.gov.br/noticias?q=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Carapicuíba – notícias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Carapicuíba", "entidade": "Prefeitura de Carapicuíba", "pagina": "https://www.carapicuiba.sp.gov.br/portal/noticias"},
-    {"nome": "Prefeitura de Blumenau – notícias", "local": "BR-SC", "regiao": "Santa Catarina", "cidade": "Blumenau", "entidade": "Prefeitura de Blumenau", "pagina": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"},
+    {"nome": "Prefeitura de Blumenau – notícias", "local": "BR-SC", "regiao": "Santa Catarina", "cidade": "Blumenau", "entidade": "Prefeitura de Blumenau", "pagina": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias", "buscas": ["https://www.blumenau.sc.gov.br/secao/noticias?query=cursos", "https://www.blumenau.sc.gov.br/secao/noticias?query=qualifica%C3%A7%C3%A3o", "https://www.blumenau.sc.gov.br/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional"]},
     {"nome": "Prefeitura de Juazeiro do Norte – notícias", "local": "BR-CE", "regiao": "Ceará", "cidade": "Juazeiro do Norte", "entidade": "Prefeitura de Juazeiro do Norte", "pagina": "https://www.juazeirodonorte.ce.gov.br/informa.php"},
     {"nome": "Prefeitura de Caucaia – notícias", "local": "BR-CE", "regiao": "Ceará", "cidade": "Caucaia", "entidade": "Prefeitura de Caucaia", "pagina": "https://www.caucaia.ce.gov.br/informa.php"},
 ]
@@ -274,7 +274,7 @@ def noticias_da_pagina(fonte):
 
 MESES = {"janeiro": 1, "fevereiro": 2, "marco": 3, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
          "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
-_DATA_NUM = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})\b")
+_DATA_NUM = re.compile(r"(?<!\d)(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})(?!\d)")  # Maceió: «23/11/2026Prefeitura…»
 _DATA_EXT = re.compile(r"\b(\d{1,2})\s+de\s+(janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
                        r"\s+de\s+(\d{4})", re.I)
 _DATA_URL = re.compile(r"/(20\d{2})/(\d{1,2}|janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
@@ -303,11 +303,18 @@ def data_de(texto, link=""):
 def titulo_de_busca(t):
     """Tira das listas de resultados as datas e rótulos colados ao título (Olinda: «Educação 11 de agosto de 2026Olinda abre…»,
     «Notícia · 21/10/2026 …»; Agência Brasília: «… 04/12/26 às 19:05, …»)."""
+    t = re.sub(r"^Not[íi]cias\s+", "", t)                                   # Blumenau: «Notícias Blumenau Qualifica…»
+    t = re.sub(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}(?:,\s*[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,})*\s+\d{1,2}/\d{1,2}/\d{2,4}\s+", "", t)  # Natal: «SEMTAS 17/11/2026 …»
     t = re.sub(r"^.{0,40}?\b\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\s*", "", t)
     t = re.sub(r"^(?:Not[íi]cia\s*·\s*)?\d{1,2}/\d{1,2}/\d{2,4}\s*", "", t)
     t = re.sub(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:E|DE|DA|DO|[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}))*\s+(?=[A-ZÁÉÍÓÚ][a-záéíóúâêôãõç])", "", t)
     t = re.sub(r"\s+\d{1,2}/\d{1,2}/\d{2,4}(?:\s+às\s+\d{1,2}[h:]\d{2})?.*$", "", t)
+    t = re.sub(r"\s+Publicad[oa]\s*$", "", t)                              # Blumenau: «… Publicado 04/09/2026 Leia mais»
     return t.strip(" .,")
+
+
+def sem_www(host):
+    return host.lower().split(":")[0].removeprefix("www.")
 
 
 def noticias_das_buscas(fonte, hoje):
@@ -344,7 +351,7 @@ def noticias_das_buscas(fonte, hoje):
                 continue
             link = urllib.parse.urljoin(url, _html.unescape(m.group(1)))
             partes = urllib.parse.urlparse(link)
-            if partes.netloc.split(":")[0].lower() != host:
+            if sem_www(partes.netloc) != sem_www(host):  # SENAI MT: busca em www., notícias sem www.
                 continue
             if partes.query:
                 # Agência Brasília (Liferay) põe parâmetros de volta à busca nos links das notícias: tira-se a parte

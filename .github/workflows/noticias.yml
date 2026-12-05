@@ -225,6 +225,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_es.py
 
+      - name: Turmas de capacitação dos Colégios Tecnológicos de Goiás (Cotec, site oficial com os dados em JSON, código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 cotec.py
+
       - name: Turmas gratuitas da Firjan SENAI no Rio de Janeiro (edital de Qualificação Profissional gratuita em PDF, tabela lida por código com pdfplumber, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

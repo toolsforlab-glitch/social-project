@@ -243,6 +243,15 @@ VIGIAS = [
     # Senac Minas (Programa Senac de Gratuidade): a busca de cursos (mg.senac.br/web/guest/buscar-cursos) lê uma API pública
     # que só responde por unidade; a 2/12/2026 nenhuma das 37 unidades tinha cursos PSG (o Senac+ ficou fora pela E14).
     # Conta os cursos PSG de todas as unidades; quando houver, abre uma pendência para montar o leitor (agenda de 7/01/2027).
+    # Escolas do Futuro de Goiás (Secti/CETT-UFG, 5/12/2026): catálogo com 364 cursos, todos «Inscrições Indisponíveis»
+    # (os técnicos de 2026/1 abriram em janeiro, até 27/01). Vigia ao contrário: quando aparecer «Inscrições Abertas»
+    # num cartão, abre-se pendência para montar o leitor a partir da página aberta.
+    {"nome": "Escolas do Futuro de Goiás (catálogo de cursos)", "aberto": "Inscrições Abertas",
+     "urls": [f"https://efg.org.br/cursos?per_page=48&pagina={n}" for n in range(1, 10)],
+     "link": "https://efg.org.br/cursos",
+     "verificar": "As Escolas do Futuro de Goiás abriram inscrições (Goiânia, Aparecida, Anápolis e interior): peça ao "
+                  "Claude para montar o leitor a partir do catálogo (cartões com «Inscrições Abertas», página "
+                  "/detalhes-turma?codigo=…), enquanto está aberto."},
     {"nome": "Senac Minas (Programa Senac de Gratuidade)", "senac_mg": True,
      "link": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
      "verificar": "Apareceram cursos do Programa Senac de Gratuidade no Senac Minas: abrir a busca com o filtro PSG no Chrome, "
@@ -451,6 +460,31 @@ def vigiar_itens(base, v):
                                origem="vigiar.py")
 
 
+def vigiar_aberto(base, v):
+    """Conta, em várias páginas, quantas vezes aparece a frase de «aberto» (ex.: «Inscrições Abertas» nos cartões)."""
+    n, lidas = 0, 0
+    for url in v["urls"]:
+        try:
+            html = baixar(url, timeout=40).decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            print(f"{v['nome']}: {url} não abriu ({type(e).__name__}).")
+            continue
+        lidas += 1
+        n += html.lower().count(v["aberto"].lower())
+        if "data-course-url" not in html:  # passou da última página
+            break
+    if not lidas:
+        print(f"{v['nome']}: nenhuma página abriu; fica para amanhã.")
+        return
+    if not n:
+        print(f"{v['nome']}: continua sem «{v['aberto']}» ({lidas} páginas lidas).")
+        return
+    print(f"{v['nome']}: «{v['aberto']}» aparece {n} vezes.")
+    if base is not None:
+        registar_pendencia(base, f"{v['nome']}: «{v['aberto']}» aparece {n} vezes no catálogo.", v["verificar"],
+                           v["link"] + "#aberto", origem="vigiar.py")
+
+
 def main():
     import os
     if os.environ.get("SECO"):  # ensaio: só as vigias por notícias, sem planilha
@@ -472,6 +506,9 @@ def main():
             continue
         if v.get("senac_mg"):
             vigiar_senac_mg(base, v)
+            continue
+        if v.get("aberto"):
+            vigiar_aberto(base, v)
             continue
         try:
             html = baixar(v["url"], timeout=40).decode("utf-8", "replace")

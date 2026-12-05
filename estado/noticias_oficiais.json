@@ -51,7 +51,15 @@
   "SENAI MT – notícias": {
    "https://www.senaimt.ind.br/noticias/6868/solucoes-de-13-estados-ganham-vitrine-nacional-no-inova-senai-em-cuiaba": "2026-11-27",
    "https://www.senaimt.ind.br/noticias/6828/unisenai-mt-oferece-palestras-e-minicursos-gratuitos-sobre-inteligencia-artificial-e-inovacao-no-agro-em-rondonopolis": "2026-11-27",
-   "https://senaimt.ind.br/noticias/6868/solucoes-de-13-estados-ganham-vitrine-nacional-no-inova-senai-em-cuiaba": "2026-12-05"
+   "https://senaimt.ind.br/noticias/6868/solucoes-de-13-estados-ganham-vitrine-nacional-no-inova-senai-em-cuiaba": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6828/unisenai-mt-oferece-palestras-e-minicursos-gratuitos-sobre-inteligencia-artificial-e-inovacao-no-agro-em-rondonopolis": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6815/unisenai-mt-abre-470-vagas-para-minicursos-gratuitos-em-diversas-areas-do-conhecimento": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6731/programa-mutum-oportunidades-oferta-cursos-gratuitos-de-qualificacao-na-area-automotiva-em-nova-mutum": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6698/qualifica-tangara-abre-60-vagas-gratuitas-em-cursos-de-formacao-profissional": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6688/parceria-entre-senai-mt-e-seduc-oferta-11-mil-vagas-gratuitas-para-estudantes-do-ensino-medio-regular-da-rede-publica": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6678/senai-mt-e-prefeitura-renovam-programa-de-qualificacao-profissional-com-740-vagas-gratuitas-em-campo-verde": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6640/senai-mt-oferta-80-vagas-gratuitas-de-cursos-de-qualificacao-profissional-em-lucas-do-rio-verde": "2026-12-05",
+   "https://senaimt.ind.br/noticias/6583/programa-qualifica-pedra-preta-abre-400-vagas-gratuitas-de-qualificacao-profissional-para-diversas-areas": "2026-12-05"
   },
   "Governo de Goiás (portal goias.gov.br)": {
    "https://goias.gov.br/governo-abre-selecao-com-810-vagas-em-cursos-tecnicos-gratuitos-para-2027/": "2026-11-29"
@@ -494,7 +502,10 @@
   "Prefeitura de Blumenau – notícias": {
    "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-04",
    "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/138010": "2026-12-04",
-   "https://www.blumenau.sc.gov.br/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-05"
+   "https://www.blumenau.sc.gov.br/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-05",
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/129030": "2026-12-05",
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/130410": "2026-12-05",
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/136390": "2026-12-05"
   },
   "Prefeitura de Juazeiro do Norte – notícias": {},
   "Prefeitura de Caucaia – notícias": {}
@@ -513,6 +524,9 @@
   "Prefeitura de Porto Velho",
   "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)",
   "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações",
-  "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)"
+  "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)",
+  "Prefeitura do Natal – Semtas",
+  "SENAI MT – notícias",
+  "Prefeitura de Blumenau – notícias"
  ]
 }

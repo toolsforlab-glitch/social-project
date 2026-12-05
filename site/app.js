@@ -1548,6 +1548,9 @@
       if (pagina > totalPaginas) pagina = totalPaginas;
       var daPagina = itens.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
       desenharPaginas(itens.length, totalPaginas);
+      // o aviso só aparece com a lista (5/12/2026): na entrada, a caixa dos passos aparecia por cima dele depois de
+      // carregar e o PageSpeed contava o salto (CLS 0,142 no computador)
+      if (el("cursos-aviso")) el("cursos-aviso").hidden = false;
       lista.innerHTML = res.length ? daPagina.map(function (g) { return g.length > 1 ? grupoHtml(g) : cursoHtml(g[0], todos.indexOf(g[0])); }).join("") :
         (o && o !== "online"
           ? '<li class="vazio">Não há cursos presenciais ' + esc(noLugar(onde.options[onde.selectedIndex].text.replace(/^Brasil\s*[–-]\s*/, ""))) +

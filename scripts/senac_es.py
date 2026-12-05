@@ -6,7 +6,7 @@ atributo data-turmas com as turmas em JSON: código, horários, data de início 
 pago), «turma_ativa», «matricula_online» e o link da matrícula gratuita (cloud.plataforma.senac.br/senacmatriculaonline).
 
 Só entram as turmas com tipo_oferta «PSG» e preço 0,00. As turmas «MISTO» (parte das vagas paga) ficam de fora até o
-responsável decidir. Ficam de fora também os cursos para crianças (idade máxima abaixo de 16 anos nos pré-requisitos) e
+responsável decidir. Ficam de fora também os cursos para crianças (idade máxima abaixo de 16 anos nos pré-requisitos, ou «Kids»/«Infantil» no título) e
 os que exigem ser estudante ou profissional de uma área (regra de 23/11/2026).
 
 A página não diz até quando há inscrição: a matrícula é pela internet, por ordem de inscrição, enquanto a turma estiver
@@ -36,10 +36,14 @@ FRASE_GRATUIDADE = ("O Programa Senac de Gratuidade (PSG) tem como finalidade of
                     "e totalmente gratuita para pessoas de baixa renda.")
 FRASE_RENDA = "pessoas com renda familiar mensal por pessoa inferior a dois salários mínimos (salário mínimo federal)"
 FRASE_ORDEM = "O ingresso nos cursos do PSG se dá por ordem de inscrição do candidato."
+# cursos só para crianças, como no guia de Curitiba (palavras do título)
+_CRIANCAS = re.compile(r"\bkids\b|infantil", re.I)
+# a localidade vem sem acento em algumas turmas
+CIDADES = {"Vitoria": "Vitória", "Sao Gabriel da Palha": "São Gabriel da Palha", "Sao Mateus": "São Mateus"}
 REQUISITO_RENDA = "Renda familiar de até 2 salários mínimos por pessoa"
 # regra de 23/11/2026: fora os cursos que exigem ser estudante ou profissional de uma área
 _AREA = re.compile(r"(?:cursad[oa]|cursando|formad[oa]|forma[çc][ãa]o)\s+(?:o\s+|um\s+)?(?:curso\s+)?(?:t[ée]cnico|ensino superior|gradua)"
-                   r"|registro (?:profissional|no conselho)|conhecimentos espec[íi]ficos", re.I)
+                   r"|registro (?:profissional|no conselho)|conhecimentos? espec[íi]ficos?|^atuar (?:em|na|no|como)", re.I | re.M)
 
 
 def limpo(s):
@@ -132,7 +136,7 @@ def main():
     existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA) if (t.get("Link da turma") or "").startswith(PREFIXO)}
     novas, alteracoes, historico, cursos_novos, vistos = [], [], [], [], set()
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
-    misto = 0
+    misto, fora = 0, set()
     for url in urls:
         try:
             c = ler_curso(url)
@@ -145,12 +149,14 @@ def main():
         if not c["titulo"] or url in ocultos:
             continue
         idade, idade_max, esc, docs = requisitos(c["itens"])
-        if idade_max and int(idade_max) < 16:
-            print(f"  - fora (curso para crianças, {idade} a {idade_max} anos): {c['titulo'][:50]}")
+        if (idade_max and int(idade_max) < 16) or _CRIANCAS.search(c["titulo"]):
+            print(f"  - fora (curso para crianças, {idade or '?'} a {idade_max or '?'} anos): {c['titulo'][:50]}")
+            fora.add(url)
             continue
-        area = _AREA.search(" ".join(c["itens"]))
+        area = _AREA.search("\n".join(c["itens"]))
         if area:
             print(f"  - fora (exige ser da área: «{area.group(0)}»): {c['titulo'][:50]}")
+            fora.add(url)
             continue
         for t in c["turmas"]:
             if str(t.get("tipo_oferta", "")).upper() != "PSG" or str(t.get("preco", "")).strip() not in ("0.00", "0", "0,00"):
@@ -160,7 +166,9 @@ def main():
             if link in vistos:
                 continue
             vistos.add(link)
-            cidade = (t.get("unidade_nome") or t.get("localidade") or "").strip()
+            unidade = (t.get("unidade_nome") or "").strip()
+            cidade = (t.get("localidade") or unidade).strip()
+            cidade = CIDADES.get(cidade, cidade)
             ini, fim = (t.get("data_inicio") or "")[:10], (t.get("data_fim") or "")[:10]
             if sim(t.get("turma_ativa")) and sim(t.get("matricula_online")) and ini and ini > hoje:
                 situacao = "Aberta"
@@ -173,7 +181,7 @@ def main():
             if not t.get("link_gratuito"):
                 problemas.append("a turma não tem o link da matrícula gratuita")
             campos = {
-                "Título na fonte": c["titulo"], "Unidade na fonte": f"Senac {cidade}", "Unidade": "", "Cidade": cidade,
+                "Título na fonte": c["titulo"], "Unidade na fonte": f"Senac {unidade or cidade}", "Unidade": "", "Cidade": cidade,
                 "Link de matrícula": t.get("link_gratuito") or url, "Início": ini, "Fim": fim, "Horário": horario[:200],
                 "Dias": "", "Carga horária": c["carga"], "Vagas": "", "Prazo de inscrição": "",
                 "Idade mínima": idade, "Escolaridade": esc[:400], "Documentos": "; ".join(docs)[:400],
@@ -235,8 +243,9 @@ def main():
         print(f"Senac ES: {misto} turmas «MISTO» (parte das vagas paga) ficaram de fora.")
     for link, t in existentes.items():
         if link not in vistos and t.get("Situação") != "Encerrada":
-            alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje,
-                                             "Notas": "Saiu do catálogo de cursos gratuitos do Senac ES."}))
+            nota_fim = ("Fora das regras do site (curso para crianças ou que exige ser da área)."
+                        if link.split("#")[0] in fora else "Saiu do catálogo de cursos gratuitos do Senac ES.")
+            alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje, "Notas": nota_fim}))
             estado_final[link] = (t.get("Curso", ""), "Encerrada", False)
     por_curso = {}
     for curso, sit, visivel in estado_final.values():
@@ -254,6 +263,10 @@ def main():
     alteracoes_cursos = []
     for r in linhas_cursos:
         if r.get("Estado") == "Oculto" or (r.get("Revisto por pessoa") or "").strip():
+            continue
+        if r["Link"].strip() in fora:
+            alteracoes_cursos.append((r["_linha"], {"Estado": "Oculto", "Situação das inscrições": "Encerrado",
+                                                    "Nota da verificação": f"{hoje}: oculto pelo leitor: curso para crianças ou que exige ser da área."}))
             continue
         n_abertas = por_curso.get(r["ID"].strip(), []).count("Aberta")
         campos = {}

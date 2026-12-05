@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 66
+   "cursos_presenciais": 65
   },
   {
    "posicao": 2,
@@ -49,7 +49,7 @@
    "cidade": "Manaus",
    "uf": "AM",
    "populacao": 2063689,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 8,
@@ -119,7 +119,7 @@
    "cidade": "Campo Grande",
    "uf": "MS",
    "populacao": 898100,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 18,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 30,
@@ -308,7 +308,7 @@
    "cidade": "Niterói",
    "uf": "RJ",
    "populacao": 481749,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 19
   },
   {
    "posicao": 45,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 15
   },
   {
    "posicao": 83,

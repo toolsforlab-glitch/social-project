@@ -3440,7 +3440,7 @@
 "negocio"
 ],
 "titulo": "Assistente de Logística",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-assistente-de-marketing-digital-c-5892942c.html": {
 "cidades": [
@@ -9371,7 +9371,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-costureiro-c-f8487253.html": {
 "cidades": [
@@ -10666,6 +10666,41 @@
 ],
 "titulo": "Cursos técnicos na Escola Barão de Parima (Agronegócio, Informática, Marketing, Recursos Humanos, Logística e Administração)",
 "ultimo": "2026-11-27"
+},
+"curso-cursos-tecnicos-semipresenciais-do-ifms-administracao-logist-c-175bb174.html": {
+"cidades": [
+"Amambai",
+"Anastácio",
+"Antônio João",
+"Aquidauana",
+"Aral Moreira",
+"Bela Vista",
+"Bodoquena",
+"Bonito",
+"Camapuã",
+"Campo Grande",
+"Cassilândia",
+"Corumbá",
+"Costa Rica",
+"Coxim",
+"Dois Irmãos do Buriti",
+"Dourados",
+"Guia Lopes da Laguna",
+"Jardim",
+"Maracaju",
+"Naviraí"
+],
+"desde": "2026-12-05",
+"entidade": "IFMS (Instituto Federal de Mato Grosso do Sul)",
+"id": "C-175bb174",
+"local": "BR-MS",
+"regiao": "Mato Grosso do Sul",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Cursos técnicos semipresenciais do IFMS: Administração, Logística e Manutenção e Suporte em Informática (28 cidades de MS)",
+"ultimo": "2026-12-05"
 },
 "curso-cursos-tecnicos-subsequentes-gratuitos-da-rede-estadual-de-s-c-9e021015.html": {
 "cidades": [],
@@ -13521,7 +13556,7 @@
 "negocio"
 ],
 "titulo": "Empreendedorismo e Negócios de Oportunidades",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-empreendedorismo-em-estetica-e-beleza-c-3f2dcf49.html": {
 "cidades": [],
@@ -15734,7 +15769,7 @@
 "emprego"
 ],
 "titulo": "Ferramentas Digitais",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-ferramentas-digitais-e-plataformas-de-ia-para-o-agro-c-4275969e.html": {
 "cidades": [],
@@ -16931,7 +16966,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos em Cibersegurança",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-funileiro-de-automoveis-c-56dc2073.html": {
 "cidades": [
@@ -18223,7 +18258,7 @@
 "emprego"
 ],
 "titulo": "Higiene Ocupacional Aplicada: Agentes Químicos",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-higiene-ocupacional-c-f509de31.html": {
 "cidades": [],
@@ -20826,7 +20861,7 @@
 "emprego"
 ],
 "titulo": "Introdução ao ChatGPT e Aplicações de IA Generativa",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-introducao-ao-excel-c-22651031.html": {
 "cidades": [],
@@ -21904,7 +21939,7 @@
 "emprego"
 ],
 "titulo": "Limpeza de pele",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-limpeza-de-pele-para-iniciantes-c-77ec2b68.html": {
 "cidades": [
@@ -25007,7 +25042,7 @@
 "emprego"
 ],
 "titulo": "Modelista",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-modelista-c-b33e6587.html": {
 "cidades": [
@@ -25373,7 +25408,7 @@
 "tecnologia"
 ],
 "titulo": "Montagem e Manutenção de Notebooks",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-motion-designer-c-d2ec3d8e.html": {
 "cidades": [],
@@ -25741,7 +25776,7 @@
 "emprego"
 ],
 "titulo": "Noções de Atendimento Humanizado em Saúde",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-nocoes-de-informatica-c-5fa91c58.html": {
 "cidades": [
@@ -25759,7 +25794,7 @@
 "emprego"
 ],
 "titulo": "Noções de Informática",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-nocoes-gerais-de-auditoria-c-5d5d32f1.html": {
 "cidades": [],
@@ -25876,7 +25911,7 @@
 "emprego"
 ],
 "titulo": "NR 10 – Complementar – Segurança no Sistema Elétrico de Potência (Sep) e em Suas Proximidades",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-nr-12-seguranca-no-trabalho-em-maquinas-e-equipamentos-c-932cc024.html": {
 "cidades": [
@@ -25892,7 +25927,7 @@
 "emprego"
 ],
 "titulo": "NR 12 – Segurança no Trabalho em Máquinas e Equipamentos",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-nr-17-ergonomia-nas-atividades-agrarias-c-a46df362.html": {
 "cidades": [
@@ -28845,7 +28880,7 @@
 "emprego"
 ],
 "titulo": "Pizzas Doces e Salgadas",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-planejador-de-manutencao-c-08776b01.html": {
 "cidades": [
@@ -29676,7 +29711,7 @@
 "emprego"
 ],
 "titulo": "Práticas Administrativas",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-praticas-agroecologicas-c-b8ebcf6e.html": {
 "cidades": [
@@ -29722,7 +29757,7 @@
 "emprego"
 ],
 "titulo": "Pratinho",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-pre-enem-ciencias-humanas-e-suas-tecnologias-c-9209e163.html": {
 "cidades": [],
@@ -32546,7 +32581,7 @@
 "tecnologia"
 ],
 "titulo": "Programador de Sistemas",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-programador-de-sistemas-c-a4dd6854.html": {
 "cidades": [
@@ -39197,7 +39232,7 @@
 "emprego"
 ],
 "titulo": "Unhas Artísticas",
-"ultimo": "2026-12-04"
+"ultimo": "2026-12-05"
 },
 "curso-unhas-de-gel-c-cf222140.html": {
 "cidades": [

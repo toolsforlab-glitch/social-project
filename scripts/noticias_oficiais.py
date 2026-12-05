@@ -221,7 +221,12 @@ INCLUIR = re.compile(r"cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profis
                      r"vagas\s+(?:gratuitas\s+)?(?:em|para|de)\s+(?:\w+\s+)?cursos|qualifica[çc][ãa]o\s+profissional|"
                      r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:os\s+)?cursos|oficinas?\s+gratuit|"
                      r"(?:workshops?|minicursos?|treinamentos?)\s+(?:\w+\s+){0,2}gratuit|"
-                     r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:as?\s+|os?\s+)?(?:oficinas?|workshops?|minicursos?)", re.I)
+                     r"inscri[çc][õo]es\s+(?:abertas\s+)?para\s+(?:as?\s+|os?\s+)?(?:oficinas?|workshops?|minicursos?)|"
+                     # 5/12/2026 (sonda nas fontes por API): verbo de oferta perto de curso/oficina/workshop — «Prefeitura
+                     # inicia curso de unhas em gel…», «oferece 45 vagas para curso de banho e tosa», «abre inscrições
+                     # para duas novas turmas de Oficina de Panetone»; as exclusões (servidores, formaturas…) continuam
+                     r"(?:abre|abrem|oferece|oferecem|oferta|ofertam|inicia|iniciam|promove|promovem|inscreve|inscrevem|"
+                     r"inscrever|inscri[çc][õo]es|vagas|matr[íi]culas)\b[^.]{0,60}?\b(?:cursos?|oficinas?|workshops?|minicursos?)\b", re.I)
 EXCLUIR = re.compile(r"servidor|gestor|conselheir|professor|concurso|seletivo\s+para\s+contrat|"
                      r"capacita\s+(?:profissionais|equipes|t[ée]cnicos)|entrega\s+(?:de\s+)?certificad|formatura|"
                      r"certifica\s+(?:mais\s+de\s+)?\d|entregam|entregaram|\d+\s+certificados|encerra|"

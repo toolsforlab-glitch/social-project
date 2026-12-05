@@ -149,7 +149,6 @@ FONTES = [
     # 2/12/2026 (cobertura da Grande SP e da Baixada, pedido do responsável): portais WordPress que abrem a partir do GitHub
     # 2/12/2026 (cobertura de Grande SP, RJ, MG e Sul): listas de notícias em HTML que abrem a partir do GitHub (sonda de 2/12)
     {"nome": "Prefeitura de Ananindeua – Ananews (agência de notícias)", "pagina": "https://ananews.com.br/", "local": "BR-PA", "regiao": "Pará", "cidade": "Ananindeua", "entidade": "Prefeitura de Ananindeua"},
-    {"nome": "Prefeitura de Sumaré – notícias", "pagina": "https://www.sumare.sp.gov.br/cidadao/noticia", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Sumaré", "entidade": "Prefeitura de Sumaré"},
     {"nome": "Prefeitura de Porto Alegre – notícias", "pagina": "https://prefeitura.poa.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Prefeitura de Porto Alegre"},
     {"nome": "Governo do Rio Grande do Sul – últimas notícias (RS Qualificação Recomeçar, Carretas do Saber)", "pagina": "https://www.estado.rs.gov.br/ultimas-noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "Governo do Estado do Rio Grande do Sul"},
     {"nome": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias", "pagina": "https://fgtas.rs.gov.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS)"},

@@ -220,6 +220,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senai_es.py
 
+      - name: Turmas do Programa Senac de Gratuidade no Espírito Santo (catálogo de cursos gratuitos, turmas PSG em JSON na página de cada curso, código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senac_es.py
+
       - name: Turmas gratuitas da Firjan SENAI no Rio de Janeiro (edital de Qualificação Profissional gratuita em PDF, tabela lida por código com pdfplumber, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

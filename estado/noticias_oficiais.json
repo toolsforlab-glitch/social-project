@@ -50,7 +50,8 @@
   },
   "SENAI MT – notícias": {
    "https://www.senaimt.ind.br/noticias/6868/solucoes-de-13-estados-ganham-vitrine-nacional-no-inova-senai-em-cuiaba": "2026-11-27",
-   "https://www.senaimt.ind.br/noticias/6828/unisenai-mt-oferece-palestras-e-minicursos-gratuitos-sobre-inteligencia-artificial-e-inovacao-no-agro-em-rondonopolis": "2026-11-27"
+   "https://www.senaimt.ind.br/noticias/6828/unisenai-mt-oferece-palestras-e-minicursos-gratuitos-sobre-inteligencia-artificial-e-inovacao-no-agro-em-rondonopolis": "2026-11-27",
+   "https://senaimt.ind.br/noticias/6868/solucoes-de-13-estados-ganham-vitrine-nacional-no-inova-senai-em-cuiaba": "2026-12-05"
   },
   "Governo de Goiás (portal goias.gov.br)": {
    "https://goias.gov.br/governo-abre-selecao-com-810-vagas-em-cursos-tecnicos-gratuitos-para-2027/": "2026-11-29"
@@ -156,7 +157,12 @@
   "Prefeitura de Linhares (Qualifica Linhares)": {
    "https://linhares.es.gov.br/2026/11/26/qualifica-linhares-oferece-curso-gratuito-de-nr-35-trabalho-em-altura-em-parceria-com-o-senai/": "2026-11-29"
   },
-  "Agência Brasília (GDF) – notícias": {},
+  "Agência Brasília (GDF) – notícias": {
+   "https://www.agenciabrasilia.df.gov.br/w/bombeiros-oferecem-curso-gratuito-de-primeiros-socorros-a-comunidade": "2026-12-05",
+   "https://www.agenciabrasilia.df.gov.br/w/curso-gratuito-de-alongamento-de-unhas-abre-novas-oportunidades-para-maes-atipicas-no-df": "2026-12-05",
+   "https://www.agenciabrasilia.df.gov.br/w/casa-da-m%C3%A3e-at%C3%ADpica-inscreve-para-cursos-gratuitos-de-trancistas-e-depiladores": "2026-12-05",
+   "https://www.agenciabrasilia.df.gov.br/w/jornada-da-mulher-trabalhadora-oferece-cursos-de-qualificacao-profissional-no-itapoa-e-em-sobradinho-ii": "2026-12-05"
+  },
   "Instituto Federal de Minas Gerais (IFMG) – notícias": {
    "https://www.ifmg.edu.br/portal/extensao/formacao-inicial-e-continuada-fic": "2026-11-29",
    "https://www.ifmg.edu.br/portal/noticias/ifmg-divulga-resultado-preliminar-do-processo-seletivo-2027-para-cursos-tecnicos-integrados": "2026-11-29",
@@ -204,7 +210,9 @@
    "https://www.imperatriz.ma.gov.br/noticias/sedec-oferece-curso-gratuito-de-biscoitos-natalinos-em-imperatriz.html": "2026-11-29",
    "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-atendimento-em-bares-e-restaurantes-nesta-quarta-feira-18.html": "2026-11-29",
    "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-oficina-de-vendas-digitais-voltada-a-maes-atipicas-em-imperatriz.html": "2026-11-29",
-   "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-marketing-digital-para-jovens.html": "2026-12-01"
+   "https://www.imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-marketing-digital-para-jovens.html": "2026-12-01",
+   "https://imperatriz.ma.gov.br/noticias/prefeitura-abre-inscricoes-para-curso-gratuito-de-marketing-digital-para-jovens.html": "2026-12-05",
+   "https://imperatriz.ma.gov.br/noticias/sedec-oferece-curso-gratuito-de-biscoitos-natalinos-em-imperatriz.html": "2026-12-05"
   },
   "Secretaria da Assistência Social, Trabalho e Direitos Humanos do Piauí (SASC)": {},
   "Secretaria da Ciência, Tecnologia e Educação Superior do Ceará (Secitece)": {},
@@ -311,7 +319,9 @@
   "Prefeitura Municipal de Macapá – Agência de Notícias": {},
   "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)": {
    "https://www.agenciapara.com.br/noticia/79788/sedeme-avanca-com-cursos-de-qualificacao-profissional-nas-usinas-da-paz": "2026-11-29",
-   "https://www.agenciapara.com.br/noticia/79726/fundacao-parapaz-realiza-curso-gratuito-de-educacao-financeira-e-oficina-de-customizacao": "2026-11-29"
+   "https://www.agenciapara.com.br/noticia/79726/fundacao-parapaz-realiza-curso-gratuito-de-educacao-financeira-e-oficina-de-customizacao": "2026-11-29",
+   "https://www.agenciapara.com.br/noticia/80789/usinas-da-paz-inscrevem-para-cursos-gratuitos-de-gastronomia-com-foco-nas-ceias-de-natal-e-reveillon": "2026-12-05",
+   "https://www.agenciapara.com.br/noticia/80949/usinas-da-paz-promovem-oficinas-de-qualificacao-profissional-voltadas-a-geracao-de-renda-no-fim-de-ano": "2026-12-05"
   },
   "Prefeitura Municipal de Parauapebas": {},
   "Senar Pará (Sistema FAEPA) – notícias": {},
@@ -385,7 +395,8 @@
   "Prefeitura de Porto Alegre – notícias": {},
   "Prefeitura de Pelotas – notícias": {},
   "Agência Estadual de Notícias do Paraná (AEN)": {
-   "https://www.aen.pr.gov.br/aen/Noticia/PAUTA-DIA-4-8H30-ESTADO-LANCA-CATALOGO-COM-MAIS-DE-150-CURSOS-DE-QUALIFICACAO": "2026-12-04"
+   "https://www.aen.pr.gov.br/aen/Noticia/PAUTA-DIA-4-8H30-ESTADO-LANCA-CATALOGO-COM-MAIS-DE-150-CURSOS-DE-QUALIFICACAO": "2026-12-04",
+   "https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-lanca-catalogo-com-154-cursos-online-gratuitos-e-de-curta-duracao": "2026-12-05"
   },
   "Prefeitura de Belo Horizonte – notícias": {},
   "Prefeitura de Contagem – notícias": {
@@ -449,7 +460,8 @@
   "Prefeitura de Carapicuíba – notícias": {},
   "Prefeitura de Blumenau – notícias": {
    "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-04",
-   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/138010": "2026-12-04"
+   "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/138010": "2026-12-04",
+   "https://www.blumenau.sc.gov.br/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional": "2026-12-05"
   },
   "Prefeitura de Juazeiro do Norte – notícias": {},
   "Prefeitura de Caucaia – notícias": {}
@@ -463,6 +475,11 @@
   "Prefeitura de São Vicente – notícias",
   "Prefeitura de Nossa Senhora do Socorro",
   "Prefeitura de Cuiabá – notícias",
-  "Prefeitura de Olinda – notícias"
+  "Prefeitura de Olinda – notícias",
+  "Prefeitura de Maceió",
+  "Prefeitura de Porto Velho",
+  "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)",
+  "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações",
+  "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)"
  ]
 }

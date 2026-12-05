@@ -204,8 +204,4 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 28 |
 
-### Avisos do mapa
-
-- scripts/navegador/ler_pdf.js: nenhum passo do Chrome o usa
-
 <!-- mapa:fim -->

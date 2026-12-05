@@ -35,6 +35,8 @@ CHROME = {
     "senac_rj_navegador.py": ("navegador/senac_rj.js", "diária (3b)", "https://www.rj.senac.br/curso-tecnico-gratuito/turmas"),
     "senar_navegador.py": ("navegador/senar_rs.js + senar_sp.js", "semanal (segundas)", "https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/"),
 }
+# Ferramentas do Chrome sem leitor próprio, coladas na página quando é preciso (ex.: PDFs, regra T18): não são órfãs.
+FERRAMENTAS_CHROME = {"ler_pdf.js"}
 # Passos que só se correm à mão, a pedido (auditorias do ChatGPT, conversões): não são órfãos.
 A_PEDIDO = {"consultar_gpt.py", "aplicar_chatgpt.py", "chatgpt_certificado.py", "aplicar_certificado.py",
             "gpt_certificado.py", "chatgpt_eja.py", "aplicar_eja.py", "pt_br.py", "gpt_sebrae.py", "mapa_rotinas.py"}
@@ -150,6 +152,8 @@ def gerar():
             avisos.append(f"{s}: nenhum workflow, tarefa ou script o usa (candidato a sair; decide o responsável)")
     for js in sorted(glob.glob(os.path.join(AQUI, "navegador", "*.js"))):
         n = "navegador/" + os.path.basename(js)
+        if os.path.basename(js) in FERRAMENTAS_CHROME:
+            continue
         if not any(n in v[0] or os.path.basename(js) in v[0] for v in CHROME.values()):
             avisos.append(f"scripts/{n}: nenhum passo do Chrome o usa")
     linhas = [INICIO, "", "## 3. Mapa dos scripts (gerado)", "",

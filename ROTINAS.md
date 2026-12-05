@@ -51,8 +51,8 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Alagoas** (21) | OxeTech Lab (`oxetech.py`, código) · Senac AL e SENAI AL (`senac_ma.py`, Claude) · Prefeitura de Maceió (notícias oficiais) |
 | **Sergipe** (3) | SENAI SE, Matrícula Web «Turmas Abertas» (só abre com IP do Brasil: tarefa do navegador com VPN, `fontes_navegador.json`) · vigia: Senac SE |
 | **Bahia** (9) | Senac BA, PSG (`senac_ba.py`, código) · Treinar para Empregar, Salvador (`salvador_tpe.py`, código) · Prefeitura de Salvador (notícias oficiais, desde 2/12; a API do portal parou a 23/10) · vigias: SENAI BA, SEC BA (técnicos por sorteio), IF Baiano, 4 OSCs aprovadas · EJA (lembrete 6/01) |
-| **Piauí** (2) | Senac PI e SENAI PI (`senac_ma.py`, Claude; o Senac PI tem o certificado do site expirado) · Governo do Piauí e Prefeitura de Teresina (notícias oficiais; Teresina desde 5/12) · FADEX, Acredita no Primeiro Passo (tarefa do navegador) · vigia: Seduc PI (lembretes 1/02 e 3/05) |
-| **Maranhão** (2) | Senac MA e SENAI MA (`senac_ma.py`, Claude) · IEMA, editais FIC (notícias oficiais) · Prefeitura de São Luís (notícias oficiais, desde 5/12) |
+| **Piauí** (2) | Senac PI e SENAI PI (`senac_ma.py`, Claude; o Senac PI tem o certificado do site expirado) · Governo do Piauí (notícias oficiais) · Prefeitura de Teresina (notícias, no Chrome: o GitHub não chega ao site; desde 5/12) · FADEX, Acredita no Primeiro Passo (tarefa do navegador) · vigia: Seduc PI (lembretes 1/02 e 3/05) |
+| **Maranhão** (2) | Senac MA e SENAI MA (`senac_ma.py`, Claude) · IEMA, editais FIC (notícias oficiais) · Prefeitura de São Luís (notícias, no Chrome: recusa o GitHub; desde 5/12) |
 | **Pará** (106) | Senac PA, PSG (`senac_pa.py`, código) · SENAI PA (`senai_pa.py`, código) |
 | **Amazonas** (2) | Cetam (`cetam.py`, código; «Por abrir» desde que o edital sai, 27/11) · Senac AM, PSG (`senac_am.py`, código, todos os dias desde 29/11 e de novo ao meio-dia de Manaus desde 5/12, pelo fluxo `senac-am-tarde.yml`: as inscrições duram poucos dias, às vezes um só) · SENAI AM (`senac_ma.py`, Claude) · notícias da Prefeitura de Manaus (`noticias_oficiais.py`) · vigias: SENAI AM (chamada pública), OELA · IFAM fora (E3) · Senar e-Tec na agenda (abril) |
 | **Amapá** (10) | Senac AP e SENAI AP (`senac_ma.py`, Claude) · Ifap ProEJA e EJA estadual (à mão; lembrete 5/01) |
@@ -200,10 +200,10 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Lista | Quantas |
 |---|---|
-| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 107 |
+| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 105 |
 | Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 63 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 65 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 31 |
 

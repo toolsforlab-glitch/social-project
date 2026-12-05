@@ -591,6 +591,26 @@
    "tipo": "lista",
    "url": "https://www.df.senac.br/programa-de-bolsas/",
    "nota": "Desde 5/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_df.js no Chrome → estado/navegador/senac_df.txt → senac_df_navegador.py, que cria e atualiza as turmas e os cursos). O site recusa o GitHub («AFD - WAF Block»). Não tratar aqui."
+  },
+  {
+   "nome": "Prefeitura de São Luís – notícias",
+   "local": "BR-MA",
+   "regiao": "Maranhão",
+   "cidade": "São Luís",
+   "entidade": "Prefeitura de São Luís",
+   "tipo": "noticias",
+   "url": "https://www.saoluis.ma.gov.br/portal/noticias",
+   "nota": "Desde 5/12/2026 (cobertura T27: São Luís com 1 curso presencial). O site recusa o GitHub (HTTPError); abriu no Chrome com IP do Brasil."
+  },
+  {
+   "nome": "Prefeitura de Teresina – notícias",
+   "local": "BR-PI",
+   "regiao": "Piauí",
+   "cidade": "Teresina",
+   "entidade": "Prefeitura de Teresina",
+   "tipo": "noticias",
+   "url": "https://www.teresina.pi.gov.br/",
+   "nota": "Desde 5/12/2026 (cobertura T27: Teresina com 1 curso presencial). O GitHub não chega ao site (URLError); no Chrome, a API https://www.teresina.pi.gov.br/wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title responde e é a forma mais rápida de ver as notícias."
   }
  ]
 }

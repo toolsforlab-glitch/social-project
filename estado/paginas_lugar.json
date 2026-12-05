@@ -10,6 +10,10 @@
   "BR-CE|Granja": "2026-11-30",
   "BR-CE|Iguatu": "2026-11-29",
   "BR-CE|Quixadá": "2026-11-29",
+  "BR-ES|Cariacica": "2026-12-05",
+  "BR-ES|Hotel Escola Ilha do Boi": "2026-12-05",
+  "BR-ES|Linhares": "2026-12-05",
+  "BR-ES|Vitória": "2026-12-05",
   "BR-MG|Abaeté": "2026-11-29",
   "BR-MG|Alfenas": "2026-11-29",
   "BR-MG|Alfredo Vasconcelos": "2026-11-29",
@@ -444,6 +448,7 @@
   "emprego|BR-AP": "2026-11-30",
   "emprego|BR-BA": "2026-11-30",
   "emprego|BR-CE": "2026-11-30",
+  "emprego|BR-ES": "2026-12-05",
   "emprego|BR-MG": "2026-11-30",
   "emprego|BR-MS": "2026-11-30",
   "emprego|BR-MT": "2026-11-30",
@@ -472,6 +477,7 @@
   "profissao|BR-BA": "2026-11-30",
   "profissao|BR-CE": "2026-11-30",
   "profissao|BR-DF": "2026-11-30",
+  "profissao|BR-ES": "2026-12-05",
   "profissao|BR-GO": "2026-11-30",
   "profissao|BR-MG": "2026-11-30",
   "profissao|BR-MS": "2026-11-30",
@@ -487,6 +493,7 @@
   "profissao|BR-SC": "2026-11-30",
   "profissao|BR-SE": "2026-11-30",
   "profissao|BR-SP": "2026-11-30",
-  "tecnologia|BR-BA": "2026-11-30"
+  "tecnologia|BR-BA": "2026-11-30",
+  "tecnologia|BR-ES": "2026-12-05"
  }
 }

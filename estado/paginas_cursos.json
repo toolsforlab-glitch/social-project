@@ -3739,6 +3739,23 @@
 "titulo": "Assistente de Suporte de TI",
 "ultimo": "2026-12-05"
 },
+"curso-assistente-de-tecnologias-da-informacao-c-4379d7f8.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-4379d7f8",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Assistente de Tecnologias da Informação",
+"ultimo": "2026-12-05"
+},
 "curso-assistente-de-tecnologias-da-informacao-c-828e167a.html": {
 "cidades": [
 "Paranaguá",
@@ -6712,6 +6729,22 @@
 "titulo": "Cercas Elétricas",
 "ultimo": "2026-12-05"
 },
+"curso-cerimonialista-c-b26cbe8c.html": {
+"cidades": [
+"Hotel Escola Ilha do Boi"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-b26cbe8c",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cerimonialista",
+"ultimo": "2026-12-05"
+},
 "curso-cerqueiro-arame-liso-c-52423910.html": {
 "cidades": [
 "Jampruca",
@@ -9478,6 +9511,22 @@
 "titulo": "Costureiro Industrial do Vestuário",
 "ultimo": "2026-11-24"
 },
+"curso-cozinha-kids-c-f701e220.html": {
+"cidades": [
+"Venda Nova do Imigrante"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-f701e220",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cozinha Kids",
+"ultimo": "2026-12-05"
+},
 "curso-cozinha-regional-c-b01eb1bd.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -11152,6 +11201,22 @@
 "id": "C-11bd372c",
 "local": "BR-PR",
 "regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Depilador",
+"ultimo": "2026-12-05"
+},
+"curso-depilador-c-fbbe78e8.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-fbbe78e8",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
 "temas": [
 "profissao",
 "emprego"
@@ -14686,6 +14751,22 @@
 "titulo": "Espanhol 9",
 "ultimo": "2026-11-24"
 },
+"curso-espanhol-aplicado-a-servicos-turisticos-c-3c0d9a43.html": {
+"cidades": [
+"Hotel Escola Ilha do Boi"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-3c0d9a43",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Espanhol Aplicado a Serviços Turísticos",
+"ultimo": "2026-12-05"
+},
 "curso-espanhol-basico-aplicado-aos-servicos-turisticos-c-3731f58b.html": {
 "cidades": [
 "Maceió"
@@ -17134,6 +17215,22 @@
 "titulo": "Garçom",
 "ultimo": "2026-12-05"
 },
+"curso-garcom-c-9fef95ac.html": {
+"cidades": [
+"Serra"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-9fef95ac",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Garçom",
+"ultimo": "2026-12-05"
+},
 "curso-garcom-c-c78f7582.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -18703,6 +18800,25 @@
 "titulo": "IA para seu novo emprego",
 "ultimo": "2026-12-05"
 },
+"curso-ia-teens-criatividade-e-seguranca-digital-c-5694925e.html": {
+"cidades": [
+"Cariacica",
+"Linhares",
+"Venda Nova do Imigrante"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-5694925e",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "IA Teens: Criatividade e Segurança Digital",
+"ultimo": "2026-12-05"
+},
 "curso-ideacao-de-uma-startup-principais-aspectos-legais-c-495a1896.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -19255,6 +19371,24 @@
 "titulo": "Informática Básica",
 "ultimo": "2026-11-26"
 },
+"curso-informatica-basica-c-907550cc.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-907550cc",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia",
+"digital"
+],
+"titulo": "Informática Básica",
+"ultimo": "2026-12-05"
+},
 "curso-informatica-basica-c-cf322a50.html": {
 "cidades": [
 "Marabá"
@@ -19663,6 +19797,22 @@
 "titulo": "Inglês Básico",
 "ultimo": "2026-12-05"
 },
+"curso-ingles-basico-c-31551982.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-31551982",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inglês Básico",
+"ultimo": "2026-12-05"
+},
 "curso-ingles-basico-c-c7e54a23.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -19718,6 +19868,24 @@
 ],
 "titulo": "Inglês para iniciantes (A1), às quartas-feiras",
 "ultimo": "2026-11-25"
+},
+"curso-ingles-teens-c-ba61177d.html": {
+"cidades": [
+"Colatina",
+"São Gabriel da Palha",
+"Cariacica"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-ba61177d",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inglês - Teens",
+"ultimo": "2026-12-05"
 },
 "curso-iniciando-um-pequeno-grande-negocio-c-22ec2d47.html": {
 "cidades": [],
@@ -23608,6 +23776,22 @@
 "titulo": "Massagem Relaxante",
 "ultimo": "2026-12-05"
 },
+"curso-massagista-c-7c1278a6.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-7c1278a6",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Massagista",
+"ultimo": "2026-12-05"
+},
 "curso-massagista-c-a6af4946.html": {
 "cidades": [
 "Criciúma",
@@ -25040,6 +25224,26 @@
 "titulo": "Mindset Empreendedor",
 "ultimo": "2026-12-05"
 },
+"curso-minecraft-teens-c-de535cb3.html": {
+"cidades": [
+"Colatina",
+"Serra",
+"São Gabriel da Palha",
+"Linhares"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-de535cb3",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Minecraft Teens",
+"ultimo": "2026-12-05"
+},
 "curso-minhocultura-c-6568f64e.html": {
 "cidades": [
 "Brasilândia de Minas"
@@ -25173,6 +25377,22 @@
 "id": "C-b33e6587",
 "local": "BR-SC",
 "regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Modelista",
+"ultimo": "2026-12-05"
+},
+"curso-modelista-c-d90d441a.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-d90d441a",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
 "temas": [
 "profissao",
 "emprego"
@@ -25431,6 +25651,23 @@
 "emprego"
 ],
 "titulo": "Montador de Painéis Elétricos Industriais",
+"ultimo": "2026-12-05"
+},
+"curso-montador-e-reparador-de-computador-c-0cd3c066.html": {
+"cidades": [
+"Vitória"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-0cd3c066",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Montador e Reparador de Computador",
 "ultimo": "2026-12-05"
 },
 "curso-montador-e-reparador-de-computador-c-e56dd1c6.html": {
@@ -28104,6 +28341,22 @@
 "titulo": "Organização Pessoal",
 "ultimo": "2026-11-24"
 },
+"curso-organizador-de-eventos-c-a415d023.html": {
+"cidades": [
+"Hotel Escola Ilha do Boi"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-a415d023",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Organizador de Eventos",
+"ultimo": "2026-12-05"
+},
 "curso-organize-analise-e-apresente-dados-com-microsoft-365-c-99b107c0.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -28684,6 +28937,23 @@
 "emprego"
 ],
 "titulo": "Pensamento Crítico: análise crítica e resolução de problemas",
+"ultimo": "2026-12-05"
+},
+"curso-pequenos-criadores-com-inteligencia-artificial-c-c4673a80.html": {
+"cidades": [
+"Linhares"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-c4673a80",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Pequenos Criadores com Inteligência Artificial",
 "ultimo": "2026-12-05"
 },
 "curso-pequenos-negocios-com-ia-empreendendo-com-inteligencia-artif-c-b3e50e88.html": {
@@ -38393,6 +38663,23 @@
 "titulo": "Tecnologias Digitais voltadas à Economia Circular",
 "ultimo": "2026-11-24"
 },
+"curso-tecnologias-teens-c-e9fd1eac.html": {
+"cidades": [
+"Cariacica"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-e9fd1eac",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Tecnologias Teens",
+"ultimo": "2026-12-05"
+},
 "curso-teletrabalho-e-educacao-a-distancia-c-0161409e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -39363,6 +39650,22 @@
 "emprego"
 ],
 "titulo": "Turismo Gastronômico: Experiências Culinárias em Viagens",
+"ultimo": "2026-12-05"
+},
+"curso-turismo-pedagogico-c-e3f97510.html": {
+"cidades": [
+"Hotel Escola Ilha do Boi"
+],
+"desde": "2026-12-05",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-e3f97510",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Turismo Pedagógico",
 "ultimo": "2026-12-05"
 },
 "curso-turismo-rural-acolhida-no-meio-rural-c-491b3684.html": {

@@ -230,7 +230,8 @@ INCLUIR = re.compile(r"cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profis
 EXCLUIR = re.compile(r"servidor|gestor|conselheir|professor|concurso|seletivo\s+para\s+contrat|"
                      r"capacita\s+(?:profissionais|equipes|t[ée]cnicos)|entrega\s+(?:de\s+)?certificad|formatura|"
                      r"certifica\s+(?:mais\s+de\s+)?\d|entregam|entregaram|\d+\s+certificados|encerra|"
-                     r"gradua[çc][ãa]o|p[óo]s-gradua|especializa[çc][ãa]o|mestrado|doutorado|\benem\b|vestibular", re.I)
+                     r"gradua[çc][ãa]o|p[óo]s-gradua|especializa[çc][ãa]o|mestrado|doutorado|\benem\b|vestibular|"
+                     r"gest[ãa]o\s+p[úu]blica|alunos\s+da\s+rede|recrea[çc][ãa]o", re.I)  # 5/12/2026: ruído do filtro mais largo (Várzea Grande)
 
 
 def limpar_titulo(t):

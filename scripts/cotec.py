@@ -62,7 +62,7 @@ def vespera(d):
 
 def titulo_bonito(nome):
     """«CONFEITARIA: BOLOS NATALINOS» → «Confeitaria: bolos natalinos» (o site escreve tudo em maiúsculas)."""
-    s = nome.strip().lower()
+    s = re.sub(r"\s+", " ", nome).strip().lower()
     s = s[:1].upper() + s[1:]
     s = re.sub(r"\b(ead|vant|nr)\b", lambda m: m.group(1).upper(), s)
     return re.sub(r"(:\s*)([a-zà-ú])", lambda m: m.group(1) + m.group(2), s)
@@ -211,7 +211,7 @@ def main():
                 novas.append({"ID": id_turma(link), "Curso": curso, "Estado": "Rever" if problemas else "Publicado",
                               "Link da turma": link, "Primeiro visto": hoje, **campos})
                 estado_final[link] = (curso, situacao, not problemas)
-            print(f"  {'·' if ex else '+'} {nome[:45]} | {cidade} | início {ini} | {situacao}"
+            print(f"  {'·' if ex else ('+' if aberta else '-')} {nome[:45]} | {cidade} | início {ini} | {situacao}"
                   + (f" | AUDITORIA: {'; '.join(problemas)}" if problemas else ""))
     if fora_tecnico:
         print(f"Cotec: fora (técnicos com edital, seleção por histórico ou notas, E3): {'; '.join(sorted(set(fora_tecnico)))}.")

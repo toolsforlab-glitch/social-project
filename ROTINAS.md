@@ -51,8 +51,8 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Alagoas** (21) | OxeTech Lab (`oxetech.py`, código) · Senac AL e SENAI AL (`senac_ma.py`, Claude) · Prefeitura de Maceió (notícias oficiais) |
 | **Sergipe** (3) | SENAI SE, Matrícula Web «Turmas Abertas» (só abre com IP do Brasil: tarefa do navegador com VPN, `fontes_navegador.json`) · vigia: Senac SE |
 | **Bahia** (9) | Senac BA, PSG (`senac_ba.py`, código) · Treinar para Empregar, Salvador (`salvador_tpe.py`, código) · Prefeitura de Salvador (notícias oficiais, desde 2/12; a API do portal parou a 23/10) · vigias: SENAI BA, SEC BA (técnicos por sorteio), IF Baiano, 4 OSCs aprovadas · EJA (lembrete 6/01) |
-| **Piauí** (2) | Senac PI e SENAI PI (`senac_ma.py`, Claude; o Senac PI tem o certificado do site expirado) · Governo do Piauí (notícias oficiais) · FADEX, Acredita no Primeiro Passo (tarefa do navegador) · vigia: Seduc PI (lembretes 1/02 e 3/05) |
-| **Maranhão** (2) | Senac MA e SENAI MA (`senac_ma.py`, Claude) · IEMA, editais FIC (notícias oficiais) |
+| **Piauí** (2) | Senac PI e SENAI PI (`senac_ma.py`, Claude; o Senac PI tem o certificado do site expirado) · Governo do Piauí e Prefeitura de Teresina (notícias oficiais; Teresina desde 5/12) · FADEX, Acredita no Primeiro Passo (tarefa do navegador) · vigia: Seduc PI (lembretes 1/02 e 3/05) |
+| **Maranhão** (2) | Senac MA e SENAI MA (`senac_ma.py`, Claude) · IEMA, editais FIC (notícias oficiais) · Prefeitura de São Luís (notícias oficiais, desde 5/12) |
 | **Pará** (106) | Senac PA, PSG (`senac_pa.py`, código) · SENAI PA (`senai_pa.py`, código) |
 | **Amazonas** (2) | Cetam (`cetam.py`, código; «Por abrir» desde que o edital sai, 27/11) · Senac AM, PSG (`senac_am.py`, código, todos os dias desde 29/11 e de novo ao meio-dia de Manaus desde 5/12, pelo fluxo `senac-am-tarde.yml`: as inscrições duram poucos dias, às vezes um só) · SENAI AM (`senac_ma.py`, Claude) · notícias da Prefeitura de Manaus (`noticias_oficiais.py`) · vigias: SENAI AM (chamada pública), OELA · IFAM fora (E3) · Senar e-Tec na agenda (abril) |
 | **Amapá** (10) | Senac AP e SENAI AP (`senac_ma.py`, Claude) · Ifap ProEJA e EJA estadual (à mão; lembrete 5/01) |
@@ -60,7 +60,7 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Rondônia** (1) | IFRO, FIC (`ifro_fic.py`, código) · Programa Vencer, SEAS (vigia) · SENAI RO, Gratuidade Regimental (`senai_ro.py`, código: página + editais de aprendizagem) · Senac RO (`senac_ma.py`, Claude) · IDEP e Prefeitura de Porto Velho (notícias oficiais) |
 | **Roraima** (1) | Escola Barão de Parima (à mão a 27/11) · Senac RR (`senac_rr.py`, código; turmas todas fechadas a 26/11) · Escolegis da ALE-RR e Governo de Roraima (notícias oficiais) |
 | **Tocantins** (1) | Senac TO (`senac_to.py`, código) · Prefeitura de Palmas (notícias oficiais) |
-| **Goiás** (4) | Prefeitura de Goiânia, EJA 2027 «Por abrir» a 04/01 (à mão, auditoria 5) · Seduc-GO, EJA (à mão, 27/11) · IF Goiano Porangatu, 2 técnicos integrados por sorteio (Edital 001/2026, até 03/12; à mão, regra I8, 27/11) · IF Goiano Morrinhos e Urutaí, integrados por histórico escolar: fora (E3) · IFG integrados: prova, fechou a 01/11 · a fazer: Senac GO, SENAI GO, Prefeitura de Goiânia |
+| **Goiás** (4) | Prefeitura de Goiânia, EJA 2027 «Por abrir» a 04/01 (à mão, auditoria 5) · Seduc-GO, EJA (à mão, 27/11) · IF Goiano Porangatu, 2 técnicos integrados por sorteio (Edital 001/2026, até 03/12; à mão, regra I8, 27/11) · IF Goiano Morrinhos e Urutaí, integrados por histórico escolar: fora (E3) · IFG integrados: prova, fechou a 01/11 · Cotec, Colégios Tecnológicos de Goiás, capacitações presenciais turma a turma (`cotec.py`, código, desde 5/12; técnicos com edital ficam fora, E3) · Escolas do Futuro de Goiás, vigia do catálogo (`vigiar.py`, desde 5/12; a 5/12 os 364 cursos estavam com inscrições indisponíveis; os técnicos de 2026/1 abriram em janeiro) · a fazer: Senac GO (edital PSG 2027, agenda a 26/01), SENAI GO |
 | **Distrito Federal** (9) | Sedet-DF, Jornada da Mulher Trabalhadora (à mão, 27/11) · IFB, 7 cursos técnicos EJA-EPT 2027 «Por abrir» (à mão, 27/11; o IFB pede CAPTCHA ao GitHub) · SENAI DF, Gratuidade Regimental, Edital 01/2027 (curso geral à mão, 27/11; o site não responde ao GitHub; na tarefa do navegador) · Senac DF, bolsas de 100% do PSG, oferta do trimestre em PDF (Chrome, `senac_df_navegador.py`, desde 5/12; o site recusa o GitHub com «AFD - WAF Block», mas abre no Chrome com IP do Brasil; 1.º trimestre de 2027: inscrições de 17/11/2026 a 10/01/2027, ordem de inscrição) |
 | **Mato Grosso** (8) | IFMT, 7 cursos técnicos subsequentes (vagas remanescentes, Edital 234/2026, até 13/12; à mão, auditoria 5) · IFMT, vagas remanescentes dos técnicos integrados por sorteio (Edital 205/2026, até 08/12; à mão, regra I8, 27/11) · notícias do SENAI MT (`noticias_oficiais.py`) · Senac MT (sem lista de vagas: inscrição por WhatsApp ou na unidade) · SER Família Capacita (SENAI MT e Governo de MT, 50 mil vagas para pessoas vulneráveis; o painel do Power BI só tem turmas de julho de 2026) · IFMT: seleções 2027/1 já fechadas (agosto e setembro); selecao.ifmt.edu.br com erro de certificado |
 | **Mato Grosso do Sul** (12) | Senac MS (`senac_ms.py`, código: consulta de vagas e editais em PDF) · IFMS, 8 cursos técnicos EJA EPT 2027.1 (à mão, 27/11; o IFMS recusa o GitHub e a VPN, abre no Chrome sem VPN; o 2027.2 abre inscrições em maio) · notícias do SENAI MS (`noticias_oficiais.py`) |
@@ -88,7 +88,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (62)
+### Rotinas do GitHub (63)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `cetam.py` | Cursos do dia |  | Cursos gratuitos do Cetam (Centro de Educação Tecnológica do Amazonas, Governo do Amazonas), lidos dos editais oficiais, sem Claude (24/11/2026). |
 | `cobertura.py` | Site |  | Cobertura das maiores cidades: quantos cursos presenciais abertos tem cada uma das 100 cidades mais populosas do país. |
 | `construir_site.py` | Cursos do dia, Semana, Site |  | Gera o site estático em docs/ a partir da folha (só conteúdos visíveis e locais ativos). |
+| `cotec.py` | Cursos do dia |  | Turmas dos cursos de capacitação dos Colégios Tecnológicos de Goiás (Cotec), lidas do site oficial, sem Claude (5/12/2026). |
 | `cursos.py` | Semana | sim | Rotina semanal de cursos gratuitos: o Claude pesquisa só em fontes de confiança, classifica cada curso, e a rotina confirma que o link abre antes de o acrescentar à… |
 | `escola_ouro.py` | Cursos do dia |  | Cursos gratuitos da Escola de Ouro Andreense (Fundo Social de Solidariedade e Prefeitura de Santo André), lidos da lista pública do portal, sem Claude. |
 | `escola_trabalhador.py` | Cursos do dia | sim | Trilhas gratuitas on-line da Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft), com prova por código. |
@@ -199,8 +200,8 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Lista | Quantas |
 |---|---|
-| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 105 |
-| Vigias (`vigiar.py`, lista `VIGIAS`) | 52 |
+| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 107 |
+| Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 63 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |

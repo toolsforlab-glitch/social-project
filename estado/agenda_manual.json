@@ -335,6 +335,20 @@
    "tarefa": "O Senac GO não tem lista de vagas: as turmas do PSG só aparecem no edital anual em PDF (Edital PSG 001/2026 de 23/01/2026, mais 9 aditivos; o 9.º, de 20/10/2026, era de turmas exclusivas da Associação Nação Jovem), sem datas de inscrição por turma (ingresso por ordem de inscrição, na unidade). Ver em https://www.go.senac.br/programa-senac-de-gratuidade/ se saiu o Edital 001/2027 e decidir com o responsável como tratar turmas sem data de inscrição (criar à mão com «Por confirmar», ou escrever um leitor dos PDFs como o do Senac MS).",
    "precisa_do_responsavel": true,
    "feito": ""
+  },
+  {
+   "data": "2027-02-01",
+   "titulo": "Senac DF: vagas remanescentes do 1.º trimestre de 2027",
+   "tarefa": "O cronograma da oferta de bolsas do Senac DF (1.º trimestre de 2027) abre vagas remanescentes a 01/02/2027 (encontro preparatório a 18 e 23/02). As turmas da oferta ficaram «Encerrada» depois de 10/01. Ver em https://www.df.senac.br/programa-de-bolsas/ (no Chrome, com IP do Brasil) se há lista de vagas remanescentes e até quando se inscreve; se houver, reabrir as turmas com essa data ou dizer ao responsável.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-02-10",
+   "titulo": "Senac DF: oferta de bolsas do 2.º trimestre de 2027",
+   "tarefa": "A oferta muda de trimestre em trimestre (a do 2.º trimestre de 2026 saiu a 11/02/2026). O passo 3b lê o link «Ver as ofertas (PDF)» da página https://www.df.senac.br/programa-de-bolsas/ todos os dias; confirmar no registo do verificar.yml (linhas «Senac DF:») que a nova oferta foi lida (cronograma novo e turmas novas). Se o PDF mudou de formato e o leitor não achou turmas, abrir pendência.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   }
  ]
 }

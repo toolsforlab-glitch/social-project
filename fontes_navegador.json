@@ -581,6 +581,16 @@
    "cidade": "Serra",
    "entidade": "Prefeitura da Serra",
    "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+  },
+  {
+   "nome": "Senac DF – Programa de Bolsas (PSG), oferta do trimestre",
+   "local": "BR-DF",
+   "regiao": "Distrito Federal",
+   "cidade": "Brasília",
+   "entidade": "Senac Distrito Federal (Programa Senac de Gratuidade)",
+   "tipo": "lista",
+   "url": "https://www.df.senac.br/programa-de-bolsas/",
+   "nota": "Desde 5/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_df.js no Chrome → estado/navegador/senac_df.txt → senac_df_navegador.py, que cria e atualiza as turmas e os cursos). O site recusa o GitHub («AFD - WAF Block»). Não tratar aqui."
   }
  ]
 }

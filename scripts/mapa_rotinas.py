@@ -33,6 +33,7 @@ CHROME = {
     "guia_curitiba_navegador.py": ("navegador/guia_curitiba.js", "diária (3b)", "https://guia.curitiba.pr.gov.br/evento/listar"),
     "uberlandia_navegador.py": ("navegador/uberlandia.js", "diária (3b)", "https://www.uberlandia.mg.gov.br/"),
     "senac_rj_navegador.py": ("navegador/senac_rj.js", "diária (3b)", "https://www.rj.senac.br/curso-tecnico-gratuito/turmas"),
+    "senac_df_navegador.py": ("navegador/senac_df.js", "diária (3b)", "https://www.df.senac.br/programa-de-bolsas/"),
     "senar_navegador.py": ("navegador/senar_rs.js + senar_sp.js", "semanal (segundas)", "https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/"),
 }
 # Ferramentas do Chrome sem leitor próprio, coladas na página quando é preciso (ex.: PDFs, regra T18): não são órfãs.

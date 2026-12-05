@@ -328,6 +328,13 @@
    "feito": "2026-12-05: feito numa conversa: FADEX 8 cursos (inscrições contínuas), Senac RJ PSG 45 cursos por unidade (eram 55), SENAI DF 260 ofertas (igual).",
    "notas": "2026-12-04: revisão da folha sem o computador ligado.",
    "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-26",
+   "titulo": "Senac GO: Edital PSG 001/2027 (Goiânia e interior)",
+   "tarefa": "O Senac GO não tem lista de vagas: as turmas do PSG só aparecem no edital anual em PDF (Edital PSG 001/2026 de 23/01/2026, mais 9 aditivos; o 9.º, de 20/10/2026, era de turmas exclusivas da Associação Nação Jovem), sem datas de inscrição por turma (ingresso por ordem de inscrição, na unidade). Ver em https://www.go.senac.br/programa-senac-de-gratuidade/ se saiu o Edital 001/2027 e decidir com o responsável como tratar turmas sem data de inscrição (criar à mão com «Por confirmar», ou escrever um leitor dos PDFs como o do Senac MS).",
+   "precisa_do_responsavel": true,
+   "feito": ""
   }
  ]
 }

@@ -55,9 +55,9 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Maranhão** (2) | Senac MA e SENAI MA (`senac_ma.py`, Claude) · IEMA, editais FIC (notícias oficiais) · Prefeitura de São Luís (notícias, no Chrome: recusa o GitHub; desde 5/12) |
 | **Pará** (106) | Senac PA, PSG (`senac_pa.py`, código) · SENAI PA (`senai_pa.py`, código) |
 | **Amazonas** (2) | Cetam (`cetam.py`, código; «Por abrir» desde que o edital sai, 27/11) · Senac AM, PSG (`senac_am.py`, código, todos os dias desde 29/11 e de novo ao meio-dia de Manaus desde 5/12, pelo fluxo `senac-am-tarde.yml`: as inscrições duram poucos dias, às vezes um só) · SENAI AM (`senac_ma.py`, Claude) · notícias da Prefeitura de Manaus (`noticias_oficiais.py`) · vigias: SENAI AM (chamada pública), OELA · IFAM fora (E3) · Senar e-Tec na agenda (abril) |
-| **Amapá** (10) | Senac AP e SENAI AP (`senac_ma.py`, Claude) · Ifap ProEJA e EJA estadual (à mão; lembrete 5/01) |
+| **Amapá** (10) | Senac AP e SENAI AP (`senac_ma.py`, Claude) · Senac AP, vigia das turmas gratuitas na agenda em JSON (`vigiar.py`, desde 5/12; a 5/12 nenhuma com vagas) · Ifap ProEJA e EJA estadual (à mão; lembrete 5/01) |
 | **Acre** (5) | Senac AC (`senac_ma.py`, Claude) |
-| **Rondônia** (1) | IFRO, FIC (`ifro_fic.py`, código) · Programa Vencer, SEAS (vigia) · SENAI RO, Gratuidade Regimental (`senai_ro.py`, código: página + editais de aprendizagem) · Senac RO (`senac_ma.py`, Claude) · IDEP e Prefeitura de Porto Velho (notícias oficiais) |
+| **Rondônia** (1) | IFRO, FIC (`ifro_fic.py`, código) · Programa Vencer, SEAS (vigia) · SENAI RO, Gratuidade Regimental (`senai_ro.py`, código: página + editais de aprendizagem) · Senac RO (`senac_ma.py`, Claude; a categoria «PSG» da loja do site estava vazia a 5/12) · IDEP e Prefeitura de Porto Velho (notícias oficiais) |
 | **Roraima** (1) | Escola Barão de Parima (à mão a 27/11) · Senac RR (`senac_rr.py`, código; turmas todas fechadas a 26/11) · Escolegis da ALE-RR e Governo de Roraima (notícias oficiais) |
 | **Tocantins** (1) | Senac TO (`senac_to.py`, código) · Prefeitura de Palmas (notícias oficiais) |
 | **Goiás** (4) | Prefeitura de Goiânia, EJA 2027 «Por abrir» a 04/01 (à mão, auditoria 5) · Seduc-GO, EJA (à mão, 27/11) · IF Goiano Porangatu, 2 técnicos integrados por sorteio (Edital 001/2026, até 03/12; à mão, regra I8, 27/11) · IF Goiano Morrinhos e Urutaí, integrados por histórico escolar: fora (E3) · IFG integrados: prova, fechou a 01/11 · Cotec, Colégios Tecnológicos de Goiás, capacitações presenciais turma a turma (`cotec.py`, código, desde 5/12; técnicos com edital ficam fora, E3) · Escolas do Futuro de Goiás, vigia do catálogo (`vigiar.py`, desde 5/12; a 5/12 os 364 cursos estavam com inscrições indisponíveis; os técnicos de 2026/1 abriram em janeiro) · a fazer: Senac GO (edital PSG 2027, agenda a 26/01), SENAI GO |
@@ -201,7 +201,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Lista | Quantas |
 |---|---|
 | Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 105 |
-| Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
+| Vigias (`vigiar.py`, lista `VIGIAS`) | 54 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 65 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |

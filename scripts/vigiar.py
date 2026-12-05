@@ -243,6 +243,14 @@ VIGIAS = [
     # Senac Minas (Programa Senac de Gratuidade): a busca de cursos (mg.senac.br/web/guest/buscar-cursos) lê uma API pública
     # que só responde por unidade; a 2/12/2026 nenhuma das 37 unidades tinha cursos PSG (o Senac+ ficou fora pela E14).
     # Conta os cursos PSG de todas as unidades; quando houver, abre uma pendência para montar o leitor (agenda de 7/01/2027).
+    # Senac Amapá (5/12/2026): o site lê a agenda de cursos de https://cms.ap.senac.br/api/v1/courses-sig (JSON, abre a
+    # partir do GitHub). Cada turma traz «recursosFinanceiros» com «tipoDeRecursoNome» («Comercial» ou «Gratuito») e
+    # «vagasDisponiveis». A 5/12 havia 3 turmas «Gratuito», todas sem vagas e já passadas. Quando aparecer uma turma
+    # gratuita com vagas e matrícula liberada, abre-se pendência para montar o leitor próprio.
+    {"nome": "Senac Amapá (turmas gratuitas na agenda de cursos)", "senac_ap": True,
+     "url": "https://cms.ap.senac.br/api/v1/courses-sig", "link": "https://www.ap.senac.br/cursos",
+     "verificar": "Apareceram turmas gratuitas (PSG) com vagas na agenda do Senac AP: peça ao Claude para montar o leitor "
+                  "próprio a partir do JSON (cms.ap.senac.br/api/v1/courses-sig), em vez da leitura com Claude."},
     # Escolas do Futuro de Goiás (Secti/CETT-UFG, 5/12/2026): catálogo com 364 cursos, todos «Inscrições Indisponíveis»
     # (os técnicos de 2026/1 abriram em janeiro, até 27/01). Vigia ao contrário: quando aparecer «Inscrições Abertas»
     # num cartão, abre-se pendência para montar o leitor a partir da página aberta.
@@ -460,6 +468,29 @@ def vigiar_itens(base, v):
                                origem="vigiar.py")
 
 
+def vigiar_senac_ap(base, v):
+    """Turmas «Gratuito» com vagas e matrícula liberada na agenda do Senac AP (JSON do CMS)."""
+    try:
+        dados = json.loads(baixar(v["url"], timeout=60).decode("utf-8", "replace")).get("data") or []
+    except Exception as e:  # noqa: BLE001
+        print(f"{v['nome']}: a agenda não abriu ({type(e).__name__}); fica para amanhã.")
+        return
+    achadas = []
+    for c in dados:
+        for t in c.get("classes") or []:
+            for rf in t.get("recursosFinanceiros") or []:
+                if (rf.get("tipoDeRecursoNome") or "").lower() != "comercial" and (rf.get("vagasDisponiveis") or 0) > 0 \
+                        and "liberado" in (t.get("estadoDescricao") or "").lower():
+                    achadas.append(f"{c.get('title', '')} ({t.get('localidade', '')})")
+    if not achadas:
+        print(f"{v['nome']}: {len(dados)} cursos na agenda, nenhuma turma gratuita com vagas.")
+        return
+    print(f"{v['nome']}: {len(achadas)} turmas gratuitas com vagas: {'; '.join(achadas[:5])}.")
+    if base is not None:
+        registar_pendencia(base, f"{v['nome']}: {len(achadas)} turmas gratuitas com vagas ({'; '.join(achadas[:3])}).",
+                           v["verificar"], v["link"] + "#psg", origem="vigiar.py")
+
+
 def vigiar_aberto(base, v):
     """Conta, em várias páginas, quantas vezes aparece a frase de «aberto» (ex.: «Inscrições Abertas» nos cartões)."""
     n, lidas = 0, 0
@@ -509,6 +540,9 @@ def main():
             continue
         if v.get("aberto"):
             vigiar_aberto(base, v)
+            continue
+        if v.get("senac_ap"):
+            vigiar_senac_ap(base, v)
             continue
         try:
             html = baixar(v["url"], timeout=40).decode("utf-8", "replace")

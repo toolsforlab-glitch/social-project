@@ -14,6 +14,7 @@ Na primeira leitura de cada fonte, as notícias que já lá estão são só marc
 mão a 23/11/2026).
 """
 import datetime
+import email.utils
 import html as _html
 import json
 import re
@@ -21,7 +22,7 @@ import sys
 import urllib.parse
 
 from base import VERIFICACAO_INICIAL, Base, carregar_config, registar_pendencia
-from comum import baixar, gravar_json, ler_json
+from comum import baixar, baixar_final, gravar_json, ler_json
 from cursos import id_curso
 
 ESTADO = "estado/noticias_oficiais.json"
@@ -37,7 +38,7 @@ FONTES = [
     {"nome": "Prefeitura do Natal – Semtas", "pagina": "https://natal.rn.gov.br/semtas", "local": "BR-RN",
      "regiao": "Rio Grande do Norte", "cidade": "Natal", "entidade": "Prefeitura do Natal (Semtas)"},
     {"nome": "Prefeitura de Maceió", "pagina": "https://maceio.al.gov.br/noticias", "local": "BR-AL",
-     "regiao": "Alagoas", "cidade": "Maceió", "entidade": "Prefeitura de Maceió"},
+     "regiao": "Alagoas", "cidade": "Maceió", "entidade": "Prefeitura de Maceió", "buscas": ["https://maceio.al.gov.br/busca?q=cursos", "https://maceio.al.gov.br/busca?q=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Fortaleza", "pagina": "https://www.fortaleza.ce.gov.br/noticias", "local": "BR-CE",
      "regiao": "Ceará", "cidade": "Fortaleza", "entidade": "Prefeitura de Fortaleza"},
     {"nome": "Prefeitura de Fortaleza – Fortaleza Inclusiva", "pagina": "https://www.fortaleza.ce.gov.br/fortaleza-inclusiva",
@@ -91,7 +92,7 @@ FONTES = [
      "regiao": "Mato Grosso", "cidade": "", "entidade": "SENAI Mato Grosso",
      "incluir": r"gratuit|ser fam[íi]lia|(?:vagas|inscri[çc][õo]es|matr[íi]culas).{0,60}(?:cursos?|qualifica)"},
     {"nome": "Prefeitura de Porto Velho", "pagina": "https://www.portovelho.ro.gov.br/noticias", "local": "BR-RO",
-     "regiao": "Rondônia", "cidade": "Porto Velho", "entidade": "Prefeitura de Porto Velho"},
+     "regiao": "Rondônia", "cidade": "Porto Velho", "entidade": "Prefeitura de Porto Velho", "buscas": ["https://www.portovelho.ro.gov.br/noticias?busca=cursos+gratuitos", "https://www.portovelho.ro.gov.br/noticias?busca=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Prefeitura de Palmas", "pagina": "https://www.palmas.to.gov.br/core/noticias/", "local": "BR-TO",
      "regiao": "Tocantins", "cidade": "Palmas", "entidade": "Prefeitura de Palmas"},
     # Maranhão e Pernambuco (26/11/2026). IEMA (Instituto Estadual de Educação, Ciência e Tecnologia do Maranhão):
@@ -130,7 +131,7 @@ FONTES = [
     {"nome": "Governo de Mato Grosso do Sul – Agência de Notícias", "local": "BR-MS", "regiao": "Mato Grosso do Sul", "cidade": "", "entidade": "Governo de Mato Grosso do Sul – Agência de Notícias", "api": "https://agenciadenoticias.ms.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "qualificação profissional", "Funtrab", "inscrições"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Campo Grande – CGNotícias", "local": "BR-MS", "regiao": "Mato Grosso do Sul", "cidade": "Campo Grande", "entidade": "Prefeitura de Campo Grande – CGNotícias", "api": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["Funsat", "Sejuv", "cursos gratuitos", "qualificação", "inscrições abertas"]},  # 5/12/2026: a página inicial só mostra 4 notícias; as da Funsat (Escola Funsat, todos os meses) e da Sejuv saem pelo tipo «sec-noticias» da API. Mesmo nome: as notícias já vistas não voltam.
     {"nome": "Funtrab – Fundação do Trabalho de MS", "local": "BR-MS", "regiao": "Mato Grosso do Sul", "cidade": "", "entidade": "Funtrab – Fundação do Trabalho de MS", "api": "https://www.funtrab.ms.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "qualificação"], "primeira_leitura_cria": True},
-    {"nome": "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Secti ES", "pagina": "https://secti.es.gov.br/noticias"},
+    {"nome": "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Secti ES", "pagina": "https://secti.es.gov.br/noticias", "buscas": ["https://secti.es.gov.br/search?Terms=cursos", "https://secti.es.gov.br/search?Terms=qualifica%C3%A7%C3%A3o"]},
     {"nome": "Qualificar ES – editais presenciais 2026 (Secti)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Qualificar ES – editais presenciais 2026 (Secti)", "pagina": "https://qualificar.es.gov.br/edital-2026-presencial", "incluir": "qualificar es|oferta.{0,40}presencial"},
     {"nome": "Senac Espírito Santo – cursos com gratuidade", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "", "entidade": "Senac Espírito Santo – cursos com gratuidade", "pagina": "https://www.es.senac.br/cursos?gratuidade=1"},
     {"nome": "Prefeitura de Linhares (Qualifica Linhares)", "local": "BR-ES", "regiao": "Espírito Santo", "cidade": "Linhares", "entidade": "Prefeitura de Linhares (Qualifica Linhares)", "api": "https://linhares.es.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["qualificação", "curso gratuito", "Qualifica Linhares", "EJA"], "primeira_leitura_cria": True},
@@ -139,7 +140,7 @@ FONTES = [
     {"nome": "Instituto Federal de Minas Gerais (IFMG) – notícias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "", "entidade": "Instituto Federal de Minas Gerais (IFMG) – notícias", "pagina": "https://www.ifmg.edu.br/portal/noticias", "incluir": INCLUIR_EDITAIS},
     {"nome": "Agência Minas (Governo de MG) – RSS", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "", "entidade": "Agência Minas (Governo de MG) – RSS", "pagina": "https://www.agenciaminas.mg.gov.br/rss"},
     {"nome": "Utramig – Fundação de Educação para o Trabalho de MG", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Belo Horizonte", "entidade": "Utramig – Fundação de Educação para o Trabalho de MG", "api": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "Mulheres Mil", "inscrições", "processo seletivo"], "primeira_leitura_cria": True},
-    {"nome": "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "", "entidade": "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações", "pagina": "https://www.faetec.rj.gov.br/inicial-faetec/publicacoes/"},
+    {"nome": "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "", "entidade": "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações", "pagina": "https://www.faetec.rj.gov.br/inicial-faetec/publicacoes/", "buscas": ["https://www.faetec.rj.gov.br/?s=cursos&feed=rss2", "https://www.faetec.rj.gov.br/?s=vagas&feed=rss2"]},
     {"nome": "Prefeitura de Niterói", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "Niterói", "entidade": "Prefeitura de Niterói", "api": "https://www.niteroi.rj.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["qualificação", "cursos gratuitos", "inscrições abertas"], "primeira_leitura_cria": True},
     {"nome": "Fundação Cecierj (Governo do RJ)", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "", "entidade": "Fundação Cecierj (Governo do RJ)", "api": "https://www.cecierj.edu.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "qualificação profissional", "pré-vestibular"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Nova Iguaçu", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "Nova Iguaçu", "entidade": "Prefeitura de Nova Iguaçu", "api": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["qualificação", "curso", "inscrições"], "primeira_leitura_cria": True},
@@ -150,11 +151,11 @@ FONTES = [
     {"nome": "Prefeitura de Porto Alegre – notícias", "pagina": "https://prefeitura.poa.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Prefeitura de Porto Alegre"},
     {"nome": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias", "pagina": "https://fgtas.rs.gov.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS)"},
     {"nome": "Prefeitura de Pelotas – notícias", "pagina": "https://www.pelotas.com.br/noticias", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Pelotas", "entidade": "Prefeitura de Pelotas", "buscas": ["https://www.pelotas.com.br/listar-noticias?pesquisa=cursos", "https://www.pelotas.com.br/listar-noticias?pesquisa=qualifica%C3%A7%C3%A3o", "https://www.pelotas.com.br/listar-noticias"]},
-    {"nome": "Agência Estadual de Notícias do Paraná (AEN)", "pagina": "https://www.aen.pr.gov.br/Noticias", "local": "BR-PR", "regiao": "Paraná", "cidade": "", "entidade": "Governo do Paraná"},
+    {"nome": "Agência Estadual de Notícias do Paraná (AEN)", "pagina": "https://www.parana.pr.gov.br/aen/noticias", "local": "BR-PR", "regiao": "Paraná", "cidade": "", "entidade": "Governo do Paraná"},
     {"nome": "Prefeitura de Belo Horizonte – notícias", "pagina": "https://prefeitura.pbh.gov.br/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Belo Horizonte", "entidade": "Prefeitura de Belo Horizonte", "buscas": ["https://prefeitura.pbh.gov.br/noticias?combine_noticias=curso+gratuito", "https://prefeitura.pbh.gov.br/noticias?combine_noticias=qualifica%C3%A7%C3%A3o+profissional", "https://prefeitura.pbh.gov.br/noticias?combine_noticias=inscri%C3%A7%C3%B5es+cursos"]},
     {"nome": "Prefeitura de Contagem – notícias", "pagina": "https://portal.contagem.mg.gov.br/portal/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Contagem", "entidade": "Prefeitura de Contagem"},
     {"nome": "Prefeitura de Montes Claros – notícias", "pagina": "https://portal.montesclaros.mg.gov.br/noticias", "local": "BR-MG", "regiao": "Minas Gerais", "cidade": "Montes Claros", "entidade": "Prefeitura de Montes Claros"},
-    {"nome": "Prefeitura de São João de Meriti – notícias", "pagina": "https://meriti.rj.gov.br/noticias/", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "São João de Meriti", "entidade": "Prefeitura de São João de Meriti", "buscas": ["https://meriti.rj.gov.br/inicio/?s=cursos", "https://meriti.rj.gov.br/inicio/?s=qualifica%C3%A7%C3%A3o"]},
+    {"nome": "Prefeitura de São João de Meriti – notícias", "pagina": "https://meriti.rj.gov.br/noticias/", "local": "BR-RJ", "regiao": "Rio de Janeiro", "cidade": "São João de Meriti", "entidade": "Prefeitura de São João de Meriti", "buscas": ["https://meriti.rj.gov.br/inicio/?s=cursos&feed=rss2", "https://meriti.rj.gov.br/inicio/?s=qualifica%C3%A7%C3%A3o&feed=rss2"]},
     {"nome": "Prefeitura de Mauá – notícias", "pagina": "https://www.maua.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Mauá", "entidade": "Prefeitura de Mauá"},
     {"nome": "Prefeitura de Mogi das Cruzes – notícias", "pagina": "https://www.mogidascruzes.sp.gov.br/noticias", "local": "BR-SP", "regiao": "São Paulo", "cidade": "Mogi das Cruzes", "entidade": "Prefeitura de Mogi das Cruzes"},
     {"nome": "Prefeitura de São José dos Campos – notícias", "pagina": "https://www.sjc.sp.gov.br/noticias/", "local": "BR-SP", "regiao": "São Paulo", "cidade": "São José dos Campos", "entidade": "Prefeitura de São José dos Campos", "buscas": ["https://www.sjc.sp.gov.br/noticias/?pesquisa=cursos", "https://www.sjc.sp.gov.br/noticias/?pesquisa=qualifica%C3%A7%C3%A3o"]},
@@ -188,7 +189,7 @@ FONTES = [
     {"nome": "Prefeitura Municipal de Rio Branco", "local": "BR-AC", "regiao": "Acre", "cidade": "Rio Branco", "entidade": "Prefeitura Municipal de Rio Branco", "api": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "inscrições cursos", "qualificação", "capacitação"], "primeira_leitura_cria": True},
     {"nome": "Câmara Municipal de Manaus – Escola do Legislativo", "local": "BR-AM", "regiao": "Amazonas", "cidade": "Manaus", "entidade": "Câmara Municipal de Manaus – Escola do Legislativo", "api": "https://www.cmm.am.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["curso gratuito", "Escola do Legislativo", "qualificação profissional"], "primeira_leitura_cria": True},
     {"nome": "Prefeitura Municipal de Macapá – Agência de Notícias", "local": "BR-AP", "regiao": "Amapá", "cidade": "Macapá", "entidade": "Prefeitura Municipal de Macapá – Agência de Notícias", "api": "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "Macapá Mais Qualificada", "inscrições cursos", "profissionalizantes"], "primeira_leitura_cria": True},
-    {"nome": "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)", "local": "BR-PA", "regiao": "Pará", "cidade": "Belém", "entidade": "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)", "pagina": "https://www.agenciapara.com.br/noticias?a=33"},
+    {"nome": "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)", "local": "BR-PA", "regiao": "Pará", "cidade": "Belém", "entidade": "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)", "pagina": "https://www.agenciapara.com.br/noticias?a=33", "buscas": ["https://www.agenciapara.com.br/noticias?q=cursos+gratuitos", "https://www.agenciapara.com.br/noticias?q=qualifica%C3%A7%C3%A3o+profissional"]},
     {"nome": "Prefeitura Municipal de Parauapebas", "local": "BR-PA", "regiao": "Pará", "cidade": "Parauapebas", "entidade": "Prefeitura Municipal de Parauapebas", "api": "https://parauapebas.pa.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["inscrições", "cursos gratuitos", "cursos profissionalizantes", "Educação de Jovens e Adultos"], "primeira_leitura_cria": True},
     {"nome": "Senar Pará (Sistema FAEPA) – notícias", "local": "BR-PA", "regiao": "Pará", "cidade": "Belém", "entidade": "Senar Pará (Sistema FAEPA) – notícias", "api": "https://sistemafaepa.com.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["inscrições", "cursos gratuitos", "processo seletivo", "Senar"], "primeira_leitura_cria": True},
     {"nome": "Senac Rondônia", "local": "BR-RO", "regiao": "Rondônia", "cidade": "Porto Velho", "entidade": "Senac Rondônia", "api": "https://www.ro.senac.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["edital de seleção", "PSG", "vagas gratuitas", "cursos gratuitos"], "primeira_leitura_cria": True},
@@ -237,7 +238,8 @@ def limpar_titulo(t):
 
 
 def noticias_da_pagina(fonte):
-    html = baixar(fonte["pagina"], timeout=40).decode("utf-8", "replace")
+    bruto, final = baixar_final(fonte["pagina"], timeout=40)
+    html = bruto.decode("utf-8", "replace")
     achadas = {}
     if "<rss" in html[:500] or "<feed" in html[:500]:  # feed RSS/Atom (IFTO, IF Farroupilha, Agência Minas; 29/11/2026)
         for item in re.findall(r"<item>(.*?)</item>|<entry>(.*?)</entry>", html, flags=re.S):
@@ -251,10 +253,15 @@ def noticias_da_pagina(fonte):
         titulo = limpar_titulo(texto)
         if len(titulo) < 25:
             continue
-        link = urllib.parse.urljoin(fonte["pagina"], _html.unescape(href))
-        if urllib.parse.urlparse(link).netloc.split(":")[0].lower() != urllib.parse.urlparse(fonte["pagina"]).netloc.lower():
+        link = urllib.parse.urljoin(final, _html.unescape(href))
+        # compara com o endereço final: a AEN (aen.pr.gov.br) passou para parana.pr.gov.br/aen e perdia todas as notícias
+        if urllib.parse.urlparse(link).netloc.split(":")[0].lower() not in {urllib.parse.urlparse(final).netloc.lower(),
+                                                                            urllib.parse.urlparse(fonte["pagina"]).netloc.lower()}:
             continue
-        if len(titulo) > len(achadas.get(link, "")):
+        # vários links para a mesma notícia (imagem, título, resumo): fica o texto mais comprido até 160 caracteres,
+        # que é o título; o resumo (AEN, 5/12/2026) só fica se não houver outro
+        atual = achadas.get(link, "")
+        if (len(titulo) <= 160, len(titulo)) > (len(atual) <= 160 if atual else False, len(atual)):
             achadas[link] = titulo
     return achadas
 
@@ -292,6 +299,7 @@ def titulo_de_busca(t):
     «Notícia · 21/10/2026 …»; Agência Brasília: «… 04/12/26 às 19:05, …»)."""
     t = re.sub(r"^.{0,40}?\b\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\s*", "", t)
     t = re.sub(r"^(?:Not[íi]cia\s*·\s*)?\d{1,2}/\d{1,2}/\d{2,4}\s*", "", t)
+    t = re.sub(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:E|DE|DA|DO|[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}))*\s+(?=[A-ZÁÉÍÓÚ][a-záéíóúâêôãõç])", "", t)
     t = re.sub(r"\s+\d{1,2}/\d{1,2}/\d{2,4}(?:\s+às\s+\d{1,2}[h:]\d{2})?.*$", "", t)
     return t.strip(" .,")
 
@@ -304,6 +312,24 @@ def noticias_das_buscas(fonte, hoje):
     achadas, sem_data = {}, set()
     for url in fonte["buscas"]:
         html = baixar(url, timeout=40).decode("utf-8", "replace")
+        if "<rss" in html[:600] or "<feed" in html[:600]:  # feed da busca do WordPress (?s=…&feed=rss2), com data
+            for item in re.findall(r"<item>(.*?)</item>", html, flags=re.S):
+                t = re.search(r"<title[^>]*>(.*?)</title>", item, re.S)
+                l = re.search(r"<link>(.*?)</link>", item, re.S)
+                d = re.search(r"<pubDate>(.*?)</pubDate>", item, re.S)
+                if not (t and l):
+                    continue
+                try:
+                    data = email.utils.parsedate_to_datetime(d.group(1).strip()).date().isoformat() if d else ""
+                except (TypeError, ValueError):
+                    data = ""
+                if data and data < limite:
+                    continue
+                link = l.group(1).strip()
+                achadas[link] = limpar_titulo(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1)))
+                if not data:
+                    sem_data.add(link)
+            continue
         host = urllib.parse.urlparse(url).netloc.lower()
         for m in re.finditer(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, flags=re.S):
             bruto = limpar_titulo(m.group(2))
@@ -312,8 +338,14 @@ def noticias_das_buscas(fonte, hoje):
                 continue
             link = urllib.parse.urljoin(url, _html.unescape(m.group(1)))
             partes = urllib.parse.urlparse(link)
-            if partes.netloc.split(":")[0].lower() != host or partes.query:
+            if partes.netloc.split(":")[0].lower() != host:
                 continue
+            if partes.query:
+                # Agência Brasília (Liferay) põe parâmetros de volta à busca nos links das notícias: tira-se a parte
+                # depois de «?» quando o caminho já identifica a notícia (slug com hífenes); outros links com «?» saem
+                if not re.search(r"[\w]+-[\w]+-[\w]+", partes.path.rstrip("/").rsplit("/", 1)[-1]):
+                    continue
+                link = urllib.parse.urlunparse(partes._replace(query="", fragment=""))
             # a data do próprio resultado: no texto do link, no endereço ou logo a seguir ao link
             data = data_de(bruto, link) or data_de(limpar_titulo(html[m.end():m.end() + 400]))
             if data and data < limite:

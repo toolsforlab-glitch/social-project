@@ -157,6 +157,41 @@ NOME_CORTADO = re.compile(r"\b(de|da|do|das|dos|e|em|para|com|a|o)$", re.I)
 PARECE_ENDERECO = re.compile(r"\bCEP\b|\d{5}-?\s?\d{3}|^(rua|av\.?|avenida|estrada|rodovia|travessa|pra[çc]a)\b", re.I)
 
 
+# Nomes cortados no quadro do edital cujo nome inteiro foi lido no PDF, no Chrome (T18/T29), quando a regra geral de
+# completar_nomes não acha um candidato único: (unidade, nome cortado, horas mín., horas máx., nome inteiro).
+NOMES_CONFERIDOS = [
+    # 5/12/2026: página 39-40 do quadro de ofertas, SENAI Niterói, 6 turmas de 180-182 h (início 05/01 e 15/03/2027)
+    ("SENAI Niterói", "Mecânico de", 175, 185, "Mecânico de Manutenção e Instalação de Aparelhos de Climatização e Refrigeração"),
+]
+
+
+def completar_nomes(turmas):
+    """Nome cortado no edital (célula com o nome em várias linhas, ex.: «Mecânico de» no SENAI Niterói): se houver no
+    mesmo edital um único nome inteiro que comece pelo cortado e tenha a mesma carga horária (± 5 h, porque o edital
+    traz 180, 181 e 182 h para a mesma oferta), usa-se esse nome. Sem candidato único, fica como está e a auditoria
+    manda a turma para Rever (5/12/2026: nome completo conferido no PDF, no Chrome, regra T29)."""
+    def horas(t):
+        m = re.match(r"\d+", t.get("carga") or "")
+        return int(m.group()) if m else None
+    for t in turmas:
+        for unidade, cortado, h_min, h_max, inteiro in NOMES_CONFERIDOS:
+            h = horas(t)
+            if (t["nome"] == cortado and h is not None and h_min <= h <= h_max
+                    and chave_simples(t.get("unidade") or "") == chave_simples(unidade)):
+                t["nome_no_edital"], t["nome"] = t["nome"], inteiro
+    inteiros = {}
+    for t in turmas:
+        if t["nome"] and not NOME_CORTADO.search(t["nome"]) and horas(t) is not None:
+            inteiros.setdefault(t["nome"], set()).add(horas(t))
+    for t in turmas:
+        if not NOME_CORTADO.search(t["nome"] or "") or horas(t) is None:
+            continue
+        cands = {n for n, hs in inteiros.items() if n.startswith(t["nome"] + " ") and any(abs(h - horas(t)) <= 5 for h in hs)}
+        if len(cands) == 1:
+            t["nome_no_edital"], t["nome"] = t["nome"], cands.pop()
+    return turmas
+
+
 def chave_simples(s):
     return re.sub(r"[^a-z0-9]", "", sem_acentos(s))
 
@@ -244,6 +279,7 @@ def main():
     link_ead = info.get("link_ead", "")
     # 30/11/2026 (decisão do responsável): as turmas EaD também entram; as 100% on-line ficam só na página do RJ,
     # com o aviso de que o edital não diz se aceitam alunos de fora do estado
+    completar_nomes(info["turmas"])
     so_online = {}
     for c in info["turmas"]:
         so_online[chave(c["nome"])] = so_online.get(chave(c["nome"]), True) and bool(ONLINE.search(c["formato"]))
@@ -282,12 +318,15 @@ def main():
     existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA)
                   if (t.get("Link da turma") or "").startswith(SITE + "/sites/default/files/")}
     novas, alteracoes, historico, cursos_novos, vistos = [], [], [], [], set()
+    renomeadas = {}  # link antigo (nome cortado) -> nome inteiro
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
     for c in turmas:
         k = chave(c["nome"])
         if k in ocultos:
             continue
         link = f"{c['pdf']}#{slug(c['nome'])[:40]}-{c['ini']}-{slug(c['turno'])}-{slug(c['unidade'])[:30]}"
+        if c.get("nome_no_edital"):
+            renomeadas[f"{c['pdf']}#{slug(c['nome_no_edital'])[:40]}-{c['ini']}-{slug(c['turno'])}-{slug(c['unidade'])[:30]}"] = c["nome"]
         if link in vistos:
             continue
         vistos.add(link)
@@ -374,8 +413,9 @@ def main():
 
     for link, t in existentes.items():
         if link not in vistos and t.get("Situação") != "Encerrada":
-            alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje,
-                                             "Notas": "Saiu do edital de Qualificação Profissional da Firjan SENAI."}))
+            nota = (f"Nome do curso completado (no edital vinha cortado): a turma passou para «{renomeadas[link]}»."
+                    if link in renomeadas else "Saiu do edital de Qualificação Profissional da Firjan SENAI.")
+            alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje, "Notas": nota}))
             estado_final[link] = (t.get("Curso", ""), "Encerrada", False)
 
     por_curso = {}

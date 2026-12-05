@@ -611,6 +611,16 @@
    "tipo": "noticias",
    "url": "https://www.teresina.pi.gov.br/",
    "nota": "Desde 5/12/2026 (cobertura T27: Teresina com 1 curso presencial). O GitHub não chega ao site (URLError); no Chrome, a API https://www.teresina.pi.gov.br/wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title responde e é a forma mais rápida de ver as notícias."
+  },
+  {
+   "nome": "Prefeitura de Caxias do Sul – notícias",
+   "local": "BR-RS",
+   "regiao": "Rio Grande do Sul",
+   "cidade": "Caxias do Sul",
+   "entidade": "Prefeitura de Caxias do Sul",
+   "tipo": "noticias",
+   "url": "https://caxias.rs.gov.br/noticias",
+   "nota": "Desde 5/12/2026 (cobertura T27: Caxias do Sul sem cursos presenciais). O GitHub não chega ao site (tempo esgotado); no Chrome a lista abre com os links /noticias/AAAA/MM/…"
   }
  ]
 }

@@ -2,6 +2,7 @@
 
 Unidades e guias só saem com Estado = Publicado, dado pelas rotinas de auditoria ou por uma pessoa.
 """
+import ajuda
 import collections
 import datetime
 import html
@@ -622,6 +623,8 @@ def exportar_dados(base, cfg):
             if texto and texto not in etiquetas:
                 etiquetas[texto] = f
         cursos[-1]["etiquetas"] = [{"texto": k, "frase": v} for k, v in etiquetas.items()]
+        # ajuda de custo, transporte ou alimentação (6/12/2026): a etiqueta diz só o tipo; a frase da fonte vai por baixo
+        cursos[-1]["ajuda_rotulo"] = ajuda.rotulo(cursos[-1].get("ajuda")) if cursos[-1].get("ajuda") else ""
         # Como se distribuem as vagas (regra do responsável, 24/11/2026): sorteio e ordem de inscrição podem entrar, mas
         # quem procura tem de saber. Só com a frase da fonte (evidência ou informação da turma).
         fonte_vagas = " ".join([r.get("Evidência") or ""] + [str(t.get("info") or "") for t in turmas])

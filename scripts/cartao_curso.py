@@ -265,7 +265,7 @@ def cartao(c, turmas, cidades, lugar):
     for f in dict.fromkeys(et.get("frase") for et in c.get("acessibilidade") or [] if et.get("frase")):
         condicoes.append(f"Sobre acessibilidade, a fonte diz: “{e(re.sub(r'[.\\s]+$', '', f))}”")
     if c.get("ajuda") and c.get("ajuda_rotulo"):
-        condicoes.append(f"Sobre a ajuda, a fonte diz: “{e(re.sub(r'[.\s]+$', '', re.sub(r'\s*;;\s*', '; ', c['ajuda'])))}”")
+        condicoes.append(f"Sobre a ajuda, a fonte diz: “{e(re.sub(r'[.;\s]+$', '', re.sub(r'\s*;;\s*', '; ', c['ajuda'])))}”")
     if c.get("gratuidade_comprovada") is False:
         condicoes.append(GRATUIDADE_AVISO)
     desc = ('<p class="descricao">' + ("" if c.get("descricao_origem") == "pagina" else '<span class="rotulo">Em resumo:</span> ')

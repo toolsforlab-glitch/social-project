@@ -183,11 +183,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `gpt_sebrae.py` | à mão (`verificar.yml`) |  | Pergunta única ao GPT (22/11/2026): há alguma página OFICIAL do Sebrae que diga, com todas as letras, que os cursos online da loja (os que a página chama só de “Curso… |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 
-### Módulos comuns (usados pelos outros scripts) (8)
+### Módulos comuns (usados pelos outros scripts) (9)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `base.py` | usado por aprenda_mais.py, arquivar.py, bradesco.py, caminhos_digitais.py… |  | Acesso à base de dados no Google Sheets. |
+| `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
 | `comum.py` | usado por aprenda_mais.py, base.py, bradesco.py, caged.py… | sim | Funções partilhadas pelas rotinas: configuração, ficheiros, Claude e verificação de links. |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
@@ -205,6 +206,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 66 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 31 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 29 |
 
 <!-- mapa:fim -->

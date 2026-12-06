@@ -17,6 +17,7 @@ import os
 import re
 import unicodedata
 
+import cartao_curso
 import paginas_guias
 import seo
 
@@ -153,30 +154,10 @@ def onde_texto(c, cidades):
 
 
 def pagina_aberta(c, hoje, cidades, nav, parecidos):
-    req = [x for x in [c.get("requisitos"),
-                       f"Idade mínima: {c['idade_minima']} anos" if c.get("idade_minima") else "",
-                       f"Escolaridade: {c['escolaridade']}" if c.get("escolaridade") else "",
-                       c.get("renda") if c.get("renda") and not re.search(r"renda|sal[áa]rio", c.get("requisitos") or "", re.I)
-                       else ""] if x]
-    factos = "".join([
-        linha("Situação", e(situacao_texto(c, hoje))),
-        linha("Onde", e(onde_texto(c, cidades))),
-        linha("Duração", e(c.get("duracao"))),
-        linha("Início", e(data_br(c.get("inicio")))),
-        linha("Certificado", e(certificado_texto(c))),
-        linha("Para quem", e(c.get("exclusivo_para"))),
-        linha("Requisitos", "<br>".join(e(x) for x in req)),
-        linha("Documentos", e(c.get("documentos"))),
-        linha("Ajuda de custo ou transporte", e(c.get("ajuda"))),
-        linha("Vagas", e(VAGAS.get(c.get("vagas"), c.get("vagas")))),
-    ])
-    aviso = f'<p class="aviso">{e(AVISO_GRATUIDADE)}</p>' if c.get("gratuidade_comprovada") is False else ""
-    desc = f"<p>{e(c.get('descricao'))}</p>" if c.get("descricao") else ""
-    return (f"<h1>{e(c.get('titulo'))}</h1>\n<p class=\"meta\">{e(c.get('entidade'))}"
-            + ("" if c.get("gratuidade_comprovada") is False else " · Gratuito") + "</p>\n"
-            + aviso + desc + f"<dl class=\"factos-curso\">{factos}</dl>\n" + turmas_html(c, hoje) + como_inscrever_html(c, hoje)
-            + f'<p class="nota-pagina">Verificado em {e(data_br(c.get("verificado_em")))}. Confirme sempre na página oficial '
-              "antes de ir.</p>\n" + nav + parecidos)
+    # 6/12/2026 (pedido do responsável): o mesmo cartão da lista de cursos (cartao_curso.py), escrito no HTML
+    turmas = [t for t in c.get("turmas") or [] if not (t.get("prazo") and t["prazo"] < hoje)]
+    lugar = onde_texto(c, cidades).split(": ", 1)[-1] if c.get("modalidade") != "online" else ""
+    return (cartao_curso.cartao(c, turmas, cidades, lugar) + nav + parecidos)
 
 
 def pagina_encerrada(info, nav, parecidos):

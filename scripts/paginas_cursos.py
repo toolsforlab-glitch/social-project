@@ -112,7 +112,12 @@ def como_inscrever_html(c, hoje=""):
     # quando a oferta só existe num edital em PDF (sem página própria do curso), o botão leva ao edital
     pdfs = {str(t.get("link") or "").split("#")[0] for t in turmas if ".pdf" in str(t.get("link") or "").lower()}
     pdf = next(iter(pdfs)) if len(pdfs) == 1 and destino.get("tipo") == "pdf" and not c.get("pagina_propria") else ""
-    if nota:
+    if pdf.startswith("http"):
+        # 6/12/2026: a página do curso no catálogo da entidade não fala da gratuidade nem das turmas do edital
+        # (decisão do responsável: o link tem de prometer o que a nossa página diz), por isso o botão leva ao edital
+        partes.append(f"<p>As vagas gratuitas, as turmas e a forma de inscrição estão no edital oficial. No PDF, procure "
+                      f"«{e(c.get('titulo'))}» na tabela de vagas, perto do fim.</p>")
+    elif nota:
         partes.append(f"<p>{e(nota)}</p>")
     elif procurar and destino.get("tipo") == "lista":
         partes.append(f"<p>O link abre uma lista geral: nela, procure «{e(procurar)}».</p>")

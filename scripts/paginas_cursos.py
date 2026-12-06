@@ -88,7 +88,8 @@ def turmas_html(c, hoje):
         extra = [x for x in [f"Endereço: {endereco}" if endereco else "", f"Telefone: {loc['telefone']}" if loc.get("telefone") else "",
                              f"Escolaridade: {t['escolaridade']}" if t.get("escolaridade") else "",
                              f"Idade mínima: {t['idade_minima']} anos" if t.get("idade_minima") else "",
-                             f"Documentos: {t['documentos']}" if t.get("documentos") else ""] if x]
+                             f"Documentos: {t['documentos']}" if t.get("documentos") else "",
+                             f"Como se inscrever: {t['info']}" if t.get("info") else ""] if x]
         link = (f' <a href="{e(t["link"])}" rel="noopener">Página oficial da turma</a>'
                 if str(t.get("link") or "").startswith("http") and ".pdf" not in str(t.get("link")).lower() else "")
         linhas.append(f"<li><strong>{e(' – '.join(partes) or 'Turma')}</strong>: {e(' · '.join(info))}.{link}"
@@ -96,21 +97,35 @@ def turmas_html(c, hoje):
     return ("<h2>Turmas</h2><ul class=\"turmas-estaticas\">" + "".join(linhas) + "</ul>") if linhas else ""
 
 
-def como_inscrever_html(c):
+def como_inscrever_html(c, hoje=""):
     passos = [p for p in c.get("como_me_inscrever") or [] if p]
-    nota = (c.get("destino") or {}).get("nota") or ""
-    procurar = (c.get("destino") or {}).get("procurar") or ""
+    turmas = [t for t in c.get("turmas") or [] if not (t.get("prazo") and hoje and t["prazo"] < hoje)]
+    destino = c.get("destino") or next((t.get("destino") for t in turmas if t.get("destino")), None) or {}
+    nota = destino.get("nota") or ""
+    procurar = destino.get("procurar") or ""
     partes = []
     if passos:
         partes.append("<ol>" + "".join(f"<li>{e(p)}</li>" for p in passos) + "</ol>")
+    elif any(t.get("info") for t in turmas):
+        # 6/12/2026: a inscrição de cada turma (presencial na unidade, pela internet…) está na lista de turmas acima
+        partes.append("<p>Veja em cada turma, acima, onde e como fazer a inscrição.</p>")
+    # quando a oferta só existe num edital em PDF (sem página própria do curso), o botão leva ao edital
+    pdfs = {str(t.get("link") or "").split("#")[0] for t in turmas if ".pdf" in str(t.get("link") or "").lower()}
+    pdf = next(iter(pdfs)) if len(pdfs) == 1 and destino.get("tipo") == "pdf" and not c.get("pagina_propria") else ""
     if nota:
         partes.append(f"<p>{e(nota)}</p>")
-    elif procurar and (c.get("destino") or {}).get("tipo") == "lista":
+    elif procurar and destino.get("tipo") == "lista":
         partes.append(f"<p>O link abre uma lista geral: nela, procure «{e(procurar)}».</p>")
     url = c.get("url") or ""
-    if url.startswith("http"):
+    if pdf.startswith("http"):
+        partes.append(f'<p><a class="botao" href="{e(pdf)}" rel="noopener">Abrir o edital oficial (PDF)</a>'
+                      + (f' <a href="{e(url)}" rel="noopener">Página dos editais</a>' if url.startswith("http") else "") + "</p>")
+    elif url.startswith("http"):
         partes.append(f'<p><a class="botao" href="{e(url)}" rel="noopener">Ir para a página oficial</a></p>')
     return "<h2>Como se inscrever</h2>" + "".join(partes) if partes else ""
+
+
+VAGAS = {"ordem": "Por ordem de inscrição: inscreva-se cedo", "sorteio": "Por sorteio entre os inscritos"}
 
 
 def onde_texto(c, cidades):
@@ -136,13 +151,13 @@ def pagina_aberta(c, hoje, cidades, nav, parecidos):
         linha("Requisitos", "<br>".join(e(x) for x in req)),
         linha("Documentos", e(c.get("documentos"))),
         linha("Ajuda de custo ou transporte", e(c.get("ajuda"))),
-        linha("Vagas", e(c.get("vagas"))),
+        linha("Vagas", e(VAGAS.get(c.get("vagas"), c.get("vagas")))),
     ])
     aviso = f'<p class="aviso">{e(AVISO_GRATUIDADE)}</p>' if c.get("gratuidade_comprovada") is False else ""
     desc = f"<p>{e(c.get('descricao'))}</p>" if c.get("descricao") else ""
     return (f"<h1>{e(c.get('titulo'))}</h1>\n<p class=\"meta\">{e(c.get('entidade'))}"
             + ("" if c.get("gratuidade_comprovada") is False else " · Gratuito") + "</p>\n"
-            + aviso + desc + f"<dl class=\"factos-curso\">{factos}</dl>\n" + turmas_html(c, hoje) + como_inscrever_html(c)
+            + aviso + desc + f"<dl class=\"factos-curso\">{factos}</dl>\n" + turmas_html(c, hoje) + como_inscrever_html(c, hoje)
             + f'<p class="nota-pagina">Verificado em {e(data_br(c.get("verificado_em")))}. Confirme sempre na página oficial '
               "antes de ir.</p>\n" + nav + parecidos)
 

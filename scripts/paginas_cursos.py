@@ -73,6 +73,15 @@ def certificado_texto(c):
     return {"gratuito": "Certificado gratuito", "sem certificado": "Sem certificado"}.get(c.get("certificado"), "Não informado")
 
 
+def maiuscula(s):
+    return s[:1].upper() + s[1:]
+
+
+def sem_prerequisito(texto):
+    """Tira do texto de inscrição o «Pré-requisito: …» quando a escolaridade e a idade já aparecem em linhas próprias."""
+    return re.sub(r"\s*Pr[ée]-requisito:.*$", "", texto or "").strip()
+
+
 def turmas_html(c, hoje):
     linhas = []
     for t in c.get("turmas") or []:
@@ -89,10 +98,13 @@ def turmas_html(c, hoje):
                              f"Escolaridade: {t['escolaridade']}" if t.get("escolaridade") else "",
                              f"Idade mínima: {t['idade_minima']} anos" if t.get("idade_minima") else "",
                              f"Documentos: {t['documentos']}" if t.get("documentos") else "",
-                             f"Como se inscrever: {t['info']}" if t.get("info") else ""] if x]
+                             f"Como se inscrever: {sem_prerequisito(t['info']) if (t.get('escolaridade') or t.get('idade_minima')) else t['info']}"
+                             if t.get("info") else ""] if x]
         link = (f' <a href="{e(t["link"])}" rel="noopener">Página oficial da turma</a>'
                 if str(t.get("link") or "").startswith("http") and ".pdf" not in str(t.get("link")).lower() else "")
-        linhas.append(f"<li><strong>{e(' – '.join(partes) or 'Turma')}</strong>: {e(' · '.join(info))}.{link}"
+        # 6/12/2026 (pedido do responsável): o nome da turma numa linha própria e espaço entre as turmas (estilo.css)
+        linhas.append(f"<li><strong>{e(' – '.join(partes) or 'Turma')}</strong><br>{e(maiuscula(' · '.join(info)))}"
+                      f"{'.' if info else ''}{link}"
                       + ("<br>" + "<br>".join(e(x) for x in extra) if extra else "") + "</li>")
     return ("<h2>Turmas</h2><ul class=\"turmas-estaticas\">" + "".join(linhas) + "</ul>") if linhas else ""
 

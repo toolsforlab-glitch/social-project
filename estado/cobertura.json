@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 30
+   "cursos_presenciais": 29
   },
   {
    "posicao": 9,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 12
   },
   {
    "posicao": 51,
@@ -364,7 +364,7 @@
    "cidade": "Macapá",
    "uf": "AP",
    "populacao": 442933,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 53,
@@ -525,7 +525,7 @@
    "cidade": "Franca",
    "uf": "SP",
    "populacao": 352536,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 76,

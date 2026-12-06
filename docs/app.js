@@ -1104,6 +1104,8 @@
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
       // com turmas, os documentos são os de cada turma
       var levarCurso = c.documentos && !temTurmas ? levarHtml(c.documentos) : "";
+      // Atenção (6/12/2026): as páginas fixas de cada curso usam uma cópia deste cartão em scripts/cartao_curso.py;
+      // uma mudança aqui (texto, ordem, classes) tem de ser feita também lá.
       // O título nunca é uma ligação (igual em todos os cursos): para ir ao site oficial usam-se os botões,
       // que dizem para onde levam.
       return '<li class="curso" id="' + idCartao(c, i) + '"><h2>' + esc(c.titulo) + "</h2>" + ouvirHtml() +

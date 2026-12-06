@@ -302,8 +302,8 @@
    "data": "2026-12-11",
    "titulo": "Analytics: marcar «chegada_partilhada» como evento principal",
    "tarefa": "No Google Analytics da conta tools.for.lab (propriedade «Projeto Social - site»), em Administrador → Exibição de dados → Eventos → aba «Eventos recentes», ver se já aparece o evento chegada_partilhada (visitas que chegam por uma lista partilhada na página «Para quem encaminha»). Se aparecer, clicar na estrela para o marcar como evento principal (autorizado pelo responsável a 4/12/2026). Se ainda não aparecer, adiar uma semana (até 31/01/2027).",
-   "feito": "",
-   "notas": "2026-12-04: abrir_inscricao e encaminhar_botao já marcados como principais; este só pode ser marcado depois de acontecer pela primeira vez.",
+   "feito": "2026-12-06",
+   "notas": "2026-12-04: abrir_inscricao e encaminhar_botao já marcados como principais; este só pode ser marcado depois de acontecer pela primeira vez. | Marcado como evento principal a 6/12/2026, com autorização do responsável (Administrador → Exibição de dados → Eventos → Eventos recentes → estrela).",
    "precisa_do_responsavel": false
   },
   {

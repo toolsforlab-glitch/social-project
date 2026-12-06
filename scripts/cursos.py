@@ -3,6 +3,7 @@ e a rotina confirma que o link abre antes de o acrescentar à folha."""
 import datetime
 import difflib
 import hashlib
+import json
 import os
 import re
 import sys
@@ -234,23 +235,57 @@ def _marcas(entidade):
     return {p for p in re.findall(r"[a-zà-ú]{4,}", (entidade or "").lower()) if p not in _GENERICAS}
 
 
-# Pesquisas que quase não trazem cursos (medido em 30/11/2026: 6 dos 34 cursos novos em mais de metade do custo):
-# correm em rodízio, metade dos estados em cada pesquisa quinzenal, ou seja, uma vez por mês em cada estado
-# (decisão do responsável, 30/11/2026).
-RODIZIO = ("pcd", "idades", "igrejas-ongs", "publicos-prioritarios")
+# Frequência de cada pesquisa (decisão do responsável, 5/12/2026: «o que atualiza com mais frequência e traz novidades
+# fica quinzenal; o mais vazio e esparso, mensal»). Substitui o rodízio fixo de 30/11/2026.
+# - quinzenal: a pesquisa trouxe cursos novos numa das 2 últimas corridas;
+# - mensal: não trouxe nada em 2 corridas seguidas; sem histórico, os tipos de baixo rendimento medidos de 15/11 a 30/11
+#   (PcD, idades, igrejas e ONGs, públicos prioritários, mulheres, LGBTQIA+, igualdade racial, Sistema S, interior,
+#   universidades: 0,0 a 0,2 cursos por corrida, contra 0,5 a 1,1 das notícias, das prefeituras e dos cursos on-line).
+# As mensais correm em metade das corridas quinzenais (metade fixa pelo nome da pesquisa), ou seja, uma vez por mês.
+# Uma pesquisa mensal que volte a trazer cursos passa sozinha a quinzenal.
+RENDIMENTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "pesquisas_rendimento.json")
+BAIXO_RENDIMENTO = ("pcd", "idades", "igrejas-ongs", "publicos-prioritarios", "mulheres", "lgbtqia", "igualdade-racial",
+                    "sistema-s", "interior", "ifce-universidades")
 
 
-def rodizio(tarefas, hoje=None):
+def ler_rendimento():
+    try:
+        return json.load(open(RENDIMENTO, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"pesquisas": {}}
+
+
+def frequencia(tid, historico):
+    ultimas = historico.get(tid, [])
+    if any(n > 0 for _, n in ultimas[-2:]):
+        return "quinzenal"
+    if len(ultimas) >= 2:
+        return "mensal"
+    tipo = tid.split("-", 1)[1] if "-" in tid else tid
+    return "mensal" if tipo in BAIXO_RENDIMENTO else "quinzenal"
+
+
+def rodizio(tarefas, hoje=None, historico=None):
     hoje = hoje or datetime.date.today()
+    historico = ler_rendimento()["pesquisas"] if historico is None else historico
     vez = (hoje.toordinal() // 14) % 2
-    estados = sorted({t["id"].split("-", 1)[0] for t in tarefas
-                      if re.fullmatch(r"[a-z]{2}-(" + "|".join(RODIZIO) + ")", t["id"])})
-    desta_vez = {e for i, e in enumerate(estados) if i % 2 == vez}
-    fora = [t["id"] for t in tarefas if re.fullmatch(r"[a-z]{2}-(" + "|".join(RODIZIO) + ")", t["id"])
-            and t["id"].split("-", 1)[0] not in desta_vez]
+    mensais = [t["id"] for t in tarefas if frequencia(t["id"], historico) == "mensal"]
+    fora = [i for i in mensais if int(hashlib.sha1(i.encode()).hexdigest(), 16) % 2 != vez]
+    print(f"Frequência: {len(tarefas) - len(mensais)} pesquisas quinzenais e {len(mensais)} mensais "
+          f"({len(mensais) - len(fora)} correm desta vez).")
     if fora:
-        print(f"Rodízio mensal: ficam para a próxima pesquisa {len(fora)} pesquisas ({', '.join(fora)}).")
+        print(f"Mensais que ficam para a próxima: {', '.join(fora)}.")
     return [t for t in tarefas if t["id"] not in fora]
+
+
+def guardar_rendimento(resultados, hoje_txt):
+    dados = ler_rendimento()
+    for tid, n in resultados.items():
+        lista = [x for x in dados["pesquisas"].get(tid, []) if x[0] != hoje_txt] + [[hoje_txt, n]]
+        dados["pesquisas"][tid] = lista[-4:]
+    dados["pesquisas"] = dict(sorted(dados["pesquisas"].items()))
+    with open(RENDIMENTO, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=1)
 
 
 def main():
@@ -276,6 +311,7 @@ def main():
 
     hoje_txt = hoje_iso()
     novos, alteracoes, falhas, custo_total, pesquisas_web = [], [], 0, 0.0, 0
+    resultados = {}
     for t in tarefas:
         dominios = cfg["dominios"].get(t["local"], [])
         if not dominios:
@@ -296,6 +332,7 @@ def main():
         custo_total += custo
         pesquisas_web += uso.get("pesquisas_web", 0)
         lista = extrair_json(texto)
+        resultados[t["id"]] = 0
         if not isinstance(lista, list):
             print(f"  Sem JSON válido. Fim da resposta: {texto[-400:]!r}")
             continue
@@ -339,6 +376,7 @@ def main():
             existentes["por_id"][curso["ID"]] = curso
             existentes["por_link"].setdefault(curso["Link"], []).append(curso)
             existentes["todos"].append(curso)
+            resultados[t["id"]] += 1
             print(f"  + [{curso['Estado']}] {curso['Título']} — {curso['Entidade']}")
 
     # expirar: inscrições passadas, ou cursos da rotina que deixaram de aparecer há muito tempo
@@ -364,6 +402,8 @@ def main():
     base.atualizar(ABA, alteracoes)
     base.acrescentar(ABA, novos)
     base.guardar()
+    if resultados:
+        guardar_rendimento(resultados, hoje_txt)
     print(f"\nResumo: {len(novos)} novos, {expirados} expirados.")
     print(f"Pesquisas web: {pesquisas_web} | custo estimado: {round(custo_total, 3)} USD")
     return 1 if tarefas and falhas == len(tarefas) else 0

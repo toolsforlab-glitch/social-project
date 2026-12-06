@@ -67,6 +67,8 @@ jobs:
         # Quinzenal desde 30/11/2026 (decisão do responsável, para baixar o custo da API): nas corridas agendadas, a
         # pesquisa só corre se a última pesquisa completa foi há 13 dias ou mais (estado/pesquisa_quinzenal.json).
         # Os outros passos da rotina continuam semanais. Uma corrida manual com tarefas escolhidas corre sempre.
+        # Desde 5/12/2026, dentro de cada pesquisa quinzenal, as pesquisas sem cursos novos nas 2 últimas corridas correm
+        # só uma vez por mês (cursos.py, «frequencia»; histórico em estado/pesquisas_rendimento.json).
         run: |
           cd scripts
           if [ -z "$TAREFAS" ] && [ "$EVENTO" = "schedule" ]; then

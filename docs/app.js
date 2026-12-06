@@ -1087,8 +1087,8 @@
       }
       (c.etiquetas || []).forEach(function (e) { factos.push(marca("publico", e.texto, "marca:pub:" + e.texto)); });
       (c.acessibilidade || []).forEach(function (e) { factos.push(marca("acessivel", e.texto, "marca:acc:" + e.texto)); });
-      if (c.ajuda && !/^n[aã]o/i.test(c.ajuda)) factos.push(marca("bom", c.ajuda, "facilita:ajuda"));
-      else if (c.ajuda) factos.push('<span class="bom">' + esc(c.ajuda) + "</span>");
+      // ajuda de custo (6/12/2026): a etiqueta diz só o tipo de ajuda; a frase da fonte vai em «condicoes», por baixo
+      if (c.ajuda && c.ajuda_rotulo) factos.push(marca("bom", c.ajuda_rotulo, "facilita:ajuda"));
       if (c.duracao) factos.push(esc(c.duracao));
       var factosHtml = factos.map(function (f) {
         var mf = f.match(/^<span class="(\w+)" data-filtro="([^"]*)">(.*)<\/span>$/);
@@ -1101,6 +1101,7 @@
       (c.etiquetas || []).forEach(function (e) { condicoes.push("Sobre as vagas, a fonte diz: “" + esc(e.frase.replace(/[.\s]+$/, "")) + "”"); });
       var frasesAcess = (c.acessibilidade || []).map(function (e) { return e.frase; }).filter(function (f, i, a) { return a.indexOf(f) === i; });
       frasesAcess.forEach(function (f) { condicoes.push("Sobre acessibilidade, a fonte diz: “" + esc(f.replace(/[.\s]+$/, "")) + "”"); });
+      if (c.ajuda && c.ajuda_rotulo) condicoes.push("Sobre a ajuda, a fonte diz: “" + esc(String(c.ajuda).replace(/\s*;;\s*/g, "; ").replace(/[.;\s]+$/, "")) + "”");
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
       // com turmas, os documentos são os de cada turma
       var levarCurso = c.documentos && !temTurmas ? levarHtml(c.documentos) : "";

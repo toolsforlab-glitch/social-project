@@ -244,7 +244,8 @@
    "titulo": "Chave Pix do site",
    "tarefa": "Lembrar o responsável: decidir a chave Pix para «Como apoiar o site» (de preferência uma chave aleatória ou de CNPJ/associação, não o CPF nem o e-mail pessoal). Ele passa a chave no chat; o Claude põe-na na aba «Configuração» (pix) e publica. Repetir o lembrete no relatório até ele decidir.",
    "precisa_do_responsavel": true,
-   "feito": ""
+   "feito": "2026-12-01",
+   "notas": "Chave aleatória publicada a 1/12/2026 (config.json «pix», commit 8b9024ca2; aparece na página Sobre). O item tinha ficado sem marcar como feito; o responsável voltou a passar a mesma chave a 5/12."
   },
   {
    "data": "2026-11-30",

@@ -2418,7 +2418,10 @@
 "ultimo": "2026-12-01"
 },
 "curso-artesanato-bonecos-de-pano-c-107e499c.html": {
-"cidades": [],
+"cidades": [
+"Não-me-toque",
+"Boa Vista do Incra"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-107e499c",
@@ -2429,11 +2432,12 @@
 "emprego"
 ],
 "titulo": "Artesanato - Bonecos de Pano",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-artesanato-bordados-a-mao-c-ac7e2e17.html": {
 "cidades": [
-"Quaraí"
+"Fortaleza dos Valos",
+"Campina das Missões"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -2445,7 +2449,7 @@
 "emprego"
 ],
 "titulo": "Artesanato - Bordados a Mão",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-07"
 },
 "curso-artesanato-com-cabaca-utilitarios-e-decorativos-c-b14ee0d2.html": {
 "cidades": [],
@@ -2608,7 +2612,12 @@
 "ultimo": "2026-12-06"
 },
 "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html": {
-"cidades": [],
+"cidades": [
+"Salto do Jacuí",
+"Canela",
+"Jóia",
+"Parobé"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-bb4c31f3",
@@ -2619,7 +2628,7 @@
 "emprego"
 ],
 "titulo": "Artesanato - Confecção Básica do Vestuário Feminino",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-07"
 },
 "curso-artesanato-de-bordado-c-2c222651.html": {
 "cidades": [
@@ -2932,7 +2941,11 @@
 },
 "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html": {
 "cidades": [
-"Ibarama"
+"Ibarama",
+"Giruá",
+"Nonoai",
+"São Paulo das Missões",
+"São Miguel das Missões"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -2948,7 +2961,8 @@
 },
 "curso-artesanato-macrame-c-e74a1bf1.html": {
 "cidades": [
-"Muitos Capões"
+"Muitos Capões",
+"Alecrim"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -2963,7 +2977,11 @@
 "ultimo": "2026-12-07"
 },
 "curso-artesanato-material-reciclavel-c-54124ea4.html": {
-"cidades": [],
+"cidades": [
+"Bossoroca",
+"Trindade do Sul",
+"Boa Vista do Cadeado"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-54124ea4",
@@ -2974,10 +2992,14 @@
 "emprego"
 ],
 "titulo": "Artesanato - Material Reciclável",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html": {
-"cidades": [],
+"cidades": [
+"Esmeralda",
+"Salto do Jacuí",
+"Independência"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-27155593",
@@ -2988,7 +3010,7 @@
 "emprego"
 ],
 "titulo": "Artesanato - Patchwork - Unindo Retalhos de Tecidos",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-artesanato-porongo-c-828a21b0.html": {
 "cidades": [
@@ -3007,7 +3029,12 @@
 "ultimo": "2026-11-30"
 },
 "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html": {
-"cidades": [],
+"cidades": [
+"Coronel Barros",
+"Fortaleza dos Valos",
+"Novo Tiradentes",
+"Porto Vera Cruz"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-8edf0b74",
@@ -3018,7 +3045,7 @@
 "emprego"
 ],
 "titulo": "Artesanato - Tingimento e Pintura em Tecido",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-artesao-de-pintura-em-tecido-c-cbe32479.html": {
 "cidades": [
@@ -5032,9 +5059,7 @@
 "curso-basico-de-plantas-medicinais-condimentares-e-aromaticas-c-43f56df0.html": {
 "cidades": [
 "Palmitinho",
-"Gravataí",
-"Esmeralda",
-"Nonoai"
+"Esmeralda"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -5448,8 +5473,13 @@
 },
 "curso-bolachas-e-salgados-caseiros-c-00e37194.html": {
 "cidades": [
+"Triunfo",
 "Três de Maio",
-"Camaquã"
+"Sananduva",
+"Camaquã",
+"Tapera",
+"Ibirubá",
+"Nonoai"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -5653,7 +5683,7 @@
 },
 "curso-bovinocultura-de-leite-casqueamento-c-5dc12f42.html": {
 "cidades": [
-"Fernandopolis"
+"Ouroeste"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
@@ -6495,7 +6525,6 @@
 },
 "curso-caminhada-campestre-c-9b08acad.html": {
 "cidades": [
-"Itapolis",
 "Luiz Antonio",
 "Sales Oliveira",
 "Santa Rosa de Viterbo"
@@ -12709,6 +12738,7 @@
 },
 "curso-drones-na-agricultura-presencial-c-25346660.html": {
 "cidades": [
+"Bento Gonçalves",
 "Rio Grande"
 ],
 "desde": "2026-11-30",
@@ -12939,6 +12969,22 @@
 ],
 "titulo": "Educação Ambiental",
 "ultimo": "2026-11-24"
+},
+"curso-educacao-ambiental-c-2b6d90fa.html": {
+"cidades": [
+"Santo Augusto"
+],
+"desde": "2026-12-07",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-2b6d90fa",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Educação Ambiental",
+"ultimo": "2026-12-07"
 },
 "curso-educacao-ambiental-c-4d796aad.html": {
 "cidades": [
@@ -19436,6 +19482,7 @@
 },
 "curso-inclusao-digital-rural-windows-kit-movel-c-e7879dec.html": {
 "cidades": [
+"Cambará do Sul",
 "Itacurubi"
 ],
 "desde": "2026-11-30",
@@ -21846,7 +21893,8 @@
 },
 "curso-jardinagem-c-c6484219.html": {
 "cidades": [
-"Barra do Ribeiro"
+"Barra do Ribeiro",
+"São Pedro do Sul"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -21947,6 +21995,7 @@
 "curso-jardineiro-implantacao-do-jardim-c-4dc5f89f.html": {
 "cidades": [
 "Sorocaba",
+"Sao Sebastiao da Grama",
 "Rancharia"
 ],
 "desde": "2026-11-30",
@@ -26091,7 +26140,8 @@
 },
 "curso-motivacao-de-equipes-c-a641e1aa.html": {
 "cidades": [
-"Itapolis"
+"Itapolis",
+"Pontal"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
@@ -27292,7 +27342,6 @@
 },
 "curso-operacao-de-colheitadeira-automotriz-soja-c-cb6623de.html": {
 "cidades": [
-"Ipua",
 "Ituverava"
 ],
 "desde": "2026-11-30",
@@ -27305,7 +27354,7 @@
 "emprego"
 ],
 "titulo": "Operação de colheitadeira automotriz - Soja",
-"ultimo": "2026-12-02"
+"ultimo": "2026-12-07"
 },
 "curso-operacao-de-drones-c-c0457849.html": {
 "cidades": [
@@ -27514,6 +27563,7 @@
 "Suzanapolis",
 "Borborema",
 "Cedral",
+"Aracoiaba da Serra",
 "Bebedouro",
 "Buri",
 "Campinas",
@@ -28903,9 +28953,8 @@
 },
 "curso-panificacao-caseira-c-e73b0a46.html": {
 "cidades": [
-"Marques de Souza",
-"Maçambará",
-"Rosário do Sul"
+"Ijuí",
+"Porto Lucena"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -28917,7 +28966,7 @@
 "emprego"
 ],
 "titulo": "Panificação Caseira",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-07"
 },
 "curso-panificacao-rural-c-3ee976fe.html": {
 "cidades": [
@@ -30417,8 +30466,8 @@
 },
 "curso-ppsc-alimentacao-saudavel-c-3b991dbf.html": {
 "cidades": [
-"Aracoiaba da Serra",
 "Tapirai",
+"Aracoiaba da Serra",
 "Valentim Gentil",
 "Conchal"
 ],
@@ -30497,7 +30546,7 @@
 "curso-ppsc-primeiros-socorros-c-5cb555d3.html": {
 "cidades": [
 "Cajuru",
-"Cananeia",
+"Ilha Comprida",
 "Castilho"
 ],
 "desde": "2026-11-30",
@@ -31795,6 +31844,7 @@
 "curso-processamento-caseiro-de-mandioca-c-cc1fcae0.html": {
 "cidades": [
 "Macaubal",
+"Santa Fe do Sul",
 "Ibitinga",
 "Sao Jose do Rio Pardo"
 ],
@@ -31847,7 +31897,7 @@
 },
 "curso-processamento-caseiro-de-paes-c-6c29f8e4.html": {
 "cidades": [
-"Santo Anastacio",
+"Ribeirao dos Indios",
 "Bernardino de Campos"
 ],
 "desde": "2026-11-30",
@@ -31867,6 +31917,7 @@
 "Cajuru",
 "Bauru",
 "Iracemapolis",
+"Jaborandi",
 "Duartina",
 "Barretos"
 ],
@@ -31906,7 +31957,8 @@
 "Quata",
 "Rinopolis",
 "Avare",
-"Marilia"
+"Marilia",
+"Emilianopolis"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
@@ -31925,6 +31977,7 @@
 "Bofete",
 "Pilar do Sul",
 "Garca",
+"Charqueada",
 "Nuporanga",
 "Santa Rita do Passa Quatro",
 "Aracatuba",
@@ -31948,7 +32001,7 @@
 "curso-processamento-caseiro-de-soja-c-a7dcebab.html": {
 "cidades": [
 "Candido Mota",
-"Jacarei"
+"Colina"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
@@ -31981,6 +32034,7 @@
 },
 "curso-processamento-caseiro-do-amendoim-c-53481524.html": {
 "cidades": [
+"Santo Anastacio",
 "Lorena"
 ],
 "desde": "2026-11-30",
@@ -32029,7 +32083,9 @@
 "ultimo": "2026-12-07"
 },
 "curso-processamento-caseiro-do-tomate-c-f48a866f.html": {
-"cidades": [],
+"cidades": [
+"Sao Jose dos Campos"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
 "id": "C-f48a866f",
@@ -32040,7 +32096,7 @@
 "emprego"
 ],
 "titulo": "Processamento caseiro do tomate",
-"ultimo": "2026-11-29"
+"ultimo": "2026-12-07"
 },
 "curso-processamento-de-carne-de-frango-c-24ff44e7.html": {
 "cidades": [
@@ -32111,7 +32167,8 @@
 },
 "curso-processamento-de-frutas-c-a695c575.html": {
 "cidades": [
-"Humaitá"
+"Palmeira das Missões",
+"Pelotas"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -32154,7 +32211,9 @@
 "ultimo": "2026-11-24"
 },
 "curso-processamento-de-peixes-c-2c43df96.html": {
-"cidades": [],
+"cidades": [
+"Pejuçara"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-2c43df96",
@@ -32165,7 +32224,7 @@
 "emprego"
 ],
 "titulo": "Processamento de Peixes",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-processamento-de-queijos-de-massa-crua-semi-cozida-e-cozida-c-9cbab7b8.html": {
 "cidades": [
@@ -32404,7 +32463,10 @@
 "ultimo": "2026-12-07"
 },
 "curso-producao-caseira-da-mandioca-e-seus-derivados-c-7b5ffe2c.html": {
-"cidades": [],
+"cidades": [
+"Canguçu",
+"Santa Tereza"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-7b5ffe2c",
@@ -32415,7 +32477,7 @@
 "emprego"
 ],
 "titulo": "Produção Caseira da Mandioca e Seus Derivados",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-07"
 },
 "curso-producao-caseira-de-massas-para-congelamento-c-f4d0d36d.html": {
 "cidades": [
@@ -32455,7 +32517,8 @@
 },
 "curso-producao-de-alimentos-a-base-de-arroz-e-derivados-c-55e2e239.html": {
 "cidades": [
-"Mostardas"
+"Nonoai",
+"Júlio de Castilhos"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -32467,7 +32530,7 @@
 "emprego"
 ],
 "titulo": "Produção de Alimentos a Base de Arroz e Derivados",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-07"
 },
 "curso-producao-de-alimentos-em-sistemas-organicos-c-7e100529.html": {
 "cidades": [],
@@ -35757,6 +35820,7 @@
 "curso-seguranca-no-uso-correto-de-agrotoxicos-nr-31-7-c-963b6847.html": {
 "cidades": [
 "Guara",
+"Sao Miguel Arcanjo",
 "Bocaina",
 "Gaviao Peixoto"
 ],
@@ -35786,7 +35850,7 @@
 "emprego"
 ],
 "titulo": "Segurança no uso correto de agrotóxicos - Nr 31. 7 (reciclagem)",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-07"
 },
 "curso-seguranca-no-uso-de-epis-para-aplicacao-de-defensivos-agrico-c-59432366.html": {
 "cidades": [],
@@ -36000,8 +36064,7 @@
 },
 "curso-seleiro-c-e353eca1.html": {
 "cidades": [
-"Iacri",
-"Dois Corregos"
+"Iacri"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
@@ -36644,8 +36707,10 @@
 },
 "curso-soldador-rural-basico-c-cdb3a5fd.html": {
 "cidades": [
+"General Câmara",
 "Cambará do Sul",
-"São Francisco de Assis"
+"São Francisco de Assis",
+"Ibirubá"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -36662,6 +36727,7 @@
 "curso-soldagem-a-arco-eletrico-com-eletrodo-revestido-c-f24e3d41.html": {
 "cidades": [
 "Pederneiras",
+"Pirassununga",
 "Serra Azul",
 "Maracai",
 "Itariri"
@@ -39686,8 +39752,16 @@
 "cidades": [
 "São Luiz Gonzaga",
 "Tenente Portela",
+"Paraíso do Sul",
+"Pinheiro Machado",
+"Uruguaiana",
+"Canguçu",
+"Selbach",
+"Ijuí",
+"Santo Augusto",
 "Catuípe",
-"Uruguaiana"
+"Bozano",
+"Caiçara"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",

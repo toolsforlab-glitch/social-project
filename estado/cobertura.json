@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 71
+   "cursos_presenciais": 61
   },
   {
    "posicao": 2,
@@ -28,7 +28,7 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 5,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 29
+   "cursos_presenciais": 28
   },
   {
    "posicao": 9,
@@ -77,7 +77,7 @@
    "cidade": "Porto Alegre",
    "uf": "RS",
    "populacao": 1332845,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 12,
@@ -196,21 +196,21 @@
    "cidade": "Uberlândia",
    "uf": "MG",
    "populacao": 713224,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 29,
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 4
   },
   {
    "posicao": 30,
    "cidade": "São José dos Campos",
    "uf": "SP",
    "populacao": 697054,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 31,
@@ -238,7 +238,7 @@
    "cidade": "Joinville",
    "uf": "SC",
    "populacao": 616317,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 1
   },
   {
    "posicao": 35,
@@ -259,21 +259,21 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 38,
    "cidade": "Juiz de Fora",
    "uf": "MG",
    "populacao": 540756,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 39,
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 40,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 46,
@@ -350,14 +350,14 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 9
   },
   {
    "posicao": 51,
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 52,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 57,
@@ -406,7 +406,7 @@
    "cidade": "Montes Claros",
    "uf": "MG",
    "populacao": 414240,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 59,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 9
   },
   {
    "posicao": 62,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 3
   },
   {
    "posicao": 73,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 82,
@@ -623,7 +623,7 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 90,

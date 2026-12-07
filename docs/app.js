@@ -548,6 +548,68 @@
     return String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   }
 
+  // «Você quis dizer…?» (pedido do responsável, 7/12/2026): quando a busca não acha nada, sugerir a palavra dos cursos
+  // mais parecida com a digitada («estelica» → «estética», «andaima» → «andaime»). Só sugere, nunca troca sozinha.
+  // Distância de edição: até 1 letra nas palavras de 4 a 8 letras, até 2 nas de 9 ou mais; menos de 4 letras, nada
+  // («andaima» com 2 dava «anima»). A sugestão só aparece se der algum curso com os filtros escolhidos.
+  function distancia(a, b, limite) {
+    if (Math.abs(a.length - b.length) > limite) return limite + 1;
+    var ant = [], i, j;
+    for (j = 0; j <= b.length; j++) ant.push(j);
+    for (i = 1; i <= a.length; i++) {
+      var cur = [i], menor = i;
+      for (j = 1; j <= b.length; j++) {
+        cur.push(Math.min(ant[j] + 1, cur[j - 1] + 1, ant[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+        if (cur[j] < menor) menor = cur[j];
+      }
+      if (menor > limite) return limite + 1;
+      ant = cur;
+    }
+    return ant[b.length];
+  }
+  var vocabularioDe = null, vocabulario = null;
+  function montarVocabulario(cursos) {
+    if (vocabularioDe === cursos) return vocabulario;
+    var conta = {}, forma = {};
+    cursos.forEach(function (c) {
+      var vistas = {};
+      [c.titulo, c.descricao, c.entidade, c.cidade, c.regiao].join(" ").toLowerCase().split(/[^a-zà-ÿ0-9]+/).forEach(function (w) {
+        if (w.length < 4) return;
+        var k = semAcentos(w);
+        if (vistas[k]) return;
+        vistas[k] = 1;
+        conta[k] = (conta[k] || 0) + 1;
+        forma[k] = forma[k] || {};
+        forma[k][w] = (forma[k][w] || 0) + 1;
+      });
+    });
+    vocabulario = Object.keys(conta).map(function (k) {
+      var f = forma[k], melhor = Object.keys(f).sort(function (x, y) { return f[y] - f[x]; })[0];
+      return { k: k, forma: melhor, n: conta[k] };
+    });
+    vocabularioDe = cursos;
+    return vocabulario;
+  }
+  // devolve o texto corrigido (com acentos, como aparece nos cursos) ou "" se não houver sugestão clara
+  function sugerirBusca(texto, cursos) {
+    var termos = semAcentos(texto).split(/[^a-z0-9]+/).filter(Boolean);
+    if (!termos.length) return "";
+    var voc = montarVocabulario(cursos), mudou = false;
+    var novos = termos.map(function (t) {
+      var existe = voc.some(function (v) { return v.k === t || (v.k.indexOf(t) === 0 && v.k.length - t.length <= 3 && t.length >= 3); });
+      if (existe || t.length < 4) return t;
+      var limite = t.length >= 9 ? 2 : 1, melhor = null, dMelhor = limite + 1;
+      voc.forEach(function (v) {
+        var d = distancia(t, v.k, limite);
+        if (d < dMelhor || (d === dMelhor && melhor && v.n > melhor.n)) { dMelhor = d; melhor = v; }
+      });
+      if (!melhor || dMelhor > limite) return t;
+      mudou = true;
+      return melhor.forma;
+    });
+    return mudou ? novos.join(" ") : "";
+  }
+
   // horas do curso a partir do texto da duração («10 horas», «20h/aula», «Em média 6 horas»); null se não houver
   // formatos curtos (regra I11, decisão do responsável de 29/11/2026): oficina, workshop ou minicurso, pelo título.
   // «Oficina Volante» (lugar, não formato) não conta: a palavra tem de abrir o título ou vir seguida de «de», «:» ou travessão.
@@ -1554,8 +1616,22 @@
       // o aviso só aparece com a lista (5/12/2026): na entrada, a caixa dos passos aparecia por cima dele depois de
       // carregar e o PageSpeed contava o salto (CLS 0,142 no computador)
       if (el("cursos-aviso")) el("cursos-aviso").hidden = false;
+      var sugestao = "";
+      if (!res.length && texto.value.trim()) {
+        var tentativa = sugerirBusca(texto.value, comPorAbrir ? todosComFuturos : todos);
+        if (tentativa) {
+          var comSugestao = {};
+          Object.keys(buscaAtual).forEach(function (k) { comSugestao[k] = buscaAtual[k]; });
+          comSugestao.texto = tentativa;
+          if ((comPorAbrir ? todosComFuturos : todos).some(function (c) { return passaBusca(c, comSugestao); })) sugestao = tentativa;
+        }
+      }
+      medirSugestao(texto.value, sugestao);
+      var linhaSugestao = sugestao ? '<li class="vazio sugestao-busca">Nenhum curso com “' + esc(texto.value.trim()) +
+        '”. Você quis dizer: <a href="?texto=' + encodeURIComponent(sugestao) + '" class="sugestao-link" data-sugestao="' +
+        esc(sugestao) + '">' + esc(sugestao) + '</a>?</li>' : "";
       lista.innerHTML = res.length ? daPagina.map(function (g) { return g.length > 1 ? grupoHtml(g) : cursoHtml(g[0], todos.indexOf(g[0])); }).join("") :
-        (o && o !== "online"
+        linhaSugestao || (o && o !== "online"
           ? '<li class="vazio">Não há cursos presenciais ' + esc(noLugar(onde.options[onde.selectedIndex].text.replace(/^Brasil\s*[–-]\s*/, ""))) +
             (cidade.value ? " em " + esc(cidade.value) : "") + (ativos.length ? " com estas escolhas" : "") +
             ' no momento. Os cursos on-line servem em qualquer lugar. <button type="button" class="filtro botao secundario pequeno" data-filtro="onde:online">Ver os cursos on-line</button></li>'
@@ -1676,6 +1752,26 @@
         if (!n) medir("busca_sem_resultado", { termo: termo, estado: onde.value || "todos" });
       }, 1500);
     }
+    // a sugestão «Você quis dizer…?»: quando aparece e quando é usada (7/12/2026)
+    var ultimaSugestao = "", relogioSugestao = null;
+    function medirSugestao(valor, sugestao) {
+      clearTimeout(relogioSugestao);
+      if (!sugestao) return;
+      relogioSugestao = setTimeout(function () {
+        var termo = termoSeguro(valor);
+        if (termo.length < 2 || termo === ultimaSugestao) return;
+        ultimaSugestao = termo;
+        medir("sugestao_busca", { termo: termo, sugestao: sugestao.slice(0, 40) });
+      }, 1500);
+    }
+    lista.addEventListener("click", function (ev) {
+      var a = ev.target.closest("a.sugestao-link");
+      if (!a) return;
+      ev.preventDefault();
+      medir("sugestao_busca_clique", { termo: termoSeguro(texto.value), sugestao: a.getAttribute("data-sugestao").slice(0, 40) });
+      texto.value = a.getAttribute("data-sugestao");
+      filtrar();
+    });
     var ultimaVazia = "", relogioVazia = null;
     function medirListaVazia(n, b) {
       clearTimeout(relogioVazia);

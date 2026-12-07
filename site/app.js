@@ -567,6 +567,14 @@
     }
     return ant[b.length];
   }
+  // grafia pelo som (7/12/2026, «makiador» não achava «maquiador»): troca as letras que soam igual em português
+  // (qu/k, ç/ss/s/z, ch/x, g/j antes de e e i, h mudo, y/i, w/v) antes de medir a distância
+  function pelaPronuncia(w) {
+    return w.replace(/ph/g, "f").replace(/qu/g, "k").replace(/q/g, "k").replace(/[cs]h/g, "x")
+      .replace(/lh/g, "li").replace(/nh/g, "ni").replace(/c(?=[ei])/g, "s").replace(/c/g, "k")
+      .replace(/g(?=[ei])/g, "j").replace(/z/g, "s").replace(/y/g, "i").replace(/w/g, "v").replace(/h/g, "")
+      .replace(/(.)\1+/g, "$1");
+  }
   var vocabularioDe = null, vocabulario = null;
   function montarVocabulario(cursos) {
     if (vocabularioDe === cursos) return vocabulario;
@@ -585,7 +593,7 @@
     });
     vocabulario = Object.keys(conta).map(function (k) {
       var f = forma[k], melhor = Object.keys(f).sort(function (x, y) { return f[y] - f[x]; })[0];
-      return { k: k, forma: melhor, n: conta[k] };
+      return { k: k, p: pelaPronuncia(k), forma: melhor, n: conta[k] };
     });
     vocabularioDe = cursos;
     return vocabulario;
@@ -598,10 +606,15 @@
     var novos = termos.map(function (t) {
       var existe = voc.some(function (v) { return v.k === t || (v.k.indexOf(t) === 0 && v.k.length - t.length <= 3 && t.length >= 3); });
       if (existe || t.length < 4) return t;
-      var limite = t.length >= 9 ? 2 : 1, melhor = null, dMelhor = limite + 1;
+      var limite = t.length >= 9 ? 2 : 1, melhor = null, dMelhor = limite + 1, tp = pelaPronuncia(t);
+      // distância pela pronúncia; em empate, a mais parecida na escrita e depois a que aparece em mais cursos
       voc.forEach(function (v) {
-        var d = distancia(t, v.k, limite);
-        if (d < dMelhor || (d === dMelhor && melhor && v.n > melhor.n)) { dMelhor = d; melhor = v; }
+        var d = distancia(tp, v.p, limite);
+        if (d > limite) return;
+        var e = distancia(t, v.k, 9);
+        if (!melhor || d < dMelhor || (d === dMelhor && (e < melhor.e || (e === melhor.e && v.n > melhor.n)))) {
+          dMelhor = d; melhor = { forma: v.forma, n: v.n, e: e };
+        }
       });
       if (!melhor || dMelhor > limite) return t;
       mudou = true;

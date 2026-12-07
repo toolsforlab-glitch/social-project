@@ -119,13 +119,15 @@
     var bt = ev.target.closest && ev.target.closest("button.termo-ajuda");
     if (!bt) return;
     ev.preventDefault();
-    var aberta = bt.nextElementSibling && bt.nextElementSibling.classList.contains("termo-explica") ? bt.nextElementSibling : null;
-    if (aberta) { aberta.remove(); bt.setAttribute("aria-expanded", "false"); return; }
+    // a explicação abre no fim da linha do requisito, para não cortar a frase da fonte ao meio
+    if (bt.__explica && bt.__explica.parentNode) { bt.__explica.remove(); bt.__explica = null; bt.setAttribute("aria-expanded", "false"); return; }
     var g = GLOSSARIO[+bt.getAttribute("data-termo")];
     var cx = document.createElement("span");
     cx.className = "termo-explica";
-    cx.innerHTML = esc(g[1]) + (g[2] ? ' <a href="' + g[2] + '">Saiba mais</a>' : "");
-    bt.insertAdjacentElement("afterend", cx);
+    cx.innerHTML = "<strong>" + esc(bt.getAttribute("aria-label").replace(/^O que é /, "").replace(/\?$/, "")) + ":</strong> " +
+      esc(g[1]) + (g[2] ? ' <a href="' + g[2] + '">Saiba mais</a>' : "");
+    (bt.closest("li, p") || bt.parentNode).appendChild(cx);
+    bt.__explica = cx;
     bt.setAttribute("aria-expanded", "true");
   });
   explicarTermos(document);

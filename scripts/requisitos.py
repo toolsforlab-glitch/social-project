@@ -59,6 +59,11 @@ def escolaridade(texto):
     """Nível mínimo (0..8), 'confira' quando fala do assunto sem clareza, None quando não fala."""
     t = (texto or "").lower().replace("°", "º").replace("ª", "º")
     t = re.sub(r"\s+", " ", t)
+    # «não ter concluído o ensino fundamental» (EJA) é o contrário de um mínimo: tira-se a frase negada antes de ler
+    # (7/12/2026: a EJA de São Paulo aparecia a exigir o fundamental completo a quem não o tem)
+    t = re.sub(r"\b(n[ãa]o|sem)\s+(ter\s+|tenha[m]?\s+|possuir\s+|possua[m]?\s+)?(conclu[íi]do|concluiu|conclu[íi]ram|terminado|terminou|completado|completou)"
+               r"\b[^;,.]*?(fundamental|m[ée]dio|superior)(\s+(completo|incompleto))?", " ", t)
+    t = re.sub(r"\bn[ãa]o\s+(alfabetizad[oa]s?|sabe[m]?\s+ler)", " ", t)
     if not re.search(r"escolar|fundamental|m[ée]dio|alfabetiz|superior|gradua|\bº?\s*ano\b", t):
         return None
     if re.search(r"cursando|matriculad|estar estudando|frequentando", t):

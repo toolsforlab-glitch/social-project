@@ -1,6 +1,6 @@
 # Rotinas e fontes
 
-O que corre, quando, e de onde vêm os cursos de cada estado. As regras estão em [REGRAS.md](REGRAS.md); o funcionamento geral no [LEIAME.md](LEIAME.md); o detalhe e a data de cada leitor no [HISTORICO.md](HISTORICO.md) (procurar pelo nome do script). A secção 3 (mapa dos scripts) é gerada por `scripts/mapa_rotinas.py`: depois de mexer num workflow ou num leitor, corra-o.
+O que roda, quando, e de onde vêm os cursos de cada estado. As regras estão em [REGRAS.md](REGRAS.md); o funcionamento geral no [LEIAME.md](LEIAME.md); o detalhe e a data de cada leitor no [HISTORICO.md](HISTORICO.md) (procurar pelo nome do script). A seção 3 (mapa dos scripts) é gerada por `scripts/mapa_rotinas.py`: depois de mexer num workflow ou num leitor, corra-o.
 
 Última revisão: 04/12/2026 (housekeeping: números por estado, Senac RJ no passo 3b, leitores que já existiam e o quadro ainda dava como «a fazer» ou «à mão»; antes 02/12: leituras no Chrome, Qualifica PG, mapa gerado; 01/12: Caged, IndexNow, domínio). Legenda: **código** = lido por código, sem Claude · **Claude** = precisa da API da Anthropic (paga à parte; não gasta a quota da conversa) · **resumo** = só o resumo usa Claude; os dados vêm por código.
 
@@ -8,11 +8,11 @@ O que corre, quando, e de onde vêm os cursos de cada estado. As regras estão e
 
 | Rotina | Quando (hora de Fortaleza) | O que faz |
 |---|---|---|
-| **Cursos do dia** (`noticias.yml`; antes «Notícias do dia», sem notícias desde 29/11/2026) | todos os dias, 06:17; reserva às 10:17 | turmas e listas oficiais (código, ver secção 2) → matrícula dos editais novos → notícias oficiais (código) e verificação das novas (Claude) → editais do Senac MA e afins (Claude) → Cetam → catálogos on-line (resumo) → gera, testa (T11) e publica o site |
+| **Cursos do dia** (`noticias.yml`; antes «Notícias do dia», sem notícias desde 29/11/2026) | todos os dias, 06:17; reserva às 10:17 | turmas e listas oficiais (código, ver seção 2) → matrícula dos editais novos → notícias oficiais (código) e verificação das novas (Claude) → editais do Senac MA e afins (Claude) → Cetam → catálogos on-line (resumo) → gera, testa (T11) e publica o site |
 | **Cursos e resumo da semana** (`semanal.yml`) | segundas, 05:23; reserva às 11:23 | Pesquisa de cursos novos (Claude) → catálogos sob demanda → verificação de todos os cursos (Claude) → unidades → arquivar o que terminou → guias «Antes de começar» → turmas → site → WhatsApp, cartaz e newsletter → publica |
 | **Atualizar o site** (`site.yml`) | quando muda o aspeto do site, ou à mão | Turmas do Senac CE e Centec → unidades → gera o site (com `robots.txt`, `llms.txt` e sitemap) → auditoria dos requisitos (só avisa) → testa (T11) → publica → avisa os buscadores das páginas que mudaram (IndexNow, regra T26) |
 | **Contratações da região** (`caged.yml`) | todos os dias, 03:41 UTC; só trabalha quando o Novo Caged publica um mês novo | lê os microdados do Novo Caged no FTP do MTE (código) e grava `estado/caged.json` para a página «Informações úteis na sua cidade» (regra M23) |
-| **Rodar um passo** (`verificar.yml`) | à mão | Corre um só script (lista no próprio ficheiro) e publica o site |
+| **Rodar um passo** (`verificar.yml`) | à mão | Roda um só script (lista no próprio arquivo) e publica o site |
 
 A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe.
 
@@ -25,14 +25,14 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
   5. às segundas, faz a ronda de fontes novas num grupo de estados, por rotação;
   6. envia o relatório com o que fez e o que precisa do responsável.
 
-  O passo 3b lê turma a turma, no Chrome, os sites que recusam o GitHub e passa o texto à base pelo `verificar.yml`: Senac SP, SENAI-SP, Senac PR, Guia Curitiba, Uberlândia, desde 4/12 Senac RJ (PROPAG) e, desde 5/12, Senac DF (bolsas do PSG) (lista na secção 3, «Leituras no Chrome»; tem de bater com o passo 3b da tarefa). O texto gravado de cada leitura fica também no Drive, em «Estudar de Graça/Leituras do Chrome».
+  O passo 3b lê turma a turma, no Chrome, os sites que recusam o GitHub e passa o texto à base pelo `verificar.yml`: Senac SP, SENAI-SP, Senac PR, Guia Curitiba, Uberlândia, desde 4/12 Senac RJ (PROPAG) e, desde 5/12, Senac DF (bolsas do PSG) (lista na seção 3, «Leituras no Chrome»; tem de bater com o passo 3b da tarefa). O texto gravado de cada leitura fica também no Drive, em «Estudar de Graça/Leituras do Chrome».
 
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
 - **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`).
 - Os 17 lembretes soltos antigos do Projeto Social (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` a 28/11 e foram apagados a 2/12/2026 (decisão do responsável).
 - **Lembretes desta conversa** (agendados no Claude, voltam a esta conversa): «Estudar de Graça: resultado da divulgação nos portais» a 11/12/2026 (Analytics, respostas dos portais; regra T28).
 - Disparo de segurança da rotina diária (todos os dias, 09:41 em Lisboa) e da semanal (segundas, 08:47 UTC). Só disparam se o GitHub ainda não a correu.
-- **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam a correr e a publicar.
+- **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam rodando e publicando.
 - Ronda semanal de fontes novas (tarefa do trabalho manual, às segundas): desde 29/11/2026 procura também «oficina gratuita», «workshop gratuito» e «minicurso gratuito» por capital e estado, e as oficinas do Sebrae e do Senac, centros culturais, bibliotecas, Sesc, CRAS e casas do trabalhador (regra I11: 4 horas ou mais; o construtor do site deixa de fora os formatos curtos sem 4 horas provadas e abre uma pendência para cada um).
 - Viagem do responsável ao Brasil (a partir de 2/12/2026): a tarefa diária do trabalho manual não exige o computador; sem o Chrome, faz o que dá (agenda, pendências, ronda de fontes) e diz no relatório o que ficou por ler no navegador (decisão do responsável, 29/11).
 
@@ -47,7 +47,7 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Ceará** (24) | Senac CE, turmas do PSG (`turmas.py`, código) · Centec (`centec.py`, código) · Cagece Capacita e Prefeitura de Fortaleza, notícias e Fortaleza Inclusiva (notícias oficiais) · EJA (à mão) · vigia: IFCE |
 | **Rio Grande do Norte** (2) | IFRN, FIC, extensão e ProEJA (`ifrn_fic.py`, código) · SENAI RN, vagas gratuitas regimentais (`senai_rn.py`, código: lista «Oportunidades» + edital) · Semtas Natal (notícias oficiais) · vigia: Senac RN |
 | **Paraíba** (12) | Caminhos Digitais (`caminhos_digitais.py`, código) · Prefeitura de Campina Grande (notícias oficiais, desde 2/12) · Prefeitura de João Pessoa (Chrome, recusa o GitHub; a 4/12 só um curso já fechado) · SENAI PB (visto a 5/12: «Cursos» sem nenhum curso, «Para Você» leva à loja paga; fica só nas notícias da FIEPB) · Senac PB, normas de inscrição do PSG (`senac_ma.py`, Claude, desde 30/11; resultados gerais com as turmas contadas) · vigia: IFPB |
-| **Pernambuco** (1) | GO Recife / Qualifica Recife (`gorecife.py`, código; a 2/12 só tinha cursos online) · Prefeitura do Paulista (notícias oficiais, desde 2/12) · Jaboatão dos Guararapes (visto a 5/12: a página inicial não tem secção de notícias, /noticias dá 404 e o «Jaboatão em Ação» é um painel de gestão, com firewall que bloqueia pedidos com parâmetros; fica sem fonte de notícias; Chrome, recusa o GitHub; o site novo é feito em Next.js: as notícias saem da API WordPress em trabalho.jaboatao.pe.gov.br/wp-json, mas os links apontam para backendoficial.jaboatao.pe.gov.br, que dá 403, e o endereço público das notícias ainda não foi achado, 5/12) · Qualifica PE, notícias da SEDEPE (notícias oficiais) · SENAI PE (`senac_ma.py`, Claude) · vigia: Senac PE |
+| **Pernambuco** (1) | GO Recife / Qualifica Recife (`gorecife.py`, código; a 2/12 só tinha cursos online) · Prefeitura do Paulista (notícias oficiais, desde 2/12) · Jaboatão dos Guararapes (visto a 5/12: a página inicial não tem seção de notícias, /noticias dá 404 e o «Jaboatão em Ação» é um painel de gestão, com firewall que bloqueia pedidos com parâmetros; fica sem fonte de notícias; Chrome, recusa o GitHub; o site novo é feito em Next.js: as notícias saem da API WordPress em trabalho.jaboatao.pe.gov.br/wp-json, mas os links apontam para backendoficial.jaboatao.pe.gov.br, que dá 403, e o endereço público das notícias ainda não foi achado, 5/12) · Qualifica PE, notícias da SEDEPE (notícias oficiais) · SENAI PE (`senac_ma.py`, Claude) · vigia: Senac PE |
 | **Alagoas** (21) | OxeTech Lab (`oxetech.py`, código) · Senac AL e SENAI AL (`senac_ma.py`, Claude) · Prefeitura de Maceió (notícias oficiais) |
 | **Sergipe** (3) | SENAI SE, Matrícula Web «Turmas Abertas» (só abre com IP do Brasil: tarefa do navegador com VPN, `fontes_navegador.json`) · vigia: Senac SE |
 | **Bahia** (9) | Senac BA, PSG (`senac_ba.py`, código) · Treinar para Empregar, Salvador (`salvador_tpe.py`, código) · Prefeitura de Salvador (notícias oficiais, desde 2/12; a API do portal parou a 23/10) · vigias: SENAI BA, SEC BA (técnicos por sorteio), IF Baiano, 4 OSCs aprovadas · EJA (lembrete 6/01) |
@@ -72,13 +72,13 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 
 Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (Claude).
 
-**Notícias oficiais** (`noticias_oficiais.py`, lista `FONTES`; o número atual está na secção 3; catalogação de 29/11/2026 no HISTORICO «Catalogação de fontes (29/11)» e em `estado/catalogo_fontes.json`): leem a página, o feed RSS ou a pesquisa do site oficial; uma notícia nova sobre cursos vira um curso «Novo», que a verificação (Claude) ou uma pessoa confere antes de publicar.
+**Notícias oficiais** (`noticias_oficiais.py`, lista `FONTES`; o número atual está na seção 3; catalogação de 29/11/2026 no HISTORICO «Catalogação de fontes (29/11)» e em `estado/catalogo_fontes.json`): leem a página, o feed RSS ou a pesquisa do site oficial; uma notícia nova sobre cursos vira um curso «Novo», que a verificação (Claude) ou uma pessoa confere antes de publicar.
 
 **Cidades grandes com pouca cobertura** (regra T27, 4/12/2026): sondadas a partir do GitHub as prefeituras das cidades do top 100 com menos de 3 cursos presenciais e sem fonte. Entraram nas notícias oficiais (lidas todos os dias): Jundiaí (pesquisa «cursos gratuitos»), Belford Roxo (pesquisa do WordPress), Cuiabá, Olinda, Carapicuíba, Blumenau, Juazeiro do Norte e Caucaia. As que recusam o GitHub ou montam a lista por JavaScript foram para `fontes_navegador.json` (tarefa diária no Chrome): Itaquaquecetuba, Guarujá, Limeira, Franca, Cariacica, Vila Velha, Foz do Iguaçu, Caxias do Sul, Camaçari, Petrolina, Ribeirão das Neves, Barueri, Feira de Santana e Serra; Guarulhos ficou com o endereço certo da lista de notícias. Sem página utilizável: Ananindeua (as notícias saem num site de fora do domínio da prefeitura), Caruaru e Sumaré.
 
 **Vigias** (`vigiar.py`): fontes ainda fechadas ou sem lista legível. Avisam nas Pendências quando a página muda. Os vigias do Google Notícias fazem uma pausa de 4 s entre pedidos; num erro 429 esperam e tentam de novo (30, 60, 120 s) e, se o bloqueio continuar, os restantes ficam para o dia seguinte (27/11: 36 falhas numa só rodada antes da correção).
 
-**Não abrem a partir do GitHub** (lidos pela tarefa diária no Chrome; lista e nota de cada um em `fontes_navegador.json`, contagem na secção 3). As marcadas «pendentes de VPN» (Guarulhos, São Bernardo, Diadema, Juiz de Fora, FUNDEC) já podem ser lidas com o responsável no Brasil (desde 2/12); a 4/12 a lista de notícias de Guarulhos estava em guarulhos.sp.gov.br/index.php/todas-noticias. O Senac RJ turma a turma passou ao passo 3b a 4/12.
+**Não abrem a partir do GitHub** (lidos pela tarefa diária no Chrome; lista e nota de cada um em `fontes_navegador.json`, contagem na seção 3). As marcadas «pendentes de VPN» (Guarulhos, São Bernardo, Diadema, Juiz de Fora, FUNDEC) já podem ser lidas com o responsável no Brasil (desde 2/12); a 4/12 a lista de notícias de Guarulhos estava em guarulhos.sp.gov.br/index.php/todas-noticias. O Senac RJ turma a turma passou ao passo 3b a 4/12.
 
 **Retirado**: SENAI Play (24/11: o certificado é pago, regra E1; o script `senai_play.py` foi apagado a 2/12/2026, decisão do responsável; fica no histórico do git).
 
@@ -90,12 +90,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 ### Rotinas do GitHub (64)
 
-| Script | Onde corre | Claude | O que faz |
+| Script | Onde roda | Claude | O que faz |
 |---|---|---|---|
 | `ajuda_custo.py` | Cursos do dia |  | Ajuda de custo, transporte ou alimentação lida da página oficial de cada curso, por código (6/12/2026, pedido do responsável). Para cada curso visível no site,… |
 | `aprenda_mais.py` | Cursos do dia | sim | Cursos on-line abertos (MOOCs) dos institutos federais na plataforma Aprenda Mais, do MEC, com prova por código. |
 | `arquivar.py` | Semana |  | Tira da base os cursos e as turmas que já terminaram, sem os apagar: passam para separadores de arquivo. |
-| `auditar_requisitos.js` | Site |  | Auditoria dos requisitos mostrados no site (regra do responsável, 25/11/2026): corre depois de gerar o site e |
+| `auditar_requisitos.js` | Site |  | Auditoria dos requisitos mostrados no site (regra do responsável, 25/11/2026): roda depois de gerar o site e |
 | `bradesco.py` | Cursos do dia | sim | Cursos on-line da Escola Virtual da Fundação Bradesco (ev.org.br), lidos do catálogo oficial, com prova por código. |
 | `caged.py` | Caged |  | Ocupações com mais contratações perto de cada cidade, a partir do Novo Caged (30/11/2026, decisão do responsável). |
 | `caminhos_digitais.py` | Cursos do dia |  | Turmas presenciais do «Caminhos Digitais» (Governo da Paraíba, Secties/Fapesq), lidas da página oficial de inscrição, sem Claude. |
@@ -152,14 +152,14 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `turmas.py` | Cursos do dia, Semana, Site |  | Turmas dos cursos, lidas diretamente das páginas oficiais, sem Claude. |
 | `verificar.py` | Cursos do dia, Semana | sim | Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito e escreve o passo a passo de inscrição em linguagem simples. |
 | `verificar_organizacoes.py` | Semana, Site |  | Verificação das organizações e unidades de inscrição, sem Claude. |
-| `vez.py` | Cursos do dia, Semana, Site |  | Ordem entre as rotinas e disparo de reserva (corre no início de cada rotina, antes de tudo o resto). |
+| `vez.py` | Cursos do dia, Semana, Site |  | Ordem entre as rotinas e disparo de reserva (roda no início de cada rotina, antes de tudo o resto). |
 | `vigiar.py` | Cursos do dia |  | Vigia páginas oficiais que ainda não têm leitor próprio porque, quando foram vistas, não havia nada aberto. |
 | `vigiar_spam.py` | Semana |  | Procura, uma vez por semana, links de apostas ou de remédios escondidos nos sites para onde o site manda as pessoas (regra de 28/11/2026, depois do caso do Moodle do… |
 | `vixcursos.py` | Cursos do dia |  | Turmas dos cursos de qualificação da Prefeitura de Vitória (QualificaVix, com o Senac ES e o SENAI ES), lidas do portal Vix Cursos, sem Claude (28/11/2026). |
 
 ### Leituras no Chrome (texto gravado no Chrome, passado à base no GitHub) (8)
 
-| Script | Onde corre | Claude | O que faz |
+| Script | Onde roda | Claude | O que faz |
 |---|---|---|---|
 | `guia_curitiba_navegador.py` | diária (3b): `navegador/guia_curitiba.js` em https://guia.curitiba.pr.gov.br/evento/listar |  | Cursos e oficinas gratuitos do Guia Curitiba (Prefeitura de Curitiba), lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a leitura no… |
 | `senac_df_navegador.py` | diária (3b): `navegador/senac_df.js` em https://www.df.senac.br/programa-de-bolsas/ |  | Turmas com bolsa de 100% do Senac DF (Programa Senac de Gratuidade), da oferta do trimestre em PDF, lida no Chrome. Sem Claude: este script só passa para a base o que… |
@@ -172,7 +172,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 ### Passos à mão (auditorias, conversões) (9)
 
-| Script | Onde corre | Claude | O que faz |
+| Script | Onde roda | Claude | O que faz |
 |---|---|---|---|
 | `aplicar_certificado.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT à rodada «certificado» (chatgpt_certificado.py, modo resposta): a resposta colada pelo responsável fica em… |
 | `aplicar_chatgpt.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT (assinatura do responsável) ao texto de auditoria preparado por consultar_gpt.py. |
@@ -186,12 +186,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 ### Módulos comuns (usados pelos outros scripts) (10)
 
-| Script | Onde corre | Claude | O que faz |
+| Script | Onde roda | Claude | O que faz |
 |---|---|---|---|
 | `ajuda.py` | usado por ajuda_custo.py, construir_site.py |  | Ajuda de custo, transporte ou alimentação para quem faz o curso (6/12/2026, pedido do responsável: mostrar no cartão quando o curso dá alguma ajuda, sem prometer mais… |
 | `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, bradesco.py… |  | Acesso à base de dados no Google Sheets. |
 | `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
-| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções partilhadas pelas rotinas: configuração, ficheiros, Claude e verificação de links. |
+| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
 | `paginas_guias.py` | usado por construir_site.py, paginas_cursos.py, paginas_lugar.py |  | Páginas fixas dos guias (30/11/2026, regra M21 do REGRAS.md). |

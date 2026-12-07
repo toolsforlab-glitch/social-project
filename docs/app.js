@@ -538,15 +538,14 @@
   // («curso» acha «cursos», «eletricist» acha «eletricista»). Com várias palavras, todas têm de aparecer.
   // «NR10», «NR 10» e «NR-10» são a mesma norma (7/12/2026)
   function juntarSiglas(t) { return t.replace(/\bnr\s*-?\s*(\d+)/g, "nr$1"); }
-  // feminino e plural da palavra buscada (7/12/2026): «maquiadora» acha «maquiador», «cozinheira» acha «cozinheiro»,
-  // «manicures» acha «manicure». Só para palavras de 4 letras ou mais.
+  // plural da palavra buscada (7/12/2026): «manicures» acha «manicure», «auxiliares» acha «auxiliar», «vendas» acha
+  // «venda». Só tira o «s» ou o «es» do fim e compara a palavra inteira, sem folga. O feminino é tratado à parte
+  // (formaDaBusca), só quando a palavra escrita não existe em nenhum curso.
   function mesmaPalavra(p, termo) {
     if (p === termo || (p.indexOf(termo) === 0 && p.length - termo.length <= 3 && termo.length >= 3)) return true;
-    if (termo.length < 5) return false;
-    var t = termo.replace(/(es|s)$/, "");
-    if (t.length >= 4 && p.indexOf(t) === 0 && p.length - t.length <= 2) return true;
-    if (/a$/.test(t)) { var base = t.slice(0, -1); if (base.length >= 4 && (p === base || p === base + "o" || p === base + "os")) return true; }
-    return false;
+    if (termo.length < 5 || !/s$/.test(termo)) return false;
+    var s1 = termo.slice(0, -1), s2 = /es$/.test(termo) ? termo.slice(0, -2) : "";
+    return p === s1 || (s2.length >= 4 && p === s2);
   }
   function bateBusca(alvo, busca) {
     var palavras = juntarSiglas(alvo.toLowerCase()).split(/[^a-z0-9]+/).filter(Boolean);
@@ -614,11 +613,13 @@
     if (!termos.length) return "";
     var voc = montarVocabulario(cursos), mudou = false;
     var novos = termos.map(function (t) {
-      var existe = voc.some(function (v) { return v.k === t || (v.k.indexOf(t) === 0 && v.k.length - t.length <= 3 && t.length >= 3); });
+      var existe = voc.some(function (v) { return mesmaPalavra(v.k, t); });
       if (existe || t.length < 4) return t;
       var limite = t.length >= 9 ? 2 : 1, melhor = null, dMelhor = limite + 1, tp = pelaPronuncia(t);
       // distância pela pronúncia; em empate, a mais parecida na escrita e depois a que aparece em mais cursos
+      // quem digita errado quase nunca erra a primeira letra: a sugestão começa pelo mesmo som («bordadeira» não vira «verdadeira»)
       voc.forEach(function (v) {
+        if (v.p.charAt(0) !== tp.charAt(0)) return;
         var d = distancia(tp, v.p, limite);
         if (d > limite) return;
         var e = distancia(t, v.k, 9);
@@ -632,6 +633,22 @@
     });
     return mudou ? novos.join(" ") : "";
   }
+  // feminino (7/12/2026): «maquiadora», «cozinheira», «cuidadora» aparecem nos cursos no masculino («Maquiador»,
+  // «Cozinheiro», «Cuidador»). Só quando a busca não dá nenhum curso, as palavras terminadas em «a» ou «as» passam a
+  // valer pela raiz sem o «a» final («maquiador», «cozinheir»), que acha a forma masculina. Com resultados, nada muda
+  // («básica», «técnica», «pública» não passam a trazer «básico», «técnico» ou «público-alvo»).
+  function formaMasculina(texto, cursos) {
+    var voc = montarVocabulario(cursos), mudou = false;
+    var termos = semAcentos(texto || "").split(/[^a-z0-9]+/).filter(Boolean).map(function (t) {
+      if (t.length < 5 || !/as?$/.test(t)) return t;
+      var raiz = t.replace(/as?$/, "");
+      if (raiz.length < 4 || !voc.some(function (v) { return mesmaPalavra(v.k, raiz); })) return t;
+      mudou = true;
+      return raiz;
+    });
+    return mudou ? termos.join(" ") : texto;
+  }
+
 
   // horas do curso a partir do texto da duração («10 horas», «20h/aula», «Em média 6 horas»); null se não houver
   // formatos curtos (regra I11, decisão do responsável de 29/11/2026): oficina, workshop ou minicurso, pelo título.
@@ -1499,8 +1516,17 @@
       var base = comPorAbrir ? todosComFuturos : todos;
       var buscaFeita = buscaAtual;
       var res = base.filter(function (c) { return passaBusca(c, buscaFeita); });
+      // nenhum curso: tentar o masculino das palavras terminadas em «a» (formaMasculina)
+      if (!res.length && texto.value.trim() && !buscaAtual.soTitulo) {
+        var forma = formaMasculina(texto.value, base);
+        if (forma !== texto.value) {
+          var comForma = copiaBusca(buscaAtual); comForma.texto = forma;
+          var resForma = base.filter(function (c) { return passaBusca(c, comForma); });
+          if (resForma.length) { buscaFeita = comForma; res = resForma; }
+        }
+      }
       // com uma palavra buscada, os cursos que a têm no título vêm primeiro (7/12/2026)
-      var termosLidos = buscaAtual.soTitulo ? "" : semAcentos(texto.value);
+      var termosLidos = buscaAtual.soTitulo ? "" : semAcentos(buscaFeita.texto);
       var escondidosPerfil = 0;
       if (perfilAtivo()) {
         var falha = function (c) { var a = avaliar(c); return !!(a && a.estado === "falta"); };
@@ -1664,9 +1690,9 @@
       medirSugestao(texto.value, sugestao);
       // sem resultado: dizer onde há cursos com as mesmas palavras (outros lugares, on-line, menos palavras) (7/12/2026)
       var alternativas = [];
-      var palavrasBusca = semAcentos(texto.value).split(/[^a-z0-9]+/).filter(Boolean);
+      var palavrasBusca = semAcentos(buscaFeita.texto).split(/[^a-z0-9]+/).filter(Boolean);
       if (!res.length && !sugestao && palavrasBusca.length && !buscaAtual.soTitulo) {
-        var soPalavras = texto.value.trim();
+        var soPalavras = buscaFeita.texto.trim();
         var conta = function (mudar) {
           var b2 = copiaBusca(buscaFeita); b2.texto = soPalavras;
           for (var k in mudar) b2[k] = mudar[k];

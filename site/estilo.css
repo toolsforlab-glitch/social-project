@@ -436,3 +436,10 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .invisivel { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .so-largo { display:none; }
 @media (min-width: 64rem) { .so-largo { display:inline; } .so-celular { display:none; } }
+
+/* «o que é?» ao lado das palavras difíceis (7/12/2026) */
+.termo-ajuda { display: inline-block; margin: 0 .25rem; padding: 0 .45rem; font: inherit; font-size: .8em; line-height: 1.6;
+  color: var(--anil); background: #fff; border: 1px solid currentColor; border-radius: 999px; cursor: pointer; vertical-align: baseline; }
+.termo-ajuda[aria-expanded="true"] { background: var(--anil); color: #fff; }
+.termo-ajuda:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.termo-explica { display: block; margin: .3rem 0 .4rem; padding: .45rem .65rem; background: #eef2fb; border-radius: 6px; font-size: .95em; font-weight: 400; color: inherit; }

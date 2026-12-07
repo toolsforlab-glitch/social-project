@@ -45,8 +45,92 @@
     });
   }
   marcarExternos(document);
+
+  // «O que é?» (pedido do responsável, 7/12/2026): os requisitos, os documentos e as condições ficam com as palavras
+  // exatas da fonte (regra M1); ao lado das palavras difíceis aparece um botão «o que é?» que abre uma explicação curta
+  // escrita pelo projeto. Só a primeira vez em cada curso. A lista é fixa e revista pelo responsável: para tirar ou
+  // mudar uma explicação, basta mexer aqui.
+  var GLOSSARIO = [
+    [/renda (familiar )?(mensal )?(bruta )?per ?capita/i, "A renda de todas as pessoas da casa somada e dividida pelo número de pessoas que moram nela.", "guia-programa-senac-de-gratuidade.html"],
+    [/cad[úu]nico|cadastro [úu]nico/i, "O Cadastro Único do governo federal, para famílias de baixa renda. Faz-se no CRAS ou no setor do Cadastro Único da prefeitura.", "guia-cadunico.html"],
+    [/\bNIS\b/, "Número de Identificação Social: o número que a pessoa recebe quando entra no CadÚnico.", "guia-cadunico.html"],
+    [/proeja|eja[- ]?ept/i, "A EJA junto com um curso técnico ou de qualificação profissional.", "guia-eja-como-voltar-a-estudar.html"],
+    [/\bEJA\b/, "Educação de Jovens e Adultos: ensino fundamental e médio gratuitos para quem não terminou a escola na idade certa.", "guia-eja-como-voltar-a-estudar.html"],
+    [/(ensino )?fundamental II\b|fundamental 2\b|anos finais do (ensino )?fundamental/i, "Do 6º ao 9º ano da escola."],
+    [/(ensino )?fundamental I\b|fundamental 1\b|anos iniciais do (ensino )?fundamental/i, "Do 1º ao 5º ano da escola."],
+    [/ensino fundamental/i, "Do 1º ao 9º ano da escola."],
+    [/ensino m[ée]dio/i, "Do 1º ao 3º ano, depois do ensino fundamental."],
+    [/concomitante/i, "Curso técnico feito ao mesmo tempo que o ensino médio, noutro turno ou noutra escola."],
+    [/subsequente/i, "Curso técnico para quem já terminou o ensino médio."],
+    [/\bFIC\b/, "Formação Inicial e Continuada: cursos de qualificação profissional mais curtos que um curso técnico.", "guia-cursos-fic-institutos-federais.html"],
+    [/\bPcD\b/, "Pessoa com deficiência."],
+    [/vulnerabilidade social/i, "Situação de quem tem pouca renda ou pouco acesso a direitos como moradia, saúde e educação."],
+    [/egress[oa]s? (da|de|das|de escolas?|da rede) ?(rede )?p[úu]blicas?/i, "Quem estudou em escola pública. O edital diz por quanto tempo (por exemplo, todo o ensino médio)."],
+    [/autodeclara[çc][ãa]o/i, "Uma declaração escrita e assinada pela própria pessoa."],
+    [/comprovante de resid[êe]ncia/i, "Um documento que mostra o seu endereço, como uma conta de luz, água ou telefone."],
+    [/hist[óo]rico escolar/i, "Documento da escola com as séries que a pessoa terminou."],
+    [/declara[çc][ãa]o (de escolaridade|escolar)/i, "Documento da escola que diz em que série a pessoa está ou até onde estudou."],
+    [/reservista/i, "Documento que mostra que o homem cumpriu ou foi dispensado do serviço militar. É pedido aos homens a partir dos 18 anos."],
+    [/\bCTPS\b|carteira de trabalho/i, "A Carteira de Trabalho. Pode ser a digital, no aplicativo Carteira de Trabalho Digital."],
+    [/sal[áa]rios? m[íi]nimos?/i, "O menor salário que se pode pagar no Brasil. O valor muda todo ano."],
+    [/\bedital\b/i, "O documento oficial com as regras, as datas e as vagas do curso."]
+  ];
+  function explicarTermos(raiz) {
+    if (!raiz || !raiz.querySelectorAll) return;
+    var caixas = [].slice.call(raiz.querySelectorAll(".requisitos, .levar, p.condicao"));
+    if (raiz.matches && raiz.matches(".requisitos, .levar, p.condicao")) caixas.push(raiz);
+    caixas.forEach(function (cx) {
+      if (cx.getAttribute("data-glossario")) return;
+      cx.setAttribute("data-glossario", "1");
+      var curso = cx.closest('[id^="curso-"], article, main') || document.body;
+      var vistos = curso.__termos || (curso.__termos = {});
+      var andar = document.createTreeWalker(cx, NodeFilter.SHOW_TEXT, null), nos = [], n;
+      while ((n = andar.nextNode())) nos.push(n);
+      nos.forEach(function (no) {
+        if (no.parentNode.closest("button, a, .termo-explica")) return;
+        // todos os termos deste texto, pela ordem em que aparecem; um termo dentro de outro já achado não conta
+        // («ensino fundamental» dentro de «ensino fundamental II»)
+        var achados = [];
+        GLOSSARIO.forEach(function (g, i) {
+          if (vistos[i]) return;
+          var m = g[0].exec(no.nodeValue);
+          if (!m) return;
+          var ini = m.index, fim = m.index + m[0].length;
+          if (achados.some(function (x) { return ini < x.fim && fim > x.ini; })) return;
+          achados.push({ i: i, ini: ini, fim: fim, termo: m[0] });
+        });
+        if (!achados.length) return;
+        var rotulo = no.parentNode.closest("label");
+        achados.sort(function (x, y) { return y.fim - x.fim; }).forEach(function (x) {
+          vistos[x.i] = 1;
+          var bt = document.createElement("button");
+          bt.type = "button"; bt.className = "termo-ajuda"; bt.setAttribute("aria-expanded", "false");
+          bt.setAttribute("data-termo", x.i); bt.textContent = "o que é?";
+          bt.setAttribute("aria-label", "O que é " + x.termo + "?");
+          // dentro de uma caixinha de marcar («O que levar»), o botão vai depois do rótulo, para não marcar a caixinha
+          if (rotulo) { rotulo.insertAdjacentElement("afterend", bt); return; }
+          var depois = no.splitText(x.fim);
+          depois.parentNode.insertBefore(bt, depois);
+        });
+      });
+    });
+  }
+  document.addEventListener("click", function (ev) {
+    var bt = ev.target.closest && ev.target.closest("button.termo-ajuda");
+    if (!bt) return;
+    ev.preventDefault();
+    var aberta = bt.nextElementSibling && bt.nextElementSibling.classList.contains("termo-explica") ? bt.nextElementSibling : null;
+    if (aberta) { aberta.remove(); bt.setAttribute("aria-expanded", "false"); return; }
+    var g = GLOSSARIO[+bt.getAttribute("data-termo")];
+    var cx = document.createElement("span");
+    cx.className = "termo-explica";
+    cx.innerHTML = esc(g[1]) + (g[2] ? ' <a href="' + g[2] + '">Saiba mais</a>' : "");
+    bt.insertAdjacentElement("afterend", cx);
+    bt.setAttribute("aria-expanded", "true");
+  });
+  explicarTermos(document);
   new MutationObserver(function (lista) {
-    lista.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) marcarExternos(n.parentNode || n); }); });
+    lista.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) { marcarExternos(n.parentNode || n); explicarTermos(n); } }); });
   }).observe(document.body, { childList: true, subtree: true });
 
   var pagina = document.body.getAttribute("data-pagina");
@@ -1055,7 +1139,7 @@
     function perfilAtivo() { return ["idade", "escola", "renda", "cad", "campo"].some(function (k) { return perfil[k] !== undefined && perfil[k] !== ""; }); }
     function fracaoSM(v) { return v === 0.5 ? "meio salário mínimo" : String(v).replace(".", ",") + (v === 1 ? " salário mínimo" : v === 1.5 ? " salário mínimo" : " salários mínimos"); }
     function avaliar(c) {
-      var pm = c.pm || {}, faltas = [], confira = [], testados = 0;
+      var pm = c.pm || {}, faltas = [], confira = [], testados = 0, faltaEscola = false;
       var idade = parseInt(perfil.idade, 10);
       if (!isNaN(idade)) {
         if (pm.i) { testados++; if (idade < pm.i) faltas.push("ter pelo menos " + pm.i + " anos"); }
@@ -1064,7 +1148,7 @@
       if (perfil.escola !== undefined && perfil.escola !== "") {
         var esc = parseInt(perfil.escola, 10);
         if (pm.ec) confira.push("a escolaridade");
-        else if (pm.e !== undefined) { testados++; if (esc < pm.e) faltas.push(EXIGE_ESCOLA[pm.e]); }
+        else if (pm.e !== undefined) { testados++; if (esc < pm.e) { faltas.push(EXIGE_ESCOLA[pm.e]); faltaEscola = true; } }
       }
       if (perfil.renda) {
         var r = parseFloat(perfil.renda);
@@ -1077,16 +1161,27 @@
         else if (perfil.cad === "naosei") confira.push("o CadÚnico");
       }
       if (pm.rur && perfil.campo) { testados++; if (perfil.campo === "nao") faltas.push("trabalhar no campo (produtor ou trabalhador rural, ou da família)"); }
-      if (faltas.length) return { estado: "falta", faltas: faltas, confira: confira };
+      if (faltas.length) return { estado: "falta", faltas: faltas, confira: confira, escola: faltaEscola };
       if (confira.length) return { estado: "confira", confira: confira };
       if (testados) return { estado: "cumpre" };
       return null;
+    }
+    // quando falta escolaridade, o próximo passo é terminar a escola (pedido do responsável, 7/12/2026): link para os
+    // cursos de EJA abertos no estado do curso (ou no estado escolhido); sem nenhum, para o guia da EJA
+    function caminhoEja(c) {
+      var uf = c.modalidade !== "online" && /^BR-/.test(c.local || "") ? c.local : (/^BR-/.test(onde.value) ? onde.value : "");
+      var op = uf ? [].filter.call(onde.options, function (x) { return x.value === uf; })[0] : null;
+      var nome = op ? op.textContent.replace(/^Brasil\s*[–-]\s*/, "").trim() : "";
+      var temEja = uf && todos.some(function (x) { return x.local === uf && x.modalidade !== "online" && (x.necessidades || []).indexOf("escola") >= 0; });
+      return temEja
+        ? ' <a href="cursos.html?quero=escola&amp;onde=' + uf + '">Para terminar a escola de graça, veja a EJA ' + esc(noLugar(nome)) + "</a>."
+        : ' <a href="guia-eja-como-voltar-a-estudar.html">Para terminar a escola de graça, veja como funciona a EJA</a>.';
     }
     function perfilHtml(c) {
       if (!perfilAtivo()) return "";
       var a = avaliar(c);
       if (!a) return "";
-      if (a.estado === "falta") return '<p class="perfil-marca falta">Pelo que a página informa, para este curso falta: ' + esc(a.faltas.join("; ")) + ".</p>";
+      if (a.estado === "falta") return '<p class="perfil-marca falta">Pelo que a página informa, para este curso falta: ' + esc(a.faltas.join("; ")) + "." + (a.escola ? caminhoEja(c) : "") + "</p>";
       if (a.estado === "confira") return '<p class="perfil-marca confira">Confira na página do curso ' + esc(a.confira.join(" e ")) + " exigida" + (a.confira.length > 1 ? "s" : "") + ".</p>";
       return '<p class="perfil-marca cumpre">Você cumpre os requisitos que a página informa.</p>';
     }

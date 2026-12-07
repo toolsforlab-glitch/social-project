@@ -443,3 +443,5 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .termo-ajuda[aria-expanded="true"] { background: var(--anil); color: #fff; }
 .termo-ajuda:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
 .termo-explica { display: block; margin: .3rem 0 .4rem; padding: .45rem .65rem; background: #eef2fb; border-radius: 6px; font-size: .95em; font-weight: 400; color: inherit; }
+
+.perfil-marca .perfil-so-combina { display: block; margin-top: .4rem; } /* próximo passo da caixa «para mim» (7/12/2026) */

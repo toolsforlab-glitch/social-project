@@ -1141,11 +1141,11 @@
     function perfilAtivo() { return ["idade", "escola", "renda", "cad", "campo"].some(function (k) { return perfil[k] !== undefined && perfil[k] !== ""; }); }
     function fracaoSM(v) { return v === 0.5 ? "meio salário mínimo" : String(v).replace(".", ",") + (v === 1 ? " salário mínimo" : v === 1.5 ? " salário mínimo" : " salários mínimos"); }
     function avaliar(c) {
-      var pm = c.pm || {}, faltas = [], confira = [], testados = 0, faltaEscola = false;
+      var pm = c.pm || {}, faltas = [], confira = [], testados = 0, faltaEscola = false, faltaCad = false, jovem = false, outras = false;
       var idade = parseInt(perfil.idade, 10);
       if (!isNaN(idade)) {
-        if (pm.i) { testados++; if (idade < pm.i) faltas.push("ter pelo menos " + pm.i + " anos"); }
-        if (pm.x) { testados++; if (idade > pm.x) faltas.push("ter até " + pm.x + " anos"); }
+        if (pm.i) { testados++; if (idade < pm.i) { faltas.push("ter pelo menos " + pm.i + " anos"); outras = true; jovem = idade >= 14 && idade < 18; } }
+        if (pm.x) { testados++; if (idade > pm.x) { faltas.push("ter até " + pm.x + " anos"); outras = true; } }
       }
       if (perfil.escola !== undefined && perfil.escola !== "") {
         var esc = parseInt(perfil.escola, 10);
@@ -1155,15 +1155,15 @@
       if (perfil.renda) {
         var r = parseFloat(perfil.renda);
         if (pm.rc) confira.push("a renda");
-        else if (pm.r) { testados++; if (r > pm.r) faltas.push("renda da família de até " + fracaoSM(pm.r) + " por pessoa"); }
+        else if (pm.r) { testados++; if (r > pm.r) { faltas.push("renda da família de até " + fracaoSM(pm.r) + " por pessoa"); outras = true; } }
       }
       if (pm.cad && perfil.cad) {
         testados++;
-        if (perfil.cad === "nao") faltas.push("estar no CadÚnico");
+        if (perfil.cad === "nao") { faltas.push("estar no CadÚnico"); faltaCad = true; }
         else if (perfil.cad === "naosei") confira.push("o CadÚnico");
       }
-      if (pm.rur && perfil.campo) { testados++; if (perfil.campo === "nao") faltas.push("trabalhar no campo (produtor ou trabalhador rural, ou da família)"); }
-      if (faltas.length) return { estado: "falta", faltas: faltas, confira: confira, escola: faltaEscola };
+      if (pm.rur && perfil.campo) { testados++; if (perfil.campo === "nao") { faltas.push("trabalhar no campo (produtor ou trabalhador rural, ou da família)"); outras = true; } }
+      if (faltas.length) return { estado: "falta", faltas: faltas, confira: confira, escola: faltaEscola, cad: faltaCad, jovem: jovem, outras: outras };
       if (confira.length) return { estado: "confira", confira: confira };
       if (testados) return { estado: "cumpre" };
       return null;
@@ -1179,11 +1179,20 @@
         ? ' <a href="cursos.html?quero=escola&amp;onde=' + uf + '">Para terminar a escola de graça, veja a EJA ' + esc(noLugar(nome)) + "</a>."
         : ' <a href="guia-eja-como-voltar-a-estudar.html">Para terminar a escola de graça, veja como funciona a EJA</a>.';
     }
+    // o próximo passo para cada coisa que falta (pedido do responsável, 7/12/2026): no máximo dois, por esta ordem
+    function proximosPassos(c, a) {
+      var passos = [];
+      if (a.escola) passos.push(caminhoEja(c));
+      if (a.cad) passos.push(' <a href="guia-cadunico.html">Para entrar no CadÚnico, veja como fazer o cadastro</a>.');
+      if (a.jovem) passos.push(' <a href="guia-jovem-aprendiz.html">Para jovens a partir dos 14 anos, veja também como funciona o Jovem Aprendiz</a>.');
+      if (a.outras && !perfil.esconder) passos.push(' <button type="button" class="perfil-so-combina botao secundario pequeno">Ver só os cursos em que você cumpre os requisitos</button>');
+      return passos.slice(0, 2).join("");
+    }
     function perfilHtml(c) {
       if (!perfilAtivo()) return "";
       var a = avaliar(c);
       if (!a) return "";
-      if (a.estado === "falta") return '<p class="perfil-marca falta">Pelo que a página informa, para este curso falta: ' + esc(a.faltas.join("; ")) + "." + (a.escola ? caminhoEja(c) : "") + "</p>";
+      if (a.estado === "falta") return '<p class="perfil-marca falta">Pelo que a página informa, para este curso falta: ' + esc(a.faltas.join("; ")) + "." + proximosPassos(c, a) + "</p>";
       if (a.estado === "confira") return '<p class="perfil-marca confira">Confira na página do curso ' + esc(a.confira.join(" e ")) + " exigida" + (a.confira.length > 1 ? "s" : "") + ".</p>";
       return '<p class="perfil-marca cumpre">Você cumpre os requisitos que a página informa.</p>';
     }
@@ -1959,6 +1968,15 @@
         medir("sugestao_busca", { termo: termo, sugestao: sugestao.slice(0, 40) });
       }, 1500);
     }
+    lista.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button.perfil-so-combina");
+      if (!b) return;
+      var caixa = el("perfil-esconder");
+      if (!caixa) return;
+      medir("perfil_so_combina", {});
+      caixa.checked = true;
+      caixa.dispatchEvent(new Event("change", { bubbles: true }));
+    });
     lista.addEventListener("click", function (ev) {
       var a = ev.target.closest("a.alternativa-link");
       if (!a) return;

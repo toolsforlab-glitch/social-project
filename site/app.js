@@ -47,8 +47,8 @@
   marcarExternos(document);
 
   // Palavras difíceis explicadas (pedido do responsável, 7/12/2026): os requisitos, os documentos e as condições ficam
-  // com as palavras exatas da fonte (regra M1); as palavras difíceis ganham um pontilhado cinza e, ao passar o rato ou
-  // tocar, um balão com uma explicação curta escrita pelo projeto. Só a primeira vez em cada curso. A lista é fixa e revista pelo responsável: para tirar ou
+  // com as palavras exatas da fonte (regra M1); as palavras difíceis ganham um pontilhado cinza e, ao passar o mouse ou
+  // tocar, um balão com uma explicação curta escrita pelo projeto. Uma vez em cada caixa (cada turma). A lista é fixa e revista pelo responsável: para tirar ou
   // mudar uma explicação, basta mexer aqui.
   var GLOSSARIO = [
     [/renda (familiar )?(mensal )?(bruta )?per ?capita/i, "A renda de todas as pessoas da casa somada e dividida pelo número de pessoas que moram nela.", "guia-programa-senac-de-gratuidade.html"],
@@ -82,8 +82,9 @@
     caixas.forEach(function (cx) {
       if (cx.getAttribute("data-glossario")) return;
       cx.setAttribute("data-glossario", "1");
-      var curso = cx.closest('[id^="curso-"], article, main') || document.body;
-      var vistos = curso.__termos || (curso.__termos = {});
+      // uma vez por caixa (cada turma tem a sua caixa de requisitos): o mesmo termo fica marcado em todas as turmas,
+      // para não parecer que umas têm a explicação e outras não (pedido do responsável, 7/12/2026)
+      var vistos = {};
       var andar = document.createTreeWalker(cx, NodeFilter.SHOW_TEXT, null), nos = [], n;
       while ((n = andar.nextNode())) nos.push(n);
       nos.forEach(function (no) {
@@ -114,8 +115,8 @@
       });
     });
   }
-  // balão da explicação: abre ao passar o rato (computador) ou ao tocar na palavra (celular); fecha ao tocar fora,
-  // com Esc ou ao sair com o rato (pedido do responsável, 7/12/2026: pontilhado e balão, sem botão)
+  // balão da explicação: abre ao passar o mouse (computador) ou ao tocar na palavra (celular); fecha ao tocar fora,
+  // com Esc ou ao sair com o mouse (pedido do responsável, 7/12/2026: pontilhado e balão, sem botão)
   var balao = null, termoAberto = null, fixo = false, relogioBalao = null;
   function fecharBalao() {
     clearTimeout(relogioBalao);
@@ -1058,7 +1059,7 @@
             '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="' + (r > 12 ? 12 : 11) + '">' + n + "</text></g>";
         });
         g.innerHTML = marcas;
-        // ao passar o rato (ou tocar) num estado ou na bolinha, aparece o nome do estado e o número de cursos
+        // ao passar o mouse (ou tocar) num estado ou na bolinha, aparece o nome do estado e o número de cursos
         var caixaMapa = svg.parentNode, dica = document.createElement("div");
         dica.className = "mapa-dica"; dica.hidden = true; dica.setAttribute("role", "status");
         caixaMapa.appendChild(dica);

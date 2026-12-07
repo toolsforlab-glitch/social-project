@@ -250,7 +250,7 @@ def main():
                         "Como me inscrever": ("1. Abra a página do curso no portal do Senac SC e desça até «Turmas Disponíveis».\n"
                                               "2. Escolha uma turma com a etiqueta «Curso Gratuito».\n"
                                               "3. Clique em \"Registrar Interesse\" e deixe o seu nome, e-mail e telefone (ou fale com a unidade).\n"
-                                              "4. A unidade entra em contacto: leve os documentos pedidos e a comprovação de renda para a matrícula."),
+                                              "4. A unidade entra em contato: leve os documentos pedidos e a comprovação de renda para a matrícula."),
                         "Nota da verificação": f"{hoje}: curso criado a partir de uma turma gratuita do portal do Senac SC.",
                         **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",
                         "Evidência": " | ".join(x for x in ev if x)[:1500],

@@ -52,7 +52,7 @@
   // mudar uma explicação, basta mexer aqui.
   var GLOSSARIO = [
     [/renda (familiar )?(mensal )?(bruta )?per ?capita/i, "A renda de todas as pessoas da casa somada e dividida pelo número de pessoas que moram nela.", "guia-programa-senac-de-gratuidade.html"],
-    [/cad[úu]nico|cadastro [úu]nico/i, "O Cadastro Único do governo federal, para famílias de baixa renda. Faz-se no CRAS ou no setor do Cadastro Único da prefeitura.", "guia-cadunico.html"],
+    [/cad[úu]nico|cadastro [úu]nico/i, "O Cadastro Único do governo federal, para famílias de baixa renda. É feito no CRAS ou no setor do Cadastro Único da prefeitura.", "guia-cadunico.html"],
     [/\bNIS\b/, "Número de Identificação Social: o número que a pessoa recebe quando entra no CadÚnico.", "guia-cadunico.html"],
     [/proeja|eja[- ]?ept/i, "A EJA junto com um curso técnico ou de qualificação profissional.", "guia-eja-como-voltar-a-estudar.html"],
     [/\bEJA\b/, "Educação de Jovens e Adultos: ensino fundamental e médio gratuitos para quem não terminou a escola na idade certa.", "guia-eja-como-voltar-a-estudar.html"],
@@ -60,7 +60,7 @@
     [/(ensino )?fundamental I\b|fundamental 1\b|anos iniciais do (ensino )?fundamental/i, "Do 1º ao 5º ano da escola."],
     [/ensino fundamental/i, "Do 1º ao 9º ano da escola."],
     [/ensino m[ée]dio/i, "Do 1º ao 3º ano, depois do ensino fundamental."],
-    [/concomitante/i, "Curso técnico feito ao mesmo tempo que o ensino médio, noutro turno ou noutra escola."],
+    [/concomitante/i, "Curso técnico feito ao mesmo tempo que o ensino médio, em outro turno ou em outra escola."],
     [/subsequente/i, "Curso técnico para quem já terminou o ensino médio."],
     [/\bFIC\b/, "Formação Inicial e Continuada: cursos de qualificação profissional mais curtos que um curso técnico.", "guia-cursos-fic-institutos-federais.html"],
     [/\bPcD\b/, "Pessoa com deficiência."],

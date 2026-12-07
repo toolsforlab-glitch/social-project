@@ -277,7 +277,7 @@ def main():
                     "Como me inscrever": ("1. Abra o portal Vix Cursos da Prefeitura de Vitória e procure o curso.\n"
                                           "2. Veja a turma (datas, horário, local e pré-requisitos) e clique em «Pré-inscrição».\n"
                                           "3. Preencha o formulário e guarde o comprovante.\n"
-                                          "4. A instituição que dá o curso entra em contacto para a matrícula presencial, com os documentos."),
+                                          "4. A instituição que dá o curso entra em contato para a matrícula presencial, com os documentos."),
                     "Nota da verificação": f"{hoje}: curso criado a partir de uma turma do portal Vix Cursos.",
                     **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto" if situacao == "Aberta" else "Encerrado",
                     "Verificar automaticamente": "FALSE",

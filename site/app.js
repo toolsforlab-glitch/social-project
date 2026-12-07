@@ -536,12 +536,22 @@
   // Busca por palavra: cada palavra digitada tem de aparecer como palavra inteira no texto do curso, não dentro de
   // outra («excel» não acha «excelência»). Aceita até 3 letras a mais no fim, para plurais e flexões
   // («curso» acha «cursos», «eletricist» acha «eletricista»). Com várias palavras, todas têm de aparecer.
+  // «NR10», «NR 10» e «NR-10» são a mesma norma (7/12/2026)
+  function juntarSiglas(t) { return t.replace(/\bnr\s*-?\s*(\d+)/g, "nr$1"); }
+  // feminino e plural da palavra buscada (7/12/2026): «maquiadora» acha «maquiador», «cozinheira» acha «cozinheiro»,
+  // «manicures» acha «manicure». Só para palavras de 4 letras ou mais.
+  function mesmaPalavra(p, termo) {
+    if (p === termo || (p.indexOf(termo) === 0 && p.length - termo.length <= 3 && termo.length >= 3)) return true;
+    if (termo.length < 5) return false;
+    var t = termo.replace(/(es|s)$/, "");
+    if (t.length >= 4 && p.indexOf(t) === 0 && p.length - t.length <= 2) return true;
+    if (/a$/.test(t)) { var base = t.slice(0, -1); if (base.length >= 4 && (p === base || p === base + "o" || p === base + "os")) return true; }
+    return false;
+  }
   function bateBusca(alvo, busca) {
-    var palavras = alvo.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
-    return busca.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).every(function (termo) {
-      return palavras.some(function (p) {
-        return p === termo || (p.indexOf(termo) === 0 && p.length - termo.length <= 3 && termo.length >= 3);
-      });
+    var palavras = juntarSiglas(alvo.toLowerCase()).split(/[^a-z0-9]+/).filter(Boolean);
+    return juntarSiglas(busca.toLowerCase()).split(/[^a-z0-9]+/).filter(Boolean).every(function (termo) {
+      return palavras.some(function (p) { return mesmaPalavra(p, termo); });
     });
   }
   function semAcentos(t) {
@@ -1477,6 +1487,8 @@
     // o curso só aparece por causa de turmas que ainda vão abrir (2/12/2026)
     function soAbreEmBreve(c) { var ts = turmasDaCidade(c); return ts.length > 0 && ts.every(turmaAbreEmBreve); }
     function aberturaNaCidade(c) { return turmasDaCidade(c).map(function (t) { return t.abertura || ""; }).sort()[0] || ""; }
+    function copiaBusca(b) { var c = {}; for (var k in b) c[k] = b[k]; return c; }
+
     function filtrar() {
       if (!dadosProntos) { carregarCursos(); return; }
       var o = onde.value;
@@ -1484,7 +1496,11 @@
                          certificado: !!(certificado && certificado.checked), duracao: duracao ? duracao.value : "",
                          texto: texto.value, soTitulo: textoSoTitulo !== null && texto.value === textoSoTitulo };
       comPorAbrir = !!cidade.value;
-      var res = (comPorAbrir ? todosComFuturos : todos).filter(function (c) { return passaBusca(c, buscaAtual); });
+      var base = comPorAbrir ? todosComFuturos : todos;
+      var buscaFeita = buscaAtual;
+      var res = base.filter(function (c) { return passaBusca(c, buscaFeita); });
+      // com uma palavra buscada, os cursos que a têm no título vêm primeiro (7/12/2026)
+      var termosLidos = buscaAtual.soTitulo ? "" : semAcentos(texto.value);
       var escondidosPerfil = 0;
       if (perfilAtivo()) {
         var falha = function (c) { var a = avaliar(c); return !!(a && a.estado === "falta"); };
@@ -1492,7 +1508,13 @@
       }
       // ordem: presenciais primeiro; dentro de cada grupo, o prazo de inscrição mais próximo primeiro; os cursos sem
       // prazo (ex.: on-line sob demanda) no fim, do mais recente na planilha para o mais antigo (22/11/2026)
+      var noTitulo = new Map();
+      if (termosLidos.trim()) res.forEach(function (c) {
+        var t = semAcentos(c.titulo || "");
+        noTitulo.set(c, bateBusca(t, termosLidos) ? 2 : termosLidos.split(/[^a-z0-9]+/).some(function (w) { return w.length >= 3 && bateBusca(t, w); }) ? 1 : 0);
+      });
       res.sort(function (a, b) {
+        if (noTitulo.size) { var ra = noTitulo.get(a) || 0, rb = noTitulo.get(b) || 0; if (ra !== rb) return rb - ra; }
         var pa = a.modalidade === "online" ? 1 : 0, pb = b.modalidade === "online" ? 1 : 0;
         if (pa !== pb) return pa - pb;
         var fa = soAbreEmBreve(a) ? 1 : 0, fb = soAbreEmBreve(b) ? 1 : 0;  // os que ainda vão abrir vêm depois dos abertos
@@ -1640,11 +1662,48 @@
         }
       }
       medirSugestao(texto.value, sugestao);
+      // sem resultado: dizer onde há cursos com as mesmas palavras (outros lugares, on-line, menos palavras) (7/12/2026)
+      var alternativas = [];
+      var palavrasBusca = semAcentos(texto.value).split(/[^a-z0-9]+/).filter(Boolean);
+      if (!res.length && !sugestao && palavrasBusca.length && !buscaAtual.soTitulo) {
+        var soPalavras = texto.value.trim();
+        var conta = function (mudar) {
+          var b2 = copiaBusca(buscaFeita); b2.texto = soPalavras;
+          for (var k in mudar) b2[k] = mudar[k];
+          return todos.filter(function (c) { return passaBusca(c, b2); }).length;
+        };
+        if (buscaFeita.cidade) {
+          var nUf = buscaFeita.onde && buscaFeita.onde !== "online" ? conta({ cidade: "" }) : 0;
+          if (nUf) alternativas.push({ n: nUf, txt: (nUf === 1 ? "1 em outras cidades " : nUf + " em outras cidades ") + noLugar(nomeOpcao(onde).replace(/^Brasil\s*[–-]\s*/, "")), alvo: { texto: soPalavras, cidade: "" } });
+          else { var nBr = conta({ cidade: "", onde: "" }); if (nBr) alternativas.push({ n: nBr, txt: (nBr === 1 ? "1 em outro lugar" : nBr + " em outros lugares"), alvo: { texto: soPalavras, cidade: "", onde: "" } }); }
+        } else if (buscaFeita.onde && buscaFeita.onde !== "online") {
+          var nOutros = conta({ onde: "" });
+          if (nOutros) alternativas.push({ n: nOutros, txt: (nOutros === 1 ? "1 em outro estado ou on-line" : nOutros + " em outros estados ou on-line"), alvo: { texto: soPalavras, onde: "" } });
+        }
+        if (buscaFeita.onde !== "online") {
+          var nOn = conta({ cidade: "", onde: "online" });
+          if (nOn) alternativas.push({ n: nOn, txt: (nOn === 1 ? "1 on-line" : nOn + " on-line"), alvo: { texto: soPalavras, cidade: "", onde: "online" } });
+        }
+        if (palavrasBusca.length > 1) {
+          var melhorParte = null;
+          palavrasBusca.forEach(function (_, i) {
+            var parte = palavrasBusca.filter(function (__, j) { return j !== i; }).join(" ");
+            var b3 = copiaBusca(buscaFeita); b3.texto = parte;
+            var n = base.filter(function (c) { return passaBusca(c, b3); }).length;
+            if (n && (!melhorParte || n > melhorParte.n)) melhorParte = { n: n, parte: parte };
+          });
+          if (melhorParte) alternativas.push({ n: melhorParte.n, txt: (melhorParte.n === 1 ? "1" : melhorParte.n) + " com “" + melhorParte.parte + "”", alvo: { texto: melhorParte.parte } });
+        }
+      }
+      var linhaAlternativas = alternativas.length ? '<li class="vazio">Nenhum curso com ' + (palavrasBusca.length > 1 ? "todas as palavras de " : "") + '“' + esc(texto.value.trim()) +
+        '”' + (cidade.value ? " em " + esc(cidade.value) : "") + ". Há " + alternativas.map(function (a) {
+          return '<a href="#" class="alternativa-link" data-alvo="' + esc(JSON.stringify(a.alvo)) + '">' + esc(a.txt) + "</a>";
+        }).join(alternativas.length > 2 ? ", " : " e ").replace(/, ([^,]*)$/, " e $1") + ".</li>" : "";
       var linhaSugestao = sugestao ? '<li class="vazio sugestao-busca">Nenhum curso com “' + esc(texto.value.trim()) +
         '”. Você quis dizer: <a href="?texto=' + encodeURIComponent(sugestao) + '" class="sugestao-link" data-sugestao="' +
         esc(sugestao) + '">' + esc(sugestao) + '</a>?</li>' : "";
       lista.innerHTML = res.length ? daPagina.map(function (g) { return g.length > 1 ? grupoHtml(g) : cursoHtml(g[0], todos.indexOf(g[0])); }).join("") :
-        linhaSugestao || (o && o !== "online"
+        linhaSugestao || linhaAlternativas || (o && o !== "online"
           ? '<li class="vazio">Não há cursos presenciais ' + esc(noLugar(onde.options[onde.selectedIndex].text.replace(/^Brasil\s*[–-]\s*/, ""))) +
             (cidade.value ? " em " + esc(cidade.value) : "") + (ativos.length ? " com estas escolhas" : "") +
             ' no momento. Os cursos on-line servem em qualquer lugar. <button type="button" class="filtro botao secundario pequeno" data-filtro="onde:online">Ver os cursos on-line</button></li>'
@@ -1777,6 +1836,18 @@
         medir("sugestao_busca", { termo: termo, sugestao: sugestao.slice(0, 40) });
       }, 1500);
     }
+    lista.addEventListener("click", function (ev) {
+      var a = ev.target.closest("a.alternativa-link");
+      if (!a) return;
+      ev.preventDefault();
+      var alvo = {};
+      try { alvo = JSON.parse(a.getAttribute("data-alvo")); } catch (e) { return; }
+      medir("busca_alternativa", { termo: termoSeguro(texto.value), escolha: a.textContent.slice(0, 40) });
+      if ("onde" in alvo) { onde.value = alvo.onde; preencherCidades(""); }
+      if ("cidade" in alvo) cidade.value = alvo.cidade;
+      if ("texto" in alvo) texto.value = alvo.texto;
+      filtrar();
+    });
     lista.addEventListener("click", function (ev) {
       var a = ev.target.closest("a.sugestao-link");
       if (!a) return;

@@ -17,7 +17,7 @@ window.__senar = { fase: "a começar", feito: false, erro: "" };
     const linhas = ["#LIDO|" + new Date().toISOString().slice(0, 10)];
     const g = new DOMParser().parseFromString(await fetch("/cursos/").then((r) => r.text()), "text/html");
     g.querySelectorAll("script,style").forEach((e) => e.remove());
-    const gt = g.body.textContent.replace(/\s+/g, " "); const gi = gt.indexOf("gratuitamente");
+    const gt = g.body.textContent.replace(/\s+/g, " "); const gi = gt.search(/gratuit/i); // 7/12/2026: o site passou a dizer «Valores dos cursos: GRATUITOS.»
     linhas.push("#GRATIS|" + limpa(gt.slice(Math.max(0, gi - 200), gi + 200)));
     let i = 0;
     const um = async (c) => {

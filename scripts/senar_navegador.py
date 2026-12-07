@@ -48,8 +48,9 @@ FONTES = {
         "nome": "SENAR SP", "ficheiro": "senar_sp.txt", "entidade": "SENAR São Paulo (Sistema FAESP, com os sindicatos rurais)",
         "local": "BR-SP", "regiao": "São Paulo", "uf": "SP",
         "base": "https://faespsenar.com.br/single-curso/?id=", "pagina_gratis": "https://faespsenar.com.br/cursos/",
-        "frase": ("Selecione nos filtros abaixo as melhores opções dos cursos oferecidos gratuitamente pelo Sistema "
-                  "FAESP/SENAR-AR-SP para a sua área de interesse"),
+        # 7/12/2026: o site trocou «…cursos oferecidos gratuitamente pelo Sistema FAESP/SENAR-AR-SP…» por esta frase
+        "frase": ("O interessado deverá procurar o parceiro do SENAR-AR/SP (Sindicatos Rurais) de seu município ou próximo a "
+                  "sua região e fazer sua inscrição. Valores dos cursos: GRATUITOS"),
         "fonte": "página «Próximas Turmas» de cada curso do FAESP/SENAR-SP (faespsenar.com.br/cursos/)",
     },
 }

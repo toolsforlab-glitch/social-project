@@ -286,6 +286,17 @@ def tratar(base, chave_fonte, hoje):
             continue
         n_abertas = por_curso.get(r["ID"].strip(), []).count("Aberta")
         campos = {}
+        # 7/12/2026: um curso criado numa leitura em que a frase de gratuidade não se conferiu recebe a prova quando ela
+        # volta a conferir-se (antes ficava «Novo» para sempre)
+        if (gratuito and r.get("Estado") == "Novo" and r.get("Origem") == "turmas"
+                and "gratuito" not in (r.get("Campos comprovados") or "")):
+            prova = (f"gratuito: «{cfg['frase']}» ({cfg['pagina_gratis']}; encontrada no navegador (Chrome) a {dia}, "
+                     "conferida por código)")
+            ev = (r.get("Evidência") or "").strip()
+            cc = (r.get("Campos comprovados") or "").strip()
+            campos.update({"Evidência": ((ev + " | " if ev else "") + prova)[:1500],
+                           "Campos comprovados": (cc + ", " if cc else "") + "gratuito"})
+            r = {**r, **campos}
         if pode_publicar(r):
             campos.update({"Estado": "Publicado", "Nota da verificação": nota})
         nova = "Aberto" if n_abertas else "Encerrado"

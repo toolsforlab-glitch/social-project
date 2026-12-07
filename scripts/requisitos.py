@@ -55,6 +55,35 @@ def idades(texto):
     return (min(mins) if mins else None), (max(maxs) if maxs else None)
 
 
+# «Ter concluído ou, pelo menos, estar cursando o 2º ano do ensino médio», «cursando, no mínimo, o 1º ano»: a fonte dá um
+# piso claro (quem está no 2º ano já terminou o 1º; quem já concluiu também serve). Só para níveis gerais da escola;
+# técnico, graduação ou curso de uma área («técnico em enfermagem», «superior em nutrição») e o fundamental 1 ficam «confira».
+# Sem «pelo menos»/«no mínimo» («cursando o ensino médio», «matriculado») continua «confira»: pode exigir estar a estudar agora.
+# (pedido do responsável, 7/12/2026, depois de testar todos os casos da base)
+_PISO = re.compile(
+    r"(?:(?:ter\s+)?conclu[íi]do(?:\s+o\s+ensino\s+m[ée]dio)?\s*,?\s*ou\s*,?\s*)?(?:deve\s*,?\s*)?(?:estar\s*,?\s*)?"
+    r"(?:(?:pelo menos|no m[íi]nimo)\s*,?\s*(?:deve\s+)?(?:estar\s+)?cursando|cursando\s*,?\s*(?:pelo menos|no m[íi]nimo))\s*,?\s*"
+    r"(?P<alvo>[^.;()]*)")
+_ORD = {"1": 1, "primeiro": 1, "2": 2, "segundo": 2, "3": 3, "terceiro": 3, "último": 3, "ultimo": 3}
+
+
+def _piso(alvo, antes):
+    a = alvo.strip()
+    m = re.match(r"(?:o\s+)?(1|2|3|primeiro|segundo|terceiro|[úu]ltimo)º?\s+ano(\s+do\s+ensino\s+m[ée]dio)?\b", a)
+    if m and (m.group(2) or re.search(r"m[ée]dio\s*(incompleto)?\s*$", antes.strip(" (,"))):
+        return 3 + _ORD[m.group(1)]          # cursando o 1º ano do médio = terminou o fundamental (nível 4)
+    if re.match(r"(?:o\s+)?ensino\s+m[ée]dio\b", a):
+        return 4
+    if re.match(r"(?:o\s+)?ensino\s+superior\s*(?:$|\be\b)", a):
+        return 7
+    if re.match(r"(?:o\s+)?ensino\s+fundamental\s+(?:2|ii)\b", a):
+        return 2
+    m = re.match(r"(?:o\s+)?([6-9])º?\s+ano\s+do\s+ensino\s+fundamental", a)
+    if m:
+        return {6: 2, 7: 2, 8: 3, 9: 3}[int(m.group(1))]
+    return None
+
+
 def escolaridade(texto):
     """Nível mínimo (0..8), 'confira' quando fala do assunto sem clareza, None quando não fala."""
     t = (texto or "").lower().replace("°", "º").replace("ª", "º")
@@ -64,6 +93,20 @@ def escolaridade(texto):
     t = re.sub(r"\b(n[ãa]o|sem)\s+(ter\s+|tenha[m]?\s+|possuir\s+|possua[m]?\s+)?(conclu[íi]do|concluiu|conclu[íi]ram|terminado|terminou|completado|completou)"
                r"\b[^;,.]*?(fundamental|m[ée]dio|superior)(\s+(completo|incompleto))?", " ", t)
     t = re.sub(r"\bn[ãa]o\s+(alfabetizad[oa]s?|sabe[m]?\s+ler)", " ", t)
+    pisos = []
+    for m in list(_PISO.finditer(t)):
+        nivel = _piso(m.group("alvo"), t[:m.start()])
+        if nivel is None:
+            return "confira"
+        pisos.append(nivel)
+    if pisos:
+        resto = _PISO.sub(" ; ", t)
+        resto = re.sub(r"ensino\s+m[ée]dio\s+incompleto\s*;?", " ", resto)   # «ensino médio incompleto (cursando no mínimo o 2º ano)»
+        resto = re.sub(r"\bescolaridade(\s+m[íi]nima)?\s*:", " ", resto)       # só o rótulo «Escolaridade:»
+        # se o resto do texto fala de outra escolaridade (ex.: um edital com vários cursos, cada um com a sua), fica «confira»
+        if escolaridade(resto) is None:
+            return max(pisos)
+        return "confira"
     if not re.search(r"escolar|fundamental|m[ée]dio|alfabetiz|superior|gradua|\bº?\s*ano\b", t):
         return None
     if re.search(r"cursando|matriculad|estar estudando|frequentando", t):

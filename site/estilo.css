@@ -437,11 +437,15 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .so-largo { display:none; }
 @media (min-width: 64rem) { .so-largo { display:inline; } .so-celular { display:none; } }
 
-/* «o que é?» ao lado das palavras difíceis (7/12/2026) */
-.termo-ajuda { display: inline-block; margin: 0 .25rem; padding: 0 .45rem; font: inherit; font-size: .8em; line-height: 1.6;
-  color: var(--anil); background: #fff; border: 1px solid currentColor; border-radius: 999px; cursor: pointer; vertical-align: baseline; }
-.termo-ajuda[aria-expanded="true"] { background: var(--anil); color: #fff; }
-.termo-ajuda:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
-.termo-explica { display: block; margin: .3rem 0 .4rem; padding: .45rem .65rem; background: #eef2fb; border-radius: 6px; font-size: .95em; font-weight: 400; color: inherit; }
+/* palavras difíceis explicadas: pontilhado cinza e fino, diferente do pontilhado das etiquetas que filtram (7/12/2026) */
+.termo { text-decoration: underline dotted #8a8f99; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: help; }
+.termo:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; border-radius: 2px; }
+.termo[aria-expanded="true"] { background: #eef2fb; border-radius: 2px; }
+.termo-balao { position: absolute; z-index: 1000; padding: .5rem .7rem; background: #1f2a44; color: #fff; border-radius: 6px;
+  font-size: .9rem; line-height: 1.45; font-weight: 400; box-shadow: 0 4px 14px rgba(20, 30, 60, .25); }
+.termo-balao[hidden] { display: none; }
+.termo-balao a { color: #fff; text-decoration: underline; }
+.termo-balao::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: #1f2a44; }
+.termo-balao.abaixo::after { bottom: auto; top: -6px; border: 6px solid transparent; border-top: 0; border-bottom-color: #1f2a44; }
 
 .perfil-marca .perfil-so-combina { display: block; margin-top: .4rem; } /* próximo passo da caixa «para mim» (7/12/2026) */

@@ -46,9 +46,9 @@
   }
   marcarExternos(document);
 
-  // «O que é?» (pedido do responsável, 7/12/2026): os requisitos, os documentos e as condições ficam com as palavras
-  // exatas da fonte (regra M1); ao lado das palavras difíceis aparece um botão «o que é?» que abre uma explicação curta
-  // escrita pelo projeto. Só a primeira vez em cada curso. A lista é fixa e revista pelo responsável: para tirar ou
+  // Palavras difíceis explicadas (pedido do responsável, 7/12/2026): os requisitos, os documentos e as condições ficam
+  // com as palavras exatas da fonte (regra M1); as palavras difíceis ganham um pontilhado cinza e, ao passar o rato ou
+  // tocar, um balão com uma explicação curta escrita pelo projeto. Só a primeira vez em cada curso. A lista é fixa e revista pelo responsável: para tirar ou
   // mudar uma explicação, basta mexer aqui.
   var GLOSSARIO = [
     [/renda (familiar )?(mensal )?(bruta )?per ?capita/i, "A renda de todas as pessoas da casa somada e dividida pelo número de pessoas que moram nela.", "guia-programa-senac-de-gratuidade.html"],
@@ -87,7 +87,7 @@
       var andar = document.createTreeWalker(cx, NodeFilter.SHOW_TEXT, null), nos = [], n;
       while ((n = andar.nextNode())) nos.push(n);
       nos.forEach(function (no) {
-        if (no.parentNode.closest("button, a, .termo-explica")) return;
+        if (no.parentNode.closest("button, a, .termo")) return;
         // todos os termos deste texto, pela ordem em que aparecem; um termo dentro de outro já achado não conta
         // («ensino fundamental» dentro de «ensino fundamental II»)
         var achados = [];
@@ -100,36 +100,80 @@
           achados.push({ i: i, ini: ini, fim: fim, termo: m[0] });
         });
         if (!achados.length) return;
-        var rotulo = no.parentNode.closest("label");
         achados.sort(function (x, y) { return y.fim - x.fim; }).forEach(function (x) {
           vistos[x.i] = 1;
-          var bt = document.createElement("button");
-          bt.type = "button"; bt.className = "termo-ajuda"; bt.setAttribute("aria-expanded", "false");
-          bt.setAttribute("data-termo", x.i); bt.textContent = "o que é?";
-          bt.setAttribute("aria-label", "O que é " + x.termo + "?");
-          // dentro de uma caixinha de marcar («O que levar»), o botão vai depois do rótulo, para não marcar a caixinha
-          if (rotulo) { rotulo.insertAdjacentElement("afterend", bt); return; }
-          var depois = no.splitText(x.fim);
-          depois.parentNode.insertBefore(bt, depois);
+          // a palavra fica dentro de um <span> com pontilhado cinza; o texto da fonte não muda
+          no.splitText(x.fim);
+          var meio = no.splitText(x.ini);
+          var sp = document.createElement("span");
+          sp.className = "termo"; sp.setAttribute("tabindex", "0"); sp.setAttribute("role", "button");
+          sp.setAttribute("aria-expanded", "false"); sp.setAttribute("data-termo", x.i);
+          meio.parentNode.insertBefore(sp, meio);
+          sp.appendChild(meio);
         });
       });
     });
   }
+  // balão da explicação: abre ao passar o rato (computador) ou ao tocar na palavra (celular); fecha ao tocar fora,
+  // com Esc ou ao sair com o rato (pedido do responsável, 7/12/2026: pontilhado e balão, sem botão)
+  var balao = null, termoAberto = null, fixo = false, relogioBalao = null;
+  function fecharBalao() {
+    clearTimeout(relogioBalao);
+    if (balao) balao.hidden = true;
+    if (termoAberto) { termoAberto.setAttribute("aria-expanded", "false"); termoAberto.removeAttribute("aria-describedby"); }
+    termoAberto = null; fixo = false;
+  }
+  function abrirBalao(sp, prender) {
+    clearTimeout(relogioBalao);
+    if (termoAberto === sp) { if (prender) fixo = true; return; }
+    fecharBalao();
+    var g = GLOSSARIO[+sp.getAttribute("data-termo")];
+    if (!g) return;
+    if (!balao) {
+      balao = document.createElement("div");
+      balao.id = "termo-balao"; balao.className = "termo-balao"; balao.setAttribute("role", "tooltip");
+      balao.addEventListener("mouseenter", function () { clearTimeout(relogioBalao); });
+      balao.addEventListener("mouseleave", function () { if (!fixo) relogioBalao = setTimeout(fecharBalao, 250); });
+      document.body.appendChild(balao);
+    }
+    balao.innerHTML = esc(g[1]) + (g[2] ? ' <a href="' + g[2] + '">Saiba mais</a>' : "");
+    balao.hidden = false;
+    var r = sp.getBoundingClientRect(), largura = Math.min(288, document.documentElement.clientWidth - 16);
+    balao.style.maxWidth = largura + "px";
+    var esq = Math.max(8, Math.min(r.left + window.scrollX + r.width / 2 - balao.offsetWidth / 2, window.scrollX + document.documentElement.clientWidth - balao.offsetWidth - 8));
+    var topo = r.top + window.scrollY - balao.offsetHeight - 10;
+    balao.classList.toggle("abaixo", r.top - balao.offsetHeight - 10 < 0);
+    if (r.top - balao.offsetHeight - 10 < 0) topo = r.bottom + window.scrollY + 10;
+    balao.style.left = esq + "px"; balao.style.top = topo + "px";
+    sp.setAttribute("aria-expanded", "true"); sp.setAttribute("aria-describedby", "termo-balao");
+    termoAberto = sp; fixo = !!prender;
+  }
+  var comRato = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (comRato) {
+    document.addEventListener("mouseover", function (ev) {
+      var sp = ev.target.closest && ev.target.closest("span.termo");
+      if (sp) abrirBalao(sp, false);
+    });
+    document.addEventListener("mouseout", function (ev) {
+      var sp = ev.target.closest && ev.target.closest("span.termo");
+      if (sp && sp === termoAberto && !fixo) relogioBalao = setTimeout(fecharBalao, 250);
+    });
+  }
   document.addEventListener("click", function (ev) {
-    var bt = ev.target.closest && ev.target.closest("button.termo-ajuda");
-    if (!bt) return;
-    ev.preventDefault();
-    // a explicação abre no fim da linha do requisito, para não cortar a frase da fonte ao meio
-    if (bt.__explica && bt.__explica.parentNode) { bt.__explica.remove(); bt.__explica = null; bt.setAttribute("aria-expanded", "false"); return; }
-    var g = GLOSSARIO[+bt.getAttribute("data-termo")];
-    var cx = document.createElement("span");
-    cx.className = "termo-explica";
-    cx.innerHTML = "<strong>" + esc(bt.getAttribute("aria-label").replace(/^O que é /, "").replace(/\?$/, "")) + ":</strong> " +
-      esc(g[1]) + (g[2] ? ' <a href="' + g[2] + '">Saiba mais</a>' : "");
-    (bt.closest("li, p") || bt.parentNode).appendChild(cx);
-    bt.__explica = cx;
-    bt.setAttribute("aria-expanded", "true");
+    var sp = ev.target.closest && ev.target.closest("span.termo");
+    if (sp) {
+      ev.preventDefault();  // dentro de «O que levar», tocar na palavra não marca a caixinha
+      if (termoAberto === sp && fixo) fecharBalao(); else abrirBalao(sp, true);
+      return;
+    }
+    if (balao && !balao.hidden && !(ev.target.closest && ev.target.closest("#termo-balao"))) fecharBalao();
   });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") { fecharBalao(); return; }
+    var sp = ev.target.closest && ev.target.closest("span.termo");
+    if (sp && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); if (termoAberto === sp) fecharBalao(); else abrirBalao(sp, true); }
+  });
+  window.addEventListener("resize", fecharBalao);
   explicarTermos(document);
   new MutationObserver(function (lista) {
     lista.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) { marcarExternos(n.parentNode || n); explicarTermos(n); } }); });

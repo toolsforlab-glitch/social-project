@@ -2740,7 +2740,7 @@
       var h = '<section class="info-bloco"><h2>Onde fazer o CadÚnico em ' + e + "</h2>" +
         "<p>Muitos cursos gratuitos pedem o Cadastro Único (CadÚnico). Para se cadastrar, procure o CRAS (Centro de Referência de Assistência Social) de " + e +
         " ou o setor do Cadastro Único da prefeitura. O cadastro é de graça: desconfie de quem cobra para «fazer por você».</p>" +
-        '<p><a href="https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal">Guia do CadÚnico: o que é, quem pode se cadastrar e como funciona</a></p></section>';
+        '<p><a href="https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal">Cadastro Único na página oficial do gov.br: o que é, quem pode se cadastrar e como fazer</a></p></section>';
       h += '<section class="info-bloco"><h2>Ocupações com mais contratações perto de ' + e + "</h2>";
       if (info.o && info.o.length) {
         var outras = Math.max(0, (info.c || 1) - 1);

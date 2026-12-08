@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:06",
+ "atualizado": "2026-12-08T01:34",
  "guias": [
   {
    "id": "govbr",
@@ -16,7 +16,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
-   "verificado_em": "2026-12-07"
+   "verificado_em": "2026-12-08"
   },
   {
    "id": "jovem-aprendiz",
@@ -34,7 +34,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/manual-da-aprendizagem-profissional-semlogo-1.pdf",
-   "verificado_em": "2026-12-07"
+   "verificado_em": "2026-12-08"
   }
  ]
 }

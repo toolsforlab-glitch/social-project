@@ -1,7 +1,7 @@
 <h1>Para quem encaminha pessoas</h1>
 <p>Para equipes de CRAS, associações, escolas e lideranças comunitárias. Escolha o estado e o município e terá uma lista pronta para imprimir, salvar em PDF ou mandar pelo WhatsApp, e uma ficha de cada curso para entregar à pessoa.</p>
 
-<form id="kit-filtros" class="filtros" onsubmit="return false">
+<form id="kit-filtros" class="filtros filtros-kit" onsubmit="return false">
   <div class="campo">
     <label for="kit-estado">Estado</label>
     <select id="kit-estado"><option value="">Escolha o estado</option></select>
@@ -10,6 +10,10 @@
     <label for="kit-cidade">Município</label>
     <select id="kit-cidade" disabled><option value="">Escolha primeiro o estado</option></select>
   </div>
+  <div class="campo">
+    <label for="kit-palavra">Palavra-chave (opcional)</label>
+    <input type="search" id="kit-palavra" maxlength="60" autocomplete="off" placeholder="Ex.: costura, informática">
+  </div>
   <div class="campo campo-largo">
     <label class="caixa"><input type="checkbox" id="kit-online" checked> Incluir cursos on-line (para quem tem internet)</label>
   </div>
@@ -17,6 +21,7 @@
 
 <div class="kit-acoes" id="kit-acoes" hidden>
   <button type="button" class="botao" id="kit-imprimir">Imprimir ou salvar em PDF</button>
+  <p class="kit-paginas" id="kit-paginas" aria-live="polite" hidden></p>
   <button type="button" class="botao secundario" id="kit-whatsapp">Copiar texto para o WhatsApp</button>
   <button type="button" class="botao secundario" id="kit-link">Copiar link desta lista</button>
   <p class="discreto" id="kit-copiado" aria-live="polite"></p>

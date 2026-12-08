@@ -41,17 +41,16 @@ a:hover { color: var(--anil-escuro); }
 .saltar { position: absolute; left: -999px; }
 .saltar:focus { left: 1rem; top: 1rem; background: var(--girassol); color: var(--tinta); padding: .5rem 1rem; z-index: 10; }
 
-/* Faixa de azulejo: o único elemento decorativo do site */
-.azulejo {
-  height: 28px;
-  background-color: var(--anil);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none' stroke='%23fbfbf8' stroke-width='1.6'%3E%3Cpath d='M14 2 L26 14 L14 26 L2 14 Z'/%3E%3Ccircle cx='14' cy='14' r='4'/%3E%3Cpath d='M0 0 Q7 7 0 14 M28 0 Q21 7 28 14 M0 28 Q7 21 0 14 M28 28 Q21 21 28 14'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 28px 28px;
-}
+/* Linha anil no alto da página (8/12/2026, pedido do responsável: era uma faixa com desenho de azulejo).
+   A classe continua «azulejo» para não mexer nas páginas já geradas. */
+.azulejo { height: 6px; background: var(--anil); }
 
 .topo { background: var(--cal); border-bottom: 1px solid var(--pedra); }
 .topo .dentro { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: .9rem; padding-bottom: .9rem; }
 .marca { font-weight: 700; font-size: 1.3rem; color: var(--anil); text-decoration: none; letter-spacing: -0.01em; }
+/* o «E» do ícone do site ao lado do nome (8/12/2026): o mesmo desenho do favicon, em SVG (menos de 1 KB, nítido em qualquer tela) */
+.marca { display: inline-flex; align-items: center; gap: .55rem; }
+.marca-e { width: 2rem; height: 2rem; flex: none; }
 .menu { display: flex; gap: .15rem 1.1rem; flex-wrap: wrap; font-size: 1rem; }
 .menu a { text-decoration: none; color: var(--tinta); padding: .2rem 0; border-bottom: 2px solid transparent; }
 .menu a[aria-current="page"] { border-bottom-color: var(--anil); color: var(--anil); font-weight: 700; }

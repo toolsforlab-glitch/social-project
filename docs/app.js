@@ -636,10 +636,12 @@
   }
   function idCartao(c, i) { return "curso-" + (c.id ? String(c.id).replace(/[^\w-]/g, "") : i); }
 
+  var TODO_BRASIL = "Todo o Brasil";
   function preencherOnde(select, locais, valor) {
     // o site é para o país todo: os estados aparecem só pelo nome («Ceará», não «Brasil – Ceará») e por ordem
-    // alfabética, depois de «Mostrar tudo» e «On-line» (pedido do responsável, 22/11/2026)
-    var html = '<option value="">Mostrar tudo</option>';
+    // alfabética, depois de «Todo o Brasil» e «On-line» (pedido do responsável, 22/11/2026)
+    // «Todo o Brasil» era «Mostrar tudo» até 8/12/2026: os outros filtros continuam valendo, então não é «tudo»
+    var html = '<option value="">' + TODO_BRASIL + '</option>';
     var nome = function (l) { return String(l.rotulo || "").replace(/^Brasil\s*[–-]\s*/, ""); };
     var online = locais.filter(function (l) { return l.id === "online"; });
     var estados = locais.filter(function (l) { return l.id !== "online"; })
@@ -946,7 +948,7 @@
       ver.href = "cursos.html" + (q.length ? "?" + q.join("&") : "");
     }
     botoesOpcoes(el("inicio-opcoes"), site.necessidades, escolhidas, atualizar);
-    // o site é para o país todo: a página inicial abre com «Mostrar tudo», como a lista de cursos (25/11/2026)
+    // o site é para o país todo: a página inicial abre com «Todo o Brasil», como a lista de cursos (25/11/2026)
     preencherOnde(onde, site.locais, "");
     onde.addEventListener("change", atualizar);
     atualizar();
@@ -1832,7 +1834,7 @@
       var breves = res.filter(terminaEmBreve).sort(function (a, b) { return prazoProximo(a).localeCompare(prazoProximo(b)); });
       var caixaBreve = el("cursos-breve");
       if (caixaBreve) {
-        // só aparece quando há algum filtro escolhido; na entrada (Mostrar tudo, sem filtros) fica escondido
+        // só aparece quando há algum filtro escolhido; na entrada (sem estado nem filtros) fica escondido
         var algumFiltro = !!o || ativos.length > 0 || !!marcaEscolhida;
         caixaBreve.hidden = !algumFiltro || !breves.length || barreiras.indexOf("fecha_breve") >= 0;
         el("cursos-breve-lista").innerHTML = breves.map(function (c) {
@@ -1911,7 +1913,7 @@
           ? '<li class="vazio">Não há cursos presenciais ' + esc(noLugar(onde.options[onde.selectedIndex].text.replace(/^Brasil\s*[–-]\s*/, ""))) +
             (cidade.value ? " em " + esc(cidade.value) : "") + (ativos.length ? " com estas escolhas" : "") +
             ' no momento. Os cursos on-line servem em qualquer lugar. <button type="button" class="filtro botao secundario pequeno" data-filtro="onde:online">Ver os cursos on-line</button></li>'
-          : '<li class="vazio">Não há cursos com essas opções no momento. Tente escolher menos opções ou "Mostrar tudo" em "Onde você está?". A lista é atualizada todo dia.</li>');
+          : '<li class="vazio">Não há cursos com essas opções no momento. Tente escolher menos opções ou "Todo o Brasil" em "Onde você está?". A lista é atualizada todo dia.</li>');
 
       mostrarPerto(res, buscaAtual);
       mostrarInfoCidade(buscaAtual);
@@ -2180,7 +2182,7 @@
       var b = ev.target.closest("button.opcao");
       if (b && b.getAttribute("aria-pressed") === "true") medir("filtro", { filtro: "tema", valor: b.textContent.trim().slice(0, 80), estado: nomeOpcao(onde) });
     });
-    // ao entrar na busca sem filtros no link, o padrão é «Mostrar tudo» (pedido do responsável, 22/11/2026)
+    // ao entrar na busca sem filtros no link, o padrão é «Todo o Brasil» (pedido do responsável, 22/11/2026)
     preencherOnde(onde, site.locais, params.has("onde") ? params.get("onde") : "");
     onde.addEventListener("change", function () { preencherCidades(cidade.value); filtrar(); });
     texto.addEventListener("input", filtrar);
@@ -2230,9 +2232,13 @@
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "Escape" && caixaFiltros && caixaFiltros.classList.contains("flutuante") && caixaFiltros.open) caixaFiltros.open = false;
     });
-    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; flutuarFiltros(); }
+    // Na entrada não aparece lista nenhuma, então a caixa «Onde você está?» não pode prometer «Todo o Brasil»:
+    // mostra «Escolha o estado», como o quadro dos passos, e volta a «Todo o Brasil» quando a lista aparece (8/12/2026)
+    function rotuloOnde(texto) { if (onde.options[0] && !onde.options[0].value) onde.options[0].textContent = texto; }
+    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {
       entrada.hidden = false;
+      rotuloOnde("Escolha o estado");
       if (caixaPerfil) caixaPerfil.hidden = true;
       // no celular, a caixa de filtros já vem aberta na entrada (pedido do responsável, 1/12/2026: evita um clique)
       if (caixaFiltros) { caixaFiltros.open = true; caixaFiltros.classList.remove("flutuante"); document.body.classList.remove("tem-orelha"); }

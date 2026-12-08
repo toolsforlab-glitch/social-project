@@ -9,7 +9,7 @@ const erros = [];
 const vc = new VirtualConsole();
 vc.on("jsdomError", (e) => erros.push("JS: " + e.message + " " + ((e.detail && e.detail.stack) || "").split("\n").slice(0, 3).join(" | ")));
 const dom = new JSDOM(fs.readFileSync(path.join(dir, "cursos.html"), "utf8"),
-  // «?onde=» (Mostrar tudo): sem nada no endereço, a busca mostra a entrada e só baixa a lista quando se escolhe (1/12/2026)
+  // «?onde=» (Todo o Brasil): sem nada no endereço, a busca mostra a entrada e só baixa a lista quando se escolhe (1/12/2026)
   { runScripts: "outside-only", url: "https://teste/social-project/cursos.html?onde=", virtualConsole: vc });
 const w = dom.window;
 const ler = (u) => fs.readFileSync(path.join(dir, String(u).replace(/^https:\/\/teste\/social-project\//, "").split("?")[0]), "utf8");

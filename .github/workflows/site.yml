@@ -57,6 +57,9 @@ jobs:
 
       - name: Gerar o site a partir da planilha
         run: cd scripts && python3 construir_site.py
+      - name: Auditoria automática do site (cursos encerrados nas listas, páginas sem link, links quebrados, números; só avisa)
+        timeout-minutes: 5
+        run: cd scripts && python3 auditar_site.py || true
       - name: Cobertura das 100 maiores cidades (só avisa, com uma pendência; nunca falha)
         timeout-minutes: 5
         run: cd scripts && python3 cobertura.py || true

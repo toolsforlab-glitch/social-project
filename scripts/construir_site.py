@@ -18,6 +18,7 @@ BRASILIA = datetime.timezone(datetime.timedelta(hours=-3))
 
 from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
+import janela
 import paginas_guias
 import paginas_lugar
 import seo
@@ -30,7 +31,7 @@ DESCRICAO_GERAL = ("Cursos, oficinas, workshops e minicursos gratuitos, on-line 
 PAGINAS = {
     "index.html": ("cursos", "{nome}: cursos e oficinas gratuitos, on-line e perto de você"),
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
-    "antes.html": ("antes", "Antes de começar: CPF, conta gov.br, CadÚnico e Jovem Aprendiz | {nome}"),
+    "antes.html": ("antes", "Antes de começar: conta gov.br e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
     "informacoes.html": ("informacoes", "Informações úteis na sua cidade: CadÚnico e contratações na região | {nome}"),
     "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
@@ -70,6 +71,11 @@ def titulo_curto(titulo, nome):
         t = re.sub(r"\s*\|\s*" + re.escape(nome) + r"\s*$", "", t)
     if len(t) > TITULO_MAX:
         t = re.sub(r"( em [^,|–]+?)(?:, [^|–]+)+$", r"\1", t)
+    # antes de cortar o lugar, encurta «– curso gratuito em X» para «em X»: cursos com o mesmo nome em cidades
+    # diferentes ficavam com o mesmo título (auditoria de 8/12/2026: 177 títulos repetidos)
+    if len(t) > TITULO_MAX:
+        t = re.sub(r" – curso(?: gratuito)? em ", " em ", t)
+        t = re.sub(r" – curso(?: gratuito)? on-line$", " (on-line)", t)
     if len(t) > TITULO_MAX and " – " in t and len(t.split(" – ")[0]) >= 20:
         t = t.split(" – ")[0]
     return cortar_palavra(t, TITULO_MAX)
@@ -342,7 +348,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Busca de cursos e oficinas gratuitos]({base}): por estado, cidade (com cidades até 50 km), tema, palavra, duração, horário e certificado gratuito. Os filtros vão no endereço, por exemplo {base}cursos.html?onde=BR-SP&cidade=Campinas
 - [Cursos e oficinas por tema, estado e cidade]({base}cursos-por-lugar.html): uma página fixa por estado, cidade e tema
 - [Guias]({base}guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
-- [Antes de começar]({base}antes.html): CPF, conta gov.br, CadÚnico e Jovem Aprendiz
+- [Antes de começar]({base}antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade]({base}informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
 - [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por município
 - [Os números do site]({base}numeros.html)
@@ -395,7 +401,7 @@ def llms_secoes(docs, base):
     if guias:
         out += ("## Guias (como funcionam os programas e o que fazer antes de se inscrever)\n\n"
                 + "".join(f"- [{titulo(f) or f}]({base}{f})\n" for f in guias)
-                + f"- [CadÚnico, CPF e conta gov.br: o que fazer antes de começar]({base}antes.html)\n\n")
+                + "- [Como se inscrever no CadÚnico (página oficial do gov.br)](https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal)\n\n")
     return out
 
 
@@ -621,6 +627,12 @@ def exportar_dados(base, cfg):
         futuras = [t for t in (acompanhadas or []) if t["por_abrir"]]
         if acompanhadas is not None and not turmas and not futuras:
             continue  # todas as turmas conhecidas já encerraram
+        # pelas datas, não só pela situação escrita na planilha (janela.py, 8/12/2026): turmas já passadas saem
+        dia = janela.hoje()
+        turmas = [t for t in turmas if janela.turma_atual(t, dia)]
+        futuras = [t for t in futuras if janela.turma_futura(t, dia)]
+        if acompanhadas is not None and not turmas and not futuras:
+            continue
         so_futuro = bool(futuras) and not turmas  # só aparece quando o calendário escolhe dias do período
         turmas = turmas + futuras
         cursos.append({
@@ -647,6 +659,9 @@ def exportar_dados(base, cfg):
             "abertura": abertura_do_curso(r),
             "turmas": [{k: v for k, v in t.items() if k != "visivel"} for t in turmas],
             "em_revisao": sim(r.get("Mudança a rever")),
+            # aviso público do responsável (ex.: data trocada no edital, regra T14). «O que falta confirmar» é nota interna
+            # e não vai para o site; o que deve aparecer vai nesta coluna (8/12/2026, depois da auditoria)
+            "aviso": (r.get("Aviso no site") or "").strip(),
             "onde_inscrever": [unidades[i] for i in lista(r.get("Onde se inscrever")) if i in unidades],
             # só datas (AAAA-MM-DD): «Revisto por pessoa» pode ter texto
             "verificado_em": next((v[:10] for v in ((r.get("Revisto por pessoa") or "").strip(),
@@ -659,6 +674,9 @@ def exportar_dados(base, cfg):
             "antes": [i for i in lista(r.get("Antes de começar")) if i in ids_guias],
             **{k: valor_comprovado(r, c, p) for k, c, p in BARREIRAS},
         })
+        if janela.estado(cursos[-1], dia) == "encerrado":  # prazo comprovado já passou (janela.py)
+            cursos.pop()
+            continue
         # etiquetas de vagas exclusivas ou reservadas: só com a frase da fonte (verificação ou edital)
         frases = re.findall(r"público: «(.+?)»", r.get("Evidência") or "") if comprovado(r, "público") else []
         frases += [t["reserva"] for t in turmas if t.get("reserva")]

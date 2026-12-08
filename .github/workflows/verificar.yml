@@ -55,6 +55,10 @@ jobs:
       - name: Gerar o site a partir da planilha
         if: ${{ always() }}
         run: cd scripts && python3 construir_site.py
+      - name: Auditoria automática do site (só avisa)
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 auditar_site.py || true
 
       - name: Testar o site antes de publicar (lista de cursos num navegador simulado; se falhar, não publica)
         id: teste

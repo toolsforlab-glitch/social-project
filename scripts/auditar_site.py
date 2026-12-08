@@ -1,0 +1,188 @@
+"""Auditoria automática do site publicado (8/12/2026, pedido do responsável depois da auditoria do ChatGPT).
+
+Corre depois de gerar o site, a cada publicação, e confere em docs/ as mesmas coisas que a auditoria externa achou:
+1. curso da lista com data de inscrição já passada ou turma encerrada (janela.py);
+2. página de curso aberto que diz «encerradas», ou que nenhuma outra página liga;
+3. links internos quebrados (HTML, llms.txt e os links fixos de app.js);
+4. título ou descrição que dizem «gratuito» num curso sem prova de gratuidade;
+5. contagem escrita («eram N oportunidades presenciais») diferente do número de itens presenciais da lista;
+6. números do dia diferentes entre llms.txt, resumo-busca.json e dados/cursos.json;
+7. dados estruturados (JSON-LD) inválidos e data da página diferente da do sitemap;
+8. palavras de Portugal nos textos que o próprio site escreve (modelos em site/ e scripts/);
+9. títulos repetidos (só informa).
+Só avisa, nunca impede a publicação: grava estado/auditoria_site.json e, se houver problemas graves, abre uma
+pendência em «Pendências para verificar» (a tarefa diária trata). Sem planilha (uso local), só imprime.
+Uso: python3 auditar_site.py [pasta docs] [--sem-planilha]
+"""
+import collections
+import json
+import os
+import re
+import sys
+
+import janela
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.join(AQUI, "..")
+PT_PT = ["secção", "secções", "ficheiro", "telemóvel", "ecrã", "utilizador", "noutro", "noutra", "contacto", "registo ",
+         "equipa", "palavra-passe", "descarregar", "até à ", "está a ", "estão a "]
+
+
+def ler(caminho):
+    with open(caminho, encoding="utf-8", errors="ignore") as f:
+        return f.read()
+
+
+def auditar(docs):
+    dia = janela.hoje()
+    graves, avisos = collections.defaultdict(list), collections.defaultdict(list)
+    dados = json.load(open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8"))["cursos"]
+    paginas = {f: ler(os.path.join(docs, f)) for f in os.listdir(docs) if f.endswith(".html")}
+    ficheiros = set(os.listdir(docs))
+
+    # 1. cursos na lista com a janela de inscrição fechada
+    for c in dados:
+        est = janela.estado(c, dia)
+        if est == "encerrado":
+            graves["curso encerrado ainda na lista"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
+        elif est == "futuro" and not c.get("so_futuro"):
+            graves["curso só com inscrições por abrir mostrado como aberto"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
+
+    # links de entrada de cada página
+    entrada = collections.Counter()
+    for f, t in paginas.items():
+        for h in set(re.findall(r'href="(?:https://estudardegraca\.com\.br/)?([a-z0-9-]+\.html)', t)):
+            if h != f:
+                entrada[h] += 1
+            if h not in ficheiros:
+                graves["link interno quebrado"].append(f"{f} → {h}")
+
+    # 2. página de cada curso aberto
+    ids = {str(c.get("id", "")).lower(): c for c in dados}
+    for f, t in paginas.items():
+        m = re.search(r"-c-([0-9a-f]{8})\.html$", f)
+        if not m or f"c-{m.group(1)}" not in ids:
+            continue
+        c = ids[f"c-{m.group(1)}"]
+        if "inscrições deste curso estão encerradas" in t:
+            graves["página de curso aberto diz «encerradas»"].append(f)
+        if not entrada[f]:
+            graves["página de curso aberto sem link de outra página"].append(f)
+        # 4. «gratuito» sem prova
+        if c.get("gratuidade_comprovada") is False:
+            cab = t[:t.find("</head>")] if "</head>" in t else t[:3000]
+            if re.search(r"curso gratuito", cab, re.I):
+                graves["«gratuito» no título ou na descrição sem prova de gratuidade"].append(f)
+
+    # 3. links fixos de app.js e do llms.txt
+    for origem in ("app.js", "llms.txt"):
+        caminho = os.path.join(docs, origem)
+        if os.path.exists(caminho):
+            for h in set(re.findall(r'(?:href="|\(|")(?:https://estudardegraca\.com\.br/)?([a-z0-9-]+\.html)', ler(caminho))):
+                if h not in ficheiros and not h.startswith(("curso-", "cursos-gratuitos-")):
+                    graves["link interno quebrado"].append(f"{origem} → {h}")
+
+    # 5. contagem escrita × itens da lista
+    for f, t in paginas.items():
+        m = re.search(r"eram ([\d.]+) oportunidades? presencia(?:l|is)", t)
+        if not m:
+            continue
+        lista = re.search(r'<ul class="lista lista-estatica">(.*?)</ul>', t, re.S)
+        if not lista:
+            continue
+        itens = re.findall(r'<li class="curso">.*?</li>', lista.group(1), re.S)
+        pres = sum(1 for i in itens if "On-line" not in i)
+        n = int(m.group(1).replace(".", ""))
+        if n != pres and "Ver todos" not in t and "ver a lista completa" not in t.lower():
+            avisos["contagem escrita diferente dos itens presenciais"].append(f"{f}: texto {n}, lista {pres}")
+
+    # 6. números do dia
+    abertos = sum(1 for c in dados if not c.get("so_futuro"))
+    try:
+        resumo = json.load(open(os.path.join(docs, "dados", "resumo-busca.json"), encoding="utf-8")).get("cursos")
+    except (OSError, ValueError):
+        resumo = None
+    llms = re.search(r": ([\d.]+) cursos e oficinas", ler(os.path.join(docs, "llms.txt"))) if "llms.txt" in ficheiros else None
+    valores = {"cursos.json": abertos, "resumo-busca.json": resumo, "llms.txt": int(llms.group(1).replace(".", "")) if llms else None}
+    if len({v for v in valores.values() if v is not None}) > 1:
+        graves["números do dia diferentes"].append(json.dumps(valores, ensure_ascii=False))
+
+    # 7. JSON-LD e datas
+    sitemap = dict(re.findall(r"<loc>https://estudardegraca\.com\.br/([^<]*)</loc><lastmod>([^<]+)</lastmod>",
+                              ler(os.path.join(docs, "sitemap.xml")))) if "sitemap.xml" in ficheiros else {}
+    for f, t in paginas.items():
+        for bloco in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', t, re.S):
+            try:
+                obj = json.loads(bloco.replace("<\\/", "</"))
+            except ValueError:
+                graves["JSON-LD inválido"].append(f)
+                continue
+            if isinstance(obj, dict) and obj.get("@type") == "WebPage":
+                chave = "" if f == "index.html" else f
+                if chave in sitemap and obj.get("dateModified") != sitemap[chave]:
+                    avisos["data da página diferente da do sitemap"].append(f)
+
+    # 8. palavras de Portugal nos textos que o próprio site escreve: páginas de lugar, tema, guia e fixas, sem os itens
+    # de curso (o texto deles vem das instituições), e os textos de app.js
+    def visivel(html_txt):
+        html_txt = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<li class=\"curso\">.*?</li>", " ", html_txt)
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html_txt))
+    for f, t in paginas.items():
+        if f.startswith("curso-"):
+            continue
+        texto = visivel(t).lower()
+        for w in PT_PT:
+            if w in texto:
+                i = texto.find(w)
+                avisos["palavra de Portugal num texto do site"].append(f"{f}: «{w.strip()}» em «…{texto[max(0, i - 40):i + 40]}…»")
+    js = os.path.join(docs, "app.js")
+    if os.path.exists(js):
+        for frase in re.findall(r'"([^"\n]*[a-zà-ú][^"\n]* [^"\n]*)"', ler(js)):
+            for w in PT_PT:
+                if w in frase.lower():
+                    avisos["palavra de Portugal num texto do site"].append(f"app.js: «{w.strip()}» em «{frase[:70]}»")
+
+    # 9. títulos repetidos
+    titulos = collections.defaultdict(list)
+    for f, t in paginas.items():
+        m = re.search(r"<title>(.*?)</title>", t, re.S)
+        if m:
+            titulos[m.group(1).strip()].append(f)
+    repetidos = {k: v for k, v in titulos.items() if len(v) > 1}
+    if repetidos:
+        avisos["títulos repetidos"].append(f"{len(repetidos)} títulos em {sum(len(v) for v in repetidos.values())} páginas")
+
+    return {"data": dia, "paginas": len(paginas), "cursos_abertos": abertos,
+            "graves": {k: sorted(set(v)) for k, v in graves.items()},
+            "avisos": {k: sorted(set(v)) for k, v in avisos.items()}}
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    docs = args[0] if args else os.path.join(RAIZ, "docs")
+    r = auditar(docs)
+    print(f"Auditoria do site ({r['data']}): {r['paginas']} páginas, {r['cursos_abertos']} cursos abertos.")
+    for tipo in ("graves", "avisos"):
+        for k, v in r[tipo].items():
+            print(f"  {'GRAVE' if tipo == 'graves' else 'aviso'}: {k}: {len(v)}")
+            for x in v[:5]:
+                print(f"      {x}")
+    if not r["graves"] and not r["avisos"]:
+        print("  Nenhum problema.")
+    with open(os.path.join(RAIZ, "estado", "auditoria_site.json"), "w", encoding="utf-8") as f:
+        json.dump(r, f, ensure_ascii=False, indent=1)
+    if r["graves"] and "--sem-planilha" not in sys.argv:
+        try:
+            from base import Base, registar_pendencia
+            resumo = "; ".join(f"{k}: {len(v)}" for k, v in r["graves"].items())
+            registar_pendencia(Base(), f"Auditoria automática do site: {resumo}"[:500],
+                               "Ver estado/auditoria_site.json no repositório (lista completa) e corrigir a causa no script.",
+                               "https://github.com/toolsforlab-glitch/social-project/blob/main/estado/auditoria_site.json",
+                               origem="auditar_site.py")
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! pendência não registada ({e})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

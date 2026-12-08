@@ -12,6 +12,7 @@ Os textos só usam o que está em dados/cursos.json (que já passou pelas regras
 """
 import datetime
 import html
+import janela
 import json
 import os
 import re
@@ -62,7 +63,7 @@ def situacao_texto(c, hoje):
     prazos = [t.get("prazo") for t in c.get("turmas") or [] if t.get("prazo") and t["prazo"] >= hoje and not t.get("por_abrir")]
     if c.get("inscricoes_ate") and not c.get("data_por_confirmar") and c["inscricoes_ate"][:10] >= hoje:
         prazos.append(c["inscricoes_ate"][:10])
-    if c.get("so_futuro") or (c.get("situacao") == "Por abrir" and c.get("abertura")):
+    if c.get("so_futuro") or (c.get("situacao") == "Por abrir" and c.get("abertura")) or janela.abre_depois(c, hoje):
         ab = c.get("abertura") or next((t.get("abertura") for t in c.get("turmas") or [] if t.get("abertura")), "")
         return f"Inscrições abrem em {data_br(ab)}" if ab else "Inscrições ainda não abriram"
     if prazos:
@@ -169,7 +170,7 @@ def pagina_encerrada(info, nav, parecidos):
 
 def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidade, ficheiros_tema, guardar_registo=True):
     """Grava as páginas dos cursos. Devolve ({ficheiro: data da última mudança}, {id do curso: ficheiro})."""
-    hoje = datetime.date.today().isoformat()
+    hoje = janela.hoje()  # data de Brasília, a mesma da exportação (janela.py)
     for f in os.listdir(docs):
         if f.startswith(PREFIXO) and f.endswith(".html"):
             os.remove(os.path.join(docs, f))
@@ -231,10 +232,13 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
             c, cid = abertos[f]
             corpo = pagina_aberta(c, hoje, cid, nav(info) + paginas_guias.nota_curso(c), parecidos(info, f))
             onde = "on-line" if c.get("modalidade") == "online" else (", ".join(cid[:3]) or c.get("regiao") or "")
-            titulo = f"{c['titulo']} – curso gratuito" + (f" em {onde}" if onde and onde != "on-line" else " on-line") + \
+            # sem prova de gratuidade, o título e a descrição não dizem «gratuito» (auditoria de 8/12/2026)
+            gratis = c.get("gratuidade_comprovada") is not False
+            titulo = f"{c['titulo']} – curso{' gratuito' if gratis else ''}" + (f" em {onde}" if onde and onde != "on-line" else " on-line") + \
                 f" | {cfg['nome']}"
-            desc = (f"{c['titulo']}, de {c.get('entidade', '')}: curso gratuito"
+            desc = (f"{c['titulo']}, de {c.get('entidade', '')}: curso{' gratuito' if gratis else ''}"
                     + (" on-line" if c.get("modalidade") == "online" else f" presencial em {onde}")
+                    + ("" if gratis else ", gratuidade por confirmar")
                     + f". {situacao_texto(c, hoje)}. Requisitos, como se inscrever e o link oficial.")
         else:
             corpo = pagina_encerrada(info, nav(info), parecidos(info, f))

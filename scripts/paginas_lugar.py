@@ -16,6 +16,7 @@ na construção seguinte (os ficheiros antigos são apagados antes de gravar os 
 import datetime
 import hashlib
 import html
+import janela
 import urllib.parse
 import json
 import os
@@ -131,7 +132,9 @@ def item_html(c, hoje, onde, cidades):
     if c.get("duracao"):
         factos.append(str(c["duracao"]))
     p = prazo_do_curso(c, hoje)
-    factos.append(f"Inscrições até {data_br(p)}" if p else "Inscrições abertas")
+    ab = janela.abre_depois(c, hoje)
+    factos.append(f"Inscrições a partir de {data_br(ab)}" + (f", até {data_br(p)}" if p else "") if ab
+                  else f"Inscrições até {data_br(p)}" if p else "Inscrições abertas")
     cert = c.get("certificado")
     if cert == "gratuito":
         factos.append("Certificado gratuito")
@@ -230,7 +233,7 @@ def secao_perto(uf, cidade, por_cidade, lista, hoje):
         return ""
     e_cid = html.escape(cidade)
     return (f'<section class="perto">\n<h2>Também perto de {e_cid} (outras cidades, até {RAIO_KM} km)</h2>\n'
-            f'<p class="nota-pagina"><strong>Estes cursos não são em {e_cid}:</strong> é preciso ir até à cidade indicada '
+            f'<p class="nota-pagina"><strong>Estes cursos não são em {e_cid}:</strong> é preciso ir até a cidade indicada '
             f'em cada um. A distância é em linha reta; pela estrada é maior.</p>\n'
             '<ul class="lista lista-estatica">\n' + "\n".join(item_perto_html(km, o, cidade, c, hoje, uf) for km, o, c in perto)
             + "\n</ul>\n</section>\n")
@@ -308,6 +311,17 @@ def contagem(hoje_br, n, adjetivo="gratuitas"):
     return f"Na atualização de {hoje_br}, {'era' if n == 1 else 'eram'} {oportunidades(n, adjetivo)}"
 
 
+def contagem_presencial(hoje_br, lista):
+    """A contagem «presenciais» só conta os presenciais; os cursos on-line de instituições do estado, que também estão na
+    lista, vão à parte (auditoria de 8/12/2026: «eram 102 presenciais» com 14 on-line no meio)."""
+    n_on = sum(1 for c in lista if c.get("modalidade") == "online")
+    texto = contagem(hoje_br, len(lista) - n_on, "presenciais gratuitas")
+    if n_on:
+        texto += (", mais 1 on-line de instituição do estado," if n_on == 1
+                  else f", mais {num(n_on)} on-line de instituições do estado,")
+    return texto
+
+
 def num(n):
     return f"{n:,}".replace(",", ".")
 
@@ -364,7 +378,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     tire a página do ar, para não perder ranqueamento»): a cidade fica em estado/paginas_lugar.json e, sem cursos
     abertos, a página diz que não há cursos agora e pede para voltar em breve. Os 27 estados e os 12 temas têm
     sempre página."""
-    hoje = datetime.date.today().isoformat()
+    hoje = janela.hoje()
     hoje_br = data_br(hoje)
     nome_site = cfg["nome"]
     for f in os.listdir(docs):
@@ -391,11 +405,17 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     for (uf, cidade), lista in por_cidade.items():
         if len(lista) >= MIN_CURSOS_CIDADE:
             registo["cidades"].setdefault(f"{uf}|{cidade}", hoje)
+    # a lista de cada cidade junta as grafias com e sem acento («Sao Jose dos Campos» das turmas e «São José dos Campos»
+    # do registo): até 8/12/2026 os cursos com a grafia sem acento faltavam na página (auditoria do ChatGPT)
+    por_slug = {}
+    for (uf, x), lst in por_cidade.items():
+        alvo = por_slug.setdefault((uf, slug(x)), [])
+        alvo.extend(c for c in lst if all(c is not y for y in alvo))
     cidades = {}
     for k in registo["cidades"]:
         uf, cidade = k.split("|", 1)
         if uf in estados:
-            cidades[(uf, cidade)] = por_cidade.get((uf, cidade), [])
+            cidades[(uf, cidade)] = list(por_slug.get((uf, slug(cidade)), []))
     # o mesmo lugar com e sem acento no registo («Sao Carlos» e «São Carlos», 29/11 e 2/12) dava o mesmo ficheiro duas
     # vezes no sitemap (Ahrefs, 5/12/2026): fica uma entrada, com o nome acentuado e os cursos das duas
     por_ficheiro = {}
@@ -471,7 +491,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                                                  for n, f in sorted(temas_uf)) + "."
         cab = f"<h1>Cursos e oficinas gratuitos {html.escape(em(nome_uf))}</h1>\n"
         if lista:
-            conteudo = (cab + f"<p>{contagem(hoje_br, len(lista), 'presenciais gratuitas')} com "
+            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista)} com "
                         f"inscrições abertas {html.escape(em(nome_uf))}.{frase_instituicoes(lista)}{ligacoes} "
                         f"Há também {link_online}, que podem ser feitos de qualquer lugar.</p>\n"
                         + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
@@ -494,7 +514,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         perto += (f'<p class="info-cidade"><a href="informacoes.html?onde={uf}&amp;cidade={urllib.parse.quote(cidade)}">'
                   f'Onde fazer o CadÚnico em {e_cid} e as ocupações com mais contratações na região</a></p>\n')
         if lista:
-            conteudo = (cab + f"<p>{contagem(hoje_br, len(lista), 'presenciais gratuitas')} com "
+            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista)} com "
                         f"inscrições abertas em {e_cid}.{frase_instituicoes(lista)} {veja}</p>\n"
                         + lista_html(lista, hoje, uf, chave_cidades) + "\n" + perto + rodape)
             titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"
@@ -578,7 +598,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         veja = (f'Veja também os <a href="{TEMAS[tid][0]}">cursos on-line e de outros estados deste tema</a> e '
                 f'<a href="{ficheiro_estado[uf]}">todos os cursos e oficinas {html.escape(em(nome_uf))}</a>.')
         if v:
-            conteudo = (cab + f"<p>{contagem(hoje_br, len(v), 'presenciais gratuitas')} com inscrições abertas neste tema "
+            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, v)} com inscrições abertas neste tema "
                         f"{html.escape(em(nome_uf))}.{frase_instituicoes(v)} {veja}</p>\n"
                         + lista_html(v, hoje, uf, chave_cidades) + "\n" + rodape)
         else:
@@ -645,7 +665,7 @@ def data_da_mudanca(docs, ficheiros, guardar=True):
     e a versão do CSS/JS, com o da publicação anterior (estado/sitemap_datas.json): a página em que só mudou a data
     «Na atualização de…» mantém a data antiga. Até 6/12/2026 todas as páginas iam ao sitemap com a data do dia, e o
     Google deixa de confiar nesse sinal; assim, as páginas que mudaram de verdade são revisitadas antes."""
-    hoje = datetime.date.today().isoformat()
+    hoje = janela.hoje()
     try:
         with open(DATAS_SITEMAP, encoding="utf-8") as f:
             antes = json.load(f)
@@ -697,12 +717,13 @@ def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje):
 def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True):
     """A data de cada página no sitemap é a da última mudança real do seu conteúdo (data_da_mudanca); datas (as
     páginas dos cursos) só serve para juntar ficheiros que não vieram na lista."""
-    hoje = datetime.date.today().isoformat()
+    hoje = janela.hoje()
     datas = datas or {}
     ficheiros = list(dict.fromkeys(list(ficheiros) + [f for f in datas if f not in ficheiros]))
     datas = data_da_mudanca(docs, ficheiros, guardar)
     base = url_site.rstrip("/") + "/"
-    marcar_data_da_pagina(docs, base, ficheiros, datas, hoje)
+    # cursos.html é a mesma busca da página inicial (canónico para a raiz): leva a data da página inicial
+    marcar_data_da_pagina(docs, base, ficheiros + ["cursos.html"], dict(datas, **{"cursos.html": datas.get("index.html", hoje)}), hoje)
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for f in ficheiros:
         linhas.append(f"<url><loc>{html.escape(base + ('' if f == 'index.html' else f))}</loc><lastmod>{datas.get(f, hoje)}</lastmod></url>")

@@ -6,6 +6,8 @@ import html
 import re
 import urllib.parse
 
+import janela
+
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
 ESCOLARIDADE_TXT = {
@@ -41,9 +43,34 @@ def partes_de(texto):
     t = re.sub(r"\s+(?:\d{1,2})\)\s+(?=[A-ZÀ-Ú])", "; ", t)
     t = re.sub(r"\s+(?=Requisito\s+(?:de\s+idade|espec[íi]fico)\s*:)", "; ", t, flags=re.I)
     t = re.sub(r"(Requisito\s+de)\s+(Idade)", "\\1\u0001\\2", t, flags=re.I)
-    t = re.sub(r"([^;\s])\s+(?=(?:Escolaridade|Idade)(?:\s+m[íi]nima)?\s*:)", r"\1; ", t)
-    t = re.sub(r"([^;\s])\s+(?=Idade\s+(?:m[íi]nima|maior|igual|a partir))", r"\1; ", t)
+    # «CABELEIREIRO ASSISTENTE – Idade mínima: 18 anos» fica numa linha só: depois de «–» ou «:» não se corta (8/12/2026)
+    t = re.sub(r"([^;\s–:-])\s+(?=(?:Escolaridade|Idade)(?:\s+m[íi]nima)?\s*:)", r"\1; ", t)
+    t = re.sub(r"([^;\s–:-])\s+(?=Idade\s+(?:m[íi]nima|maior|igual|a partir))", r"\1; ", t)
     return [p.replace("\u0001", " ").strip() for p in re.split(r";\s*|\.\s+(?=[A-ZÀ-Ú])", t) if p.strip()]
+
+
+PALAVRAS_IDADE = set("o a aluno aluna candidato candidata devera deverá no na do da de inicio início curso ter possuir "
+                     "idade minima mínima minimo mínimo anos completos ou mais a partir maior igual".split())
+
+
+def chave_idade(x):
+    """Linha que só diz a idade mínima («Ter idade mínima de 18 anos», «O aluno deverá, no início do curso, ter no
+    mínimo 18 anos de idade»): a mesma chave para não repetir (auditoria de 8/12/2026)."""
+    m = re.search(r"(\d+)\s*anos", x, re.I)
+    if not m:
+        return ""
+    resto = [w for w in re.findall(r"[a-zà-ú]+", x.lower()) if w not in PALAVRAS_IDADE]
+    return f"idade:{m.group(1)}" if not resto else ""
+
+
+def ja_dito(texto, fonte):
+    """O público («Condição de acesso») já está nos requisitos com outras palavras: a maioria das palavras importantes
+    dele aparece no texto da fonte (ex.: CadÚnico e cidades do programa)."""
+    palavras = {w for w in re.findall(r"[a-zà-ú]{5,}", str(texto).lower())}
+    if not palavras:
+        return False
+    junto = " ".join(fonte).lower()
+    return sum(1 for w in palavras if w[:6] in junto) >= max(2, len(palavras) * 0.5)
 
 
 def requisitos_de(c, t):
@@ -55,7 +82,7 @@ def requisitos_de(c, t):
         fonte += [simples(x) for x in partes_de(c.get("requisitos"))]
         if c.get("renda") and not any(re.search(r"renda|sal[áa]rio", x, re.I) for x in fonte):
             fonte.append(simples(c["renda"]))
-        if c.get("exclusivo_para"):
+        if c.get("exclusivo_para") and not ja_dito(c["exclusivo_para"], fonte):
             fonte.append(simples(c["exclusivo_para"]))
 
     def num_idade(x):
@@ -71,7 +98,9 @@ def requisitos_de(c, t):
         mn, mx = (int(mn) if mn else None), (int(mx) if mx else None)
     except ValueError:
         mn = mx = None
-    if (mn or mx) and not (mn and mn in idades) and not (not mn and mx and mx in idades):
+    # a fonte já fala da idade (ex.: «entre 16 (dezesseis) e 65 (sessenta e cinco) anos»): não se gera outra linha
+    fala_idade = any(re.search(r"\bidade\b|\banos\b", x, re.I) and not re.search(r"renda|escolaridade", x, re.I) for x in fonte)
+    if (mn or mx) and not fala_idade and not (mn and mn in idades) and not (not mn and mx and mx in idades):
         gerados.append(f"Ter de {mn} a {mx} anos" if mn and mx else f"Ter {mn} anos ou mais" if mn else f"Ter até {mx} anos")
     if c and not tem_escola and ESCOLARIDADE_TXT.get(c.get("escolaridade")):
         gerados.append(ESCOLARIDADE_TXT[c["escolaridade"]])
@@ -84,10 +113,13 @@ def requisitos_de(c, t):
                    r"idade(\s+m[íi]nima)?)\s*:\s*", "", x.lower())
         return re.sub(r"[^a-z0-9à-ú]+", " ", x).strip()
 
+    # edital com vários cursos («CUIDADOR DE IDOSO – Idade mínima: 18 anos», depois a escolaridade desse curso): as
+    # linhas da fonte ficam todas, pela ordem, para cada requisito não se soltar do seu curso (auditoria, 8/12/2026)
+    por_curso = sum(1 for x in fonte if re.match(r"^[A-ZÀ-Ú0-9 /]{4,}\s+[–-]\s", x)) >= 2
     vistos, saida = set(), []
     for x in gerados + fonte:
-        k = chave(x)
-        if k and k not in vistos:
+        k = chave_idade(x) or chave(x)
+        if k and (k not in vistos or (por_curso and x in fonte)):
             vistos.add(k)
             saida.append(x)
     return saida
@@ -162,8 +194,9 @@ def turma_html(t, c):
     dias = t.get("dias") or ""
     if re.match(r"^\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*(a|até|-)\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*$", dias, re.I) and t.get("inicio"):
         dias = ""
-    quando = " · ".join(x for x in [(data_curta(t["inicio"]) + (" a " + data_curta(t["fim"]) if t.get("fim") else ""))
-                                    if t.get("inicio") else "", t.get("horario"), dias] if x)
+    periodo = ((data_curta(t["inicio"]) + (" a " + data_curta(t["fim"]) if t.get("fim") else "")) if t.get("inicio")
+               else ("Até " + data_curta(t["fim"])) if t.get("fim") else "")  # fim sem início (auditoria, 8/12/2026)
+    quando = " · ".join(x for x in [periodo, t.get("horario"), dias] if x)
     if quando:
         linhas.append(e(quando))
     if t.get("por_abrir") and t.get("abertura"):
@@ -240,7 +273,7 @@ def cartao(c, turmas, cidades, lugar):
         if breve:
             factos.append(("", "e 1 a abrir em breve" if len(breve) == 1 else f"e {len(breve)} a abrir em breve"))
     else:
-        if c.get("situacao") == "Por abrir" and c.get("abertura"):
+        if c.get("abertura") and (c.get("situacao") == "Por abrir" or janela.abre_depois(c, janela.hoje())):
             factos.append(("atencao", "Inscrições abrem em " + data_bonita(c["abertura"])
                            + (" e vão até " + data_bonita(c["inscricoes_ate"]) if c.get("inscricoes_ate") else "")))
         elif c.get("inscricoes_ate"):
@@ -272,6 +305,9 @@ def cartao(c, turmas, cidades, lugar):
             + e(c["descricao"]) + "</p>") if c.get("descricao") else ""
     vagas = ('<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>' if c.get("vagas") == "sorteio"
              else '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' if c.get("vagas") == "ordem" else "")
+    # aviso público escrito pelo responsável na coluna «Aviso no site» (ex.: data trocada no edital, regra T14; 8/12/2026)
+    if c.get("aviso"):
+        vagas += f'<p class="vagas-aviso">{e(c["aviso"])}</p>'
     geral = (f'<p class="turmas-geral">Inclui {c["turmas_abertas"]:,} {e(c.get("turmas_unidade") or "turmas")} com inscrições '
              f'abertas (contadas a {e(data_bonita(c.get("turmas_contadas_em")))}). Escolha a sua na página oficial.</p>'
              .replace(",", ".")) if c.get("turmas_abertas") else ""
@@ -303,14 +339,19 @@ def cartao(c, turmas, cidades, lugar):
             corpo.append('<details class="passos" open><summary>Como se inscrever</summary><ol>'
                          + "".join(f"<li>{e(p)}</li>" for p in passos) + "</ol></details>")
         rotulo, nota = destino_botao(c.get("destino"), False)
-        if c.get("situacao") == "Por abrir" and c.get("abertura"):
+        if c.get("abertura") and (c.get("situacao") == "Por abrir" or janela.abre_depois(c, janela.hoje())):
             rotulo, nota = "Ver a página oficial", f"A inscrição ainda não abriu. Volte a partir de {e(data_bonita(c['abertura']))}."
         if str(c.get("url") or "").startswith("http"):
             corpo.append((f'<p class="guia-link">{nota}</p>' if nota else "")
                          + f'<a class="botao secundario" href="{e(c["url"])}" rel="noopener">{e(rotulo)}</a>')
     else:
-        corpo.append('<div class="onde turmas"><p class="onde-titulo">Turmas com inscrições abertas</p><ul>'
-                     + "".join(turma_html(t, c) for t in turmas) + "</ul></div>")
+        # 8/12/2026 (auditoria): turmas só por abrir não são «com inscrições abertas»
+        abertas_ja = [t for t in turmas if not t.get("por_abrir")]
+        por_abrir = [t for t in turmas if t.get("por_abrir")]
+        for grupo, nome in ((abertas_ja, "Turmas com inscrições abertas"), (por_abrir, "Turmas com inscrições a abrir")):
+            if grupo:
+                corpo.append(f'<div class="onde turmas"><p class="onde-titulo">{nome}</p><ul>'
+                             + "".join(turma_html(t, c) for t in grupo) + "</ul></div>")
         if not any(sem_ancora(t.get("link")) == sem_ancora(c.get("url")) for t in turmas) and str(c.get("url") or "").startswith("http"):
             tipo = (c.get("destino") or {}).get("tipo")
             corpo.append(f'<p class="link-oficial"><a href="{e(c["url"])}" rel="noopener">'

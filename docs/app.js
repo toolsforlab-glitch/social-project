@@ -52,8 +52,8 @@
   // mudar uma explicação, basta mexer aqui.
   var GLOSSARIO = [
     [/renda (familiar )?(mensal )?(bruta )?per ?capita/i, "A renda de todas as pessoas da casa somada e dividida pelo número de pessoas que moram nela.", "guia-programa-senac-de-gratuidade.html"],
-    [/cad[úu]nico|cadastro [úu]nico/i, "O Cadastro Único do governo federal, para famílias de baixa renda. É feito no CRAS ou no setor do Cadastro Único da prefeitura.", "guia-cadunico.html"],
-    [/\bNIS\b/, "Número de Identificação Social: o número que a pessoa recebe quando entra no CadÚnico.", "guia-cadunico.html"],
+    [/cad[úu]nico|cadastro [úu]nico/i, "O Cadastro Único do governo federal, para famílias de baixa renda. É feito no CRAS ou no setor do Cadastro Único da prefeitura.", "https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal"],
+    [/\bNIS\b/, "Número de Identificação Social: o número que a pessoa recebe quando entra no CadÚnico.", "https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal"],
     [/proeja|eja[- ]?ept/i, "A EJA junto com um curso técnico ou de qualificação profissional.", "guia-eja-como-voltar-a-estudar.html"],
     [/\bEJA\b/, "Educação de Jovens e Adultos: ensino fundamental e médio gratuitos para quem não terminou a escola na idade certa.", "guia-eja-como-voltar-a-estudar.html"],
     [/(ensino )?fundamental II\b|fundamental 2\b|anos finais do (ensino )?fundamental/i, "Do 6º ao 9º ano da escola."],
@@ -513,8 +513,8 @@
       .replace(/\s+(?:\d{1,2})\)\s+(?=[A-ZÀ-Ú])/g, "; ")
       .replace(/\s+(?=Requisito\s+(?:de\s+idade|espec[íi]fico)\s*:)/gi, "; ")
       .replace(/(Requisito\s+de)\s+(Idade)/gi, "$1\u0001$2")  // «Requisito de Idade:» fica junto
-      .replace(/([^;\s])\s+(?=(?:Escolaridade|Idade)(?:\s+m[íi]nima)?\s*:)/g, "$1; ")
-      .replace(/([^;\s])\s+(?=Idade\s+(?:m[íi]nima|maior|igual|a partir))/g, "$1; ")
+      .replace(/([^;\s–:-])\s+(?=(?:Escolaridade|Idade)(?:\s+m[íi]nima)?\s*:)/g, "$1; ")  // depois de «–» ou «:» não corta
+      .replace(/([^;\s–:-])\s+(?=Idade\s+(?:m[íi]nima|maior|igual|a partir))/g, "$1; ")
       .split(/;\s*|\.\s+(?=[A-ZÀ-Ú])/).map(function (p) { return p.replace(/\u0001/g, " "); })
       .map(function (p) { return p.trim(); }).filter(Boolean);
   }
@@ -529,8 +529,9 @@
     if (c) {
       partesDe(c.requisitos).map(simples).forEach(function (x) { fonte.push(x); });
       if (c.renda && !fonte.some(function (x) { return /renda|sal[áa]rio/i.test(x); })) fonte.push(simples(c.renda));
-      if (c.exclusivo_para) fonte.push(simples(c.exclusivo_para));
+      if (c.exclusivo_para && !jaDito(c.exclusivo_para, fonte)) fonte.push(simples(c.exclusivo_para));
     }
+    var falaIdade = fonte.some(function (x) { return /\bidade\b|\banos\b/i.test(x) && !/renda|escolaridade/i.test(x); });
     var numIdade = function (x) { var m = /(\d+)\s*anos\b/i.exec(x); return m && !/renda|escolaridade/i.test(x) ? +m[1] : null; };
     var idadesFonte = fonte.map(numIdade).filter(function (n) { return n !== null; });
     var temEscola = fonte.some(function (x) { return /escolaridade|ensino (fundamental|m[ée]dio)|alfabetiz|superior/i.test(x); });
@@ -539,7 +540,7 @@
       return min && max ? "Ter de " + min + " a " + max + " anos" : min ? "Ter " + min + " anos ou mais" : max ? "Ter até " + max + " anos" : "";
     };
     var min = (t && t.idade_minima) || (c && c.idade_minima), max = (t && t.idade_maxima) || (c && c.idade_maxima);
-    if ((min || max) && !(min && idadesFonte.indexOf(+min) >= 0) && !(!min && max && idadesFonte.indexOf(+max) >= 0)) gerados.push(idade(min, max));
+    if ((min || max) && !falaIdade && !(min && idadesFonte.indexOf(+min) >= 0) && !(!min && max && idadesFonte.indexOf(+max) >= 0)) gerados.push(idade(min, max));
     if (c && !temEscola && c.escolaridade && ESCOLARIDADE_TXT[c.escolaridade]) gerados.push(ESCOLARIDADE_TXT[c.escolaridade]);
     if (c && /aperfei[cç]oamento/i.test(c.documentos || "") && !fonte.some(function (x) { return /experi[êe]ncia/i.test(x); }))
       gerados.push("Ter experiência na área (é um curso de aperfeiçoamento)");
@@ -549,7 +550,30 @@
               .replace(/[^a-z0-9à-ú]+/g, " ").trim();
     };
     var vistos = {};
-    return gerados.concat(fonte).filter(function (x) { var k = chave(x); if (!k || vistos[k]) return false; vistos[k] = 1; return true; });
+    var porCurso = fonte.filter(function (x) { return /^[A-ZÀ-Ú0-9 \/]{4,}\s+[–-]\s/.test(x); }).length >= 2;
+    var saida = [];
+    gerados.concat(fonte).forEach(function (x) {
+      var k = chaveIdade(x) || chave(x);
+      if (k && (!vistos[k] || (porCurso && fonte.indexOf(x) >= 0))) { vistos[k] = 1; saida.push(x); }
+    });
+    return saida;
+  }
+  // a mesma regra de cartao_curso.py (auditoria de 8/12/2026): linha que só diz a idade mínima tem uma chave só
+  var PALAVRAS_IDADE = {};
+  "o a aluno aluna candidato candidata devera deverá no na do da de inicio início curso ter possuir idade minima mínima minimo mínimo anos completos ou mais a partir maior igual"
+    .split(" ").forEach(function (w) { PALAVRAS_IDADE[w] = 1; });
+  function chaveIdade(x) {
+    var m = /(\d+)\s*anos/i.exec(x);
+    if (!m) return "";
+    var resto = (x.toLowerCase().match(/[a-zà-ú]+/g) || []).filter(function (w) { return !PALAVRAS_IDADE[w]; });
+    return resto.length ? "" : "idade:" + m[1];
+  }
+  function jaDito(texto, fonte) {
+    var palavras = {}; (String(texto).toLowerCase().match(/[a-zà-ú]{5,}/g) || []).forEach(function (w) { palavras[w] = 1; });
+    var lista = Object.keys(palavras); if (!lista.length) return false;
+    var junto = fonte.join(" ").toLowerCase();
+    var n = lista.filter(function (w) { return junto.indexOf(w.slice(0, 6)) >= 0; }).length;
+    return n >= Math.max(2, lista.length * 0.5);
   }
   function requisitosHtml(itens) {
     if (!itens.length) return "";
@@ -1228,7 +1252,7 @@
     function proximosPassos(c, a) {
       var passos = [];
       if (a.escola) passos.push(caminhoEja(c));
-      if (a.cad) passos.push(' <a href="guia-cadunico.html">Para entrar no CadÚnico, veja como fazer o cadastro</a>.');
+      if (a.cad) passos.push(' <a href="https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal">Para entrar no CadÚnico, veja como fazer o cadastro</a>.');
       if (a.jovem) passos.push(' <a href="guia-jovem-aprendiz.html">Para jovens a partir dos 14 anos, veja também como funciona o Jovem Aprendiz</a>.');
       if (a.outras && !perfil.esconder) passos.push(' <button type="button" class="perfil-so-combina botao secundario pequeno">Ver só os cursos em que você cumpre os requisitos</button>');
       return passos.slice(0, 2).join("");
@@ -1366,6 +1390,7 @@
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         descricaoHtml(c, true) +
         // como se distribuem as vagas (regra de 24/11/2026: sorteio e ordem de inscrição entram, com aviso claro)
+        (c.aviso ? '<p class="vagas-aviso">' + esc(c.aviso) + '</p>' : "") +  // coluna «Aviso no site» (T14)
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'
          : c.vagas === "ordem" ? '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' : "") +
         // cartão geral: quantas turmas reúne, com a data da contagem (28/11/2026)
@@ -1376,9 +1401,11 @@
         '<ul class="factos">' + factosHtml + "</ul>" + perfilHtml(c) +
         (condicoes.length ? '<p class="condicao">' + condicoes.join(". ") + "</p>" : "") +
         (temTurmas ? "" : requisitosHtml(requisitosDe(c, null))) + levarCurso + antesHtml(c) +
-        (temTurmas ? '<div class="onde turmas"><p class="onde-titulo">Turmas com inscrições abertas</p><ul>' +
-          turmas.map(function (t) { return turmaHtml(t, true, c.titulo, c); }).join("") + "</ul>" +
-"</div>" :
+        (temTurmas ? [[turmas.filter(function (t) { return !t.por_abrir; }), "Turmas com inscrições abertas"],
+                      [turmas.filter(function (t) { return t.por_abrir; }), "Turmas com inscrições a abrir"]]
+          .filter(function (g) { return g[0].length; })  // turmas só por abrir não são «com inscrições abertas» (8/12/2026)
+          .map(function (g) { return '<div class="onde turmas"><p class="onde-titulo">' + g[1] + '</p><ul>' +
+            g[0].map(function (t) { return turmaHtml(t, true, c.titulo, c); }).join("") + "</ul></div>"; }).join("") :
         c.onde_inscrever && c.onde_inscrever.length ? '<div class="onde"><p class="onde-titulo">Onde se inscrever</p><ul>' +
           c.onde_inscrever.map(function (u) {
             var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
@@ -1620,7 +1647,7 @@
         perto = perto.slice(0, 6);
         if (!perto.length) { caixa.hidden = true; caixa.innerHTML = ""; return; }
         caixa.innerHTML = "<h2>Também perto de " + esc(cid) + " (outras cidades, até 50 km)</h2>" +
-          '<p class="nota-pagina"><strong>Estes cursos não são em ' + esc(cid) + ":</strong> é preciso ir até à cidade indicada em cada um. " +
+          '<p class="nota-pagina"><strong>Estes cursos não são em ' + esc(cid) + ":</strong> é preciso ir até a cidade indicada em cada um. " +
           "A distância é em linha reta; pela estrada é maior.</p>" +
           '<ul class="lista lista-estatica">' + perto.map(function (x) {
             var p = prazoProximo(x.c);
@@ -2713,7 +2740,7 @@
       var h = '<section class="info-bloco"><h2>Onde fazer o CadÚnico em ' + e + "</h2>" +
         "<p>Muitos cursos gratuitos pedem o Cadastro Único (CadÚnico). Para se cadastrar, procure o CRAS (Centro de Referência de Assistência Social) de " + e +
         " ou o setor do Cadastro Único da prefeitura. O cadastro é de graça: desconfie de quem cobra para «fazer por você».</p>" +
-        '<p><a href="guia-cadunico.html">Guia do CadÚnico: o que é, quem pode se cadastrar e como funciona</a></p></section>';
+        '<p><a href="https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal">Guia do CadÚnico: o que é, quem pode se cadastrar e como funciona</a></p></section>';
       h += '<section class="info-bloco"><h2>Ocupações com mais contratações perto de ' + e + "</h2>";
       if (info.o && info.o.length) {
         var outras = Math.max(0, (info.c || 1) - 1);

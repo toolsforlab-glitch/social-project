@@ -2,7 +2,7 @@
 
 > Lista gratuita e atualizada todo dia de cursos, oficinas, workshops e minicursos sem custo, on-line e presenciais, em todo o Brasil, para quem quer aprender, mudar de profissão ou voltar a estudar. Cada curso tem datas, requisitos e o link oficial para se inscrever.
 
-Em 08/12/2026: 2.156 cursos e oficinas gratuitos com inscrições abertas, 1.133 presenciais (turmas em 841 cidades de 25 estados) e 1.023 on-line; 310 com certificado gratuito.
+Em 08/12/2026: 2.115 cursos e oficinas gratuitos com inscrições abertas, 1.092 presenciais (turmas em 837 cidades de 25 estados) e 1.023 on-line; 310 com certificado gratuito.
 
 Regras da lista: um curso só entra se a página oficial da instituição disser que ele é gratuito (e o certificado também), se as inscrições estiverem abertas e se a vaga não depender de prova, redação, nota do ENEM ou análise de currículo. As fontes são órgãos públicos, institutos federais, o Sistema S (como Senac, Senai e Sebrae), secretarias de educação, prefeituras e organizações sociais. A informação de cada curso vem da página oficial, que deve ser conferida antes da inscrição. O site não faz inscrições nem cobra nada.
 
@@ -15,7 +15,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Busca de cursos e oficinas gratuitos](https://estudardegraca.com.br/): por estado, cidade (com cidades até 50 km), tema, palavra, duração, horário e certificado gratuito. Os filtros vão no endereço, por exemplo https://estudardegraca.com.br/cursos.html?onde=BR-SP&cidade=Campinas
 - [Cursos e oficinas por tema, estado e cidade](https://estudardegraca.com.br/cursos-por-lugar.html): uma página fixa por estado, cidade e tema
 - [Guias](https://estudardegraca.com.br/guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
-- [Antes de começar](https://estudardegraca.com.br/antes.html): CPF, conta gov.br, CadÚnico e Jovem Aprendiz
+- [Antes de começar](https://estudardegraca.com.br/antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade](https://estudardegraca.com.br/informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
 - [Para quem encaminha pessoas](https://estudardegraca.com.br/encaminhar.html): listas e fichas para imprimir, por município
 - [Os números do site](https://estudardegraca.com.br/numeros.html)
@@ -78,7 +78,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Conseguir uma vaga de Jovem Aprendiz](https://estudardegraca.com.br/guia-jovem-aprendiz.html)
 - [Programa Senac de Gratuidade (PSG): como funciona e quem tem direito](https://estudardegraca.com.br/guia-programa-senac-de-gratuidade.html)
 - [Senar: cursos gratuitos para quem vive e trabalha no campo](https://estudardegraca.com.br/guia-senar-cursos-gratuitos-campo.html)
-- [CadÚnico, CPF e conta gov.br: o que fazer antes de começar](https://estudardegraca.com.br/antes.html)
+- [Como se inscrever no CadÚnico (página oficial do gov.br)](https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal)
 
 Contato: contato@estudardegraca.com.br
 

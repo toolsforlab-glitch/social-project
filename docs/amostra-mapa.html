@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amostra: cursos no mapa (Rio Grande do Sul)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Cursos, oficinas, workshops e minicursos gratuitos, on-line e presenciais, em todo o Brasil, com datas, requisitos e o link oficial para se inscrever.">
+
+<meta property="og:title" content="Para quem encaminha pessoas: lista e fichas para imprimir">
+<meta property="og:url" content="https://estudardegraca.com.br/encaminhar.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:description" content="Cursos, oficinas, workshops e minicursos gratuitos, on-line e presenciais, em todo o Brasil, com datas, requisitos e o link oficial para se inscrever.">
+<meta property="og:image" content="https://estudardegraca.com.br/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Estudar de Graça: cursos, oficinas e formações gratuitas perto de você">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d3f8f">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" type="image/png" href="/icone-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fontes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=382329dd25">
+<link rel="stylesheet" href="mapa/leaflet.css">
+<link rel="stylesheet" href="mapa/MarkerCluster.css">
+<style>
+#mapa{position:relative;z-index:0;height:min(70vh,560px);border:2px solid var(--pedra);border-radius:var(--raio);margin:1rem 0}
+.ponto{display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--anil);color:#fff;font-weight:700;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35);font-size:.85rem;line-height:1}
+.ponto.um{background:#3d5fae}
+.ponto.grupo{background:var(--folha)}
+.leaflet-popup-content{font-family:inherit;font-size:1rem;line-height:1.45;margin:.8rem 1rem}
+.leaflet-popup-content h3{margin:0 0 .3rem;font-size:1.1rem}
+.leaflet-popup-content ul{margin:.3rem 0 .5rem;padding-left:1.1rem}
+.leaflet-popup-content li{margin:.15rem 0}
+.aviso-amostra{background:var(--anil-claro);border-radius:var(--raio);padding:.6rem .9rem;font-size:1rem}
+</style>
+</head>
+<body data-pagina="amostra" data-ga="G-XHCRWJMB6R">
+<a class="saltar" href="#conteudo">Pular para o conteúdo</a>
+<div class="azulejo" aria-hidden="true"></div>
+<header class="topo">
+  <div class="dentro">
+    <a class="marca" href="./">Estudar de Graça</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="./">Cursos e oficinas</a>
+      <a href="antes.html">Antes de começar</a>
+      <a href="encaminhar.html" >Para quem encaminha</a>
+      <a href="numeros.html">Números do site</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </div>
+</header>
+<main id="conteudo" class="dentro">
+<p class="aviso-amostra">Amostra para avaliação, fora do menu e escondida dos buscadores. Dados de 08/12/2026, só do Rio Grande do Sul.</p>
+<h1>Cursos presenciais no mapa: Rio Grande do Sul</h1>
+<p>Cada círculo é uma cidade com cursos gratuitos presenciais com inscrições abertas. O número é a quantidade de cursos. Os círculos verdes juntam cidades vizinhas: toque neles ou aproxime o mapa para separar. Toque numa cidade para ver os cursos e abrir a lista dela.</p>
+<div id="mapa" role="region" aria-label="Mapa das cidades do Rio Grande do Sul com cursos presenciais"></div>
+<p>Os cursos on-line não aparecem no mapa, porque servem em qualquer lugar. <a href="./?onde=online">Ver os cursos on-line</a>.</p>
+<p style="font-size:.95rem;color:var(--tinta-suave)">Mapa: OpenStreetMap. Posição de cada cidade: IBGE.</p>
+<script src="mapa/leaflet.js"></script>
+<script src="mapa/leaflet.markercluster.js"></script>
+<script>
+var PONTOS = [{"cidade": "Santo Ângelo", "uf": "BR-RS", "lat": -28.3, "lon": -54.267, "n": 6, "cursos": [{"t": "Cabeleireiro", "u": "curso-cabeleireiro-c-50b5f5d6.html"}, {"t": "Confeiteiro", "u": "curso-confeiteiro-c-a3db0eac.html"}, {"t": "Educador Social", "u": "curso-educador-social-c-0d273d49.html"}, {"t": "Formação de Profissionais de Apoio para Estudantes com Transtorno do Espectro Autista (TEA", "u": "curso-formacao-de-profissionais-de-apoio-para-estudantes-com-trans-c-5a3cbcb3.html"}, {"t": "Gestão Financeira", "u": "curso-gestao-financeira-c-77a1aba7.html"}]}, {"cidade": "Nonoai", "uf": "BR-RS", "lat": -27.369, "lon": -52.776, "n": 3, "cursos": [{"t": "Artesanato - Introdução a Costura e Transformação das Peças do Vestuário", "u": "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html"}, {"t": "Bolachas e Salgados Caseiros", "u": "curso-bolachas-e-salgados-caseiros-c-00e37194.html"}, {"t": "Produção de Alimentos a Base de Arroz e Derivados", "u": "curso-producao-de-alimentos-a-base-de-arroz-e-derivados-c-55e2e239.html"}]}, {"cidade": "Farroupilha", "uf": "BR-RS", "lat": -29.223, "lon": -51.342, "n": 3, "cursos": [{"t": "Assistente Administrativo", "u": "curso-assistente-administrativo-c-9e3cf3e8.html"}, {"t": "Atendimento humanizado em serviços de saúde", "u": "curso-atendimento-humanizado-em-servicos-de-saude-c-a1b6ca69.html"}, {"t": "Cuidador de Idosos", "u": "curso-cuidador-de-idosos-c-a567335e.html"}]}, {"cidade": "Sapucaia do Sul", "uf": "BR-RS", "lat": -29.828, "lon": -51.145, "n": 2, "cursos": [{"t": "Caldeireiro – IFSul Sapucaia do Sul (Programa Autonomia e Renda Petrobras)", "u": "curso-caldeireiro-ifsul-sapucaia-do-sul-programa-autonomia-e-renda-c-e3080847.html"}, {"t": "Cercas Elétricas", "u": "curso-cercas-eletricas-c-bd73b6b2.html"}]}, {"cidade": "Fortaleza dos Valos", "uf": "BR-RS", "lat": -28.799, "lon": -53.225, "n": 2, "cursos": [{"t": "Artesanato - Bordados a Mão", "u": "curso-artesanato-bordados-a-mao-c-ac7e2e17.html"}, {"t": "Artesanato - Tingimento e Pintura em Tecido", "u": "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html"}]}, {"cidade": "Ibirubá", "uf": "BR-RS", "lat": -28.63, "lon": -53.096, "n": 2, "cursos": [{"t": "Bolachas e Salgados Caseiros", "u": "curso-bolachas-e-salgados-caseiros-c-00e37194.html"}, {"t": "Soldador Rural - Básico", "u": "curso-soldador-rural-basico-c-cdb3a5fd.html"}]}, {"cidade": "Cambará do Sul", "uf": "BR-RS", "lat": -29.047, "lon": -50.147, "n": 2, "cursos": [{"t": "Inclusão Digital Rural - Windows (kit móvel)", "u": "curso-inclusao-digital-rural-windows-kit-movel-c-e7879dec.html"}, {"t": "Soldador Rural - Básico", "u": "curso-soldador-rural-basico-c-cdb3a5fd.html"}]}, {"cidade": "Salto do Jacuí", "uf": "BR-RS", "lat": -29.095, "lon": -53.213, "n": 2, "cursos": [{"t": "Artesanato - Confecção Básica do Vestuário Feminino", "u": "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html"}, {"t": "Artesanato - Patchwork - Unindo Retalhos de Tecidos", "u": "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html"}]}, {"cidade": "Esmeralda", "uf": "BR-RS", "lat": -28.052, "lon": -51.193, "n": 2, "cursos": [{"t": "Artesanato - Patchwork - Unindo Retalhos de Tecidos", "u": "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html"}, {"t": "Básico de Plantas Medicinais, Condimentares e Aromáticas", "u": "curso-basico-de-plantas-medicinais-condimentares-e-aromaticas-c-43f56df0.html"}]}, {"cidade": "Ijuí", "uf": "BR-RS", "lat": -28.388, "lon": -53.92, "n": 2, "cursos": [{"t": "Panificação Caseira", "u": "curso-panificacao-caseira-c-e73b0a46.html"}, {"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Canguçu", "uf": "BR-RS", "lat": -31.396, "lon": -52.678, "n": 2, "cursos": [{"t": "Produção Caseira da Mandioca e Seus Derivados", "u": "curso-producao-caseira-da-mandioca-e-seus-derivados-c-7b5ffe2c.html"}, {"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Santo Augusto", "uf": "BR-RS", "lat": -27.853, "lon": -53.778, "n": 2, "cursos": [{"t": "Educação Ambiental", "u": "curso-educacao-ambiental-c-2b6d90fa.html"}, {"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Cachoeira do Sul", "uf": "BR-RS", "lat": -30.033, "lon": -52.893, "n": 2, "cursos": [{"t": "Assistente de Marketing e Vendas", "u": "curso-assistente-de-marketing-e-vendas-c-5809ee35.html"}, {"t": "Manicure e pedicure", "u": "curso-manicure-e-pedicure-c-ea5d6aa2.html"}]}, {"cidade": "São Leopoldo", "uf": "BR-RS", "lat": -29.755, "lon": -51.15, "n": 1, "cursos": [{"t": "Primeiros Socorros - Lei Lucas", "u": "curso-primeiros-socorros-lei-lucas-c-94cfa9b0.html"}]}, {"cidade": "Campina das Missões", "uf": "BR-RS", "lat": -27.989, "lon": -54.842, "n": 1, "cursos": [{"t": "Artesanato - Bordados a Mão", "u": "curso-artesanato-bordados-a-mao-c-ac7e2e17.html"}]}, {"cidade": "São Francisco de Assis", "uf": "BR-RS", "lat": -29.555, "lon": -55.125, "n": 1, "cursos": [{"t": "Soldador Rural - Básico", "u": "curso-soldador-rural-basico-c-cdb3a5fd.html"}]}, {"cidade": "Independência", "uf": "BR-RS", "lat": -27.835, "lon": -54.189, "n": 1, "cursos": [{"t": "Artesanato - Patchwork - Unindo Retalhos de Tecidos", "u": "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html"}]}, {"cidade": "Alecrim", "uf": "BR-RS", "lat": -27.658, "lon": -54.765, "n": 1, "cursos": [{"t": "Artesanato - Macramê", "u": "curso-artesanato-macrame-c-e74a1bf1.html"}]}, {"cidade": "Porto Vera Cruz", "uf": "BR-RS", "lat": -27.741, "lon": -54.899, "n": 1, "cursos": [{"t": "Artesanato - Tingimento e Pintura em Tecido", "u": "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html"}]}, {"cidade": "Coronel Barros", "uf": "BR-RS", "lat": -28.392, "lon": -54.069, "n": 1, "cursos": [{"t": "Artesanato - Tingimento e Pintura em Tecido", "u": "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html"}]}, {"cidade": "Novo Tiradentes", "uf": "BR-RS", "lat": -27.565, "lon": -53.184, "n": 1, "cursos": [{"t": "Artesanato - Tingimento e Pintura em Tecido", "u": "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html"}]}, {"cidade": "Porto Lucena", "uf": "BR-RS", "lat": -27.857, "lon": -55.01, "n": 1, "cursos": [{"t": "Panificação Caseira", "u": "curso-panificacao-caseira-c-e73b0a46.html"}]}, {"cidade": "Santo Antônio do Planalto", "uf": "BR-RS", "lat": -28.403, "lon": -52.699, "n": 1, "cursos": [{"t": "Instalação de Motores Elétricos", "u": "curso-instalacao-de-motores-eletricos-c-810b8343.html"}]}, {"cidade": "Palmeira das Missões", "uf": "BR-RS", "lat": -27.901, "lon": -53.313, "n": 1, "cursos": [{"t": "Processamento de Frutas", "u": "curso-processamento-de-frutas-c-a695c575.html"}]}, {"cidade": "Pelotas", "uf": "BR-RS", "lat": -31.765, "lon": -52.337, "n": 1, "cursos": [{"t": "Processamento de Frutas", "u": "curso-processamento-de-frutas-c-a695c575.html"}]}, {"cidade": "Boa Vista do Incra", "uf": "BR-RS", "lat": -28.819, "lon": -53.391, "n": 1, "cursos": [{"t": "Artesanato - Bonecos de Pano", "u": "curso-artesanato-bonecos-de-pano-c-107e499c.html"}]}, {"cidade": "Itacurubi", "uf": "BR-RS", "lat": -28.791, "lon": -55.245, "n": 1, "cursos": [{"t": "Inclusão Digital Rural - Windows (kit móvel)", "u": "curso-inclusao-digital-rural-windows-kit-movel-c-e7879dec.html"}]}, {"cidade": "Jóia", "uf": "BR-RS", "lat": -28.643, "lon": -54.114, "n": 1, "cursos": [{"t": "Artesanato - Confecção Básica do Vestuário Feminino", "u": "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html"}]}, {"cidade": "Parobé", "uf": "BR-RS", "lat": -29.624, "lon": -50.831, "n": 1, "cursos": [{"t": "Artesanato - Confecção Básica do Vestuário Feminino", "u": "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html"}]}, {"cidade": "Canela", "uf": "BR-RS", "lat": -29.356, "lon": -50.812, "n": 1, "cursos": [{"t": "Artesanato - Confecção Básica do Vestuário Feminino", "u": "curso-artesanato-confeccao-basica-do-vestuario-feminino-c-bb4c31f3.html"}]}, {"cidade": "Bento Gonçalves", "uf": "BR-RS", "lat": -29.166, "lon": -51.517, "n": 1, "cursos": [{"t": "Drones na agricultura - presencial", "u": "curso-drones-na-agricultura-presencial-c-25346660.html"}]}, {"cidade": "Rio Grande", "uf": "BR-RS", "lat": -32.035, "lon": -52.107, "n": 1, "cursos": [{"t": "Drones na agricultura - presencial", "u": "curso-drones-na-agricultura-presencial-c-25346660.html"}]}, {"cidade": "Paraíso do Sul", "uf": "BR-RS", "lat": -29.672, "lon": -53.144, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Catuípe", "uf": "BR-RS", "lat": -28.255, "lon": -54.013, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Selbach", "uf": "BR-RS", "lat": -28.629, "lon": -52.95, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Tenente Portela", "uf": "BR-RS", "lat": -27.371, "lon": -53.758, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Caiçara", "uf": "BR-RS", "lat": -27.279, "lon": -53.426, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Uruguaiana", "uf": "BR-RS", "lat": -29.761, "lon": -57.085, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Bozano", "uf": "BR-RS", "lat": -28.366, "lon": -53.772, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "São Luiz Gonzaga", "uf": "BR-RS", "lat": -28.412, "lon": -54.956, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Pinheiro Machado", "uf": "BR-RS", "lat": -31.579, "lon": -53.38, "n": 1, "cursos": [{"t": "Tortas e Docinhos Caseiros", "u": "curso-tortas-e-docinhos-caseiros-c-805c6de8.html"}]}, {"cidade": "Santa Tereza", "uf": "BR-RS", "lat": -29.166, "lon": -51.735, "n": 1, "cursos": [{"t": "Produção Caseira da Mandioca e Seus Derivados", "u": "curso-producao-caseira-da-mandioca-e-seus-derivados-c-7b5ffe2c.html"}]}, {"cidade": "Sananduva", "uf": "BR-RS", "lat": -27.947, "lon": -51.808, "n": 1, "cursos": [{"t": "Bolachas e Salgados Caseiros", "u": "curso-bolachas-e-salgados-caseiros-c-00e37194.html"}]}, {"cidade": "Camaquã", "uf": "BR-RS", "lat": -30.849, "lon": -51.804, "n": 1, "cursos": [{"t": "Bolachas e Salgados Caseiros", "u": "curso-bolachas-e-salgados-caseiros-c-00e37194.html"}]}, {"cidade": "Tapera", "uf": "BR-RS", "lat": -28.628, "lon": -52.861, "n": 1, "cursos": [{"t": "Bolachas e Salgados Caseiros", "u": "curso-bolachas-e-salgados-caseiros-c-00e37194.html"}]}, {"cidade": "Palmitinho", "uf": "BR-RS", "lat": -27.36, "lon": -53.558, "n": 1, "cursos": [{"t": "Básico de Plantas Medicinais, Condimentares e Aromáticas", "u": "curso-basico-de-plantas-medicinais-condimentares-e-aromaticas-c-43f56df0.html"}]}, {"cidade": "Capão da Canoa", "uf": "BR-RS", "lat": -29.764, "lon": -50.028, "n": 1, "cursos": [{"t": "Compostagem, Húmus e Substratos", "u": "curso-compostagem-humus-e-substratos-c-c5bd08cf.html"}]}, {"cidade": "Trindade do Sul", "uf": "BR-RS", "lat": -27.524, "lon": -52.896, "n": 1, "cursos": [{"t": "Artesanato - Material Reciclável", "u": "curso-artesanato-material-reciclavel-c-54124ea4.html"}]}, {"cidade": "Boa Vista do Cadeado", "uf": "BR-RS", "lat": -28.579, "lon": -53.811, "n": 1, "cursos": [{"t": "Artesanato - Material Reciclável", "u": "curso-artesanato-material-reciclavel-c-54124ea4.html"}]}, {"cidade": "Bossoroca", "uf": "BR-RS", "lat": -28.729, "lon": -54.904, "n": 1, "cursos": [{"t": "Artesanato - Material Reciclável", "u": "curso-artesanato-material-reciclavel-c-54124ea4.html"}]}, {"cidade": "Júlio de Castilhos", "uf": "BR-RS", "lat": -29.23, "lon": -53.677, "n": 1, "cursos": [{"t": "Produção de Alimentos a Base de Arroz e Derivados", "u": "curso-producao-de-alimentos-a-base-de-arroz-e-derivados-c-55e2e239.html"}]}, {"cidade": "Pejuçara", "uf": "BR-RS", "lat": -28.428, "lon": -53.658, "n": 1, "cursos": [{"t": "Processamento de Peixes", "u": "curso-processamento-de-peixes-c-2c43df96.html"}]}, {"cidade": "São Paulo das Missões", "uf": "BR-RS", "lat": -28.02, "lon": -54.94, "n": 1, "cursos": [{"t": "Artesanato - Introdução a Costura e Transformação das Peças do Vestuário", "u": "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html"}]}, {"cidade": "São Miguel das Missões", "uf": "BR-RS", "lat": -28.556, "lon": -54.556, "n": 1, "cursos": [{"t": "Artesanato - Introdução a Costura e Transformação das Peças do Vestuário", "u": "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html"}]}, {"cidade": "Giruá", "uf": "BR-RS", "lat": -28.03, "lon": -54.352, "n": 1, "cursos": [{"t": "Artesanato - Introdução a Costura e Transformação das Peças do Vestuário", "u": "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html"}]}, {"cidade": "Candiota", "uf": "BR-RS", "lat": -31.552, "lon": -53.677, "n": 1, "cursos": [{"t": "Manejo da Ordenha e Qualidade do Leite", "u": "curso-manejo-da-ordenha-e-qualidade-do-leite-c-14348a5b.html"}]}, {"cidade": "Mostardas", "uf": "BR-RS", "lat": -31.105, "lon": -50.917, "n": 1, "cursos": [{"t": "Cadastro Ambiental Rural - CAR", "u": "curso-cadastro-ambiental-rural-car-c-e1a929e6.html"}]}, {"cidade": "Taquara", "uf": "BR-RS", "lat": -29.651, "lon": -50.775, "n": 1, "cursos": [{"t": "Despertar Profissional: Introdução aos serviços administrativos", "u": "curso-despertar-profissional-introducao-aos-servicos-administrativ-c-8edc864c.html"}]}];
+(function () {
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  var mapa = L.map("mapa", { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(mapa);
+  var limites = [];
+  function lado(n) { return Math.round(Math.min(52, 24 + Math.sqrt(n) * 6)); }
+  // cidades muito próximas viram um círculo verde com a soma; aproximar o mapa (ou tocar no círculo) separa
+  var grupo = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 40, spiderfyOnMaxZoom: true,
+    iconCreateFunction: function (cl) {
+      var soma = cl.getAllChildMarkers().reduce(function (t, m) { return t + m.options.n; }, 0), l = lado(soma);
+      return L.divIcon({ className: "", iconSize: [l, l],
+        html: '<div class="ponto grupo" style="width:' + l + 'px;height:' + l + 'px" title="' + cl.getChildCount() + ' cidades">' + soma + '</div>' });
+    } });
+  PONTOS.forEach(function (p) {
+    var l = lado(p.n);
+    var icone = L.divIcon({ className: "", iconSize: [l, l],
+      html: '<div class="ponto' + (p.n === 1 ? ' um' : '') + '" style="width:' + l + 'px;height:' + l + 'px">' + p.n + '</div>' });
+    var lista = p.cursos.map(function (c) {
+      return "<li>" + (c.u ? '<a href="' + esc(c.u) + '">' + esc(c.t) + "</a>" : esc(c.t)) + "</li>";
+    }).join("");
+    var html = "<h3>" + esc(p.cidade) + "</h3>" + p.n + (p.n === 1 ? " curso presencial" : " cursos presenciais") +
+      "<ul>" + lista + "</ul>" + (p.n > p.cursos.length ? "e mais " + (p.n - p.cursos.length) + ". " : "") +
+      '<a href="./?onde=' + p.uf + '&cidade=' + encodeURIComponent(p.cidade) + '">Ver a lista de ' + esc(p.cidade) + "</a>";
+    L.marker([p.lat, p.lon], { icon: icone, title: p.cidade + ": " + p.n, keyboard: true, alt: p.cidade, n: p.n })
+      .addTo(grupo).bindPopup(html, { maxWidth: 320 });
+    limites.push([p.lat, p.lon]);
+  });
+  grupo.addTo(mapa);
+  mapa.fitBounds(limites, { padding: [30, 30] });
+})();
+</script>
+</main>
+<footer class="rodape">
+  <div class="dentro">
+    <p>Estudar de Graça: Cursos, oficinas e formações gratuitas perto de você.</p>
+    <p><a href="sobre.html#privacidade">Privacidade e cookies</a> · Contato: <a href="mailto:contato@estudardegraca.com.br">contato@estudardegraca.com.br</a></p>
+    <p><a href="cursos-por-lugar.html">Cursos e oficinas por tema, estado e cidade</a> · <a href="guias.html">Guias: Senac, SENAI, EJA, institutos federais e mais</a> · <a href="encaminhar.html">Trabalha com quem precisa? Listas e fichas para imprimir</a> · <a href="numeros.html">Os números do site</a> · <a href="sobre.html#organizacoes">Para organizações sociais</a> · <a href="sobre.html#apoiar">Como apoiar o site</a> · <a href="sobre.html#sugestoes">Sugestões e erros</a></p>
+    <p>A informação é reunida automaticamente a partir de fontes oficiais e de confiança, com ajuda de inteligência artificial. Antes de se inscrever, confira sempre os detalhes na página da instituição.</p>
+  </div>
+</footer>
+<div class="aviso-cookies" id="aviso-cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <div class="dentro">
+    <p>Usamos o Google Analytics para contar as visitas e saber quais cursos interessam mais. Ele guarda cookies no seu aparelho. <a href="sobre.html#privacidade">Como o site usa os cookies</a></p>
+    <p class="aviso-cookies-botoes"><button type="button" class="botao" data-cookies="sim">Aceitar</button> <button type="button" class="botao" data-cookies="nao">Recusar</button></p>
+  </div>
+</div>
+<script src="app.js?v=382329dd25"></script>
+<script type="application/ld+json" data-pagina>{"@context":"https://schema.org","@type":"WebPage","url":"https://estudardegraca.com.br/encaminhar.html","inLanguage":"pt-BR","dateModified":"2026-12-08"}</script>
+</body>
+</html>

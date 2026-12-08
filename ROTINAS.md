@@ -198,7 +198,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `ajuda.py` | usado por ajuda_custo.py, construir_site.py |  | Ajuda de custo, transporte ou alimentação para quem faz o curso (6/12/2026, pedido do responsável: mostrar no cartão quando o curso dá alguma ajuda, sem prometer mais… |
 | `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, auditar_site.py… |  | Acesso à base de dados no Google Sheets. |
 | `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
-| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções partilhadas pelas rotinas: configuração, ficheiros, Claude e verificação de links. |
+| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
 | `janela.py` | usado por auditar_site.py, cartao_curso.py, construir_site.py, paginas_cursos.py… |  | Quando um curso está aberto, por abrir ou encerrado: a mesma regra em todo o site (8/12/2026). |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |

@@ -1,4 +1,4 @@
-"""Funções partilhadas pelas rotinas: configuração, ficheiros, Claude e verificação de links."""
+"""Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links."""
 import datetime
 import json
 import os

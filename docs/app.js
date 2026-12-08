@@ -2382,7 +2382,7 @@
   function encaminhar(site) {
     var params = new URLSearchParams(location.search);
     var estado = el("kit-estado"), cidade = el("kit-cidade"), comOnline = el("kit-online"), lista = el("kit-lista");
-    var acoes = el("kit-acoes"), copiado = el("kit-copiado");
+    var acoes = el("kit-acoes"), copiado = el("kit-copiado"), palavra = el("kit-palavra"), avisoPaginas = el("kit-paginas");
     var todos = [], guias = {}, atualizado = "";
     var TURNO = { "Manhã": "de manhã", "Tarde": "à tarde", "Noite": "à noite" };
     var base = (site.url_site || (location.origin + location.pathname.replace(/[^/]*$/, ""))).replace(/\/?$/, "/");
@@ -2396,11 +2396,15 @@
       return turmasAtuais(c).filter(function (t) { return t.cidade === cidade.value; });
     }
     function dataCurta(iso) { var p = (iso || "").slice(0, 10).split("-"); return p.length === 3 ? p[2] + "/" + p[1] : ""; }
+    // palavra-chave (pedido do responsável, 8/12/2026: listas com centenas de cursos): a mesma regra de «achar» da
+    // busca principal (M26, camada 1: palavra inteira, sem acentos, plural e siglas NR); só filtra, não reordena
+    function palavraLida() { return palavra.value.trim().slice(0, 60); }
     function selecionados() {
-      var cid = cidade.value;
+      var cid = cidade.value, termo = semAcentos(palavraLida());
       if (!cid) return [];
       return todos.filter(function (c) {
         if (c.situacao !== "Aberto" || c.em_revisao) return false;
+        if (!bateBusca(semAcentos([c.titulo, c.descricao, c.entidade].join(" ")), termo)) return false;
         if (c.modalidade === "online") return comOnline.checked;
         return cidadesDe(c).indexOf(cid) >= 0 || (valeNoEstado(cidadesBrutas(c)) && !!(ufDaCidade[cid] || {})[c.local]);
       }).sort(function (a, b) { return (a.modalidade === "online") - (b.modalidade === "online"); });
@@ -2466,16 +2470,37 @@
       var sel = selecionados();
       acoes.hidden = !sel.length;
       if (!cidade.value) { lista.innerHTML = ""; return; }
+      var pl = palavraLida();
       lista.innerHTML = sel.length ?
         '<p class="kit-titulo">Cursos e oficinas gratuitos com inscrições abertas: ' + esc(cidade.value) + (comOnline.checked ? " e on-line" : "") +
+        (pl ? ", com a palavra «" + esc(pl) + "»" : "") +
         ". Lista de " + esc(atualizado) + ".</p><ul class=\"fichas\">" + sel.map(function (c) { return fichaHtml(c, todos.indexOf(c)); }).join("") + "</ul>" :
-        '<p class="vazio">Neste momento não há cursos confirmados para ' + esc(cidade.value) + '. Marque "Incluir cursos on-line" ou volte daqui a alguns dias.</p>';
+        (pl ? '<p class="vazio">Nenhum curso com a palavra «' + esc(pl) + '» para ' + esc(cidade.value) + '. Tente outra palavra ou deixe o campo vazio para ver todos.</p>' :
+        '<p class="vazio">Neste momento não há cursos confirmados para ' + esc(cidade.value) + '. Marque "Incluir cursos on-line" ou volte daqui a alguns dias.</p>');
+      avisarPaginas(sel.length);
       var q = new URLSearchParams(); if (estado.value) q.set("estado", estado.value); q.set("cidade", cidade.value); if (!comOnline.checked) q.set("online", "nao");
+      if (pl) q.set("texto", pl);
       history.replaceState(null, "", location.pathname + "?" + q.toString());
+    }
+    // aviso ao lado de «Imprimir ou salvar em PDF» quando a lista passa de 3 folhas (pedido do responsável, 8/12/2026).
+    // Estimativa pela altura das fichas na tela, corrigida para a largura de uma folha A4 com margens (≈ 718 px de largura);
+    // os botões «Imprimir só esta ficha» não saem na impressão e não contam.
+    function avisarPaginas(n) {
+      var fichas = lista.querySelector(".fichas");
+      if (!n || !fichas) { avisoPaginas.hidden = true; return; }
+      var botoes = 0;
+      fichas.querySelectorAll(".so-ecra").forEach(function (b) { botoes += b.offsetHeight; });
+      var alto = Math.max(0, fichas.offsetHeight - botoes) * Math.max(0.6, Math.min(2, fichas.offsetWidth / 718));
+      var folhas = Math.ceil(alto / 950);  // 950 e não 1047: calibrado com PDFs reais (8/12/2026), que dão um pouco mais de folhas
+      if (folhas > 3) {
+        avisoPaginas.textContent = "Esta lista tem " + n + (n === 1 ? " curso" : " cursos") + " e dá cerca de " + folhas +
+          " páginas. Para imprimir menos, escreva uma palavra-chave acima (ex.: costura, informática).";
+        avisoPaginas.hidden = false;
+      } else avisoPaginas.hidden = true;
     }
     function textoWhatsapp() {
       var sel = selecionados();
-      var l = ["📚 *Cursos e oficinas gratuitos em " + cidade.value + "* (lista de " + atualizado + ")", ""];
+      var l = ["📚 *Cursos e oficinas gratuitos em " + cidade.value + "*" + (palavraLida() ? " com a palavra «" + palavraLida() + "»" : "") + " (lista de " + atualizado + ")", ""];
       sel.forEach(function (c) {
         l.push("✅ *" + c.titulo + "*");
         var tc = turmasDaCidade(c);
@@ -2500,7 +2525,8 @@
         if (notaSimples(c.destino, false)) l.push(notaSimples(c.destino, false));
         l.push("");
       });
-      l.push("Veja todos e se pode se inscrever: " + base + "cursos.html?cidade=" + encodeURIComponent(cidade.value) + "&de=zap");
+      l.push("Veja todos e se pode se inscrever: " + base + "cursos.html?cidade=" + encodeURIComponent(cidade.value) +
+        (palavraLida() ? "&texto=" + encodeURIComponent(palavraLida()) : "") + "&de=zap");
       l.push("Confirme na unidade ou na página do curso antes de ir.");
       return l.join("\n");
     }
@@ -2554,13 +2580,16 @@
       if (!cidade.value) return;
       var sel = selecionados(), pres = sel.filter(function (c) { return c.modalidade !== "online"; }).length;
       var d = { municipio: cidade.value, cidade: cidade.value, estado: estadoDe(cidade.value), com_online: comOnline.checked ? "sim" : "nao",
-                cursos: sel.length, presenciais: pres, motivo: motivo };
+                cursos: sel.length, presenciais: pres, motivo: motivo, palavra: palavraLida() || "(nenhuma)" };
       medir("montar_lista", d);
       if (!sel.length) medir("encaminhar_lista_vazia", d);
       else if (!pres) medir("encaminhar_sem_presencial", d);
     }
     cidade.addEventListener("change", function () { medirLista("municipio"); });
     comOnline.addEventListener("change", function () { medirLista(comOnline.checked ? "com_online" : "sem_online"); });
+    var esperaPalavra = null;
+    palavra.addEventListener("input", function () { clearTimeout(esperaPalavra); esperaPalavra = setTimeout(mostrar, 300); });
+    palavra.addEventListener("change", function () { mostrar(); medirLista("palavra"); });
     estado.addEventListener("change", function () { if (estado.value) medir("encaminhar_estado", { estado: nomeLocal[estado.value] || estado.value }); });
     lista.addEventListener("click", function (ev) {
       var a = ev.target.closest(".ficha a[href]"); if (!a) return;
@@ -2569,6 +2598,7 @@
       medirBotao("abrir_link_ficha", { curso: hf ? hf.textContent.trim().slice(0, 100) : "", destino: dest });
     });
     comOnline.checked = params.get("online") !== "nao";
+    palavra.value = (params.get("texto") || "").slice(0, 60);
 
     Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {
       todos = semFuturos(r[0].cursos); atualizado = r[0].atualizado ? dataCurta(r[0].atualizado.slice(0, 10)) + "/" + r[0].atualizado.slice(0, 4) : "";

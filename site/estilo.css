@@ -91,6 +91,8 @@ select, input[type="search"] {
   border-radius: var(--raio); background: #fff; color: var(--tinta); width: 100%;
 }
 select:focus, input[type="search"]:focus { border-color: var(--anil); }
+/* caixa desativada (ex.: Cidade antes de escolher o estado, 8/12/2026): cinza, mas com o texto legível */
+select:disabled { background-color: #eef0f4; color: var(--tinta-suave); cursor: not-allowed; }
 .filtros { display: grid; gap: 0 1.2rem; grid-template-columns: 1fr; }
 @media (min-width: 40rem) { .filtros { grid-template-columns: 1fr 1fr; } }
 

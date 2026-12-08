@@ -2196,12 +2196,28 @@
       cidade.closest(".campo").hidden = o === "online";
       if (o === "online") escolhida = "";
       var antesPA = comPorAbrir; comPorAbrir = true;  // a lista de cidades inclui as que só têm turmas a abrir em breve
-      (todosComFuturos.length ? todosComFuturos : todos).forEach(function (c) {
+      var cursosBase = todosComFuturos.length ? todosComFuturos : todos;
+      cursosBase.forEach(function (c) {
+        if (c.modalidade === "online") return;
+        cidadesDe(c).forEach(function (x) { if (c.local) (estadosDaCidade[x] = estadosDaCidade[x] || {})[c.local] = 1; });
+      });
+      // Cidade só depois do estado (8/12/2026, pedido do responsável): com «Todo o Brasil» a lista tinha umas 840
+      // cidades e juntava as de mesmo nome em estados diferentes. Sem estado, a caixa fica desativada e diz
+      // «Escolha antes o estado». Um link ou busca guardada com cidade e sem estado escolhe o estado sozinho
+      // quando a cidade só existe num estado; senão a cidade fica de fora.
+      if (!o && escolhida) {
+        var ufs = Object.keys(estadosDaCidade[escolhida] || {});
+        if (ufs.length === 1 && [].some.call(onde.options, function (op) { return op.value === ufs[0]; })) { onde.value = o = ufs[0]; }
+        else escolhida = "";
+      }
+      cursosBase.forEach(function (c) {
         if (c.modalidade === "online" || (o && o !== "online" && c.local !== o)) return;
-        cidadesDe(c).forEach(function (x) { cidades[x] = 1; if (c.local) (estadosDaCidade[x] = estadosDaCidade[x] || {})[c.local] = 1; });
+        cidadesDe(c).forEach(function (x) { cidades[x] = 1; });
       });
       comPorAbrir = antesPA;
-      cidade.innerHTML = '<option value="">Qualquer cidade</option>';
+      cidade.disabled = !o;
+      cidade.innerHTML = '<option value="">' + (o ? "Todas as cidades" : "Escolha antes o estado") + "</option>";
+      if (!o) return;
       ordenarCidades(Object.keys(cidades)).forEach(function (x) {
         var op = document.createElement("option"); op.value = x; op.textContent = x;
         if (escolhida === x) op.selected = true;

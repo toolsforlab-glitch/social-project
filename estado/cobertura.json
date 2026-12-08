@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 22
+   "cursos_presenciais": 16
   },
   {
    "posicao": 9,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 4
   },
   {
    "posicao": 38,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 62,
@@ -595,7 +595,7 @@
    "cidade": "São José dos Pinhais",
    "uf": "PR",
    "populacao": 329628,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 0
   },
   {
    "posicao": 86,

@@ -39,7 +39,9 @@
    "https://www.portovelho.ro.gov.br/noticias/59095": "2026-12-02",
    "https://www.portovelho.ro.gov.br/noticias/59101": "2026-12-02"
   },
-  "Prefeitura de Palmas": {},
+  "Prefeitura de Palmas": {
+   "https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-promove-workshop-de-valorizacao-e-acolhimento-de-maes-atipicas/": "2026-12-08"
+  },
   "IEMA – editais de cursos FIC": {
    "http://iema.ma.gov.br/?p=6851": "2026-11-26"
   },
@@ -151,9 +153,12 @@
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/fac-oferece-cursos-gratuitos-para-preparar-ceia-de-natal/": "2026-12-05",
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/oficinas-gratuitas-de-panetone-estao-com-inscricoes-abertas-em-campo-grande/": "2026-12-05",
    "https://www.campogrande.ms.gov.br/cgnoticias/noticia/semu-abre-inscricoes-para-cursos-de-artesanato-e-vendas-digitais/": "2026-12-05",
-   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/com-receitas-de-peru-farofa-e-salpicao-curso-do-fac-de-ceia-natalina-comeca-amanha/": "2026-12-05"
+   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/com-receitas-de-peru-farofa-e-salpicao-curso-do-fac-de-ceia-natalina-comeca-amanha/": "2026-12-05",
+   "https://www.campogrande.ms.gov.br/cgnoticias/noticia/semu-inicia-cursos-de-qualificacao-em-vendas-e-producao-de-guirlandas-natalinas/": "2026-12-08"
   },
-  "Funtrab – Fundação do Trabalho de MS": {},
+  "Funtrab – Fundação do Trabalho de MS": {
+   "https://www.funtrab.ms.gov.br/funtrab-oferece-servicos-de-emprego-e-qualificacao-profissional-no-shopping-patio-central-neste-sabado/": "2026-12-08"
+  },
   "Secti ES – Secretaria de Ciência, Tecnologia, Inovação e Educação Profissional (Qualificar ES, CEETs)": {
    "https://secti.es.gov.br/qualificar-es-chega-ao-fim-de-2026-com-mais-de-1-milhao-de-vagas-em-qualificacao-profissional": "2026-11-29",
    "https://secti.es.gov.br/governo-do-estado-abre-845-vagas-gratuitas-em-cursos-tecnicos-para-2027": "2026-11-29"
@@ -378,7 +383,8 @@
   "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
    "https://www.ifto.edu.br/cursos/fic/": "2026-11-29",
    "https://www.ifto.edu.br/araguatins/campus-araguatins/seletivos/edital-no-43-2026-processo-seletivo-simplificado-para-ingresso-em-2027-1-do-curso-tecnico-em-agropecuaria-na-modalidade-subsequente-ao-ensino-medio-para-o-campus-araguatins": "2026-12-04",
-   "https://www.ifto.edu.br/pedroafonso/campus-pedroafonso/seletivos-pedroafonso/edital-no15-2026-processo-seletivo-simplificado-para-preenchimento-de-vagas-remanescentes-e-formacao-de-cadastro-de-reserva-nos-cursos-tecnicos-integrados-ao-ensino-medio-do-campus-pedro-afonso": "2026-12-05"
+   "https://www.ifto.edu.br/pedroafonso/campus-pedroafonso/seletivos-pedroafonso/edital-no15-2026-processo-seletivo-simplificado-para-preenchimento-de-vagas-remanescentes-e-formacao-de-cadastro-de-reserva-nos-cursos-tecnicos-integrados-ao-ensino-medio-do-campus-pedro-afonso": "2026-12-05",
+   "https://www.ifto.edu.br/araguaina/campus-araguaina/seletivos-araguaina/edital-no-31-2026-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-em-operador-de-computador-integrado-ao-ensino-medio-na-modalidade-eja": "2026-12-08"
   },
   "Prefeitura Municipal de Gurupi": {},
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {

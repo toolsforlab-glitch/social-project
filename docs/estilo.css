@@ -59,7 +59,8 @@ a:hover { color: var(--anil-escuro); }
 main.dentro { padding-top: 2rem; padding-bottom: 3rem; }
 
 h1, h2, h3 { line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 .6rem; }
-h1 { font-size: clamp(2rem, 6vw, 2.9rem); color: var(--anil); }
+/* título da página menor (8/12/2026, pedido do responsável: «está enorme»; era clamp(2rem, 6vw, 2.9rem)) */
+h1 { font-size: clamp(1.6rem, 4.5vw, 2.1rem); color: var(--anil); }
 h2 { font-size: 1.55rem; margin-top: 2.6rem; }
 h3 { font-size: 1.2rem; }
 p { margin: 0 0 1rem; max-width: 40em; }

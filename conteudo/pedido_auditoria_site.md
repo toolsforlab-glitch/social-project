@@ -8,7 +8,7 @@ Responda em português do Brasil, em tom sóbrio.
 
 ## Onde estão os arquivos
 
-Pasta: `G:\My Drive\07. Personal\05. Work Archive\Estudar de Graça\Auditoria do site ({DATA})\`
+Pasta: `G:\My Drive\07. Personal\05. Work Archive\Estudar de Graça\Auditorias do site\{DATA}\`
 
 - `site_{DATA}.zip`: o site publicado, exatamente como está no ar (pasta `docs/`). Descompacte numa pasta temporária fora do Google Drive (por exemplo, `%TEMP%\auditoria-edg`) e trabalhe nela.
 - Versão do código: commit `{COMMIT}` de {DATA_BR}, {HORA} UTC, do repositório público github.com/toolsforlab-glitch/social-project.

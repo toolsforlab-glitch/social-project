@@ -1,4 +1,4 @@
-"""Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5).
+r"""Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5).
 
 Pedido do responsável (8/12/2026), depois da primeira auditoria completa: repetir uma vez por semana, às terças, porque a
 auditoria automática (auditar_site.py) cobre o que é mecânico e um olhar de fora pega o resto (conferir cursos
@@ -10,7 +10,7 @@ Grava em PASTA_DE_SAIDA:
   - PEDIDO DE AUDITORIA.md: conteudo/pedido_auditoria_site.md com a data, o commit e a pasta preenchidos;
   - auditoria_site.json: o resultado da auditoria automática mais recente (para comparar);
   - RELATORIO ANTERIOR.md: cópia do relatório da auditoria anterior, se for passado.
-A pasta no Drive é «Auditoria do site (AAAA-MM-DD)», ao lado das anteriores; quem a grava lá é o Claude
+A pasta no Drive é «Auditorias do site\AAAA-MM-DD», ao lado das anteriores; quem a grava lá é o Claude
 (device_commit_files). Não altera o repositório.
 """
 import datetime
@@ -56,7 +56,7 @@ def main():
 
     for nome in sorted(os.listdir(saida)):
         print(f"{nome} {round(os.path.getsize(os.path.join(saida, nome)) / 1e6, 1)} MB")
-    print(f"Pasta no Drive: Auditoria do site ({hoje.isoformat()}) · commit {commit}")
+    print(f"Pasta no Drive: Auditorias do site\\{hoje.isoformat()} · commit {commit}")
 
 
 if __name__ == "__main__":

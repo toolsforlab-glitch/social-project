@@ -1407,7 +1407,7 @@
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
         '<p class="partilhar">' + whatsappHtml(c) + "</p>" +
-        '<p class="verificado">' + (c.verificado_em ? "Verificado em " + esc(c.verificado_em.slice(8, 10) + "/" + c.verificado_em.slice(5, 7) + "/" + c.verificado_em.slice(0, 4)) + ". " : "") +
+        '<p class="verificado">' + (c.verificado_em ? 'Verificado em <time datetime="' + esc(c.verificado_em.slice(0, 10)) + '">' + esc(c.verificado_em.slice(8, 10) + "/" + c.verificado_em.slice(5, 7) + "/" + c.verificado_em.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }
 
@@ -1564,7 +1564,7 @@
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
         lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
-        '<p class="verificado">' + (verif ? "Verificado em " + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + ". " : "") +
+        '<p class="verificado">' + (verif ? 'Verificado em <time datetime="' + esc(verif.slice(0, 10)) + '">' + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }
 

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "limiar": 3,
  "cidades": [
   {
@@ -7,14 +7,14 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 61
+   "cursos_presenciais": 56
   },
   {
    "posicao": 2,
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 56
+   "cursos_presenciais": 55
   },
   {
    "posicao": 3,
@@ -28,7 +28,7 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 5,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 28
+   "cursos_presenciais": 22
   },
   {
    "posicao": 9,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 22
+   "cursos_presenciais": 21
   },
   {
    "posicao": 13,
@@ -119,7 +119,7 @@
    "cidade": "Campo Grande",
    "uf": "MS",
    "populacao": 898100,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 18,
@@ -189,7 +189,7 @@
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 28,
@@ -210,7 +210,7 @@
    "cidade": "São José dos Campos",
    "uf": "SP",
    "populacao": 697054,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 31,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 51,
@@ -490,7 +490,7 @@
    "cidade": "Rio Branco",
    "uf": "AC",
    "populacao": 364756,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 0
   },
   {
    "posicao": 71,
@@ -595,14 +595,14 @@
    "cidade": "São José dos Pinhais",
    "uf": "PR",
    "populacao": 329628,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 86,
    "cidade": "Pelotas",
    "uf": "RS",
    "populacao": 325685,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 87,
@@ -623,7 +623,7 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 90,

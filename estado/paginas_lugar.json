@@ -10,6 +10,7 @@
   "BR-CE|Granja": "2026-11-30",
   "BR-CE|Iguatu": "2026-11-29",
   "BR-CE|Quixadá": "2026-11-29",
+  "BR-CE|Sobral": "2026-12-08",
   "BR-DF|Brasília": "2026-12-05",
   "BR-ES|Cariacica": "2026-12-05",
   "BR-ES|Hotel Escola Ilha do Boi": "2026-12-05",
@@ -502,6 +503,7 @@
   "profissao|BR-SE": "2026-11-30",
   "profissao|BR-SP": "2026-11-30",
   "tecnologia|BR-BA": "2026-11-30",
+  "tecnologia|BR-CE": "2026-12-08",
   "tecnologia|BR-ES": "2026-12-05"
  }
 }

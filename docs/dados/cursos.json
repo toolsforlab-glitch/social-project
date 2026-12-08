@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:57",
+ "atualizado": "2026-12-08T00:03",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -320310,7 +320310,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-07",
+     "verificado_em": "2026-12-08",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -320353,14 +320353,14 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-07",
+     "verificado_em": "2026-12-08",
      "reserva": "",
      "regra_vagas": ""
     }
    ],
    "em_revisao": false,
    "onde_inscrever": [],
-   "verificado_em": "2026-12-07",
+   "verificado_em": "2026-12-08",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",

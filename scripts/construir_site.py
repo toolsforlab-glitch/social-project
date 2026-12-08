@@ -36,6 +36,8 @@ PAGINAS = {
     "informacoes.html": ("informacoes", "Informações úteis na sua cidade: CadÚnico e contratações na região | {nome}"),
     "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
     "sobre.html": ("sobre", "Sobre | {nome}"),
+    # página própria para o apoio (8/12/2026, pedido do responsável): era a seção «Como apoiar o site» do Sobre
+    "apoiar.html": ("apoiar", "Como apoiar o site | {nome}"),
 }
 
 # Dados sobre quem pode entrar e as barreiras; só saem para o site se estiverem comprovados
@@ -353,6 +355,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por município
 - [Os números do site]({base}numeros.html)
 - [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
+- [Como apoiar o site]({base}apoiar.html): contribuir com qualquer valor pelo Pix
 
 {secoes_extra}Contato: contato@estudardegraca.com.br
 
@@ -773,10 +776,9 @@ def main():
     ga = (cfg.get("google_analytics") or "").strip()
     if not re.fullmatch(r"G-[A-Z0-9]+", ga):
         ga = ""
-    # «Como apoiar o site»: só aparece quando a chave Pix estiver em config.json («pix»)
+    # «Como apoiar o site»: página própria (apoiar.html) e link no menu, só quando a chave Pix estiver em config.json («pix»)
     pix = html.escape((cfg.get("pix") or "").strip())
-    bloco_apoiar = ('<h2 id="apoiar">Como apoiar o site</h2>\n'
-                    "<p>O site é feito de forma voluntária, mas tem custos: a inteligência artificial que procura e confere os "
+    bloco_apoiar = ("<p>O site é feito de forma voluntária, mas tem custos: a inteligência artificial que procura e confere os "
                     "cursos todos os dias é paga. Se puder, contribua com qualquer valor pelo Pix. Toda ajuda mantém o site no ar "
                     "e permite chegar a mais estados.</p>\n"
                     + ('<p class="pix">A chave Pix será publicada aqui em breve.</p>\n' if pix.upper() == "EM-BREVE" else
@@ -801,14 +803,17 @@ def main():
                        .replace("{{NOME}}", nome).replace("{{SLOGAN}}", slogan)
                        .replace("{{PAGINA}}", pagina).replace("{{VERSAO}}", versao)
                        .replace("{{GA}}", ga)
-                       .replace("{{LINK_APOIAR}}", ' · <a href="sobre.html#apoiar">Como apoiar o site</a>' if bloco_apoiar else "")
+                       .replace("{{LINK_APOIAR}}", ' · <a href="apoiar.html">Como apoiar o site</a>' if bloco_apoiar else "")
+                       .replace("{{MENU_APOIAR}}", '\n      <a href="apoiar.html"{{ATUAL_APOIAR}}>Como apoiar</a>' if bloco_apoiar else "")
                        .replace("{{LINK_SUGESTOES}}", ' · <a href="sobre.html#sugestoes">Sugestões e erros</a>' if form else ""))
-        for p in ("cursos", "antes", "encaminhar", "noticias", "numeros", "sobre"):
+        for p in ("cursos", "antes", "encaminhar", "noticias", "numeros", "sobre", "apoiar"):
             pagina_html = pagina_html.replace("{{ATUAL_%s}}" % p.upper(),
                                               ' aria-current="page"' if p == pagina else "")
         return pagina_html
 
     for ficheiro, (pagina, titulo) in PAGINAS.items():
+        if ficheiro == "apoiar.html" and not bloco_apoiar:
+            continue
         # a página inicial é a busca (1/12/2026, decisão do responsável, regra M25): index.html sai de site/cursos.html;
         # cursos.html continua a existir igual (links antigos, WhatsApp, buscas guardadas) e aponta para a raiz como canónica
         with open(caminho("site", "cursos.html" if ficheiro == "index.html" else ficheiro), encoding="utf-8") as f:

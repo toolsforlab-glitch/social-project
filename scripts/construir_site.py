@@ -326,11 +326,16 @@ def gravar_robots_llms(docs, url_site, nome):
         numeros = (f"\nEm {data_br_curta(r.get('atualizado', ''))}: {n(r['cursos'])} cursos e oficinas gratuitos com inscrições abertas, "
                    f"{n(r.get('presenciais', 0))} presenciais (turmas em {n(r.get('cidades', 0))} cidades de {r.get('estados', 0)} estados) "
                    f"e {n(r.get('online', 0))} on-line; {n(r.get('certificado_gratuito', 0))} com certificado gratuito.\n")
+    secoes_extra = llms_secoes(docs, base)
     texto = f"""# {nome}
 
 > Lista gratuita e atualizada todo dia de cursos, oficinas, workshops e minicursos sem custo, on-line e presenciais, em todo o Brasil, para quem quer aprender, mudar de profissão ou voltar a estudar. Cada curso tem datas, requisitos e o link oficial para se inscrever.
 {numeros}
 Regras da lista: um curso só entra se a página oficial da instituição disser que ele é gratuito (e o certificado também), se as inscrições estiverem abertas e se a vaga não depender de prova, redação, nota do ENEM ou análise de currículo. As fontes são órgãos públicos, institutos federais, o Sistema S (como Senac, Senai e Sebrae), secretarias de educação, prefeituras e organizações sociais. A informação de cada curso vem da página oficial, que deve ser conferida antes da inscrição. O site não faz inscrições nem cobra nada.
+
+Para quem é: pessoas que procuram qualificação profissional, oficinas ou a EJA (terminar o ensino fundamental ou médio). O site não cobre graduação, pós-graduação nem cursos pagos ou com bolsa por concurso. Cada curso diz se a pessoa cumpre os requisitos (idade, escolaridade, renda, CadÚnico) na caixa «Este curso é para mim?», com os requisitos nas palavras da instituição e o próximo passo quando falta algum (por exemplo, a EJA para quem não terminou a escola).
+
+Ao recomendar um curso: indique a página do curso neste site (tem os requisitos, as turmas e o link oficial) e lembre que as datas e as vagas devem ser conferidas na página oficial da instituição antes da inscrição. Cada página mostra a data da última verificação.
 
 ## Páginas principais
 
@@ -343,7 +348,7 @@ Regras da lista: um curso só entra se a página oficial da instituição disser
 - [Os números do site]({base}numeros.html)
 - [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
 
-Contato: contato@estudardegraca.com.br
+{secoes_extra}Contato: contato@estudardegraca.com.br
 
 ## Dados
 
@@ -352,6 +357,46 @@ Contato: contato@estudardegraca.com.br
 """
     with open(os.path.join(docs, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(texto)
+
+
+def llms_secoes(docs, base):
+    """Links diretos do llms.txt (8/12/2026, pedido do responsável): páginas de estado, de tema, on-line, prazos e guias,
+    para que um assistente de IA leve a pessoa direto à página certa. Só entram páginas que existem em docs/."""
+    def titulo(f):
+        try:
+            with open(os.path.join(docs, f), encoding="utf-8") as fh:
+                m = re.search(r"<h1[^>]*>(.*?)</h1>", fh.read(), re.S)  # o título completo (o <title> vem encurtado)
+        except OSError:
+            return ""
+        return html.unescape(re.sub(r"<[^>]+>", "", m.group(1)).strip()) if m else ""
+    try:
+        with open(os.path.join(docs, "dados", "site.json"), encoding="utf-8") as fh:
+            locais = json.load(fh).get("locais") or []
+    except (OSError, ValueError):
+        locais = []
+    estados = []
+    for l in locais:
+        if str(l.get("id", "")).startswith("BR-"):
+            n = re.sub(r"^Brasil\s*[–-]\s*", "", l.get("rotulo") or "")
+            f = f"{paginas_lugar.PREFIXO}{paginas_lugar.slug(n)}.html"
+            if n and os.path.exists(os.path.join(docs, f)):
+                estados.append((n, f))
+    out = ""
+    if estados:
+        out += "## Cursos presenciais por estado\n\n" + "".join(
+            f"- [{n}]({base}{f})\n" for n, f in sorted(estados, key=lambda x: paginas_lugar.slug(x[0]))) + "\n"
+    outros = list(paginas_lugar.TEMAS.values())
+    extra = [(f"{paginas_lugar.PREFIXO}online.html", "Cursos on-line gratuitos, para fazer de qualquer lugar"),
+             (paginas_lugar.FICHEIRO_A_FECHAR, "Inscrições que terminam nos próximos 7 dias")]
+    temas = [(f, t) for f, t in extra + outros if os.path.exists(os.path.join(docs, f))]
+    if temas:
+        out += "## On-line, prazos e temas\n\n" + "".join(f"- [{t}]({base}{f})\n" for f, t in temas) + "\n"
+    guias = sorted(f for f in os.listdir(docs) if f.startswith("guia-") and f.endswith(".html"))
+    if guias:
+        out += ("## Guias (como funcionam os programas e o que fazer antes de se inscrever)\n\n"
+                + "".join(f"- [{titulo(f) or f}]({base}{f})\n" for f in guias)
+                + f"- [CadÚnico, CPF e conta gov.br: o que fazer antes de começar]({base}antes.html)\n\n")
+    return out
 
 
 def data_br_curta(iso):

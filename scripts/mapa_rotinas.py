@@ -41,6 +41,8 @@ FERRAMENTAS_CHROME = {"ler_pdf.js"}
 # Passos que só se correm à mão, a pedido (auditorias do ChatGPT, conversões): não são órfãos.
 A_PEDIDO = {"consultar_gpt.py", "aplicar_chatgpt.py", "chatgpt_certificado.py", "aplicar_certificado.py",
             "gpt_certificado.py", "chatgpt_eja.py", "aplicar_eja.py", "pt_br.py", "gpt_sebrae.py", "mapa_rotinas.py"}
+# Corridos pelo Claude na conversa (não pelo verificar.yml): o rótulo diz isso.
+PELO_CLAUDE = {"preparar_auditoria.py": "à mão, pelo Claude (auditoria mensal do site, T5)"}
 
 
 def ler(caminho):
@@ -143,6 +145,8 @@ def gerar():
                 + f" | {claude} | {doc} |")
         elif onde and onde != ["à mão"]:
             grupos["Rotinas do GitHub"].append(f"| `{s}` | {', '.join(o for o in onde if o != 'à mão')} | {claude} | {doc} |")
+        elif s in PELO_CLAUDE:
+            grupos["Passos à mão (auditorias, conversões)"].append(f"| `{s}` | {PELO_CLAUDE[s]} | {claude} | {doc} |")
         elif s in A_PEDIDO or (s in opcoes and s not in importados):
             grupos["Passos à mão (auditorias, conversões)"].append(f"| `{s}` | à mão (`verificar.yml`) | {claude} | {doc} |")
         elif s in importados:

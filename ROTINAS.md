@@ -2,7 +2,7 @@
 
 O que roda, quando, e de onde vêm os cursos de cada estado. As regras estão em [REGRAS.md](REGRAS.md); o funcionamento geral no [LEIAME.md](LEIAME.md); o detalhe e a data de cada leitor no [HISTORICO.md](HISTORICO.md) (procurar pelo nome do script). A seção 3 (mapa dos scripts) é gerada por `scripts/mapa_rotinas.py`: depois de mexer num workflow ou num leitor, corra-o.
 
-Última revisão: 04/12/2026 (housekeeping: números por estado, Senac RJ no passo 3b, leitores que já existiam e o quadro ainda dava como «a fazer» ou «à mão»; antes 02/12: leituras no Chrome, Qualifica PG, mapa gerado; 01/12: Caged, IndexNow, domínio). Legenda: **código** = lido por código, sem Claude · **Claude** = precisa da API da Anthropic (paga à parte; não gasta a quota da conversa) · **resumo** = só o resumo usa Claude; os dados vêm por código.
+Última revisão: 08/12/2026 (auditoria do site, automática e mensal); antes 04/12/2026 (housekeeping: números por estado, Senac RJ no passo 3b, leitores que já existiam e o quadro ainda dava como «a fazer» ou «à mão»; antes 02/12: leituras no Chrome, Qualifica PG, mapa gerado; 01/12: Caged, IndexNow, domínio). Legenda: **código** = lido por código, sem Claude · **Claude** = precisa da API da Anthropic (paga à parte; não gasta a quota da conversa) · **resumo** = só o resumo usa Claude; os dados vêm por código.
 
 ## 1. Rotinas
 
@@ -10,7 +10,7 @@ O que roda, quando, e de onde vêm os cursos de cada estado. As regras estão em
 |---|---|---|
 | **Cursos do dia** (`noticias.yml`; antes «Notícias do dia», sem notícias desde 29/11/2026) | todos os dias, 06:17; reserva às 10:17 | turmas e listas oficiais (código, ver seção 2) → matrícula dos editais novos → notícias oficiais (código) e verificação das novas (Claude) → editais do Senac MA e afins (Claude) → Cetam → catálogos on-line (resumo) → gera, testa (T11) e publica o site |
 | **Cursos e resumo da semana** (`semanal.yml`) | segundas, 05:23; reserva às 11:23 | Pesquisa de cursos novos (Claude) → catálogos sob demanda → verificação de todos os cursos (Claude) → unidades → arquivar o que terminou → guias «Antes de começar» → turmas → site → WhatsApp, cartaz e newsletter → publica |
-| **Atualizar o site** (`site.yml`) | quando muda o aspeto do site, ou à mão | Turmas do Senac CE e Centec → unidades → gera o site (com `robots.txt`, `llms.txt` e sitemap) → auditoria dos requisitos (só avisa) → testa (T11) → publica → avisa os buscadores das páginas que mudaram (IndexNow, regra T26) |
+| **Atualizar o site** (`site.yml`) | quando muda o aspeto do site, ou à mão | Turmas do Senac CE e Centec → unidades → gera o site (com `robots.txt`, `llms.txt` e sitemap) → auditoria dos requisitos e auditoria do site (`auditar_site.py`; só avisam) → testa (T11) → publica → avisa os buscadores das páginas que mudaram (IndexNow, regra T26) |
 | **Contratações da região** (`caged.yml`) | todos os dias, 03:41 UTC; só trabalha quando o Novo Caged publica um mês novo | lê os microdados do Novo Caged no FTP do MTE (código) e grava `estado/caged.json` para a página «Informações úteis na sua cidade» (regra M23) |
 | **Rodar um passo** (`verificar.yml`) | à mão | Roda um só script (lista no próprio arquivo) e publica o site |
 
@@ -30,13 +30,17 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
 - **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`).
 - Os 17 lembretes soltos antigos do Projeto Social (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` a 28/11 e foram apagados a 2/12/2026 (decisão do responsável).
-- **Lembretes desta conversa** (agendados no Claude, voltam a esta conversa): «Estudar de Graça: resultado da divulgação nos portais» a 11/12/2026 (Analytics, respostas dos portais; regra T28).
+- **Lembretes desta conversa** (agendados no Claude, voltam a esta conversa): «Estudar de Graça: resultado da divulgação nos portais» a 11/12/2026 (Analytics, respostas dos portais; regra T28); «Auditoria mensal do site» no dia 8 de cada mês, às 16:47 em Lisboa (o próprio lembrete marca o do mês seguinte).
 - Disparo de segurança da rotina diária (todos os dias, 09:41 em Lisboa) e da semanal (segundas, 08:47 UTC). Só disparam se o GitHub ainda não a correu.
 - **Quando a quota do Claude acaba**, estas tarefas falham (ex.: 27/11, 09:41) e só voltam na hora seguinte marcada ou quando alguém as dispara; as rotinas do GitHub continuam rodando e publicando.
 - Ronda semanal de fontes novas (tarefa do trabalho manual, às segundas): desde 29/11/2026 procura também «oficina gratuita», «workshop gratuito» e «minicurso gratuito» por capital e estado, e as oficinas do Sebrae e do Senac, centros culturais, bibliotecas, Sesc, CRAS e casas do trabalhador (regra I11: 4 horas ou mais; o construtor do site deixa de fora os formatos curtos sem 4 horas provadas e abre uma pendência para cada um).
 - Viagem do responsável ao Brasil (a partir de 2/12/2026): a tarefa diária do trabalho manual não exige o computador; sem o Chrome, faz o que dá (agenda, pendências, ronda de fontes) e diz no relatório o que ficou por ler no navegador (decisão do responsável, 29/11).
 
 **Auditorias do ChatGPT** (à mão, ChatGPT da assinatura, regra T5): a rotina «Rodar um passo» prepara o texto (`consultar_gpt.py` → `estado/auditoria_chatgpt.md`; `chatgpt_certificado.py` → `estado/chatgpt_certificado.md`); o responsável cola no ChatGPT e devolve a resposta; `aplicar_chatgpt.py` / `aplicar_certificado.py` provam cada frase. Pedidos escritos à mão (revisão de cursos novos, procura em estados fracos) são conferidos pelo Claude; a resposta fica em `estado/`.
+
+**Auditoria do site** (regras T5 e T31; pedido do responsável, 8/12/2026). Em duas camadas:
+- **Automática, a cada publicação** (todas as rotinas que geram o site: Cursos do dia, Semana, Atualizar o site e Rodar um passo): `auditar_site.py` confere o site gerado (cursos encerrados nas listas, páginas de curso aberto sem link ou «encerradas», links quebrados no HTML, na busca e no `llms.txt`, «gratuito» sem prova, contagens, números do dia, JSON-LD, datas do sitemap, palavras de Portugal e títulos repetidos). Grava `estado/auditoria_site.json`; se houver problema grave, abre uma linha em «Pendências para verificar», que a tarefa diária trata. Nunca impede a publicação.
+- **Externa, uma vez por mês** (ChatGPT da assinatura, com acesso à pasta do Drive): um lembrete nesta conversa, no dia 8 de cada mês, faz o Claude preparar o pacote com `preparar_auditoria.py` (site do dia em zip, pedido preenchido a partir de `conteudo/pedido_auditoria_site.md`, resultado da auditoria automática e o relatório anterior) e gravá-lo em «Estudar de Graça\Auditoria do site (AAAA-MM-DD)». O responsável pede ao ChatGPT que siga o «PEDIDO DE AUDITORIA.md» dessa pasta; o ChatGPT deixa lá o «RELATORIO DE AUDITORIA.md» e o «problemas.csv». O Claude confere cada problema no site e no código, corrige a causa (não a página solta) e, se a auditoria automática não pegou o problema, acrescenta a verificação a `auditar_site.py`. Decisões que cabem ao responsável (ex.: curso com taxa e isenção) ficam para ele. Primeira: 8/12/2026 (pasta «Auditoria do site (2026-12-08)»).
 
 ## 2. Fontes por estado
 
@@ -88,14 +92,15 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (64)
+### Rotinas do GitHub (65)
 
-| Script | Onde roda | Claude | O que faz |
+| Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `ajuda_custo.py` | Cursos do dia |  | Ajuda de custo, transporte ou alimentação lida da página oficial de cada curso, por código (6/12/2026, pedido do responsável). Para cada curso visível no site,… |
 | `aprenda_mais.py` | Cursos do dia | sim | Cursos on-line abertos (MOOCs) dos institutos federais na plataforma Aprenda Mais, do MEC, com prova por código. |
 | `arquivar.py` | Semana |  | Tira da base os cursos e as turmas que já terminaram, sem os apagar: passam para separadores de arquivo. |
-| `auditar_requisitos.js` | Site |  | Auditoria dos requisitos mostrados no site (regra do responsável, 25/11/2026): roda depois de gerar o site e |
+| `auditar_requisitos.js` | Site |  | Auditoria dos requisitos mostrados no site (regra do responsável, 25/11/2026): corre depois de gerar o site e |
+| `auditar_site.py` | Cursos do dia, Semana, Site |  | Auditoria automática do site publicado (8/12/2026, pedido do responsável depois da auditoria do ChatGPT). |
 | `bradesco.py` | Cursos do dia | sim | Cursos on-line da Escola Virtual da Fundação Bradesco (ev.org.br), lidos do catálogo oficial, com prova por código. |
 | `caged.py` | Caged |  | Ocupações com mais contratações perto de cada cidade, a partir do Novo Caged (30/11/2026, decisão do responsável). |
 | `caminhos_digitais.py` | Cursos do dia |  | Turmas presenciais do «Caminhos Digitais» (Governo da Paraíba, Secties/Fapesq), lidas da página oficial de inscrição, sem Claude. |
@@ -152,14 +157,14 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `turmas.py` | Cursos do dia, Semana, Site |  | Turmas dos cursos, lidas diretamente das páginas oficiais, sem Claude. |
 | `verificar.py` | Cursos do dia, Semana | sim | Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito e escreve o passo a passo de inscrição em linguagem simples. |
 | `verificar_organizacoes.py` | Semana, Site |  | Verificação das organizações e unidades de inscrição, sem Claude. |
-| `vez.py` | Cursos do dia, Semana, Site |  | Ordem entre as rotinas e disparo de reserva (roda no início de cada rotina, antes de tudo o resto). |
+| `vez.py` | Cursos do dia, Semana, Site |  | Ordem entre as rotinas e disparo de reserva (corre no início de cada rotina, antes de tudo o resto). |
 | `vigiar.py` | Cursos do dia |  | Vigia páginas oficiais que ainda não têm leitor próprio porque, quando foram vistas, não havia nada aberto. |
 | `vigiar_spam.py` | Semana |  | Procura, uma vez por semana, links de apostas ou de remédios escondidos nos sites para onde o site manda as pessoas (regra de 28/11/2026, depois do caso do Moodle do… |
 | `vixcursos.py` | Cursos do dia |  | Turmas dos cursos de qualificação da Prefeitura de Vitória (QualificaVix, com o Senac ES e o SENAI ES), lidas do portal Vix Cursos, sem Claude (28/11/2026). |
 
 ### Leituras no Chrome (texto gravado no Chrome, passado à base no GitHub) (8)
 
-| Script | Onde roda | Claude | O que faz |
+| Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `guia_curitiba_navegador.py` | diária (3b): `navegador/guia_curitiba.js` em https://guia.curitiba.pr.gov.br/evento/listar |  | Cursos e oficinas gratuitos do Guia Curitiba (Prefeitura de Curitiba), lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a leitura no… |
 | `senac_df_navegador.py` | diária (3b): `navegador/senac_df.js` em https://www.df.senac.br/programa-de-bolsas/ |  | Turmas com bolsa de 100% do Senac DF (Programa Senac de Gratuidade), da oferta do trimestre em PDF, lida no Chrome. Sem Claude: este script só passa para a base o que… |
@@ -170,9 +175,9 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (9)
+### Passos à mão (auditorias, conversões) (10)
 
-| Script | Onde roda | Claude | O que faz |
+| Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `aplicar_certificado.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT à rodada «certificado» (chatgpt_certificado.py, modo resposta): a resposta colada pelo responsável fica em… |
 | `aplicar_chatgpt.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT (assinatura do responsável) ao texto de auditoria preparado por consultar_gpt.py. |
@@ -182,16 +187,18 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `consultar_gpt.py` | à mão (`verificar.yml`) |  | O GPT (OpenAI) como auditor das informações duvidosas do site. |
 | `gpt_certificado.py` | à mão (`verificar.yml`) |  | Pergunta ao GPT (22/11/2026), uma por entidade: há uma página OFICIAL que diga, com todas as letras, que o certificado dos cursos online desta entidade é gratuito (ou… |
 | `gpt_sebrae.py` | à mão (`verificar.yml`) |  | Pergunta única ao GPT (22/11/2026): há alguma página OFICIAL do Sebrae que diga, com todas as letras, que os cursos online da loja (os que a página chama só de “Curso… |
+| `preparar_auditoria.py` | à mão, pelo Claude (auditoria mensal do site, T5) |  | Prepara o pacote da auditoria externa mensal do site (ChatGPT da assinatura do responsável, regra T5). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 
-### Módulos comuns (usados pelos outros scripts) (10)
+### Módulos comuns (usados pelos outros scripts) (11)
 
-| Script | Onde roda | Claude | O que faz |
+| Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `ajuda.py` | usado por ajuda_custo.py, construir_site.py |  | Ajuda de custo, transporte ou alimentação para quem faz o curso (6/12/2026, pedido do responsável: mostrar no cartão quando o curso dá alguma ajuda, sem prometer mais… |
-| `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, bradesco.py… |  | Acesso à base de dados no Google Sheets. |
+| `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, auditar_site.py… |  | Acesso à base de dados no Google Sheets. |
 | `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
-| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
+| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções partilhadas pelas rotinas: configuração, ficheiros, Claude e verificação de links. |
+| `janela.py` | usado por auditar_site.py, cartao_curso.py, construir_site.py, paginas_cursos.py… |  | Quando um curso está aberto, por abrir ou encerrado: a mesma regra em todo o site (8/12/2026). |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
 | `paginas_guias.py` | usado por construir_site.py, paginas_cursos.py, paginas_lugar.py |  | Páginas fixas dos guias (30/11/2026, regra M21 do REGRAS.md). |

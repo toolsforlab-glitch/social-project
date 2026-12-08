@@ -1,6 +1,6 @@
-"""Prepara o pacote da auditoria externa mensal do site (ChatGPT da assinatura do responsável, regra T5).
+"""Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5).
 
-Pedido do responsável (8/12/2026), depois da primeira auditoria completa: repetir uma vez por mês, porque a
+Pedido do responsável (8/12/2026), depois da primeira auditoria completa: repetir uma vez por semana, às terças, porque a
 auditoria automática (auditar_site.py) cobre o que é mecânico e um olhar de fora pega o resto (conferir cursos
 na página oficial, julgar textos).
 

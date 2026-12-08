@@ -317,6 +317,6 @@ def cartao(c, turmas, cidades, lugar):
                          + ("Ver todos os cursos na página oficial" if tipo == "lista" else "Ver o edital (PDF)" if tipo == "pdf"
                             else "Ver outras turmas na página oficial") + "</a></p>")
     v = c.get("verificado_em") or ""
-    corpo.append('<p class="verificado">' + (f"Verificado em {v[8:10]}/{v[5:7]}/{v[:4]}. " if v else "")
+    corpo.append('<p class="verificado">' + (f'Verificado em <time datetime="{v[:10]}">{v[8:10]}/{v[5:7]}/{v[:4]}</time>. ' if v else "")
                  + "Confirme sempre na página oficial antes de ir.</p>")
     return '<article class="curso curso-pagina">' + "".join(x for x in corpo if x) + "</article>\n"

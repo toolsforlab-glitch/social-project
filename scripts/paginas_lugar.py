@@ -236,6 +236,35 @@ def secao_perto(uf, cidade, por_cidade, lista, hoje):
             + "\n</ul>\n</section>\n")
 
 
+def cidades_futuras(c):
+    """Cidades das turmas que ainda vão abrir (cursos so_futuro)."""
+    return separar_cidades([t.get("cidade") for t in c.get("turmas") or [] if t.get("por_abrir")] + [c.get("cidade")])
+
+
+def abertura_do_curso(c):
+    datas = sorted(t["abertura"] for t in c.get("turmas") or [] if t.get("por_abrir") and t.get("abertura"))
+    return datas[0] if datas else (c.get("abertura") or "")
+
+
+def secao_em_breve(cursos, onde):
+    """«Inscrições que abrem em breve»: cursos com turmas já anunciadas e inscrições por abrir (8/12/2026)."""
+    if not cursos:
+        return ""
+    e = html.escape
+    itens = []
+    for c in sorted(cursos, key=lambda c: (abertura_do_curso(c) or "9999", (c.get("titulo") or "").lower())):
+        pagina = FICHEIRO_CURSO.get(c.get("id"))
+        nome = f'<a href="{pagina}">{e(c.get("titulo") or "")}</a>' if pagina else e(c.get("titulo") or "")
+        ab = abertura_do_curso(c)
+        quando = f" Inscrições a partir de {data_br(ab)}." if ab else ""
+        cid = cidades_futuras(c)
+        lugar = (" Presencial em " + ", ".join(cid[:6]) + (" e outras cidades" if len(cid) > 6 else "") + ".") if cid else ""
+        ent = re.sub(r"\s*\(.*$", "", c.get("entidade") or "")
+        itens.append(f"<li>{nome} – {e(ent)}.{lugar}{quando}</li>")
+    return ("<h2>Inscrições que abrem em breve</h2>\n<p>Cursos com turmas já anunciadas, mas com inscrições que ainda não "
+            "abriram. Na data, confira na página oficial.</p>\n<ul>" + "".join(itens) + "</ul>\n")
+
+
 FICHEIRO_CURSO = {}  # id do curso → página própria do curso (paginas_cursos.py), preenchido em gerar()
 
 
@@ -343,6 +372,10 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             os.remove(os.path.join(docs, f))
     estados = {l["id"]: re.sub(r"^Brasil\s*[–-]\s*", "", l.get("rotulo") or "") for l in cfg["cursos"]["locais"]
                if str(l.get("id", "")).startswith("BR-")}
+    # cursos que só têm turmas por abrir (so_futuro): ficam fora das listas, mas têm página própria aberta («Inscrições
+    # abrem em…») e uma secção «Inscrições que abrem em breve» na página do estado e da cidade. Até 8/12/2026 a página
+    # deles dizia «inscrições encerradas» e nenhuma página do site ligava a ela (Ahrefs: páginas órfãs).
+    futuros = [c for c in cursos if c.get("so_futuro") and not online_nacional(c)]
     cursos = [c for c in cursos if not c.get("so_futuro")]
     online = [c for c in cursos if online_nacional(c)]
     por_estado, por_cidade, chave_cidades = {}, {}, {}
@@ -422,7 +455,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
 
     # páginas dos cursos (paginas_cursos.py), antes das listas, para que cada curso das listas ligue à sua página
     import paginas_cursos
-    datas_cursos, mapa = paginas_cursos.gerar(cursos, cfg, montar, docs, lambda c: cidades_do_curso(c, hoje),
+    datas_cursos, mapa = paginas_cursos.gerar(cursos + futuros, cfg, montar, docs, lambda c: cidades_do_curso(c, hoje) or cidades_futuras(c),
                                               ficheiro_estado, ficheiro_cidade, TEMAS, guardar_registo)
     FICHEIRO_CURSO.clear()
     FICHEIRO_CURSO.update(mapa)
@@ -447,6 +480,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=html.escape(em(nome_uf)))
                         + f"\n<p>Enquanto isso, veja os {link_online}, que podem ser feitos de qualquer lugar.</p>\n" + rodape)
             titulo = f"Cursos e oficinas gratuitos {em(nome_uf)} | {nome_site}"
+        conteudo = conteudo.replace(rodape, secao_em_breve([c for c in futuros if c.get("local") == uf], uf) + rodape, 1)
         gravar(ficheiro_estado[uf], titulo, f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais {em(nome_uf)}, com datas, requisitos "
                f"e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 
@@ -468,6 +502,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=f"em {e_cid}") + f"\n<p>{veja}</p>\n"
                         + perto + rodape)
             titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"
+        conteudo = conteudo.replace(rodape, secao_em_breve([c for c in futuros if c.get("local") == uf and cidade in cidades_futuras(c)], uf) + rodape, 1)
         gravar(ficheiro_cidade[(uf, cidade)], titulo,
                f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
                f"se inscrever. Lista atualizada todo dia.", conteudo)
@@ -634,6 +669,31 @@ def data_da_mudanca(docs, ficheiros, guardar=True):
     return datas
 
 
+MARCA_DATA = re.compile(r'<script type="application/ld\+json" data-pagina>.*?</script>\n?', re.S)
+
+
+def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje):
+    """Data da última mudança real de cada página em formato que a máquina lê (WebPage com dateModified), a mesma do
+    sitemap. Pedido do responsável de 8/12/2026, depois do Ahrefs («Article page missing machine-readable dates»).
+    A data é tirada do resumo que compara as versões (SEM_DATAS), por isso não muda a data da página sozinha."""
+    for f in ficheiros:
+        caminho = os.path.join(docs, f)
+        try:
+            with open(caminho, encoding="utf-8") as fh:
+                texto = fh.read()
+        except OSError:
+            continue
+        if "</body>" not in texto:
+            continue
+        obj = {"@context": "https://schema.org", "@type": "WebPage", "url": base + ("" if f == "index.html" else f),
+               "inLanguage": "pt-BR", "dateModified": datas.get(f, hoje)}
+        bloco = ('<script type="application/ld+json" data-pagina>'
+                 + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>\n")
+        texto = MARCA_DATA.sub("", texto).replace("</body>", bloco + "</body>", 1)
+        with open(caminho, "w", encoding="utf-8") as fh:
+            fh.write(texto)
+
+
 def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True):
     """A data de cada página no sitemap é a da última mudança real do seu conteúdo (data_da_mudanca); datas (as
     páginas dos cursos) só serve para juntar ficheiros que não vieram na lista."""
@@ -642,6 +702,7 @@ def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True):
     ficheiros = list(dict.fromkeys(list(ficheiros) + [f for f in datas if f not in ficheiros]))
     datas = data_da_mudanca(docs, ficheiros, guardar)
     base = url_site.rstrip("/") + "/"
+    marcar_data_da_pagina(docs, base, ficheiros, datas, hoje)
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for f in ficheiros:
         linhas.append(f"<url><loc>{html.escape(base + ('' if f == 'index.html' else f))}</loc><lastmod>{datas.get(f, hoje)}</lastmod></url>")

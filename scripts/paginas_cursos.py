@@ -211,7 +211,8 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
 
     def parecidos(info, proprio):
         temas = set(info.get("temas") or [])
-        cand = [(c, f) for f, (c, _) in abertos.items() if f != proprio and temas & set(c.get("necessidades") or [])]
+        cand = [(c, f) for f, (c, _) in abertos.items() if f != proprio and not c.get("so_futuro")
+                and temas & set(c.get("necessidades") or [])]
         mesmo_lugar = [x for x in cand if x[0].get("local") == info.get("local")]
         escolha = (mesmo_lugar + [x for x in cand if x not in mesmo_lugar])[:6]
         if not escolha:

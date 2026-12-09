@@ -608,7 +608,7 @@
     var extra = d.nota ? " " + esc(d.nota) : "";
     var umaConta = /^conta\b/i.test(conta) ? "uma " + conta : "uma conta em " + conta;
     var precisaConta = conta && d.tipo !== "acesso" ? " Para se inscrever, é preciso entrar com " + esc(umaConta) + "." +
-      (govbr && !jaTemGuiaGovbr ? ' Veja como criar a conta e subir de nível em <a href="antes.html#govbr">Antes de começar</a>.' : "") : "";
+      (govbr && !jaTemGuiaGovbr ? ' Veja como criar a conta e subir de nível em <a href="antes.html#govbr">Antes de se inscrever</a>.' : "") : "";
     switch (d.tipo) {
       case "curso":
         return { rotulo: emTurma ? "Ver esta turma e se inscrever" : "Ver o curso e se inscrever", nota: (precisaConta + extra).trim() };
@@ -2402,7 +2402,7 @@
       .catch(function () { caixa.innerHTML = '<p class="vazio">As primeiras notícias aparecem aqui em breve.</p>'; });
   }
 
-  // ------------------------------------------------------------ Antes de começar
+  // ------------------------------------------------------------ Antes de se inscrever (era «Antes de começar» até 9/12/2026)
   function antes() {
     var caixa = el("guias-lista"), indice = el("guias-indice");
     carregar("dados/guias.json").then(function (d) {

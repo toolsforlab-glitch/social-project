@@ -15,7 +15,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Busca de cursos e oficinas gratuitos](https://estudardegraca.com.br/): por estado, cidade (com cidades até 50 km), tema, palavra, duração, horário e certificado gratuito. Os filtros vão no endereço, por exemplo https://estudardegraca.com.br/cursos.html?onde=BR-SP&cidade=Campinas
 - [Cursos e oficinas por tema, estado e cidade](https://estudardegraca.com.br/cursos-por-lugar.html): uma página fixa por estado, cidade e tema
 - [Guias](https://estudardegraca.com.br/guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
-- [Antes de começar](https://estudardegraca.com.br/antes.html): conta gov.br e Jovem Aprendiz, passo a passo
+- [Antes de se inscrever](https://estudardegraca.com.br/antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade](https://estudardegraca.com.br/informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
 - [Para quem encaminha pessoas](https://estudardegraca.com.br/encaminhar.html): listas e fichas para imprimir, por município
 - [Os números do site](https://estudardegraca.com.br/numeros.html)

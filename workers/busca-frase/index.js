@@ -4,6 +4,7 @@
 
 const ORIGENS = ["https://estudardegraca.com.br", "https://www.estudardegraca.com.br"];
 const MODELO = "claude-haiku-5-5";
+const VERSAO = "3";
 const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
 const REGIOES = { norte: ["AC","AP","AM","PA","RO","RR","TO"], nordeste: ["AL","BA","CE","MA","PB","PE","PI","RN","SE"],
   "centro-oeste": ["DF","GO","MT","MS"], sudeste: ["ES","MG","RJ","SP"], sul: ["PR","RS","SC"] };
@@ -50,6 +51,7 @@ function conferir(r) {
   out.certificado = r.certificado === true;
   out.duracao = DURACAO.includes(r.duracao) ? r.duracao : "";
   out.texto = texto(r.palavra, 60);
+  if (out.texto) out.quero = [];  // palavra e tema juntos estreitam demais a busca: fica a palavra
   out.nao = (Array.isArray(r.nao_entendi) ? r.nao_entendi : []).map((x) => texto(x, 40)).filter(Boolean).slice(0, 3);
   return out;
 }
@@ -65,7 +67,8 @@ export default {
     try { frase = texto((await req.json()).frase, 160); } catch (e) { return json({ erro: "frase inválida" }, 400, origem); }
     if (frase.length < 3) return json({ erro: "frase curta" }, 400, origem);
 
-    const chave = new Request("https://cache.estudardegraca/frase?q=" + encodeURIComponent(frase.toLowerCase().replace(/\s+/g, " ")));
+    // a versão entra na chave: mudar as instruções ou a conferência invalida as respostas guardadas
+    const chave = new Request("https://cache.estudardegraca/frase?v=" + VERSAO + "&q=" + encodeURIComponent(frase.toLowerCase().replace(/\s+/g, " ")));
     const guardada = await caches.default.match(chave);
     if (guardada) { const r = await guardada.json(); return json({ ...r, guardada: true }, 200, origem); }
 

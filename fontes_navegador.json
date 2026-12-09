@@ -681,6 +681,36 @@
    "cidade": "Belém",
    "entidade": "Instituto Federal do Pará (IFPA)",
    "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Prefeitura de Mossoró (cursos gratuitos de qualificação)",
+   "url": "https://prefeiturademossoro.com.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-RN",
+   "regiao": "Rio Grande do Norte",
+   "cidade": "Mossoró",
+   "entidade": "Prefeitura de Mossoró",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Prefeitura de Araguaína (cursos gratuitos de qualificação)",
+   "url": "https://www.araguaina.to.gov.br/noticias",
+   "tipo": "noticias",
+   "local": "BR-TO",
+   "regiao": "Tocantins",
+   "cidade": "Araguaína",
+   "entidade": "Prefeitura de Araguaína",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "SENAI Tocantins (cursos com gratuidade)",
+   "url": "http://senai-to.com.br/",
+   "tipo": "noticias",
+   "local": "BR-TO",
+   "regiao": "Tocantins",
+   "cidade": "",
+   "entidade": "SENAI Tocantins",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
   }
  ]
 }

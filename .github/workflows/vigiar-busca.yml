@@ -20,7 +20,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       # limites de 24 horas: muito acima do uso de pessoas de verdade, muito abaixo do teto de US$ 5 por mês
       # (cada pergunta à IA custa cerca de US$ 0,0002: 1.000 perguntas ≈ US$ 0,20)
-      MAX_PEDIDOS: "3000"
+      MAX_PEDIDOS: "10000"  # inclui as sugestões de estado da entrada (GET /onde, sem custo)
       MAX_IA: "1000"
       MAX_ERROS_PCT: "20"
     steps:

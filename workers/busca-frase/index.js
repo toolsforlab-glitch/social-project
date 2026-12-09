@@ -32,7 +32,7 @@ Regras:
 Nunca invente nada que a frase não diga.`;
 
 function cors(origem) {
-  return { "Access-Control-Allow-Origin": ORIGENS.includes(origem) ? origem : ORIGENS[0], "Access-Control-Allow-Methods": "POST, OPTIONS",
+  return { "Access-Control-Allow-Origin": ORIGENS.includes(origem) ? origem : ORIGENS[0], "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
            "Access-Control-Allow-Headers": "Content-Type", "Vary": "Origin" };
 }
 function json(obj, status, origem) {
@@ -60,6 +60,14 @@ export default {
   async fetch(req, env, ctx) {
     const origem = req.headers.get("Origin") || "";
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(origem) });
+    // GET /onde: o estado aproximado pelo endereço de internet (dado que o Cloudflare já tem em cada pedido), para a
+    // entrada do site sugerir «Parece que você está em…». Devolve só a sigla; nada é gravado, nem o endereço. 9/12/2026.
+    if (req.method === "GET" && new URL(req.url).pathname === "/onde") {
+      if (!ORIGENS.includes(origem)) return json({ erro: "não permitido" }, 403, origem);
+      const cf = req.cf || {};
+      const uf = cf.country === "BR" && UFS.includes(cf.regionCode || "") ? cf.regionCode : "";
+      return json({ uf }, 200, origem);
+    }
     if (req.method !== "POST" || !ORIGENS.includes(origem)) return json({ erro: "não permitido" }, 403, origem);
     const ip = req.headers.get("CF-Connecting-IP") || "sem-ip";
     if (env.LIMITE) { const { success } = await env.LIMITE.limit({ key: ip }); if (!success) return json({ erro: "muitas buscas" }, 429, origem); }

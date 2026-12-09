@@ -2157,6 +2157,9 @@
       if (texto.value.trim() && textoSoTitulo !== null && texto.value === textoSoTitulo) q.set("em", "titulo");
       if (pagina > 1) q.set("pagina", pagina);
       desenharBuscasSalvas(q.toString());
+      // último lugar buscado, só neste aparelho (só o estado e a cidade: nada de temas nem facilidades, porque o celular
+      // pode ser da família); a entrada oferece «Ver os cursos de novo» (pedido do responsável, 9/12/2026)
+      if (/^BR-[A-Z]{2}$/.test(o)) { try { localStorage.setItem("ultimo-lugar", JSON.stringify({ onde: o, cidade: cidade.value || "" })); } catch (e) {} }
       history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q.toString() : ""));
     }
 
@@ -2538,6 +2541,47 @@
           }).join("");
         }
       };
+      // atalho de lugar na entrada (9/12/2026): o último lugar buscado neste aparelho; se não houver, o estado aproximado
+      // pelo endereço de internet (o servidor da busca devolve só a sigla, sem guardar nada). Sempre uma sugestão, nunca um filtro.
+      var caixaLugar = el("entrada-lugar");
+      if (caixaLugar) {
+        var doLugar = function (n) { return noLugar(n).replace(/^no /, "do ").replace(/^na /, "da ").replace(/^em /, "de "); };
+        var nomeUF = function (id) { var e = estadosEntrada.filter(function (x) { return x.id === id; })[0]; return e ? e.nome : ""; };
+        var mostrarLugar = function (html, escolha, uf) {
+          caixaLugar.innerHTML = html; caixaLugar.hidden = false;
+          var a = caixaLugar.querySelector("a");
+          if (a) a.addEventListener("click", function () { medir("entrada_busca", { escolha: escolha, estado: uf }); });
+          var esq = el("entrada-esquecer");
+          if (esq) esq.addEventListener("click", function () {
+            try { localStorage.removeItem("ultimo-lugar"); } catch (e) {}
+            caixaLugar.hidden = true; caixaLugar.innerHTML = "";
+          });
+        };
+        var ultimo = null;
+        try { ultimo = JSON.parse(localStorage.getItem("ultimo-lugar") || "null"); } catch (e) { ultimo = null; }
+        if (ultimo && typeof ultimo.onde === "string" && nomeUF(ultimo.onde)) {
+          var cid = typeof ultimo.cidade === "string" ? ultimo.cidade.slice(0, 60) : "";
+          var lugar = cid ? "em " + cid + " (" + ultimo.onde.slice(3) + ")" : noLugar(nomeUF(ultimo.onde));
+          mostrarLugar("Da última vez, você buscou " + esc(lugar.slice(0, 3)) + "<strong>" + esc(lugar.slice(3)) + "</strong>. " +
+            '<a class="botao secundario pequeno" href="cursos.html?onde=' + encodeURIComponent(ultimo.onde) + (cid ? "&cidade=" + encodeURIComponent(cid) : "") + '">' +
+            "Ver os cursos " + esc(cid ? "de " + cid : doLugar(nomeUF(ultimo.onde))) + "</a> " +
+            '<button type="button" class="filtro-limpar" id="entrada-esquecer">Esquecer este lugar</button>', "ultimo_lugar", ultimo.onde);
+        } else if (BUSCA_IA_URL && window.fetch) {
+          var controleLugar = window.AbortController ? new AbortController() : null;
+          var prazoLugar = setTimeout(function () { if (controleLugar) controleLugar.abort(); }, 3000);
+          fetch(BUSCA_IA_URL + "/onde", { signal: controleLugar ? controleLugar.signal : undefined })
+            .then(function (resp) { clearTimeout(prazoLugar); return resp.ok ? resp.json() : null; })
+            .then(function (d) {
+              var uf = d && /^[A-Z]{2}$/.test(d.uf || "") ? "BR-" + d.uf : "";
+              if (!uf || !nomeUF(uf) || entrada.hidden) return;
+              var no = noLugar(nomeUF(uf));
+              mostrarLugar("Parece que você está " + esc(no.slice(0, 3)) + "<strong>" + esc(no.slice(3)) + "</strong>. " +
+                '<a class="botao secundario pequeno" href="cursos.html?onde=' + encodeURIComponent(uf) + '">Ver os cursos ' + esc(doLugar(nomeUF(uf))) + "</a>" +
+                '<span class="discreto"> Não é aqui? Escolha nos filtros.</span>', "sugestao_local", uf);
+            })
+            .catch(function () { clearTimeout(prazoLugar); });
+        }
+      }
       // buscas salvas neste aparelho: na entrada só os links (os cursos novos de cada uma aparecem ao abrir a busca)
       var caixaB = el("entrada-buscas");
       var desenharBuscasEntrada = function () { var h = buscasSalvasHtml(null, ""); caixaB.innerHTML = h; caixaB.hidden = !h; };
@@ -2569,7 +2613,7 @@
         var passos = entrada.querySelector(".entrada-passos");
         if (passos) passos.hidden = true;
         var numerosEntrada = el("entrada-numeros");
-        if (numerosEntrada) { numerosEntrada.classList.add("entrada-numeros-baixo"); formFrase.parentNode.insertBefore(numerosEntrada, formFrase.nextSibling); }
+        if (numerosEntrada) { numerosEntrada.classList.add("entrada-numeros-baixo"); var depoisDe = el("entrada-lugar") || formFrase; depoisDe.parentNode.insertBefore(numerosEntrada, depoisDe.nextSibling); }
         formFrase.addEventListener("submit", function (ev) {
           ev.preventDefault();
           medir("entrada_busca", { escolha: "frase" });

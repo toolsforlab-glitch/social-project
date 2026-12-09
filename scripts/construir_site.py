@@ -279,7 +279,7 @@ VAZIOS = ("", None, False, [], {})
 
 
 def terminam_em_breve(vis, dias=10, maximo=5):
-    """«Inscrições terminam em breve» na entrada da busca (1/12/2026; antes estava na página inicial antiga): os cursos
+    """«Inscrições que terminam em breve» na entrada da busca (1/12/2026; antes estava na página inicial antiga): os cursos
     cujo prazo mais próximo (turma atual ou curso, como paginas_lugar.prazo_do_curso) acaba nos próximos 10 dias.
     Cada um: [título, lugar, prazo AAAA-MM-DD, «onde» da busca, âncora do cartão]. O app.js volta a contar os dias."""
     import paginas_lugar

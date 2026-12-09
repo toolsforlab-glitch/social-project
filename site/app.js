@@ -755,7 +755,7 @@
     "centro-oeste": ["DF", "GO", "MT", "MS"], sudeste: ["ES", "MG", "RJ", "SP"], sul: ["PR", "RS", "SC"] };
   var NOME_REGIAO = { norte: "Norte", nordeste: "Nordeste", "centro-oeste": "Centro-Oeste", sudeste: "Sudeste", sul: "Sul" };
   // endereço do servidor da busca por frase com IA (Cloudflare Worker, workers/busca-frase); vazio = só as regras
-  var BUSCA_IA_URL = "";
+  var BUSCA_IA_URL = "https://estudar-busca-frase.tools-for-lab.workers.dev";
   var FRASE_CAPITAIS = { "BR-AC": "Rio Branco", "BR-AL": "Maceió", "BR-AP": "Macapá", "BR-AM": "Manaus", "BR-BA": "Salvador",
     "BR-CE": "Fortaleza", "BR-DF": "Brasília", "BR-ES": "Vitória", "BR-GO": "Goiânia", "BR-MA": "São Luís", "BR-MT": "Cuiabá",
     "BR-MS": "Campo Grande", "BR-MG": "Belo Horizonte", "BR-PA": "Belém", "BR-PB": "João Pessoa", "BR-PR": "Curitiba",

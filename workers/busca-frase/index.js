@@ -25,7 +25,8 @@ Regras:
 - "quero": só destes temas, quando a frase falar do assunto inteiro e não de um curso específico: "digital" (usar computador e internet), "tecnologia" (trabalhar com tecnologia, programação), "portugues" (aprender português, para estrangeiros), "linguas" (outra língua), "profissao" (aprender uma profissão), "mudar" (desenvolvimento pessoal e no trabalho), "escola" (terminar o ensino fundamental ou médio, EJA, supletivo), "materias" (matérias da escola, reforço), "emprego" (encontrar emprego), "negocio" (abrir o próprio negócio), "dinheiro" (organizar o dinheiro), "direitos" (conhecer os direitos).
 - "certificado": true se a frase pedir certificado.
 - "duracao": "curto" (até 4 horas), "medio" (5 a 20 horas), "h40", "h80", "h160", "h400", "h400mais", só se a frase disser horas ou duração clara. «Rápido» sozinho vai para "nao_entendi".
-- "palavra": o que a pessoa quer aprender, em uma a três palavras do jeito mais comum de procurar (ex.: «quero ser soldador» → «soldador»; «mexer com unhas» → «manicure»; «eletrisista» → «eletricista»). Vazio se a frase só tiver tema, lugar ou condição.
+- "palavra": o que a pessoa quer aprender, em uma a três palavras do jeito mais comum de procurar (ex.: «quero ser soldador» → «soldador»; «mexer com unhas» → «manicure»; «eletrisista» → «eletricista»; «confeitaria de Natal» → «confeitaria natal», porque aí Natal é a festa e não a cidade). Vazio se a frase só tiver tema, lugar ou condição.
+- Use "palavra" OU "quero" para o mesmo assunto, nunca os dois: «informática» → "palavra": «informática» e "quero" vazio; «aprender a usar o computador» sem curso específico → "quero": ["digital"] e "palavra" vazia.
 - "nao_entendi": partes da frase que pedem algo que estes filtros não têm (ex.: «sábado», «barato»). Todos os cursos do site já são gratuitos.
 Nunca invente nada que a frase não diga.`;
 

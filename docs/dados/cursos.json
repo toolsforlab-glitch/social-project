@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:11",
+ "atualizado": "2026-12-09T17:46",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -25308,7 +25308,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": true,
-   "aviso": "4",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-12-08",
    "inicio": "",
@@ -25336,9 +25336,9 @@
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 4,
+   "turmas_contadas_em": "2026-12-04",
+   "turmas_unidade": "cursos"
   },
   {
    "id": "C-cc5db6c6",
@@ -25376,7 +25376,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": true,
-   "aviso": "5",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-12-08",
    "inicio": "",
@@ -25404,9 +25404,9 @@
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 5,
+   "turmas_contadas_em": "2026-12-04",
+   "turmas_unidade": "cursos"
   },
   {
    "id": "C-3cbfe7b4",
@@ -52600,7 +52600,7 @@
    },
    "pais": "BR",
    "regiao": "Piauí",
-   "cidade": "Parnaíba, São João da Fronteira, Pedro II, Campo Maior, Boa Hora, Alto Longá, Miguel Alves, União, Teresina, Água Branca, Amarante, Jardim do Mulato, Palmeiras, São Gonçalo do Piauí, São Pedro do Piauí, Valença do Piauí, Picos, Capitão Gervásio Oliveira, São Raimundo Nonato, São João do Piauí, Floriano, Rio Grande do Piauí, Bertolínia, Jerumenha, Guadalupe, Uruçuí, Alvorada do Gurguéia, Redenção do Gurguéia",
+   "cidade": "Parnaíba, São João da Fronteira, Pedro II, Campo Maior, Boa Hora, Alto Longá, Miguel Alves, União, Teresina, Água Branca, Amarante, Jardim do Mulato, Palmeirais, São Gonçalo do Piauí, São Pedro do Piauí, Valença do Piauí, Picos, Capitão Gervásio Oliveira, São Raimundo Nonato, São João do Piauí, Floriano, Rio Grande do Piauí, Bertolínia, Jerumenha, Guadalupe, Uruçuí, Alvorada do Gurguéia, Redenção do Gurguéia",
    "descricao": "Cursos presenciais de qualificação profissional para quem está no CadÚnico, em cerca de 30 cidades do Piauí, entre elas Teresina, Parnaíba, Picos, Floriano, Campo Maior e São Raimundo Nonato. Cursos: Saúde Digital, Cuidador Social, Agente Social, Salgadeiro, Instalador de Painéis de Energia Solar, Confeiteiro, Panificação e Maquiagem. Quem participa recebe kit, apostila, uniforme, lanche em cada encontro e certificado.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": false,
@@ -52620,7 +52620,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "8",
+   "aviso": "O edital escreve «Palmeiras» na lista de cidades (item 3.2), mas não existe município com esse nome no Piauí; pela posição na lista (Território Entre Rios, ao lado de Amarante e Jardim do Mulato), deve ser Palmeirais. Se você mora em Palmeirais, confirme com a FADEX antes de se inscrever.",
    "onde_inscrever": [],
    "verificado_em": "2026-11-27",
    "inicio": "",
@@ -52646,9 +52646,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 8,
+   "turmas_contadas_em": "2026-12-05",
+   "turmas_unidade": "cursos"
   },
   {
    "id": "C-2e08ce9b",
@@ -53244,7 +53244,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "260",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-11-27",
    "inicio": "",
@@ -53270,9 +53270,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 260,
+   "turmas_contadas_em": "2026-12-05",
+   "turmas_unidade": "turmas"
   },
   {
    "id": "C-8112c7b7",
@@ -54578,7 +54578,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "45",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-11-27",
    "inicio": "",
@@ -54605,9 +54605,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 45,
+   "turmas_contadas_em": "2026-12-05",
+   "turmas_unidade": "cursos por unidade"
   },
   {
    "id": "C-b0d81ba7",
@@ -54709,7 +54709,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "24",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-11-27",
    "inicio": "",
@@ -54735,9 +54735,9 @@
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 24,
+   "turmas_contadas_em": "2026-12-04",
+   "turmas_unidade": "cursos (com pré-inscrição)"
   },
   {
    "id": "C-2d462e9a",
@@ -55313,7 +55313,7 @@
    "abertura": "2026-12-01",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "8",
+   "aviso": "",
    "onde_inscrever": [],
    "verificado_em": "2026-11-28",
    "inicio": "2027-02-04",
@@ -55340,9 +55340,9 @@
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
+   "turmas_abertas": 8,
+   "turmas_contadas_em": "2026-12-05",
+   "turmas_unidade": "turmas"
   },
   {
    "id": "C-17e33791",

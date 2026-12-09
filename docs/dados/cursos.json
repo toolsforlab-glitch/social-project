@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:23",
+ "atualizado": "2026-12-09T20:28",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -343426,7 +343426,7 @@
    "cidade": "Araripina, Arcoverde, Belo Jardim, Bodocó, Buíque, Goiana, Recife, Jaboatão dos Guararapes, Caruaru, Garanhuns",
    "descricao": "Educação de Jovens e Adultos (EJA), ensino fundamental, com aulas 100% presenciais à noite, de segunda a sexta. Anos iniciais (1.º ao 5.º ano): Araripina, Arcoverde, Belo Jardim, Bodocó, Buíque, Goiana, Santo Amaro (Recife) e Piedade (Jaboatão dos Guararapes). Anos finais (6.º ao 9.º ano): Caruaru, Garanhuns, Piedade e Arcoverde. São 1.000 bolsas no ano (500 por semestre).",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "escola"
    ],
@@ -343494,7 +343494,7 @@
    "cidade": "Jaboatão dos Guararapes, Caruaru",
    "descricao": "Educação de Jovens e Adultos (EJA), ensino médio, com aulas 100% presenciais de segunda a sexta: no Sesc Piedade (Jaboatão dos Guararapes), de manhã (8h às 12h) ou à noite (18h30 às 22h), e no Sesc Caruaru, à noite. São 330 bolsas no ano (165 por semestre).",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "escola"
    ],
@@ -343563,7 +343563,7 @@
    "cidade": "Jaboatão dos Guararapes",
    "descricao": "Curso básico de inglês, 100% presencial, com aulas teóricas e práticas, no Sesc Piedade. Turmas para maiores de 15 anos às quartas e sextas (14h às 16h ou 16h às 18h) ou aos sábados (9h às 12h). São 52 bolsas.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -343629,7 +343629,7 @@
    "cidade": "Goiana",
    "descricao": "Curso básico de informática (Informática Básica I), 100% presencial, com aulas teóricas e práticas, no Sesc Ler Goiana, às terças e quintas, das 18h às 19h30. São 30 bolsas (15 por semestre).",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "digital"
    ],

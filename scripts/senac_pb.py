@@ -114,7 +114,7 @@ def ler_edital(e, u):
     mun = MUNICIPIO.search(programa)
     unidade = re.search(r"Unidade Educacional:\s*(.+)", vagas)
     local = re.search(r"Local de realiza[çc][ãa]o dos cursos:\s*(.+)", vagas)
-    numero = re.search(r"N[º°o]?\s*:?\s*(\d{2})\s*/\s*(\d{4})", d.get("nomeEdital") or "")
+    numero = re.search(r"(\d{2})\s*/\s*(20\d{2})", d.get("nomeEdital") or "")
     ed = {"id": e, "unidade_id": u, "nome": re.sub(r"\s+", " ", d.get("nomeEdital") or "").strip(),
           "numero": f"{numero.group(1)}/{numero.group(2)}" if numero else str(e),
           "link": PLATAFORMA.format(e=e, u=u), "api": API.format(e=e),

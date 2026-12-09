@@ -260,6 +260,13 @@ VIGIAS = [
      "verificar": "As Escolas do Futuro de Goiás abriram inscrições (Goiânia, Aparecida, Anápolis e interior): peça ao "
                   "Claude para montar o leitor a partir do catálogo (cartões com «Inscrições Abertas», página "
                   "/detalhes-turma?codigo=…), enquanto está aberto."},
+    # 9/12/2026, rodada das capitais sem curso presencial: no Ifac, os técnicos e a graduação usam notas (E3), mas os
+    # cursos FIC e do Mulheres Mil aparecem na mesma página de seleções quando abrem.
+    {"nome": "Instituto Federal do Acre (Ifac) – seleções em andamento (FIC)", "aberto": "Formação Inicial",
+     "urls": ["https://www.ifac.edu.br/processos-seletivos/em-andamento"],
+     "link": "https://www.ifac.edu.br/processos-seletivos/em-andamento",
+     "verificar": "Apareceu um processo seletivo de Formação Inicial e Continuada (FIC) no Ifac: abrir a página, conferir se é "
+                  "gratuito e sem nota, prova ou entrevista (regras I2 e E3) e cadastrar o curso (T13)."},
     {"nome": "Senac Minas (Programa Senac de Gratuidade)", "senac_mg": True,
      "link": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
      "verificar": "Apareceram cursos do Programa Senac de Gratuidade no Senac Minas: abrir a busca com o filtro PSG no Chrome, "

@@ -210,6 +210,12 @@ FONTES = [
     {"nome": "IFRS Campus Porto Alegre", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Instituto Federal do Rio Grande do Sul (IFRS) – Campus Porto Alegre", "api": "https://poa.ifrs.edu.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["curso de extensão", "FIC", "cursos gratuitos", "inscrições"], "primeira_leitura_cria": True, "incluir": INCLUIR_EDITAIS},
     {"nome": "IFRS Campus Restinga (Porto Alegre)", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Porto Alegre", "entidade": "Instituto Federal do Rio Grande do Sul (IFRS) – Campus Restinga", "api": "https://ifrs.edu.br/restinga/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["curso de extensão", "FIC", "cursos gratuitos", "Proeja"], "primeira_leitura_cria": True, "incluir": INCLUIR_EDITAIS},
     {"nome": "Prefeitura Municipal de Canoas", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "Canoas", "entidade": "Prefeitura Municipal de Canoas", "api": "https://www.canoas.rs.gov.br/?rest_route=/wp/v2/noticias&search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos gratuitos", "qualificação profissional", "inscrições", "RS Qualificação Recomeçar"], "primeira_leitura_cria": True},
+    # 9/12/2026, rodada das capitais sem curso presencial (pedido do responsável): Aracaju, Rio Branco.
+    # Fundat (Fundação Municipal de Formação para o Trabalho de Aracaju): o site da Prefeitura é uma aplicação que lê as
+    # notícias de uma API JSON própria (não WordPress); o link público é /noticias/<id>/<slug> (rotas do site, 9/12/2026).
+    {"nome": "Prefeitura de Aracaju – Fundat (qualificação profissional)", "local": "BR-SE", "regiao": "Sergipe", "cidade": "Aracaju", "entidade": "Prefeitura de Aracaju – Fundat", "api": "https://www.aracaju.se.gov.br/api/v1/news/entity/FUNDAT?per_page=30", "pesquisas": [""], "json": {"lista": "data", "data": "published_at", "titulo": "title", "link": "https://www.aracaju.se.gov.br/noticias/{id}/{slug}"}, "primeira_leitura_cria": True},
+    {"nome": "Instituto Federal de Sergipe (IFS) – últimas notícias", "local": "BR-SE", "regiao": "Sergipe", "cidade": "", "entidade": "Instituto Federal de Sergipe (IFS)", "pagina": "https://www.ifs.edu.br/ultimas-noticias?format=feed&type=rss", "incluir": INCLUIR_EDITAIS, "primeira_leitura_cria": True},
+    {"nome": "Ieptec/Dom Moacyr – Instituto Estadual de Educação Profissional e Tecnológica do Acre", "local": "BR-AC", "regiao": "Acre", "cidade": "Rio Branco", "entidade": "Ieptec/Dom Moacyr (Governo do Acre)", "api": "https://ieptec.ac.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "FIC", "qualificação", "inscrições", "Mulheres Mil"], "primeira_leitura_cria": True},
     {"nome": "Instituto Federal Farroupilha (IFFar)", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "Instituto Federal Farroupilha (IFFar)", "pagina": "https://www.iffarroupilha.edu.br/noticias-iffarroupilha?format=feed", "incluir": INCLUIR_EDITAIS},
     # Cidades grandes com menos de 3 cursos presenciais (regra T27; sonda a partir do GitHub, 4/12/2026). Páginas de
     # notícias que o GitHub abre, com uma notícia por link; a primeira leitura só marca como vistas.
@@ -381,7 +387,14 @@ def noticias_da_api(fonte, hoje):
     limite = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=DIAS_API)).isoformat()
     for q in fonte["pesquisas"]:
         url = fonte["api"].format(q=urllib.parse.quote(q))
-        for p in json.loads(baixar(url, timeout=40).decode("utf-8-sig", "replace")):  # o portal de RO manda BOM
+        dado = json.loads(baixar(url, timeout=40).decode("utf-8-sig", "replace"))  # o portal de RO manda BOM
+        mapa = fonte.get("json")
+        if mapa:  # API própria (ex.: Prefeitura de Aracaju): onde estão a lista, a data, o título e como montar o link
+            for p in dado.get(mapa["lista"], []) if isinstance(dado, dict) else dado:
+                if str(p.get(mapa["data"], ""))[:10] >= limite:
+                    achadas[mapa["link"].format(**p)] = limpar_titulo(str(p.get(mapa["titulo"], "")))
+            continue
+        for p in dado:
             if str(p.get("date", ""))[:10] >= limite:
                 achadas[p["link"]] = limpar_titulo((p.get("title") or {}).get("rendered", ""))
     return achadas

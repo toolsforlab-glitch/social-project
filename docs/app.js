@@ -2821,7 +2821,7 @@
     var todasCidades = [];
     function preencherCidades(valor) {
       var doEstado = estado.value ? todasCidades.filter(function (x) { return (ufDaCidade[x] || {})[estado.value]; }) : [];
-      cidade.innerHTML = '<option value="">' + (estado.value ? "Escolha o município" : "Escolha primeiro o estado") + "</option>" +
+      cidade.innerHTML = '<option value="">' + (estado.value ? "Escolha a cidade" : "Escolha antes o estado") + "</option>" +
         doEstado.map(function (x) { return '<option value="' + esc(x) + '"' + (x === valor ? " selected" : "") + ">" + esc(x) + "</option>"; }).join("");
       cidade.disabled = !estado.value;
     }

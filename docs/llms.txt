@@ -17,7 +17,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Guias](https://estudardegraca.com.br/guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
 - [Antes de se inscrever](https://estudardegraca.com.br/antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade](https://estudardegraca.com.br/informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
-- [Para quem encaminha pessoas](https://estudardegraca.com.br/encaminhar.html): listas e fichas para imprimir, por município
+- [Para quem encaminha pessoas](https://estudardegraca.com.br/encaminhar.html): listas e fichas para imprimir, por cidade
 - [Os números do site](https://estudardegraca.com.br/numeros.html)
 - [Sobre](https://estudardegraca.com.br/sobre.html): como os cursos são escolhidos e conferidos
 - [Como apoiar o site](https://estudardegraca.com.br/apoiar.html): contribuir com qualquer valor pelo Pix

@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="fontes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=3553938d84">
+<link rel="stylesheet" href="estilo.css?v=9c497a6bf1">
 </head>
 <body data-pagina="cursos" data-ga="G-XHCRWJMB6R">
 <a class="saltar" href="#conteudo">Pular para o conteúdo</a>
@@ -126,45 +126,8 @@
     <ul id="entrada-terminam-lista"></ul>
   </div>
 </section>
-<details class="perfil" id="perfil">
-<summary>Este curso é para mim? <span>Responda até 5 perguntas e veja em cada curso se você cumpre os requisitos</span></summary>
-<form id="perfil-form" onsubmit="return false">
-  <p class="discreto">As respostas ficam só neste aparelho. Não são enviadas ao site nem a ninguém. Todas as perguntas são opcionais.</p>
-  <div class="perfil-campos">
-    <div class="campo">
-      <label for="perfil-idade">Sua idade</label>
-      <input type="number" id="perfil-idade" min="10" max="99" inputmode="numeric" placeholder="Ex.: 19">
-    </div>
-    <div class="campo">
-      <label for="perfil-escola">Até onde você estudou?</label>
-      <select id="perfil-escola"><option value="">Prefiro não dizer</option></select>
-    </div>
-    <div class="campo">
-      <label for="perfil-renda">Renda da família por pessoa</label>
-      <select id="perfil-renda">
-        <option value="">Prefiro não dizer</option>
-        <option value="0.5">Até meio salário mínimo</option>
-        <option value="1">Até 1 salário mínimo</option>
-        <option value="1.5">Até 1 salário mínimo e meio</option>
-        <option value="2">Até 2 salários mínimos</option>
-        <option value="99">Mais de 2 salários mínimos</option>
-      </select>
-      <a class="pequeno" href="guia-programa-senac-de-gratuidade.html">Como calcular a renda por pessoa</a>
-    </div>
-    <div class="campo">
-      <label for="perfil-cad">Está no CadÚnico?</label>
-      <select id="perfil-cad"><option value="">Prefiro não dizer</option><option value="sim">Sim</option><option value="nao">Não</option><option value="naosei">Não sei</option></select>
-    </div>
-    <div class="campo">
-      <label for="perfil-campo">Você ou sua família trabalham no campo?</label>
-      <select id="perfil-campo"><option value="">Prefiro não dizer</option><option value="sim">Sim</option><option value="nao">Não</option></select>
-    </div>
-  </div>
-  <label class="caixa" for="perfil-esconder"><input type="checkbox" id="perfil-esconder"> Mostrar só os cursos que combinam com as minhas respostas</label>
-  <p><button type="button" class="botao secundario pequeno" id="perfil-apagar">Apagar minhas respostas</button></p>
-  <p class="discreto">O site compara as respostas com os requisitos escritos na página oficial de cada curso. Quando a página não diz um requisito de forma clara, aparece «confira na página do curso», e esse curso continua na lista.</p>
-</form>
-</details>
+<!-- «Este curso é para mim?» saiu da busca a 9/12/2026 (pedido do responsável: confundia). O código e os requisitos
+     curtos (c.pm) continuam em app.js e requisitos.py, guardados para uma futura busca por perfil. -->
 <p class="contagem" id="cursos-contagem" aria-live="polite"></p>
 <div class="filtros-ativos" id="cursos-ativos" hidden></div>
 <p class="marca-escolhida" id="cursos-marca" hidden></p>
@@ -200,7 +163,7 @@
     <p class="aviso-cookies-botoes"><button type="button" class="botao" data-cookies="sim">Aceitar</button> <button type="button" class="botao" data-cookies="nao">Recusar</button></p>
   </div>
 </div>
-<script src="app.js?v=3553938d84"></script>
+<script src="app.js?v=9c497a6bf1"></script>
 <script type="application/ld+json" data-pagina>{"@context":"https://schema.org","@type":"WebPage","url":"https://estudardegraca.com.br/","inLanguage":"pt-BR","dateModified":"2026-12-08"}</script>
 </body>
 </html>

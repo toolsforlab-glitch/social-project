@@ -69,7 +69,8 @@ O site fica em `docs/` (GitHub Pages). O resumo da semana fica em `docs/semanal/
 
 - **Posso me inscrever?** Perguntas simples por curso (idade, escolaridade, renda, experiência) com resposta imediata. Nada é guardado.
 - **O que facilita para você?** Filtros "À noite", "Sem precisar de internet", "Sem escolaridade exigida", "Com ajuda de custo" e "Cidade". Só entram cursos em que isso está comprovado.
-- **Antes de começar:** guias para tirar o CPF, criar e subir a conta gov.br e fazer o CadÚnico, ligados aos cursos que os exigem.
+- **Antes de se inscrever** (página `antes.html`; a aba da planilha continua «Antes de começar»): guias para tirar o CPF, criar e subir a conta gov.br, fazer o CadÚnico e entender o Jovem Aprendiz, ligados aos cursos que os exigem.
+- **Como apoiar** (página `apoiar.html`): Pix e a seção para instituições sem fins lucrativos que queiram apoiar (REGRAS M29).
 - **Onde se inscrever:** endereço, horário de matrículas e o que levar, da unidade mais próxima.
 - **Botão que leva ao curso, não a uma lista:** cada curso aponta para a sua página própria (`paginas.py`, coluna "Página do curso"). No Senac PSG, cada curso mostra as turmas abertas, cada uma com a sua página e o prazo de inscrição (`turmas.py`, aba "Turmas").
 

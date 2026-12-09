@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 57
+   "cursos_presenciais": 58
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 17
   },
   {
    "posicao": 9,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 2
   },
   {
    "posicao": 38,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 10
   },
   {
    "posicao": 51,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 0
   },
   {
    "posicao": 73,
@@ -546,7 +546,7 @@
    "cidade": "Cascavel",
    "uf": "PR",
    "populacao": 348051,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 1
   },
   {
    "posicao": 79,

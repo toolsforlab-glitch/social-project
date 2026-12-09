@@ -1,4 +1,4 @@
-"""Sonda temporária (T8, 9/12/2026, 3.ª volta): lê as fontes novas do Sesc e de Feira de Santana como a rotina lê,
+"""Sonda temporária (T8, 9/12/2026, 4.ª volta): lê as fontes novas do Sesc e de Feira de Santana como a rotina lê,
 sem gravar nada, e mostra os títulos que passariam no filtro. Também testa a página nacional do Sesc EAD (EJA)."""
 import datetime, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -23,7 +23,7 @@ for f in n.FONTES:
         print(f"    {t[:110]}  <{l[:90]}>")
     if "Feira" in f["nome"]:
         print("    amostra:", list(achadas.values())[:3])
-for u in ["https://www.sesc.com.br/atuacoes/educacao/educacao-a-distancia/", "https://www.sesc.com.br/"]:
+for u in []:
     try:
         t = n.texto_de(baixar(u, timeout=30))
         print(f"=== {u}: {len(t)} letras; EJA {len(re.findall(r'EJA', t))}x; inscri {len(re.findall(r'inscri', t, re.I))}x")

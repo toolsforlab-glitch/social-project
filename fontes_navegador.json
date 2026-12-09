@@ -563,16 +563,6 @@
    "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página inicial não traz os títulos das notícias no HTML). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
   },
   {
-   "nome": "Prefeitura de Feira de Santana (cursos gratuitos de qualificação)",
-   "url": "https://www.feiradesantana.ba.gov.br/",
-   "tipo": "noticias",
-   "local": "BR-BA",
-   "regiao": "Bahia",
-   "cidade": "Feira de Santana",
-   "entidade": "Prefeitura de Feira de Santana",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: a página inicial não traz as notícias no HTML). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
-  },
-  {
    "nome": "Prefeitura da Serra (cursos gratuitos de qualificação)",
    "url": "https://www.serra.es.gov.br/noticias",
    "tipo": "noticias",
@@ -631,6 +621,26 @@
    "cidade": "Rio Branco",
    "entidade": "Instituto Federal do Acre (Ifac)",
    "nota": "Não abre a partir do GitHub (9/12/2026). Os técnicos e a graduação usam notas do histórico ou do Enem (E3, fora). Procurar processos de Formação Inicial e Continuada (FIC) ou do Mulheres Mil: só entram se forem gratuitos e sem nota, prova ou entrevista (I2, E3); cadastrar pela T13."
+  },
+  {
+   "nome": "Sesc Bahia (PCG, cursos com vagas gratuitas)",
+   "url": "https://www.sescbahia.com.br/portal/",
+   "tipo": "noticias",
+   "local": "BR-BA",
+   "regiao": "Bahia",
+   "cidade": "",
+   "entidade": "Sesc Bahia",
+   "nota": "Acrescentada a 9/12/2026 (Sesc em todos os estados, pedido do responsável; sonda a partir do GitHub: a página é feita em JavaScript e não traz as notícias no HTML). Procurar «PCG», «Programa de Comprometimento e Gratuidade», «vagas gratuitas», «bolsas», «EJA», «cursos»; o PCG também tem cursos de cultura e esporte e atividades para crianças: criar o curso só quando for curso com edital oficial do Sesc (vagas gratuitas pelo PCG, quem pode, como se inscrever)."
+  },
+  {
+   "nome": "Sesc Amapá (PCG, cursos com vagas gratuitas)",
+   "url": "https://sescap.com.br/",
+   "tipo": "noticias",
+   "local": "BR-AP",
+   "regiao": "Amapá",
+   "cidade": "",
+   "entidade": "Sesc Amapá",
+   "nota": "Acrescentada a 9/12/2026 (Sesc em todos os estados, pedido do responsável; sonda a partir do GitHub: a página é feita em JavaScript e não traz as notícias no HTML). Procurar «PCG», «Programa de Comprometimento e Gratuidade», «vagas gratuitas», «bolsas», «EJA», «cursos»; o PCG também tem cursos de cultura e esporte e atividades para crianças: criar o curso só quando for curso com edital oficial do Sesc (vagas gratuitas pelo PCG, quem pode, como se inscrever)."
   }
  ]
 }

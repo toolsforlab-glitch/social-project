@@ -37,9 +37,9 @@ INCLUIR_EDITAIS = (r"forma[çc][ãa]o inicial|\bFICs?\b|proeja|\bEJA\b|jovens e 
 
 # Sesc (Programa de Comprometimento e Gratuidade, PCG; 9/12/2026): as notícias falam de «vagas gratuitas», «bolsas
 # gratuitas», «inscrições gratuitas» ou do próprio PCG, além dos cursos de qualificação e da EJA
-INCLUIR_SESC = (r"\bPCG\b|comprometimento e gratuidade|(?:vagas|bolsas|inscri[çc][õo]es|matr[íi]culas)\s+(?:\w+\s+){0,2}gratuit|"
+INCLUIR_SESC = (r"^(?!.*(?:col[ôo]nia de f[ée]rias|corrida|triat|aquathlon|campeonato)).*?(?:\bPCG\b|comprometimento e gratuidade|(?:vagas|bolsas|inscri[çc][õo]es|matr[íi]culas)\s+(?:\w+\s+){0,2}gratuit|"
                 r"\bEJA\b|jovens e adultos|cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profissionaliz)|"
-                r"qualifica[çc][ãa]o profissional|vagas.{0,40}cursos")
+                r"qualifica[çc][ãa]o profissional|vagas.{0,40}cursos)")
 
 FONTES = [
     {"nome": "Prefeitura do Natal – Semtas", "pagina": "https://natal.rn.gov.br/semtas", "local": "BR-RN",
@@ -226,16 +226,17 @@ FONTES = [
     # Sesc (9/12/2026, pedido do responsável): os regionais que abrem a partir do GitHub (sonda de 9/12); Sesc BA e AP só
     # no navegador (página feita em JavaScript), Sesc RO parado desde 2024, Sesc CE só com páginas fixas, Sesc PI sem site achado
     {"nome": "Sesc Rio Grande do Norte – notícias (PCG)", "local": "BR-RN", "regiao": "Rio Grande do Norte", "cidade": "", "entidade": "Sesc Rio Grande do Norte", "api": "https://sescrn.com.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "gratuidade", "PCG", "inscrições"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Paraíba – notícias (PCG)", "local": "BR-PB", "regiao": "Paraíba", "cidade": "", "entidade": "Sesc Paraíba", "pagina": "https://www.sescpb.com.br/noticias/", "buscas": ["https://www.sescpb.com.br/?s=cursos&feed=rss2", "https://www.sescpb.com.br/?s=PCG&feed=rss2", "https://www.sescpb.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Pernambuco – notícias (PCG)", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "", "entidade": "Sesc Pernambuco", "pagina": "https://www.sescpe.org.br/noticias/", "buscas": ["https://www.sescpe.org.br/?s=cursos&feed=rss2", "https://www.sescpe.org.br/?s=PCG&feed=rss2", "https://www.sescpe.org.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Sergipe – notícias (PCG)", "local": "BR-SE", "regiao": "Sergipe", "cidade": "", "entidade": "Sesc Sergipe", "pagina": "https://www.sesc-se.com.br/noticias/", "buscas": ["https://www.sesc-se.com.br/?s=cursos&feed=rss2", "https://www.sesc-se.com.br/?s=PCG&feed=rss2", "https://www.sesc-se.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Alagoas – notícias e editais (PCG)", "local": "BR-AL", "regiao": "Alagoas", "cidade": "", "entidade": "Sesc Alagoas", "pagina": "https://www.sescalagoas.com.br/", "buscas": ["https://www.sescalagoas.com.br/admin/?s=cursos&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=PCG&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Roraima – notícias (PCG)", "local": "BR-RR", "regiao": "Roraima", "cidade": "", "entidade": "Sesc Roraima", "pagina": "https://www.sescrr.com.br/noticias/", "buscas": ["https://www.sescrr.com.br/?s=cursos&feed=rss2", "https://www.sescrr.com.br/?s=PCG&feed=rss2", "https://www.sescrr.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
-    {"nome": "Sesc Amazonas – notícias (PCG)", "local": "BR-AM", "regiao": "Amazonas", "cidade": "", "entidade": "Sesc Amazonas", "pagina": "https://www.sesc-am.com.br/", "buscas": ["https://www.sesc-am.com.br/?s=cursos&feed=rss2", "https://www.sesc-am.com.br/?s=PCG&feed=rss2", "https://www.sesc-am.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Paraíba – notícias (PCG)", "local": "BR-PB", "regiao": "Paraíba", "cidade": "", "entidade": "Sesc Paraíba", "pagina": "https://www.sescpb.com.br/noticias/", "buscas": ["https://www.sescpb.com.br/feed/", "https://www.sescpb.com.br/?s=cursos&orderby=date&feed=rss2", "https://www.sescpb.com.br/?s=PCG&orderby=date&feed=rss2", "https://www.sescpb.com.br/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Pernambuco – notícias (PCG)", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "", "entidade": "Sesc Pernambuco", "pagina": "https://www.sescpe.org.br/noticias/", "buscas": ["https://www.sescpe.org.br/feed/", "https://www.sescpe.org.br/?s=cursos&orderby=date&feed=rss2", "https://www.sescpe.org.br/?s=PCG&orderby=date&feed=rss2", "https://www.sescpe.org.br/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Sergipe – notícias (PCG)", "local": "BR-SE", "regiao": "Sergipe", "cidade": "", "entidade": "Sesc Sergipe", "pagina": "https://www.sesc-se.com.br/noticias/", "buscas": ["https://www.sesc-se.com.br/feed/", "https://www.sesc-se.com.br/?s=cursos&orderby=date&feed=rss2", "https://www.sesc-se.com.br/?s=PCG&orderby=date&feed=rss2", "https://www.sesc-se.com.br/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Alagoas – notícias e editais (PCG)", "local": "BR-AL", "regiao": "Alagoas", "cidade": "", "entidade": "Sesc Alagoas", "pagina": "https://www.sescalagoas.com.br/", "buscas": ["https://www.sescalagoas.com.br/admin/feed/", "https://www.sescalagoas.com.br/admin/?s=cursos&orderby=date&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=PCG&orderby=date&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Roraima – notícias (PCG)", "local": "BR-RR", "regiao": "Roraima", "cidade": "", "entidade": "Sesc Roraima", "pagina": "https://www.sescrr.com.br/noticias/", "buscas": ["https://www.sescrr.com.br/feed/", "https://www.sescrr.com.br/?s=cursos&orderby=date&feed=rss2", "https://www.sescrr.com.br/?s=PCG&orderby=date&feed=rss2", "https://www.sescrr.com.br/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Amazonas – notícias (PCG)", "local": "BR-AM", "regiao": "Amazonas", "cidade": "", "entidade": "Sesc Amazonas", "pagina": "https://www.sesc-am.com.br/", "buscas": ["https://www.sesc-am.com.br/feed/", "https://www.sesc-am.com.br/?s=cursos&orderby=date&feed=rss2", "https://www.sesc-am.com.br/?s=PCG&orderby=date&feed=rss2", "https://www.sesc-am.com.br/?s=gratuitas&orderby=date&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
     {"nome": "Sesc Tocantins – notícias", "local": "BR-TO", "regiao": "Tocantins", "cidade": "", "entidade": "Sesc Tocantins", "pagina": "https://www.sescto.com.br/noticias", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
     {"nome": "Sesc Acre – página inicial", "local": "BR-AC", "regiao": "Acre", "cidade": "", "entidade": "Sesc Acre", "pagina": "https://sescacre.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
     {"nome": "Sesc Maranhão – página inicial", "local": "BR-MA", "regiao": "Maranhão", "cidade": "", "entidade": "Sesc Maranhão", "pagina": "https://www.sescma.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
     {"nome": "Sesc Pará – página inicial", "local": "BR-PA", "regiao": "Pará", "cidade": "", "entidade": "Sesc Pará", "pagina": "https://www.sesc-pa.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Nacional – página inicial (Sesc EAD EJA)", "local": "BR", "regiao": "Brasil", "cidade": "", "entidade": "Sesc (Departamento Nacional)", "pagina": "https://www.sesc.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
     {"nome": "Prefeitura de Feira de Santana – notícias (RSS)", "local": "BR-BA", "regiao": "Bahia", "cidade": "Feira de Santana", "entidade": "Prefeitura de Feira de Santana", "pagina": "https://www.feiradesantana.ba.gov.br/feed/", "primeira_leitura_cria": True},
     {"nome": "Instituto Federal Farroupilha (IFFar)", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "Instituto Federal Farroupilha (IFFar)", "pagina": "https://www.iffarroupilha.edu.br/noticias-iffarroupilha?format=feed", "incluir": INCLUIR_EDITAIS},
     # Cidades grandes com menos de 3 cursos presenciais (regra T27; sonda a partir do GitHub, 4/12/2026). Páginas de
@@ -297,8 +298,16 @@ def noticias_da_pagina(fonte):
             if t and l:
                 achadas[(l.group(1) or l.group(2) or "").strip()] = limpar_titulo(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1)))
         return achadas
+    limite = (datetime.date.today() - datetime.timedelta(days=DIAS_API)).isoformat()
     for href, texto in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, flags=re.S):
         titulo = limpar_titulo(texto)
+        # data e hora antes do título (Sesc TO, 9/12/2026: «27/11/2026 13:48:02 Rede Sesc…»): sai do título, e a notícia
+        # mais antiga que DIAS_API fica de fora, como nas buscas
+        m = re.match(r"(\d{2})/(\d{2})/(\d{4})\s+\d{1,2}:\d{2}(?::\d{2})?\s+", titulo)
+        if m:
+            if f"{m.group(3)}-{m.group(2)}-{m.group(1)}" < limite:
+                continue
+            titulo = titulo[m.end():]
         if len(titulo) < 25:
             continue
         link = urllib.parse.urljoin(final, _html.unescape(href))

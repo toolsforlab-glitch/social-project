@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1718118927@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Cosméticos Nutricosméticos: manipulação em farmácias
+DESCRIPTION:Senac São Bernardo do Campo\, São Bernardo do Campo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cosmeticos-nutricosmeticos-manipulacao-em-farmacias#turma-9900396794
+URL:https://www.sp.senac.br/cursos-livres/curso-de-cosmeticos-nutricosmeticos-manipulacao-em-farmacias#turma-9900396794
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cosméticos Nutricosméticos: manipulação em farmácias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

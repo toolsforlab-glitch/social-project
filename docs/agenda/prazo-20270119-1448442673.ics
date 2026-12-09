@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-1448442673@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Assistente de Controle da Qualidade
+DESCRIPTION:SENAI Sertãozinho – Conj. Hab. Dr. Walter Antônio de Pádua Becker\, Sertãozinho. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/assistente-de-controle-da-qualidade/105565#escola-661-2027-01-20-59e1d2
+URL:https://www.sp.senai.br/curso/assistente-de-controle-da-qualidade/105565#escola-661-2027-01-20-59e1d2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Controle da Qualidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

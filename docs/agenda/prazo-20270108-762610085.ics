@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-762610085@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: AutoCAD - projetos em 2D
+DESCRIPTION:Senac Lapa Tito\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-autocad-projetos-em-2d#turma-9900397746
+URL:https://www.sp.senac.br/cursos-livres/curso-de-autocad-projetos-em-2d#turma-9900397746
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: AutoCAD - projetos em 2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

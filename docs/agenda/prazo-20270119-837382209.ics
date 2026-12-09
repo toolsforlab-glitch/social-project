@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-837382209@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Especialização Técnica em Enfermagem em Unidade de Terapia Intensiva
+DESCRIPTION:Senac Guaratinguetá\, Guaratinguetá. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-enfermagem-em-unidade-de-terapia-intensiva#turma-9900400760
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-enfermagem-em-unidade-de-terapia-intensiva#turma-9900400760
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Especialização Técnica em Enfermagem em Unidade de Terapia Intensiva
+END:VALARM
+END:VEVENT
+END:VCALENDAR

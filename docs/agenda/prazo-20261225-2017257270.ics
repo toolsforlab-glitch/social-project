@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261225-2017257270@cursos-gratuitos
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede estadual de Pernambuco
+DESCRIPTION:Todos os municípios de Pernambuco. Inscreva-se até hoje. Confirme na página oficial: https://portal.educacao.pe.gov.br/matriculas-abertas-para-o-ano-letivo-de-2027-na-rede-estadual/
+URL:https://portal.educacao.pe.gov.br/matriculas-abertas-para-o-ano-letivo-de-2027-na-rede-estadual/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula 2027 na EJA da rede estadual de Pernambuco
+END:VALARM
+END:VEVENT
+END:VCALENDAR

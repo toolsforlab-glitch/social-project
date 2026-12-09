@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270205-1668924474@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Último dia de inscrição: Educador Social
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-educador-social#turma-9900394981
+URL:https://www.sp.senac.br/cursos-livres/curso-de-educador-social#turma-9900394981
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Educador Social
+END:VALARM
+END:VEVENT
+END:VCALENDAR

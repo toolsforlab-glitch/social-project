@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270210-54813159@cursos-gratuitos
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Último dia de inscrição: Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational
+DESCRIPTION:SENAI São Paulo – Vila Mariana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foundational/97726#escola-109-2027-02-11-8636b1
+URL:https://www.sp.senai.br/curso/implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foundational/97726#escola-109-2027-02-11-8636b1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational
+END:VALARM
+END:VEVENT
+END:VCALENDAR

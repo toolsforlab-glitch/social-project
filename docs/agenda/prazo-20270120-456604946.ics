@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-456604946@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Técnicas para Cozinha Quente: massas artesanais
+DESCRIPTION:Senac Presidente Prudente\, Presidente Prudente. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-cozinha-quente-massas-artesanais#turma-9900400354
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-cozinha-quente-massas-artesanais#turma-9900400354
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Cozinha Quente: massas artesanais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

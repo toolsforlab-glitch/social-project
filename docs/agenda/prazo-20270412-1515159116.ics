@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270412-1515159116@cursos-gratuitos
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Último dia de inscrição: Designer de Interface Web
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/designer-de-interface-web/102671#escola-134-2027-04-13-bf8438
+URL:https://www.sp.senai.br/curso/designer-de-interface-web/102671#escola-134-2027-04-13-bf8438
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Designer de Interface Web
+END:VALARM
+END:VEVENT
+END:VCALENDAR

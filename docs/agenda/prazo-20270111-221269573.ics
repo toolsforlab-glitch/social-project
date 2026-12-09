@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-221269573@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Urban Jungle: jardinagem para interiores
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-urban-jungle-jardinagem-para-interiores#turma-9900403041
+URL:https://www.sp.senac.br/cursos-livres/curso-de-urban-jungle-jardinagem-para-interiores#turma-9900403041
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Urban Jungle: jardinagem para interiores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

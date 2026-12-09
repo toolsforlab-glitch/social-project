@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-343985255@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Técnico em Massoterapia
+DESCRIPTION:Senac Ribeirão Preto\, Ribeirão Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-massoterapia#turma-9900398744
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-massoterapia#turma-9900398744
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Massoterapia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

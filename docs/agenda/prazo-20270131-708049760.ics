@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-708049760@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Noções de matemática aplicada à enfermagem
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/45c997b9-5fa6-4e88-9d6c-39dea4670e38?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-e63673b0-19db-4375-a08a-15a2e1bfa293
+URL:https://cotec.go.gov.br/curso/45c997b9-5fa6-4e88-9d6c-39dea4670e38?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-e63673b0-19db-4375-a08a-15a2e1bfa293
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Noções de matemática aplicada à enfermagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

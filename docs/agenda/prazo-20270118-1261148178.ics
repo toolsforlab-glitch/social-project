@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-1261148178@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Massagista
+DESCRIPTION:Instituto Ouro Preto Rua Padre Cícero\, nº 86A – Ouro Preto – Maceió/AL\, Maceió. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#massagista-08-00-12-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#massagista-08-00-12-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

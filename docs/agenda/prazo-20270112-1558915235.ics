@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1558915235@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Descomplicando o Cálculo de Medicação e Soroterapia
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-descomplicando-o-calculo-de-medicacao-e-soroterapia#turma-9900393883
+URL:https://www.sp.senac.br/cursos-livres/curso-de-descomplicando-o-calculo-de-medicacao-e-soroterapia#turma-9900393883
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Descomplicando o Cálculo de Medicação e Soroterapia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

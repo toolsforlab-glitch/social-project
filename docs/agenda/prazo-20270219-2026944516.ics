@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-2026944516@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Auriculoterapia Integrada
+DESCRIPTION:Senac Ribeirão Preto\, Ribeirão Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-auriculoterapia-integrada#turma-9900394099
+URL:https://www.sp.senac.br/cursos-livres/curso-de-auriculoterapia-integrada#turma-9900394099
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auriculoterapia Integrada
+END:VALARM
+END:VEVENT
+END:VCALENDAR

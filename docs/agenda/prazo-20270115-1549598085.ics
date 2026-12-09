@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1549598085@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Estratégias de Marketing Digital para E-commerce
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-estrategias-de-marketing-digital-para-e-commerce#turma-9900397534
+URL:https://www.sp.senac.br/cursos-livres/curso-de-estrategias-de-marketing-digital-para-e-commerce#turma-9900397534
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Estratégias de Marketing Digital para E-commerce
+END:VALARM
+END:VEVENT
+END:VCALENDAR

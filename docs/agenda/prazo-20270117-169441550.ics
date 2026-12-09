@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-169441550@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Marketing Digital com Inteligência Artificial
+DESCRIPTION:SENAI Bauru – Centro\, Bauru. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-701-2027-01-18-ecf3b0
+URL:https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-701-2027-01-18-ecf3b0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing Digital com Inteligência Artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

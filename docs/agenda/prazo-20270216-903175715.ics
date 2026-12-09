@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-903175715@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Técnicas de Maquiagem
+DESCRIPTION:Senac São Mateus do Sul\, Antônio Olinto. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=29&tc=202700010
+URL:https://www.pr.senac.br/cursos/?uep=29&tc=202700010
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Maquiagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

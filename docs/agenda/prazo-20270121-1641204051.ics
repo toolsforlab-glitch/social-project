@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-1641204051@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: PowerPoint: recursos profissionais
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-powerpoint-recursos-profissionais#turma-9900395768
+URL:https://www.sp.senac.br/cursos-livres/curso-de-powerpoint-recursos-profissionais#turma-9900395768
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: PowerPoint: recursos profissionais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

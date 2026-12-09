@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-1031020425@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Empreendedorismo em Estética e Beleza
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.trampolim.sp.gov.br/pt/curso/73d3ed8c-79e7-f111-84ea-e4fade036df4/
+URL:https://www.trampolim.sp.gov.br/pt/curso/73d3ed8c-79e7-f111-84ea-e4fade036df4/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Empreendedorismo em Estética e Beleza
+END:VALARM
+END:VEVENT
+END:VCALENDAR

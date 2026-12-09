@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1171964069@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Noções sobre Medicamentos para Atuação em Farmácias
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-nocoes-sobre-medicamentos-para-atuacao-em-farmacias#turma-9900401113
+URL:https://www.sp.senac.br/cursos-livres/curso-de-nocoes-sobre-medicamentos-para-atuacao-em-farmacias#turma-9900401113
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Noções sobre Medicamentos para Atuação em Farmácias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270205-1118668511@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Último dia de inscrição: Segurança do Trabalho para o eSocial
+DESCRIPTION:Senac Lapa Tito\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-seguranca-do-trabalho-para-o-esocial#turma-9900404559
+URL:https://www.sp.senac.br/cursos-livres/curso-de-seguranca-do-trabalho-para-o-esocial#turma-9900404559
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Segurança do Trabalho para o eSocial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-346245671@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Noções de língua portuguesa aplicada à enfermagem
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f38e9eef-3666-4cb9-81bf-adefe67ab0ea?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-21e7d884-96e3-441f-baa6-32d222bbb085
+URL:https://cotec.go.gov.br/curso/f38e9eef-3666-4cb9-81bf-adefe67ab0ea?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-21e7d884-96e3-441f-baa6-32d222bbb085
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Noções de língua portuguesa aplicada à enfermagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

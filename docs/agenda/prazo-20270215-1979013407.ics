@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1979013407@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Nutrição Aplicada ao Exercício Físico
+DESCRIPTION:Senac São Bernardo do Campo\, São Bernardo do Campo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-nutricao-aplicada-ao-exercicio-fisico#turma-9900400943
+URL:https://www.sp.senac.br/cursos-livres/curso-de-nutricao-aplicada-ao-exercicio-fisico#turma-9900400943
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Nutrição Aplicada ao Exercício Físico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

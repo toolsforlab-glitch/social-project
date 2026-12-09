@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-855311919@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Auxiliar da Qualidade em Laboratórios
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/auxiliar-da-qualidade-em-laboratorios/112744#escola-110-2027-01-27-3c0a6d
+URL:https://www.sp.senai.br/curso/auxiliar-da-qualidade-em-laboratorios/112744#escola-110-2027-01-27-3c0a6d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar da Qualidade em Laboratórios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

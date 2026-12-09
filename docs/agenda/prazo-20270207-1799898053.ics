@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270207-1799898053@cursos-gratuitos
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Último dia de inscrição: Bombeiro Civil
+DESCRIPTION:Senac Itapira\, Itapira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bombeiro-civil#turma-9900401127
+URL:https://www.sp.senac.br/cursos-livres/curso-de-bombeiro-civil#turma-9900401127
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bombeiro Civil
+END:VALARM
+END:VEVENT
+END:VCALENDAR

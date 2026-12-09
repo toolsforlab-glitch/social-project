@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-409168811@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Arquitetura e Interiores Digitais com Inteligência Artificial
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-arquitetura-e-interiores-digitais-com-inteligencia-artificial#turma-9900396047
+URL:https://www.sp.senac.br/cursos-livres/curso-de-arquitetura-e-interiores-digitais-com-inteligencia-artificial#turma-9900396047
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Arquitetura e Interiores Digitais com Inteligência Artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-356088950@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Massagem com Óleos
+DESCRIPTION:Senac Tatuapé Cel. Luís Americano\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-massagem-com-oleos#turma-9900396627
+URL:https://www.sp.senac.br/cursos-livres/curso-de-massagem-com-oleos#turma-9900396627
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagem com Óleos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

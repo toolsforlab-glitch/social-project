@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1878176450@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Suporte Básico de Vida: novas diretrizes
+DESCRIPTION:Senac Americana\, Americana. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-suporte-basico-de-vida-novas-diretrizes#turma-9900396404
+URL:https://www.sp.senac.br/cursos-livres/curso-de-suporte-basico-de-vida-novas-diretrizes#turma-9900396404
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Suporte Básico de Vida: novas diretrizes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

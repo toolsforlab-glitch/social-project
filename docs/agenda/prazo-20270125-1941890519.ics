@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1941890519@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Técnico em Publicidade
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-publicidade-presencial-ead#turma-9900393475
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-publicidade-presencial-ead#turma-9900393475
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Publicidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

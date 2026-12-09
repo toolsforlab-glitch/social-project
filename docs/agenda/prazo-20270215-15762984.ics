@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-15762984@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Assistente de Arte
+DESCRIPTION:Senac Americana\, Americana. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-arte#turma-9900401132
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-arte#turma-9900401132
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Arte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1729978402@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Letramento Racial para Educadores
+DESCRIPTION:Senac Catanduva\, Catanduva. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-letramento-racial-para-educadores#turma-9900394978
+URL:https://www.sp.senac.br/cursos-livres/curso-de-letramento-racial-para-educadores#turma-9900394978
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Letramento Racial para Educadores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

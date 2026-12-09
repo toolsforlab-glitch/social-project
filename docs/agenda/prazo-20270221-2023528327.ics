@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-2023528327@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Diferenças e Aplicações Culinárias dos Alimentos Funcionais Orgânicos e Transgênicos
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-diferencas-e-aplicacoes-culinarias-dos-alimentos-funcionais-organicos-e-transgenicos#turma-9900402601
+URL:https://www.sp.senac.br/cursos-livres/curso-de-diferencas-e-aplicacoes-culinarias-dos-alimentos-funcionais-organicos-e-transgenicos#turma-9900402601
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Diferenças e Aplicações Culinárias dos Alimentos Funcionais Orgânicos e Transgênicos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

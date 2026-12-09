@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-1323097594@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Nutrição em Hospitais - gastronomia como diferencial
+DESCRIPTION:Senac São Carlos\, São Carlos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-nutricao-em-hospitais-gastronomia-como-diferencial#turma-9900396467
+URL:https://www.sp.senac.br/cursos-livres/curso-de-nutricao-em-hospitais-gastronomia-como-diferencial#turma-9900396467
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Nutrição em Hospitais - gastronomia como diferencial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

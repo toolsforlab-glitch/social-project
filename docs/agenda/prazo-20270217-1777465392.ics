@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-1777465392@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Pedras Quentes e Pindas
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-pedras-quentes-e-pindas#turma-9900394750
+URL:https://www.sp.senac.br/cursos-livres/curso-de-pedras-quentes-e-pindas#turma-9900394750
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pedras Quentes e Pindas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

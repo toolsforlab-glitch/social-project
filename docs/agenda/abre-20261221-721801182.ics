@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261221-721801182@cursos-gratuitos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Abre a inscrição: Técnico em Edificações integrado ao ensino médio (EJA-EPT) – IFB Campus Samambaia
+DESCRIPTION:Samambaia. A inscrição abre hoje. Confirme na página oficial: https://www.ifb.edu.br/samambaia/49122-curso-tecnico-em-edificacoes-eja-ept-2027
+URL:https://www.ifb.edu.br/samambaia/49122-curso-tecnico-em-edificacoes-eja-ept-2027
+END:VEVENT
+END:VCALENDAR

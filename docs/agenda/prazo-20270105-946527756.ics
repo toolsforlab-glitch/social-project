@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-946527756@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Inclusão social e laboral das pessoas com deficiência intelectual ou transtorno do espectro autista
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/inclusao-social-e-laboral-das-pessoas-com-deficiencia-intelectual-ou-transtorno-do-espectro-autista
+URL:https://www.escolavirtual.gov.br/cursos/inclusao-social-e-laboral-das-pessoas-com-deficiencia-intelectual-ou-transtorno-do-espectro-autista
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inclusão social e laboral das pessoas com deficiência intelectual ou transtorno do espectro autista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

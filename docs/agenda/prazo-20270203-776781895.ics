@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270203-776781895@cursos-gratuitos
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Último dia de inscrição: Inteligência Artificial Aplicada aos Processos de RH
+DESCRIPTION:Senac Franca\, Franca. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-aos-processos-de-rh#turma-9900405565
+URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-aos-processos-de-rh#turma-9900405565
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial Aplicada aos Processos de RH
+END:VALARM
+END:VEVENT
+END:VCALENDAR

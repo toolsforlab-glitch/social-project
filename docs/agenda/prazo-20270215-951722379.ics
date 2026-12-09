@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-951722379@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Estratégias para a Elaboração do Programa de Gerenciamento de Riscos - PGR
+DESCRIPTION:Senac Bauru\, Bauru. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-estrategias-para-a-elaboracao-do-programa-de-gerenciamento-de-riscos-pgr#turma-9900401552
+URL:https://www.sp.senac.br/cursos-livres/curso-de-estrategias-para-a-elaboracao-do-programa-de-gerenciamento-de-riscos-pgr#turma-9900401552
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Estratégias para a Elaboração do Programa de Gerenciamento de Riscos - PGR
+END:VALARM
+END:VEVENT
+END:VCALENDAR

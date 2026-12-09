@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-250594048@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: AutoCAD 2D Aplicado à Construção Civil
+DESCRIPTION:SENAI São Caetano do Sul – Boa Vista\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/autocad-2d-aplicado-a-construcao-civil/108947#escola-123-2027-02-17-50955f
+URL:https://www.sp.senai.br/curso/autocad-2d-aplicado-a-construcao-civil/108947#escola-123-2027-02-17-50955f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: AutoCAD 2D Aplicado à Construção Civil
+END:VALARM
+END:VEVENT
+END:VCALENDAR

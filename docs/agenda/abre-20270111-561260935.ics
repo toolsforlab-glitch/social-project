@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270111-561260935@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede municipal de São Luís
+DESCRIPTION:São Luís. A inscrição abre hoje. Confirme na página oficial: https://www.saoluis.ma.gov.br/portal/noticias/0/3/3925/matriculas-2027-prefeitura-de-sao-luis-abre-periodo-de-inscricoes-para-creches-escolas-de-tempo-integral-e-publico-prioritario/
+URL:https://www.saoluis.ma.gov.br/portal/noticias/0/3/3925/matriculas-2027-prefeitura-de-sao-luis-abre-periodo-de-inscricoes-para-creches-escolas-de-tempo-integral-e-publico-prioritario/
+END:VEVENT
+END:VCALENDAR

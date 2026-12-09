@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270211-493186858@cursos-gratuitos
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Último dia de inscrição: Liderança para Novos Líderes
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-lideranca-para-novos-lideres#turma-9900398394
+URL:https://www.sp.senac.br/cursos-livres/curso-de-lideranca-para-novos-lideres#turma-9900398394
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Liderança para Novos Líderes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

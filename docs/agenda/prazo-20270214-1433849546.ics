@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1433849546@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Turismo Gastronômico: cultura\, roteiros e experiências
+DESCRIPTION:Senac Jundiaí\, Jundiaí. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-turismo-gastronomico-cultura-roteiros-e-experiencias#turma-9900405782
+URL:https://www.sp.senac.br/cursos-livres/curso-de-turismo-gastronomico-cultura-roteiros-e-experiencias#turma-9900405782
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Turismo Gastronômico: cultura\, roteiros e experiências
+END:VALARM
+END:VEVENT
+END:VCALENDAR

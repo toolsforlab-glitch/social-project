@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1547344561@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Manipulação de Fórmulas Veterinárias para Cães e Gatos
+DESCRIPTION:Senac Barretos\, Barretos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-manipulacao-de-formulas-veterinarias-para-caes-e-gatos#turma-9900400692
+URL:https://www.sp.senac.br/cursos-livres/curso-de-manipulacao-de-formulas-veterinarias-para-caes-e-gatos#turma-9900400692
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manipulação de Fórmulas Veterinárias para Cães e Gatos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-810012662@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas
+DESCRIPTION:SENAI São Paulo – Vila Alpina\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/gestao-de-energia-e-eficiencia-energetica-para-pequenas-e-medias-empresas/111044#escola-102-2027-01-21-6c4da2
+URL:https://www.sp.senai.br/curso/gestao-de-energia-e-eficiencia-energetica-para-pequenas-e-medias-empresas/111044#escola-102-2027-01-21-6c4da2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1159624180@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Atração\, seleção\, retenção de talentos
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f68be8cb-86fd-4c7e-a729-d50af05337f1?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ad709b37-23a6-4425-95de-a78fb52890f9
+URL:https://cotec.go.gov.br/curso/f68be8cb-86fd-4c7e-a729-d50af05337f1?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ad709b37-23a6-4425-95de-a78fb52890f9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atração\, seleção\, retenção de talentos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

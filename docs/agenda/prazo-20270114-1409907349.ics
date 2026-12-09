@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1409907349@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Fotografia Jornalística e Documental
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-fotografia-jornalistica-e-documental#turma-9900393246
+URL:https://www.sp.senac.br/cursos-livres/curso-de-fotografia-jornalistica-e-documental#turma-9900393246
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fotografia Jornalística e Documental
+END:VALARM
+END:VEVENT
+END:VCALENDAR

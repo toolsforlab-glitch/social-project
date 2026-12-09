@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-993619816@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA EPT) – IFMS Campus Aquidauana
+DESCRIPTION:Aquidauana. Inscreva-se até hoje. Confirme na página oficial: https://selecao.ifms.edu.br/perfil/estudantes/edital-73-2026-eja-ept-2027-semestre-1-e-2
+URL:https://selecao.ifms.edu.br/perfil/estudantes/edital-73-2026-eja-ept-2027-semestre-1-e-2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA EPT) – IFMS Campus Aquidauana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

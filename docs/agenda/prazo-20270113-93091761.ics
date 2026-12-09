@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-93091761@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Operador de Caixa
+DESCRIPTION:Projeto Thallita – Associação Esperança e Vida Av. Djalma Fragoso de Alencar\, nº 15 – Petrópolis - Maceió/AL.\, Maceió. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#operador-de-caixa-13-00-17-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#operador-de-caixa-13-00-17-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Operador de Caixa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

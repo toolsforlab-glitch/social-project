@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270105-600706195@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Abre a inscrição: Pré-matrícula 2027 na EJA da rede estadual do Amapá
+DESCRIPTION:Todo o estado do Amapá. A inscrição abre hoje. Confirme na página oficial: https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos
+URL:https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos
+END:VEVENT
+END:VCALENDAR

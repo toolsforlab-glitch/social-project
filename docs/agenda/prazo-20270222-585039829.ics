@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-585039829@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Técnico em Logística
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-logistica-presencial-ead#turma-9900401589
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-logistica-presencial-ead#turma-9900401589
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Logística
+END:VALARM
+END:VEVENT
+END:VCALENDAR

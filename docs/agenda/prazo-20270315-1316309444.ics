@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270315-1316309444@cursos-gratuitos
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Último dia de inscrição: Soldador Mecânico
+DESCRIPTION:SENAI Três Rios\, Três Rios. Inscreva-se até hoje. Confirme na página oficial: https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#soldador-mecanico-2027-03-15-noite-senai-tres-rios
+URL:https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#soldador-mecanico-2027-03-15-noite-senai-tres-rios
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Soldador Mecânico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

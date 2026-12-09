@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-948393479@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Iluminação Fotográfica com Flash
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-iluminacao-fotografica-com-flash#turma-9900398489
+URL:https://www.sp.senac.br/cursos-livres/curso-de-iluminacao-fotografica-com-flash#turma-9900398489
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Iluminação Fotográfica com Flash
+END:VALARM
+END:VEVENT
+END:VCALENDAR

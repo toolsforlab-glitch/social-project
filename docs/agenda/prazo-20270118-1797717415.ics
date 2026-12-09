@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-1797717415@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Pedras Quentes e Pindas
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-pedras-quentes-e-pindas#turma-9900402122
+URL:https://www.sp.senac.br/cursos-livres/curso-de-pedras-quentes-e-pindas#turma-9900402122
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pedras Quentes e Pindas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

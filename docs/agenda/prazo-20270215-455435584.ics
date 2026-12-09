@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-455435584@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Soluções de Inteligência Artificial Generativa utilizando serviços AWS
+DESCRIPTION:SENAI São Caetano do Sul – Boa Vista\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/solucoes-de-inteligencia-artificial-generativa-utilizando-servicos-aws/111904#escola-123-2027-02-16-8636b1
+URL:https://www.sp.senai.br/curso/solucoes-de-inteligencia-artificial-generativa-utilizando-servicos-aws/111904#escola-123-2027-02-16-8636b1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Soluções de Inteligência Artificial Generativa utilizando serviços AWS
+END:VALARM
+END:VEVENT
+END:VCALENDAR

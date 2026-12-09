@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-641224640@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Trade Marketing com Base em Estratégias de Canais de Distribuição Física e Virtual
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-trade-marketing-com-base-em-estrategias-de-canais-de-distribuicao-fisica-e-virtual#turma-9900394728
+URL:https://www.sp.senac.br/cursos-livres/curso-de-trade-marketing-com-base-em-estrategias-de-canais-de-distribuicao-fisica-e-virtual#turma-9900394728
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Trade Marketing com Base em Estratégias de Canais de Distribuição Física e Virtual
+END:VALARM
+END:VEVENT
+END:VCALENDAR

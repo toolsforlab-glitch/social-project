@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1214565440@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Neonatologia: assistência de enfermagem e novas tecnologias aplicadas ao cuidado
+DESCRIPTION:Senac Bebedouro\, Bebedouro. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-neonatologia-assistencia-de-enfermagem-e-novas-tecnologias-aplicadas-ao-cuidado#turma-9900400298
+URL:https://www.sp.senac.br/cursos-livres/curso-de-neonatologia-assistencia-de-enfermagem-e-novas-tecnologias-aplicadas-ao-cuidado#turma-9900400298
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Neonatologia: assistência de enfermagem e novas tecnologias aplicadas ao cuidado
+END:VALARM
+END:VEVENT
+END:VCALENDAR

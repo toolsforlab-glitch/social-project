@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270101-1404722328@cursos-gratuitos
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Último dia de inscrição: Cuidador de Idoso
+DESCRIPTION:Senac Curitiba - Centro\, Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700143
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700143
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cuidador de Idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

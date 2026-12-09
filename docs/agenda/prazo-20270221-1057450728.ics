@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1057450728@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: BIM - Revit essencial
+DESCRIPTION:Senac Santana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900395713
+URL:https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900395713
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: BIM - Revit essencial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

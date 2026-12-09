@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270223-1586741063@cursos-gratuitos
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Último dia de inscrição: Instrutores de Treinamento e Desenvolvimento
+DESCRIPTION:Senac Penha\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-instrutores-de-treinamento-e-desenvolvimento#turma-9900405867
+URL:https://www.sp.senac.br/cursos-livres/curso-de-instrutores-de-treinamento-e-desenvolvimento#turma-9900405867
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instrutores de Treinamento e Desenvolvimento
+END:VALARM
+END:VEVENT
+END:VCALENDAR

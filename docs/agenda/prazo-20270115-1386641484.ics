@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1386641484@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Captação de Vídeos com DSLR ou Mirrorless
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-captacao-de-videos-com-dslr-ou-mirrorless#turma-9900393264
+URL:https://www.sp.senac.br/cursos-livres/curso-de-captacao-de-videos-com-dslr-ou-mirrorless#turma-9900393264
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Captação de Vídeos com DSLR ou Mirrorless
+END:VALARM
+END:VEVENT
+END:VCALENDAR

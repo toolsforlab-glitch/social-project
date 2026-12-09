@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-536263033@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Bem-estar e Saúde Mental em Gestão de Pessoas
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bem-estar-e-saude-mental-em-gestao-de-pessoas#turma-9900402712
+URL:https://www.sp.senac.br/cursos-livres/curso-de-bem-estar-e-saude-mental-em-gestao-de-pessoas#turma-9900402712
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bem-estar e Saúde Mental em Gestão de Pessoas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

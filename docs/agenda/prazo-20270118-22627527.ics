@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-22627527@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Comunicação e Feedback Eficaz
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-comunicacao-e-feedback-eficaz#turma-9900392520
+URL:https://www.sp.senac.br/cursos-livres/curso-de-comunicacao-e-feedback-eficaz#turma-9900392520
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comunicação e Feedback Eficaz
+END:VALARM
+END:VEVENT
+END:VCALENDAR

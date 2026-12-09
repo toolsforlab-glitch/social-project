@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1147003184@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Recrutamento e Seleção por Competências
+DESCRIPTION:Senac Barretos\, Barretos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-recrutamento-e-selecao-por-competencias#turma-9900399647
+URL:https://www.sp.senac.br/cursos-livres/curso-de-recrutamento-e-selecao-por-competencias#turma-9900399647
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Recrutamento e Seleção por Competências
+END:VALARM
+END:VEVENT
+END:VCALENDAR

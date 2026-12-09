@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-73899611@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Mediação de Conflitos
+DESCRIPTION:Senac Franca\, Franca. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-mediacao-de-conflitos#turma-9900397179
+URL:https://www.sp.senac.br/cursos-livres/curso-de-mediacao-de-conflitos#turma-9900397179
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mediação de Conflitos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

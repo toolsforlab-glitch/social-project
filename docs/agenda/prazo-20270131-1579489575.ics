@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1579489575@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Programa Educação para o Trabalho - trampolim
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-programa-educacao-para-o-trabalho-trampolim#turma-9900405777
+URL:https://www.sp.senac.br/cursos-livres/curso-de-programa-educacao-para-o-trabalho-trampolim#turma-9900405777
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programa Educação para o Trabalho - trampolim
+END:VALARM
+END:VEVENT
+END:VCALENDAR

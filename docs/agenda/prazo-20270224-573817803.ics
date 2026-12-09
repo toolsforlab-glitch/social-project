@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270224-573817803@cursos-gratuitos
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Último dia de inscrição: Gamificação na Educação
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-gamificacao-na-educacao#turma-9900405779
+URL:https://www.sp.senac.br/cursos-livres/curso-de-gamificacao-na-educacao#turma-9900405779
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gamificação na Educação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

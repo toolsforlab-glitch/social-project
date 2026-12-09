@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270614-408197076@cursos-gratuitos
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Último dia de inscrição: Fundamentos de Inteligência Artificial e Análise de Dados
+DESCRIPTION:SENAI São Paulo – Pirituba\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/fundamentos-de-inteligencia-artificial-e-analise-de-dados/112650#escola-163-2027-06-15-e3c50f
+URL:https://www.sp.senai.br/curso/fundamentos-de-inteligencia-artificial-e-analise-de-dados/112650#escola-163-2027-06-15-e3c50f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fundamentos de Inteligência Artificial e Análise de Dados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

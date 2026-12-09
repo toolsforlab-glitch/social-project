@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261213-1058954823@cursos-gratuitos
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede estadual do Rio Grande do Sul (2.ª chamada\, ensino fundamental e médio)
+DESCRIPTION:Todo o estado do Rio Grande do Sul. A inscrição abre hoje. Confirme na página oficial: https://escola.rs.gov.br/matriculas
+URL:https://escola.rs.gov.br/matriculas
+END:VEVENT
+END:VCALENDAR

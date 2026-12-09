@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-600706195@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: Pré-matrícula 2027 na EJA da rede estadual do Amapá
+DESCRIPTION:Todo o estado do Amapá. Inscreva-se até hoje. Confirme na página oficial: https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos
+URL:https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pré-matrícula 2027 na EJA da rede estadual do Amapá
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261213-516633812@cursos-gratuitos
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Último dia de inscrição: Infraestrutura para Eletromobilidade - Tecnologias e Aplicações
+DESCRIPTION:SENAI Valinhos – Vila Santo Antonio\, Valinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/infraestrutura-para-eletromobilidade-tecnologias-e-aplicacoes/111153#escola-564-2026-12-14-83f169
+URL:https://www.sp.senai.br/curso/infraestrutura-para-eletromobilidade-tecnologias-e-aplicacoes/111153#escola-564-2026-12-14-83f169
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Infraestrutura para Eletromobilidade - Tecnologias e Aplicações
+END:VALARM
+END:VEVENT
+END:VCALENDAR

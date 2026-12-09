@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1951888935@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Técnico em Design Gráfico
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-design-grafico#turma-9900393366
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-design-grafico#turma-9900393366
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Design Gráfico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

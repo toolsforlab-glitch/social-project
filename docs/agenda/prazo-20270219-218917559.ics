@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-218917559@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Administração de Contas a Pagar\, Receber e Tesouraria
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-administracao-de-contas-a-pagar-receber-e-tesouraria#turma-9900394096
+URL:https://www.sp.senac.br/cursos-livres/curso-de-administracao-de-contas-a-pagar-receber-e-tesouraria#turma-9900394096
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Administração de Contas a Pagar\, Receber e Tesouraria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

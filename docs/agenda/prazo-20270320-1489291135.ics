@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270320-1489291135@cursos-gratuitos
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Último dia de inscrição: Técnicas de Petiscos e Comida de Boteco
+DESCRIPTION:Senac Medianeira\, Medianeira. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=36&tc=202700025
+URL:https://www.pr.senac.br/cursos/?uep=36&tc=202700025
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Petiscos e Comida de Boteco
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1553160602@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Aplicabilidade dos Protocolos de Acolhimento e Classificação de Risco nos Serviços de Urgência e Emergência
+DESCRIPTION:Senac Araçatuba\, Araçatuba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-aplicabilidade-dos-protocolos-de-acolhimento-e-classificacao-de-risco-nos-servicos-de-urgencia-e-emergencia#turma-9900406188
+URL:https://www.sp.senac.br/cursos-livres/curso-de-aplicabilidade-dos-protocolos-de-acolhimento-e-classificacao-de-risco-nos-servicos-de-urgencia-e-emergencia#turma-9900406188
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aplicabilidade dos Protocolos de Acolhimento e Classificação de Risco nos Serviços de Urgência e Emergência
+END:VALARM
+END:VEVENT
+END:VCALENDAR

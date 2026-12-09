@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270127-1337972270@cursos-gratuitos
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Último dia de inscrição: Horta Orgânica Caseira
+DESCRIPTION:Senac São José dos Campos\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-horta-organica-caseira#turma-9900395201
+URL:https://www.sp.senac.br/cursos-livres/curso-de-horta-organica-caseira#turma-9900395201
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Horta Orgânica Caseira
+END:VALARM
+END:VEVENT
+END:VCALENDAR

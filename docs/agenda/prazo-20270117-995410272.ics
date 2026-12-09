@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-995410272@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Decoração de Interiores Residenciais
+DESCRIPTION:Senac Santana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-decoracao-de-interiores-residenciais#turma-9900398246
+URL:https://www.sp.senac.br/cursos-livres/curso-de-decoracao-de-interiores-residenciais#turma-9900398246
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Decoração de Interiores Residenciais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

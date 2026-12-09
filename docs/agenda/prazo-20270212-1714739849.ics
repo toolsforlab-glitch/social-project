@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1714739849@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Atendimento à Parada Cardiorrespiratória: protocolos e diretrizes
+DESCRIPTION:Senac São Carlos\, São Carlos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-atendimento-a-parada-cardiorrespiratoria-protocolos-e-diretrizes#turma-9900399349
+URL:https://www.sp.senac.br/cursos-livres/curso-de-atendimento-a-parada-cardiorrespiratoria-protocolos-e-diretrizes#turma-9900399349
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atendimento à Parada Cardiorrespiratória: protocolos e diretrizes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

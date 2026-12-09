@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1296073536@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Boas Práticas de Laboratório - BPL
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/boas-praticas-de-laboratorio-bpl/112681#escola-110-2027-01-26-5fd7c7
+URL:https://www.sp.senai.br/curso/boas-praticas-de-laboratorio-bpl/112681#escola-110-2027-01-26-5fd7c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Boas Práticas de Laboratório - BPL
+END:VALARM
+END:VEVENT
+END:VCALENDAR

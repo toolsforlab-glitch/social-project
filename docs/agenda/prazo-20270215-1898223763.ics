@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1898223763@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Branded Content como Estratégia de Comunicação
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-branded-content-como-estrategia-de-comunicacao#turma-9900400319
+URL:https://www.sp.senac.br/cursos-livres/curso-de-branded-content-como-estrategia-de-comunicacao#turma-9900400319
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Branded Content como Estratégia de Comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270223-660159952@cursos-gratuitos
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Último dia de inscrição: Pintor Industrial - Rolo e Trincha
+DESCRIPTION:SENAI Niterói\, Niterói. Inscreva-se até hoje. Confirme na página oficial: https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#pintor-industrial-rolo-e-trincha-2027-02-23-tarde-senai-niteroi
+URL:https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#pintor-industrial-rolo-e-trincha-2027-02-23-tarde-senai-niteroi
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pintor Industrial - Rolo e Trincha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1597688864@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Depilador
+DESCRIPTION:Senac Irati\, Irati. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=17&tc=202700010
+URL:https://www.pr.senac.br/cursos/?uep=17&tc=202700010
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Depilador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

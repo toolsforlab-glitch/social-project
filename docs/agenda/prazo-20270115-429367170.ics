@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-429367170@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Arquitetura e Interiores Digitais com Inteligência Artificial
+DESCRIPTION:Senac Lapa Tito\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-arquitetura-e-interiores-digitais-com-inteligencia-artificial#turma-9900402066
+URL:https://www.sp.senac.br/cursos-livres/curso-de-arquitetura-e-interiores-digitais-com-inteligencia-artificial#turma-9900402066
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Arquitetura e Interiores Digitais com Inteligência Artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

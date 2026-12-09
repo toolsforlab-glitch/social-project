@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-1092477794@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Adobe Illustrator
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/adobe-illustrator/102717#escola-134-2027-03-02-bf8438
+URL:https://www.sp.senai.br/curso/adobe-illustrator/102717#escola-134-2027-03-02-bf8438
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Adobe Illustrator
+END:VALARM
+END:VEVENT
+END:VCALENDAR

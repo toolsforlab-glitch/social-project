@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-870153492@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Modelagem e Costura para Iniciantes
+DESCRIPTION:Senac Jundiaí\, Jundiaí. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-modelagem-e-costura-para-iniciantes#turma-9900405613
+URL:https://www.sp.senac.br/cursos-livres/curso-de-modelagem-e-costura-para-iniciantes#turma-9900405613
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem e Costura para Iniciantes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

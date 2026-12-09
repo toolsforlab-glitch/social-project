@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270211-1390438344@cursos-gratuitos
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Último dia de inscrição: Fluxo de Caixa
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-fluxo-de-caixa#turma-9900401808
+URL:https://www.sp.senac.br/cursos-livres/curso-de-fluxo-de-caixa#turma-9900401808
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fluxo de Caixa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

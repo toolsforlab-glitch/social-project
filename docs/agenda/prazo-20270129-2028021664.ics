@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-2028021664@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Técnicas para Elevação de Alvenaria com Função Estrutural
+DESCRIPTION:SENAI Votuporanga – Jardim Santos Dumont\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/tecnicas-para-elevacao-de-alvenaria-com-funcao-estrutural/109042#escola-850-2027-01-30-11ee05
+URL:https://www.sp.senai.br/curso/tecnicas-para-elevacao-de-alvenaria-com-funcao-estrutural/109042#escola-850-2027-01-30-11ee05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Elevação de Alvenaria com Função Estrutural
+END:VALARM
+END:VEVENT
+END:VCALENDAR

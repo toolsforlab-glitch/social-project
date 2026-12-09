@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270312-1483215703@cursos-gratuitos
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Último dia de inscrição: Programação em Inteligência Artificial Generativa
+DESCRIPTION:SENAI São Paulo – Mooca\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/programacao-em-inteligencia-artificial-generativa/102695#escola-103-2027-03-13-f1de54
+URL:https://www.sp.senai.br/curso/programacao-em-inteligencia-artificial-generativa/102695#escola-103-2027-03-13-f1de54
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programação em Inteligência Artificial Generativa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

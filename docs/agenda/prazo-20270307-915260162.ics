@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-915260162@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Lógica de Programação com Arduíno
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/logica-de-programacao-com-arduino/87471#escola-134-2027-03-08-a73e0e
+URL:https://www.sp.senai.br/curso/logica-de-programacao-com-arduino/87471#escola-134-2027-03-08-a73e0e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Lógica de Programação com Arduíno
+END:VALARM
+END:VEVENT
+END:VCALENDAR

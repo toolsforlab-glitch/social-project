@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-2067701849@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Marketing: ferramentas\, modelos e estratégias para a inovação
+DESCRIPTION:Senac Santana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-marketing-ferramentas-modelos-e-estrategias-para-a-inovacao#turma-9900405213
+URL:https://www.sp.senac.br/cursos-livres/curso-de-marketing-ferramentas-modelos-e-estrategias-para-a-inovacao#turma-9900405213
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing: ferramentas\, modelos e estratégias para a inovação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

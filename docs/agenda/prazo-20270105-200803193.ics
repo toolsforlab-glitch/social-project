@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-200803193@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Chocolataria: técnicas e preparos
+DESCRIPTION:Senac Bebedouro\, Bebedouro. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-chocolataria-tecnicas-e-preparos#turma-9900394100
+URL:https://www.sp.senac.br/cursos-livres/curso-de-chocolataria-tecnicas-e-preparos#turma-9900394100
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Chocolataria: técnicas e preparos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

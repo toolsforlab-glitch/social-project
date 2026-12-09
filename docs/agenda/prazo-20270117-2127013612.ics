@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-2127013612@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Dinâmicas de Grupo com Foco em Competências
+DESCRIPTION:Senac Guaratinguetá\, Guaratinguetá. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-dinamicas-de-grupo-com-foco-em-competencias#turma-9900402182
+URL:https://www.sp.senac.br/cursos-livres/curso-de-dinamicas-de-grupo-com-foco-em-competencias#turma-9900402182
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Dinâmicas de Grupo com Foco em Competências
+END:VALARM
+END:VEVENT
+END:VCALENDAR

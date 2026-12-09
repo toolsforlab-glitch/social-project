@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270205-620570231@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Último dia de inscrição: Vagas remanescentes: cursos técnicos subsequentes a distância (polos Buerarema\, Camacã\, Itacaré e Uruçuca)
+DESCRIPTION:Buerarema\, Camacã\, Itacaré\, Uruçuca. Inscreva-se até hoje. Confirme na página oficial: https://ifbaiano.edu.br/portal/campus-urucuca-oferta-209-vagas-remanescentes-em-cursos-subsequentes-a-distancia-para-ingresso-em-2027/
+URL:https://ifbaiano.edu.br/portal/campus-urucuca-oferta-209-vagas-remanescentes-em-cursos-subsequentes-a-distancia-para-ingresso-em-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Vagas remanescentes: cursos técnicos subsequentes a distância (polos Buerarema\, Camacã\, Itacaré e Uruçuca)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

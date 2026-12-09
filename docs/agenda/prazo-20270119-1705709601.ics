@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-1705709601@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Eletricista de Manutenção Industrial
+DESCRIPTION:SENAI Sertãozinho – Conj. Hab. Dr. Walter Antônio de Pádua Becker\, Sertãozinho. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/eletricista-de-manutencao-industrial/108283#escola-661-2027-01-20-41f7c8
+URL:https://www.sp.senai.br/curso/eletricista-de-manutencao-industrial/108283#escola-661-2027-01-20-41f7c8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista de Manutenção Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

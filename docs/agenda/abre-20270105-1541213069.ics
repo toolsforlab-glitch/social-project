@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270105-1541213069@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Abre a inscrição: Pré-matrícula 2027 na EJA da rede municipal de Macapá
+DESCRIPTION:Macapá. A inscrição abre hoje. Confirme na página oficial: https://agencia.macapa.ap.gov.br/pre-matricula-da-rede-municipal-de-macapa-para-2027-comeca-em-dezembro-veja-calendario/
+URL:https://agencia.macapa.ap.gov.br/pre-matricula-da-rede-municipal-de-macapa-para-2027-comeca-em-dezembro-veja-calendario/
+END:VEVENT
+END:VCALENDAR

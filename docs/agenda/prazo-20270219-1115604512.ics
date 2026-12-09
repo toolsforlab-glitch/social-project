@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1115604512@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Avaliação para a Obtenção de AVCB e CLCB
+DESCRIPTION:Senac Limeira\, Limeira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-avaliacao-para-a-obtencao-de-avcb-e-clcb#turma-9900403418
+URL:https://www.sp.senac.br/cursos-livres/curso-de-avaliacao-para-a-obtencao-de-avcb-e-clcb#turma-9900403418
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Avaliação para a Obtenção de AVCB e CLCB
+END:VALARM
+END:VEVENT
+END:VCALENDAR

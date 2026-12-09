@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270302-1088908963@cursos-gratuitos
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Último dia de inscrição: Atitude Empreendedora
+DESCRIPTION:Senac São Mateus do Sul\, São Mateus do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=29&tc=202700024
+URL:https://www.pr.senac.br/cursos/?uep=29&tc=202700024
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atitude Empreendedora
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-880726505@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Edital nº 43/2026 - Processo Seletivo Simplificado para ingresso em 2027/1 do curso Técnico em Agropecuária na modalidade subsequente ao Ensino Médio para o Campus Araguatins\,
+DESCRIPTION:Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.ifto.edu.br/araguatins/campus-araguatins/seletivos/edital-no-43-2026-processo-seletivo-simplificado-para-ingresso-em-2027-1-do-curso-tecnico-em-agropecuaria-na-modalidade-subsequente-ao-ensino-medio-para-o-campus-araguatins
+URL:https://www.ifto.edu.br/araguatins/campus-araguatins/seletivos/edital-no-43-2026-processo-seletivo-simplificado-para-ingresso-em-2027-1-do-curso-tecnico-em-agropecuaria-na-modalidade-subsequente-ao-ensino-medio-para-o-campus-araguatins
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Edital nº 43/2026 - Processo Seletivo Simplificado para ingresso em 2027/1 do curso Técnico em Agropecuária na modalidade subsequente ao Ensino Médio para o Campus Araguatins\,
+END:VALARM
+END:VEVENT
+END:VCALENDAR

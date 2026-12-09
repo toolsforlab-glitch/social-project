@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1449525027@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Preparo de Pizzas
+DESCRIPTION:Senac Francisco Beltrão\, Francisco Beltrão. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=16&tc=202700015
+URL:https://www.pr.senac.br/cursos/?uep=16&tc=202700015
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Pizzas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

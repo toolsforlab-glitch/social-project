@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-1416781573@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Pizzas Artesanais
+DESCRIPTION:Senac Bebedouro\, Bebedouro. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-pizzas-artesanais#turma-9900394173
+URL:https://www.sp.senac.br/cursos-livres/curso-de-pizzas-artesanais#turma-9900394173
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pizzas Artesanais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

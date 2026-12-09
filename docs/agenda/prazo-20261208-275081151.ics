@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261208-275081151@cursos-gratuitos
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Último dia de inscrição: Recepcionista em Meios de Hospedagem
+DESCRIPTION:Coordenadoria Estratégica de Educação Profissional - CEEP Endereço: Av. Serzedelo Corrêa\, n. 279 – Nazaré\, Belém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/belem/3/996268#recepcionista-em-meios-de-hospedagem-2026-12-09
+URL:https://www.pa.senac.br/psg/selecao/detalhar/belem/3/996268#recepcionista-em-meios-de-hospedagem-2026-12-09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Recepcionista em Meios de Hospedagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

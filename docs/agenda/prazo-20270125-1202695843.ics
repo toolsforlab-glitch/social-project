@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1202695843@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Alongamento de Unhas
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-alongamento-de-unhas#turma-9900401061
+URL:https://www.sp.senac.br/cursos-livres/curso-de-alongamento-de-unhas#turma-9900401061
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Alongamento de Unhas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

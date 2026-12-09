@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-781859817@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Relatório Analítico e o Monitoramento da Saúde do Trabalhador
+DESCRIPTION:Senac Jabaquara\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-relatorio-analitico-e-o-monitoramento-da-saude-do-trabalhador#turma-9900396786
+URL:https://www.sp.senac.br/cursos-livres/curso-de-relatorio-analitico-e-o-monitoramento-da-saude-do-trabalhador#turma-9900396786
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Relatório Analítico e o Monitoramento da Saúde do Trabalhador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-699951189@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Auditoria Interna em Sistemas de Gestão de Meio Ambiente\, Segurança e Saúde Ocupacional\, Qualidade e Responsabilidade Social
+DESCRIPTION:Senac Sorocaba\, Sorocaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-auditoria-interna-em-sistemas-de-gestao-de-meio-ambiente-seguranca-e-saude-ocupacional-qualidade-e-responsabilidade-social#turma-9900393657
+URL:https://www.sp.senac.br/cursos-livres/curso-de-auditoria-interna-em-sistemas-de-gestao-de-meio-ambiente-seguranca-e-saude-ocupacional-qualidade-e-responsabilidade-social#turma-9900393657
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auditoria Interna em Sistemas de Gestão de Meio Ambiente\, Segurança e Saúde Ocupacional\, Qualidade e Responsabilidade Social
+END:VALARM
+END:VEVENT
+END:VCALENDAR

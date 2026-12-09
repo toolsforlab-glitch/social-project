@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-450000984@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Fabricação de Ovos de Páscoa
+DESCRIPTION:SENAI Santa Bárbara d´Oeste – Cidade Industrial\, Santa Bárbara d´Oeste. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/fabricacao-de-ovos-de-pascoa/105690#escola-514-2027-02-01-bb9f31
+URL:https://www.sp.senai.br/curso/fabricacao-de-ovos-de-pascoa/105690#escola-514-2027-02-01-bb9f31
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fabricação de Ovos de Páscoa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270402-360839837@cursos-gratuitos
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Último dia de inscrição: Planejamento e Controle da Manutenção
+DESCRIPTION:SENAI São Paulo – Pirituba\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/planejamento-e-controle-da-manutencao/110358#escola-163-2027-04-03-11ee05
+URL:https://www.sp.senai.br/curso/planejamento-e-controle-da-manutencao/110358#escola-163-2027-04-03-11ee05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Planejamento e Controle da Manutenção
+END:VALARM
+END:VEVENT
+END:VCALENDAR

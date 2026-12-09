@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-660448221@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Manutenção de Micro e Implantação de Rede Local
+DESCRIPTION:Senac Vila Prudente\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-manutencao-de-micro-e-implantacao-de-rede-local#turma-9900396076
+URL:https://www.sp.senac.br/cursos-livres/curso-de-manutencao-de-micro-e-implantacao-de-rede-local#turma-9900396076
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manutenção de Micro e Implantação de Rede Local
+END:VALARM
+END:VEVENT
+END:VCALENDAR

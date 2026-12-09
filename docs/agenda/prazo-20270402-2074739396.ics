@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270402-2074739396@cursos-gratuitos
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Último dia de inscrição: Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM
+DESCRIPTION:SENAI Mogi das Cruzes – Centro\, Mogi das Cruzes. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/inteligencia-artificial-aplicada-na-inspecao-de-edificacoes-por-meio-de-visao-computacional-e-bim/113038#escola-117-2027-04-03-f1de54
+URL:https://www.sp.senai.br/curso/inteligencia-artificial-aplicada-na-inspecao-de-edificacoes-por-meio-de-visao-computacional-e-bim/113038#escola-117-2027-04-03-f1de54
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM
+END:VALARM
+END:VEVENT
+END:VCALENDAR

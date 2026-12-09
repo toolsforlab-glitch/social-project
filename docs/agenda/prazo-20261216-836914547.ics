@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261216-836914547@cursos-gratuitos
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Último dia de inscrição: Pizzas Doces e Salgadas
+DESCRIPTION:Senac Iguatu\, Iguatu. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2026-10-249-pizzas-doces-e-salgadas/
+URL:https://psg.ce.senac.br/oportunidade/2026-10-249-pizzas-doces-e-salgadas/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pizzas Doces e Salgadas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

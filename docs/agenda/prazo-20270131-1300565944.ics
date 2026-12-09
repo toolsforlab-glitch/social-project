@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1300565944@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Construtor de Móveis por meio de Processos Convencionais
+DESCRIPTION:SENAI Votuporanga – Jardim Santos Dumont\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/construtor-de-moveis-por-meio-de-processos-convencionais/90339#escola-850-2027-02-01-3ad50a
+URL:https://www.sp.senai.br/curso/construtor-de-moveis-por-meio-de-processos-convencionais/90339#escola-850-2027-02-01-3ad50a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Construtor de Móveis por meio de Processos Convencionais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

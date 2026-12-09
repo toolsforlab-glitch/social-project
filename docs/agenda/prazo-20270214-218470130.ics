@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-218470130@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Hospitalidade e Excelência no Atendimento ao Cliente - turmas a partir de Janeiro de 2027
+DESCRIPTION:Senac Itapetininga\, Itapetininga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-hospitalidade-e-excelencia-no-atendimento-ao-cliente-turmas-a-partir-de-janeiro-de-2027#turma-9900403551
+URL:https://www.sp.senac.br/cursos-livres/curso-de-hospitalidade-e-excelencia-no-atendimento-ao-cliente-turmas-a-partir-de-janeiro-de-2027#turma-9900403551
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Hospitalidade e Excelência no Atendimento ao Cliente - turmas a partir de Janeiro de 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

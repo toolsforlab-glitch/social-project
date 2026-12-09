@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-293796718@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Como prevenir o assédio e a violência contra a mulher
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/como-prevenir-o-assedio-e-a-violencia-contra-a-mulher
+URL:https://www.escolavirtual.gov.br/cursos/como-prevenir-o-assedio-e-a-violencia-contra-a-mulher
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Como prevenir o assédio e a violência contra a mulher
+END:VALARM
+END:VEVENT
+END:VCALENDAR

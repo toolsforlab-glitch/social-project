@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-518099795@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Microsoft Power BI
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/microsoft-power-bi/102590#escola-110-2027-01-26-714978
+URL:https://www.sp.senai.br/curso/microsoft-power-bi/102590#escola-110-2027-01-26-714978
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Microsoft Power BI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

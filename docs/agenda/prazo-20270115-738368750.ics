@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-738368750@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Energia Solar Fotovoltaica - Tecnologias e Aplicações
+DESCRIPTION:SENAI São Paulo – Vila Alpina\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/energia-solar-fotovoltaica-tecnologias-e-aplicacoes/111140#escola-102-2027-01-16-d792ca
+URL:https://www.sp.senai.br/curso/energia-solar-fotovoltaica-tecnologias-e-aplicacoes/111140#escola-102-2027-01-16-d792ca
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Energia Solar Fotovoltaica - Tecnologias e Aplicações
+END:VALARM
+END:VEVENT
+END:VCALENDAR

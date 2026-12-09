@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261211-2109855368@cursos-gratuitos
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Último dia de inscrição: Inglês Básico Aplicado aos Serviços Turísticos
+DESCRIPTION:Senac – Centro de Educação Profissional Carlos Milito Rua Pedro Paulino\, nº 77 – Poço – Maceió/AL\, Maceió. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf#ingles-basico-aplicado-aos-servicos-turisticos-08-00-12-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf#ingles-basico-aplicado-aos-servicos-turisticos-08-00-12-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inglês Básico Aplicado aos Serviços Turísticos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

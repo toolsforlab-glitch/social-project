@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261209-1135017626@cursos-gratuitos
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Último dia de inscrição: Ferramentas de Planejamento e Gestão Empresarial
+DESCRIPTION:SENAC – Centro de Educação Profissional de Belém “Armando Martins Corrêa Pinto”. Endereço: Avenida Serzedelo Corrêa\, 279\, Nazaré - Belém – PA.\, Belém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/belem/3/250777#ferramentas-de-planejamento-e-gestao-empresarial-2026-12-09
+URL:https://www.pa.senac.br/psg/selecao/detalhar/belem/3/250777#ferramentas-de-planejamento-e-gestao-empresarial-2026-12-09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ferramentas de Planejamento e Gestão Empresarial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

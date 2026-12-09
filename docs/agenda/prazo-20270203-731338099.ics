@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270203-731338099@cursos-gratuitos
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Último dia de inscrição: Logística\, Marketing e Vendas
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-logistica-marketing-e-vendas#turma-9900403516
+URL:https://www.sp.senac.br/cursos-livres/curso-de-logistica-marketing-e-vendas#turma-9900403516
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Logística\, Marketing e Vendas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-276905021@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Cuidador de Idoso
+DESCRIPTION:Senac Irati\, Irati. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=17&tc=202700008
+URL:https://www.pr.senac.br/cursos/?uep=17&tc=202700008
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cuidador de Idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

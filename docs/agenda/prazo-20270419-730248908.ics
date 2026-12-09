@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270419-730248908@cursos-gratuitos
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Último dia de inscrição: Almoxarife
+DESCRIPTION:SENAI Vicente de Carvalho\, Rio de Janeiro. Inscreva-se até hoje. Confirme na página oficial: https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#almoxarife-2027-04-19-noite-senai-vicente-de-carvalho
+URL:https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#almoxarife-2027-04-19-noite-senai-vicente-de-carvalho
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Almoxarife
+END:VALARM
+END:VEVENT
+END:VCALENDAR

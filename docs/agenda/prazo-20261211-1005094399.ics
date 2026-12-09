@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261211-1005094399@cursos-gratuitos
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Último dia de inscrição: Operador de Computador
+DESCRIPTION:Senac – Centro de Educação Profissional Carlos Milito Rua Pedro Paulino\, nº 77 – Poço – Maceió/AL\, Maceió. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf#operador-de-computador-13-00-17-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf#operador-de-computador-13-00-17-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Operador de Computador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

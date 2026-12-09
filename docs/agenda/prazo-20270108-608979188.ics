@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-608979188@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Autodesenvolvimento para a Autonomia e a Aprendizagem Contínua
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-autodesenvolvimento-para-a-autonomia-e-a-aprendizagem-continua#turma-9900402420
+URL:https://www.sp.senac.br/cursos-livres/curso-de-autodesenvolvimento-para-a-autonomia-e-a-aprendizagem-continua#turma-9900402420
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Autodesenvolvimento para a Autonomia e a Aprendizagem Contínua
+END:VALARM
+END:VEVENT
+END:VCALENDAR

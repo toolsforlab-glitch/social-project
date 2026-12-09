@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270218-2122634449@cursos-gratuitos
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Último dia de inscrição: Excel Avançado I - funções
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-excel-avancado-i-funcoes#turma-9900395319
+URL:https://www.sp.senac.br/cursos-livres/curso-de-excel-avancado-i-funcoes#turma-9900395319
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Excel Avançado I - funções
+END:VALARM
+END:VEVENT
+END:VCALENDAR

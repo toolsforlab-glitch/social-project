@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-1688085821@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Assistente de Recursos Humanos
+DESCRIPTION:SENAI Sertãozinho – Conj. Hab. Dr. Walter Antônio de Pádua Becker\, Sertãozinho. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/assistente-de-recursos-humanos/105564#escola-661-2027-03-22-52b98f
+URL:https://www.sp.senai.br/curso/assistente-de-recursos-humanos/105564#escola-661-2027-03-22-52b98f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Recursos Humanos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

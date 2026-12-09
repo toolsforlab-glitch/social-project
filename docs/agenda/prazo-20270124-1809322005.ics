@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1809322005@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Pilotagem de drone (VANT)
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-026ca1e8-6edb-43f8-97ff-d832229cf683
+URL:https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-026ca1e8-6edb-43f8-97ff-d832229cf683
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pilotagem de drone (VANT)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-640631043@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Saúde no trabalho
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cd879b22-44b1-44d6-85c9-931f752d71bf?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-d08056f9-e504-46d9-a54e-2c9291194e5b
+URL:https://cotec.go.gov.br/curso/cd879b22-44b1-44d6-85c9-931f752d71bf?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-d08056f9-e504-46d9-a54e-2c9291194e5b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Saúde no trabalho
+END:VALARM
+END:VEVENT
+END:VCALENDAR

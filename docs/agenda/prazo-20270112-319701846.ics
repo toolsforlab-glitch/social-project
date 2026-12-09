@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-319701846@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Inglês Básico - níveis 1\, 2 e 3
+DESCRIPTION:Senac Guarulhos Faccini\, Guarulhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900396067
+URL:https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900396067
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inglês Básico - níveis 1\, 2 e 3
+END:VALARM
+END:VEVENT
+END:VCALENDAR

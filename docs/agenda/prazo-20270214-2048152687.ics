@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-2048152687@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: CCNAv7: introduction to networks - CCNA 1
+DESCRIPTION:Senac Presidente Prudente\, Presidente Prudente. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ccnav7-introduction-to-networks-ccna-1#turma-9900400475
+URL:https://www.sp.senac.br/cursos-livres/curso-de-ccnav7-introduction-to-networks-ccna-1#turma-9900400475
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: CCNAv7: introduction to networks - CCNA 1
+END:VALARM
+END:VEVENT
+END:VCALENDAR

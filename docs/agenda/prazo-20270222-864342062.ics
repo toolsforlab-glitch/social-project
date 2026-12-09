@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-864342062@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT
+DESCRIPTION:SENAI São Paulo – Pirituba\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/inteligencias-artificiais-generativas-aplicada-a-programacao-chatgpt/101299#escola-163-2027-02-23-e3c50f
+URL:https://www.sp.senai.br/curso/inteligencias-artificiais-generativas-aplicada-a-programacao-chatgpt/101299#escola-163-2027-02-23-e3c50f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT
+END:VALARM
+END:VEVENT
+END:VCALENDAR

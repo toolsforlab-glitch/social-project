@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1209925255@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foundational/97726#escola-134-2027-01-25-3ae05f
+URL:https://www.sp.senai.br/curso/implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foundational/97726#escola-134-2027-01-25-3ae05f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational
+END:VALARM
+END:VEVENT
+END:VCALENDAR

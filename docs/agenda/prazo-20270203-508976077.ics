@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270203-508976077@cursos-gratuitos
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Último dia de inscrição: Gestão de Pessoas em Unidades de Alimentação e Nutrição (UAN)
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-gestao-de-pessoas-em-unidades-de-alimentacao-e-nutricao-uan-#turma-9900405181
+URL:https://www.sp.senac.br/cursos-livres/curso-de-gestao-de-pessoas-em-unidades-de-alimentacao-e-nutricao-uan-#turma-9900405181
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão de Pessoas em Unidades de Alimentação e Nutrição (UAN)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

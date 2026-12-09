@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-1072216019@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Desenvolvimento de Soluções de Dados na Nuvem
+DESCRIPTION:Senac Piracicaba\, Piracicaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-desenvolvimento-de-solucoes-de-dados-na-nuvem#turma-9900400011
+URL:https://www.sp.senac.br/cursos-livres/curso-de-desenvolvimento-de-solucoes-de-dados-na-nuvem#turma-9900400011
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Desenvolvimento de Soluções de Dados na Nuvem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

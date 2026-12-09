@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1372343439@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Gestão da Qualidade em Processos
+DESCRIPTION:Senac Guaratinguetá\, Guaratinguetá. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-gestao-da-qualidade-em-processos#turma-9900401955
+URL:https://www.sp.senac.br/cursos-livres/curso-de-gestao-da-qualidade-em-processos#turma-9900401955
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão da Qualidade em Processos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

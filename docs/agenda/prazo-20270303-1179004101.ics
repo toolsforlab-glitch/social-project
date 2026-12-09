@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270303-1179004101@cursos-gratuitos
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Último dia de inscrição: Biossegurança em saúde
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/2064232b-ca07-4a34-8e6f-59fcdb73b879?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-8f0ec3f7-9b73-4912-a6af-d7c57fd40f4d
+URL:https://cotec.go.gov.br/curso/2064232b-ca07-4a34-8e6f-59fcdb73b879?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-8f0ec3f7-9b73-4912-a6af-d7c57fd40f4d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Biossegurança em saúde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

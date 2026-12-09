@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1070832945@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Técnico em Farmácia
+DESCRIPTION:Senac Itapira\, Itapira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-farmacia-presencial-ead#turma-9900401994
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-farmacia-presencial-ead#turma-9900401994
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Farmácia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

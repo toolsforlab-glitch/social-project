@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-24124365@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: CorelDRAW - ilustração digital
+DESCRIPTION:Senac Tatuapé Cel. Luís Americano\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-coreldraw-ilustracao-digital#turma-9900395857
+URL:https://www.sp.senac.br/cursos-livres/curso-de-coreldraw-ilustracao-digital#turma-9900395857
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: CorelDRAW - ilustração digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

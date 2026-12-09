@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-1153294264@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Eletrocardiograma: boas práticas na interpretação do traçado
+DESCRIPTION:Senac Sorocaba\, Sorocaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-eletrocardiograma-boas-praticas-na-interpretacao-do-tracado#turma-9900397710
+URL:https://www.sp.senac.br/cursos-livres/curso-de-eletrocardiograma-boas-praticas-na-interpretacao-do-tracado#turma-9900397710
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletrocardiograma: boas práticas na interpretação do traçado
+END:VALARM
+END:VEVENT
+END:VCALENDAR

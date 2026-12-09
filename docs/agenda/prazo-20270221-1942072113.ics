@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1942072113@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Técnico em Publicidade
+DESCRIPTION:Senac São João da Boa Vista\, São João da Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-publicidade-presencial-ead#turma-9900399761
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-publicidade-presencial-ead#turma-9900399761
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Publicidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

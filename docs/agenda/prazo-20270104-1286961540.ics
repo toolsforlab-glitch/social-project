@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-1286961540@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Controle de caixa simplificado
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.trampolim.sp.gov.br/pt/curso/accbc62a-7ae7-f111-84ea-e4fade036df4/
+URL:https://www.trampolim.sp.gov.br/pt/curso/accbc62a-7ae7-f111-84ea-e4fade036df4/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Controle de caixa simplificado
+END:VALARM
+END:VEVENT
+END:VCALENDAR

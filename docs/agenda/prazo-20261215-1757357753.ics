@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-1757357753@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Primeiros Socorros - Lei Lucas
+DESCRIPTION:Senac São Leopoldo\, São Leopoldo. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-sao-leopoldo-primeiros-socorros-lei-lucas-manha-2026-11-27
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-sao-leopoldo-primeiros-socorros-lei-lucas-manha-2026-11-27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Primeiros Socorros - Lei Lucas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

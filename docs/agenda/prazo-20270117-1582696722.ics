@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1582696722@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Auxiliar de Análises Clínicas
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/auxiliar-de-analises-clinicas/112739#escola-110-2027-01-18-d6b023
+URL:https://www.sp.senai.br/curso/auxiliar-de-analises-clinicas/112739#escola-110-2027-01-18-d6b023
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de Análises Clínicas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

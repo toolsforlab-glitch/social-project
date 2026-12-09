@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-1118697428@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Segurança do Trabalho para o eSocial
+DESCRIPTION:Senac Jardim Primavera\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-seguranca-do-trabalho-para-o-esocial#turma-9900405483
+URL:https://www.sp.senac.br/cursos-livres/curso-de-seguranca-do-trabalho-para-o-esocial#turma-9900405483
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Segurança do Trabalho para o eSocial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

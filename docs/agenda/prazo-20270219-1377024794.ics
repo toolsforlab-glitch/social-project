@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-1377024794@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Formação de Sommelier: vinhos do Brasil
+DESCRIPTION:Senac Ribeirão Preto\, Ribeirão Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-sommelier-vinhos-do-brasil#turma-9900397654
+URL:https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-sommelier-vinhos-do-brasil#turma-9900397654
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formação de Sommelier: vinhos do Brasil
+END:VALARM
+END:VEVENT
+END:VCALENDAR

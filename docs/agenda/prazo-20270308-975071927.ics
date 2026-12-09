@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270308-975071927@cursos-gratuitos
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Último dia de inscrição: Auxiliar de plataforma
+DESCRIPTION:SENAI Itaperuna\, Itaperuna. Inscreva-se até hoje. Confirme na página oficial: https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#auxiliar-de-plataforma-2027-03-08-noite-senai-itaperuna
+URL:https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#auxiliar-de-plataforma-2027-03-08-noite-senai-itaperuna
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de plataforma
+END:VALARM
+END:VEVENT
+END:VCALENDAR

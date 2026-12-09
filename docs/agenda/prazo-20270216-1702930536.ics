@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-1702930536@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Programação Visual de Design Editorial
+DESCRIPTION:Senac Araraquara\, Araraquara. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-programacao-visual-de-design-editorial#turma-9900397295
+URL:https://www.sp.senac.br/cursos-livres/curso-de-programacao-visual-de-design-editorial#turma-9900397295
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programação Visual de Design Editorial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-1998406504@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: Implantação de Rede Wireless
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/implantacao-de-rede-wireless/54775#escola-134-2027-01-22-785f98
+URL:https://www.sp.senai.br/curso/implantacao-de-rede-wireless/54775#escola-134-2027-01-22-785f98
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Implantação de Rede Wireless
+END:VALARM
+END:VEVENT
+END:VCALENDAR

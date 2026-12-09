@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270406-2065422589@cursos-gratuitos
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Último dia de inscrição: Almoxarife de Obras
+DESCRIPTION:SENAI São Gonçalo\, São Gonçalo. Inscreva-se até hoje. Confirme na página oficial: https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#almoxarife-de-obras-2027-04-06-tarde-senai-sao-goncalo
+URL:https://www.firjansenai.com.br/sites/default/files/2026-11/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.0_atual.%2011.11.2026.pdf.pdf#almoxarife-de-obras-2027-04-06-tarde-senai-sao-goncalo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Almoxarife de Obras
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-219348176@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: A Arte de Fazer Mechas: cores\, nuances e reflexos
+DESCRIPTION:Senac Lapa Faustolo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-a-arte-de-fazer-mechas-cores-nuances-e-reflexos#turma-9900401590
+URL:https://www.sp.senac.br/cursos-livres/curso-de-a-arte-de-fazer-mechas-cores-nuances-e-reflexos#turma-9900401590
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: A Arte de Fazer Mechas: cores\, nuances e reflexos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

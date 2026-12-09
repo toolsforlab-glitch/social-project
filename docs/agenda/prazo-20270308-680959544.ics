@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270308-680959544@cursos-gratuitos
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Último dia de inscrição: Fundamentos do Python 1
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/fundamentos-do-python-1/102159#escola-110-2027-03-09-714978
+URL:https://www.sp.senai.br/curso/fundamentos-do-python-1/102159#escola-110-2027-03-09-714978
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fundamentos do Python 1
+END:VALARM
+END:VEVENT
+END:VCALENDAR

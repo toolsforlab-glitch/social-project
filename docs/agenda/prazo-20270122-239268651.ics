@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-239268651@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Administração de Contas a Pagar\, Receber e Tesouraria
+DESCRIPTION:Senac Pindamonhangaba\, Pindamonhangaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-administracao-de-contas-a-pagar-receber-e-tesouraria#turma-9900405491
+URL:https://www.sp.senac.br/cursos-livres/curso-de-administracao-de-contas-a-pagar-receber-e-tesouraria#turma-9900405491
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Administração de Contas a Pagar\, Receber e Tesouraria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

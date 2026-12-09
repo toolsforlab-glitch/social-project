@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-380990690@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Fundamentos da Mecatrônica
+DESCRIPTION:SENAI São Paulo – Vila Alpina\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/fundamentos-da-mecatronica/113994#escola-102-2027-01-27-6c4da2
+URL:https://www.sp.senai.br/curso/fundamentos-da-mecatronica/113994#escola-102-2027-01-27-6c4da2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fundamentos da Mecatrônica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

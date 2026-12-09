@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1883875269@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Estratégias de Negociação para o Vendedor
+DESCRIPTION:Senac Largo Treze\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-estrategias-de-negociacao-para-o-vendedor#turma-9900397554
+URL:https://www.sp.senac.br/cursos-livres/curso-de-estrategias-de-negociacao-para-o-vendedor#turma-9900397554
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Estratégias de Negociação para o Vendedor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

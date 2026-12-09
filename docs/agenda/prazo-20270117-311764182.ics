@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-311764182@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Design de Cortes de Cabelo
+DESCRIPTION:Senac Mogi Guaçu\, Mogi Guaçu. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-design-de-cortes-de-cabelo#turma-9900399242
+URL:https://www.sp.senac.br/cursos-livres/curso-de-design-de-cortes-de-cabelo#turma-9900399242
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Design de Cortes de Cabelo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1969281571@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Python II - desenvolvendo aplicações web
+DESCRIPTION:Senac Lapa Tito\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-python-ii-desenvolvendo-aplicacoes-web#turma-9900395330
+URL:https://www.sp.senac.br/cursos-livres/curso-de-python-ii-desenvolvendo-aplicacoes-web#turma-9900395330
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Python II - desenvolvendo aplicações web
+END:VALARM
+END:VEVENT
+END:VCALENDAR

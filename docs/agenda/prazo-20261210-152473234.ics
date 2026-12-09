@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261210-152473234@cursos-gratuitos
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Último dia de inscrição: Confeiteiro
+DESCRIPTION:Praia Grande. Inscreva-se até hoje. Confirme na página oficial: https://www2.praiagrande.sp.gov.br/noticia/qualifica-pg-abre-inscricoes--para-curso-gratuito-de-confeiteiro
+URL:https://www2.praiagrande.sp.gov.br/noticia/qualifica-pg-abre-inscricoes--para-curso-gratuito-de-confeiteiro
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeiteiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

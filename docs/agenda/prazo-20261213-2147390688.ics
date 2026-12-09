@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261213-2147390688@cursos-gratuitos
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Último dia de inscrição: Dinâmicas de Grupo com Foco em Competências
+DESCRIPTION:Senac Jardim Primavera\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-dinamicas-de-grupo-com-foco-em-competencias#turma-9900390171
+URL:https://www.sp.senac.br/cursos-livres/curso-de-dinamicas-de-grupo-com-foco-em-competencias#turma-9900390171
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Dinâmicas de Grupo com Foco em Competências
+END:VALARM
+END:VEVENT
+END:VCALENDAR

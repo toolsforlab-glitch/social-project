@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270207-1272474734@cursos-gratuitos
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Último dia de inscrição: Assistente de Marketing e Vendas
+DESCRIPTION:Senac Cachoeira do Sul\, Cachoeira do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-cachoeira-do-sul-assistente-de-marketing-e-vendas-manha-2026-12-03
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-cachoeira-do-sul-assistente-de-marketing-e-vendas-manha-2026-12-03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Marketing e Vendas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

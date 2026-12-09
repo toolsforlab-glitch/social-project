@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1166136429@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Especialização Técnica em Enfermagem em Urgência e Emergência
+DESCRIPTION:Senac Tiradentes\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-enfermagem-em-urgencia-e-emergencia#turma-9900393090
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-enfermagem-em-urgencia-e-emergencia#turma-9900393090
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Especialização Técnica em Enfermagem em Urgência e Emergência
+END:VALARM
+END:VEVENT
+END:VCALENDAR

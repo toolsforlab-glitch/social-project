@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261211-196352201@cursos-gratuitos
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede estadual do Paraná (ensino fundamental e médio)
+DESCRIPTION:Todo o estado do Paraná. Inscreva-se até hoje. Confirme na página oficial: https://www.educacao.pr.gov.br/servicos/Educacao/Ensino-Medio/Matricular-se-na-Educacao-de-Jovens-e-Adultos-EJA-4EoVD53n
+URL:https://www.educacao.pr.gov.br/servicos/Educacao/Ensino-Medio/Matricular-se-na-Educacao-de-Jovens-e-Adultos-EJA-4EoVD53n
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula 2027 na EJA da rede estadual do Paraná (ensino fundamental e médio)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

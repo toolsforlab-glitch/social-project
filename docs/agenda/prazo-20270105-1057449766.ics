@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-1057449766@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: BIM - Revit essencial
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900395612
+URL:https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900395612
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: BIM - Revit essencial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

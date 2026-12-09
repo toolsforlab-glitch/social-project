@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270130-319705657@cursos-gratuitos
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Último dia de inscrição: Inglês Básico - níveis 1\, 2 e 3
+DESCRIPTION:Senac Guarulhos Celestino\, Guarulhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900396455
+URL:https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900396455
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inglês Básico - níveis 1\, 2 e 3
+END:VALARM
+END:VEVENT
+END:VCALENDAR

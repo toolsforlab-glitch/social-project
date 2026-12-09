@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261220-1193591116@cursos-gratuitos
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Último dia de inscrição: Edital nº15/2026- Processo Seletivo Simplificado para preenchimento de vagas remanescentes e formação de cadastro de reserva nos cursos técnicos integrados ao ensino médio do Campus Pedro Afonso
+DESCRIPTION:Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.ifto.edu.br/pedroafonso/campus-pedroafonso/seletivos-pedroafonso/edital-no15-2026-processo-seletivo-simplificado-para-preenchimento-de-vagas-remanescentes-e-formacao-de-cadastro-de-reserva-nos-cursos-tecnicos-integrados-ao-ensino-medio-do-campus-pedro-afonso
+URL:https://www.ifto.edu.br/pedroafonso/campus-pedroafonso/seletivos-pedroafonso/edital-no15-2026-processo-seletivo-simplificado-para-preenchimento-de-vagas-remanescentes-e-formacao-de-cadastro-de-reserva-nos-cursos-tecnicos-integrados-ao-ensino-medio-do-campus-pedro-afonso
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Edital nº15/2026- Processo Seletivo Simplificado para preenchimento de vagas remanescentes e formação de cadastro de reserva nos cursos técnicos integrados ao ensino médio do Campus Pedro Afonso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

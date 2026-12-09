@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-981136192@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Sketchup Pro na Prática: modelagem 3D para iniciantes
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-sketchup-pro-na-pratica-modelagem-3d-para-iniciantes#turma-9900395973
+URL:https://www.sp.senac.br/cursos-livres/curso-de-sketchup-pro-na-pratica-modelagem-3d-para-iniciantes#turma-9900395973
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Sketchup Pro na Prática: modelagem 3D para iniciantes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

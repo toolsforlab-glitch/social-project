@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-1747488035@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Inteligência Artificial: conceitos e práticas
+DESCRIPTION:Senac Guaratinguetá\, Guaratinguetá. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-conceitos-e-praticas#turma-9900401439
+URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-conceitos-e-praticas#turma-9900401439
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial: conceitos e práticas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

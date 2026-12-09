@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270406-688239785@cursos-gratuitos
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Último dia de inscrição: Hambúrguer Gourmet
+DESCRIPTION:Senac Marechal Cândido Rondon\, São José das Palmeiras. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=37&tc=202700013
+URL:https://www.pr.senac.br/cursos/?uep=37&tc=202700013
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Hambúrguer Gourmet
+END:VALARM
+END:VEVENT
+END:VCALENDAR

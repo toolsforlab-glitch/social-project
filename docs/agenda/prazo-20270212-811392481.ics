@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-811392481@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Photoshop - tratamento de imagem
+DESCRIPTION:Senac Vila Prudente\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-photoshop-tratamento-de-imagem#turma-9900395913
+URL:https://www.sp.senac.br/cursos-livres/curso-de-photoshop-tratamento-de-imagem#turma-9900395913
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Photoshop - tratamento de imagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

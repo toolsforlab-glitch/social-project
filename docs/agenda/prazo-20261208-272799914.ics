@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261208-272799914@cursos-gratuitos
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Último dia de inscrição: Confeitaria Natalina
+DESCRIPTION:NÚCLEO DE EDUCAÇÃO PROFISSIONAL DO SENAC EM PARAGOMINAS\, Av. Tarcísio Francisqueto\, SN\, Setor Industrial\, bairro Uraim\, Paragominas - PA.\, Paragominas. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/paragominas/94/71486617#confeitaria-natalina-2026-12-08
+URL:https://www.pa.senac.br/psg/selecao/detalhar/paragominas/94/71486617#confeitaria-natalina-2026-12-08
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria Natalina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

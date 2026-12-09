@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-2090772403@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede municipal de Boa Vista (1.º semestre)
+DESCRIPTION:Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://boavista.rr.gov.br/noticias/2026/11/ano-letivo-2027-edital-de-matriculas-da-rede-municipal-de-ensino-ja-esta-disponivel-no-diario-oficial-desta-quarta-feira-18
+URL:https://boavista.rr.gov.br/noticias/2026/11/ano-letivo-2027-edital-de-matriculas-da-rede-municipal-de-ensino-ja-esta-disponivel-no-diario-oficial-desta-quarta-feira-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula 2027 na EJA da rede municipal de Boa Vista (1.º semestre)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

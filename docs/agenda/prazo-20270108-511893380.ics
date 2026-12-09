@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-511893380@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Técnicas para Confeitaria: sorvetes artesanais
+DESCRIPTION:Senac Mogi Guaçu\, Mogi Guaçu. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-confeitaria-sorvetes-artesanais#turma-9900404243
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-confeitaria-sorvetes-artesanais#turma-9900404243
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Confeitaria: sorvetes artesanais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

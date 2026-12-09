@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-1342476116@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: Coleta de Sangue em Hemoterapia: doador e paciente
+DESCRIPTION:Senac Largo Treze\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-coleta-de-sangue-em-hemoterapia-doador-e-paciente#turma-9900355429
+URL:https://www.sp.senac.br/cursos-livres/curso-de-coleta-de-sangue-em-hemoterapia-doador-e-paciente#turma-9900355429
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Coleta de Sangue em Hemoterapia: doador e paciente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

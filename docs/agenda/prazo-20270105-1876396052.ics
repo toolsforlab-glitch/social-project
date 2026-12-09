@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-1876396052@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: O conceito contemporâneo da deficiência e o modelo biopsicossocial
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/o-conceito-contemporaneo-da-deficiencia-e-o-modelo-biopsicossocial
+URL:https://www.escolavirtual.gov.br/cursos/o-conceito-contemporaneo-da-deficiencia-e-o-modelo-biopsicossocial
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: O conceito contemporâneo da deficiência e o modelo biopsicossocial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

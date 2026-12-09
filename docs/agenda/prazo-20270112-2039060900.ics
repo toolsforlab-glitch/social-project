@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-2039060900@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Técnicas de Correção de Unhas
+DESCRIPTION:Senac Osasco\, Osasco. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-de-correcao-de-unhas#turma-9900395686
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-de-correcao-de-unhas#turma-9900395686
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Correção de Unhas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-715508933@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Cursos gratuitos do Programa Senac de Gratuidade – Edital 06/2027 – Centro de Educação Profissional de Patos (CEP/Patos)
+DESCRIPTION:Patos. Inscreva-se até hoje. Confirme na página oficial: https://pb.senac.br/programa-senac-de-gratuidade/
+URL:https://pb.senac.br/programa-senac-de-gratuidade/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cursos gratuitos do Programa Senac de Gratuidade – Edital 06/2027 – Centro de Educação Profissional de Patos (CEP/Patos)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

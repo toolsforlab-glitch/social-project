@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-611720950@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Gestão de Conflitos nas Organizações
+DESCRIPTION:Senac Guaratinguetá\, Guaratinguetá. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-gestao-de-conflitos-nas-organizacoes#turma-9900401910
+URL:https://www.sp.senac.br/cursos-livres/curso-de-gestao-de-conflitos-nas-organizacoes#turma-9900401910
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão de Conflitos nas Organizações
+END:VALARM
+END:VEVENT
+END:VCALENDAR

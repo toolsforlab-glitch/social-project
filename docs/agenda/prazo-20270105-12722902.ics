@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-12722902@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Direito à Identidade\, Cidadania e Documentação
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/direito-a-identidade-cidadania-e-documentacao
+URL:https://www.escolavirtual.gov.br/cursos/direito-a-identidade-cidadania-e-documentacao
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Direito à Identidade\, Cidadania e Documentação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

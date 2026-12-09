@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261208-1738975832@cursos-gratuitos
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Último dia de inscrição: Financeiro na prática: como organizar\, analisar e decidir
+DESCRIPTION:NÚCLEO DE EDUCAÇÃO PROFISSIONAL DO SENAC EM PARAGOMINAS Endereço: Av. Tarcísio Francisqueto\, SN\, Setor Industrial\, bairro Uraim\, Paragominas - PA\, Paragominas. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/paragominas/94/71486617#financeiro-na-pratica-como-organizar-analisar-e-decidir-2026-12-08
+URL:https://www.pa.senac.br/psg/selecao/detalhar/paragominas/94/71486617#financeiro-na-pratica-como-organizar-analisar-e-decidir-2026-12-08
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Financeiro na prática: como organizar\, analisar e decidir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

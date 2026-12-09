@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-520024861@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Direitos Humanos e saúde mental - Curso permanente Damião Ximenes Lopes
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/direitos-humanos-e-saude-mental-curso-permanente-damiao-ximenes-lopes
+URL:https://www.escolavirtual.gov.br/cursos/direitos-humanos-e-saude-mental-curso-permanente-damiao-ximenes-lopes
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Direitos Humanos e saúde mental - Curso permanente Damião Ximenes Lopes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

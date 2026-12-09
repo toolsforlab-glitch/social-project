@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-663778500@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Especialização Técnica em Atendimento Podológico ao Paciente com Diabetes
+DESCRIPTION:Senac Limeira\, Limeira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-com-diabetes#turma-9900400738
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-com-diabetes#turma-9900400738
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Especialização Técnica em Atendimento Podológico ao Paciente com Diabetes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

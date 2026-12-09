@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-1151160898@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Cuidador de Idoso
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cuidador-de-idoso#turma-9900394045
+URL:https://www.sp.senac.br/cursos-livres/curso-de-cuidador-de-idoso#turma-9900394045
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cuidador de Idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

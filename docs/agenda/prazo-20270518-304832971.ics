@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270518-304832971@cursos-gratuitos
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Último dia de inscrição: Churrasco: Molhos e Acompanhamentos
+DESCRIPTION:Senac Irati\, Irati. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=17&tc=202700016
+URL:https://www.pr.senac.br/cursos/?uep=17&tc=202700016
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Churrasco: Molhos e Acompanhamentos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

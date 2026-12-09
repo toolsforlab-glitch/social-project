@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-622630916@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Assistência Multidisciplinar na Terapia Intravenosa
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistencia-multidisciplinar-na-terapia-intravenosa#turma-9900401982
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistencia-multidisciplinar-na-terapia-intravenosa#turma-9900401982
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistência Multidisciplinar na Terapia Intravenosa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

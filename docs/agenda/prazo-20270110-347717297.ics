@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-347717297@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Informática Windows e Office Fundamental
+DESCRIPTION:Senac Taguatinga\, Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.df.senac.br/programa-de-bolsas/#t-156776ee
+URL:https://www.df.senac.br/programa-de-bolsas/#t-156776ee
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática Windows e Office Fundamental
+END:VALARM
+END:VEVENT
+END:VCALENDAR

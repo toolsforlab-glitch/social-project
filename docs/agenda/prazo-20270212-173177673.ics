@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-173177673@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Edição de Áudio e Vídeo para Mídias Sociais com Softwares Livres
+DESCRIPTION:Senac São Carlos\, São Carlos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-edicao-de-audio-e-video-para-midias-sociais-com-softwares-livres#turma-9900395898
+URL:https://www.sp.senac.br/cursos-livres/curso-de-edicao-de-audio-e-video-para-midias-sociais-com-softwares-livres#turma-9900395898
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Edição de Áudio e Vídeo para Mídias Sociais com Softwares Livres
+END:VALARM
+END:VEVENT
+END:VCALENDAR

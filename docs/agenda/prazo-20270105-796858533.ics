@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-796858533@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Envelhecimento no Brasil e Políticas de Proteção aos Direitos da Pessoa Idosa
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/envelhecimento-no-brasil-e-politicas-de-protecao-aos-direitos-da-pessoa-idosa
+URL:https://www.escolavirtual.gov.br/cursos/envelhecimento-no-brasil-e-politicas-de-protecao-aos-direitos-da-pessoa-idosa
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Envelhecimento no Brasil e Políticas de Proteção aos Direitos da Pessoa Idosa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

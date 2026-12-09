@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-2126868140@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Informática Essencial: Windows e Office
+DESCRIPTION:Senac Tatuapé Cel. Luís Americano\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-informatica-essencial-windows-e-office#turma-9900395875
+URL:https://www.sp.senac.br/cursos-livres/curso-de-informatica-essencial-windows-e-office#turma-9900395875
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática Essencial: Windows e Office
+END:VALARM
+END:VEVENT
+END:VCALENDAR

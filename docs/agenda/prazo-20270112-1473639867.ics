@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1473639867@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Preparo de Bolos e Tortas
+DESCRIPTION:Senac Prudentópolis\, Prudentópolis. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=28&tc=202700014
+URL:https://www.pr.senac.br/cursos/?uep=28&tc=202700014
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Bolos e Tortas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

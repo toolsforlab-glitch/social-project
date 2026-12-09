@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1975632372@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Eletricista Automotivo de Veículos Leves
+DESCRIPTION:SENAI Votuporanga – Jardim Santos Dumont\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/eletricista-automotivo-de-veiculos-leves/108705#escola-850-2027-02-01-3ad50a
+URL:https://www.sp.senai.br/curso/eletricista-automotivo-de-veiculos-leves/108705#escola-850-2027-02-01-3ad50a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista Automotivo de Veículos Leves
+END:VALARM
+END:VEVENT
+END:VCALENDAR

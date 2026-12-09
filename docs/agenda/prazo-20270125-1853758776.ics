@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1853758776@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: UX/UI Design - Experiência do Usuário e Interfaces
+DESCRIPTION:Senac Largo Treze\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ux-ui-design-experiencia-do-usuario-e-interfaces#turma-9900394982
+URL:https://www.sp.senac.br/cursos-livres/curso-de-ux-ui-design-experiencia-do-usuario-e-interfaces#turma-9900394982
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: UX/UI Design - Experiência do Usuário e Interfaces
+END:VALARM
+END:VEVENT
+END:VCALENDAR

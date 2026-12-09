@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270416-1110221717@cursos-gratuitos
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Último dia de inscrição: Assistente Administrativo
+DESCRIPTION:Senac Paranaguá\, Paranaguá. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=12&tc=202700024
+URL:https://www.pr.senac.br/cursos/?uep=12&tc=202700024
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente Administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

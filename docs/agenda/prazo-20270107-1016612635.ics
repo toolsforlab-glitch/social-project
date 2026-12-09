@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270107-1016612635@cursos-gratuitos
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Último dia de inscrição: Técnicas para Confeitaria: produções sem glúten e sem lactose
+DESCRIPTION:Senac Mogi Guaçu\, Mogi Guaçu. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-confeitaria-producoes-sem-gluten-e-sem-lactose#turma-9900397910
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-confeitaria-producoes-sem-gluten-e-sem-lactose#turma-9900397910
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Confeitaria: produções sem glúten e sem lactose
+END:VALARM
+END:VEVENT
+END:VCALENDAR

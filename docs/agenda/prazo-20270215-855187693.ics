@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-855187693@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Assistente em Produção para Editoriais e Publicidade
+DESCRIPTION:Senac Jundiaí\, Jundiaí. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-em-producao-para-editoriais-e-publicidade#turma-9900405618
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-em-producao-para-editoriais-e-publicidade#turma-9900405618
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente em Produção para Editoriais e Publicidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

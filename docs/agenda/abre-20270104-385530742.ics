@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-385530742@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Técnico em Meio Ambiente integrado ao ensino médio (EJA-EPT) – IFB Campus Estrutural
+DESCRIPTION:Estrutural (SCIA). A inscrição abre hoje. Confirme na página oficial: https://www.ifb.edu.br/campus-estrutural/49081-curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja
+URL:https://www.ifb.edu.br/campus-estrutural/49081-curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja
+END:VEVENT
+END:VCALENDAR

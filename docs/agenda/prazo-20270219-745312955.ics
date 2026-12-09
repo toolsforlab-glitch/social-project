@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-745312955@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Mecânico de Injeção Eletrônica de Veículos Leves
+DESCRIPTION:SENAI São Carlos – Vila Prado\, São Carlos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/mecanico-de-injecao-eletronica-de-veiculos-leves/108456#escola-601-2027-02-20-11ee05
+URL:https://www.sp.senai.br/curso/mecanico-de-injecao-eletronica-de-veiculos-leves/108456#escola-601-2027-02-20-11ee05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mecânico de Injeção Eletrônica de Veículos Leves
+END:VALARM
+END:VEVENT
+END:VCALENDAR

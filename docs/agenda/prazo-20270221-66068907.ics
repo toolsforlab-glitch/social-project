@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-66068907@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Técnico em Teatro
+DESCRIPTION:Senac São João da Boa Vista\, São João da Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-teatro#turma-9900400599
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-teatro#turma-9900400599
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Teatro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

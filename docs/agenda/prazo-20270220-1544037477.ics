@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270220-1544037477@cursos-gratuitos
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Último dia de inscrição: Reflexologia das Mãos e Pés
+DESCRIPTION:Senac Catanduva\, Catanduva. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-reflexologia-das-maos-e-pes#turma-9900400570
+URL:https://www.sp.senac.br/cursos-livres/curso-de-reflexologia-das-maos-e-pes#turma-9900400570
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reflexologia das Mãos e Pés
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261209-1458076539@cursos-gratuitos
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Último dia de inscrição: Técnicas de Petiscos e Comida de Boteco
+DESCRIPTION:Senac Curitiba - Centro\, Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202601342
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202601342
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Petiscos e Comida de Boteco
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-1410689772@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: Aperfeiçoamento para Manicure e Pedicure
+DESCRIPTION:Senac Medianeira\, Medianeira. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=36&tc=202600184
+URL:https://www.pr.senac.br/cursos/?uep=36&tc=202600184
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aperfeiçoamento para Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

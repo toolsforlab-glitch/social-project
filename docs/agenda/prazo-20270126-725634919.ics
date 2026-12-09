@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-725634919@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Ensino Médio Técnico em Publicidade
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/ensino-medio-tecnico/ensino-medio-tecnico-em-publicidade#turma-9900383267
+URL:https://www.sp.senac.br/ensino-medio-tecnico/ensino-medio-tecnico-em-publicidade#turma-9900383267
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ensino Médio Técnico em Publicidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

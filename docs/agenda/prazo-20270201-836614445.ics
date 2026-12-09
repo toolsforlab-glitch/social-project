@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-836614445@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Mecânico Auxiliar Automotivo de Veículos Leves
+DESCRIPTION:SENAI Votuporanga – Jardim Santos Dumont\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/mecanico-auxiliar-automotivo-de-veiculos-leves/108756#escola-850-2027-02-02-d792ca
+URL:https://www.sp.senai.br/curso/mecanico-auxiliar-automotivo-de-veiculos-leves/108756#escola-850-2027-02-02-d792ca
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mecânico Auxiliar Automotivo de Veículos Leves
+END:VALARM
+END:VEVENT
+END:VCALENDAR

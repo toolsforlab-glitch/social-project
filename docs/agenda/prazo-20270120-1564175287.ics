@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-1564175287@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Reflexologia das Mãos e Pés
+DESCRIPTION:Senac Largo Treze\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-reflexologia-das-maos-e-pes#turma-9900396657
+URL:https://www.sp.senac.br/cursos-livres/curso-de-reflexologia-das-maos-e-pes#turma-9900396657
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reflexologia das Mãos e Pés
+END:VALARM
+END:VEVENT
+END:VCALENDAR

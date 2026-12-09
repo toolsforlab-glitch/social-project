@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270207-539409778@cursos-gratuitos
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Último dia de inscrição: Gestão Financeira
+DESCRIPTION:Senac Santo Ângelo\, Santo Ângelo. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-santo-angelo-gestao-financeira-manha-2026-11-27
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-santo-angelo-gestao-financeira-manha-2026-11-27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão Financeira
+END:VALARM
+END:VEVENT
+END:VCALENDAR

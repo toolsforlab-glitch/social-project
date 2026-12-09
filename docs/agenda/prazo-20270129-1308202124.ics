@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-1308202124@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Comunicação Assertiva nas Organizações
+DESCRIPTION:Senac Jabaquara\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-comunicacao-assertiva-nas-organizacoes#turma-9900394114
+URL:https://www.sp.senac.br/cursos-livres/curso-de-comunicacao-assertiva-nas-organizacoes#turma-9900394114
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comunicação Assertiva nas Organizações
+END:VALARM
+END:VEVENT
+END:VCALENDAR

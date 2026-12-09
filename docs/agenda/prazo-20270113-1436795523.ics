@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-1436795523@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: História\, Sociedade e Cultura de Moda
+DESCRIPTION:Senac Lapa Faustolo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-historia-sociedade-e-cultura-de-moda#turma-9900397871
+URL:https://www.sp.senac.br/cursos-livres/curso-de-historia-sociedade-e-cultura-de-moda#turma-9900397871
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: História\, Sociedade e Cultura de Moda
+END:VALARM
+END:VEVENT
+END:VCALENDAR

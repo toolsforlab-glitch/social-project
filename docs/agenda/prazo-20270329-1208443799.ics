@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270329-1208443799@cursos-gratuitos
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Último dia de inscrição: Design UX e UI
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/design-ux-e-ui/102672#escola-134-2027-03-30-bf8438
+URL:https://www.sp.senai.br/curso/design-ux-e-ui/102672#escola-134-2027-03-30-bf8438
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Design UX e UI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

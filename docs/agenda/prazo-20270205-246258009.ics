@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270205-246258009@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Último dia de inscrição: Massagem Indiana de Solo
+DESCRIPTION:Senac Marília\, Marília. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-massagem-indiana-de-solo#turma-9900400740
+URL:https://www.sp.senac.br/cursos-livres/curso-de-massagem-indiana-de-solo#turma-9900400740
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagem Indiana de Solo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261211-1651343570@cursos-gratuitos
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Último dia de inscrição: Libras Básico I (Língua Brasileira de Sinais) – IFRO Ji-Paraná
+DESCRIPTION:Ji-Paraná. Inscreva-se até hoje. Confirme na página oficial: https://selecao.ifro.edu.br/extensao-jiparana/2102-edital-n-52-2026-selecao-de-estudantes-curso-de-libras-basico-i-2027-1
+URL:https://selecao.ifro.edu.br/extensao-jiparana/2102-edital-n-52-2026-selecao-de-estudantes-curso-de-libras-basico-i-2027-1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Libras Básico I (Língua Brasileira de Sinais) – IFRO Ji-Paraná
+END:VALARM
+END:VEVENT
+END:VCALENDAR

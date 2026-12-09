@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270130-86096410@cursos-gratuitos
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Último dia de inscrição: Atualização No Tratamento de Feridas e Curativos
+DESCRIPTION:Senac Curitiba - Centro\, Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700147
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700147
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atualização No Tratamento de Feridas e Curativos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

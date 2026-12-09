@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-1988419292@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Reparação em Instalações Elétricas
+DESCRIPTION:SENAI São Paulo – Vila Mariana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/reparacao-em-instalacoes-eletricas/96955#escola-109-2027-01-21-59e1d2
+URL:https://www.sp.senai.br/curso/reparacao-em-instalacoes-eletricas/96955#escola-109-2027-01-21-59e1d2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reparação em Instalações Elétricas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

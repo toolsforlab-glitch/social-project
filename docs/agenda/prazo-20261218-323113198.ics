@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-323113198@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Desenvolver Aplicações Web
+DESCRIPTION:SENAC – Centro de Educação Profissional Professor Raymundo Alberto Papaléo Paes. Endereço: Rua Aristides Lobo\, nº 1058. Entre Tv. Benjamin Constant e Tv. Rui Barbosa\, Bairro: Reduto.\, Belém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/belem/3/89#desenvolver-aplicacoes-web-2026-11-24
+URL:https://www.pa.senac.br/psg/selecao/detalhar/belem/3/89#desenvolver-aplicacoes-web-2026-11-24
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Desenvolver Aplicações Web
+END:VALARM
+END:VEVENT
+END:VCALENDAR

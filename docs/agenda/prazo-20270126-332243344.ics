@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-332243344@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Reparação em Instalações Elétricas
+DESCRIPTION:SENAI São Paulo – Mooca\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/reparacao-em-instalacoes-eletricas/96955#escola-103-2027-01-27-59e1d2
+URL:https://www.sp.senai.br/curso/reparacao-em-instalacoes-eletricas/96955#escola-103-2027-01-27-59e1d2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reparação em Instalações Elétricas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

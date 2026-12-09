@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-1857662208@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: Empreendedorismo Digital
+DESCRIPTION:Carreta Caminhos Digitais\, Princesa Isabel. Inscreva-se até hoje. Confirme na página oficial: https://caminhosdigitais.com.br/inscricao/#princesa-isabel-empreendedorismo-digital-14h-as-15h-176
+URL:https://caminhosdigitais.com.br/inscricao/#princesa-isabel-empreendedorismo-digital-14h-as-15h-176
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Empreendedorismo Digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-646467324@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Inteligência Artificial Aplicada ao Power BI
+DESCRIPTION:Senac Taboão da Serra\, Taboão da Serra. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-ao-power-bi#turma-9900405437
+URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-ao-power-bi#turma-9900405437
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial Aplicada ao Power BI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

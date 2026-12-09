@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1927241919@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Técnico em Nutrição e Dietética
+DESCRIPTION:Senac Turismo e Gastronomia\, Campo Grande. Inscreva-se até hoje. Confirme na página oficial: https://www.ms.senac.br/Portals/0/PSG/Edital%20PSG%20-%202027.48.1%20-%20T%C3%A9cnico%20em%20Nutri%C3%A7%C3%A3o%20e%20Diet%C3%A9tica.pdf?ver=8Mo3ycVLfplAJanhe10t-g==#tecnico-em-nutricao-e-dietetica-2027-02-16
+URL:https://www.ms.senac.br/Portals/0/PSG/Edital%20PSG%20-%202027.48.1%20-%20T%C3%A9cnico%20em%20Nutri%C3%A7%C3%A3o%20e%20Diet%C3%A9tica.pdf?ver=8Mo3ycVLfplAJanhe10t-g==#tecnico-em-nutricao-e-dietetica-2027-02-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Nutrição e Dietética
+END:VALARM
+END:VEVENT
+END:VCALENDAR

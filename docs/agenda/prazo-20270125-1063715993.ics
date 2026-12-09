@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1063715993@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Porteiro e Vigia
+DESCRIPTION:Instituto Raimundo Medeiros Conj. Res. Novo Jardim\, Rua A-26\, S/N - Cidade Universitária – Maceió/AL\, Maceió. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#porteiro-e-vigia-13-00-17-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#porteiro-e-vigia-13-00-17-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Porteiro e Vigia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

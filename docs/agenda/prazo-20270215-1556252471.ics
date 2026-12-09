@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1556252471@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Finanças para Não Financeiros
+DESCRIPTION:Senac Itaquera\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-financas-para-nao-financeiros#turma-9900393987
+URL:https://www.sp.senac.br/cursos-livres/curso-de-financas-para-nao-financeiros#turma-9900393987
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Finanças para Não Financeiros
+END:VALARM
+END:VEVENT
+END:VCALENDAR

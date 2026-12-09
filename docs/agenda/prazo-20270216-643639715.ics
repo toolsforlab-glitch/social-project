@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-643639715@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Especialização Técnica em Atendimento Podológico ao Paciente com Diabetes
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-com-diabetes#turma-9900396711
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-com-diabetes#turma-9900396711
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Especialização Técnica em Atendimento Podológico ao Paciente com Diabetes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

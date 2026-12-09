@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-766095267@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Marketing Digital com Inteligência Artificial
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-134-2027-01-25-54bf25
+URL:https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-134-2027-01-25-54bf25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing Digital com Inteligência Artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-732435266@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Alongamento de Cílios e Lash Lifting
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-alongamento-de-cilios-e-lash-lifting#turma-9900392376
+URL:https://www.sp.senac.br/cursos-livres/curso-de-alongamento-de-cilios-e-lash-lifting#turma-9900392376
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Alongamento de Cílios e Lash Lifting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-671600409@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Despertar Profissional: Introdução aos serviços administrativos
+DESCRIPTION:Senac Taquara\, Taquara. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-taquara-despertar-profissional-introducao-aos-servicos-administrativos-tar
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-taquara-despertar-profissional-introducao-aos-servicos-administrativos-tar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Despertar Profissional: Introdução aos serviços administrativos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

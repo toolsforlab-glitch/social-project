@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-643447913@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Dimensionamento de Sistemas de Aterramentos Elétricos
+DESCRIPTION:SENAI São Caetano do Sul – Boa Vista\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/dimensionamento-de-sistemas-de-aterramentos-eletricos/111041#escola-123-2027-01-20-11045c
+URL:https://www.sp.senai.br/curso/dimensionamento-de-sistemas-de-aterramentos-eletricos/111041#escola-123-2027-01-20-11045c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Dimensionamento de Sistemas de Aterramentos Elétricos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

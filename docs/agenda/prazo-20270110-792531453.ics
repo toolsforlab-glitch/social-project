@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-792531453@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Cosméticos Antienvelhecimento e Anticelulite: manipulação em farmácias
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cosmeticos-antienvelhecimento-e-anticelulite-manipulacao-em-farmacias#turma-9900405663
+URL:https://www.sp.senac.br/cursos-livres/curso-de-cosmeticos-antienvelhecimento-e-anticelulite-manipulacao-em-farmacias#turma-9900405663
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cosméticos Antienvelhecimento e Anticelulite: manipulação em farmácias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

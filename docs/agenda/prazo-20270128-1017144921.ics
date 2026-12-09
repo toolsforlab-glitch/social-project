@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270128-1017144921@cursos-gratuitos
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Último dia de inscrição: Operação de Pequenos Meios de Hospedagem
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-operacao-de-pequenos-meios-de-hospedagem#turma-9900405259
+URL:https://www.sp.senac.br/cursos-livres/curso-de-operacao-de-pequenos-meios-de-hospedagem#turma-9900405259
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Operação de Pequenos Meios de Hospedagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

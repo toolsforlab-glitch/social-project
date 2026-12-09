@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1123747574@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Biossegurança para Profissionais de Beleza
+DESCRIPTION:Senac Santana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-biosseguranca-para-profissionais-de-beleza#turma-9900398865
+URL:https://www.sp.senac.br/cursos-livres/curso-de-biosseguranca-para-profissionais-de-beleza#turma-9900398865
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Biossegurança para Profissionais de Beleza
+END:VALARM
+END:VEVENT
+END:VCALENDAR

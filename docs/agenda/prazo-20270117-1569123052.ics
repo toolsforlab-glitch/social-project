@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1569123052@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Business Intelligence com Power BI
+DESCRIPTION: Senac Dourados – Dr. Mário Machado de Lemos\, 240 – Jardim Londrina\, Dourados/MS – 79.814-150\, Dourados. Inscreva-se até hoje. Confirme na página oficial: https://www.ms.senac.br/Portals/0/PSG/Edital%20PSG%20Power%20BI_2026.45.339.pdf?ver=T9FMPr9tDeaIGBgRmZ0dgQ==#business-intelligence-com-power-bi-2027-01-18
+URL:https://www.ms.senac.br/Portals/0/PSG/Edital%20PSG%20Power%20BI_2026.45.339.pdf?ver=T9FMPr9tDeaIGBgRmZ0dgQ==#business-intelligence-com-power-bi-2027-01-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Business Intelligence com Power BI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

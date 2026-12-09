@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-372912153@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Planejamento e Dimensionamento de Redes de Computadores
+DESCRIPTION:SENAI São Caetano do Sul – Boa Vista\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/planejamento-e-dimensionamento-de-redes-de-computadores/77800#escola-123-2027-02-13-72b5d6
+URL:https://www.sp.senai.br/curso/planejamento-e-dimensionamento-de-redes-de-computadores/77800#escola-123-2027-02-13-72b5d6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Planejamento e Dimensionamento de Redes de Computadores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

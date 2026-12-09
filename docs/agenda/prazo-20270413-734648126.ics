@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270413-734648126@cursos-gratuitos
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Último dia de inscrição: Preparo de Salgados
+DESCRIPTION:Senac Marechal Cândido Rondon\, Quatro Pontes. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=37&tc=202700014
+URL:https://www.pr.senac.br/cursos/?uep=37&tc=202700014
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Salgados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

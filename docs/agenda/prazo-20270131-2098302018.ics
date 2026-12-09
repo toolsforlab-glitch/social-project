@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-2098302018@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Programação para Robótica
+DESCRIPTION:Senac Santo Ângelo\, Santo Ângelo. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-santo-angelo-programacao-para-robotica-manha-2026-11-26
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-santo-angelo-programacao-para-robotica-manha-2026-11-26
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programação para Robótica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

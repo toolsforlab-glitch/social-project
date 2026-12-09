@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1385335687@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Ensino Médio Técnico em Informática
+DESCRIPTION:Senac Campinas\, Campinas. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/ensino-medio-tecnico/ensino-medio-tecnico-em-informatica#turma-9900387683
+URL:https://www.sp.senac.br/ensino-medio-tecnico/ensino-medio-tecnico-em-informatica#turma-9900387683
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ensino Médio Técnico em Informática
+END:VALARM
+END:VEVENT
+END:VCALENDAR

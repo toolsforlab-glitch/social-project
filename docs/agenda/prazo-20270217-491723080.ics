@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-491723080@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Ética\, bioética e legislação em enfermagem
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/dec6b10e-0db0-4f74-8b7c-887ff1443a42?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-412e7d73-a912-4f05-93d2-131d5b7467e0
+URL:https://cotec.go.gov.br/curso/dec6b10e-0db0-4f74-8b7c-887ff1443a42?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-412e7d73-a912-4f05-93d2-131d5b7467e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ética\, bioética e legislação em enfermagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

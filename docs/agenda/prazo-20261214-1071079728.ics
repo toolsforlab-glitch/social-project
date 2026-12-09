@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-1071079728@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: Programador de Sistemas
+DESCRIPTION:Senac Centro\, Fortaleza. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/programador-de-sistemas-4/
+URL:https://psg.ce.senac.br/oportunidade/programador-de-sistemas-4/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programador de Sistemas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

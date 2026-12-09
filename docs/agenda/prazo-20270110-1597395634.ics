@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1597395634@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Jardinagem
+DESCRIPTION:Senac São Bernardo do Campo\, São Bernardo do Campo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-jardinagem#turma-9900394043
+URL:https://www.sp.senac.br/cursos-livres/curso-de-jardinagem#turma-9900394043
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Jardinagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

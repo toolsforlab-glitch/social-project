@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-1624125387@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Programador e Operador de Máquinas CNC para Madeira e Derivados
+DESCRIPTION:SENAI Votuporanga – Jardim Santos Dumont\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/programador-e-operador-de-maquinas-cnc-para-madeira-e-derivados/113551#escola-850-2027-02-02-d792ca
+URL:https://www.sp.senai.br/curso/programador-e-operador-de-maquinas-cnc-para-madeira-e-derivados/113551#escola-850-2027-02-02-d792ca
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programador e Operador de Máquinas CNC para Madeira e Derivados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

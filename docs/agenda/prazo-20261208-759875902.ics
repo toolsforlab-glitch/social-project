@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261208-759875902@cursos-gratuitos
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Último dia de inscrição: Cursos técnicos subsequentes gratuitos da rede estadual de Santa Catarina – vagas remanescentes 2027/1
+DESCRIPTION:Todo o estado de Santa Catarina. Inscreva-se até hoje. Confirme na página oficial: https://www.sed.sc.gov.br/governo-de-santa-catarina-abre-inscricoes-para-mais-de-26-mil-vagas-para-cursos-tecnicos-gratuitos-da-rede-estadual/
+URL:https://www.sed.sc.gov.br/governo-de-santa-catarina-abre-inscricoes-para-mais-de-26-mil-vagas-para-cursos-tecnicos-gratuitos-da-rede-estadual/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cursos técnicos subsequentes gratuitos da rede estadual de Santa Catarina – vagas remanescentes 2027/1
+END:VALARM
+END:VEVENT
+END:VCALENDAR

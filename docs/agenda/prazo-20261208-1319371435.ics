@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261208-1319371435@cursos-gratuitos
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Último dia de inscrição: Cursos técnicos integrados ao ensino médio – vagas que sobraram (IFMT\, 10 campi\, sorteio)
+DESCRIPTION:Alta Floresta\, Barra do Garças\, Cáceres\, Canarana\, Cuiabá\, Pontes e Lacerda\, Rondonópolis\, São Vicente\, Sorriso e Tangará da Serra. Inscreva-se até hoje. Confirme na página oficial: https://ifmt.edu.br/blog/ingresso-2027-1-lancado-edital-com-196-vagas-para-cursos-tecnicos-integrados-em-10-campi-do-ifmt/
+URL:https://ifmt.edu.br/blog/ingresso-2027-1-lancado-edital-com-196-vagas-para-cursos-tecnicos-integrados-em-10-campi-do-ifmt/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cursos técnicos integrados ao ensino médio – vagas que sobraram (IFMT\, 10 campi\, sorteio)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270319-1039785252@cursos-gratuitos
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Último dia de inscrição: Marketing Digital com Inteligência Artificial
+DESCRIPTION:SENAI São Paulo – Vila Mariana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-109-2027-03-20-1de1cb
+URL:https://www.sp.senai.br/curso/marketing-digital-com-inteligencia-artificial/105414#escola-109-2027-03-20-1de1cb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing Digital com Inteligência Artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

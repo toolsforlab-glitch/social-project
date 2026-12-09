@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1067944916@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Técnico em Modelagem do Vestuário
+DESCRIPTION:Senac Penha\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-modelagem-do-vestuario#turma-9900399762
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-modelagem-do-vestuario#turma-9900399762
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Modelagem do Vestuário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

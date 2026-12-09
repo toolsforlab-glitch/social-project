@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270323-1830480030@cursos-gratuitos
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Último dia de inscrição: Programação em Python
+DESCRIPTION:SENAI Mogi das Cruzes – Centro\, Mogi das Cruzes. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/programacao-em-python/102657#escola-117-2027-03-24-c5a17e
+URL:https://www.sp.senai.br/curso/programacao-em-python/102657#escola-117-2027-03-24-c5a17e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programação em Python
+END:VALARM
+END:VEVENT
+END:VCALENDAR

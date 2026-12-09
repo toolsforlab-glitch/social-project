@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-117663910@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Técnico em Segurança do Trabalho
+DESCRIPTION:Rua Marinete Francisca Nunes\, nº 2853 – Brasiliana – Arapiraca/AL\, Arapiraca. Inscreva-se até hoje. Confirme na página oficial: https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-14-2026_2027.pdf#tecnico-em-seguranca-do-trabalho-19-00-22-00
+URL:https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-14-2026_2027.pdf#tecnico-em-seguranca-do-trabalho-19-00-22-00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Segurança do Trabalho
+END:VALARM
+END:VEVENT
+END:VCALENDAR

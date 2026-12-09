@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261213-717139299@cursos-gratuitos
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Último dia de inscrição: Gerenciamento do Tempo
+DESCRIPTION:Senac Barretos\, Barretos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-gerenciamento-do-tempo#turma-9900404053
+URL:https://www.sp.senac.br/cursos-livres/curso-de-gerenciamento-do-tempo#turma-9900404053
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gerenciamento do Tempo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

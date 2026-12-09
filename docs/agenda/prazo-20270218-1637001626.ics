@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270218-1637001626@cursos-gratuitos
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Último dia de inscrição: Comunicação Assertiva
+DESCRIPTION:Senac Irati\, Rio Azul. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=17&tc=202700023
+URL:https://www.pr.senac.br/cursos/?uep=17&tc=202700023
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comunicação Assertiva
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-1566965726@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Barbeiro – Programa Municipal de Qualificação (PMQER) da Prefeitura de Belo Horizonte\, na Obra Pavoniana
+DESCRIPTION:Belo Horizonte. Inscreva-se até hoje. Confirme na página oficial: https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/assistencia-social-e-direitos-humanos/pmqer-novembro.pdf
+URL:https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/assistencia-social-e-direitos-humanos/pmqer-novembro.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro – Programa Municipal de Qualificação (PMQER) da Prefeitura de Belo Horizonte\, na Obra Pavoniana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

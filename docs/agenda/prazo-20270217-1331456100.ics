@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-1331456100@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Divulgação de eventos em redes sociais
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-divulgacao-de-eventos-em-redes-sociais#turma-9900401643
+URL:https://www.sp.senac.br/cursos-livres/curso-de-divulgacao-de-eventos-em-redes-sociais#turma-9900401643
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Divulgação de eventos em redes sociais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

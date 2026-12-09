@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270311-596775106@cursos-gratuitos
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Último dia de inscrição: Informática Básica - Windows e Pacote Office
+DESCRIPTION:Senac Medianeira\, Medianeira. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=36&tc=202700032
+URL:https://www.pr.senac.br/cursos/?uep=36&tc=202700032
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática Básica - Windows e Pacote Office
+END:VALARM
+END:VEVENT
+END:VCALENDAR

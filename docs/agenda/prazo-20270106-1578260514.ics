@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270106-1578260514@cursos-gratuitos
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Último dia de inscrição: Fichas Técnicas para Unidades de Alimentação e Nutrição (UAN)
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-fichas-tecnicas-para-unidades-de-alimentacao-e-nutricao-uan-#turma-9900400735
+URL:https://www.sp.senac.br/cursos-livres/curso-de-fichas-tecnicas-para-unidades-de-alimentacao-e-nutricao-uan-#turma-9900400735
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fichas Técnicas para Unidades de Alimentação e Nutrição (UAN)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

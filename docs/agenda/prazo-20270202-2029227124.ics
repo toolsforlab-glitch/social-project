@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-2029227124@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Aplicação de Inteligência Artificial para Negócios
+DESCRIPTION:Senac São Mateus do Sul\, São Mateus do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=29&tc=202700020
+URL:https://www.pr.senac.br/cursos/?uep=29&tc=202700020
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aplicação de Inteligência Artificial para Negócios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

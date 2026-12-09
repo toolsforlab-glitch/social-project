@@ -2301,7 +2301,7 @@
             r.presenciais.toLocaleString("pt-BR") + " presenciais, com turmas em " + r.cidades.toLocaleString("pt-BR") + " cidades, e " +
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
         }
-        // «Inscrições terminam em breve» (antes na página inicial antiga; 1/12/2026): [título, lugar, prazo, onde, âncora]
+        // «Inscrições que terminam em breve» (antes na página inicial antiga; 1/12/2026): [título, lugar, prazo, onde, âncora]
         var terminam = ((r && r.terminam) || []).filter(function (t) { var n = diasAte(t[2]); return n !== null && n >= 0; });
         var caixaT = el("entrada-terminam");
         if (caixaT) {

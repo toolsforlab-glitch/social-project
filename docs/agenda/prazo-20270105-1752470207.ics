@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-1752470207@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Segurança e Saúde nas Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos – NR-38
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/seguranca-e-saude-nas-atividades-de-limpeza-urbana-e-manejo-de-residuos-solidos-nr-38
+URL:https://www.escolavirtual.gov.br/cursos/seguranca-e-saude-nas-atividades-de-limpeza-urbana-e-manejo-de-residuos-solidos-nr-38
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Segurança e Saúde nas Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos – NR-38
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-686855580@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Terapia Capilar
+DESCRIPTION:NÚCLEO DE EDUCAÇÃO PROFISSIONAL DO SENAC EM REDENÇÃO Endereço: Avenida Santa Tereza\, s/n.\, lote 09\, quadra 75. Bairro Vila Paulista\, Redenção. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/redencao/15/882609265#terapia-capilar-2027-01-25
+URL:https://www.pa.senac.br/psg/selecao/detalhar/redencao/15/882609265#terapia-capilar-2027-01-25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Terapia Capilar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

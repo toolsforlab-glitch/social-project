@@ -24,7 +24,7 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }  /* páginas curtas e longas com a mesma largura (9/12/2026) */
 body {
   margin: 0;
   background: var(--cal);
@@ -54,6 +54,10 @@ a:hover { color: var(--anil-escuro); }
 .menu { display: flex; gap: .15rem 1.1rem; flex-wrap: wrap; font-size: 1rem; }
 .menu a { text-decoration: none; color: var(--tinta); padding: .2rem 0; border-bottom: 2px solid transparent; }
 .menu a[aria-current="page"] { border-bottom-color: var(--anil); color: var(--anil); font-weight: 700; }
+/* o link da página atual fica em negrito e, por isso, mais largo; sem reservar esse espaço, o menu inteiro se deslocava
+   ao trocar de página (9/12/2026, pedido do responsável). Cada link reserva a largura do seu texto em negrito. */
+.menu a { display: inline-flex; flex-direction: column; }
+.menu a::after { content: attr(data-t); font-weight: 700; height: 0; visibility: hidden; overflow: hidden; user-select: none; pointer-events: none; }
 
 .dentro { max-width: var(--largura); margin: 0 auto; padding-left: 1.15rem; padding-right: 1.15rem; }
 main.dentro { padding-top: 2rem; padding-bottom: 3rem; }

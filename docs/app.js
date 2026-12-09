@@ -2535,6 +2535,13 @@
       var formFrase = el("entrada-frase");
       if (formFrase && FRASE_ATIVA) {
         formFrase.hidden = false;
+        // com a frase, a entrada fica: frase que orienta, caixa da frase, números do dia, «Ver todos» e os prazos;
+        // os passos numerados saem (o estado e os temas continuam nos filtros) — pedido do responsável, 9/12/2026
+        if (el("entrada-guia")) el("entrada-guia").hidden = false;
+        var passos = entrada.querySelector(".entrada-passos");
+        if (passos) passos.hidden = true;
+        var numerosEntrada = el("entrada-numeros");
+        if (numerosEntrada) { numerosEntrada.classList.add("entrada-numeros-baixo"); formFrase.parentNode.insertBefore(numerosEntrada, formFrase.nextSibling); }
         formFrase.addEventListener("submit", function (ev) {
           ev.preventDefault();
           medir("entrada_busca", { escolha: "frase" });

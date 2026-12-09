@@ -352,7 +352,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Guias]({base}guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
 - [Antes de se inscrever]({base}antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade]({base}informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
-- [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por município
+- [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por cidade
 - [Os números do site]({base}numeros.html)
 - [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
 - [Como apoiar o site]({base}apoiar.html): contribuir com qualquer valor pelo Pix

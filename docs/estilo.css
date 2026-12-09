@@ -466,3 +466,10 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .termo-balao.abaixo::after { bottom: auto; top: -6px; border: 6px solid transparent; border-top: 0; border-bottom-color: #1f2a44; }
 
 .perfil-marca .perfil-so-combina { display: block; margin-top: .4rem; } /* próximo passo da caixa «para mim» (7/12/2026) */
+
+/* busca por frase (em teste, 9/12/2026): caixa no topo do quadro «Como achar seu curso gratuito» */
+.entrada-frase { background: #fff; border: 2px solid var(--anil); border-radius: var(--raio); padding: 1rem 1.1rem; margin: 0 0 1.2rem; }
+.entrada-frase label { display: block; font-weight: 700; font-size: 1.15rem; margin-bottom: .5rem; }
+.entrada-frase-linha { display: flex; gap: .5rem; flex-wrap: wrap; }
+.entrada-frase-linha input { flex: 1 1 16rem; min-width: 0; font: inherit; padding: .7rem .8rem; border: 2px solid var(--pedra); border-radius: var(--raio); }
+.entrada-frase .discreto { margin: .5rem 0 0; }

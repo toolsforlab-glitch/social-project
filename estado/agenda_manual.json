@@ -90,7 +90,8 @@
    "titulo": "Renovar a chave da API (expira a 15/12)",
    "tarefa": "Lembrar o responsável: criar uma chave nova na consola da Anthropic e colá-la ele próprio no GitHub Secrets do repositório, com o mesmo nome do segredo atual. A chave nunca se cola no chat. Depois de ele avisar, correr o verificar.yml com um passo que use o Claude e confirmar nos registos que respondeu. Repetir o lembrete todos os dias até 15/12 ou até ele dizer que fez.",
    "precisa_do_responsavel": true,
-   "feito": ""
+   "feito": "2026-12-09",
+   "notas": "Feito a 9/12/2026: o responsável criou a «social-project-2» (até 31/12/2027) e atualizou o Secret ANTHROPIC_API_KEY; teste com um pedido mínimo à API respondeu (HTTP 200). Na mesma hora a chave da busca passou para o workspace «Busca do site» («busca-frase-3»)."
   },
   {
    "data": "2026-12-11",

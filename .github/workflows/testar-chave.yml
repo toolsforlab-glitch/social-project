@@ -1,0 +1,15 @@
+# Temporário (T8, 9/12/2026): testa a chave nova das rotinas com um pedido mínimo à API. Apagar logo a seguir.
+name: Testar chave (temporário)
+on: workflow_dispatch
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          K: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          echo "prefixo: ${K:0:10}… (${#K} letras)"
+          curl -s -o r.json -w "HTTP %{http_code}\n" https://api.anthropic.com/v1/messages \
+            -H "x-api-key: $K" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
+            -d '{"model":"claude-haiku-5-5","max_tokens":5,"messages":[{"role":"user","content":"Diga ok"}]}'
+          python3 -c "import json;d=json.load(open('r.json'));print(d.get('type'), (d.get('error') or {}).get('message','') or d.get('content',[{}])[0].get('text',''))"

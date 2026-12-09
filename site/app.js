@@ -2489,6 +2489,12 @@
         irParaFrase(el("frase-topo-texto").value, site.locais);
       });
     }
+    // no celular, os filtros vêm abertos e são longos: a caixa da frase (entrada e topo dos resultados) sobe para
+    // antes deles, senão ninguém a vê (o responsável não achou a caixa no celular, 9/12/2026)
+    if (FRASE_ATIVA && window.matchMedia && !window.matchMedia("(min-width: 64rem)").matches) {
+      var ladoFiltros = document.querySelector(".cursos-lado");
+      if (ladoFiltros) [entrada, fraseTopo].forEach(function (e) { if (e) ladoFiltros.parentNode.insertBefore(e, ladoFiltros); });
+    }
     function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
     function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {

@@ -339,41 +339,59 @@
   }
   // «Lembrar-me»: evento de calendário (.ics) no dia do fim das inscrições, com aviso na véspera ao meio-dia.
   // Fica no telemóvel da pessoa: o site não guarda nenhum dado.
+  // Agenda no iPhone e nos navegadores internos (8/12/2026, pedido do responsável: «No iOS adicionar agenda não funciona»).
+  // O iPhone não abre na agenda o arquivo criado dentro da página (data:): lá o link vai para o arquivo de verdade em
+  // /agenda/ (gerado por construir_site.py/gravar_agenda, com o mesmo nome e conteúdo). O navegador interno do
+  // Instagram, Facebook, TikTok e LinkedIn não deixa abrir nenhum dos dois: no lugar do link aparece como sair dele.
+  var UA = navigator.userAgent || "";
+  var EH_IOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var APP_INTERNO = /Instagram/i.test(UA) ? "Instagram" : /FBAN|FBAV|FB_IAB|FBIOS/.test(UA) ? "Facebook"
+    : /musical_ly|Bytedance|TikTok/i.test(UA) ? "TikTok" : /LinkedInApp/i.test(UA) ? "LinkedIn" : "";
+  function chaveAgenda(titulo, link) {
+    return Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7));
+  }
+  function linkAgenda(ics, nome, arquivo, texto) {
+    if (APP_INTERNO) return '<p class="lembrar-aviso">A agenda não abre dentro do ' + APP_INTERNO +
+      ". Para adicionar à agenda, toque nos três pontinhos no canto da tela e escolha abrir no navegador.</p>";
+    if (EH_IOS && arquivo) return '<a class="lembrar" href="/agenda/' + esc(arquivo) + '">' + texto + "</a>";
+    return '<a class="lembrar" href="data:text/calendar;charset=utf-8,' + encodeURIComponent(ics) + '" download="' + esc(nome) + '">' + texto + "</a>";
+  }
   function icsTexto(t) { return String(t || "").replace(/\\/g, "\\\\").replace(/([,;])/g, "\\$1").replace(/\r?\n/g, "\\n"); }
   // curso «por abrir»: o lembrete é para o dia em que a inscrição abre
-  function lembrarAberturaHtml(titulo, abre, link, sitio) {
+  function lembrarAberturaHtml(titulo, abre, link, sitio, semArquivo) {
     var d = abre.slice(0, 10).replace(/-/g, ""), p = abre.slice(0, 10).split("-");
     var fim = new Date(+p[0], +p[1] - 1, +p[2] + 1);
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estudar de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
-      "UID:abre-" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
+      "UID:abre-" + d + "-" + chaveAgenda(titulo, link) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto("Abre a inscrição: " + titulo),
       "DESCRIPTION:" + icsTexto((sitio ? sitio + ". " : "") + "A inscrição abre hoje. Confirme na página oficial: " + link),
       "URL:" + link, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     var nome = "abre-" + titulo.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").slice(0, 40) + ".ics";
-    return '<a class="lembrar" href="data:text/calendar;charset=utf-8,' + encodeURIComponent(ics) + '" download="' + esc(nome) + '">' +
-      "Adicionar à agenda o dia em que a inscrição abre</a>";
+    return linkAgenda(ics, nome, semArquivo ? "" : "abre-" + d + "-" + chaveAgenda(titulo, link) + ".ics",
+      "Adicionar à agenda o dia em que a inscrição abre");
   }
-  function lembrarHtml(titulo, prazo, link, sitio, abre) {
+  // semArquivo: cartão que junta vários cursos (o título é montado aqui, não há arquivo em /agenda/ para ele)
+  function lembrarHtml(titulo, prazo, link, sitio, abre, semArquivo) {
     if (!prazo || !(diasAte(prazo) >= 1)) return "";
-    if (abre) return lembrarAberturaHtml(titulo, abre, link, sitio);
+    if (abre) return lembrarAberturaHtml(titulo, abre, link, sitio, semArquivo);
     var d = prazo.slice(0, 10).replace(/-/g, "");
     var p = prazo.slice(0, 10).split("-"), fim = new Date(+p[0], +p[1] - 1, +p[2] + 1);
     var dfim = fim.getFullYear() + ("0" + (fim.getMonth() + 1)).slice(-2) + ("0" + fim.getDate()).slice(-2);
     var agora = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     var resumo = "Último dia de inscrição: " + titulo;
     var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estudar de Graça//PT-BR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
-      "UID:" + d + "-" + Math.abs(String(titulo + link).split("").reduce(function (a, ch) { return (a * 31 + ch.charCodeAt(0)) | 0; }, 7)) + "@cursos-gratuitos",
+      "UID:" + d + "-" + chaveAgenda(titulo, link) + "@cursos-gratuitos",
       "DTSTAMP:" + agora, "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + dfim,
       "SUMMARY:" + icsTexto(resumo),
       "DESCRIPTION:" + icsTexto((sitio ? sitio + ". " : "") + "Inscreva-se até hoje. Confirme na página oficial: " + link),
       "URL:" + link, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT12H",
       "DESCRIPTION:" + icsTexto("Amanhã é o último dia de inscrição: " + titulo), "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     var nome = "inscricao-" + titulo.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").slice(0, 40) + ".ics";
-    return '<a class="lembrar" href="data:text/calendar;charset=utf-8,' + encodeURIComponent(ics) + '" download="' + esc(nome) + '">' +
-      "Adicionar o prazo à agenda do celular</a>";
+    return linkAgenda(ics, nome, semArquivo ? "" : "prazo-" + d + "-" + chaveAgenda(titulo, link) + ".ics",
+      "Adicionar o prazo à agenda do celular");
   }
   // turno pelo horário de início da turma: antes das 12h manhã, até às 18h tarde, depois noite
   function turnosDe(c) {
@@ -1592,7 +1610,7 @@
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
-        lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "") +
+        lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "", true) +
         '<p class="verificado">' + (verif ? 'Verificado em <time datetime="' + esc(verif.slice(0, 10)) + '">' + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }

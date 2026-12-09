@@ -551,6 +551,75 @@ def gravar_calendario(cursos):
             json.dump(dados, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
 
 
+def chave_agenda(texto):
+    """O mesmo número que app.js calcula (UID do evento e nome do arquivo): hash 31 sobre as unidades UTF-16 do texto,
+    em inteiro de 32 bits com sinal, e depois o valor absoluto. Tem de dar igual nos dois lados."""
+    dados = texto.encode("utf-16-le")
+    a = 7
+    for i in range(0, len(dados), 2):
+        a = (a * 31 + int.from_bytes(dados[i:i + 2], "little")) & 0xFFFFFFFF
+        if a >= 0x80000000:
+            a -= 0x100000000
+    return abs(a)
+
+
+def gravar_agenda(cursos):
+    """Arquivos de agenda (.ics) de verdade, um por prazo e por dia de abertura (8/12/2026, pedido do responsável:
+    «No iOS adicionar agenda não funciona»). O iPhone não abre na agenda um arquivo criado dentro da página (data:);
+    com um endereço do site (servido como text/calendar), abre a tela «Adicionar à agenda». app.js aponta para
+    /agenda/<tipo>-<AAAAMMDD>-<chave>.ics só no iPhone e no iPad; nos outros aparelhos continua o arquivo da página.
+    O conteúdo é o mesmo que app.js gera (lembrarHtml/lembrarAberturaHtml); DTSTAMP fixo para os arquivos só
+    mudarem quando o evento muda. A pasta é refeita a cada publicação (prazos vencidos saem)."""
+    pasta = caminho("docs", "agenda")
+    shutil.rmtree(pasta, ignore_errors=True)
+    os.makedirs(pasta)
+    hoje = janela.hoje()
+
+    def txt(t):
+        return re.sub(r"\r?\n", r"\\n", re.sub(r"([,;])", r"\\\1", str(t or "").replace("\\", "\\\\")))
+
+    def js(v):  # como o JavaScript junta texto: campo ausente vira «undefined», nulo vira «null»
+        return "null" if v is None else str(v)
+
+    feitos = set()
+
+    def gravar(tipo, data, titulo, link, sitio):
+        if not data or data[:10] < hoje:
+            return
+        d = data[:10].replace("-", "")
+        n = chave_agenda(js(titulo) + js(link))
+        nome = f"{tipo}-{d}-{n}.ics"
+        if nome in feitos:
+            return
+        feitos.add(nome)
+        dfim = (datetime.date.fromisoformat(data[:10]) + datetime.timedelta(days=1)).strftime("%Y%m%d")
+        link = js(link)
+        if tipo == "abre":
+            corpo = [f"UID:abre-{d}-{n}@cursos-gratuitos", f"DTSTAMP:{d}T000000Z", f"DTSTART;VALUE=DATE:{d}",
+                     f"DTEND;VALUE=DATE:{dfim}", "SUMMARY:" + txt("Abre a inscrição: " + js(titulo)),
+                     "DESCRIPTION:" + txt((sitio + ". " if sitio else "") + "A inscrição abre hoje. Confirme na página oficial: " + link),
+                     "URL:" + link]
+        else:
+            corpo = [f"UID:{d}-{n}@cursos-gratuitos", f"DTSTAMP:{d}T000000Z", f"DTSTART;VALUE=DATE:{d}",
+                     f"DTEND;VALUE=DATE:{dfim}", "SUMMARY:" + txt("Último dia de inscrição: " + js(titulo)),
+                     "DESCRIPTION:" + txt((sitio + ". " if sitio else "") + "Inscreva-se até hoje. Confirme na página oficial: " + link),
+                     "URL:" + link, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT12H",
+                     "DESCRIPTION:" + txt("Amanhã é o último dia de inscrição: " + js(titulo)), "END:VALARM"]
+        linhas = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Estudar de Graça//PT-BR", "CALSCALE:GREGORIAN",
+                  "BEGIN:VEVENT"] + corpo + ["END:VEVENT", "END:VCALENDAR"]
+        with open(os.path.join(pasta, nome), "w", encoding="utf-8", newline="") as f:
+            f.write("\r\n".join(linhas))
+
+    for c in cursos:
+        sitio = "On-line" if c.get("modalidade") == "online" else (c.get("cidade") or "")
+        gravar("prazo", c.get("inscricoes_ate"), c.get("titulo"), c.get("url"), sitio)
+        gravar("abre", c.get("abertura"), c.get("titulo"), c.get("url"), sitio)
+        for t in c.get("turmas") or []:
+            gravar("prazo", t.get("prazo"), c.get("titulo"), t.get("link"),
+                   ", ".join(x for x in (t.get("unidade"), t.get("cidade")) if x))
+    print(f"agenda: {len(feitos)} arquivos .ics em docs/agenda/")
+
+
 def gravar_coords_cidades(cursos):
     """Coordenadas (IBGE) só das cidades que aparecem nos cursos, para a busca mostrar «Também perto» (30/11/2026).
     Chave: «local|nome normalizado» (minúsculas, sem acentos, só letras e números), como em app.js/normCidade."""
@@ -743,6 +812,7 @@ def exportar_dados(base, cfg):
     gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
     gravar_versao_web(cursos, atualizado)
     gravar_coords_cidades(cursos)
+    gravar_agenda(cursos)
     gravar_dados_cidades()
     gravar_calendario(cursos)
 

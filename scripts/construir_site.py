@@ -683,6 +683,16 @@ def gravar_coords_cidades(cursos):
                     out[k] = [round(pos[0], 3), round(pos[1], 3)]
     with open(caminho("docs", "dados", "cidades-coords.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    # todos os municípios do IBGE com nome e coordenadas, para a busca por frase reconhecer qualquer cidade (também as que
+    # hoje não têm curso presencial, como «costura perto de Porto Alegre») e achar o centro do «até 50 km» (9/12/2026)
+    try:
+        with open(caminho("conteudo", "municipios.json"), encoding="utf-8") as f:
+            mun = json.load(f)["municipios"]
+        todos_mun = {uf: {n: [round(v[0], 3), round(v[1], 3)] for n, v in cid.items()} for uf, cid in mun.items()}
+        with open(caminho("docs", "dados", "municipios.json"), "w", encoding="utf-8") as f:
+            json.dump(todos_mun, f, ensure_ascii=False, separators=(",", ":"))
+    except (OSError, ValueError, KeyError) as e:
+        print("aviso: municipios.json não gravado:", e)
 
 
 def exportar_dados(base, cfg):

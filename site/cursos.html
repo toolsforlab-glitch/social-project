@@ -67,6 +67,15 @@
 <section class="entrada-busca" id="cursos-entrada" hidden aria-labelledby="entrada-titulo">
   <h2 id="entrada-titulo">Como achar seu curso gratuito</h2>
   <p class="entrada-numeros" id="entrada-numeros"></p>
+  <!-- busca por frase (em teste, só aparece com ?frase=1; 9/12/2026) -->
+  <form class="entrada-frase" id="entrada-frase" hidden>
+    <label for="entrada-frase-texto">Escreva o que você procura</label>
+    <div class="entrada-frase-linha">
+      <input type="search" id="entrada-frase-texto" maxlength="120" placeholder="Ex.: curso de informática de noite em Salvador">
+      <button type="submit" class="botao">Buscar</button>
+    </div>
+    <p class="discreto">Diga do seu jeito: o que quer aprender, a cidade, o horário, a sua idade. Por exemplo: «costura perto de Porto Alegre» ou «tenho 16 anos e moro em Fortaleza». Ou escolha pelos passos abaixo.</p>
+  </form>
   <ol class="entrada-passos">
     <li><strong>Diga onde você está.</strong>
       <label class="invisivel" for="entrada-onde">Estado</label>

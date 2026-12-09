@@ -743,16 +743,17 @@
     return String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   }
 
-  // Busca por frase (em teste desde 9/12/2026, pedido do responsável; liga-se com ?frase=1 e fica ligada na aba).
+  // Busca por frase (em teste desde 9/12/2026; ligada para todos a 9/12/2026, pedido do responsável). ?frase=0 desliga
+  // na aba (para comparar com a entrada antiga), ?frase=1 volta a ligar.
   // A frase só preenche os filtros que o site já tem (estado, cidade, até 50 km, on-line, horário, idade, temas,
   // certificado e a palavra que sobra); quem mostra os cursos é a lista de sempre. Sem IA: regras simples e visíveis,
   // e a pessoa vê o que foi entendido e tira com o ✕. coords = dados/municipios.json ({UF: {Município: [lat, lon]}}).
-  var FRASE_ATIVA = false;
+  var FRASE_ATIVA = true;
   try {
-    if (/[?&]frase=1\b/.test(location.search)) sessionStorage.setItem("frase", "1");
-    if (/[?&]frase=0\b/.test(location.search)) sessionStorage.removeItem("frase");
-    FRASE_ATIVA = sessionStorage.getItem("frase") === "1";
-  } catch (e) { FRASE_ATIVA = /[?&]frase=1\b/.test(location.search); }
+    if (/[?&]frase=0\b/.test(location.search)) sessionStorage.setItem("frase", "0");
+    if (/[?&]frase=1\b/.test(location.search)) sessionStorage.removeItem("frase");
+    FRASE_ATIVA = sessionStorage.getItem("frase") !== "0";
+  } catch (e) { FRASE_ATIVA = !/[?&]frase=0\b/.test(location.search); }
   var FRASE_VAZIAS = ("quero queria gostaria procuro procurando busco buscando preciso precisava curso cursos oficina oficinas " +
     "workshop minicurso gratis gratuito gratuitos gratuita gratuitas barato bom boa de do da dos das em no na nos nas " +
     "para pra por um uma uns umas o a os as e com que eu me meu minha aprender fazer estudar tenho anos moro sou " +

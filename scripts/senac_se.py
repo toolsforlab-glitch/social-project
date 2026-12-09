@@ -199,15 +199,17 @@ def main():
         vistos.add(link)
         problemas = auditar(c)
         situacao = c["situacao"]
-        prazo_txt = (f"de {br(c['insc_ini'])} a {br(c['prazo'])} (até 23h59 de {br(c['prazo'])}; a página do Senac "
-                     f"mostra a hora sem o fuso de Brasília)") if c["insc_ini"] else f"até {br(c['prazo'])}"
+        # «Inscrições de dd/mm/aaaa a …» no começo: é daí que o site tira a data de abertura (abertura_da_turma)
+        prazo_txt = (f"Inscrições de {br(c['insc_ini'])} a {br(c['prazo'])}, pela internet, na página da turma (até 23h59 "
+                     f"de {br(c['prazo'])}; a página do Senac mostra a hora sem o fuso de Brasília)") if c["insc_ini"] else \
+            f"Inscrições até {br(c['prazo'])}, pela internet, na página da turma"
         campos = {
             "Título na fonte": (f"{c['codigo']} – " if c["codigo"] else "") + c["nome"], "Unidade na fonte": c["unidade"],
             "Unidade": "", "Cidade": c["cidade"], "Link de matrícula": link, "Início": c["ini"], "Fim": c["fim"],
             "Horário": c["turno"], "Dias": c["dias"], "Carga horária": f"{c['ch']} horas" if c["ch"] else "",
             "Vagas": c["vagas"], "Prazo de inscrição": c["prazo"], "Idade mínima": c["idade"],
             "Escolaridade": c["escolaridade"][:400], "Documentos": "",
-            "Mais informações": (f"Inscrições pela internet, na página da turma, {prazo_txt}."
+            "Mais informações": (f"{prazo_txt}."
                                  + (f" Público: {c['publico']}." if c["publico"] else "")),
             "Local na fonte": ", ".join(v for v in [c["unidade"], c["endereco"], c["cidade"]] if v)[:300],
             "Modo de inscrição": "online", "Situação": situacao, "Última verificação": hoje, "Falhas seguidas": 0,

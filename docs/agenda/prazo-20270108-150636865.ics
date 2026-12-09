@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-150636865@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Cabeleireiro assistente
+DESCRIPTION:Centro de Educação Profissional de João Pessoa – CEP/JP\, João Pessoa. Inscreva-se até hoje. Confirme na página oficial: https://pb.senac.br/programa-senac-de-gratuidade/#psg-04-2027-cabeleireiro-assistente-tarde-2027-02-01
+URL:https://pb.senac.br/programa-senac-de-gratuidade/#psg-04-2027-cabeleireiro-assistente-tarde-2027-02-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro assistente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

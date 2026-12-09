@@ -4084,6 +4084,22 @@
 "titulo": "Assistente Administrativo",
 "ultimo": "2026-12-08"
 },
+"curso-assistente-administrativo-c-f332cfe0.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-f332cfe0",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente administrativo",
+"ultimo": "2026-12-09"
+},
 "curso-assistente-de-arte-c-4a1968d5.html": {
 "cidades": [
 "Americana"
@@ -4550,6 +4566,22 @@
 "titulo": "Assistente de Marketing e Vendas",
 "ultimo": "2026-11-23"
 },
+"curso-assistente-de-midias-digitais-c-d3163aaa.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-d3163aaa",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de mídias digitais",
+"ultimo": "2026-12-09"
+},
 "curso-assistente-de-operacao-de-redes-de-computadores-c-bc0916c7.html": {
 "cidades": [
 "São José do Rio Preto",
@@ -4641,6 +4673,22 @@
 ],
 "titulo": "Assistente de Produção Gráfica",
 "ultimo": "2026-12-01"
+},
+"curso-assistente-de-producao-grafica-c-f193b26d.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-f193b26d",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de produção gráfica",
+"ultimo": "2026-12-09"
 },
 "curso-assistente-de-recursos-humanos-c-1106ba77.html": {
 "cidades": [
@@ -5124,6 +5172,22 @@
 ],
 "titulo": "Atendente de Farmácia - Balconista",
 "ultimo": "2026-11-28"
+},
+"curso-atendente-de-farmacia-c-2381690b.html": {
+"cidades": [
+"Cajazeiras"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-2381690b",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Atendente de farmácia",
+"ultimo": "2026-12-09"
 },
 "curso-atendente-de-farmacia-c-e757b991.html": {
 "cidades": [
@@ -5902,6 +5966,23 @@
 "titulo": "Auxiliar de Cozinha",
 "ultimo": "2026-12-09"
 },
+"curso-auxiliar-de-cozinha-c-c55888e2.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-c55888e2",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de cozinha",
+"ultimo": "2026-12-09"
+},
 "curso-auxiliar-de-cozinha-c-e7b71d34.html": {
 "cidades": [
 "Florianópolis"
@@ -6379,6 +6460,24 @@
 "titulo": "Barbeiro",
 "ultimo": "2026-12-09"
 },
+"curso-barbeiro-c-43b51d0e.html": {
+"cidades": [
+"Cajazeiras",
+"Patos",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-43b51d0e",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Barbeiro",
+"ultimo": "2026-12-09"
+},
 "curso-barbeiro-c-beddc023.html": {
 "cidades": [
 "Santarém"
@@ -6568,6 +6667,22 @@
 "id": "C-520e1011",
 "local": "BR-DF",
 "regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Bartender",
+"ultimo": "2026-12-09"
+},
+"curso-bartender-c-94a9aa02.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-94a9aa02",
+"local": "BR-PB",
+"regiao": "Paraíba",
 "temas": [
 "profissao",
 "emprego"
@@ -8141,6 +8256,24 @@
 "titulo": "Cabeleireiro Assistente",
 "ultimo": "2026-12-08"
 },
+"curso-cabeleireiro-assistente-c-ad4d0c9c.html": {
+"cidades": [
+"Cajazeiras",
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-ad4d0c9c",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cabeleireiro assistente",
+"ultimo": "2026-12-09"
+},
 "curso-cabeleireiro-assistente-c-e1b7888c.html": {
 "cidades": [
 "Redenção"
@@ -8613,6 +8746,22 @@
 "emprego"
 ],
 "titulo": "Camareira(O) em Meios de Hospedagem",
+"ultimo": "2026-12-09"
+},
+"curso-camareira-o-em-meios-de-hospedagem-c-e39b1cb6.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-e39b1cb6",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Camareira(o) em meios de hospedagem",
 "ultimo": "2026-12-09"
 },
 "curso-camareira-o-tecnicas-procedimentos-e-excelencia-no-atendimen-c-38a2601b.html": {
@@ -12462,6 +12611,23 @@
 "titulo": "Costura Criativa de Natal (Tarde) 07/12/26 a 18/12/2026 CPFP Armando Mazzo",
 "ultimo": "2026-12-07"
 },
+"curso-costureiro-c-439baa77.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-439baa77",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Costureiro",
+"ultimo": "2026-12-09"
+},
 "curso-costureiro-c-4c9d9a52.html": {
 "cidades": [
 "Brusque"
@@ -13274,6 +13440,23 @@
 "titulo": "Cuidador de Idoso",
 "ultimo": "2026-12-09"
 },
+"curso-cuidador-de-idoso-c-fd5b7059.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-fd5b7059",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cuidador de idoso",
+"ultimo": "2026-12-09"
+},
 "curso-cuidador-de-idosos-c-a567335e.html": {
 "cidades": [
 "Farroupilha"
@@ -13302,6 +13485,22 @@
 ],
 "titulo": "Cuidador Infantil",
 "ultimo": "2026-11-29"
+},
+"curso-cuidador-infantil-c-8dbe02c0.html": {
+"cidades": [
+"Cajazeiras"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-8dbe02c0",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cuidador infantil",
+"ultimo": "2026-12-09"
 },
 "curso-cuidador-infantil-c-8e1311b0.html": {
 "cidades": [
@@ -14581,6 +14780,23 @@
 "titulo": "Depilação Facial com Linha",
 "ultimo": "2026-12-06"
 },
+"curso-depilador-c-01a55aea.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-01a55aea",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Depilador",
+"ultimo": "2026-12-09"
+},
 "curso-depilador-c-11bd372c.html": {
 "cidades": [
 "Irati",
@@ -14934,6 +15150,38 @@
 "emprego"
 ],
 "titulo": "Desenvolvedor de Conteúdos Youtube",
+"ultimo": "2026-12-09"
+},
+"curso-desenvolvedor-de-pagina-web-c-df2a5c94.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-df2a5c94",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvedor de página web",
+"ultimo": "2026-12-09"
+},
+"curso-desenvolvedor-de-paginas-web-c-c943d3af.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-c943d3af",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenvolvedor de páginas web",
 "ultimo": "2026-12-09"
 },
 "curso-desenvolvedor-de-projeto-maker-c-aa26a45c.html": {
@@ -16844,6 +17092,22 @@
 "emprego"
 ],
 "titulo": "Editor de Vídeo",
+"ultimo": "2026-12-09"
+},
+"curso-editor-de-video-digital-c-1872df79.html": {
+"cidades": [
+"Cajazeiras"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-1872df79",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Editor de vídeo digital",
 "ultimo": "2026-12-09"
 },
 "curso-educacao-a-distancia-c-41efa30c.html": {
@@ -23088,6 +23352,23 @@
 "titulo": "Garçom",
 "ultimo": "2026-12-04"
 },
+"curso-garcom-c-caa74955.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-caa74955",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Garçom",
+"ultimo": "2026-12-09"
+},
 "curso-garde-manger-preparo-de-saladas-e-molhos-frios-c-92c6c866.html": {
 "cidades": [
 "Aracaju"
@@ -27053,6 +27334,22 @@
 "titulo": "Instalador de Sistemas Fotovoltaicos Predial",
 "ultimo": "2026-12-08"
 },
+"curso-instalador-e-reparador-de-redes-de-computadores-c-79e82318.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-79e82318",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador e reparador de redes de computadores",
+"ultimo": "2026-12-09"
+},
 "curso-instalador-hidraulico-c-a9c7419c.html": {
 "cidades": [
 "Rio de Janeiro"
@@ -30476,6 +30773,25 @@
 "titulo": "Manicure e Pedicure",
 "ultimo": "2026-12-09"
 },
+"curso-manicure-e-pedicure-c-846db6a3.html": {
+"cidades": [
+"Cajazeiras",
+"Campina Grande",
+"João Pessoa",
+"Patos"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-846db6a3",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manicure e pedicure",
+"ultimo": "2026-12-09"
+},
 "curso-manicure-e-pedicure-c-924b740c.html": {
 "cidades": [
 "Maceió"
@@ -31064,6 +31380,24 @@
 ],
 "titulo": "Maquiador",
 "ultimo": "2026-12-08"
+},
+"curso-maquiador-c-b4e8fad3.html": {
+"cidades": [
+"Cajazeiras",
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-b4e8fad3",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Maquiador",
+"ultimo": "2026-12-09"
 },
 "curso-maquiagem-drag-c-2060a6f6.html": {
 "cidades": [
@@ -33586,6 +33920,22 @@
 "titulo": "Modelista",
 "ultimo": "2026-12-09"
 },
+"curso-modelista-c-22ce7daf.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-22ce7daf",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Modelista",
+"ultimo": "2026-12-09"
+},
 "curso-modelista-c-4d8caaa9.html": {
 "cidades": [
 "São Gonçalo"
@@ -33966,6 +34316,22 @@
 "emprego"
 ],
 "titulo": "Montador de Painéis Elétricos Industriais",
+"ultimo": "2026-12-09"
+},
+"curso-montador-e-operador-de-computador-c-d587d929.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-d587d929",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montador e operador de computador",
 "ultimo": "2026-12-09"
 },
 "curso-montador-e-reparador-de-computador-c-0cd3c066.html": {
@@ -36378,6 +36744,25 @@
 "titulo": "Operador de Câmera",
 "ultimo": "2026-12-09"
 },
+"curso-operador-de-computador-c-88b16495.html": {
+"cidades": [
+"Cajazeiras",
+"Campina Grande",
+"Patos",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-88b16495",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de computador",
+"ultimo": "2026-12-09"
+},
 "curso-operador-de-computador-c-a40194c2.html": {
 "cidades": [
 "Marabá"
@@ -36877,6 +37262,22 @@
 "titulo": "Operador de Sistemas Computacionais em Rede",
 "ultimo": "2026-12-09"
 },
+"curso-operador-de-telemarketing-c-959ab096.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-959ab096",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de telemarketing",
+"ultimo": "2026-12-09"
+},
 "curso-operador-de-turismo-receptivo-c-2503b63e.html": {
 "cidades": [
 "Aracaju"
@@ -37182,6 +37583,22 @@
 "emprego"
 ],
 "titulo": "Organizador de Eventos",
+"ultimo": "2026-12-09"
+},
+"curso-organizador-de-eventos-c-f87fc497.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-f87fc497",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Organizador de eventos",
 "ultimo": "2026-12-09"
 },
 "curso-organize-analise-e-apresente-dados-com-microsoft-365-c-99b107c0.html": {
@@ -38337,6 +38754,22 @@
 ],
 "titulo": "Pizzaiolo",
 "ultimo": "2026-12-08"
+},
+"curso-pizzaiolo-c-7e7e0d2d.html": {
+"cidades": [
+"Patos"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-7e7e0d2d",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pizzaiolo",
+"ultimo": "2026-12-09"
 },
 "curso-pizzaiolo-c-b4fd7d18.html": {
 "cidades": [
@@ -42457,6 +42890,23 @@
 "titulo": "Produtor Cultural",
 "ultimo": "2026-12-01"
 },
+"curso-produtor-cultural-c-1b8887dd.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-1b8887dd",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produtor cultural",
+"ultimo": "2026-12-09"
+},
 "curso-produtor-de-audiovisual-c-b2c8b886.html": {
 "cidades": [
 "Rio de Janeiro"
@@ -42896,6 +43346,22 @@
 "titulo": "Programação Oracle - Java Inteligência artificial com Machine Learning",
 "ultimo": "2026-12-09"
 },
+"curso-programacao-para-robotica-c-121c5f3f.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-121c5f3f",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programação para robótica",
+"ultimo": "2026-12-09"
+},
 "curso-programacao-para-robotica-c-4b4f14d4.html": {
 "cidades": [
 "Santo Ângelo"
@@ -43056,6 +43522,22 @@
 ],
 "titulo": "Programador de Sistemas",
 "ultimo": "2026-12-05"
+},
+"curso-programador-de-sistemas-c-c36eec7d.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-c36eec7d",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Programador de sistemas",
+"ultimo": "2026-12-09"
 },
 "curso-programador-e-operador-de-maquinas-cnc-para-madeira-e-deriva-c-c07c84a3.html": {
 "cidades": [
@@ -44201,6 +44683,23 @@
 "emprego"
 ],
 "titulo": "Recepcionista em Meios de Hospedagem",
+"ultimo": "2026-12-09"
+},
+"curso-recepcionista-em-meios-de-hospedagem-c-a6871398.html": {
+"cidades": [
+"Campina Grande",
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-a6871398",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Recepcionista em meios de hospedagem",
 "ultimo": "2026-12-09"
 },
 "curso-reciclador-c-00984208.html": {
@@ -50062,6 +50561,22 @@
 ],
 "titulo": "Técnico em Lazer",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-logistica-c-15eca09e.html": {
+"cidades": [
+"João Pessoa"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Paraíba (Programa Senac de Gratuidade)",
+"id": "C-15eca09e",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em logística",
+"ultimo": "2026-12-09"
 },
 "curso-tecnico-em-logistica-c-91abd75b.html": {
 "cidades": [

@@ -468,6 +468,8 @@ def gravar_resumo_busca(cursos, atualizado):
            "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
            "oportunidades": op_total, "oportunidades_presenciais": op_total - op_online, "oportunidades_online": op_online,
            "oportunidades_certificado": sum(opcoes(c) for c in vis if c.get("certificado") == "gratuito"),
+           # o que a opção «On-line (em qualquer lugar)» da busca mostra: on-line para todo o Brasil (9/12/2026)
+           "online_brasil": sum(1 for c in vis if c.get("modalidade") == "online" and not str(c.get("local") or "").startswith("BR-")),
            "por_estado": por_estado, "terminam": terminam_em_breve(vis)}
     with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

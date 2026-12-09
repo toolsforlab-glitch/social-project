@@ -1226,7 +1226,10 @@
     var EXIGE_ESCOLA = ["", "saber ler e escrever", "ter o 5º ano completo", "ter o 7º ano completo", "ter o ensino fundamental completo",
       "ter o 1º ano do ensino médio completo", "ter o 2º ano do ensino médio completo", "ter o ensino médio completo", "ter faculdade completa"];
     var CHAVE_PERFIL = "perfil-v1", perfil = {};
-    try { perfil = JSON.parse(localStorage.getItem(CHAVE_PERFIL) || "{}") || {}; } catch (e) { perfil = {}; }
+    // 9/12/2026 (pedido do responsável): a caixa saiu da busca porque confundia (a pessoa não sabia que tinha de abrir e,
+    // depois de fechar, esquecia que tinha respondido e não entendia por que os cursos sumiam). Sem a caixa, as respostas
+    // guardadas não são lidas: nenhum curso fica marcado nem escondido. O resto fica para uma futura busca por perfil.
+    if (el("perfil")) { try { perfil = JSON.parse(localStorage.getItem(CHAVE_PERFIL) || "{}") || {}; } catch (e) { perfil = {}; } }
     function perfilAtivo() { return ["idade", "escola", "renda", "cad", "campo"].some(function (k) { return perfil[k] !== undefined && perfil[k] !== ""; }); }
     function fracaoSM(v) { return v === 0.5 ? "meio salário mínimo" : String(v).replace(".", ",") + (v === 1 ? " salário mínimo" : v === 1.5 ? " salário mínimo" : " salários mínimos"); }
     function avaliar(c) {

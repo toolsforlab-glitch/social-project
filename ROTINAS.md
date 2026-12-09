@@ -204,7 +204,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
 | `paginas_guias.py` | usado por construir_site.py, paginas_cursos.py, paginas_lugar.py |  | Páginas fixas dos guias (30/11/2026, regra M21 do REGRAS.md). |
 | `paginas_lugar.py` | usado por cobertura.py, construir_site.py, paginas_cursos.py |  | Páginas fixas por lugar, para buscadores e assistentes de IA (pedido do responsável, 29/11/2026). |
-| `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
+| `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» (fora da busca desde 9/12/2026, guardado para uma futura busca por perfil) (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
 
 ### Listas de fontes

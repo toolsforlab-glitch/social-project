@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1602447612@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Pará
+DESCRIPTION:Castanhal. Inscreva-se até hoje. Confirme na página oficial: https://www.sesc.com.br/educacao/ead-eja/
+URL:https://www.sesc.com.br/educacao/ead-eja/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Pará
+END:VALARM
+END:VEVENT
+END:VCALENDAR

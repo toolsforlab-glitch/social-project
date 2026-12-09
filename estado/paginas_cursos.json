@@ -46189,6 +46189,251 @@
 "titulo": "Serviços de Camareira",
 "ultimo": "2026-12-08"
 },
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-0b749226.html": {
+"cidades": [
+"Florianópolis",
+"Chapecó",
+"Criciúma",
+"Joinville"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-0b749226",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Santa Catarina",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-11f30ef1.html": {
+"cidades": [
+"Manaus"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-11f30ef1",
+"local": "BR-AM",
+"regiao": "Amazonas",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Amazonas",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-1502d9fa.html": {
+"cidades": [
+"Porto Alegre",
+"Alegrete",
+"Cachoeira do Sul",
+"Camaquã",
+"Canoas",
+"Carazinho",
+"Caxias do Sul",
+"Cruz Alta",
+"Erechim",
+"Farroupilha",
+"Gravataí",
+"Ijuí",
+"Lajeado",
+"Montenegro",
+"Osório",
+"Passo Fundo",
+"Pelotas",
+"Rio Grande",
+"Santa Cruz do Sul",
+"Santa Rosa"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-1502d9fa",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Rio Grande do Sul",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-2dc1a896.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-2dc1a896",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Paraíba",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-2e315ed7.html": {
+"cidades": [
+"Castanhal"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-2e315ed7",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Pará",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-37ab9091.html": {
+"cidades": [
+"Nossa Senhora do Socorro"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-37ab9091",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Sergipe",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-57e51c63.html": {
+"cidades": [
+"Rio de Janeiro",
+"Nova Friburgo"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-57e51c63",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Rio de Janeiro",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-694c8830.html": {
+"cidades": [
+"Vila Velha",
+"São Mateus"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-694c8830",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Espírito Santo",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-85b11560.html": {
+"cidades": [
+"Porto Velho",
+"Ariquemes",
+"Ji-Paraná",
+"Nova Mamoré"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-85b11560",
+"local": "BR-RO",
+"regiao": "Rondônia",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Rondônia",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-ae8b3bfc.html": {
+"cidades": [
+"Cáceres",
+"Alta Floresta"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-ae8b3bfc",
+"local": "BR-MT",
+"regiao": "Mato Grosso",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Mato Grosso",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-bca543b2.html": {
+"cidades": [
+"Teresina",
+"Piripiri",
+"Guaribas",
+"Acauã",
+"São João do Piauí"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-bca543b2",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Piauí",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-c69bc181.html": {
+"cidades": [
+"Garanhuns"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-c69bc181",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Pernambuco",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-de811e01.html": {
+"cidades": [
+"Palmas",
+"Araguaína",
+"Gurupi"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-de811e01",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Tocantins",
+"ultimo": "2026-12-09"
+},
+"curso-sesc-ead-eja-2027-ensino-medio-com-qualificacao-profissional-c-f7c49f09.html": {
+"cidades": [
+"Curitiba",
+"Londrina"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc – Sesc EAD EJA (Programa de Comprometimento e Gratuidade), com o Senac RS",
+"id": "C-f7c49f09",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"escola"
+],
+"titulo": "Sesc EAD EJA 2027: ensino médio com qualificação profissional (semipresencial) – Paraná",
+"ultimo": "2026-12-09"
+},
 "curso-seu-proximo-emprego-linkedin-curriculo-e-entrevista-c-584a68d4.html": {
 "cidades": [],
 "desde": "2026-11-30",

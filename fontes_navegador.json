@@ -711,6 +711,16 @@
    "cidade": "",
    "entidade": "SENAI Tocantins",
    "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Fábricas de Cultura (Governo de SP) – cursos gratuitos por unidade",
+   "url": "https://www.fabricadecultura.org.br/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São Paulo, Osasco, Diadema, São Bernardo do Campo, Santos, Iguape",
+   "entidade": "Fábricas de Cultura (Secretaria da Cultura do Estado de SP)",
+   "nota": "Acrescentada a 9/12/2026 (rodada das cidades grandes: Osasco e Diadema com zero cursos). O site é montado por JavaScript (sonda a partir do GitHub: sem texto no HTML). As pré-inscrições do 1.º semestre costumam abrir na primeira semana de janeiro (em 2026: de 6 a 11/01) e as vagas remanescentes seguem até 45 dias depois do início das aulas. Na unidade, conferir a lista de cursos com idade, dias e horários; criar um curso por unidade (ou por curso, se a página da unidade listar as turmas), com a página oficial de inscrição. Há cursos para crianças: entram só os de jovens e adultos."
   }
  ]
 }

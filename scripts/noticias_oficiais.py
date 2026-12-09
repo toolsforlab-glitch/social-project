@@ -13,6 +13,7 @@ independente) antes de publicar. Este script não publica nada.
 Na primeira leitura de cada fonte, as notícias que já lá estão são só marcadas como vistas (essas já foram tratadas à
 mão a 23/11/2026).
 """
+import codecs
 import datetime
 import email.utils
 import html as _html
@@ -33,6 +34,12 @@ DIAS_API = 20  # na API do WordPress (Piauí), só as notícias dos últimos dia
 # os títulos falam de «FIC», «Proeja», «qualificação profissional» ou «EJA», e não de «cursos gratuitos».
 INCLUIR_EDITAIS = (r"forma[çc][ãa]o inicial|\bFICs?\b|proeja|\bEJA\b|jovens e adultos|qualifica[çc][ãa]o profissional|mulheres mil|"
                    r"cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profissionaliz|de\s+capacita|t[ée]cnicos?)|vagas.{0,40}cursos")
+
+# Sesc (Programa de Comprometimento e Gratuidade, PCG; 9/12/2026): as notícias falam de «vagas gratuitas», «bolsas
+# gratuitas», «inscrições gratuitas» ou do próprio PCG, além dos cursos de qualificação e da EJA
+INCLUIR_SESC = (r"\bPCG\b|comprometimento e gratuidade|(?:vagas|bolsas|inscri[çc][õo]es|matr[íi]culas)\s+(?:\w+\s+){0,2}gratuit|"
+                r"\bEJA\b|jovens e adultos|cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profissionaliz)|"
+                r"qualifica[çc][ãa]o profissional|vagas.{0,40}cursos")
 
 FONTES = [
     {"nome": "Prefeitura do Natal – Semtas", "pagina": "https://natal.rn.gov.br/semtas", "local": "BR-RN",
@@ -216,6 +223,20 @@ FONTES = [
     {"nome": "Prefeitura de Aracaju – Fundat (qualificação profissional)", "local": "BR-SE", "regiao": "Sergipe", "cidade": "Aracaju", "entidade": "Prefeitura de Aracaju – Fundat", "api": "https://www.aracaju.se.gov.br/api/v1/news/entity/FUNDAT?per_page=30", "pesquisas": [""], "json": {"lista": "data", "data": "published_at", "titulo": "title", "link": "https://www.aracaju.se.gov.br/noticias/{id}/{slug}"}, "primeira_leitura_cria": True},
     {"nome": "Instituto Federal de Sergipe (IFS) – últimas notícias", "local": "BR-SE", "regiao": "Sergipe", "cidade": "", "entidade": "Instituto Federal de Sergipe (IFS)", "pagina": "https://www.ifs.edu.br/ultimas-noticias?format=feed&type=rss", "incluir": INCLUIR_EDITAIS, "primeira_leitura_cria": True},
     {"nome": "Ieptec/Dom Moacyr – Instituto Estadual de Educação Profissional e Tecnológica do Acre", "local": "BR-AC", "regiao": "Acre", "cidade": "Rio Branco", "entidade": "Ieptec/Dom Moacyr (Governo do Acre)", "api": "https://ieptec.ac.gov.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "FIC", "qualificação", "inscrições", "Mulheres Mil"], "primeira_leitura_cria": True},
+    # Sesc (9/12/2026, pedido do responsável): os regionais que abrem a partir do GitHub (sonda de 9/12); Sesc BA e AP só
+    # no navegador (página feita em JavaScript), Sesc RO parado desde 2024, Sesc CE só com páginas fixas, Sesc PI sem site achado
+    {"nome": "Sesc Rio Grande do Norte – notícias (PCG)", "local": "BR-RN", "regiao": "Rio Grande do Norte", "cidade": "", "entidade": "Sesc Rio Grande do Norte", "api": "https://sescrn.com.br/wp-json/wp/v2/posts?search={q}&per_page=20&_fields=date,link,title", "pesquisas": ["cursos", "gratuidade", "PCG", "inscrições"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Paraíba – notícias (PCG)", "local": "BR-PB", "regiao": "Paraíba", "cidade": "", "entidade": "Sesc Paraíba", "pagina": "https://www.sescpb.com.br/noticias/", "buscas": ["https://www.sescpb.com.br/?s=cursos&feed=rss2", "https://www.sescpb.com.br/?s=PCG&feed=rss2", "https://www.sescpb.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Pernambuco – notícias (PCG)", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "", "entidade": "Sesc Pernambuco", "pagina": "https://www.sescpe.org.br/noticias/", "buscas": ["https://www.sescpe.org.br/?s=cursos&feed=rss2", "https://www.sescpe.org.br/?s=PCG&feed=rss2", "https://www.sescpe.org.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Sergipe – notícias (PCG)", "local": "BR-SE", "regiao": "Sergipe", "cidade": "", "entidade": "Sesc Sergipe", "pagina": "https://www.sesc-se.com.br/noticias/", "buscas": ["https://www.sesc-se.com.br/?s=cursos&feed=rss2", "https://www.sesc-se.com.br/?s=PCG&feed=rss2", "https://www.sesc-se.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Alagoas – notícias e editais (PCG)", "local": "BR-AL", "regiao": "Alagoas", "cidade": "", "entidade": "Sesc Alagoas", "pagina": "https://www.sescalagoas.com.br/", "buscas": ["https://www.sescalagoas.com.br/admin/?s=cursos&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=PCG&feed=rss2", "https://www.sescalagoas.com.br/admin/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Roraima – notícias (PCG)", "local": "BR-RR", "regiao": "Roraima", "cidade": "", "entidade": "Sesc Roraima", "pagina": "https://www.sescrr.com.br/noticias/", "buscas": ["https://www.sescrr.com.br/?s=cursos&feed=rss2", "https://www.sescrr.com.br/?s=PCG&feed=rss2", "https://www.sescrr.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Amazonas – notícias (PCG)", "local": "BR-AM", "regiao": "Amazonas", "cidade": "", "entidade": "Sesc Amazonas", "pagina": "https://www.sesc-am.com.br/", "buscas": ["https://www.sesc-am.com.br/?s=cursos&feed=rss2", "https://www.sesc-am.com.br/?s=PCG&feed=rss2", "https://www.sesc-am.com.br/?s=gratuitas&feed=rss2"], "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Tocantins – notícias", "local": "BR-TO", "regiao": "Tocantins", "cidade": "", "entidade": "Sesc Tocantins", "pagina": "https://www.sescto.com.br/noticias", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Acre – página inicial", "local": "BR-AC", "regiao": "Acre", "cidade": "", "entidade": "Sesc Acre", "pagina": "https://sescacre.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Maranhão – página inicial", "local": "BR-MA", "regiao": "Maranhão", "cidade": "", "entidade": "Sesc Maranhão", "pagina": "https://www.sescma.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Sesc Pará – página inicial", "local": "BR-PA", "regiao": "Pará", "cidade": "", "entidade": "Sesc Pará", "pagina": "https://www.sesc-pa.com.br/", "incluir": INCLUIR_SESC, "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Feira de Santana – notícias (RSS)", "local": "BR-BA", "regiao": "Bahia", "cidade": "Feira de Santana", "entidade": "Prefeitura de Feira de Santana", "pagina": "https://www.feiradesantana.ba.gov.br/feed/", "primeira_leitura_cria": True},
     {"nome": "Instituto Federal Farroupilha (IFFar)", "local": "BR-RS", "regiao": "Rio Grande do Sul", "cidade": "", "entidade": "Instituto Federal Farroupilha (IFFar)", "pagina": "https://www.iffarroupilha.edu.br/noticias-iffarroupilha?format=feed", "incluir": INCLUIR_EDITAIS},
     # Cidades grandes com menos de 3 cursos presenciais (regra T27; sonda a partir do GitHub, 4/12/2026). Páginas de
     # notícias que o GitHub abre, com uma notícia por link; a primeira leitura só marca como vistas.
@@ -246,6 +267,15 @@ EXCLUIR = re.compile(r"servidor|gestor|conselheir|professor|concurso|seletivo\s+
                      r"gest[ãa]o\s+p[úu]blica|alunos\s+da\s+rede|recrea[çc][ãa]o", re.I)  # 5/12/2026: ruído do filtro mais largo (Várzea Grande)
 
 
+# alguns feeds dizem UTF-8 mas trazem letras em Windows-1252 (Prefeitura de Feira de Santana, 9/12/2026): só os
+# bytes inválidos são lidos como Windows-1252, o resto continua UTF-8
+codecs.register_error("cp1252_onde_falha", lambda e: (e.object[e.start:e.end].decode("cp1252", "replace"), e.end))
+
+
+def texto_de(bruto):
+    return bruto.decode("utf-8", "cp1252_onde_falha")
+
+
 def limpar_titulo(t):
     t = _html.unescape(re.sub(r"<[^>]+>", " ", t or ""))
     t = re.sub(r"\s+", " ", t).strip()
@@ -257,7 +287,7 @@ def limpar_titulo(t):
 
 def noticias_da_pagina(fonte):
     bruto, final = baixar_final(fonte["pagina"], timeout=40)
-    html = bruto.decode("utf-8", "replace")
+    html = texto_de(bruto)
     achadas = {}
     if "<rss" in html[:500] or "<feed" in html[:500]:  # feed RSS/Atom (IFTO, IF Farroupilha, Agência Minas; 29/11/2026)
         for item in re.findall(r"<item>(.*?)</item>|<entry>(.*?)</entry>", html, flags=re.S):
@@ -336,7 +366,7 @@ def noticias_das_buscas(fonte, hoje):
     limite = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=DIAS_API)).isoformat()
     achadas, sem_data = {}, set()
     for url in fonte["buscas"]:
-        html = baixar(url, timeout=40).decode("utf-8", "replace")
+        html = texto_de(baixar(url, timeout=40))
         if "<rss" in html[:600] or "<feed" in html[:600]:  # feed da busca do WordPress (?s=…&feed=rss2), com data
             for item in re.findall(r"<item>(.*?)</item>", html, flags=re.S):
                 t = re.search(r"<title[^>]*>(.*?)</title>", item, re.S)

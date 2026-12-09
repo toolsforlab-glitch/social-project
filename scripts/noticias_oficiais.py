@@ -252,6 +252,14 @@ FONTES = [
     {"nome": "Prefeitura de Blumenau – notícias", "local": "BR-SC", "regiao": "Santa Catarina", "cidade": "Blumenau", "entidade": "Prefeitura de Blumenau", "pagina": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias", "buscas": ["https://www.blumenau.sc.gov.br/secao/noticias?query=cursos", "https://www.blumenau.sc.gov.br/secao/noticias?query=qualifica%C3%A7%C3%A3o", "https://www.blumenau.sc.gov.br/secao/noticias?tags=qualifica%C3%A7%C3%A3o+profissional"]},
     {"nome": "Prefeitura de Juazeiro do Norte – notícias", "local": "BR-CE", "regiao": "Ceará", "cidade": "Juazeiro do Norte", "entidade": "Prefeitura de Juazeiro do Norte", "pagina": "https://www.juazeirodonorte.ce.gov.br/informa.php"},
     {"nome": "Prefeitura de Caucaia – notícias", "local": "BR-CE", "regiao": "Ceará", "cidade": "Caucaia", "entidade": "Prefeitura de Caucaia", "pagina": "https://www.caucaia.ce.gov.br/informa.php"},
+    # Rodada de Pernambuco, Bahia e Maranhão (pedido do responsável, 9/12/2026: «faz tudo»; sonda a partir do GitHub)
+    {"nome": "Prefeitura de Garanhuns – notícias (RSS)", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "Garanhuns", "entidade": "Prefeitura de Garanhuns", "pagina": "https://garanhuns.pe.gov.br/feed/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Camaragibe – notícias (RSS)", "local": "BR-PE", "regiao": "Pernambuco", "cidade": "Camaragibe", "entidade": "Prefeitura de Camaragibe", "pagina": "https://www.camaragibe.pe.gov.br/feed/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Vitória da Conquista – notícias (RSS)", "local": "BR-BA", "regiao": "Bahia", "cidade": "Vitória da Conquista", "entidade": "Prefeitura de Vitória da Conquista", "pagina": "https://www.pmvc.ba.gov.br/feed/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Lauro de Freitas – notícias", "local": "BR-BA", "regiao": "Bahia", "cidade": "Lauro de Freitas", "entidade": "Prefeitura de Lauro de Freitas", "pagina": "https://www.laurodefreitas.ba.gov.br/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Itabuna – notícias", "local": "BR-BA", "regiao": "Bahia", "cidade": "Itabuna", "entidade": "Prefeitura de Itabuna", "pagina": "https://www.itabuna.ba.gov.br/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Timon – notícias (RSS)", "local": "BR-MA", "regiao": "Maranhão", "cidade": "Timon", "entidade": "Prefeitura de Timon", "pagina": "https://timon.ma.gov.br/feed/", "primeira_leitura_cria": True},
+    {"nome": "Prefeitura de Caxias – notícias (RSS)", "local": "BR-MA", "regiao": "Maranhão", "cidade": "Caxias", "entidade": "Prefeitura de Caxias", "pagina": "https://www.caxias.ma.gov.br/feed/", "primeira_leitura_cria": True},
 ]
 
 INCLUIR = re.compile(r"cursos?\s+(?:\w+\s+){0,2}(?:gratuit|de\s+qualifica|profissionaliz|de\s+capacita)|"
@@ -360,7 +368,7 @@ def titulo_de_busca(t):
     t = re.sub(r"^Not[íi]cias\s+", "", t)                                   # Blumenau: «Notícias Blumenau Qualifica…»
     t = re.sub(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}(?:,\s*[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,})*\s+\d{1,2}/\d{1,2}/\d{2,4}\s+", "", t)  # Natal: «SEMTAS 17/11/2026 …»
     t = re.sub(r"^.{0,40}?\b\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\s*", "", t)
-    t = re.sub(r"^(?:Not[íi]cia\s*·\s*)?\d{1,2}/\d{1,2}/\d{2,4}\s*", "", t)
+    t = re.sub(r"^(?:Not[íi]cia\s*·\s*)?\d{1,2}/\d{1,2}/\d{2,4}\s*(?:[-–]\s+)?", "", t)  # Lauro de Freitas: «25/11/2026 - …»
     t = re.sub(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:E|DE|DA|DO|[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}))*\s+(?=[A-ZÁÉÍÓÚ][a-záéíóúâêôãõç])", "", t)
     t = re.sub(r"\s+\d{1,2}/\d{1,2}/\d{2,4}(?:\s+às\s+\d{1,2}[h:]\d{2})?.*$", "", t)
     t = re.sub(r"\s+Publicad[oa]\s*$", "", t)                              # Blumenau: «… Publicado 04/09/2026 Leia mais»

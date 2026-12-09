@@ -673,14 +673,14 @@ def gravar_coords_cidades(cursos):
             continue
         nomes = [c.get("cidade")] + [t.get("cidade") for t in c.get("turmas") or []] + \
                 [u.get("municipio") for u in c.get("onde_inscrever") or [] if isinstance(u, dict)]
-        for bruto in nomes:
-            for nome in re.sub(r"\([^)]*\)", " ", bruto or "").split(","):
-                nome = nome.strip()
-                k = f"{local}|{norm(nome)}"
-                if nome and k not in out:
-                    pos = paginas_lugar.coordenadas(local, nome)
-                    if pos:
-                        out[k] = [round(pos[0], 3), round(pos[1], 3)]
+        # mesma separação da busca (app.js/separarCidades): também «e», «;» e «/» (9/12/2026; antes só a vírgula,
+        # e ficavam sem ponto Cabo Frio, Sorriso e Tangará da Serra)
+        for nome in paginas_lugar.separar_cidades([n for n in nomes if n]):
+            k = f"{local}|{norm(nome)}"
+            if k not in out:
+                pos = paginas_lugar.coordenadas(local, nome)
+                if pos:
+                    out[k] = [round(pos[0], 3), round(pos[1], 3)]
     with open(caminho("docs", "dados", "cidades-coords.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
 

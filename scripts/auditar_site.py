@@ -96,6 +96,20 @@ def auditar(docs):
         if n != pres and "Ver todos" not in t and "ver a lista completa" not in t.lower():
             avisos["contagem escrita diferente dos itens presenciais"].append(f"{f}: texto {n}, lista {pres}")
 
+    # 5b. cidade de curso presencial que o site não consegue localizar (9/12/2026, pedido do responsável): sem ponto,
+    # o curso some do «perto de mim, até 50 km» (e do mapa, quando houver). Corrige-se em paginas_lugar.ALIASES_CIDADE
+    # (grafia do IBGE ou distrito do município), conferindo na fonte, ou na própria planilha.
+    import paginas_lugar
+    for c in dados:
+        local = c.get("local") or ""
+        if c.get("so_futuro") or c.get("modalidade") == "online" or not local.startswith("BR-"):
+            continue
+        nomes = [c.get("cidade")] + [t.get("cidade") for t in c.get("turmas") or []] + \
+                [u.get("municipio") for u in c.get("onde_inscrever") or [] if isinstance(u, dict)]
+        for nome in paginas_lugar.separar_cidades([n for n in nomes if n]):
+            if not paginas_lugar.coordenadas(local, nome):
+                graves["cidade de curso sem localização"].append(f"{local[3:]} «{nome}» em {c.get('id')} {c.get('titulo', '')[:50]}")
+
     # 6. números do dia
     abertos = sum(1 for c in dados if not c.get("so_futuro"))
     try:

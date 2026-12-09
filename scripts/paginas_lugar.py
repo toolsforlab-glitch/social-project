@@ -170,7 +170,19 @@ def _norm(t):
     return " ".join(re.sub(r"[-'’`]", " ", t).split())
 
 
+# Nomes que as fontes escrevem de outro jeito que o IBGE (9/12/2026, pedido do responsável: cursos com cidade que
+# o mapa e o «perto de mim» não achavam). Cada um conferido: grafia oficial do IBGE ou distrito do município.
+ALIASES_CIDADE = {
+    ("BA", "Camacã"): "Camacan",                   # grafia do IBGE
+    ("SP", "Luiz Antonio"): "Luís Antônio",        # grafia do IBGE
+    ("SC", "Herval do Oeste"): "Herval d'Oeste",   # grafia do IBGE
+    ("CE", "Pecém"): "São Gonçalo do Amarante",    # Pecém é distrito de São Gonçalo do Amarante (campus Pecém do IFCE)
+}
+
+
 def coordenadas(uf, cidade):
+    """Coordenadas do município. No Distrito Federal, o único município é Brasília: as regiões administrativas que as
+    fontes citam (Gama, Taguatinga, Samambaia…) ficam no ponto de Brasília (9/12/2026)."""
     global _COORDS
     if _COORDS is None:
         try:
@@ -180,7 +192,12 @@ def coordenadas(uf, cidade):
             _COORDS = {(u, _norm(n)): tuple(v) for u, cid in dados.items() for n, v in cid.items()}
         except (OSError, ValueError, KeyError):
             _COORDS = {}
-    return _COORDS.get((uf[3:] if uf.startswith("BR-") else uf, _norm(cidade)))
+    u = uf[3:] if uf.startswith("BR-") else uf
+    nome = ALIASES_CIDADE.get((u, (cidade or "").strip()), cidade)
+    pos = _COORDS.get((u, _norm(nome)))
+    if not pos and u == "DF" and (cidade or "").strip():
+        pos = _COORDS.get(("DF", _norm("Brasília")))
+    return pos
 
 
 def distancia_km(a, b):

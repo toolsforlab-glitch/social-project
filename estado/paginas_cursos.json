@@ -17392,6 +17392,46 @@
 "titulo": "Eficiência Energética",
 "ultimo": "2026-11-24"
 },
+"curso-eja-ensino-fundamental-anos-iniciais-e-finais-no-sesc-pernam-c-949ff4c3.html": {
+"cidades": [
+"Araripina",
+"Arcoverde",
+"Belo Jardim",
+"Bodocó",
+"Buíque",
+"Goiana",
+"Recife",
+"Jaboatão dos Guararapes",
+"Caruaru",
+"Garanhuns"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade – PCG)",
+"id": "C-949ff4c3",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "EJA ensino fundamental (anos iniciais e finais) no Sesc Pernambuco – bolsas do PCG 2027",
+"ultimo": "2026-12-09"
+},
+"curso-eja-ensino-medio-no-sesc-pernambuco-piedade-jaboatao-dos-gua-c-b9809494.html": {
+"cidades": [
+"Jaboatão dos Guararapes",
+"Caruaru"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade – PCG)",
+"id": "C-b9809494",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "EJA ensino médio no Sesc Pernambuco (Piedade, Jaboatão dos Guararapes, e Caruaru) – bolsas do PCG 2027",
+"ultimo": "2026-12-09"
+},
 "curso-elaboracao-de-curriculo-atrativo-e-entrevista-de-emprego-c-f4a9b359.html": {
 "cidades": [
 "Bragança"
@@ -26290,6 +26330,21 @@
 "titulo": "Informática Básica - Gestão Rural",
 "ultimo": "2026-11-30"
 },
+"curso-informatica-basica-no-sesc-ler-goiana-bolsas-do-pcg-2027-c-a2626942.html": {
+"cidades": [
+"Goiana"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade – PCG)",
+"id": "C-a2626942",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"digital"
+],
+"titulo": "Informática Básica no Sesc Ler Goiana – bolsas do PCG 2027",
+"ultimo": "2026-12-09"
+},
 "curso-informatica-basica-power-point-c-e0cacc41.html": {
 "cidades": [
 "Igaratinga"
@@ -26775,6 +26830,21 @@
 ],
 "titulo": "Inglês Básico - níveis 1, 2 e 3",
 "ultimo": "2026-12-01"
+},
+"curso-ingles-basico-no-sesc-piedade-jaboatao-dos-guararapes-bolsas-c-090472df.html": {
+"cidades": [
+"Jaboatão dos Guararapes"
+],
+"desde": "2026-12-09",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade – PCG)",
+"id": "C-090472df",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês Básico no Sesc Piedade (Jaboatão dos Guararapes) – bolsas do PCG 2027",
+"ultimo": "2026-12-09"
 },
 "curso-ingles-e-espanhol-para-camareiras-garcons-e-recepcionistas-c-111d3e0b.html": {
 "cidades": [

@@ -1,0 +1,12 @@
+# Temporário (T8, 9/12/2026): lê o edital do Sesc EAD EJA 2027.1 para o cadastro à mão. Apagar logo a seguir.
+name: Ler edital (temporário)
+on: workflow_dispatch
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          curl -sSL -A "Mozilla/5.0" -o e.pdf "https://cdnsesc.azureedge.net/assets/2026/11/Edital-Sesc-EAD-EJA-2027-1.pdf"
+          pdfinfo e.pdf | head -5
+          pdftotext -layout e.pdf - | sed 's/^/| /'

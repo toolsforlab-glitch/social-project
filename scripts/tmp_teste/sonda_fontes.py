@@ -7,7 +7,7 @@ from comum import baixar
 
 hoje = datetime.date.today().isoformat()
 for f in n.FONTES:
-    if not (f["nome"].startswith("Sesc ") or "Feira de Santana" in f["nome"]):
+    if not f["nome"].startswith("Sesc Nacional"):
         continue
     try:
         if f.get("buscas"):

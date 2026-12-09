@@ -641,6 +641,46 @@
    "cidade": "",
    "entidade": "Sesc Amapá",
    "nota": "Acrescentada a 9/12/2026 (Sesc em todos os estados, pedido do responsável; sonda a partir do GitHub: a página é feita em JavaScript e não traz as notícias no HTML). Procurar «PCG», «Programa de Comprometimento e Gratuidade», «vagas gratuitas», «bolsas», «EJA», «cursos»; o PCG também tem cursos de cultura e esporte e atividades para crianças: criar o curso só quando for curso com edital oficial do Sesc (vagas gratuitas pelo PCG, quem pode, como se inscrever)."
+  },
+  {
+   "nome": "IFB Campus Ceilândia – seleções em andamento (FIC)",
+   "url": "https://www.ifb.edu.br/campus-ceilandia/30065-selecoes-em-andamento-ifb-campus-ceilandia",
+   "tipo": "noticias",
+   "local": "BR-DF",
+   "regiao": "Distrito Federal",
+   "cidade": "Brasília",
+   "entidade": "Instituto Federal de Brasília (IFB) – Campus Ceilândia",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: página de verificação contra robôs). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Senac Mato Grosso – notícias e cursos com gratuidade (PSG)",
+   "url": "https://www.mt.senac.br/Noticias/",
+   "tipo": "noticias",
+   "local": "BR-MT",
+   "regiao": "Mato Grosso",
+   "cidade": "Cuiabá",
+   "entidade": "Senac Mato Grosso",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a lista de notícias é montada por JavaScript). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Instituto Federal do Amazonas (IFAM) – Campus Manaus Zona Leste, editais",
+   "url": "https://cmzl.ifam.edu.br/editais/",
+   "tipo": "noticias",
+   "local": "BR-AM",
+   "regiao": "Amazonas",
+   "cidade": "Manaus",
+   "entidade": "Instituto Federal do Amazonas (IFAM)",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: 403). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+  },
+  {
+   "nome": "Instituto Federal do Pará (IFPA) – Prosel, processos seletivos",
+   "url": "https://prosel.ifpa.edu.br/",
+   "tipo": "noticias",
+   "local": "BR-PA",
+   "regiao": "Pará",
+   "cidade": "Belém",
+   "entidade": "Instituto Federal do Pará (IFPA)",
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
   }
  ]
 }

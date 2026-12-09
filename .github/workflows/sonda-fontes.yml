@@ -1,0 +1,12 @@
+# Temporário (T8, 9/12/2026): sondas de fontes a partir do GitHub. Apagar logo a seguir.
+name: Sonda de fontes (temporário)
+on: workflow_dispatch
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: python3 scripts/tmp_teste/sonda_pb.py

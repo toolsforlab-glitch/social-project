@@ -31,7 +31,7 @@ DESCRICAO_GERAL = ("Cursos, oficinas, workshops e minicursos gratuitos, on-line 
 PAGINAS = {
     "index.html": ("cursos", "{nome}: cursos e oficinas gratuitos, on-line e perto de você"),
     "cursos.html": ("cursos", "Cursos e oficinas gratuitos, on-line e presenciais | {nome}"),
-    "antes.html": ("antes", "Antes de começar: conta gov.br e Jovem Aprendiz | {nome}"),
+    "antes.html": ("antes", "Antes de se inscrever: conta gov.br e Jovem Aprendiz | {nome}"),
     "encaminhar.html": ("encaminhar", "Para quem encaminha pessoas: lista e fichas para imprimir | {nome}"),
     "informacoes.html": ("informacoes", "Informações úteis na sua cidade: CadÚnico e contratações na região | {nome}"),
     "numeros.html": ("numeros", "Os números do site: cursos e oficinas gratuitos abertos hoje | {nome}"),
@@ -350,7 +350,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Busca de cursos e oficinas gratuitos]({base}): por estado, cidade (com cidades até 50 km), tema, palavra, duração, horário e certificado gratuito. Os filtros vão no endereço, por exemplo {base}cursos.html?onde=BR-SP&cidade=Campinas
 - [Cursos e oficinas por tema, estado e cidade]({base}cursos-por-lugar.html): uma página fixa por estado, cidade e tema
 - [Guias]({base}guias.html): como funcionam Senac, SENAI, EJA, institutos federais e outros
-- [Antes de começar]({base}antes.html): conta gov.br e Jovem Aprendiz, passo a passo
+- [Antes de se inscrever]({base}antes.html): conta gov.br e Jovem Aprendiz, passo a passo
 - [Informações úteis na sua cidade]({base}informacoes.html): onde fazer o CadÚnico e as ocupações com mais contratações na região (Novo Caged)
 - [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por município
 - [Os números do site]({base}numeros.html)

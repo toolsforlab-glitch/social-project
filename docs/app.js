@@ -770,7 +770,8 @@
           var n = semAcentos(nomeC).replace(/[^a-z0-9]+/g, " ").trim();
           if (n.length < 3 || t.indexOf(" " + n + " ") < 0) return;
           var m = t.match(new RegExp(" (" + PREP + ") " + n + " "));
-          if (m && !/ estado d[eo] $/.test(t.slice(0, m.index + 1))) achadas.push({ uf: "BR-" + uf, n: n, nome: nomeC, prep: m[1] });
+          var parteDeEstado = estados.some(function (e) { return e.n.indexOf(n + " ") === 0 && t.indexOf(" " + e.n + " ") >= 0; });
+          if (m && !parteDeEstado && !/ estado d[eo] $/.test(t.slice(0, m.index + 1))) achadas.push({ uf: "BR-" + uf, n: n, nome: nomeC, prep: m[1] });
         });
       });
       if (achadas.length) {
@@ -786,6 +787,7 @@
         else r.nao.push(achadas[0].nome + " (de que estado?)");
       }
     }
+    if (!r.onde && tira(/ (?:no |em |de |do )?(?:sul |norte |triangulo |interior )?(?:de |do )?minas(?! gerais) /)) r.onde = "BR-MG";
     if (!r.onde) estados.some(function (e) {
       // «Pará» sem acento é igual a «para»: só conta com «no»/«do» antes
       var re = e.n === "para" ? / (?:no|do) para / : new RegExp(" (?:no estado d[eo] |no |na |do |da |em |de )?" + e.n + " ");
@@ -805,6 +807,12 @@
     if (tira(/ (com )?(certificado|certificacao|diploma) /)) r.certificado = true;
     if (tira(/ (terminar|concluir|acabar) (o |a |os |meus |meu |minha )?(ensino medio|ensino fundamental|escola|estudos) | (supletivo|eja|educacao de jovens e adultos) /)) junta(r.quero, "escola");
     if (tira(/ (abrir|montar|ter) (o |um |meu |o meu )?(proprio )?negocio | empreender | empreendedorismo /)) junta(r.quero, "negocio");
+    // região («nordeste», «sul»…): o site filtra um estado por vez, então a região não vira filtro, mas sai da palavra,
+    // para «soldador nordeste» não dar zero (9/12/2026)
+    var regiao = t.match(/ (?:na |no |da |do )?(regiao )?(norte|nordeste|centro oeste|sudeste|sul)( do brasil| do pais)? /);
+    if (regiao && (regiao[1] || / (nordeste|sudeste|centro oeste) /.test(regiao[0]) || / (na|no|regiao) (norte|sul) /.test(regiao[0]))) {
+      r.nao.push(regiao[2] + " (o site filtra um estado por vez)"); t = t.replace(regiao[0], " ");
+    }
     var naoFiltra = t.match(/ (sabado|sabados|domingo|domingos|fim de semana|final de semana|rapido|rapidos|curto|curtos) /g);
     (naoFiltra || []).forEach(function (x) { r.nao.push(x.trim()); t = t.replace(x, " "); });
     r.texto = t.split(" ").filter(function (w) { return w.length >= 2 && FRASE_VAZIAS.indexOf(w) < 0; }).join(" ").slice(0, 60);

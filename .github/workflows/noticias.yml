@@ -154,6 +154,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_rr.py
 
+      - name: Turmas do Programa Senac de Gratuidade em Sergipe (lista pública do portal do PSG, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senac_se.py
+
       - name: Turmas do Programa Senac de Gratuidade no Tocantins (lista de cursos do site, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

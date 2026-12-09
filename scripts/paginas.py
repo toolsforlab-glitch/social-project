@@ -270,6 +270,14 @@ DESTINOS_FONTES = [
     (r"^https://am\.senac\.br/programa-senac-de-gratuidade/consulta-de-vaga/", {
         "tipo": "lista", "nome": "Senac Amazonas",
         "nota": "Na consulta de vagas, procure a publicação da sua cidade com inscrições abertas e abra o PDF."}),
+    # Senac Sergipe (9/12/2026, senac_se.py): cada turma tem a sua página no portal do PSG
+    (r"^https://psg\.se\.senac\.br/cursos/.+", {
+        "tipo": "curso", "nome": "Senac Sergipe",
+        "nota": "Na página da turma, confira o período de inscrição e use «Fazer Inscrição», seguindo as instruções do portal "
+                "do PSG. A seleção segue as regras do edital do PSG do Senac Sergipe."}),
+    (r"^https://psg\.se\.senac\.br/cursos/?$", {
+        "tipo": "lista", "nome": "Senac Sergipe",
+        "nota": "Na lista de cursos do PSG, filtre pelo município e abra o curso para ver as datas e se inscrever."}),
     # Senac SC, Senac RS, Senar SC e Senar PR (29/11/2026), como descrevem senac_sc.py, senac_rs.py, senar_sc.py e
     # senar_pr.py
     (r"^https://portal\.sc\.senac\.br/curso/", {

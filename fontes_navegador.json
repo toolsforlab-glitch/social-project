@@ -621,6 +621,16 @@
    "tipo": "noticias",
    "url": "https://caxias.rs.gov.br/noticias",
    "nota": "Desde 5/12/2026 (cobertura T27: Caxias do Sul sem cursos presenciais). O GitHub não chega ao site (tempo esgotado); no Chrome a lista abre com os links /noticias/AAAA/MM/…"
+  },
+  {
+   "nome": "Instituto Federal do Acre (Ifac) – seleções em andamento",
+   "url": "https://www.ifac.edu.br/processos-seletivos/em-andamento",
+   "tipo": "lista",
+   "local": "BR-AC",
+   "regiao": "Acre",
+   "cidade": "Rio Branco",
+   "entidade": "Instituto Federal do Acre (Ifac)",
+   "nota": "Não abre a partir do GitHub (9/12/2026). Os técnicos e a graduação usam notas do histórico ou do Enem (E3, fora). Procurar processos de Formação Inicial e Continuada (FIC) ou do Mulheres Mil: só entram se forem gratuitos e sem nota, prova ou entrevista (I2, E3); cadastrar pela T13."
   }
  ]
 }

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-283461965@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Bartender
+DESCRIPTION:CGT Centro de Gastronomia e Turismo\, Aracaju. Inscreva-se até hoje. Confirme na página oficial: https://psg.se.senac.br/cursos/C46E9C1B-F5F3-F111-8A3C-00155D020221
+URL:https://psg.se.senac.br/cursos/C46E9C1B-F5F3-F111-8A3C-00155D020221
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bartender
+END:VALARM
+END:VEVENT
+END:VCALENDAR

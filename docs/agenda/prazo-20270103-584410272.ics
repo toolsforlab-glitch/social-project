@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-584410272@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Garde Manger: Preparo de Saladas e Molhos Frios
+DESCRIPTION:CGT Centro de Gastronomia e Turismo\, Aracaju. Inscreva-se até hoje. Confirme na página oficial: https://psg.se.senac.br/cursos/59A7C11B-E8F3-F111-8A3C-00155D020221
+URL:https://psg.se.senac.br/cursos/59A7C11B-E8F3-F111-8A3C-00155D020221
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Garde Manger: Preparo de Saladas e Molhos Frios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -2740,6 +2740,22 @@
 "titulo": "Aproveitamento integral dos alimentos",
 "ultimo": "2026-11-30"
 },
+"curso-aproveitamento-integral-dos-alimentos-c-2a1d837a.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-2a1d837a",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Aproveitamento integral dos alimentos",
+"ultimo": "2026-12-09"
+},
 "curso-aproveitamento-integral-dos-alimentos-c-74497f8b.html": {
 "cidades": [
 "Presidente Prudente",
@@ -3944,6 +3960,23 @@
 ],
 "titulo": "Assistente Administrativo",
 "ultimo": "2026-12-08"
+},
+"curso-assistente-administrativo-c-46c36442.html": {
+"cidades": [
+"Lagarto"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-46c36442",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Assistente Administrativo",
+"ultimo": "2026-12-09"
 },
 "curso-assistente-administrativo-c-4c29287e.html": {
 "cidades": [
@@ -5885,6 +5918,22 @@
 "titulo": "Auxiliar de Cozinha",
 "ultimo": "2026-12-09"
 },
+"curso-auxiliar-de-garcom-cumim-c-abb85f48.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-abb85f48",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Garçom (Cumim)",
+"ultimo": "2026-12-09"
+},
 "curso-auxiliar-de-laboratorio-de-ciencias-da-natureza-quimica-c-c3cfe605.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -6519,6 +6568,22 @@
 "id": "C-520e1011",
 "local": "BR-DF",
 "regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Bartender",
+"ultimo": "2026-12-09"
+},
+"curso-bartender-c-b7934042.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-b7934042",
+"local": "BR-SE",
+"regiao": "Sergipe",
 "temas": [
 "profissao",
 "emprego"
@@ -12573,6 +12638,22 @@
 ],
 "titulo": "Cozinha Kids",
 "ultimo": "2026-12-05"
+},
+"curso-cozinha-quente-para-a-pascoa-c-ea2feaef.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-ea2feaef",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cozinha Quente para a Páscoa",
+"ultimo": "2026-12-09"
 },
 "curso-cozinha-regional-c-b01eb1bd.html": {
 "cidades": [],
@@ -20221,6 +20302,23 @@
 "titulo": "Excel | Primeiros Passos nas Planilhas Eletrônicas",
 "ultimo": "2026-12-09"
 },
+"curso-excelencia-no-atendimento-e-relacoes-humanas-c-4533155a.html": {
+"cidades": [
+"Propriá"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-4533155a",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Excelência no Atendimento e Relações Humanas",
+"ultimo": "2026-12-09"
+},
 "curso-exercitando-a-paternidade-cuidado-e-autocuidado-c-bb8b0ea6.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -21119,6 +21217,22 @@
 "emprego"
 ],
 "titulo": "Floricultura - Produção de Flores e Plantas Ornamentais",
+"ultimo": "2026-12-09"
+},
+"curso-florista-c-650dbb92.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-650dbb92",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Florista",
 "ultimo": "2026-12-09"
 },
 "curso-fluencia-em-inteligencia-artificial-c-067cbf5f.html": {
@@ -22973,6 +23087,22 @@
 ],
 "titulo": "Garçom",
 "ultimo": "2026-12-04"
+},
+"curso-garde-manger-preparo-de-saladas-e-molhos-frios-c-92c6c866.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-92c6c866",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Garde Manger: Preparo de Saladas e Molhos Frios",
+"ultimo": "2026-12-09"
 },
 "curso-gastronomia-regional-no-turismo-de-pesca-c-83d77fc4.html": {
 "cidades": [],
@@ -25310,6 +25440,22 @@
 "titulo": "Implantação do Creep-Feeding em Propriedades de Bovino de Corte",
 "ultimo": "2026-12-09"
 },
+"curso-implantacao-e-gestao-de-agencias-de-turismo-c-83ff679a.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-83ff679a",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Implantação e Gestão de Agências de Turismo",
+"ultimo": "2026-12-09"
+},
 "curso-implantacao-e-utilizacao-da-palma-forrageira-c-5a99e0e1.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -25880,6 +26026,24 @@
 "titulo": "Informática Básica - Power Point",
 "ultimo": "2026-12-09"
 },
+"curso-informatica-basica-sistemas-operacionais-e-ms-office-c-4862600c.html": {
+"cidades": [
+"Propriá"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-4862600c",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia",
+"digital"
+],
+"titulo": "Informática Básica - Sistemas Operacionais e ms Office",
+"ultimo": "2026-12-09"
+},
 "curso-informatica-basica-windows-e-pacote-office-c-55c796c4.html": {
 "cidades": [
 "Prudentópolis",
@@ -26387,6 +26551,22 @@
 ],
 "titulo": "Inglês: Nível Básico",
 "ultimo": "2026-12-04"
+},
+"curso-ingles-para-hotelaria-c-6ab4d33d.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-6ab4d33d",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inglês para Hotelaria",
+"ultimo": "2026-12-09"
 },
 "curso-ingles-para-iniciantes-a1-aos-sabados-c-34babd01.html": {
 "cidades": [
@@ -31158,6 +31338,22 @@
 ],
 "titulo": "Marketing Aplicado à Nutrição",
 "ultimo": "2026-12-01"
+},
+"curso-marketing-aplicado-ao-turismo-e-hotelaria-c-2617c257.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-2617c257",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Marketing aplicado ao Turismo e Hotelaria",
+"ultimo": "2026-12-09"
 },
 "curso-marketing-de-conteudo-em-redes-sociais-com-inteligencia-arti-c-abfcae8c.html": {
 "cidades": [
@@ -36246,6 +36442,23 @@
 "titulo": "Operador de Computador",
 "ultimo": "2026-11-24"
 },
+"curso-operador-de-computador-c-c8b094f0.html": {
+"cidades": [
+"Lagarto"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-c8b094f0",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Operador de Computador",
+"ultimo": "2026-12-09"
+},
 "curso-operador-de-computador-integrado-ao-ensino-medio-eja-curso-f-c-18821eaa.html": {
 "cidades": [
 "Ceará-Mirim",
@@ -36662,6 +36875,22 @@
 "emprego"
 ],
 "titulo": "Operador de Sistemas Computacionais em Rede",
+"ultimo": "2026-12-09"
+},
+"curso-operador-de-turismo-receptivo-c-2503b63e.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-2503b63e",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Turismo Receptivo",
 "ultimo": "2026-12-09"
 },
 "curso-operador-e-mantenedor-de-mina-c-c98e90cd.html": {
@@ -38176,6 +38405,22 @@
 "titulo": "Pizzas Doces e Salgadas",
 "ultimo": "2026-12-09"
 },
+"curso-pizzas-e-calzones-tecnicas-de-preparo-c-d6b66a93.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-d6b66a93",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pizzas e Calzones - Técnicas de Preparo",
+"ultimo": "2026-12-09"
+},
 "curso-planejador-de-manutencao-c-08776b01.html": {
 "cidades": [
 "Santarém"
@@ -38359,6 +38604,22 @@
 "emprego"
 ],
 "titulo": "Planejamento e Dimensionamento de Redes de Computadores",
+"ultimo": "2026-12-09"
+},
+"curso-planejamento-e-gestao-do-turismo-receptivo-c-f915eae7.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-f915eae7",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Planejamento e gestão do turismo receptivo",
 "ultimo": "2026-12-09"
 },
 "curso-planejamento-e-organizacao-pessoal-no-trabalho-c-813ae9b5.html": {
@@ -39700,6 +39961,22 @@
 "titulo": "Preparação de Ovos de Páscoa",
 "ultimo": "2026-12-09"
 },
+"curso-preparacao-de-ovos-de-pascoa-c-a1a21763.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-a1a21763",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Preparação de Ovos de Páscoa",
+"ultimo": "2026-12-09"
+},
 "curso-preparacao-para-o-mundo-do-trabalho-c-3674d004.html": {
 "cidades": [
 "Itapira",
@@ -39758,6 +40035,22 @@
 "emprego"
 ],
 "titulo": "Preparo de Bebida à Base de Café",
+"ultimo": "2026-12-09"
+},
+"curso-preparo-de-bebidas-a-base-de-cafe-c-f5a72589.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-f5a72589",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Preparo de bebidas à base de café",
 "ultimo": "2026-12-09"
 },
 "curso-preparo-de-bolos-e-tortas-c-dc3d00a8.html": {
@@ -42714,6 +43007,23 @@
 "titulo": "Programador de Sistemas",
 "ultimo": "2026-12-01"
 },
+"curso-programador-de-sistemas-c-814b6f35.html": {
+"cidades": [
+"Lagarto"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-814b6f35",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Programador de Sistemas",
+"ultimo": "2026-12-09"
+},
 "curso-programador-de-sistemas-c-879f381b.html": {
 "cidades": [
 "Fortaleza"
@@ -44763,6 +45073,22 @@
 ],
 "titulo": "Salgadeiro",
 "ultimo": "2026-12-01"
+},
+"curso-salgadeiro-c-b14c04ed.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-b14c04ed",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Salgadeiro",
+"ultimo": "2026-12-09"
 },
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
@@ -47428,6 +47754,22 @@
 "titulo": "Técnicas de Otimização das Pastagens e do Pastejo",
 "ultimo": "2026-12-09"
 },
+"curso-tecnicas-de-petiscos-e-comida-de-boteco-c-11aef040.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-11aef040",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Petiscos e Comida de Boteco",
+"ultimo": "2026-12-09"
+},
 "curso-tecnicas-de-petiscos-e-comida-de-boteco-c-524bbbc8.html": {
 "cidades": [
 "Curitiba"
@@ -47581,6 +47923,23 @@
 "titulo": "Técnicas de Vendas",
 "ultimo": "2026-12-05"
 },
+"curso-tecnicas-de-vendas-e-atendimento-ao-cliente-c-dc4c133b.html": {
+"cidades": [
+"Propriá"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-dc4c133b",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Técnicas de Vendas e Atendimento ao Cliente",
+"ultimo": "2026-12-09"
+},
 "curso-tecnicas-de-video-marketing-c-4483697e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -47690,6 +48049,22 @@
 ],
 "titulo": "Técnicas em Saúde, Segurança do Trabalho e Meio Ambiente",
 "ultimo": "2026-11-24"
+},
+"curso-tecnicas-em-servicos-de-restaurantes-bares-e-similares-c-eec2b3da.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-eec2b3da",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas em Serviços de Restaurantes, Bares e Similares",
+"ultimo": "2026-12-09"
 },
 "curso-tecnicas-laboratoriais-de-imuno-hematologia-c-53e5016a.html": {
 "cidades": [
@@ -51849,6 +52224,22 @@
 "titulo": "Turismo Pedagógico",
 "ultimo": "2026-12-09"
 },
+"curso-turismo-religioso-c-754a4cd8.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-754a4cd8",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Turismo Religioso",
+"ultimo": "2026-12-09"
+},
 "curso-turismo-rural-acolhida-no-meio-rural-c-491b3684.html": {
 "cidades": [
 "Curitibanos"
@@ -52301,6 +52692,23 @@
 "emprego"
 ],
 "titulo": "Vendas online - Primeiros passos para o produtor rural",
+"ultimo": "2026-12-09"
+},
+"curso-vendedor-c-548fc924.html": {
+"cidades": [
+"Propriá"
+],
+"desde": "2026-12-09",
+"entidade": "Senac Sergipe (Programa Senac de Gratuidade)",
+"id": "C-548fc924",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Vendedor",
 "ultimo": "2026-12-09"
 },
 "curso-vendendo-mais-e-melhor-no-varejo-c-29b12cec.html": {

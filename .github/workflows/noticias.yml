@@ -159,6 +159,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_se.py
 
+      - name: Turmas do Programa Senac de Gratuidade na Paraíba (editais da plataforma de ingresso, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 senac_pb.py
+
       - name: Turmas do Programa Senac de Gratuidade no Tocantins (lista de cursos do site, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

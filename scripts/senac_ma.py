@@ -86,24 +86,8 @@ FONTES = [
              "(«Moda Costureiro» → curso «Costureiro»). "
              "Se no fim do texto houver COMUNICADOS, eles mudam o edital: usa as datas novas e, "
              "nessa informação, a frase do comunicado."},
-    {"nome": "Senac PB", "uf": "PB", "local": "BR-PB", "regiao": "Paraíba",
-     "entidade": "Senac Paraíba (Programa Senac de Gratuidade)", "estado": "estado/senac_pb.json",
-     "listar": "senac_pb", "lista": "https://pb.senac.br/programa-senac-de-gratuidade/",
-     "prefixo_turma": "https://pb.senac.br/wp-content/uploads/", "max_caracteres": 30000,
-     "nota": "O Senac Paraíba publica um documento por unidade e por mês: «Normas e Procedimentos para Inscrição e "
-             "Matrícula» do Programa Senac de Gratuidade. O PDF é digitalizado e o texto vem de OCR, com ruído nas "
-             "margens (letras soltas, «Fecomércio», nomes de quem assina): ignora esse ruído. No cabeçalho estão a "
-             "unidade e o «MUNICÍPIO DE REALIZAÇÃO DO CURSO». O ANEXO I tem o «Período de Inscrição / Matrícula», o "
-             "«Local de Inscrição / Matrícula» e o «Horário da Inscrição / Matrícula», e depois uma linha por turma: "
-             "local de realização (endereço), curso, carga horária, requisitos (escolaridade, idade mínima, documentos), "
-             "horário, número de vagas e período do curso (início e fim). No OCR a tabela sai misturada: as colunas de "
-             "uma turma podem vir em várias linhas e as datas do período do curso aparecem soltas («13/10/2026», "
-             "«30/11/2026»). Só devolve uma data se ela estiver escrita assim no texto, sem corrigir dígitos: se uma "
-             "data sair partida ou com dígitos a menos (ex.: «22/0/2026»), devolve null nesse campo. Em «curso» "
-             "escreve o nome certo; em «frase» copia o trecho exatamente como está no texto. A frase da gratuidade é "
-             "a do item 3 («ações educacionais com custo zero»); a seleção é «por ordem de chegada». Os cursos de "
-             "Aperfeiçoamento pedem certificado ou experiência profissional (item 3.5): escreve isso nos requisitos. "
-             "Se houver uma ERRATA no fim do texto, ela muda o documento: usa as datas novas e a frase da errata."},
+    # Senac PB: desde 9/12/2026 lido por senac_pb.py (editais da plataforma de ingresso). A fonte antiga, por OCR dos
+    # PDFs «Normas e Procedimentos», deixou de servir quando a página do PSG passou a ter só os editais da plataforma.
     {"nome": "Senai AL", "uf": "AL", "local": "BR-AL", "regiao": "Alagoas",
      "entidade": "SENAI Alagoas (Edital de Gratuidade)", "estado": "estado/senai_al.json",
      "programa": "Gratuidade Regimental do SENAI", "listar": "senai_al",

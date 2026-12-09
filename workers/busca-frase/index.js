@@ -71,7 +71,8 @@ export default {
     const resp = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: MODELO, max_tokens: 300,
+      // sem raciocínio estendido: a tarefa é curta, e o raciocínio gastava o limite de saída (e dinheiro) antes do JSON
+      body: JSON.stringify({ model: MODELO, max_tokens: 500, thinking: { type: "disabled" },
         system: [{ type: "text", text: INSTRUCOES, cache_control: { type: "ephemeral" } }],
         messages: [{ role: "user", content: frase }] })
     });

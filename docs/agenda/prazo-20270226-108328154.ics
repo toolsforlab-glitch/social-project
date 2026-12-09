@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270226-108328154@cursos-gratuitos
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Último dia de inscrição: Procedimentos de Enfermagem e Protocolos de Aplicabilidade na Prática Clínica
+DESCRIPTION:Senac Tiradentes\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-na-pratica-clinica#turma-9900393133
+URL:https://www.sp.senac.br/cursos-livres/curso-de-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-na-pratica-clinica#turma-9900393133
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Procedimentos de Enfermagem e Protocolos de Aplicabilidade na Prática Clínica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

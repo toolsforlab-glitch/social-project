@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270226-2017358386@cursos-gratuitos
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Último dia de inscrição: Introdução à Fotografia Analógica
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-introducao-a-fotografia-analogica#turma-9900393389
+URL:https://www.sp.senac.br/cursos-livres/curso-de-introducao-a-fotografia-analogica#turma-9900393389
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Introdução à Fotografia Analógica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

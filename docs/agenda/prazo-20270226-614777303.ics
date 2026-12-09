@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270226-614777303@cursos-gratuitos
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Último dia de inscrição: Qualidade e Eficiência na Coleta de Sangue
+DESCRIPTION:Senac Catanduva\, Catanduva. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-qualidade-e-eficiencia-na-coleta-de-sangue#turma-9900400212
+URL:https://www.sp.senac.br/cursos-livres/curso-de-qualidade-e-eficiencia-na-coleta-de-sangue#turma-9900400212
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Qualidade e Eficiência na Coleta de Sangue
+END:VALARM
+END:VEVENT
+END:VCALENDAR

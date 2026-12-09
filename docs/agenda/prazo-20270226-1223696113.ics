@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270226-1223696113@cursos-gratuitos
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Último dia de inscrição: Inteligência Artificial Aplicada a Vendas
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-a-vendas#turma-9900394850
+URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-a-vendas#turma-9900394850
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial Aplicada a Vendas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

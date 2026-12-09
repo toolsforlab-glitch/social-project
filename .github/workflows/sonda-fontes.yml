@@ -1,0 +1,12 @@
+name: Sonda temporária de fontes (apagar depois do uso, T8)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/tmp_teste/sonda_fontes.py

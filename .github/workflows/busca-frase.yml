@@ -1,0 +1,23 @@
+name: Publicar a busca por frase (Cloudflare Worker)
+# À mão, depois de mudar workers/busca-frase/. Precisa dos Secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID e
+# ANTHROPIC_API_KEY_BUSCA (chave só para a busca, com teto de gasto mensal na conta da Anthropic). 9/12/2026.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Publicar o Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: workers/busca-frase
+          secrets: |
+            ANTHROPIC_API_KEY
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_BUSCA }}

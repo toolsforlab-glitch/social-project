@@ -667,6 +667,10 @@
     online.concat(estados).forEach(function (l) {
       html += '<option value="' + esc(l.id) + '"' + (l.id === valor ? " selected" : "") + ">" + esc(nome(l)) + "</option>";
     });
+    // região vinda de uma frase: entra como opção só quando escolhida (o seletor de sempre continua com os estados)
+    if (/^regiao-/.test(valor || "") && NOME_REGIAO[valor.slice(7)]) {
+      html += '<option value="' + esc(valor) + '" selected>Região ' + esc(NOME_REGIAO[valor.slice(7)]) + " (" + REGIOES[valor.slice(7)].length + " estados)</option>";
+    }
     select.innerHTML = html;
   }
 
@@ -747,6 +751,11 @@
     "para pra por um uma uns umas o a os as e com que eu me meu minha aprender fazer estudar tenho anos moro sou " +
     "perto proximo proxima cidade regiao qualquer algum alguma tipo sobre area horario periodo turno aula aulas " +
     "presencial presenciais online ai aqui la onde tem ter").split(" ");
+  var REGIOES = { norte: ["AC", "AP", "AM", "PA", "RO", "RR", "TO"], nordeste: ["AL", "BA", "CE", "MA", "PB", "PE", "PI", "RN", "SE"],
+    "centro-oeste": ["DF", "GO", "MT", "MS"], sudeste: ["ES", "MG", "RJ", "SP"], sul: ["PR", "RS", "SC"] };
+  var NOME_REGIAO = { norte: "Norte", nordeste: "Nordeste", "centro-oeste": "Centro-Oeste", sudeste: "Sudeste", sul: "Sul" };
+  // endereço do servidor da busca por frase com IA (Cloudflare Worker, workers/busca-frase); vazio = só as regras
+  var BUSCA_IA_URL = "";
   var FRASE_CAPITAIS = { "BR-AC": "Rio Branco", "BR-AL": "Maceió", "BR-AP": "Macapá", "BR-AM": "Manaus", "BR-BA": "Salvador",
     "BR-CE": "Fortaleza", "BR-DF": "Brasília", "BR-ES": "Vitória", "BR-GO": "Goiânia", "BR-MA": "São Luís", "BR-MT": "Cuiabá",
     "BR-MS": "Campo Grande", "BR-MG": "Belo Horizonte", "BR-PA": "Belém", "BR-PB": "João Pessoa", "BR-PR": "Curitiba",
@@ -807,11 +816,12 @@
     if (tira(/ (com )?(certificado|certificacao|diploma) /)) r.certificado = true;
     if (tira(/ (terminar|concluir|acabar) (o |a |os |meus |meu |minha )?(ensino medio|ensino fundamental|escola|estudos) | (supletivo|eja|educacao de jovens e adultos) /)) junta(r.quero, "escola");
     if (tira(/ (abrir|montar|ter) (o |um |meu |o meu )?(proprio )?negocio | empreender | empreendedorismo /)) junta(r.quero, "negocio");
-    // região («nordeste», «sul»…): o site filtra um estado por vez, então a região não vira filtro, mas sai da palavra,
-    // para «soldador nordeste» não dar zero (9/12/2026)
+    // região («nordeste», «sul»…): vira o filtro de região (os estados da região), e sai da palavra (9/12/2026)
     var regiao = t.match(/ (?:na |no |da |do )?(regiao )?(norte|nordeste|centro oeste|sudeste|sul)( do brasil| do pais)? /);
     if (regiao && (regiao[1] || / (nordeste|sudeste|centro oeste) /.test(regiao[0]) || / (na|no|regiao) (norte|sul) /.test(regiao[0]))) {
-      r.nao.push(regiao[2] + " (o site filtra um estado por vez)"); t = t.replace(regiao[0], " ");
+      var idReg = regiao[2] === "centro oeste" ? "centro-oeste" : regiao[2];
+      if (!r.onde) r.onde = "regiao-" + idReg; else r.nao.push(regiao[2]);
+      t = t.replace(regiao[0], " ");
     }
     var naoFiltra = t.match(/ (sabado|sabados|domingo|domingos|fim de semana|final de semana|rapido|rapidos|curto|curtos) /g);
     (naoFiltra || []).forEach(function (x) { r.nao.push(x.trim()); t = t.replace(x, " "); });
@@ -826,6 +836,7 @@
     if (r.quero.length) q.push("quero=" + r.quero.join(","));
     if (r.facilita.length) q.push("facilita=" + r.facilita.join(","));
     if (r.certificado) q.push("certificado=gratuito");
+    if (r.duracao) q.push("duracao=" + encodeURIComponent(r.duracao));
     if (r.texto) q.push("texto=" + encodeURIComponent(r.texto));
     if (r.nao.length) q.push("nao=" + encodeURIComponent(r.nao.join(", ").slice(0, 80)));
     return "cursos.html?" + q.join("&");
@@ -833,12 +844,35 @@
   function irParaFrase(frase, locais) {
     var limpa = String(frase || "").trim().slice(0, 120);
     if (!limpa) return;
+    // com o servidor da IA ligado, frases de 3 palavras ou mais vão para a IA (até 5 s); se falhar, valem as regras
+    var pedirIA = function () {
+      if (!BUSCA_IA_URL || limpa.split(/\s+/).length < 3 || !window.fetch) return Promise.resolve(null);
+      var controle = window.AbortController ? new AbortController() : null;
+      var prazo = setTimeout(function () { if (controle) controle.abort(); }, 5000);
+      return fetch(BUSCA_IA_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ frase: limpa }),
+                                   signal: controle ? controle.signal : undefined })
+        .then(function (resp) { clearTimeout(prazo); return resp.ok ? resp.json() : null; })
+        .catch(function () { clearTimeout(prazo); return null; });
+    };
+    pedirIA().then(function (ia) {
+      if (ia && typeof ia.onde === "string") {
+        var rIA = { onde: ia.onde, cidade: ia.cidade || "", perto: !!ia.perto, facilita: ia.facilita || [], quero: ia.quero || [],
+                    certificado: !!ia.certificado, duracao: ia.duracao || "", texto: ia.texto || "", nao: ia.nao || [] };
+        medir("frase", { por: "ia", entendeu: [rIA.onde, rIA.cidade ? "cidade" : "", rIA.facilita.join("+"), rIA.quero.join("+")].filter(Boolean).join(" ").slice(0, 90),
+                         sobra: rIA.texto.slice(0, 40) });
+        location.href = urlDaFrase(rIA);
+        return;
+      }
+      porRegras();
+    });
+    function porRegras() {
     carregar("dados/municipios.json").catch(function () { return null; }).then(function (coords) {
       var r = lerFrase(limpa, locais, coords);
       medir("frase", { entendeu: [r.onde ? "estado" : "", r.cidade ? "cidade" : "", r.perto ? "perto" : "", r.quero.join("+"),
         r.facilita.join("+"), r.certificado ? "certificado" : ""].filter(Boolean).join(" ").slice(0, 90), sobra: r.texto.slice(0, 40) });
       location.href = urlDaFrase(r);
     });
+    }
   }
 
   // «Você quis dizer…?» (pedido do responsável, 7/12/2026): quando a busca não acha nada, sugerir a palavra dos cursos
@@ -993,7 +1027,9 @@
     if (f.quero.length && !(c.necessidades || []).some(function (n) { return f.quero.indexOf(n) >= 0; })) return false;
     if (f.onde === "online" && !onlineNacional(c)) return false;
     // estado escolhido: só os cursos presenciais desse estado; os on-line têm a opção própria «On-line»
-    if (f.onde && f.onde !== "online" && (onlineNacional(c) || c.local !== f.onde)) return false;
+    // região (só pela busca por frase, 9/12/2026): os cursos presenciais dos estados da região
+    if (/^regiao-/.test(f.onde)) { if (onlineNacional(c) || (REGIOES[f.onde.slice(7)] || []).indexOf(String(c.local || "").slice(3)) < 0) return false; }
+    else if (f.onde && f.onde !== "online" && (onlineNacional(c) || c.local !== f.onde)) return false;
     if (!f.facilita.every(function (id) { return passaBarreira(c, id); })) return false;
     if (f.marca && marcasDe(c).indexOf(f.marca) < 0) return false;
     // calendário: o curso tem de ter inscrições abertas em algum dia do período (sem período: hoje)
@@ -1971,7 +2007,7 @@
       });
       if (duracao && duracao.value) ativos.push(["duracao", duracao.options[duracao.selectedIndex].text]);
       if (certificado && certificado.checked) ativos.push(["certificado", "Certificado gratuito"]);
-      if (deFrase && o) ativos.unshift(["onde", o === "online" ? "On-line" : "Estado: " + nomeOpcao(onde)]);
+      if (deFrase && o) ativos.unshift(["onde", o === "online" ? "On-line" : /^regiao-/.test(o) ? nomeOpcao(onde) : "Estado: " + nomeOpcao(onde)]);
       if (cidade.value) ativos.push(["cidade", cidade.value]);
       if (cidade.value && perto50 && perto50.checked && /^BR-/.test(o)) ativos.push(["perto50", "E cidades até 50 km"]);
       if (periodo) ativos.push(["periodo", periodo.ini === periodo.fim ? "Inscrições em " + dataBonita(periodo.ini)
@@ -2365,7 +2401,7 @@
       var o = onde.value, cidades = {};
       // cursos on-line não têm cidade: o campo Cidade some e deixa de filtrar
       cidade.closest(".campo").hidden = o === "online";
-      if (o === "online") escolhida = "";
+      if (o === "online" || /^regiao-/.test(o)) escolhida = "";
       var antesPA = comPorAbrir; comPorAbrir = true;  // a lista de cidades inclui as que só têm turmas a abrir em breve
       var cursosBase = todosComFuturos.length ? todosComFuturos : todos;
       cursosBase.forEach(function (c) {
@@ -2394,9 +2430,10 @@
         cidadesDe(c).forEach(function (x) { cidades[x] = 1; });
       });
       comPorAbrir = antesPA;
-      cidade.disabled = !o;
-      cidade.innerHTML = '<option value="">' + (o ? "Todas as cidades" : "Escolha antes o estado") + "</option>";
-      if (!o) return;
+      var semCidade = !o || /^regiao-/.test(o);
+      cidade.disabled = semCidade;
+      cidade.innerHTML = '<option value="">' + (!semCidade ? "Todas as cidades" : o ? "Escolha um estado para ver as cidades" : "Escolha antes o estado") + "</option>";
+      if (semCidade) return;
       // cidade vinda de uma frase sem curso presencial hoje (ex.: Porto Alegre): entra na lista, para valer o «até 50 km»
       // e a sugestão de outros lugares quando não há nada nela (busca por frase, 9/12/2026)
       if (cidadeDaFrase && escolhida === cidadeDaFrase && o === params.get("onde") && !cidades[escolhida]) cidades[escolhida] = 1;

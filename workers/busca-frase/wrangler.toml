@@ -1,0 +1,13 @@
+# Busca por frase com IA (9/12/2026, pedido do responsável). Servidor intermediário no Cloudflare Workers (plano gratuito):
+# guarda a chave da Anthropic, limita os pedidos por visitante e devolve só os filtros da busca. Publicado pela rotina
+# .github/workflows/busca-frase.yml (à mão), com os Secrets do GitHub; nenhuma chave fica neste repositório.
+name = "estudar-busca-frase"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# até 10 frases por minuto por visitante (o teto de gasto mensal fica na conta da Anthropic)
+[[ratelimits]]
+name = "LIMITE"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }

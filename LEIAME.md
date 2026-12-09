@@ -63,12 +63,15 @@ Acessibilidade para pessoas com deficiência (campo de prova "acessibilidade"): 
 
 As turmas do Senac Ceará, do Centec e do Senac Maranhão (`turmas.py` e `centec.py` sem Claude; `senac_ma.py` com Claude) são lidas todos os dias na rotina «Cursos do dia», à segunda na rotina semanal e sempre que se roda "Atualizar o site".
 
-O site fica em `docs/` (GitHub Pages). O resumo da semana fica em `docs/semanal/` (`whatsapp.txt`, `cartaz.pdf`, `newsletter.html`).
+O site fica em `docs/` (GitHub Pages). O servidor da busca por frase fica em `workers/busca-frase/` (Cloudflare Workers; REGRAS T32), publicado à mão pelo `busca-frase.yml`. O resumo da semana fica em `docs/semanal/` (`whatsapp.txt`, `cartaz.pdf`, `newsletter.html`).
 
 ## O que o site faz por quem procura um curso
 
-- **Posso me inscrever?** Perguntas simples por curso (idade, escolaridade, renda, experiência) com resposta imediata. Nada é guardado.
-- **O que facilita para você?** Filtros "À noite", "Sem precisar de internet", "Sem escolaridade exigida", "Com ajuda de custo" e "Cidade". Só entram cursos em que isso está comprovado.
+- **Busca por frase** (REGRAS M31): a pessoa escreve do seu jeito («costura perto de Recife», «tenho 16 anos e moro em Fortaleza») e a frase vira os filtros do site, primeiro pela IA (Claude Haiku, no servidor da busca, REGRAS T32) e, se ela falhar, por regras simples; o que foi entendido aparece em «Entendemos assim:», com ✕ para tirar.
+- **Busca por palavra** (REGRAS M26): camadas que não se sobrepõem: achar (sem acentos, plural, siglas NR), pôr primeiro quem tem a palavra no título, feminino só se der zero, «Você quis dizer…?» e, por fim, onde há cursos com essas palavras.
+- **Atalhos de lugar** (REGRAS M32): «Da última vez, você buscou em…» (guardado só no aparelho) ou «Parece que você está no…» (estado aproximado pelo endereço de internet). Sem contas nem perfil no servidor.
+- **O que facilita para você?** Filtros de horário, idade, «Sem precisar de internet», «Sem escolaridade exigida», «Com ajuda de custo», vagas reservadas, acessibilidade, certificado gratuito, duração, estado, cidade e até 50 km («Também perto»). Só entram cursos em que isso está comprovado. A lista de cidades mostra só as que têm cursos presenciais abertos.
+- **Salvar esta busca**: guarda a busca no aparelho e, na volta, mostra quantos cursos novos apareceram.
 - **Antes de se inscrever** (página `antes.html`; a aba da planilha continua «Antes de começar»): guias para tirar o CPF, criar e subir a conta gov.br, fazer o CadÚnico e entender o Jovem Aprendiz, ligados aos cursos que os exigem.
 - **Como apoiar** (página `apoiar.html`): Pix e a seção para instituições sem fins lucrativos que queiram apoiar (REGRAS M29).
 - **Onde se inscrever:** endereço, horário de matrículas e o que levar, da unidade mais próxima.
@@ -112,6 +115,8 @@ O site fica em `docs/` (GitHub Pages). O resumo da semana fica em `docs/semanal/
 | `GOOGLE_CREDENTIALS` | Chave JSON da conta de serviço do Google com acesso de edição à planilha | Sim |
 | `FOLHA_ID` | O ID da planilha (a parte do link entre `/d/` e `/edit`) | Sim |
 | `BREVO_API_KEY`, `BREVO_LISTA_ID`, `EMAIL_ADMIN` | Enviar a newsletter e o texto semanal por e-mail | Não |
+| `ANTHROPIC_API_KEY_BUSCA` | Só para a busca por frase, no servidor do Cloudflare (workspace «Busca do site», teto de US$ 5 por mês; REGRAS T32) | Para a busca com IA |
+| `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Publicar o servidor da busca (`busca-frase.yml`) e ler o uso dele na vigia diária (`vigiar-busca.yml`) | Para a busca com IA |
 | `OPENAI_API_KEY` (ou `SOCIAL_PROJECT`, o nome usado no repositório) | Já não se usa: desde 22/11/2026 nenhuma rotina chama a API da OpenAI (decisão do responsável, regra T9); fica guardado sem ser passado aos workflows | Não |
 
 ## Ligar as rotinas
@@ -124,5 +129,5 @@ Separador **Actions** → escolher a rotina → **Run workflow**. Na rotina sema
 
 ## Custo aproximado
 
-Cada execução escreve no fim «custo estimado: X USD» (`custo_estimado` em `comum.py`); a 2/12/2026 a rotina diária «Cursos do dia» custou cerca de 0,23 USD. Os leitores sem Claude (quase todos; ver a coluna «Claude» no mapa do ROTINAS.md) não custam nada. A tarefa diária no Chrome gasta a quota da conta Claude do responsável, não a API. Valores antigos: perto de 7 USD por mês em 11/2026. Os editais do Senac Maranhão custam cerca de 0,03 USD por edital lido (uns três por semana). Desligar pesquisas na aba Pesquisas de cursos reduz o custo.
+Cada execução escreve no fim «custo estimado: X USD» (`custo_estimado` em `comum.py`); a 2/12/2026 a rotina diária «Cursos do dia» custou cerca de 0,23 USD. Os leitores sem Claude (quase todos; ver a coluna «Claude» no mapa do ROTINAS.md) não custam nada. A tarefa diária no Chrome gasta a quota da conta Claude do responsável, não a API. Valores antigos: perto de 7 USD por mês em 11/2026. Os editais do Senac Maranhão custam cerca de 0,03 USD por edital lido (uns três por semana). Desligar pesquisas na aba Pesquisas de cursos reduz o custo. A busca por frase custa cerca de US$ 0,0002 por frase nova (frases repetidas em 7 dias não custam), com teto de US$ 5 por mês na chave própria; o servidor no Cloudflare é gratuito.
 - **Ordem do histórico**: as mudanças de cada dia, as rodadas do ChatGPT e as passagens por estado estão no [HISTORICO.md](HISTORICO.md).

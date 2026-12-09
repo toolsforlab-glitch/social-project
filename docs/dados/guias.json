@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-08T23:56",
+ "atualizado": "2026-12-09T00:06",
  "guias": [
+  {
+   "id": "cpf",
+   "titulo": "Tirar o CPF",
+   "para_que": "O CPF é pedido na inscrição de muitos cursos (os CVTs do Centec pedem o CPF) e no Cadastro Único.",
+   "passos": [
+    "Pela internet é de graça: preencha o formulário \"Inscrever no CPF\" no site gov.br, com os dados iguais aos dos seus documentos.",
+    "Se preferir ir pessoalmente, pode ir a um cartório de registro civil, ao Banco do Brasil, à Caixa ou aos Correios. Nesses lugares cobram R$ 7,00.",
+    "Leve um documento oficial com foto. Se ele não mostrar onde você nasceu, o nome dos pais e a data de nascimento, leve também a certidão de nascimento ou de casamento.",
+    "Com 16 ou 17 anos, você mesmo pode pedir, levando o seu documento com foto.",
+    "Não é preciso intermediário."
+   ],
+   "onde": "Pela internet, no site gov.br, ou em um cartório de registro civil, Banco do Brasil, Caixa ou Correios",
+   "custo": "Grátis. Nos cartórios, Banco do Brasil, Caixa e Correios cobram R$ 7,00.",
+   "tempo": "Em média 15 minutos",
+   "fonte": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
+   "verificado_em": "2026-12-09"
+  },
   {
    "id": "govbr",
    "titulo": "Criar a conta gov.br e subir para prata",
@@ -16,7 +33,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
-   "verificado_em": "2026-12-08"
+   "verificado_em": "2026-12-09"
   },
   {
    "id": "jovem-aprendiz",
@@ -34,7 +51,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/manual-da-aprendizagem-profissional-semlogo-1.pdf",
-   "verificado_em": "2026-12-08"
+   "verificado_em": "2026-12-09"
   }
  ]
 }

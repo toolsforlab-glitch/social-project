@@ -192,6 +192,13 @@
     s = (s || "").toLowerCase().replace(/\s+/g, " ").trim().slice(0, 40);
     return /@|\d{4,}/.test(s) ? "" : s;
   }
+  // parte da frase que a busca não entendeu, para o Google Analytics: curta, sem números (idades, telefones,
+  // endereços) e sem nada que pareça e-mail (pedido do responsável, 9/12/2026: nunca a frase inteira)
+  function naoEntendiSeguro(lista) {
+    var s = (lista || []).join(", ").toLowerCase();
+    if (/@/.test(s)) return "";
+    return s.replace(/\d+/g, " ").replace(/\s+/g, " ").replace(/^[\s,]+|[\s,]+$/g, "").slice(0, 40);
+  }
   var MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
                "setembro", "outubro", "novembro", "dezembro"];
 
@@ -860,7 +867,7 @@
         var rIA = { onde: ia.onde, cidade: ia.cidade || "", perto: !!ia.perto, facilita: ia.facilita || [], quero: ia.quero || [],
                     certificado: !!ia.certificado, duracao: ia.duracao || "", texto: ia.texto || "", nao: ia.nao || [] };
         medir("frase", { por: "ia", entendeu: [rIA.onde, rIA.cidade ? "cidade" : "", rIA.facilita.join("+"), rIA.quero.join("+")].filter(Boolean).join(" ").slice(0, 90),
-                         sobra: rIA.texto.slice(0, 40) });
+                         sobra: termoSeguro(rIA.texto), nao_entendi: naoEntendiSeguro(rIA.nao) });
         location.href = urlDaFrase(rIA);
         return;
       }
@@ -870,7 +877,8 @@
     carregar("dados/municipios.json").catch(function () { return null; }).then(function (coords) {
       var r = lerFrase(limpa, locais, coords);
       medir("frase", { entendeu: [r.onde ? "estado" : "", r.cidade ? "cidade" : "", r.perto ? "perto" : "", r.quero.join("+"),
-        r.facilita.join("+"), r.certificado ? "certificado" : ""].filter(Boolean).join(" ").slice(0, 90), sobra: r.texto.slice(0, 40) });
+        r.facilita.join("+"), r.certificado ? "certificado" : ""].filter(Boolean).join(" ").slice(0, 90), sobra: termoSeguro(r.texto),
+        nao_entendi: naoEntendiSeguro(r.nao) });
       location.href = urlDaFrase(r);
     });
     }

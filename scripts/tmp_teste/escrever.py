@@ -1,15 +1,19 @@
-"""Passo temporário (T13/T8, 9/12/2026): cria os 4 cursos do Sesc PE (Edital PCG nº 03/2026: EJA e Educação Ampliada,
-ano letivo 2027). Apagar logo a seguir."""
-import json, os, sys
+"""Passo temporário (T13/T8, 9/12/2026): junta à Evidência dos 4 cursos do Sesc PE a frase de gratuidade da notícia
+oficial do Sesc PE (o edital só diz «perderá a gratuidade», que o código não aceita como prova). Apagar logo a seguir."""
+import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from base import Base
+from base import Base, gratuidade_comprovada
 
+FRASE = ("gratuito: «Sesc Pernambuco abre mais de 4 mil bolsas gratuitas no estado» "
+         "(https://sescpe.org.br/2026/11/16/sesc-pernambuco-abre-mais-de-4-mil-bolsas-gratuitas-no-estado/)")
+IDS = {"C-949ff4c3", "C-b9809494", "C-090472df", "C-a2626942"}
 base = Base()
-novos = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sesc_pe.json"), encoding="utf-8"))
-cursos = base.tabela("Cursos")
-existentes = {r.get("ID") for r in cursos}
-titulos = {(r.get("Título") or "").strip() for r in cursos}
-novos = [r for r in novos if r["ID"] not in existentes and r["Título"] not in titulos]
-base.acrescentar("Cursos", novos)
-print(f"{len(novos)} cursos do Sesc PE criados.")
+alt = []
+for r in base.tabela("Cursos"):
+    if r.get("ID") in IDS and "4 mil bolsas gratuitas" not in (r.get("Evidência") or ""):
+        nova = FRASE + " | " + (r.get("Evidência") or "")
+        alt.append((r["_linha"], {"Evidência": nova}))
+        print(r["ID"], "antes:", gratuidade_comprovada(r), "depois:", gratuidade_comprovada({**r, "Evidência": nova}))
+base.atualizar("Cursos", alt)
 base.guardar()
+print(len(alt), "linhas atualizadas")

@@ -71,6 +71,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 
 ## Guias (como funcionam os programas e o que fazer antes de se inscrever)
 
+- [Fazer o Cadastro Único (CadÚnico)](https://estudardegraca.com.br/guia-cadunico.html)
 - [Tirar o CPF](https://estudardegraca.com.br/guia-cpf.html)
 - [Cursos FIC dos institutos federais: o que são e como entrar](https://estudardegraca.com.br/guia-cursos-fic-institutos-federais.html)
 - [Cursos on-line gratuitos com certificado: Escola Virtual de Governo e outras plataformas públicas](https://estudardegraca.com.br/guia-cursos-online-gratuitos-com-certificado.html)

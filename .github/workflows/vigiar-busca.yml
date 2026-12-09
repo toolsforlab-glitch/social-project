@@ -1,0 +1,59 @@
+name: Vigiar a busca por frase (uso fora do normal)
+# Todo dia, olha as últimas 24 horas do servidor da busca por frase no Cloudflare (estudar-busca-frase).
+# Se o uso passar dos limites abaixo, abre um aviso (issue) no GitHub e a rodada falha, o que manda e-mail ao
+# responsável. Pedido do responsável, 9/12/2026: «você me avisa qualquer anormalidade». Usa os Secrets
+# CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID (o token precisa da permissão «Account Analytics: Read»).
+on:
+  schedule:
+    - cron: "43 16 * * *"   # perto das 17h de Lisboa, quando o responsável costuma estar on-line
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CF_CONTA: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      # limites de 24 horas: muito acima do uso de pessoas de verdade, muito abaixo do teto de US$ 5 por mês
+      # (cada pergunta à IA custa cerca de US$ 0,0002: 1.000 perguntas ≈ US$ 0,20)
+      MAX_PEDIDOS: "3000"
+      MAX_IA: "1000"
+      MAX_ERROS_PCT: "20"
+    steps:
+      - name: Ler o uso das últimas 24 horas
+        id: uso
+        run: |
+          desde=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ); ate=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          consulta=$(jq -n --arg conta "$CF_CONTA" --arg desde "$desde" --arg ate "$ate" '{query: "query($conta:String!,$desde:Time!,$ate:Time!){viewer{accounts(filter:{accountTag:$conta}){workersInvocationsAdaptive(limit:100,filter:{scriptName:\"estudar-busca-frase\",datetime_geq:$desde,datetime_leq:$ate}){sum{requests errors subrequests} dimensions{status}}}}}", variables: {conta: $conta, desde: $desde, ate: $ate}}')
+          resp=$(curl -sS https://api.cloudflare.com/client/v4/graphql -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" --data "$consulta")
+          if [ "$(echo "$resp" | jq '.errors != null and (.errors | length) > 0')" = "true" ]; then
+            echo "Resposta do Cloudflare com erro (o token tem a permissão «Account Analytics: Read»?):"; echo "$resp" | jq -c '.errors'; exit 1
+          fi
+          linhas=$(echo "$resp" | jq '.data.viewer.accounts[0].workersInvocationsAdaptive // []')
+          pedidos=$(echo "$linhas" | jq '[.[].sum.requests] | add // 0')
+          erros=$(echo "$linhas" | jq '[.[].sum.errors] | add // 0')
+          ia=$(echo "$linhas" | jq '[.[].sum.subrequests] | add // 0')
+          echo "Últimas 24 horas ($desde a $ate): $pedidos pedidos, $ia chamadas externas (IA), $erros erros."
+          echo "pedidos=$pedidos" >> "$GITHUB_OUTPUT"; echo "erros=$erros" >> "$GITHUB_OUTPUT"; echo "ia=$ia" >> "$GITHUB_OUTPUT"
+          echo "periodo=$desde a $ate" >> "$GITHUB_OUTPUT"
+      - name: Conferir os limites e avisar
+        env:
+          PEDIDOS: ${{ steps.uso.outputs.pedidos }}
+          ERROS: ${{ steps.uso.outputs.erros }}
+          IA: ${{ steps.uso.outputs.ia }}
+          PERIODO: ${{ steps.uso.outputs.periodo }}
+        run: |
+          motivos=""
+          [ "$PEDIDOS" -gt "$MAX_PEDIDOS" ] && motivos="$motivos- $PEDIDOS pedidos em 24 horas (limite do aviso: $MAX_PEDIDOS)."$'\n'
+          [ "$IA" -gt "$MAX_IA" ] && motivos="$motivos- $IA perguntas à IA em 24 horas (limite do aviso: $MAX_IA; cerca de US\$ $(awk "BEGIN{printf \"%.2f\", $IA*0.0002}"))."$'\n'
+          if [ "$PEDIDOS" -ge 20 ] && [ $((ERROS * 100 / PEDIDOS)) -gt "$MAX_ERROS_PCT" ]; then
+            motivos="$motivos- $ERROS erros em $PEDIDOS pedidos (mais de $MAX_ERROS_PCT%)."$'\n'
+          fi
+          if [ -z "$motivos" ]; then echo "Tudo normal."; exit 0; fi
+          corpo="Uso fora do normal no servidor da busca por frase ($PERIODO):"$'\n\n'"$motivos"$'\n'"O que fazer: conferir o gasto no Console da Anthropic (Usage, workspace «Busca do site») e pedir ao Claude para pôr os limites guardados no HISTORICO.md («Travas contra abuso da busca com IA»). O teto de US\$ 5 por mês continua valendo: acima dele, o site usa só as regras."
+          gh issue create -R "$GITHUB_REPOSITORY" --title "Busca por frase: uso fora do normal ($(date -u +%d/%m/%Y))" --body "$corpo" || true
+          echo "$corpo"; exit 1

@@ -1,27 +1,31 @@
-# Temporário (T8): lê editais e páginas de PE a partir do GitHub.
-import subprocess, urllib.request, re, html
+# Temporário (T8): sonda de fontes de PE, BA e MA a partir do GitHub.
+import urllib.request, re, html, json
 UA={"User-Agent":"Mozilla/5.0 (EstudarDeGraca sonda)"}
 def baixa(u):
-    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
-def texto(h):
-    h=re.sub(r"(?s)<(script|style|nav|footer|header).*?</\1>"," ",h)
-    m=re.search(r"(?s)<article.*?</article>",h) or re.search(r"(?s)<main.*?</main>",h)
-    if m: h=m.group(0)
-    return re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",h)))
-for u in ["https://www.sescpe.org.br/wp-content/uploads/2026/10/Edital-PCG-EJA-e-EDA-assinado-2.pdf"]:
-    print("=====",u)
+    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read().decode("utf-8","replace")
+URLS = [
+ "https://cursos.ntcpe.org.br/", "https://cursos.ntcpe.org.br/wp-json/wp/v2/posts?per_page=5",
+ "https://www.sesipe.org.br/", "https://www.pe.sesi.org.br/", "https://sesipe.org.br/feed/",
+ "https://www.fieb.org.br/sesi/", "https://www.sesiba.org.br/", "https://www.fiema.org.br/sesi/",
+ "https://www.lauroflorestas.ba.gov.br/", "https://www.laurodefreitas.ba.gov.br/feed/", "https://www.laurodefreitas.ba.gov.br/",
+ "https://www.itabuna.ba.gov.br/feed/", "https://www.itabuna.ba.gov.br/",
+ "https://garanhuns.pe.gov.br/feed/", "https://www.garanhuns.pe.gov.br/",
+ "https://timon.ma.gov.br/feed/", "https://www.timon.ma.gov.br/",
+ "https://ijcpm.org.br/", "https://www.ijcpm.org.br/feed/",
+ "https://escoladeeletricistas.neoenergia.com/", 
+ "https://fundacao.bradesco/", "https://www.fb.org.br/",
+ "https://www.vitoriadaconquista.ba.gov.br/feed/", "https://www.pmvc.ba.gov.br/feed/",
+ "https://www.caxias.ma.gov.br/feed/", "https://estudenoifma.ifma.edu.br/", "https://portal.ifma.edu.br/feed/",
+ "https://www.paulista.pe.gov.br/", "https://cabo.pe.gov.br/feed/", "https://www.cabo.pe.gov.br/feed/",
+ "https://www.camaragibe.pe.gov.br/feed/", "https://www.camacari.ba.gov.br/feed/",
+ "https://www.sjr.ma.gov.br/feed/", "https://saojosederibamar.ma.gov.br/feed/",
+]
+for u in URLS:
     try:
-        open("/tmp/e.pdf","wb").write(baixa(u))
-        t=subprocess.run(["pdftotext","-layout","/tmp/e.pdf","-"],capture_output=True,text=True).stdout
-        print(t[:40000] if t.strip() else "(sem texto)")
-    except Exception as e: print("ERRO",e)
-for u in ["https://sescpe.org.br/2026/11/30/sesc-abre-matriculas-para-cursos-de-cultura-em-16-unidades-de-pernambuco/",
-          "https://sescpe.org.br/?s=4+mil+bolsas"]:
-    print("=====",u)
-    try: print(texto(baixa(u).decode("utf-8","replace"))[:6000])
-    except Exception as e: print("ERRO",e)
-print("===== NTCPE links")
-h=baixa("https://www.ntcpe.org.br/").decode("utf-8","replace")
-for href,t in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>',h,re.S):
-    t=re.sub(r"<[^>]+>|\s+"," ",t).strip()
-    if re.search(r"curso|ciclo|capacita|qualifica|inscri|forma",t+href,re.I): print("  ",t[:90],"|",href)
+        h=baixa(u)
+        tit=[re.sub(r"\s+"," ",html.unescape(x)).strip()[:90] for x in re.findall(r"<title[^>]*>(.*?)</title>",h,re.S)][:8]
+        print("OK ",u,len(h),tit)
+        for href,t in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>',h,re.S):
+            t=re.sub(r"<[^>]+>|\s+"," ",html.unescape(t)).strip()
+            if re.search(r"curso|inscri|vagas|qualifica|edital|matr[ií]cula",t,re.I) and len(t)>8: print("     ",t[:100],"|",href[:120])
+    except Exception as e: print("ERR",u,type(e).__name__,str(e)[:80])

@@ -309,6 +309,7 @@ a.lembrar::after { content: none !important; }
 /* Página «Números» (23/11/2026) */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .numeros-cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin: .5rem 0 1.5rem; }
+.numeros-turmas { grid-column: 1 / -1; margin: 0; }
 .numero-cartao { background: #fff; border: 1px solid var(--pedra); border-radius: var(--raio); padding: .9rem 1rem; }
 .numero-cartao b { display: block; font-size: 2.1rem; line-height: 1.1; color: var(--anil); font-variant-numeric: tabular-nums; }
 .numero-cartao span { color: var(--tinta-suave); font-size: .95rem; }

@@ -187,7 +187,7 @@
 "emprego"
 ],
 "titulo": "A Arte do Churrasco | Sabores e Perfeição na Grelha",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-a-arte-do-churrasco-tecnicas-cortes-e-temperos-c-f0224e80.html": {
 "cidades": [
@@ -205,7 +205,7 @@
 "emprego"
 ],
 "titulo": "A Arte do Churrasco | Técnicas, Cortes e Temperos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-a-corte-portuguesa-no-rio-de-janeiro-aspectos-decisivos-do-p-c-1b6b4c8e.html": {
 "cidades": [],
@@ -245,7 +245,7 @@
 "tecnologia"
 ],
 "titulo": "A Evolução das buscas Online",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-a-formacao-de-preco-para-o-meu-tipo-de-negocio-c-9bb84658.html": {
 "cidades": [],
@@ -288,7 +288,7 @@
 "materias"
 ],
 "titulo": "A História da IA",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-a-motivacao-e-a-excelencia-no-atendimento-c-7d607f7a.html": {
 "cidades": [],
@@ -359,7 +359,7 @@
 "direitos"
 ],
 "titulo": "Acesso à Informação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-acesso-a-informacao-c-0d34904e.html": {
 "cidades": [],
@@ -483,6 +483,7 @@
 "Virgolândia",
 "Santa Maria de Itabira",
 "Pouso Alegre",
+"Indaiabira",
 "Taquaraçu de Minas",
 "Lajinha"
 ],
@@ -722,8 +723,10 @@
 "Unaí",
 "Rio do Prado",
 "Janaúba",
+"Lagoa da Prata",
 "Felisburgo",
 "Paracatu",
+"São Francisco",
 "Campos Altos",
 "Teixeiras",
 "Felixlândia"
@@ -743,6 +746,7 @@
 "curso-administracao-gestao-financeira-c-76347dc1.html": {
 "cidades": [
 "Careaçu",
+"Chapada Gaúcha",
 "Perdões",
 "Tabuleiro"
 ],
@@ -882,7 +886,8 @@
 },
 "curso-administrador-de-banco-de-dados-c-10b91f92.html": {
 "cidades": [
-"Rio de Janeiro"
+"Rio de Janeiro",
+"Volta Redonda"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -1229,7 +1234,7 @@
 "emprego"
 ],
 "titulo": "Agricultura de Precisão | GPS",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-agricultura-de-precisao-mapeamento-de-propriedades-c-a2f70735.html": {
 "cidades": [],
@@ -1315,7 +1320,7 @@
 "emprego"
 ],
 "titulo": "Agricultura de Precisão | Piloto Automático de Máquinas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-agricultura-de-precisao-qgis-para-o-setor-rural-c-8de7383d.html": {
 "cidades": [
@@ -1333,7 +1338,7 @@
 "emprego"
 ],
 "titulo": "Agricultura de Precisão | QGIS Para o Setor Rural",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-agricultura-organica-c-3d17ccfe.html": {
 "cidades": [
@@ -1350,7 +1355,7 @@
 "emprego"
 ],
 "titulo": "Agricultura Orgânica",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-agricultura-regenerativa-c-e84d76e6.html": {
 "cidades": [],
@@ -1470,7 +1475,7 @@
 "emprego"
 ],
 "titulo": "AI-900 - Fundamentos de IA no Azure",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-ajustador-mecanico-c-ca40f779.html": {
 "cidades": [
@@ -1688,8 +1693,7 @@
 "Nova Iguaçu",
 "Rio de Janeiro",
 "Niterói",
-"Volta Redonda",
-"Duque de Caxias"
+"Volta Redonda"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -1810,7 +1814,7 @@
 "emprego"
 ],
 "titulo": "Ambiência na Avicultura | Painéis Controladores",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-analise-de-balancos-c-82702303.html": {
 "cidades": [],
@@ -1824,7 +1828,7 @@
 "profissao"
 ],
 "titulo": "Análise de Balanços",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-analise-de-coloracao-pessoal-c-4ff1bbf3.html": {
 "cidades": [
@@ -1904,7 +1908,7 @@
 "emprego"
 ],
 "titulo": "Análise de Negócios no Desenvolvimento de Soluções Baseadas em Dados",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-analise-de-resultados-em-marketing-digital-c-669e85f9.html": {
 "cidades": [],
@@ -2234,7 +2238,8 @@
 },
 "curso-apicultura-implantacao-de-apiarios-e-sistemas-de-criacao-rac-c-54033ae6.html": {
 "cidades": [
-"Nova Londrina"
+"Nova Londrina",
+"Assaí"
 ],
 "desde": "2026-12-01",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -2246,7 +2251,7 @@
 "emprego"
 ],
 "titulo": "Apicultura | Implantação de Apiários e Sistemas de Criação Racional",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-apicultura-manejo-de-colmeia-c-ce8cb4d3.html": {
 "cidades": [],
@@ -2290,7 +2295,7 @@
 "emprego"
 ],
 "titulo": "Apicultura | Pólen, Própolis e Cera Alveolada",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-apicultura-producao-de-geleia-real-c-bea71654.html": {
 "cidades": [],
@@ -2411,7 +2416,7 @@
 "emprego"
 ],
 "titulo": "Aplicação de Defensivos Agrícolas | NR 31.7",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-aplicacao-de-inteligencia-artificial-para-negocios-c-b2318b66.html": {
 "cidades": [
@@ -3195,7 +3200,7 @@
 "emprego"
 ],
 "titulo": "Artesanato com produtos apícolas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-artesanato-com-sementes-producao-de-biojoias-c-1fe051ad.html": {
 "cidades": [],
@@ -3445,7 +3450,7 @@
 "emprego"
 ],
 "titulo": "Artesanato em Palha de Milho | Arte Floral",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-artesanato-em-palha-de-milho-decorativos-c-61008dc0.html": {
 "cidades": [],
@@ -3533,7 +3538,7 @@
 "emprego"
 ],
 "titulo": "Artesanato em Taboa e Bananeira | Trançados",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-artesanato-em-taboa-utilitarios-e-decorativos-c-7bb98380.html": {
 "cidades": [],
@@ -3791,7 +3796,7 @@
 "direitos"
 ],
 "titulo": "Assinatura Digital",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-assistencia-de-enfermagem-em-saude-mental-c-477efe90.html": {
 "cidades": [
@@ -3894,6 +3899,22 @@
 ],
 "titulo": "Assistência Técnica para Perícias de Insalubridade e Periculosidade",
 "ultimo": "2026-12-01"
+},
+"curso-assistente-administrativo-c-0cc2ee32.html": {
+"cidades": [
+"Capanema"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-0cc2ee32",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Administrativo",
+"ultimo": "2026-12-08"
 },
 "curso-assistente-administrativo-c-0d9bb8e8.html": {
 "cidades": [
@@ -4037,7 +4058,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-assistente-de-arte-c-4a1968d5.html": {
 "cidades": [
@@ -4070,6 +4091,22 @@
 ],
 "titulo": "Assistente de Atendimento e Planejamento Publicitário",
 "ultimo": "2026-12-05"
+},
+"curso-assistente-de-contabilidade-c-60e8fda3.html": {
+"cidades": [
+"Redenção"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-60e8fda3",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Contabilidade",
+"ultimo": "2026-12-08"
 },
 "curso-assistente-de-contabilidade-c-b886fe13.html": {
 "cidades": [
@@ -4359,11 +4396,8 @@
 "Itaguaí",
 "Niterói",
 "São Gonçalo",
-"Nova Friburgo",
 "Rio de Janeiro",
-"Petrópolis",
-"São Pedro da Aldeia",
-"Valença"
+"São Pedro da Aldeia"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -4513,9 +4547,9 @@
 "cidades": [
 "Rio de Janeiro",
 "Campos dos Goytacazes",
-"Itaguaí",
 "Macaé",
 "Nova Friburgo",
+"Resende",
 "São Pedro da Aldeia",
 "São Gonçalo",
 "Três Rios",
@@ -4551,6 +4585,22 @@
 ],
 "titulo": "Assistente de Planejamento, Programação e Controle da Produção",
 "ultimo": "2026-11-24"
+},
+"curso-assistente-de-producao-3d-c-fdde53ec.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-fdde53ec",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Produção 3d",
+"ultimo": "2026-12-08"
 },
 "curso-assistente-de-producao-grafica-c-b4a0a3cc.html": {
 "cidades": [
@@ -4750,6 +4800,22 @@
 ],
 "titulo": "Assistente de Suporte e Manutenção de Computadores",
 "ultimo": "2026-12-01"
+},
+"curso-assistente-de-tecnologias-da-informacao-c-012f93da.html": {
+"cidades": [
+"Redenção"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-012f93da",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Tecnologias da Informação",
+"ultimo": "2026-12-08"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-3ec99c3b.html": {
 "cidades": [
@@ -5182,6 +5248,22 @@
 "titulo": "Atendimento ao Público",
 "ultimo": "2026-11-24"
 },
+"curso-atendimento-humanizado-em-servicos-de-saude-c-9b67db35.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-9b67db35",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Atendimento humanizado em serviços de saúde",
+"ultimo": "2026-12-08"
+},
 "curso-atendimento-humanizado-em-servicos-de-saude-c-a1b6ca69.html": {
 "cidades": [
 "Farroupilha"
@@ -5371,7 +5453,7 @@
 "emprego"
 ],
 "titulo": "Atualização em primeiros socorros",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-atualizacao-no-tratamento-de-feridas-e-curativos-c-79aa0c54.html": {
 "cidades": [
@@ -5447,7 +5529,7 @@
 "emprego"
 ],
 "titulo": "Auriculoterapia",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-auriculoterapia-integrada-c-e1ed5d95.html": {
 "cidades": [
@@ -5581,7 +5663,7 @@
 "emprego"
 ],
 "titulo": "Autoconhecimento e Motivação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-autodesenvolvimento-para-a-autonomia-e-a-aprendizagem-contin-c-52e22413.html": {
 "cidades": [
@@ -5812,7 +5894,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Cozinha",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-auxiliar-de-laboratorio-de-ciencias-da-natureza-quimica-c-c3cfe605.html": {
 "cidades": [],
@@ -5884,8 +5966,7 @@
 "Campos dos Goytacazes",
 "Macaé",
 "Itaperuna",
-"Santo Antônio de Pádua",
-"Rio de Janeiro"
+"Santo Antônio de Pádua"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -6261,6 +6342,22 @@
 "titulo": "Barbeiro",
 "ultimo": "2026-12-08"
 },
+"curso-barbeiro-c-beddc023.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-beddc023",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Barbeiro",
+"ultimo": "2026-12-08"
+},
 "curso-barbeiro-c-ef13e624.html": {
 "cidades": [
 "Maceió"
@@ -6412,6 +6509,7 @@
 "Candeias",
 "Espera Feliz",
 "Elói Mendes",
+"Jequeri",
 "São Lourenço",
 "Eugenópolis",
 "Tombos"
@@ -6550,7 +6648,7 @@
 "direitos"
 ],
 "titulo": "Básico em Orçamento Público",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-basico-em-organizacao-de-eventos-c-c65509c0.html": {
 "cidades": [
@@ -6652,6 +6750,22 @@
 "titulo": "Bebidas Analcoólicas e Mocktails",
 "ultimo": "2026-12-01"
 },
+"curso-bem-estar-e-saude-mental-em-gestao-de-pessoas-c-12458e10.html": {
+"cidades": [
+"Capanema"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-12458e10",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Bem-estar e saúde mental em gestão de pessoas",
+"ultimo": "2026-12-08"
+},
 "curso-bem-estar-e-saude-mental-em-gestao-de-pessoas-c-590a7dd4.html": {
 "cidades": [
 "Campinas",
@@ -6680,7 +6794,7 @@
 "direitos"
 ],
 "titulo": "Bem viver indígena: Caminhos para a cidadania e o futuro do planeta",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-beneficiamento-de-frutas-verduras-e-legumes-c-b444c3bb.html": {
 "cidades": [
@@ -6714,7 +6828,8 @@
 },
 "curso-beneficiamento-de-verduras-e-legumes-c-91e2ab9b.html": {
 "cidades": [
-"Bambuí"
+"Bambuí",
+"São João do Pacuí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -7116,7 +7231,9 @@
 "ultimo": "2026-12-08"
 },
 "curso-boas-praticas-no-manuseio-de-alimentos-c-61642c41.html": {
-"cidades": [],
+"cidades": [
+"Barbosa Ferraz"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-61642c41",
@@ -7127,7 +7244,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas no Manuseio de Alimentos",
-"ultimo": "2026-11-29"
+"ultimo": "2026-12-08"
 },
 "curso-boas-praticas-para-manipuladores-de-alimentos-c-4bcdbccc.html": {
 "cidades": [
@@ -7758,6 +7875,22 @@
 "titulo": "Bovinos-Leite / Alimentação- Silagem, Mistura Mineral e Concentrado",
 "ultimo": "2026-12-08"
 },
+"curso-bovinos-leite-atividades-integradas-c-1c703bb4.html": {
+"cidades": [
+"Alpinópolis"
+],
+"desde": "2026-12-08",
+"entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
+"id": "C-1c703bb4",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Bovinos leite / Atividades Integradas",
+"ultimo": "2026-12-08"
+},
 "curso-bovinos-leite-casqueamento-c-3023591c.html": {
 "cidades": [
 "Crucilândia",
@@ -7867,7 +8000,7 @@
 "emprego"
 ],
 "titulo": "Brigada de Incêndio | Avançada | NPT 017",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-brigada-de-incendio-npt-017-c-50eaa248.html": {
 "cidades": [
@@ -7883,7 +8016,7 @@
 "emprego"
 ],
 "titulo": "Brigada de Incêndio | NPT 017",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-burnout-reconhecimento-prevencao-e-cuidado-c-6d41576f.html": {
 "cidades": [],
@@ -7939,6 +8072,22 @@
 "id": "C-30f079a0",
 "local": "BR-PR",
 "regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cabeleireiro Assistente",
+"ultimo": "2026-12-08"
+},
+"curso-cabeleireiro-assistente-c-e1b7888c.html": {
+"cidades": [
+"Redenção"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-e1b7888c",
+"local": "BR-PA",
+"regiao": "Pará",
 "temas": [
 "profissao",
 "emprego"
@@ -8307,7 +8456,7 @@
 "emprego"
 ],
 "titulo": "Cálculos e segurança na administração de medicamentos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-calculos-utilizados-na-dispensacao-e-controle-de-estoque-de-c-6632d666.html": {
 "cidades": [
@@ -8329,7 +8478,8 @@
 "curso-caldeireiro-c-d7d21ce4.html": {
 "cidades": [
 "Rio de Janeiro",
-"São Gonçalo"
+"São Gonçalo",
+"Niterói"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -8373,6 +8523,22 @@
 "emprego"
 ],
 "titulo": "Caldereiro",
+"ultimo": "2026-12-08"
+},
+"curso-camareira-em-meios-de-hospedagem-c-e069267c.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-e069267c",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Camareira em Meios de Hospedagem",
 "ultimo": "2026-12-08"
 },
 "curso-camareira-o-em-meios-de-hospedagem-c-708e528c.html": {
@@ -8757,7 +8923,7 @@
 "emprego"
 ],
 "titulo": "Casqueamento de Vacas Leiteiras",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-casqueamento-e-ferrageamento-de-equideos-c-1f793cce.html": {
 "cidades": [
@@ -8821,6 +8987,22 @@
 "emprego"
 ],
 "titulo": "Ccna V7: Switching, Routing AND Wireless Essentials",
+"ultimo": "2026-12-08"
+},
+"curso-ccnav7-introduction-to-networks-ccna-1-c-b6848b88.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-b6848b88",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "CCNAv7: Introduction to Networks – CCNA 1",
 "ultimo": "2026-12-08"
 },
 "curso-ccnav7-introduction-to-networks-ccna-1-c-d5dd128c.html": {
@@ -9137,7 +9319,7 @@
 "emprego"
 ],
 "titulo": "Classificação de Feijão",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-classificacao-de-milho-e-soja-c-66e86720.html": {
 "cidades": [
@@ -9154,7 +9336,7 @@
 "emprego"
 ],
 "titulo": "Classificação de Milho e Soja",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-classificacao-de-trigo-c-e880fbf7.html": {
 "cidades": [
@@ -9171,7 +9353,7 @@
 "emprego"
 ],
 "titulo": "Classificação de Trigo",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-classificacao-e-degustacao-de-cafe-c-a28a4a8f.html": {
 "cidades": [
@@ -9209,6 +9391,7 @@
 "cidades": [
 "Poços de Caldas",
 "Elói Mendes",
+"Capetinga",
 "Cristina"
 ],
 "desde": "2026-11-30",
@@ -9401,7 +9584,7 @@
 "emprego"
 ],
 "titulo": "Colhedora Axial de Grãos | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-colhedora-axial-de-graos-operacao-e-manutencao-c-4e434be6.html": {
 "cidades": [],
@@ -9431,7 +9614,7 @@
 "emprego"
 ],
 "titulo": "Colhedora Tangencial de Grãos | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-colhedora-tangencial-de-graos-regulagens-de-colhedoras-autom-c-aa499368.html": {
 "cidades": [
@@ -9447,7 +9630,7 @@
 "emprego"
 ],
 "titulo": "Colhedora Tangencial de Grãos | Regulagens de Colhedoras Automotrizes",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-colorimetria-para-maquiadores-c-0590fd1d.html": {
 "cidades": [
@@ -9704,7 +9887,7 @@
 "mudar"
 ],
 "titulo": "Como conseguir um novo emprego",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-conseguir-um-novo-emprego-c-54bc3665.html": {
 "cidades": [],
@@ -9717,7 +9900,7 @@
 "emprego"
 ],
 "titulo": "Como conseguir um novo emprego",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-definir-preco-de-venda-c-d88d2612.html": {
 "cidades": [],
@@ -9816,7 +9999,7 @@
 "emprego"
 ],
 "titulo": "Como escrever bons prompts com Copilot",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-expandir-seu-negocio-c-3d0dbde0.html": {
 "cidades": [],
@@ -10074,7 +10257,7 @@
 "direitos"
 ],
 "titulo": "Como prevenir o assédio e a violência contra a mulher",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-reconhecer-caracteristicas-empreendedoras-c-4d1cec0e.html": {
 "cidades": [],
@@ -10146,7 +10329,7 @@
 "tecnologia"
 ],
 "titulo": "Como ser mais Produtivo usando o Bing Chat",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-ter-ideias-criativas-e-inovar-na-pratica-c-d97472d7.html": {
 "cidades": [],
@@ -10174,7 +10357,7 @@
 "emprego"
 ],
 "titulo": "Como trabalhar com computadores",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-trabalhar-e-colaborar-on-line-c-af98c596.html": {
 "cidades": [],
@@ -10189,7 +10372,7 @@
 "emprego"
 ],
 "titulo": "Como trabalhar e colaborar On-line",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-como-usar-sites-de-busca-para-sua-empresa-c-b569d46f.html": {
 "cidades": [],
@@ -10557,7 +10740,7 @@
 "emprego"
 ],
 "titulo": "Comunicação Assertiva: Oratória, Retórica e Técnicas de Apresentação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-comunicacao-cientifica-c-b727ceb7.html": {
 "cidades": [],
@@ -10666,7 +10849,7 @@
 "emprego"
 ],
 "titulo": "Comunicação Eficaz | Técnicas e Práticas para Falar Bem",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-comunicacao-empresarial-c-6f2e51b2.html": {
 "cidades": [],
@@ -10695,6 +10878,22 @@
 "emprego"
 ],
 "titulo": "Comunicação Escrita: Ortografia, Gramática e Texto",
+"ultimo": "2026-12-09"
+},
+"curso-comunicacao-expressao-oral-e-corporal-c-3d395216.html": {
+"cidades": [
+"Redenção"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-3d395216",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Comunicação: Expressão Oral e Corporal",
 "ultimo": "2026-12-08"
 },
 "curso-comunicacao-expressao-oral-e-corporal-c-cb103e3a.html": {
@@ -10740,7 +10939,7 @@
 "mudar"
 ],
 "titulo": "Comunicação não violenta",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-comunicacao-nao-violenta-unifeso-c-37ba5332.html": {
 "cidades": [],
@@ -10936,7 +11135,7 @@
 "emprego"
 ],
 "titulo": "Condução Econômica de Veículos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-confeccao-com-la-crua-c-cbe79696.html": {
 "cidades": [],
@@ -10972,7 +11171,8 @@
 "cidades": [
 "Careaçu",
 "Santa Margarida",
-"Bom Jardim de Minas"
+"Bom Jardim de Minas",
+"Piranga"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -11192,8 +11392,7 @@
 "curso-confeiteiro-c-c9dc188e.html": {
 "cidades": [
 "São Pedro da Aldeia",
-"Volta Redonda",
-"Três Rios"
+"Volta Redonda"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -11266,7 +11465,8 @@
 },
 "curso-conservas-molhos-e-temperos-c-3adf630a.html": {
 "cidades": [
-"Ortigueira"
+"Ortigueira",
+"Rio Azul"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -11278,7 +11478,7 @@
 "emprego"
 ],
 "titulo": "Conservas, Molhos e Temperos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-construcao-de-bots-com-ia-c-7291559c.html": {
 "cidades": [
@@ -11339,7 +11539,7 @@
 "dinheiro"
 ],
 "titulo": "Construindo minha Proteção Financeira",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-construtor-de-moveis-por-meio-de-processos-convencionais-c-a9fbcc8b.html": {
 "cidades": [
@@ -11410,7 +11610,7 @@
 "emprego"
 ],
 "titulo": "Consultoria em Imagem e Estilo",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-contabilidade-empresarial-c-c3bfbbae.html": {
 "cidades": [],
@@ -11424,7 +11624,7 @@
 "negocio"
 ],
 "titulo": "Contabilidade Empresarial",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-contabilidade-geral-c-b0a5e762.html": {
 "cidades": [
@@ -11494,6 +11694,8 @@
 "cidades": [
 "Itaguaí",
 "Macaé",
+"Nova Friburgo",
+"Rio de Janeiro",
 "São Pedro da Aldeia",
 "São Gonçalo",
 "Santo Antônio de Pádua",
@@ -11670,7 +11872,7 @@
 "mudar"
 ],
 "titulo": "Controle de Impulso e Manejo de Raiva, Vergonha e Inveja",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-controle-de-lagarta-das-pastagens-c-24b4ad44.html": {
 "cidades": [],
@@ -11844,7 +12046,7 @@
 "direitos"
 ],
 "titulo": "Controle Social",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-coolhunting-c-67506f54.html": {
 "cidades": [
@@ -12044,6 +12246,7 @@
 "curso-cosmetica-natural-a-base-de-mel-e-derivados-c-bcbb42a9.html": {
 "cidades": [
 "Josenópolis",
+"Riacho dos Machados",
 "Camanducaia"
 ],
 "desde": "2026-11-30",
@@ -12214,7 +12417,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-costureiro-c-5e97b4a5.html": {
 "cidades": [
@@ -12746,7 +12949,7 @@
 "direitos"
 ],
 "titulo": "Crianças e Adolescentes Migrantes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-criando-agentes-com-copilot-studio-para-microsoft-365-c-29633fba.html": {
 "cidades": [],
@@ -12761,7 +12964,7 @@
 "emprego"
 ],
 "titulo": "Criando Agentes com Copilot Studio para Microsoft 365",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-criando-meu-primeiro-game-c-1cb23fe5.html": {
 "cidades": [],
@@ -12820,7 +13023,7 @@
 "emprego"
 ],
 "titulo": "Criatividade e Novas Tecnologias para facilitar o seu dia a dia no trabalho",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-criatividade-pensamento-convergente-e-divergente-c-3a0647bb.html": {
 "cidades": [],
@@ -12905,6 +13108,22 @@
 "id": "C-05fd07fd",
 "local": "BR-SC",
 "regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cuidador de Idoso",
+"ultimo": "2026-12-08"
+},
+"curso-cuidador-de-idoso-c-260c480e.html": {
+"cidades": [
+"Ananindeua"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-260c480e",
+"local": "BR-PA",
+"regiao": "Pará",
 "temas": [
 "profissao",
 "emprego"
@@ -13215,7 +13434,7 @@
 "emprego"
 ],
 "titulo": "Cultivo de Cogumelos - Shimeji",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivo-de-framboesa-c-045f2cbc.html": {
 "cidades": [
@@ -13231,7 +13450,7 @@
 "emprego"
 ],
 "titulo": "Cultivo de Framboesa",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivo-de-mandioca-de-mesa-c-a7d8fb5d.html": {
 "cidades": [
@@ -13247,7 +13466,7 @@
 "emprego"
 ],
 "titulo": "Cultivo de Mandioca de Mesa",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivo-de-maracujazeiro-azedo-c-22535fd1.html": {
 "cidades": [],
@@ -13277,7 +13496,7 @@
 "emprego"
 ],
 "titulo": "Cultivo de Orquídeas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivo-de-plantas-medicinais-aromaticas-e-condimentares-ide-c-f0cc0164.html": {
 "cidades": [
@@ -13294,7 +13513,7 @@
 "emprego"
 ],
 "titulo": "Cultivo de Plantas Medicinais, Aromáticas e Condimentares | Identificação de Espécies e Princípios Ativos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivo-de-plantas-medicinais-c-f3e44f71.html": {
 "cidades": [
@@ -13396,7 +13615,7 @@
 "emprego"
 ],
 "titulo": "Cultivos Florestais | Ferramentas Manuais",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-cultivos-florestais-inventario-poda-e-desbaste-c-6ee30548.html": {
 "cidades": [],
@@ -14072,6 +14291,7 @@
 "curso-defensivo-agricola-manual-20-horas-c-1aea31be.html": {
 "cidades": [
 "Santa Juliana",
+"São Francisco",
 "Três Marias"
 ],
 "desde": "2026-11-30",
@@ -14097,8 +14317,8 @@
 "Belo Oriente",
 "Carneirinho",
 "Três Pontas",
+"Januária",
 "Rio Paranaíba",
-"Guaranésia",
 "Guiricema",
 "Santo Antônio do Amparo"
 ],
@@ -14270,7 +14490,7 @@
 "direitos"
 ],
 "titulo": "Democracia e Lutas Antirracistas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-depilacao-facial-com-linha-c-daa1bbb3.html": {
 "cidades": [
@@ -14369,9 +14589,11 @@
 "Lagoa dos Patos",
 "Lagamar",
 "Campos Altos",
+"Leopoldina",
 "Miradouro",
 "Bocaina de Minas",
 "Bom Sucesso",
+"Pirapetinga",
 "Maria da Fé",
 "Ervália",
 "Dom Silvério",
@@ -14394,7 +14616,8 @@
 "Guaranésia",
 "Fronteira dos Vales",
 "Vermelho Novo",
-"Bom Sucesso"
+"Bom Sucesso",
+"Mariana"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -14648,7 +14871,9 @@
 "curso-desenvolvedor-de-projetos-maker-em-fablab-c-7af104a8.html": {
 "cidades": [
 "Nova Iguaçu",
-"São Gonçalo"
+"Barra Mansa",
+"São Gonçalo",
+"Resende"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -14881,7 +15106,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento Gerencial",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-desenvolvimento-pessoal-e-interpessoal-c-14291a38.html": {
 "cidades": [],
@@ -14911,7 +15136,7 @@
 "mudar"
 ],
 "titulo": "Desenvolvimento Profissional",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-design-avancado-de-sobrancelhas-c-b52b86f7.html": {
 "cidades": [
@@ -15265,7 +15490,7 @@
 "emprego"
 ],
 "titulo": "Design Thinking",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-design-thinking-melhore-seus-resultados-nas-midias-sociais-c-1fc204d0.html": {
 "cidades": [],
@@ -15554,7 +15779,7 @@
 "direitos"
 ],
 "titulo": "Direito à Identidade, Cidadania e Documentação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-direito-administrativo-c-2d297afb.html": {
 "cidades": [],
@@ -15608,7 +15833,7 @@
 "direitos"
 ],
 "titulo": "Direito e Atenção à Saúde da Pessoa Idosa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-direito-nocoes-c-ccfd5eeb.html": {
 "cidades": [],
@@ -15675,7 +15900,7 @@
 "direitos"
 ],
 "titulo": "Direitos dos imigrantes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-direitos-e-deveres-do-cidadao-em-tempos-de-covid-19-c-07f2ebd4.html": {
 "cidades": [],
@@ -15701,7 +15926,7 @@
 "direitos"
 ],
 "titulo": "Direitos Humanos e saúde mental - Curso permanente Damião Ximenes Lopes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-direitos-humanos-uma-declaracao-universal-c-7b96c0f3.html": {
 "cidades": [],
@@ -15714,7 +15939,7 @@
 "direitos"
 ],
 "titulo": "Direitos Humanos: Uma Declaração Universal",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-disc-joquei-dj-c-aa6ea105.html": {
 "cidades": [
@@ -15746,7 +15971,7 @@
 "direitos"
 ],
 "titulo": "Disseminadores dos Direitos da Pessoa Idosa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-diversidade-e-inclusao-no-ambiente-de-trabalho-c-2c30a0ed.html": {
 "cidades": [],
@@ -15760,7 +15985,7 @@
 "direitos"
 ],
 "titulo": "Diversidade e inclusão no ambiente de trabalho",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-diversidade-e-inclusao-uma-introducao-c-2732523f.html": {
 "cidades": [],
@@ -15774,7 +15999,7 @@
 "direitos"
 ],
 "titulo": "Diversidade e Inclusão: Uma Introdução",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-diversidade-e-inclusao-vieses-inconscientes-e-seus-impactos-c-320e555e.html": {
 "cidades": [
@@ -16106,10 +16331,16 @@
 "Iturama",
 "Águas Formosas",
 "Buenópolis",
+"Guaranésia",
 "Cambuquira",
 "Leopoldina",
+"Patis",
+"Lagoa dos Patos",
+"Rochedo de Minas",
 "Cláudio",
+"Jequitaí",
 "Barra Longa",
+"Caxambu",
 "João Monlevade",
 "Santo Antônio do Grama",
 "Ouro Preto",
@@ -16470,6 +16701,21 @@
 "titulo": "Edital nº 43/2026 - Processo Seletivo Simplificado para ingresso em 2027/1 do curso Técnico em Agropecuária na modalidade subsequente ao Ensino Médio para o Campus Araguatins,",
 "ultimo": "2026-12-08"
 },
+"curso-edital-no-78-2026-processo-seletivo-simplificado-para-ingres-c-b4353b29.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-08",
+"entidade": "Instituto Federal do Tocantins (IFTO) – editais em aberto",
+"id": "C-b4353b29",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao"
+],
+"titulo": "EDITAL Nº 78/2026 - PROCESSO SELETIVO SIMPLIFICADO PARA INGRESSO NOS CURSOS TÉCNICOS SUBSEQUENTES EM SECRETARIA ESCOLAR E MULTIMEIOS DIDÁTICOS - MODALIDADE A DISTÂNCIA (EaD)",
+"ultimo": "2026-12-09"
+},
 "curso-edital-no15-2026-processo-seletivo-simplificado-para-preench-c-65643e29.html": {
 "cidades": [
 "Palmas"
@@ -16588,7 +16834,7 @@
 "direitos"
 ],
 "titulo": "Educação em Direitos Humanos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-educacao-empreendedora-basica-para-mei-c-d16a1c6a.html": {
 "cidades": [],
@@ -16614,7 +16860,7 @@
 "dinheiro"
 ],
 "titulo": "Educação Financeira",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-educacao-financeira-c-83cba8e1.html": {
 "cidades": [],
@@ -16640,7 +16886,7 @@
 "dinheiro"
 ],
 "titulo": "Educação Financeira e Cooperativismo",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-educacao-financeira-e-empreendedora-c-8bdf6585.html": {
 "cidades": [
@@ -16698,7 +16944,7 @@
 "dinheiro"
 ],
 "titulo": "Educação financeira pessoal",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-educacao-financeira-usando-o-excel-c-0d41e1e8.html": {
 "cidades": [],
@@ -16726,7 +16972,7 @@
 "direitos"
 ],
 "titulo": "Educação Fiscal e Cidadania",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-educacao-fisica-qualidade-de-vida-c-b4dcdeb6.html": {
 "cidades": [],
@@ -17016,6 +17262,7 @@
 "curso-eletricista-de-automoveis-c-46a5dbc2.html": {
 "cidades": [
 "Nova Iguaçu",
+"Resende",
 "Rio de Janeiro"
 ],
 "desde": "2026-11-30",
@@ -17065,6 +17312,7 @@
 "curso-eletricista-de-manutencao-eletroeletronica-c-b6de34c5.html": {
 "cidades": [
 "Rio de Janeiro",
+"Resende",
 "Três Rios"
 ],
 "desde": "2026-11-30",
@@ -17118,7 +17366,6 @@
 "São Pedro da Aldeia",
 "Nova Friburgo",
 "Itaperuna",
-"São Gonçalo",
 "Volta Redonda",
 "Duque de Caxias"
 ],
@@ -17218,7 +17465,8 @@
 "curso-eletricista-instalador-residencial-c-62903a59.html": {
 "cidades": [
 "Macaé",
-"São Pedro da Aldeia"
+"São Pedro da Aldeia",
+"Rio de Janeiro"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -17308,6 +17556,7 @@
 "São Gonçalo do Pará",
 "Capelinha",
 "Tapira",
+"Guaxupé",
 "Miradouro",
 "Oliveira"
 ],
@@ -17451,7 +17700,7 @@
 "emprego"
 ],
 "titulo": "Emissão de Nota Fiscal Eletrônica",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-emissao-de-nota-fiscal-eletronica-do-produtor-rural-c-4bb249a0.html": {
 "cidades": [
@@ -17826,7 +18075,7 @@
 "tecnologia"
 ],
 "titulo": "Empregabilidade com o Copilot",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-empregabilidade-trabalhabilidade-e-carreira-c-fa4071c8.html": {
 "cidades": [],
@@ -17854,7 +18103,7 @@
 "direitos"
 ],
 "titulo": "Empresas e Direitos Humanos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-encadernacao-manual-criativa-c-92e457f5.html": {
 "cidades": [
@@ -17981,7 +18230,7 @@
 "direitos"
 ],
 "titulo": "Enfrentamento e Prevenção ao Discurso de Ódio e Extremismo",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-engenharia-de-prompts-como-guiar-a-ia-generativa-para-melhor-c-16503992.html": {
 "cidades": [],
@@ -18167,7 +18416,7 @@
 "direitos"
 ],
 "titulo": "Entenda como a IA afeta você e o seu governo",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-entendendo-a-degradacao-das-pastagens-c-7d9c27e7.html": {
 "cidades": [],
@@ -18194,7 +18443,7 @@
 "direitos"
 ],
 "titulo": "Envelhecimento no Brasil e Políticas de Proteção aos Direitos da Pessoa Idosa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-epi-e-epc-c-c345ab17.html": {
 "cidades": [],
@@ -18296,7 +18545,9 @@
 "ultimo": "2026-12-06"
 },
 "curso-equideos-aparacao-de-cascos-e-ferrageamento-c-10b7c838.html": {
-"cidades": [],
+"cidades": [
+"Caxambu"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-10b7c838",
@@ -18307,7 +18558,7 @@
 "emprego"
 ],
 "titulo": "Equideos / Aparação de Cascos e Ferrageamento",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-equideos-preparacao-e-apresentacao-de-animal-em-pista-c-24fce0d2.html": {
 "cidades": [
@@ -18327,6 +18578,7 @@
 },
 "curso-equideos-sanidade-e-primeiros-socorros-c-d4194227.html": {
 "cidades": [
+"Descoberto",
 "Sem-peixe",
 "Betim"
 ],
@@ -18372,7 +18624,7 @@
 "emprego"
 ],
 "titulo": "Equipamentos de Ordenha | Funcionamento e Manutenção",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-equitacao-c-6144fbc9.html": {
 "cidades": [
@@ -18461,7 +18713,7 @@
 "emprego"
 ],
 "titulo": "Erva-Mate | Implantação",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-escavadeira-hidraulica-nr-31-12-c-bcb62483.html": {
 "cidades": [],
@@ -18489,7 +18741,7 @@
 "direitos"
 ],
 "titulo": "Escolas ON, Violências OFF: Educação para Segurança Online de Meninas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-escolta-de-maquinas-agricolas-c-bf383a90.html": {
 "cidades": [
@@ -18656,7 +18908,7 @@
 "emprego"
 ],
 "titulo": "Espaço Confinado | NR 33 | Atualização",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-espacos-confinados-para-vigias-e-trabalhadores-autorizados-c-dfa4c65f.html": {
 "cidades": [],
@@ -19371,6 +19623,22 @@
 "titulo": "Estratégias de Negociação para o Vendedor",
 "ultimo": "2026-12-06"
 },
+"curso-estrategias-de-tecnologia-e-inovacao-em-eventos-c-15cb9f21.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-15cb9f21",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Estratégias de Tecnologia e Inovação em Eventos",
+"ultimo": "2026-12-08"
+},
 "curso-estrategias-de-vendas-para-comercio-eletronico-c-d31a9a26.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -19399,7 +19667,7 @@
 "emprego"
 ],
 "titulo": "Estratégias de Visual Merchandising",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-estrategias-para-a-elaboracao-do-programa-de-gerenciamento-d-c-f25da588.html": {
 "cidades": [
@@ -19473,7 +19741,7 @@
 "tecnologia"
 ],
 "titulo": "Ética em IA",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-etica-empresarial-c-a435c6b9.html": {
 "cidades": [],
@@ -19500,7 +19768,7 @@
 "tecnologia"
 ],
 "titulo": "Ética na Era da IA",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-etica-responsabilidade-e-inovacao-c-a0be17d6.html": {
 "cidades": [
@@ -19516,7 +19784,7 @@
 "emprego"
 ],
 "titulo": "Ética, Responsabilidade e Inovação",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-etiqueta-profissional-c-89520a6a.html": {
 "cidades": [],
@@ -19561,7 +19829,7 @@
 "profissao"
 ],
 "titulo": "Excel 2016 (do básico ao avançado) - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-excel-aprimorando-suas-planilhas-eletronicas-c-342194f2.html": {
 "cidades": [
@@ -19577,7 +19845,7 @@
 "emprego"
 ],
 "titulo": "Excel | Aprimorando suas Planilhas Eletrônicas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-excel-avancado-c-327d181f.html": {
 "cidades": [],
@@ -19592,7 +19860,7 @@
 "dinheiro"
 ],
 "titulo": "Excel Avançado",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-excel-avancado-c-9f962164.html": {
 "cidades": [
@@ -19832,7 +20100,7 @@
 "emprego"
 ],
 "titulo": "Excel Intermediário",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-excel-intermediario-c-bcb13caf.html": {
 "cidades": [
@@ -19864,7 +20132,7 @@
 "emprego"
 ],
 "titulo": "Excel na Prática",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-excel-para-ciencia-de-dados-avancado-c-4b16d190.html": {
 "cidades": [],
@@ -19955,7 +20223,7 @@
 "emprego"
 ],
 "titulo": "Excel | Primeiros Passos nas Planilhas Eletrônicas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-exercitando-a-paternidade-cuidado-e-autocuidado-c-bb8b0ea6.html": {
 "cidades": [],
@@ -20598,7 +20866,7 @@
 "emprego"
 ],
 "titulo": "Fertilidade do Solo | Amostragem e Calagem",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-fibras-flexiveis-pecas-utilitarias-e-decorativas-c-dac42585.html": {
 "cidades": [
@@ -20856,7 +21124,7 @@
 "digital"
 ],
 "titulo": "Fluência em inteligência artificial",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fluencia-empreendedores-c-7b7a5a92.html": {
 "cidades": [],
@@ -20870,7 +21138,7 @@
 "digital"
 ],
 "titulo": "FluêncIA Empreendedores",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fluencia-estudantes-c-d636a539.html": {
 "cidades": [],
@@ -20884,7 +21152,7 @@
 "digital"
 ],
 "titulo": "FluêncIA Estudantes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fluencia-tudo-o-que-voce-precisar-saber-para-usar-ia-com-con-c-b166be3c.html": {
 "cidades": [],
@@ -21218,7 +21486,7 @@
 "dinheiro"
 ],
 "titulo": "Formação de Multiplicadores da Série \"Eu e Meu Dinheiro\"",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-formacao-de-profissionais-de-apoio-para-estudantes-com-trans-c-5a3cbcb3.html": {
 "cidades": [
@@ -21408,6 +21676,22 @@
 "titulo": "Formação - Programação em Python",
 "ultimo": "2026-12-08"
 },
+"curso-formacao-tecnica-em-cozinha-c-266894aa.html": {
+"cidades": [
+"Parauapebas"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-266894aa",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Formação Técnica em Cozinha",
+"ultimo": "2026-12-08"
+},
 "curso-formalizacao-da-propriedade-rural-por-onde-comecar-c-89dc45a3.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -21478,7 +21762,7 @@
 "emprego"
 ],
 "titulo": "Forragicultura | Manejo de Espécies Forrageiras",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-fotografia-com-smartphone-c-03b5ff42.html": {
 "cidades": [
@@ -21635,7 +21919,7 @@
 "profissao"
 ],
 "titulo": "Fotografia e Audiovisual para Produção de Janelas de Libras",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fotografia-e-filmagem-com-drone-c-0e677c8c.html": {
 "cidades": [
@@ -21836,6 +22120,22 @@
 "titulo": "FPC - Módulo Preparador e Apresentador de Equídeos Montados para Concurso de Marcha",
 "ultimo": "2026-11-29"
 },
+"curso-fpc-modulo-torrador-de-cafe-c-4c394b1c.html": {
+"cidades": [
+"Diamantina"
+],
+"desde": "2026-12-08",
+"entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
+"id": "C-4c394b1c",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "FPC - Módulo Torrador de Café",
+"ultimo": "2026-12-08"
+},
 "curso-frances-avancado-niveis-1-e-2-c-cbad4394.html": {
 "cidades": [
 "Santo André"
@@ -21883,10 +22183,16 @@
 },
 "curso-frango-e-galinha-caipira-c-58a7b57c.html": {
 "cidades": [
+"Unaí",
 "Jordânia",
 "Josenópolis",
 "Manga",
-"Ninheira"
+"Jaíba",
+"São João da Ponte",
+"Leopoldina",
+"Ninheira",
+"Chapada Gaúcha",
+"Guiricema"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -22154,7 +22460,7 @@
 "direitos"
 ],
 "titulo": "Fundamentos da Lei Geral de Proteção de Dados (LGPD)",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fundamentos-da-mecatronica-c-42e2efcb.html": {
 "cidades": [
@@ -22221,7 +22527,7 @@
 "tecnologia"
 ],
 "titulo": "Fundamentos da Visão Computacional - IA do Azure",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fundamentos-das-relacoes-internacionais-c-bc1fcf13.html": {
 "cidades": [],
@@ -22354,7 +22660,7 @@
 "digital"
 ],
 "titulo": "Fundamentos de Segurança da Informação na Transformação Digital",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-fundamentos-de-seguranca-em-nuvem-microsoft-sc-900-c-fa9dfa0f.html": {
 "cidades": [
@@ -22575,7 +22881,7 @@
 "direitos"
 ],
 "titulo": "Garantia de Direitos e Atenção à Pessoa Idosa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-garcom-c-5ea7a2fc.html": {
 "cidades": [
@@ -23019,7 +23325,7 @@
 "emprego"
 ],
 "titulo": "Gestão da Mudança",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-gestao-da-qualidade-em-processos-c-382e0b76.html": {
 "cidades": [
@@ -23035,7 +23341,7 @@
 "emprego"
 ],
 "titulo": "Gestão da Qualidade em Processos",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-gestao-da-qualidade-em-processos-c-492d9b7b.html": {
 "cidades": [
@@ -23232,7 +23538,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Equipes",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-gestao-de-equipes-como-diferencial-competitivo-c-cfdd6e63.html": {
 "cidades": [],
@@ -23324,7 +23630,7 @@
 "dinheiro"
 ],
 "titulo": "Gestão de finanças pessoais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-gestao-de-frotas-c-111584af.html": {
 "cidades": [
@@ -23357,6 +23663,7 @@
 },
 "curso-gestao-de-marketing-fundamentos-de-marketing-c-9ae7b5e5.html": {
 "cidades": [
+"Chapada Gaúcha",
 "Luz"
 ],
 "desde": "2026-11-30",
@@ -23684,7 +23991,7 @@
 "negocio"
 ],
 "titulo": "Gestão Financeira | Análise de Resultados para Negócios Sustentáveis",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-gestao-financeira-c-26602af1.html": {
 "cidades": [],
@@ -23816,7 +24123,7 @@
 "emprego"
 ],
 "titulo": "Gestão Rural | Noções Básicas de Administração da Propriedade",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-gincana-recreativa-e-esportiva-c-e9ab84ba.html": {
 "cidades": [
@@ -23845,7 +24152,7 @@
 "tecnologia"
 ],
 "titulo": "Github Copilot",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-governaca-social-e-ambiental-para-a-sustentabilidade-c-6a35f3f6.html": {
 "cidades": [],
@@ -23996,9 +24303,9 @@
 },
 "curso-guindauto-munck-c-6ff6738c.html": {
 "cidades": [
-"São João da Ponte",
 "Capelinha",
 "João Pinheiro",
+"São João da Ponte",
 "Uberaba",
 "Pompéu"
 ],
@@ -24026,7 +24333,7 @@
 "profissao"
 ],
 "titulo": "Habilidades de Resolução de Problemas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-habilidades-digitais-sustentaveis-c-b9c71ce1.html": {
 "cidades": [],
@@ -24556,7 +24863,7 @@
 "emprego"
 ],
 "titulo": "IA Generativo da Microsoft - Copilot",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-ia-na-palma-da-mao-seu-celular-mais-inteligente-c-b169415e.html": {
 "cidades": [],
@@ -24664,7 +24971,7 @@
 "tecnologia"
 ],
 "titulo": "IA para seu novo emprego",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-ia-teens-criatividade-e-seguranca-digital-c-5694925e.html": {
 "cidades": [
@@ -24740,6 +25047,21 @@
 ],
 "titulo": "Identificação e Controle da Monilíase no Cacau",
 "ultimo": "2026-12-08"
+},
+"curso-ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-c-90963b20.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-08",
+"entidade": "Instituto Federal do Tocantins (IFTO) – notícias (RSS)",
+"id": "C-90963b20",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao"
+],
+"titulo": "IFTO oferece curso gratuito e 100% on-line sobre inteligência artificial na educação",
+"ultimo": "2026-12-09"
 },
 "curso-illustrator-ilustracao-digital-c-6c16f6c4.html": {
 "cidades": [
@@ -25002,7 +25324,7 @@
 "emprego"
 ],
 "titulo": "Implementos Agrícolas | Semeadeira e Plantadeira",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-impressao-de-objetos-em-3d-c-dfe84b1f.html": {
 "cidades": [
@@ -25077,7 +25399,7 @@
 "portugues"
 ],
 "titulo": "Inclusão de gênero na ponta da língua",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inclusao-de-pessoas-com-deficiencia-para-educadores-c-fdc58b44.html": {
 "cidades": [
@@ -25173,7 +25495,7 @@
 "direitos"
 ],
 "titulo": "Inclusão social e laboral das pessoas com deficiência intelectual ou transtorno do espectro autista",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inclusao-social-na-internet-c-051d1e2c.html": {
 "cidades": [],
@@ -25458,11 +25780,12 @@
 "digital"
 ],
 "titulo": "Informática Básica e Mídias Sociais",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-informatica-basica-excel-inicial-c-82d07e71.html": {
 "cidades": [
-"Campo Florido"
+"Campo Florido",
+"Guaxupé"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -25479,6 +25802,7 @@
 },
 "curso-informatica-basica-excel-intermediario-c-ca6d68e6.html": {
 "cidades": [
+"Guaxupé",
 "Campo Florido"
 ],
 "desde": "2026-11-30",
@@ -25553,6 +25877,7 @@
 "curso-informatica-basica-word-c-8b52c121.html": {
 "cidades": [
 "Baldim",
+"Guaxupé",
 "Igaratinga"
 ],
 "desde": "2026-11-30",
@@ -26259,6 +26584,7 @@
 "Governador Valadares",
 "Itapagipe",
 "Lagamar",
+"Mutum",
 "Nazareno",
 "Paula Cândido",
 "Belo Vale",
@@ -26470,8 +26796,8 @@
 "curso-instalador-de-sistemas-fotovoltaicos-c-87d9fc58.html": {
 "cidades": [
 "São Pedro da Aldeia",
-"Nova Friburgo",
 "São Gonçalo",
+"Itaperuna",
 "Petrópolis"
 ],
 "desde": "2026-11-30",
@@ -26489,7 +26815,8 @@
 "curso-instalador-de-sistemas-fotovoltaicos-celula-fotovoltaica-ins-c-35c3647e.html": {
 "cidades": [
 "Alvarenga",
-"Espinosa"
+"Espinosa",
+"Guaraciama"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -26517,6 +26844,22 @@
 "emprego"
 ],
 "titulo": "Instalador de Sistemas Fotovoltaicos Predial",
+"ultimo": "2026-12-08"
+},
+"curso-instalador-hidraulico-c-a9c7419c.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2026-12-08",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-a9c7419c",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador Hidráulico",
 "ultimo": "2026-12-08"
 },
 "curso-instalador-hidraulico-predial-c-09f52b01.html": {
@@ -26612,7 +26955,9 @@
 },
 "curso-instrumentista-industrial-c-fbe1ff06.html": {
 "cidades": [
-"Barra Mansa"
+"Barra Mansa",
+"Macaé",
+"Volta Redonda"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -26907,7 +27252,7 @@
 "digital"
 ],
 "titulo": "Inteligência artificial generativa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencia-artificial-ia-aplicacoes-na-industria-c-c6922df4.html": {
 "cidades": [],
@@ -26980,7 +27325,7 @@
 "materias"
 ],
 "titulo": "Inteligência Artificial para Estudantes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencia-artificial-para-o-dia-a-dia-c-6a66b244.html": {
 "cidades": [],
@@ -26994,7 +27339,7 @@
 "tecnologia"
 ],
 "titulo": "Inteligência artificial para o dia a dia",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencia-artificial-para-pequenas-e-medias-empresas-c-d164a5ce.html": {
 "cidades": [],
@@ -27009,7 +27354,7 @@
 "negocio"
 ],
 "titulo": "Inteligência Artificial para Pequenas e Médias Empresas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencia-artificial-principios-e-aplicacoes-c-a1d90065.html": {
 "cidades": [
@@ -27074,7 +27419,7 @@
 "mudar"
 ],
 "titulo": "Inteligência Emocional",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencia-emocional-c-9b1f15fb.html": {
 "cidades": [],
@@ -27143,7 +27488,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Emocional - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-inteligencias-artificiais-generativas-aplicada-a-programacao-c-cc6e7f64.html": {
 "cidades": [
@@ -27321,7 +27666,7 @@
 "linguas"
 ],
 "titulo": "Introdução à Audiodescrição",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-ciencia-de-dados-c-dcac8ee9.html": {
 "cidades": [],
@@ -27350,7 +27695,7 @@
 "profissao"
 ],
 "titulo": "Introdução à Ciência de Dados - Estatística Essencial",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-comunicacao-na-era-digital-c-fc2eb703.html": {
 "cidades": [],
@@ -27436,7 +27781,7 @@
 "emprego"
 ],
 "titulo": "Introdução à Gestão de Projetos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-inteligencia-artificial-conceitos-basicos-c-740fced6.html": {
 "cidades": [],
@@ -27478,7 +27823,7 @@
 "digital"
 ],
 "titulo": "Introdução à Lei Brasileira de Proteção de Dados Pessoais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-libras-c-9da3a4af.html": {
 "cidades": [],
@@ -27493,7 +27838,7 @@
 "emprego"
 ],
 "titulo": "Introdução à Libras",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-linguagem-java-c-07ecd939.html": {
 "cidades": [
@@ -27562,7 +27907,7 @@
 "direitos"
 ],
 "titulo": "Introdução à Política de Saúde",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-a-pratica-da-programacao-c-d573b020.html": {
 "cidades": [
@@ -27639,7 +27984,7 @@
 "emprego"
 ],
 "titulo": "Introdução ao Excel",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-ao-exercicio-do-controle-social-c-07fd38bd.html": {
 "cidades": [],
@@ -27652,7 +27997,7 @@
 "direitos"
 ],
 "titulo": "Introdução ao Exercício do Controle Social",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-ao-git-e-github-c-64926cf4.html": {
 "cidades": [],
@@ -27725,7 +28070,7 @@
 "direitos"
 ],
 "titulo": "Introdução ao Orçamento Público",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-ao-processo-de-inovacao-c-32595ef3.html": {
 "cidades": [],
@@ -27754,7 +28099,7 @@
 "materias"
 ],
 "titulo": "Introdução ao Scratch: Linguagem de Programação na Computação Criativa",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-ao-scrum-c-5e18ee9a.html": {
 "cidades": [],
@@ -27863,7 +28208,7 @@
 "direitos"
 ],
 "titulo": "Introdução às migrações no Brasil",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-introducao-as-questoes-climaticas-c-c12c1900.html": {
 "cidades": [],
@@ -27983,7 +28328,8 @@
 },
 "curso-irrigacao-microaspersao-e-gotejamento-c-acacd4e2.html": {
 "cidades": [
-"Candeias"
+"Candeias",
+"Ervália"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -27998,7 +28344,9 @@
 "ultimo": "2026-12-08"
 },
 "curso-irrigacao-pivo-central-linear-e-rebocavel-c-141bc68e.html": {
-"cidades": [],
+"cidades": [
+"Pirapora"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-141bc68e",
@@ -28009,7 +28357,7 @@
 "emprego"
 ],
 "titulo": "Irrigação- Pivô Central, Linear e Rebocável",
-"ultimo": "2026-11-29"
+"ultimo": "2026-12-08"
 },
 "curso-it-essentials-pc-hardware-and-software-c-9603d354.html": {
 "cidades": [
@@ -28179,7 +28527,9 @@
 "curso-jardineiro-c-41671614.html": {
 "cidades": [
 "São Gonçalo do Pará",
-"Leopoldina"
+"Leopoldina",
+"Jequeri",
+"Lajinha"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -28655,7 +29005,7 @@
 "emprego"
 ],
 "titulo": "Libras Básico",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-libras-basico-i-lingua-brasileira-de-sinais-ifro-ji-parana-c-5c9f0969.html": {
 "cidades": [
@@ -28730,7 +29080,7 @@
 "emprego"
 ],
 "titulo": "Liderança | Desenvolvimento de Líderes",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-lideranca-e-autodesenvolvimento-c-838134c9.html": {
 "cidades": [
@@ -28746,7 +29096,7 @@
 "emprego"
 ],
 "titulo": "Liderança e Autodesenvolvimento",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-lideranca-e-gestao-no-trabalho-hibrido-c-61360ef4.html": {
 "cidades": [],
@@ -28760,7 +29110,7 @@
 "emprego"
 ],
 "titulo": "Liderança e Gestão no Trabalho Híbrido",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-lideranca-e-trabalho-em-equipe-c-fc63cc65.html": {
 "cidades": [],
@@ -29477,7 +29827,7 @@
 "emprego"
 ],
 "titulo": "Macroeconomia",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-make-e-hair-para-festas-e-eventos-c-73df84f3.html": {
 "cidades": [
@@ -29572,7 +29922,7 @@
 "emprego"
 ],
 "titulo": "Manejo de Abelhas sem Ferrão",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-manejo-de-bezerras-e-novilhas-leiteiras-c-332af7f8.html": {
 "cidades": [],
@@ -29703,7 +30053,7 @@
 "emprego"
 ],
 "titulo": "Manejo e Ordenha | Boas Práticas e Cuidados com o Rebanho",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-manejo-integrado-de-pragas-e-doencas-c-9392b05b.html": {
 "cidades": [
@@ -29724,6 +30074,7 @@
 "curso-manejo-integrado-de-pragas-e-doencas-mip-d-c-16f547b9.html": {
 "cidades": [
 "São Gonçalo do Sapucaí",
+"Mutum",
 "Heliodora"
 ],
 "desde": "2026-11-30",
@@ -29752,7 +30103,7 @@
 "emprego"
 ],
 "titulo": "Manejo Integrado do Milho",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-manejo-produtivo-na-apicultura-c-9550cb96.html": {
 "cidades": [],
@@ -29869,7 +30220,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-manicure-e-pedicure-c-68dfefb6.html": {
 "cidades": [
@@ -29880,6 +30231,23 @@
 "id": "C-68dfefb6",
 "local": "BR-DF",
 "regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manicure e Pedicure",
+"ultimo": "2026-12-08"
+},
+"curso-manicure-e-pedicure-c-7b083888.html": {
+"cidades": [
+"Ananindeua",
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-7b083888",
+"local": "BR-PA",
+"regiao": "Pará",
 "temas": [
 "profissao",
 "emprego"
@@ -30246,10 +30614,10 @@
 "São Sebastião do Paraíso",
 "Três Corações",
 "Uruana de Minas",
+"Alterosa",
 "Miraí",
 "Arinos",
-"Boa Esperança",
-"São José do Jacuri"
+"Boa Esperança"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -30323,7 +30691,7 @@
 "emprego"
 ],
 "titulo": "Manutenção Preventiva de Equipamentos de Aviário",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-manutencao-preventiva-em-condicionador-de-ar-compacto-e-spli-c-3476b9d4.html": {
 "cidades": [
@@ -30553,6 +30921,22 @@
 "titulo": "Maquiagem para Noivas",
 "ultimo": "2026-12-01"
 },
+"curso-maquiagem-para-pele-negra-c-eb049a47.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-eb049a47",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Maquiagem para Pele Negra",
+"ultimo": "2026-12-08"
+},
 "curso-maquiagem-produtos-c-977d210e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -30722,7 +31106,7 @@
 "direitos"
 ],
 "titulo": "Marcos Legais Antirracistas para Igualdade Racial",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-marketing-aplicado-a-nutricao-c-16d9c747.html": {
 "cidades": [
@@ -31224,7 +31608,7 @@
 "emprego"
 ],
 "titulo": "Massagista",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-massagista-c-fffe9418.html": {
 "cidades": [
@@ -31305,7 +31689,7 @@
 "dinheiro"
 ],
 "titulo": "Matemática Financeira",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-matricula-2027-1-na-eja-da-rede-estadual-de-goias-c-fc3ce992.html": {
 "cidades": [],
@@ -31536,7 +31920,7 @@
 "mudar"
 ],
 "titulo": "Me Poupe! Invista com Nathalia Arcuri",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-mec-e-fnde-abrem-inscricoes-para-curso-de-capacitacao-para-m-c-e196a679.html": {
 "cidades": [],
@@ -31578,7 +31962,7 @@
 "emprego"
 ],
 "titulo": "Mecânica Agrícola | Oficina Volante",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-mecanica-basica-de-motos-c-6272bc98.html": {
 "cidades": [],
@@ -31643,6 +32027,7 @@
 },
 "curso-mecanico-de-climatizacao-residencial-c-34d29ba4.html": {
 "cidades": [
+"Rio de Janeiro",
 "Itaperuna"
 ],
 "desde": "2026-11-30",
@@ -31731,7 +32116,6 @@
 },
 "curso-mecanico-de-manutencao-de-equipamentos-hidropneumaticos-c-5d77f50c.html": {
 "cidades": [
-"Campos dos Goytacazes",
 "Macaé",
 "Santo Antônio de Pádua",
 "Volta Redonda",
@@ -31765,6 +32149,22 @@
 ],
 "titulo": "Mecânico de Manutenção de Máquinas Industriais",
 "ultimo": "2026-11-24"
+},
+"curso-mecanico-de-manutencao-de-motores-diesel-c-32eadeee.html": {
+"cidades": [
+"Resende"
+],
+"desde": "2026-12-08",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-32eadeee",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção De Motores Diesel",
+"ultimo": "2026-12-08"
 },
 "curso-mecanico-de-manutencao-e-instalacao-de-aparelhos-de-climatiz-c-8ef5c902.html": {
 "cidades": [
@@ -31867,6 +32267,7 @@
 },
 "curso-mecanico-de-motocicletas-c-649af3b7.html": {
 "cidades": [
+"Niterói",
 "Rio de Janeiro",
 "São Pedro da Aldeia"
 ],
@@ -31950,8 +32351,8 @@
 },
 "curso-mecanico-de-refrigeracao-e-climatizacao-residencial-c-d1daf76b.html": {
 "cidades": [
-"Rio de Janeiro",
-"Três Rios"
+"Três Rios",
+"Rio de Janeiro"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -32089,7 +32490,7 @@
 "emprego"
 ],
 "titulo": "Mel na Gastronomia",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-melhoramento-genetico-animal-c-b2e48f85.html": {
 "cidades": [],
@@ -32416,7 +32817,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Excel 2016 - Avançado",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-excel-2016-basico-c-02a4610e.html": {
 "cidades": [],
@@ -32430,7 +32831,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Excel 2016 - Básico",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-excel-2016-intermediario-c-1ed69c73.html": {
 "cidades": [],
@@ -32444,7 +32845,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Excel 2016 - Intermediário",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-365-conhecendo-o-onedrive-c-4d6073ec.html": {
 "cidades": [],
@@ -32458,7 +32859,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o OneDrive",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-365-conhecendo-o-onenote-c-031dbbbb.html": {
 "cidades": [],
@@ -32471,7 +32872,7 @@
 "digital"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o OneNote",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-365-conhecendo-o-outlook-c-bfa52390.html": {
 "cidades": [],
@@ -32485,7 +32886,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o Outlook",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-365-conhecendo-o-planner-c-4b290d53.html": {
 "cidades": [],
@@ -32499,7 +32900,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o Planner",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-365-conhecendo-o-teams-c-46030822.html": {
 "cidades": [],
@@ -32513,7 +32914,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office 365 - Conhecendo o Teams",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-office-excel-c-01d82450.html": {
 "cidades": [
@@ -32591,7 +32992,7 @@
 "emprego"
 ],
 "titulo": "Microsoft PowerPoint 2016 (16 horas) - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-powerpoint-2016-avancado-c-c5cf0d68.html": {
 "cidades": [],
@@ -32605,7 +33006,7 @@
 "emprego"
 ],
 "titulo": "Microsoft PowerPoint 2016 - Avançado",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-powerpoint-2016-basico-c-14854540.html": {
 "cidades": [],
@@ -32619,7 +33020,7 @@
 "emprego"
 ],
 "titulo": "Microsoft PowerPoint 2016 - Básico",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-word-2016-avancado-c-a6de6864.html": {
 "cidades": [],
@@ -32633,7 +33034,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Word 2016 - Avançado",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-word-2016-basico-c-0caaf4f2.html": {
 "cidades": [],
@@ -32647,7 +33048,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Word 2016 - Básico",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-microsoft-word-2016-intermediario-c-2c33d0f2.html": {
 "cidades": [],
@@ -32661,7 +33062,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Word 2016 - Intermediário",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-midias-digitais-e-saude-mental-de-criancas-e-adolescentes-c-30edbcf5.html": {
 "cidades": [],
@@ -32675,7 +33076,7 @@
 "mudar"
 ],
 "titulo": "Mídias Digitais e Saúde Mental de Crianças e Adolescentes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-migracao-e-direitos-humanos-na-fronteira-c-c17ca7cd.html": {
 "cidades": [],
@@ -32688,7 +33089,7 @@
 "direitos"
 ],
 "titulo": "Migração e direitos humanos na fronteira",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-mindset-empreendedor-c-6dace3e7.html": {
 "cidades": [],
@@ -32728,7 +33129,8 @@
 },
 "curso-minhocultura-c-6568f64e.html": {
 "cidades": [
-"Brasilândia de Minas"
+"Brasilândia de Minas",
+"Paracatu"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -33530,6 +33932,22 @@
 "titulo": "Motoniveladoras",
 "ultimo": "2026-11-30"
 },
+"curso-motosserra-desdobramento-de-toras-c-f63c4185.html": {
+"cidades": [
+"Pedra Azul"
+],
+"desde": "2026-12-08",
+"entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
+"id": "C-f63c4185",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Motosserra – Desdobramento de Toras",
+"ultimo": "2026-12-08"
+},
 "curso-motosserra-operacao-e-manutencao-c-54e6271e.html": {
 "cidades": [
 "Timóteo",
@@ -33540,8 +33958,11 @@
 "Rio Pardo de Minas",
 "Bom Jesus do Galho",
 "Lagoa Formosa",
+"Cristália",
 "Bueno Brandão",
 "Pedra Azul",
+"Coronel Pacheco",
+"Caxambu",
 "Pouso Alto",
 "Comendador Gomes",
 "Alto Jequitibá",
@@ -33681,7 +34102,7 @@
 "mudar"
 ],
 "titulo": "Mulheres na liderança: potencialize suas habilidades e impulsione a mudança",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-mulheres-no-mundo-do-trabalho-c-215ba59b.html": {
 "cidades": [],
@@ -33695,7 +34116,7 @@
 "direitos"
 ],
 "titulo": "Mulheres no Mundo do trabalho",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-mundo-conectado-manual-de-sobrevivencia-c-2ab803e8.html": {
 "cidades": [],
@@ -33709,7 +34130,7 @@
 "tecnologia"
 ],
 "titulo": "Mundo Conectado – Manual de Sobrevivência",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-mundo-do-trabalho-dinheiro-e-habitos-de-consumo-c-441efe06.html": {
 "cidades": [
@@ -33928,7 +34349,7 @@
 "direitos"
 ],
 "titulo": "Noções básicas de SST para pequenos negócios",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-nocoes-basicas-do-trabalho-remoto-c-5adb7969.html": {
 "cidades": [],
@@ -33942,7 +34363,7 @@
 "digital"
 ],
 "titulo": "Noções Básicas do Trabalho Remoto",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-nocoes-de-amarracao-de-cargas-no-transporte-rodoviario-c-47089253.html": {
 "cidades": [],
@@ -34065,7 +34486,7 @@
 "negocio"
 ],
 "titulo": "Noções Gerais de Direitos Autorais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-nocoes-sobre-medicamentos-para-atuacao-em-farmacias-c-e552a969.html": {
 "cidades": [
@@ -34368,7 +34789,7 @@
 "direitos"
 ],
 "titulo": "O conceito contemporâneo da deficiência e o modelo biopsicossocial",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-o-empreendedor-de-sucesso-c-5425c6df.html": {
 "cidades": [],
@@ -34437,7 +34858,7 @@
 "mudar"
 ],
 "titulo": "O Protagonismo das Mulheres: passos para a atuação política das mulheres em espaços de poder e decisão",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-o-que-e-economia-criativa-c-8704f226.html": {
 "cidades": [],
@@ -34564,7 +34985,7 @@
 "emprego"
 ],
 "titulo": "Office 365 - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-office-na-pratica-c-e586697e.html": {
 "cidades": [],
@@ -34578,7 +34999,7 @@
 "emprego"
 ],
 "titulo": "Office na prática",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-oficina-de-dj-c-617a2f4b.html": {
 "cidades": [
@@ -35022,7 +35443,7 @@
 "emprego"
 ],
 "titulo": "Operação de Drones",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-operacao-de-empilhadeira-c-594e318e.html": {
 "cidades": [],
@@ -35052,7 +35473,7 @@
 "emprego"
 ],
 "titulo": "Operação de Empilhadeira",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-operacao-de-maquinas-agricolas-em-agricultura-de-precisao-c-4f7520f7.html": {
 "cidades": [],
@@ -35099,11 +35520,12 @@
 "emprego"
 ],
 "titulo": "Operação de Motosserra | Corte de Árvores e Traçamento | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-operacao-de-motosserra-tracamento-de-madeiras-c-fac7d054.html": {
 "cidades": [
-"Londrina"
+"Londrina",
+"Uraí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -35115,7 +35537,7 @@
 "emprego"
 ],
 "titulo": "Operação de Motosserra | Traçamento de Madeiras",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-operacao-de-ordenhadeira-mecanica-c-c722a196.html": {
 "cidades": [],
@@ -35417,19 +35839,19 @@
 "Varginha",
 "Bom Jesus do Galho",
 "Formiga",
+"Guaxupé",
 "Joanésia",
+"Caratinga",
+"Senador Modestino Gonçalves",
 "Machacalis",
 "Teófilo Otoni",
 "Naque",
 "Conselheiro Pena",
 "Carmo do Cajuru",
 "Bueno Brandão",
+"Guaranésia",
 "Poços de Caldas",
-"Lagoa Formosa",
-"Três Pontas",
-"Comendador Gomes",
-"Divino",
-"Piracema"
+"Lagoa Formosa"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -35581,6 +36003,7 @@
 "Uberaba",
 "Indianópolis",
 "Ninheira",
+"Guaxupé",
 "Martinho Campos",
 "Nova Resende",
 "Cachoeira da Prata",
@@ -35591,8 +36014,7 @@
 "Paraguaçu",
 "Taparuba",
 "Manga",
-"João Pinheiro",
-"Inconfidentes"
+"Patis"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -35652,6 +36074,22 @@
 ],
 "titulo": "Operador de Caixa",
 "ultimo": "2026-12-07"
+},
+"curso-operador-de-caixa-c-71990979.html": {
+"cidades": [
+"Parauapebas"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-71990979",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Caixa.",
+"ultimo": "2026-12-08"
 },
 "curso-operador-de-caixa-c-bd749443.html": {
 "cidades": [
@@ -35996,6 +36434,22 @@
 "titulo": "Operador de Máquina de Fabricar Papel",
 "ultimo": "2026-12-08"
 },
+"curso-operador-de-maquinas-de-costura-industrial-moda-fitness-c-bad55a5a.html": {
+"cidades": [
+"Nova Friburgo"
+],
+"desde": "2026-12-08",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-bad55a5a",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Máquinas de Costura Industrial Moda Fitness",
+"ultimo": "2026-12-08"
+},
 "curso-operador-de-maquinas-de-usinagem-cnc-c-f3cf455c.html": {
 "cidades": [
 "Volta Redonda"
@@ -36015,7 +36469,7 @@
 "curso-operador-de-maquinas-operatrizes-c-1c11ae41.html": {
 "cidades": [
 "Petrópolis",
-"Barra Mansa",
+"Resende",
 "Volta Redonda"
 ],
 "desde": "2026-11-30",
@@ -36149,6 +36603,7 @@
 "curso-operador-de-sistemas-computacionais-em-rede-c-956106cf.html": {
 "cidades": [
 "Rio de Janeiro",
+"Resende",
 "Santo Antônio de Pádua",
 "São Gonçalo"
 ],
@@ -36196,7 +36651,8 @@
 },
 "curso-operar-sistemas-operacionais-cliente-aplicativos-de-escritor-c-3db6fa9f.html": {
 "cidades": [
-"Belém"
+"Belém",
+"Redenção"
 ],
 "desde": "2026-11-30",
 "entidade": "Senac Pará (Programa Senac de Gratuidade)",
@@ -36301,7 +36757,7 @@
 "emprego"
 ],
 "titulo": "Oratória para Líderes",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-organizacao-de-shows-c-a1209d85.html": {
 "cidades": [
@@ -36346,7 +36802,7 @@
 "emprego"
 ],
 "titulo": "Organização e Condução de Reuniões",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-organizacao-e-exposicao-de-produtos-em-eventos-c-40e341d7.html": {
 "cidades": [],
@@ -36404,6 +36860,22 @@
 ],
 "titulo": "Organização Pessoal",
 "ultimo": "2026-11-24"
+},
+"curso-organizador-de-eventos-c-4757ec01.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-4757ec01",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Organizador de Eventos",
+"ultimo": "2026-12-08"
 },
 "curso-organizador-de-eventos-c-9b54fad5.html": {
 "cidades": [
@@ -36541,7 +37013,7 @@
 "emprego"
 ],
 "titulo": "Otimização de trabalho com o Microsoft 365",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-ovino-manejo-cuidados-sanitarios-gerais-e-reproducao-c-06a29a2a.html": {
 "cidades": [],
@@ -36571,7 +37043,7 @@
 "emprego"
 ],
 "titulo": "Ovinocultura de Corte",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-ovinocultura-sistema-de-producao-c-87193940.html": {
 "cidades": [
@@ -36629,7 +37101,7 @@
 "emprego"
 ],
 "titulo": "Pacote Office 2016 - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-pacote-office-c-da0ed6ea.html": {
 "cidades": [
@@ -36746,7 +37218,7 @@
 "emprego"
 ],
 "titulo": "Panificação Rural",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-papel-do-cidadao-c-a97274fb.html": {
 "cidades": [],
@@ -36759,7 +37231,7 @@
 "direitos"
 ],
 "titulo": "Papel do cidadão",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-para-onde-vai-meu-dinheiro-c-e318022e.html": {
 "cidades": [],
@@ -36982,8 +37454,8 @@
 },
 "curso-pedreiro-de-alvenaria-de-vedacao-c-85617b79.html": {
 "cidades": [
-"Itaperuna",
-"Rio de Janeiro"
+"Rio de Janeiro",
+"Itaperuna"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -37356,8 +37828,7 @@
 },
 "curso-pintor-de-edificacoes-c-d5c12d8f.html": {
 "cidades": [
-"Rio de Janeiro",
-"Nova Iguaçu"
+"Rio de Janeiro"
 ],
 "desde": "2026-11-30",
 "entidade": "Firjan SENAI (Gratuidade Regimental)",
@@ -37389,6 +37860,7 @@
 },
 "curso-pintor-industrial-rolo-e-trincha-c-c3c4777e.html": {
 "cidades": [
+"Macaé",
 "Niterói"
 ],
 "desde": "2026-11-30",
@@ -37509,7 +37981,7 @@
 "emprego"
 ],
 "titulo": "Piscicultura | Qualidade da Água",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-piscicultura-sanidade-dos-peixes-c-3f0d263d.html": {
 "cidades": [
@@ -37542,7 +38014,23 @@
 "emprego"
 ],
 "titulo": "Piscicultura: Sistemas de Cultivo",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
+},
+"curso-pizzaiolo-c-20c99b6f.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-20c99b6f",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pizzaiolo",
+"ultimo": "2026-12-08"
 },
 "curso-pizzaiolo-c-6b570cda.html": {
 "cidades": [
@@ -37595,9 +38083,9 @@
 },
 "curso-pizzaiolo-c-b93b5d2b.html": {
 "cidades": [
-"Nova Iguaçu",
 "São Pedro da Aldeia",
 "Niterói",
+"Nova Iguaçu",
 "Rio de Janeiro"
 ],
 "desde": "2026-11-30",
@@ -37694,7 +38182,6 @@
 },
 "curso-planejamento-de-cardapios-c-0aa38f99.html": {
 "cidades": [
-"Divinópolis",
 "Serranópolis de Minas"
 ],
 "desde": "2026-11-30",
@@ -37842,7 +38329,7 @@
 "mudar"
 ],
 "titulo": "Planejamento e Organização Pessoal no Trabalho",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-planejamento-estrategico-da-empresa-rural-c-1ee91075.html": {
 "cidades": [],
@@ -38443,7 +38930,7 @@
 "emprego"
 ],
 "titulo": "Português - Interpretação de Texto e Emprego de Regras Gramaticais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-pos-colheita-de-graos-c-4f167ed5.html": {
 "cidades": [],
@@ -38563,7 +39050,7 @@
 "emprego"
 ],
 "titulo": "PowerPoint na Prática",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-powerpoint-recursos-profissionais-c-0c971226.html": {
 "cidades": [
@@ -39461,7 +39948,7 @@
 "emprego"
 ],
 "titulo": "Prevenção de Acidentes do Trabalho Rural | NR 31 | CIPATR",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-prevencao-de-acidentes-e-assedio-nr-05-cipa-c-0ffd0d84.html": {
 "cidades": [],
@@ -39510,11 +39997,15 @@
 "Manga",
 "Ladainha",
 "Capinópolis",
+"Guaxupé",
 "Itamarandiba",
+"Pingo-d'água",
 "Campo Florido",
 "Jequeri",
 "Monte Santo de Minas",
+"Itambacuri",
 "Buritis",
+"Botumirim",
 "Passabém",
 "Três Pontas",
 "Virgínia",
@@ -39609,7 +40100,7 @@
 "emprego"
 ],
 "titulo": "Prevenção e Combate aos Incêndios Florestais",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-prevencao-e-combate-aos-incendios-no-meio-rural-brigada-ambi-c-a512c094.html": {
 "cidades": [
@@ -39627,7 +40118,7 @@
 "emprego"
 ],
 "titulo": "Prevenção e Combate aos Incêndios no Meio Rural | Brigada Ambiental de Usinas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-prevencao-e-combate-aos-incendios-no-meio-rural-reciclagem-c-d876f2e1.html": {
 "cidades": [
@@ -39643,7 +40134,7 @@
 "emprego"
 ],
 "titulo": "Prevenção e Combate aos Incêndios no Meio Rural | Reciclagem",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-prevencao-e-controle-do-fogo-na-agricultura-c-7e47969d.html": {
 "cidades": [],
@@ -39738,7 +40229,7 @@
 "emprego"
 ],
 "titulo": "Primeiros socorros",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-primeiros-socorros-c-3e4ee467.html": {
 "cidades": [
@@ -39796,7 +40287,7 @@
 "emprego"
 ],
 "titulo": "Primeiros Socorros",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-primeiros-socorros-lei-lucas-c-94cfa9b0.html": {
 "cidades": [
@@ -39871,7 +40362,7 @@
 "dinheiro"
 ],
 "titulo": "Princípios de Economia: Macroeconomia",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-principios-de-marketing-analytics-para-gerar-insights-c-4fa89d44.html": {
 "cidades": [],
@@ -40673,7 +41164,7 @@
 "dinheiro"
 ],
 "titulo": "Processo de Julgamento e Tomada de Decisões Responsáveis",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-processo-seletivo-complementar-2027-1-cursos-tecnicos-multic-c-2f885012.html": {
 "cidades": [
@@ -40727,6 +41218,8 @@
 },
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
 "cidades": [
+"Divinópolis",
+"Piumhi",
 "Oliveira"
 ],
 "desde": "2026-11-30",
@@ -40774,6 +41267,8 @@
 "curso-producao-artesanal-de-doces-c-7a39d8f1.html": {
 "cidades": [
 "Brasília de Minas",
+"Piumhi",
+"Francisco Sá",
 "Boa Esperança"
 ],
 "desde": "2026-11-30",
@@ -40791,7 +41286,9 @@
 "curso-producao-artesanal-de-polpa-de-frutas-c-88d26284.html": {
 "cidades": [
 "Santa Rita do Itueto",
-"Cachoeira de Minas"
+"Brasília de Minas",
+"Cachoeira de Minas",
+"Olhos-d'água"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -40809,8 +41306,11 @@
 "cidades": [
 "Timóteo",
 "Nova Resende",
+"Ubaí",
+"Leopoldina",
 "Rio Piracicaba",
 "Recreio",
+"Orizânia",
 "Espera Feliz",
 "Itanhandu",
 "Três Marias"
@@ -40831,6 +41331,7 @@
 "cidades": [
 "São José da Barra",
 "Barbacena",
+"Brasília de Minas",
 "Ervália",
 "Viçosa",
 "Espera Feliz"
@@ -40995,7 +41496,7 @@
 "emprego"
 ],
 "titulo": "Produção de Biscoitos e Bolachas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-producao-de-carvao-c-79527d91.html": {
 "cidades": [],
@@ -41130,6 +41631,7 @@
 },
 "curso-producao-de-geleia-real-e-rainha-c-e34645b6.html": {
 "cidades": [
+"Palmópolis",
 "Cambuí"
 ],
 "desde": "2026-11-30",
@@ -41145,7 +41647,9 @@
 "ultimo": "2026-12-08"
 },
 "curso-producao-de-geleias-e-doces-c-70aad0c1.html": {
-"cidades": [],
+"cidades": [
+"Douradina"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-70aad0c1",
@@ -41156,7 +41660,7 @@
 "emprego"
 ],
 "titulo": "Produção de Geleias e Doces",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-08"
 },
 "curso-producao-de-hortalicas-basico-c-4ebc28f5.html": {
 "cidades": [],
@@ -41344,7 +41848,7 @@
 "emprego"
 ],
 "titulo": "Produção de queijos, doces e bebidas lácteas",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-producao-de-sementes-e-mudas-de-especies-florestais-nativas-c-32f40a3e.html": {
 "cidades": [],
@@ -41933,7 +42437,7 @@
 "tecnologia"
 ],
 "titulo": "Programação com Python",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-programacao-de-clp-em-linguagem-ladder-c-7dd16d3c.html": {
 "cidades": [
@@ -42159,9 +42663,7 @@
 "curso-programador-back-end-c-ab0439de.html": {
 "cidades": [
 "Rio de Janeiro",
-"Macaé",
 "Nova Friburgo",
-"Volta Redonda",
 "São Gonçalo"
 ],
 "desde": "2026-11-30",
@@ -42441,7 +42943,7 @@
 "direitos"
 ],
 "titulo": "Promoção e Defesa dos Direitos das Pessoas LGBTQIA+",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-prospeccao-de-clientes-identifique-seus-clientes-potenciais-c-8797eb26.html": {
 "cidades": [
@@ -42484,7 +42986,7 @@
 "direitos"
 ],
 "titulo": "Proteção a Direitos Humanos: Prevenção e Proibição da Tortura",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-protecao-de-dados-c-a1bac1a0.html": {
 "cidades": [],
@@ -42574,7 +43076,7 @@
 "emprego"
 ],
 "titulo": "Pulverizador Autopropelido",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-pulverizador-costal-c-046f6193.html": {
 "cidades": [],
@@ -42618,7 +43120,7 @@
 "emprego"
 ],
 "titulo": "Pulverizador Tratorizado de Barras",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-pulverizadores-c-5cd0fbb6.html": {
 "cidades": [],
@@ -42754,7 +43256,8 @@
 },
 "curso-qualidade-do-leite-c-39349cad.html": {
 "cidades": [
-"Luz"
+"Luz",
+"Paula Cândido"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -42863,7 +43366,7 @@
 "emprego"
 ],
 "titulo": "Qualidade no Atendimento ao Turista",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-quando-e-como-captar-recursos-para-negocios-criativos-c-d5590029.html": {
 "cidades": [],
@@ -43211,7 +43714,6 @@
 },
 "curso-receitas-com-milho-c-a3b44770.html": {
 "cidades": [
-"Irati",
 "Quedas do Iguaçu",
 "Faxinal"
 ],
@@ -43225,7 +43727,7 @@
 "emprego"
 ],
 "titulo": "Receitas com Milho",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-receitas-sem-gluten-e-lactose-c-ba9c3f15.html": {
 "cidades": [
@@ -43241,7 +43743,7 @@
 "emprego"
 ],
 "titulo": "Receitas sem Glúten e Lactose",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-recepcao-e-atendimento-em-meios-de-hospedagem-c-a6636311.html": {
 "cidades": [
@@ -43273,6 +43775,22 @@
 ],
 "titulo": "Recepção e Reserva na Hotelaria",
 "ultimo": "2026-11-24"
+},
+"curso-recepcionista-c-2069e764.html": {
+"cidades": [
+"Ananindeua"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-2069e764",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Recepcionista",
+"ultimo": "2026-12-08"
 },
 "curso-recepcionista-c-4bb02c92.html": {
 "cidades": [
@@ -43659,7 +44177,7 @@
 "mudar"
 ],
 "titulo": "Regulação da Preocupação e da Ansiedade",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-regulacao-da-transformacao-digital-c-bd436f03.html": {
 "cidades": [],
@@ -43957,7 +44475,7 @@
 "emprego"
 ],
 "titulo": "Resiliência",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-resolucao-de-conflitos-e-negociacao-c-0667d64d.html": {
 "cidades": [],
@@ -44050,7 +44568,8 @@
 },
 "curso-retroescavadeira-nr-31-12-c-fa3688f3.html": {
 "cidades": [
-"Laranjeiras do Sul"
+"Laranjeiras do Sul",
+"Cruz Machado"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -44062,7 +44581,7 @@
 "emprego"
 ],
 "titulo": "Retroescavadeira | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-rh-agil-inovacao-para-a-gestao-estrategica-de-pessoas-c-e4fbcce0.html": {
 "cidades": [
@@ -44127,7 +44646,7 @@
 "emprego"
 ],
 "titulo": "Roçadeira | Operação e Manutenção | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-rochagem-uso-do-po-de-rocha-na-agricultura-c-c540b31a.html": {
 "cidades": [],
@@ -44236,7 +44755,7 @@
 "emprego"
 ],
 "titulo": "Salgadeiro",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-salgados-para-festas-c-b4ebf76b.html": {
 "cidades": [
@@ -44407,7 +44926,8 @@
 },
 "curso-saude-da-mulher-c-a2a746fe.html": {
 "cidades": [
-"Machacalis"
+"Machacalis",
+"Rubim"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -44667,7 +45187,7 @@
 "materias"
 ],
 "titulo": "Scratch, suas extensões e computação física",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-see-abre-processo-seletivo-com-mais-de-8-mil-vagas-para-curs-c-aad0b98e.html": {
 "cidades": [],
@@ -44710,7 +45230,7 @@
 "tecnologia"
 ],
 "titulo": "Segurança da Informação para Todos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-seguranca-digital-c-c4a2b1b1.html": {
 "cidades": [],
@@ -44787,11 +45307,12 @@
 "direitos"
 ],
 "titulo": "Segurança e Saúde do Trabalho no Contexto do Teletrabalho",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-seguranca-espaco-confinado-supervisor-c-00be72f0.html": {
 "cidades": [
-"Unaí"
+"Unaí",
+"Paracatu"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -44858,7 +45379,7 @@
 "emprego"
 ],
 "titulo": "Segurança no Trabalho em Altura Florestal | NR 35",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-seguranca-no-trabalho-em-altura-nr-35-c-ff459d65.html": {
 "cidades": [],
@@ -45073,8 +45594,8 @@
 "curso-seguranca-trabalho-em-altura-c-ba544cd7.html": {
 "cidades": [
 "Perdizes",
-"Divinópolis",
 "Carmo da Cachoeira",
+"Divinópolis",
 "Sacramento",
 "Patrocínio",
 "Santo Antônio do Amparo",
@@ -45113,7 +45634,7 @@
 "emprego"
 ],
 "titulo": "Seguro Rural | Apólice e Regras na Prática",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-seguro-rural-c-1850150a.html": {
 "cidades": [],
@@ -45143,7 +45664,7 @@
 "emprego"
 ],
 "titulo": "Seguro Rural | Gestão de Riscos e Estratégias de Proteção",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-seguro-rural-protecao-e-vantagens-para-quem-produz-c-61f679d9.html": {
 "cidades": [],
@@ -45266,7 +45787,6 @@
 },
 "curso-serralheiro-de-ferro-c-7586066a.html": {
 "cidades": [
-"Niterói",
 "Rio de Janeiro"
 ],
 "desde": "2026-11-30",
@@ -45688,7 +46208,7 @@
 "emprego"
 ],
 "titulo": "Soft Skills na Transformação Digital",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-softskills-competencias-para-o-profissional-da-industria-4-0-c-00692568.html": {
 "cidades": [
@@ -45738,10 +46258,10 @@
 "Rio Paranaíba",
 "Rio Pardo de Minas",
 "Bom Jesus do Galho",
-"Jaboticatubas",
-"Carmo da Cachoeira",
-"Cabeceira Grande",
-"Miraí"
+"Cachoeira de Pajeú",
+"Cristália",
+"Paula Cândido",
+"Jaboticatubas"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -45791,6 +46311,8 @@
 "curso-soldador-de-aco-carbono-eletrodo-revestido-4g-c-9dfb95e5.html": {
 "cidades": [
 "Rio de Janeiro",
+"Niterói",
+"Resende",
 "Barra Mansa"
 ],
 "desde": "2026-11-30",
@@ -45835,6 +46357,22 @@
 "emprego"
 ],
 "titulo": "Soldador de Aço Carbono MAG 4G",
+"ultimo": "2026-12-08"
+},
+"curso-soldador-de-aco-carbono-mag-6g-c-e83e7c3f.html": {
+"cidades": [
+"Resende"
+],
+"desde": "2026-12-08",
+"entidade": "Firjan SENAI (Gratuidade Regimental)",
+"id": "C-e83e7c3f",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador de Aço Carbono Mag 6g",
 "ultimo": "2026-12-08"
 },
 "curso-soldador-de-aco-carbono-tig-6g-c-7e1b95e6.html": {
@@ -45963,7 +46501,7 @@
 "tecnologia"
 ],
 "titulo": "Soluções de IA no GitHub",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-solucoes-de-inteligencia-artificial-generativa-utilizando-se-c-c6ae3824.html": {
 "cidades": [
@@ -46057,7 +46595,7 @@
 "emprego"
 ],
 "titulo": "Storytelling com Dados para Comunicação Profissional de Sucesso",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-storytelling-como-ferramenta-de-negocios-c-1eca44ea.html": {
 "cidades": [],
@@ -46314,7 +46852,8 @@
 },
 "curso-tanque-escavado-c-1fe6ba77.html": {
 "cidades": [
-"Tarumirim"
+"Tarumirim",
+"Jaíba"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -46816,7 +47355,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de negociação",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-tecnicas-de-otimizacao-das-pastagens-e-do-pastejo-c-af3e85ac.html": {
 "cidades": [],
@@ -46938,6 +47477,22 @@
 ],
 "titulo": "Técnicas de Recepção e Secretariado",
 "ultimo": "2026-11-27"
+},
+"curso-tecnicas-de-recepcao-em-meios-de-hospedagem-c-778994c3.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-778994c3",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Recepção em Meios de Hospedagem",
+"ultimo": "2026-12-08"
 },
 "curso-tecnicas-de-velas-artesanais-c-a6487096.html": {
 "cidades": [
@@ -47494,7 +48049,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Administração",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-tecnico-em-administracao-c-a38ab106.html": {
 "cidades": [
@@ -49071,7 +49626,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Massoterapia",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-tecnico-em-mecanica-concomitante-para-quem-esta-no-ensino-me-c-273e7a5a.html": {
 "cidades": [
@@ -50018,7 +50573,7 @@
 "emprego"
 ],
 "titulo": "Tecnologia de Aplicação | Inspeção Periódica de Pulverizadores",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-tecnologia-para-uso-eficiente-da-agua-no-campo-c-4026bfb3.html": {
 "cidades": [],
@@ -50094,7 +50649,7 @@
 "materias"
 ],
 "titulo": "Teletrabalho e Educação a Distância",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-temas-da-sociologia-brasileira-c-4e72a8a2.html": {
 "cidades": [],
@@ -50484,7 +51039,8 @@
 "curso-trabalhador-da-mecanizacao-agricola-gps-e-aplicativos-de-loc-c-028115f1.html": {
 "cidades": [
 "Salinas",
-"Berizal"
+"Berizal",
+"Pai Pedro"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -50514,7 +51070,8 @@
 },
 "curso-trabalhador-da-suinocultura-basica-c-d5f8e980.html": {
 "cidades": [
-"Josenópolis"
+"Josenópolis",
+"São Francisco"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -50579,6 +51136,7 @@
 "cidades": [
 "Malacacheta",
 "Santo Antônio do Jacinto",
+"Caratinga",
 "Conselheiro Pena",
 "Jequeri",
 "Espera Feliz"
@@ -50702,7 +51260,7 @@
 "emprego"
 ],
 "titulo": "Trabalho em Altura | NR 35",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-trabalho-em-espaco-confinado-nr-33-trabalhador-e-vigia-c-43941529.html": {
 "cidades": [
@@ -50725,7 +51283,7 @@
 "emprego"
 ],
 "titulo": "Trabalho em Espaço Confinado | NR 33 | Trabalhador e Vigia",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-trabalhos-a-quente-aplicados-a-nr31-c-47a82508.html": {
 "cidades": [],
@@ -50926,7 +51484,7 @@
 "emprego"
 ],
 "titulo": "Transporte de Cargas Indivisíveis",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-tratamento-de-bambu-por-substituicao-de-seiva-c-3744e413.html": {
 "cidades": [],
@@ -51063,7 +51621,7 @@
 "emprego"
 ],
 "titulo": "Tratorista | NR 31.12",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-treinamento-e-desenvolvimento-de-pessoas-c-797e1959.html": {
 "cidades": [
@@ -51197,6 +51755,22 @@
 "titulo": "Turismo Gastronômico: Experiências Culinárias em Viagens",
 "ultimo": "2026-12-05"
 },
+"curso-turismo-local-a-gastronomia-como-atrativo-turistico-c-cc2c8202.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2026-12-08",
+"entidade": "Senac Pará (Programa Senac de Gratuidade)",
+"id": "C-cc2c8202",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Turismo Local: a Gastronomia Como Atrativo Turístico",
+"ultimo": "2026-12-08"
+},
 "curso-turismo-pedagogico-c-e3f97510.html": {
 "cidades": [
 "Vitória"
@@ -51261,7 +51835,7 @@
 "negocio"
 ],
 "titulo": "Turismo Rural | Gestão de Negócios",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-turismo-rural-hospedagem-c-de4c0b2f.html": {
 "cidades": [],
@@ -51320,7 +51894,7 @@
 "emprego"
 ],
 "titulo": "Turismo Rural | Paisagismo e Decoração",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-turismo-rural-planejamento-e-implantacao-de-negocios-c-ede829c4.html": {
 "cidades": [],
@@ -51352,7 +51926,7 @@
 "emprego"
 ],
 "titulo": "Turismo Rural | Recepção",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-08"
 },
 "curso-turismo-rural-valorizacao-e-atratividade-da-gastronomia-loca-c-199d6ded.html": {
 "cidades": [
@@ -51595,7 +52169,8 @@
 "curso-vaqueiro-cria-e-recria-de-bezerras-praticas-zootecnicas-e-sa-c-83f0460f.html": {
 "cidades": [
 "Bocaiúva",
-"Montes Claros"
+"Montes Claros",
+"São Roque de Minas"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -51775,7 +52350,7 @@
 "profissao"
 ],
 "titulo": "Visão Geral da IA no Azure",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-visao-geral-das-relacoes-de-trabalho-c-38559705.html": {
 "cidades": [],
@@ -51937,7 +52512,7 @@
 "emprego"
 ],
 "titulo": "Word 2016 (do básico ao avançado) - Trilhas de conhecimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-word-basico-c-c76c1b9a.html": {
 "cidades": [],
@@ -51994,7 +52569,7 @@
 "emprego"
 ],
 "titulo": "Word na Prática",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-09"
 },
 "curso-workshop-preparo-de-massas-e-molhos-c-2a4ccc7e.html": {
 "cidades": [

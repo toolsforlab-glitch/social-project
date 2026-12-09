@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-952687747@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Assistente Administrativo
+DESCRIPTION:SENAC - Núcleo de Educação Profissional de Capanema Endereço: Rua D. Pedro II\, nº 445\, Bairro: Centro – Capanema/PA.\, Capanema. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/capanema/7/78936325#assistente-administrativo-2027-01-12
+URL:https://www.pa.senac.br/psg/selecao/detalhar/capanema/7/78936325#assistente-administrativo-2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente Administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1423314169@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Padeiro
+DESCRIPTION:SENAI Campos\, Campos dos Goytacazes. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#padeiro-2027-02-15-tarde-senai-campos
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#padeiro-2027-02-15-tarde-senai-campos
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Padeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

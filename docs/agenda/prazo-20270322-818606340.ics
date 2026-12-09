@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270322-818606340@cursos-gratuitos
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Último dia de inscrição: Cortador de Produtos do Vestuário
+DESCRIPTION:SENAI Friburgo - Espaço da Moda\, Nova Friburgo. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#cortador-de-produtos-do-vestuario-2027-03-22-manha-senai-friburgo-espaco-da-moda
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#cortador-de-produtos-do-vestuario-2027-03-22-manha-senai-friburgo-espaco-da-moda
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cortador de Produtos do Vestuário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

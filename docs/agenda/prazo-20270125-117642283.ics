@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-117642283@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Soldador de Aço Carbono MAG 4G
+DESCRIPTION:SENAI Vila Isabel\, Rio de Janeiro. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#soldador-de-aco-carbono-mag-4g-2027-01-25-manha-senai-vila-isabel
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#soldador-de-aco-carbono-mag-4g-2027-01-25-manha-senai-vila-isabel
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Soldador de Aço Carbono MAG 4G
+END:VALARM
+END:VEVENT
+END:VCALENDAR

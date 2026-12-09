@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261213-1831249842@cursos-gratuitos
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Último dia de inscrição: Manicure e Pedicure
+DESCRIPTION:SENAC - Centro de Educação Profissional de Ananindeua. Endereço: Rodovia BR 316\, Km 04 S/Nº\, Ananindeua. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/ananindeua/12/502553447#manicure-e-pedicure-2027-01-18
+URL:https://www.pa.senac.br/psg/selecao/detalhar/ananindeua/12/502553447#manicure-e-pedicure-2027-01-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

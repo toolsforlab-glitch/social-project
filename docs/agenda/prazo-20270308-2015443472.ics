@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270308-2015443472@cursos-gratuitos
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Último dia de inscrição: Web Designer UI e UX
+DESCRIPTION:SENAI Maracanã\, Rio de Janeiro. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#web-designer-ui-e-ux-2027-03-08-manha-senai-maracana
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#web-designer-ui-e-ux-2027-03-08-manha-senai-maracana
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Web Designer UI e UX
+END:VALARM
+END:VEVENT
+END:VCALENDAR

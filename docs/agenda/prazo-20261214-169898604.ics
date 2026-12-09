@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-169898604@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: IFTO oferece curso gratuito e 100% on-line sobre inteligência artificial na educação
+DESCRIPTION:Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao
+URL:https://www.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: IFTO oferece curso gratuito e 100% on-line sobre inteligência artificial na educação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270316-82761962@cursos-gratuitos
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Último dia de inscrição: Mecânico de Motocicletas
+DESCRIPTION:SENAI RDL - Região dos Lagos\, São Pedro da Aldeia. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#mecanico-de-motocicletas-2027-03-16-noite-senai-rdl-regiao-dos-lagos
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#mecanico-de-motocicletas-2027-03-16-noite-senai-rdl-regiao-dos-lagos
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mecânico de Motocicletas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

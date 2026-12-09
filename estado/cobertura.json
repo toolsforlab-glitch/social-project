@@ -14,7 +14,7 @@
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 55
+   "cursos_presenciais": 53
   },
   {
    "posicao": 3,
@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 6,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 25
   },
   {
    "posicao": 13,
@@ -126,7 +126,7 @@
    "cidade": "São Gonçalo",
    "uf": "RJ",
    "populacao": 896744,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 16
   },
   {
    "posicao": 19,
@@ -154,14 +154,14 @@
    "cidade": "Duque de Caxias",
    "uf": "RJ",
    "populacao": 808161,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 23,
    "cidade": "Nova Iguaçu",
    "uf": "RJ",
    "populacao": 785867,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 11
   },
   {
    "posicao": 24,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 5
   },
   {
    "posicao": 40,
@@ -294,7 +294,7 @@
    "cidade": "Campos dos Goytacazes",
    "uf": "RJ",
    "populacao": 483540,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 43,
@@ -308,7 +308,7 @@
    "cidade": "Niterói",
    "uf": "RJ",
    "populacao": 481749,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 18
   },
   {
    "posicao": 45,
@@ -322,7 +322,7 @@
    "cidade": "Ananindeua",
    "uf": "PA",
    "populacao": 478778,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 3
   },
   {
    "posicao": 47,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 23
   },
   {
    "posicao": 83,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 5
   },
   {
    "posicao": 92,
@@ -693,7 +693,7 @@
    "cidade": "Petrópolis",
    "uf": "RJ",
    "populacao": 278881,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 9
   },
   {
    "posicao": 100,

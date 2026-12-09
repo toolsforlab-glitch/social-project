@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-545749710@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Formação Técnica em Cozinha
+DESCRIPTION:SENAC - Centro de Educação Profissional de Parauapebas Endereço: Rua E\, nº 108 - Cidade nova - Parauapebas\, Parauapebas. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/parauapebas/2/512534857#formacao-tecnica-em-cozinha-2027-01-18
+URL:https://www.pa.senac.br/psg/selecao/detalhar/parauapebas/2/512534857#formacao-tecnica-em-cozinha-2027-01-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formação Técnica em Cozinha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

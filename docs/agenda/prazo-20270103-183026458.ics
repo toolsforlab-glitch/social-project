@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-183026458@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Turismo Local: a Gastronomia Como Atrativo Turístico
+DESCRIPTION:Coordenadoria Estratégica de Educação Profissional - CEEP Endereço: Av. Serzedelo Corrêa\, n. 279 – Nazaré\, Belém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/belem/3/9737199#turismo-local-a-gastronomia-como-atrativo-turistico-2027-01-11
+URL:https://www.pa.senac.br/psg/selecao/detalhar/belem/3/9737199#turismo-local-a-gastronomia-como-atrativo-turistico-2027-01-11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Turismo Local: a Gastronomia Como Atrativo Turístico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

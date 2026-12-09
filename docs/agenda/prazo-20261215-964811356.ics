@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-964811356@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Maquiagem para Pele Negra
+DESCRIPTION:SENAC - Centro de Educação Profissional “JESSÉ PINTO FREIRE” Endereço: Avenida Rui Barbosa nº 1007 - Centro - Santarém\, Santarém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/santarem/5/832#maquiagem-para-pele-negra-2027-01-18
+URL:https://www.pa.senac.br/psg/selecao/detalhar/santarem/5/832#maquiagem-para-pele-negra-2027-01-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiagem para Pele Negra
+END:VALARM
+END:VEVENT
+END:VCALENDAR

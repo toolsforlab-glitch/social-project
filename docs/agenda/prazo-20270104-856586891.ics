@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-856586891@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Soldador de Aço Carbono Eletrodo Revestido 6G
+DESCRIPTION:SENAI Campos\, Campos dos Goytacazes. Inscreva-se até hoje. Confirme na página oficial: https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#soldador-de-aco-carbono-eletrodo-revesti-2027-01-04-tarde-senai-campos
+URL:https://firjansenai.com.br/sites/default/files/2026-12/OFERTAS%201%20EDITAL%20QP_Gratuidade_REV.2_atual.%2003.12.2026.pdf#soldador-de-aco-carbono-eletrodo-revesti-2027-01-04-tarde-senai-campos
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Soldador de Aço Carbono Eletrodo Revestido 6G
+END:VALARM
+END:VEVENT
+END:VCALENDAR

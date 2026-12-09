@@ -427,7 +427,7 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .levar-titulo { font-weight:700; margin:.4rem 0 .1rem; }
 .levar label { cursor:pointer; }
 a.mapa, a.whatsapp-eu { white-space:nowrap; }
-.partilhar { margin:.5rem 0 0; }
+.partilhar { margin:.5rem 0 0; font-size: 1rem; }  /* mesmo tamanho de «Ver outras turmas na página oficial» (9/12/2026) */
 button.ouvir { font:inherit; font-size:.9rem; padding:.15rem .7rem; border:1px solid currentColor; border-radius:1rem; background:transparent; color:inherit; cursor:pointer; margin:.1rem 0 .3rem; }
 button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 

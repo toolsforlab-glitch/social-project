@@ -477,6 +477,7 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .entrada-lugar { margin: 0 0 1rem; line-height: 2.2; }
 .entrada-lugar[hidden] { display: none; }
 .entrada-lugar .botao { margin-right: .4rem; }
+.entrada-lugar .discreto { white-space: nowrap; }
 .frase-topo label { font-size: 1rem; margin-bottom: .4rem; }
 .entrada-guia { font-size: 1.1rem; margin: 0 0 1rem; }
 .entrada-numeros-baixo { font-size: .98rem; color: var(--tinta-suave); margin: 0 0 1rem; }

@@ -1042,14 +1042,15 @@
       var todos = semFuturos(d.cursos).filter(function (c) {
         return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c);
       });
-      // Mesma contagem da entrada da busca (resumo-busca.json) e da lista: um curso conta 1, e on-line é todo curso
-      // on-line, também os que só aceitam moradores de um estado (9/12/2026, pedido do responsável: os números da
-      // entrada e desta página não batiam). Antes contava cada turma aberta e tratava o on-line de um estado como
-      // presencial. As turmas aparecem agora como detalhe («somando as turmas…»); o mapa por estado continua por turma.
-      var total = todos.length;
-      var online = todos.filter(function (c) { return c.modalidade === "online"; }).length;
-      var cert = todos.filter(function (c) { return c.certificado === "gratuito"; }).length;
-      var opcoesTotal = todos.reduce(function (n, c) { return n + opcoesAbertas(c); }, 0);
+      // Oportunidades: cada turma aberta conta 1; curso sem turmas conta 1 (ou as turmas que reúne). É a mesma conta da
+      // entrada da busca (resumo-busca.json, construir_site.py/gravar_resumo_busca). On-line é todo curso on-line, também
+      // o que só aceita moradores de um estado (9/12/2026, pedido do responsável: números iguais, nas unidades maiores;
+      // antes o on-line de um estado contava como presencial).
+      var soma = function (lista) { return lista.reduce(function (n, c) { return n + opcoesAbertas(c); }, 0); };
+      var resultados = todos.length;
+      var total = soma(todos);
+      var online = soma(todos.filter(function (c) { return c.modalidade === "online"; }));
+      var cert = soma(todos.filter(function (c) { return c.certificado === "gratuito"; }));
       // uma casa decimal, para uma faixa com cursos nunca aparecer como 0% (pedido do responsável, 27/11/2026)
       var pct = function (n) {
         if (!total || !n) return "0%";
@@ -1058,17 +1059,16 @@
       };
       var quando = d.atualizado ? dataBonita(d.atualizado.slice(0, 10)) + ", às " + d.atualizado.slice(11, 16) : "";
       el("numeros-data").textContent = "Lista atualizada em " + quando + " (horário de Brasília).";
-      el("numeros-cartoes").innerHTML = [[total, "cursos e oficinas gratuitos com inscrições abertas"], [total - online, "presenciais (" + pct(total - online) + ")"],
+      el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " cursos e oficinas)"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")"], [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span></div>";
-      }).join("") + (opcoesTotal > total ? '<p class="discreto numeros-turmas">Somando as turmas de cada curso, são ' +
-        opcoesTotal.toLocaleString("pt-BR") + " opções com inscrições abertas.</p>" : "");
+      }).join("");
       var limites = FAIXAS_DURACAO.filter(function (x) { return x[0] !== "longo" && x[0] !== "sem"; });
       var faixas = limites.map(function (x) { return [x[1], 0]; }).concat([["Não informada", 0]]);
       todos.forEach(function (c) {
         var h = horas(c), i = limites.length;
         if (h !== null) limites.forEach(function (x, k) { if (h > x[2] && h <= x[3]) i = k; });
-        faixas[i][1] += 1;  // por curso, como o resumo acima (9/12/2026)
+        faixas[i][1] += opcoesAbertas(c);
       });
       el("numeros-duracao").innerHTML = faixas.map(function (f) {
         // o fundo da barra é o total (100%); a parte azul é a parcela desta faixa (pedido do responsável, 25/11/2026)
@@ -2292,7 +2292,12 @@
           return '<option value="' + esc(e.id) + '">' + esc(e.nome) + (n ? " (" + n.toLocaleString("pt-BR") + (n === 1 ? " curso presencial)" : " cursos presenciais)") : "") + "</option>";
         }).join("");
         if (r && r.cursos) {
-          el("entrada-numeros").innerHTML = "<strong>" + r.cursos.toLocaleString("pt-BR") + " cursos e oficinas gratuitos</strong> com inscrições abertas: " +
+          // nas mesmas unidades da página Números: oportunidades (turmas abertas), em N cursos e oficinas (9/12/2026)
+          el("entrada-numeros").innerHTML = r.oportunidades ? "<strong>" + r.oportunidades.toLocaleString("pt-BR") + " oportunidades gratuitas</strong> com inscrições abertas, em " +
+            r.cursos.toLocaleString("pt-BR") + " cursos e oficinas: " + r.oportunidades_presenciais.toLocaleString("pt-BR") + " presenciais, em " +
+            r.cidades.toLocaleString("pt-BR") + " cidades, e " + r.oportunidades_online.toLocaleString("pt-BR") + " on-line. " +
+            r.oportunidades_certificado.toLocaleString("pt-BR") + " dão certificado gratuito."
+            : "<strong>" + r.cursos.toLocaleString("pt-BR") + " cursos e oficinas gratuitos</strong> com inscrições abertas: " +
             r.presenciais.toLocaleString("pt-BR") + " presenciais, com turmas em " + r.cidades.toLocaleString("pt-BR") + " cidades, e " +
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
         }

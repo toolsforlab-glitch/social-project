@@ -419,7 +419,38 @@ def gravar_resumo_busca(cursos, atualizado):
     """Números da entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os
     passos e estes números, e a lista completa (cursos-web.json, vários MB) só é baixada quando a pessoa escolhe
     alguma coisa. Ficheiro de poucos KB: totais e cursos presenciais por estado."""
-    vis = [c for c in cursos if not c.get("so_futuro")]
+    # Mesma contagem da página Números (app.js/numeros, opcoesAbertas e janelaCurso): cada turma aberta é uma
+    # oportunidade; curso sem turmas conta 1 (ou as turmas que reúne). On-line é todo curso on-line, também o que só
+    # aceita moradores de um estado (9/12/2026, pedido do responsável: números iguais nos dois lugares, nas unidades maiores).
+    h = janela.hoje()
+
+    def opcoes(c):
+        turmas = c.get("turmas") or []
+        if not turmas:
+            return c.get("turmas_abertas") or 1
+        n = 0
+        for t in turmas:
+            prazo, inicio = str(t.get("prazo") or ""), str(t.get("inicio") or "")
+            if (prazo < h) if prazo else (inicio and inicio <= h):
+                continue
+            if t.get("por_abrir") and not t.get("abertura"):
+                continue
+            ini = (str(t.get("abertura") or "") if t.get("por_abrir") else "") or h
+            fim = prazo or inicio or "9999-12-31"
+            if ini <= h and fim >= h:
+                n += 1
+        return n
+
+    def na_janela(c):
+        if c.get("turmas"):
+            return opcoes(c) > 0
+        ab = str(c.get("abertura") or "")
+        if ab and ab > h:
+            return (datetime.date.fromisoformat(ab[:10]) - datetime.date.fromisoformat(h)).days <= 60  # DIAS_POR_ABRIR
+        fim = str(c.get("inscricoes_ate") or "") or "9999-12-31"
+        return fim >= h
+
+    vis = [c for c in cursos if not c.get("so_futuro") and na_janela(c)]
     pres = [c for c in vis if c.get("modalidade") != "online"]
     por_estado, cidades = {}, set()
     for c in pres:
@@ -430,9 +461,13 @@ def gravar_resumo_busca(cursos, atualizado):
                 cidades.add((c.get("local"), t["cidade"]))
         if c.get("cidade"):
             cidades.add((c.get("local"), c["cidade"]))
+    op_total = sum(opcoes(c) for c in vis)
+    op_online = sum(opcoes(c) for c in vis if c.get("modalidade") == "online")
     out = {"atualizado": atualizado, "cursos": len(vis), "presenciais": len(pres),
            "online": len(vis) - len(pres), "cidades": len(cidades), "estados": len(por_estado),
            "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
+           "oportunidades": op_total, "oportunidades_presenciais": op_total - op_online, "oportunidades_online": op_online,
+           "oportunidades_certificado": sum(opcoes(c) for c in vis if c.get("certificado") == "gratuito"),
            "por_estado": por_estado, "terminam": terminam_em_breve(vis)}
     with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

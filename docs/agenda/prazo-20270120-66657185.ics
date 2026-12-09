@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270120-66657185@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último dia de inscrição: Boas Práticas para Serviços de Alimentação
+DESCRIPTION:Senac Curitiba - Centro\, Bocaiúva do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700156
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700156
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Boas Práticas para Serviços de Alimentação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-651697440@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Montador de Andaimes – IFSul Sapucaia do Sul (Programa Autonomia e Renda Petrobras)
+DESCRIPTION:Sapucaia do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.faifsul.org/manager/uploads/editaisfiles/edital-faifsul-n-175-2026-a-r-201.pdf
+URL:https://www.faifsul.org/manager/uploads/editaisfiles/edital-faifsul-n-175-2026-a-r-201.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Montador de Andaimes – IFSul Sapucaia do Sul (Programa Autonomia e Renda Petrobras)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

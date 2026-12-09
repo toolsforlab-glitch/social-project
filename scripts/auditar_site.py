@@ -48,6 +48,15 @@ def auditar(docs):
         elif est == "futuro" and not c.get("so_futuro"):
             graves["curso só com inscrições por abrir mostrado como aberto"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
 
+    # aviso público que não é frase (9/12/2026: a coluna «Turmas abertas (cartão geral)» tinha sido renomeada para
+    # «Aviso no site» e 7 cursos mostraram um número como aviso; a contagem M12 sumiu da página Números)
+    for c in dados:
+        av = str(c.get("aviso") or "").strip()
+        if av and (len(av) < 20 or re.fullmatch(r"[\d.,\s]+", av)):
+            graves["aviso no site que não é uma frase (coluna da planilha trocada?)"].append(f"{c.get('id')} «{av[:30]}»")
+    if not any(c.get("turmas_abertas") for c in dados):
+        avisos["nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)"].append("cursos.json")
+
     # links de entrada de cada página
     entrada = collections.Counter()
     for f, t in paginas.items():

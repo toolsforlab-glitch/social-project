@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/tmp_teste/sonda3.py
+      - run: python3 scripts/tmp_teste/sonda4.py

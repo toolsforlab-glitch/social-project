@@ -844,6 +844,7 @@
   function irParaFrase(frase, locais) {
     var limpa = String(frase || "").trim().slice(0, 120);
     if (!limpa) return;
+    try { sessionStorage.setItem("ultimaFrase", limpa); } catch (e) {}
     // com o servidor da IA ligado, frases de 3 palavras ou mais vão para a IA (até 5 s); se falhar, valem as regras
     var pedirIA = function () {
       if (!BUSCA_IA_URL || limpa.split(/\s+/).length < 3 || !window.fetch) return Promise.resolve(null);
@@ -2470,9 +2471,21 @@
     // Na entrada não aparece lista nenhuma, então a caixa «Onde você está?» não pode prometer «Todo o Brasil»:
     // mostra «Escolha o estado», como o quadro dos passos, e volta a «Todo o Brasil» quando a lista aparece (8/12/2026)
     function rotuloOnde(texto) { if (onde.options[0] && !onde.options[0].value) onde.options[0].textContent = texto; }
-    function sairDaEntrada() { if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
+    // caixa da frase no topo dos resultados (pedido do responsável, 9/12/2026: depois da busca, a caixa sumia)
+    var fraseTopo = el("frase-topo");
+    if (fraseTopo && FRASE_ATIVA) {
+      if (deFrase) { try { el("frase-topo-texto").value = sessionStorage.getItem("ultimaFrase") || ""; } catch (e) {} }
+      fraseTopo.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        medir("entrada_busca", { escolha: "frase", onde: "topo" });
+        irParaFrase(el("frase-topo-texto").value, site.locais);
+      });
+    }
+    function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
+    function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {
       entrada.hidden = false;
+      mostrarFraseTopo(false);
       rotuloOnde("Escolha o estado");
       if (caixaPerfil) caixaPerfil.hidden = true;
       // no celular, a caixa de filtros já vem aberta na entrada (pedido do responsável, 1/12/2026: evita um clique)

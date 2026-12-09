@@ -96,6 +96,14 @@
 </section>
 <!-- «Este curso é para mim?» saiu da busca a 9/12/2026 (pedido do responsável: confundia). O código e os requisitos
      curtos (c.pm) continuam em app.js e requisitos.py, guardados para uma futura busca por perfil. -->
+<!-- busca por frase: a caixa continua no topo dos resultados, com a frase escrita, para corrigir e buscar de novo (9/12/2026) -->
+<form class="entrada-frase frase-topo" id="frase-topo" hidden>
+  <label for="frase-topo-texto">O que você procura?</label>
+  <div class="entrada-frase-linha">
+    <input type="search" id="frase-topo-texto" maxlength="120" placeholder="Ex.: curso de informática de noite em Salvador">
+    <button type="submit" class="botao">Buscar</button>
+  </div>
+</form>
 <p class="contagem" id="cursos-contagem" aria-live="polite"></p>
 <div class="filtros-ativos" id="cursos-ativos" hidden></div>
 <p class="marca-escolhida" id="cursos-marca" hidden></p>

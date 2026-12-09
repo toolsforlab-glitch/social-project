@@ -80,7 +80,7 @@ export default {
     const bruto = ((dados.content || []).find((c) => c.type === "text") || {}).text || "";
     let r;
     try { r = conferir(JSON.parse(bruto.slice(bruto.indexOf("{"), bruto.lastIndexOf("}") + 1))); }
-    catch (e) { return json({ erro: "resposta inválida" }, 502, origem); }
+    catch (e) { return json({ erro: "resposta inválida", parada: dados.stop_reason || "", inicio: bruto.slice(0, 300) }, 502, origem); }
     ctx.waitUntil(caches.default.put(chave, new Response(JSON.stringify(r), { headers: { "Cache-Control": "max-age=604800", "Content-Type": "application/json" } })));
     return json(r, 200, origem);
   }

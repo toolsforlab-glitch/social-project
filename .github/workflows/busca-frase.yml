@@ -17,6 +17,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: workers/busca-frase
+          wranglerVersion: "4"  # a 3.x ignora o limite por visitante ([[ratelimits]])
           secrets: |
             ANTHROPIC_API_KEY
         env:

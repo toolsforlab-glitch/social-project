@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-565664109@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: Doces para Festas
+DESCRIPTION:Senac Guarapuava\, Candói. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=7&tc=202700034
+URL:https://www.pr.senac.br/cursos/?uep=7&tc=202700034
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doces para Festas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270323-228860105@cursos-gratuitos
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Último dia de inscrição: Prepare e Venda Compotas e Geleias Artesanais
+DESCRIPTION:Senac Guarapuava\, Guarapuava. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=7&tc=202700030
+URL:https://www.pr.senac.br/cursos/?uep=7&tc=202700030
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Prepare e Venda Compotas e Geleias Artesanais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

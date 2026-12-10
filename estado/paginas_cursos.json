@@ -966,7 +966,7 @@
 "emprego"
 ],
 "titulo": "Administrador de Banco de Dados",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-administrador-de-banco-de-dados-c-85857fc6.html": {
 "cidades": [
@@ -2237,6 +2237,22 @@
 "titulo": "Animais Peçonhentos e Venenosos",
 "ultimo": "2026-12-09"
 },
+"curso-aperfeicoamento-de-cortes-em-cabelos-masculinos-c-af8fccab.html": {
+"cidades": [
+"Ivaí"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-af8fccab",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Aperfeiçoamento de Cortes em Cabelos Masculinos",
+"ultimo": "2026-12-10"
+},
 "curso-aperfeicoamento-para-manicure-e-pedicure-c-2e4d5f34.html": {
 "cidades": [
 "Medianeira"
@@ -2541,7 +2557,7 @@
 "negocio"
 ],
 "titulo": "Aplicação de Inteligência Artificial para Negócios",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-aplicacao-de-medicamentos-em-peixes-via-alimentacao-e-imersa-c-d5844245.html": {
 "cidades": [],
@@ -2604,7 +2620,7 @@
 },
 "curso-aplicativos-basicos-em-informatica-ms-office-c-f871cdaa.html": {
 "cidades": [
-"Arapongas",
+"Campo Largo",
 "Medianeira"
 ],
 "desde": "2026-12-02",
@@ -2617,7 +2633,7 @@
 "emprego"
 ],
 "titulo": "Aplicativos Básicos em Informática: Ms Office",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-aplicativos-basicos-em-informatica-ms-office-c-fed016af.html": {
 "cidades": [
@@ -2794,7 +2810,7 @@
 "emprego"
 ],
 "titulo": "Apresentação, Comunicação e Atendimento",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-apresentacao-de-produtos-rurais-c-f794c410.html": {
 "cidades": [],
@@ -3414,7 +3430,7 @@
 "emprego"
 ],
 "titulo": "Artesanato e Decoração Natalina",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-artesanato-em-argila-e-congeneres-c-08cafd36.html": {
 "cidades": [
@@ -3798,7 +3814,7 @@
 "emprego"
 ],
 "titulo": "Artesão de Pintura em Tecido",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-arvores-frutiferas-tratos-culturais-colheita-e-pos-colheita-c-65a426c7.html": {
 "cidades": [
@@ -3887,7 +3903,7 @@
 "emprego"
 ],
 "titulo": "Aspectos Legais do Atendimento ao Cliente",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-assessoria-de-imprensa-c-d96d9d06.html": {
 "cidades": [
@@ -4076,7 +4092,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-assistente-administrativo-c-46c36442.html": {
 "cidades": [
@@ -4893,7 +4909,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-assistente-de-recursos-humanos-c-66025bcc.html": {
 "cidades": [
@@ -5006,7 +5022,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Suporte de TI",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-assistente-de-suporte-e-manutencao-de-computadores-c-70268a63.html": {
 "cidades": [
@@ -5094,6 +5110,7 @@
 "curso-assistente-de-tecnologias-da-informacao-c-828e167a.html": {
 "cidades": [
 "Jacarezinho",
+"Medianeira",
 "Prudentópolis",
 "Francisco Beltrão",
 "Cascavel"
@@ -5108,7 +5125,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-cfb87c4d.html": {
 "cidades": [
@@ -5387,7 +5404,7 @@
 "emprego"
 ],
 "titulo": "Atendimento à Parada Cardiorrespiratória",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-atendimento-a-parada-cardiorrespiratoria-protocolos-e-diretr-c-78bfb230.html": {
 "cidades": [
@@ -5584,7 +5601,7 @@
 "negocio"
 ],
 "titulo": "Atitude Empreendedora",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-atitude-empreendedora-c-dab317a0.html": {
 "cidades": [
@@ -5695,7 +5712,7 @@
 "emprego"
 ],
 "titulo": "Atualização em Maquiagem",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-atualizacao-em-primeiros-socorros-c-dde238bd.html": {
 "cidades": [
@@ -5727,7 +5744,7 @@
 "emprego"
 ],
 "titulo": "Atualização No Tratamento de Feridas e Curativos",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-audiovisual-na-escola-c-1918c71e.html": {
 "cidades": [],
@@ -6107,7 +6124,9 @@
 },
 "curso-auxiliar-de-confeitaria-c-d1b26cfc.html": {
 "cidades": [
-"Curitiba"
+"Rebouças",
+"Cornélio Procópio",
+"Francisco Beltrão"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -6119,7 +6138,23 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Confeitaria",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
+},
+"curso-auxiliar-de-cozinha-c-a00d9ecb.html": {
+"cidades": [
+"Pindamonhangaba"
+],
+"desde": "2026-12-10",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-a00d9ecb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Cozinha",
+"ultimo": "2026-12-10"
 },
 "curso-auxiliar-de-cozinha-c-a00d9ecb.html": {
 "cidades": [
@@ -6139,6 +6174,7 @@
 },
 "curso-auxiliar-de-cozinha-c-a4498252.html": {
 "cidades": [
+"Umuarama",
 "Santo Antônio da Platina",
 "Cascavel"
 ],
@@ -6152,7 +6188,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Cozinha",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-auxiliar-de-cozinha-c-bd799020.html": {
 "cidades": [
@@ -6282,7 +6318,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Padeiro",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-auxiliar-de-plataforma-c-be7dfe99.html": {
 "cidades": [
@@ -6662,7 +6698,7 @@
 "emprego"
 ],
 "titulo": "Bandagem Funcional Elástica No Esporte",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-10"
 },
 "curso-barbeiro-c-05bce087.html": {
 "cidades": [
@@ -6753,6 +6789,8 @@
 },
 "curso-barbeiro-c-fce917e9.html": {
 "cidades": [
+"São Mateus do Sul",
+"Cambará",
 "Curitiba"
 ],
 "desde": "2026-12-02",
@@ -6765,7 +6803,7 @@
 "emprego"
 ],
 "titulo": "Barbeiro",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-barbeiro-programa-municipal-de-qualificacao-pmqer-da-prefeit-c-5c516a2e.html": {
 "cidades": [
@@ -6940,7 +6978,7 @@
 "emprego"
 ],
 "titulo": "Bases da Cozinha",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-basico-de-gps-sistema-de-posicionamento-global-c-585ae80d.html": {
 "cidades": [],
@@ -7098,7 +7136,7 @@
 "emprego"
 ],
 "titulo": "Básico em Trancista",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-basico-em-vinhos-degustacao-harmonizacao-e-servico-c-5d15cfdf.html": {
 "cidades": [
@@ -7674,7 +7712,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas para Serviços de Alimentação",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-boas-praticas-seguranca-de-dados-para-pequenas-empresas-c-e94e5f17.html": {
 "cidades": [],
@@ -8472,7 +8510,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro Assistente",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-cabeleireiro-assistente-c-ad4d0c9c.html": {
 "cidades": [
@@ -8563,7 +8601,11 @@
 },
 "curso-cabeleireiro-c-90527870.html": {
 "cidades": [
-"Curitiba"
+"Irati",
+"União da Vitória",
+"Curitiba",
+"São Mateus do Sul",
+"Santo Antônio da Platina"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -8575,7 +8617,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-cabeleireiro-c-b9207e6a.html": {
 "cidades": [
@@ -9605,7 +9647,7 @@
 "emprego"
 ],
 "titulo": "Chocolate e Doces à Base de Chocolate",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-chocolates-bombons-e-presentes-comestiveis-de-natal-tarde-07-c-57fbb122.html": {
 "cidades": [
@@ -9637,7 +9679,7 @@
 "emprego"
 ],
 "titulo": "Churrasco: Molhos e Acompanhamentos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-ciberseguranca-anatomia-classica-de-um-ciberataque-c-eb37c21d.html": {
 "cidades": [],
@@ -9932,7 +9974,7 @@
 "emprego"
 ],
 "titulo": "Coleta de Exames Laboratoriais",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-3baf8a24.html": {
 "cidades": [
@@ -10212,7 +10254,7 @@
 },
 "curso-comida-natalina-c-967f00fb.html": {
 "cidades": [
-"Jacarezinho"
+"Guarapuava"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -10224,7 +10266,7 @@
 "emprego"
 ],
 "titulo": "Comida Natalina",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-comida-natalina-escola-de-gastronomia-social-mercado-municip-c-172d1d63.html": {
 "cidades": [
@@ -10244,7 +10286,8 @@
 },
 "curso-comidas-de-rua-c-a53adad0.html": {
 "cidades": [
-"Medianeira"
+"Medianeira",
+"Londrina"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -10256,7 +10299,7 @@
 "emprego"
 ],
 "titulo": "Comidas de Rua",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-como-administrar-um-pequeno-negocio-c-785759c8.html": {
 "cidades": [],
@@ -11127,12 +11170,10 @@
 "emprego"
 ],
 "titulo": "Comunicação Assertiva Aplicada a Vendas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-comunicacao-assertiva-c-7d990e29.html": {
 "cidades": [
-"Prudentópolis",
-"Castro",
 "Rebouças",
 "Rio Azul"
 ],
@@ -11146,7 +11187,7 @@
 "emprego"
 ],
 "titulo": "Comunicação Assertiva",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-comunicacao-assertiva-nas-organizacoes-c-e0fb0d10.html": {
 "cidades": [
@@ -11699,7 +11740,7 @@
 "emprego"
 ],
 "titulo": "Confeitaria Fina",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-confeitaria-natalina-c-0e8d7454.html": {
 "cidades": [],
@@ -11749,7 +11790,8 @@
 },
 "curso-confeitaria-natalina-preparo-de-panetones-bolos-e-roscas-c-36a7958e.html": {
 "cidades": [
-"Rio Negro"
+"Rio Negro",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -11761,7 +11803,7 @@
 "emprego"
 ],
 "titulo": "Confeitaria Natalina: Preparo de Panetones, Bolos e Roscas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-confeitaria-para-restaurantes-c-1eb51f08.html": {
 "cidades": [
@@ -11777,7 +11819,7 @@
 "emprego"
 ],
 "titulo": "Confeitaria para Restaurantes",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-confeiteiro-c-61ed0486.html": {
 "cidades": [
@@ -12651,7 +12693,8 @@
 },
 "curso-corte-feminino-e-escova-c-22dfdd7e.html": {
 "cidades": [
-"Curitiba"
+"Curitiba",
+"Cascavel"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -12663,7 +12706,7 @@
 "emprego"
 ],
 "titulo": "Corte Feminino e Escova",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-corte-feminino-e-escova-c-44fb2551.html": {
 "cidades": [
@@ -12826,7 +12869,7 @@
 "emprego"
 ],
 "titulo": "Cosmetologia Aplicada para Cabeleireiro",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-costura-criativa-de-natal-manha-07-12-26-a-18-12-2026-cpfp-a-c-1cb32f21.html": {
 "cidades": [
@@ -13118,6 +13161,22 @@
 "titulo": "Cozinha Árabe",
 "ultimo": "2026-12-01"
 },
+"curso-cozinha-brasileira-c-72f1e8cd.html": {
+"cidades": [
+"Campo Largo"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-72f1e8cd",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cozinha Brasileira",
+"ultimo": "2026-12-10"
+},
 "curso-cozinha-kids-c-f701e220.html": {
 "cidades": [
 "Venda Nova do Imigrante"
@@ -13334,7 +13393,6 @@
 },
 "curso-criacao-de-midias-para-redes-sociais-c-a9a75039.html": {
 "cidades": [
-"Nova Londrina",
 "Francisco Beltrão"
 ],
 "desde": "2026-12-02",
@@ -13347,7 +13405,7 @@
 "emprego"
 ],
 "titulo": "Criação de Mídias para Redes Sociais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-criacao-de-mockups-impressos-e-digitais-c-0e94b366.html": {
 "cidades": [
@@ -13757,7 +13815,10 @@
 },
 "curso-cuidador-de-idoso-c-eb4b4f92.html": {
 "cidades": [
-"Curitiba"
+"Curitiba",
+"Irati",
+"Medianeira",
+"São Mateus do Sul"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -13769,7 +13830,7 @@
 "emprego"
 ],
 "titulo": "Cuidador de Idoso",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-cuidador-de-idoso-c-fd5b7059.html": {
 "cidades": [
@@ -13866,7 +13927,7 @@
 "emprego"
 ],
 "titulo": "Cuidador Infantil",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-cuidados-com-tuberculose-brucelose-e-tripanossomose-em-bovin-c-8be51bc3.html": {
 "cidades": [],
@@ -14006,6 +14067,22 @@
 ],
 "titulo": "Culinária de peixes e frutos do mar",
 "ultimo": "2026-12-02"
+},
+"curso-culinaria-descomplicada-para-iniciantes-c-0ad41034.html": {
+"cidades": [
+"Londrina"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-0ad41034",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Culinária Descomplicada para Iniciantes",
+"ultimo": "2026-12-10"
 },
 "curso-cultivo-de-amora-e-framboesa-c-0d48fec6.html": {
 "cidades": [],
@@ -15815,7 +15892,7 @@
 "emprego"
 ],
 "titulo": "Depilador",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-depilador-c-5c581447.html": {
 "cidades": [
@@ -16351,6 +16428,7 @@
 },
 "curso-desenvolvimento-de-lideres-c-8393ae8d.html": {
 "cidades": [
+"Campo Largo",
 "Medianeira"
 ],
 "desde": "2026-12-02",
@@ -16363,7 +16441,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de Líderes",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-desenvolvimento-de-sistemas-web-css-e-html-c-18ac0a23.html": {
 "cidades": [],
@@ -17400,7 +17478,7 @@
 "emprego"
 ],
 "titulo": "Doceiro",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-doceiro-c-d53f9bef.html": {
 "cidades": [
@@ -17434,6 +17512,23 @@
 "titulo": "Doces e Sobremesas Natalinas (Manhã) 07/12/2026 a 18/12/2026 - CRAISA - CARRETA",
 "ultimo": "2026-12-07"
 },
+"curso-doces-finos-para-festas-c-cffa6b73.html": {
+"cidades": [
+"Ribeirão do Pinhal",
+"Andirá"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-cffa6b73",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Doces Finos para Festas",
+"ultimo": "2026-12-10"
+},
 "curso-doces-finos-preparo-e-decoracao-c-127b0b6b.html": {
 "cidades": [
 "São Paulo",
@@ -17453,7 +17548,9 @@
 },
 "curso-doces-para-festas-c-a2514dc4.html": {
 "cidades": [
-"Curitiba"
+"Candói",
+"Prudentópolis",
+"Francisco Beltrão"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -17465,7 +17562,7 @@
 "emprego"
 ],
 "titulo": "Doces para Festas",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-documentario-projeto-e-producao-c-d2dbde21.html": {
 "cidades": [
@@ -17587,6 +17684,22 @@
 "titulo": "Drenagem Linfática Corporal no Pós - Operatório Imediato",
 "ultimo": "2026-12-10"
 },
+"curso-drenagem-linfatica-manual-c-2feaafab.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-2feaafab",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Drenagem Linfática Manual",
+"ultimo": "2026-12-10"
+},
 "curso-drenagem-linfatica-manual-estetica-e-pos-operatorio-c-da22a4fa.html": {
 "cidades": [
 "São Paulo",
@@ -17621,7 +17734,7 @@
 "emprego"
 ],
 "titulo": "Dress Code Empresarial - Etiqueta Profissional",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-drone-asa-rotativa-manutencao-basica-de-drone-agricola-c-70f55227.html": {
 "cidades": [
@@ -19454,7 +19567,7 @@
 "emprego"
 ],
 "titulo": "Empreender com As Redes Sociais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-empreender-na-pratica-c-b60adf9c.html": {
 "cidades": [],
@@ -20168,7 +20281,8 @@
 },
 "curso-escova-modelagem-dos-cabelos-c-767305a7.html": {
 "cidades": [
-"São Mateus do Sul"
+"São Mateus do Sul",
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -20180,7 +20294,7 @@
 "emprego"
 ],
 "titulo": "Escova - Modelagem dos Cabelos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-escreva-melhor-oficina-de-lingua-portuguesa-c-a2f08d54.html": {
 "cidades": [
@@ -20269,7 +20383,8 @@
 },
 "curso-esmaltacao-em-gel-c-1d541fc7.html": {
 "cidades": [
-"Pinhais"
+"Pinhais",
+"Londrina"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -20281,7 +20396,7 @@
 "emprego"
 ],
 "titulo": "Esmaltação em Gel",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-esocial-na-gestao-de-pessoas-c-856c9932.html": {
 "cidades": [
@@ -22224,7 +22339,7 @@
 "emprego"
 ],
 "titulo": "Ferramenta Colaborativa Canva",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-ferramentas-de-gestao-de-saude-e-seguranca-do-trabalho-c-6be7c786.html": {
 "cidades": [
@@ -22255,6 +22370,22 @@
 ],
 "titulo": "Ferramentas de Gestão (Qualidade): Módulo Inovação",
 "ultimo": "2026-11-28"
+},
+"curso-ferramentas-de-marketing-digital-c-043622ad.html": {
+"cidades": [
+"Londrina"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-043622ad",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Ferramentas de Marketing Digital",
+"ultimo": "2026-12-10"
 },
 "curso-ferramentas-de-marketing-digital-c-31df5511.html": {
 "cidades": [],
@@ -22592,7 +22723,11 @@
 },
 "curso-flex-c-cdabeb9f.html": {
 "cidades": [
-"Curitiba"
+"Arapongas",
+"Santo Antônio da Platina",
+"Curitiba",
+"Prudentópolis",
+"Cascavel"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -22604,7 +22739,7 @@
 "emprego"
 ],
 "titulo": "Flex",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-florestas-plantadas-c-fd3fcf24.html": {
 "cidades": [],
@@ -24474,7 +24609,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-garcom-c-802857fa.html": {
 "cidades": [
@@ -24871,7 +25006,7 @@
 "emprego"
 ],
 "titulo": "Gestão Administrativa em Empresas - PSG",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-gestao-agroindustrial-c-c7a98299.html": {
 "cidades": [],
@@ -25994,7 +26129,11 @@
 },
 "curso-hamburguer-gourmet-c-567c6edf.html": {
 "cidades": [
-"Curitiba"
+"Francisco Beltrão",
+"Campo Largo",
+"Londrina",
+"São José das Palmeiras",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -26006,7 +26145,7 @@
 "emprego"
 ],
 "titulo": "Hambúrguer Gourmet",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-harmonizacao-de-alimentos-e-bebidas-c-719ba369.html": {
 "cidades": [
@@ -27533,7 +27672,6 @@
 "Prudentópolis",
 "Ponta Grossa",
 "Palmas",
-"São Mateus do Sul",
 "Medianeira"
 ],
 "desde": "2026-12-02",
@@ -27547,7 +27685,7 @@
 "digital"
 ],
 "titulo": "Informática Básica - Windows e Pacote Office",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-informatica-basica-word-c-8b52c121.html": {
 "cidades": [
@@ -27646,6 +27784,7 @@
 },
 "curso-informatica-windows-office-internet-e-midias-digitais-c-d3988c6b.html": {
 "cidades": [
+"Cornélio Procópio",
 "União da Vitória"
 ],
 "desde": "2026-12-02",
@@ -27658,7 +27797,7 @@
 "emprego"
 ],
 "titulo": "Informática - Windows, Office, Internet e Mídias Digitais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-infraestrutura-para-eletromobilidade-tecnologias-e-aplicacoe-c-69b265d8.html": {
 "cidades": [
@@ -28378,7 +28517,8 @@
 },
 "curso-instagram-para-negocios-c-0c1394a7.html": {
 "cidades": [
-"Ponta Grossa"
+"Ponta Grossa",
+"Londrina"
 ],
 "desde": "2026-12-03",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -28391,7 +28531,7 @@
 "negocio"
 ],
 "titulo": "Instagram para Negócios",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-instagram-para-produtores-rurais-c-8749b0dd.html": {
 "cidades": [],
@@ -29220,6 +29360,22 @@
 ],
 "titulo": "Inteligência Emocional",
 "ultimo": "2026-12-09"
+},
+"curso-inteligencia-emocional-em-vendas-c-699435ba.html": {
+"cidades": [
+"São João do Triunfo"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-699435ba",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inteligência Emocional em Vendas",
+"ultimo": "2026-12-10"
 },
 "curso-inteligencia-emocional-em-vendas-c-f8d3c6a5.html": {
 "cidades": [
@@ -31247,7 +31403,7 @@
 "emprego"
 ],
 "titulo": "Língua Portuguesa e Cultura Brasileira para Estrangeiros",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-lingua-portuguesa-para-estrangeiros-nivel-basico-c-c39fb018.html": {
 "cidades": [],
@@ -32112,7 +32268,13 @@
 },
 "curso-manicure-e-pedicure-c-eb046089.html": {
 "cidades": [
-"Curitiba"
+"Curitiba",
+"São Mateus do Sul",
+"União da Vitória",
+"Francisco Beltrão",
+"Cascavel",
+"Medianeira",
+"Santo Antônio da Platina"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -32124,7 +32286,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-manipulacao-de-capsulas-em-farmacias-c-f5aeb77a.html": {
 "cidades": [
@@ -32651,6 +32813,7 @@
 },
 "curso-maquiador-c-6e54fe6e.html": {
 "cidades": [
+"Arapongas",
 "Irati",
 "União da Vitória",
 "São Mateus do Sul",
@@ -32666,7 +32829,7 @@
 "emprego"
 ],
 "titulo": "Maquiador",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-maquiador-c-b4e8fad3.html": {
 "cidades": [
@@ -32806,7 +32969,11 @@
 },
 "curso-maquiagem-social-c-e4568c1f.html": {
 "cidades": [
-"Curitiba"
+"Prudentópolis",
+"São Mateus do Sul",
+"Curitiba",
+"São João do Triunfo",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -32818,7 +32985,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Social",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-maracuja-colheita-e-comercializacao-c-6577a5b9.html": {
 "cidades": [
@@ -35168,8 +35335,9 @@
 },
 "curso-modelagem-e-henna-para-sobrancelhas-c-fb4e806e.html": {
 "cidades": [
-"Medianeira",
-"Prudentópolis"
+"Prudentópolis",
+"Londrina",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -35181,7 +35349,7 @@
 "emprego"
 ],
 "titulo": "Modelagem e Henna para Sobrancelhas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-modelagem-plus-size-c-365d393b.html": {
 "cidades": [
@@ -35676,7 +35844,7 @@
 "emprego"
 ],
 "titulo": "Montador e Reparador de Computador",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-montador-e-reparador-de-computadores-c-a6384955.html": {
 "cidades": [
@@ -35708,7 +35876,7 @@
 "emprego"
 ],
 "titulo": "Montagem, Configuração e Manutenção de Computadores",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-montagem-de-painel-e-sanca-em-drywall-c-5336cb65.html": {
 "cidades": [
@@ -35978,7 +36146,7 @@
 "emprego"
 ],
 "titulo": "Ms Excel: Operações Essenciais",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-ms-project-gestao-de-projetos-c-0c33b10b.html": {
 "cidades": [
@@ -40111,7 +40279,7 @@
 "emprego"
 ],
 "titulo": "Pizzaiolo",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-pizzaiolo-c-7e7e0d2d.html": {
 "cidades": [
@@ -41418,7 +41586,7 @@
 "emprego"
 ],
 "titulo": "Práticas de Trabalho da Manicure e Pedicure",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-praticas-de-trabalho-do-cabeleireiro-c-bf2dee59.html": {
 "cidades": [
@@ -41787,7 +41955,7 @@
 "emprego"
 ],
 "titulo": "Preparação de Ovos de Páscoa",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-preparacao-de-ovos-de-pascoa-c-a1a21763.html": {
 "cidades": [
@@ -41836,6 +42004,22 @@
 "titulo": "Preparando alimentos seguros",
 "ultimo": "2026-12-10"
 },
+"curso-prepare-e-venda-compotas-e-geleias-artesanais-c-c84992b3.html": {
+"cidades": [
+"Guarapuava"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-c84992b3",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Prepare e Venda Compotas e Geleias Artesanais",
+"ultimo": "2026-12-10"
+},
 "curso-prepare-se-para-o-ia-900-certificacao-de-ia-na-nuvem-da-micr-c-8b5b37c7.html": {
 "cidades": [],
 "desde": "2026-12-02",
@@ -41863,7 +42047,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Bebida à Base de Café",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-bebidas-a-base-de-cafe-c-f5a72589.html": {
 "cidades": [
@@ -41881,9 +42065,27 @@
 "titulo": "Preparo de bebidas à base de café",
 "ultimo": "2026-12-09"
 },
+"curso-preparo-de-bolo-bombom-c-25664d04.html": {
+"cidades": [
+"Guarapuava"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-25664d04",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Preparo de Bolo Bombom",
+"ultimo": "2026-12-10"
+},
 "curso-preparo-de-bolos-e-tortas-c-dc3d00a8.html": {
 "cidades": [
-"Prudentópolis"
+"Prudentópolis",
+"Arapongas",
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -41895,7 +42097,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Bolos e Tortas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-cucas-c-733b7417.html": {
 "cidades": [
@@ -41911,13 +42113,12 @@
 "emprego"
 ],
 "titulo": "Preparo de Cucas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-massas-frescas-e-recheadas-c-465909ea.html": {
 "cidades": [
-"Curitiba",
+"Arapongas",
 "Jussara",
-"Goioerê",
 "Miraselva",
 "Porecatu",
 "Prado Ferreira"
@@ -41932,7 +42133,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Massas Frescas e Recheadas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-massas-frescas-e-recheadas-c-47a74001.html": {
 "cidades": [
@@ -41953,7 +42154,8 @@
 "curso-preparo-de-pizzas-c-17bdb1ce.html": {
 "cidades": [
 "Londrina",
-"Francisco Beltrão"
+"Francisco Beltrão",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -41965,12 +42167,16 @@
 "emprego"
 ],
 "titulo": "Preparo de Pizzas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-salgados-c-98b93663.html": {
 "cidades": [
+"Arapongas",
+"Campo Largo",
 "Medianeira",
-"Quatro Pontes"
+"Londrina",
+"Quatro Pontes",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -41982,7 +42188,7 @@
 "emprego"
 ],
 "titulo": "Preparo de Salgados",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-preparo-de-sushis-e-sashimis-c-4e134dee.html": {
 "cidades": [],
@@ -42409,7 +42615,7 @@
 "emprego"
 ],
 "titulo": "Primeiros Socorros",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-primeiros-socorros-c-cb1f3ce8.html": {
 "cidades": [
@@ -43896,6 +44102,22 @@
 "titulo": "Produção de Música Eletrônica",
 "ultimo": "2026-12-01"
 },
+"curso-producao-de-paes-doces-e-salgados-c-7893d6f0.html": {
+"cidades": [
+"Campo Largo"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-7893d6f0",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produção de Pães Doces e Salgados",
+"ultimo": "2026-12-10"
+},
 "curso-producao-de-podcast-c-2ce69218.html": {
 "cidades": [
 "São Paulo"
@@ -44097,7 +44319,7 @@
 "emprego"
 ],
 "titulo": "Produção de Tortas Doces e Salgadas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-producao-de-video-mobile-c-aa81266b.html": {
 "cidades": [
@@ -45017,7 +45239,7 @@
 "emprego"
 ],
 "titulo": "Programador Web",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-programador-web-c-ebdc2c0f.html": {
 "cidades": [
@@ -45566,7 +45788,9 @@
 "ultimo": "2026-12-10"
 },
 "curso-qualidade-no-atendimento-ao-cliente-c-cee52e55.html": {
-"cidades": [],
+"cidades": [
+"Paranaguá"
+],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
 "id": "C-cee52e55",
@@ -45577,7 +45801,7 @@
 "emprego"
 ],
 "titulo": "Qualidade No Atendimento ao Cliente",
-"ultimo": "2026-12-02"
+"ultimo": "2026-12-10"
 },
 "curso-qualidade-no-atendimento-ao-publico-c-5502b8ac.html": {
 "cidades": [],
@@ -45722,7 +45946,7 @@
 "emprego"
 ],
 "titulo": "Quick Massage",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-quick-massage-c-a09bcf6f.html": {
 "cidades": [
@@ -46113,7 +46337,7 @@
 "emprego"
 ],
 "titulo": "Recepcionista de Eventos",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-recepcionista-em-meios-de-hospedagem-c-3c0511a6.html": {
 "cidades": [
@@ -47078,7 +47302,7 @@
 "emprego"
 ],
 "titulo": "Salgados para Festas",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-salgados-petiscos-e-tabuas-para-festas-noite-07-12-2026-a-18-c-180452a8.html": {
 "cidades": [
@@ -48402,6 +48626,22 @@
 "titulo": "Seu Próximo Emprego: LinkedIn, Currículo e Entrevista",
 "ultimo": "2026-11-24"
 },
+"curso-shiatsu-c-8265f14e.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-8265f14e",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Shiatsu",
+"ultimo": "2026-12-10"
+},
 "curso-shiatsu-c-bdd74404.html": {
 "cidades": [
 "Osasco",
@@ -49136,7 +49376,8 @@
 },
 "curso-spa-e-plastica-dos-pes-c-29c6bfed.html": {
 "cidades": [
-"Pinhais"
+"Arapongas",
+"Londrina"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -49148,7 +49389,7 @@
 "emprego"
 ],
 "titulo": "Spa e Plástica dos Pés",
-"ultimo": "2026-12-03"
+"ultimo": "2026-12-10"
 },
 "curso-sql-structured-query-language-c-1bce4408.html": {
 "cidades": [],
@@ -49515,7 +49756,7 @@
 "emprego"
 ],
 "titulo": "Técnica All Scissor para Barbearia",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-avancadas-de-vendas-e-atendimento-c-332a4050.html": {
 "cidades": [
@@ -49644,7 +49885,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Confeitaria",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-congelamento-c-67497838.html": {
 "cidades": [
@@ -49885,7 +50126,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Macramê",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-manicura-e-pedicura-c-b1ee0f72.html": {
 "cidades": [
@@ -49939,7 +50180,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Maquiagem",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-massagem-epicraniana-para-lavatorio-c-d4d95252.html": {
 "cidades": [
@@ -50019,7 +50260,7 @@
 },
 "curso-tecnicas-de-petiscos-e-comida-de-boteco-c-524bbbc8.html": {
 "cidades": [
-"Curitiba"
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -50031,7 +50272,23 @@
 "emprego"
 ],
 "titulo": "Técnicas de Petiscos e Comida de Boteco",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
+},
+"curso-tecnicas-de-preparo-de-bolo-no-pote-c-ba999a13.html": {
+"cidades": [
+"Guarapuava"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-ba999a13",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Preparo de Bolo No Pote",
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-producao-da-silagem-de-capim-c-5a35a0ab.html": {
 "cidades": [],
@@ -50049,7 +50306,8 @@
 },
 "curso-tecnicas-de-producao-de-biscoitos-finos-e-artesanais-c-8d089f1b.html": {
 "cidades": [
-"Prudentópolis"
+"Prudentópolis",
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -50061,7 +50319,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Produção de Biscoitos Finos e Artesanais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-producao-de-sobremesas-c-aa8e425d.html": {
 "cidades": [
@@ -50171,7 +50429,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Velas Artesanais",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-de-vendas-c-81d12710.html": {
 "cidades": [],
@@ -50377,7 +50635,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Bartender",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-tecnicas-para-confeitaria-compotas-e-geleias-artesanais-c-a3ad2e41.html": {
 "cidades": [
@@ -53645,6 +53903,24 @@
 "titulo": "Tortas e Docinhos Caseiros",
 "ultimo": "2026-12-09"
 },
+"curso-tortas-e-quiches-c-c8747530.html": {
+"cidades": [
+"Arapongas",
+"Bela Vista do Paraíso",
+"Londrina"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-c8747530",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tortas e Quiches",
+"ultimo": "2026-12-10"
+},
 "curso-tosquia-de-ovinos-metodo-tally-hi-c-7c7c8dae.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -54095,7 +54371,10 @@
 },
 "curso-trancas-e-penteados-c-c8a07851.html": {
 "cidades": [
-"Curitiba"
+"Londrina",
+"Curitiba",
+"Prudentópolis",
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -54107,7 +54386,7 @@
 "emprego"
 ],
 "titulo": "Tranças e Penteados",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-10"
 },
 "curso-trancista-programa-municipal-de-qualificacao-pmqer-da-prefei-c-b788951f.html": {
 "cidades": [
@@ -54717,6 +54996,22 @@
 "titulo": "Unhas Artísticas",
 "ultimo": "2026-12-07"
 },
+"curso-unhas-de-gel-c-b2e4046d.html": {
+"cidades": [
+"Londrina"
+],
+"desde": "2026-12-10",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-b2e4046d",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Unhas de Gel",
+"ultimo": "2026-12-10"
+},
 "curso-unhas-de-gel-c-cf222140.html": {
 "cidades": [
 "Maceió"
@@ -55247,7 +55542,7 @@
 "emprego"
 ],
 "titulo": "Webwriting: Conteúdos para Internet",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-10"
 },
 "curso-whatsapp-business-para-produtores-rurais-c-2d5bdd01.html": {
 "cidades": [],

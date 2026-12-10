@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1017752950@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Bases da Cozinha
+DESCRIPTION:Senac Irati\, Irati. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=17&tc=202700017
+URL:https://www.pr.senac.br/cursos/?uep=17&tc=202700017
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bases da Cozinha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

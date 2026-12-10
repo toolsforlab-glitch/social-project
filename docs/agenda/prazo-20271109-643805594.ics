@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20271109-643805594@cursos-gratuitos
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Último dia de inscrição: Confeitaria Natalina: Preparo de Panetones\, Bolos e Roscas
+DESCRIPTION:Senac Bela Vista do Paraíso\, Bela Vista do Paraíso. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=52&tc=202700007
+URL:https://www.pr.senac.br/cursos/?uep=52&tc=202700007
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria Natalina: Preparo de Panetones\, Bolos e Roscas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-419132982@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Ferramentas de Marketing Digital
+DESCRIPTION:Senac Londrina - Norte\, Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=42&tc=202700048
+URL:https://www.pr.senac.br/cursos/?uep=42&tc=202700048
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ferramentas de Marketing Digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20271109-2079249887@cursos-gratuitos
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Último dia de inscrição: Comida Natalina
+DESCRIPTION:Senac Guarapuava\, Guarapuava. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=7&tc=202700033
+URL:https://www.pr.senac.br/cursos/?uep=7&tc=202700033
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comida Natalina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

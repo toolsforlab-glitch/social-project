@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270211-405466166@cursos-gratuitos
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Último dia de inscrição: Salgados para Festas
+DESCRIPTION:Senac Cornélio Procópio\, Assaí. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=30&tc=202700015
+URL:https://www.pr.senac.br/cursos/?uep=30&tc=202700015
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Salgados para Festas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

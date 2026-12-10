@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-2140824605@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Preparo de Pizzas
+DESCRIPTION:Senac Londrina - Cadeião\, Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=45&tc=202600032
+URL:https://www.pr.senac.br/cursos/?uep=45&tc=202600032
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Pizzas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261222-1097594292@cursos-gratuitos
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Último dia de inscrição: Auxiliar de Cozinha
+DESCRIPTION:Senac Umuarama\, Umuarama. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=10&tc=202600313
+URL:https://www.pr.senac.br/cursos/?uep=10&tc=202600313
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de Cozinha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

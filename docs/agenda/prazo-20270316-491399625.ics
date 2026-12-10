@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270316-491399625@cursos-gratuitos
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Último dia de inscrição: Tortas e Quiches
+DESCRIPTION:Senac Bela Vista do Paraíso\, Bela Vista do Paraíso. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=52&tc=202700012
+URL:https://www.pr.senac.br/cursos/?uep=52&tc=202700012
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Tortas e Quiches
+END:VALARM
+END:VEVENT
+END:VCALENDAR

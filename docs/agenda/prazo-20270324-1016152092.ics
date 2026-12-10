@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270324-1016152092@cursos-gratuitos
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Último dia de inscrição: Tortas e Quiches
+DESCRIPTION:Senac Londrina - Norte\, Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=42&tc=202700041
+URL:https://www.pr.senac.br/cursos/?uep=42&tc=202700041
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Tortas e Quiches
+END:VALARM
+END:VEVENT
+END:VCALENDAR

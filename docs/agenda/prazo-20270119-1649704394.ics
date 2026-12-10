@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270119-1649704394@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Último dia de inscrição: Cabeleireiro
+DESCRIPTION:Senac União da Vitória\, União da Vitória. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=18&tc=202700004
+URL:https://www.pr.senac.br/cursos/?uep=18&tc=202700004
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

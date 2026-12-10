@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-133250598@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Comidas de Rua
+DESCRIPTION:Senac Londrina - Norte\, Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=42&tc=202700037
+URL:https://www.pr.senac.br/cursos/?uep=42&tc=202700037
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comidas de Rua
+END:VALARM
+END:VEVENT
+END:VCALENDAR

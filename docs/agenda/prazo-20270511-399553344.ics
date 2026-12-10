@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270511-399553344@cursos-gratuitos
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Último dia de inscrição: Preparo de Bolo Bombom
+DESCRIPTION:Senac Guarapuava\, Guarapuava. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=7&tc=202700031
+URL:https://www.pr.senac.br/cursos/?uep=7&tc=202700031
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Bolo Bombom
+END:VALARM
+END:VEVENT
+END:VCALENDAR

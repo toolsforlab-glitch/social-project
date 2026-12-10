@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20271005-1425211689@cursos-gratuitos
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Último dia de inscrição: Técnicas de Preparo de Bolo No Pote
+DESCRIPTION:Senac Guarapuava\, Guarapuava. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=7&tc=202700032
+URL:https://www.pr.senac.br/cursos/?uep=7&tc=202700032
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Preparo de Bolo No Pote
+END:VALARM
+END:VEVENT
+END:VCALENDAR

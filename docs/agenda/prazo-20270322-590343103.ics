@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270322-590343103@cursos-gratuitos
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Último dia de inscrição: Manicure e Pedicure
+DESCRIPTION:Senac Santo Antonio da Platina\, Santo Antônio da Platina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=21&tc=202700007
+URL:https://www.pr.senac.br/cursos/?uep=21&tc=202700007
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

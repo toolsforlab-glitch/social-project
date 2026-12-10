@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261210-1443607287@cursos-gratuitos
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Último dia de inscrição: Artesanato e Decoração Natalina
+DESCRIPTION:Senac Campo Mourão\, Campo Mourão. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=11&tc=202600373
+URL:https://www.pr.senac.br/cursos/?uep=11&tc=202600373
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Artesanato e Decoração Natalina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270302-518919787@cursos-gratuitos
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Último dia de inscrição: Maquiagem Social
+DESCRIPTION:Senac Bela Vista do Paraíso\, Bela Vista do Paraíso. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=52&tc=202700005
+URL:https://www.pr.senac.br/cursos/?uep=52&tc=202700005
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiagem Social
+END:VALARM
+END:VEVENT
+END:VCALENDAR

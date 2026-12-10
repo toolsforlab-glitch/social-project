@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-1660486711@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Vagas remanescentes: cursos técnicos subsequentes a distância (polos Central\, Ipupiara e Xique-Xique) – IF Baiano
+DESCRIPTION:Central\, Ipupiara\, Xique-Xique. Inscreva-se até hoje. Confirme na página oficial: https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-xique-xique-2027/
+URL:https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-xique-xique-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Vagas remanescentes: cursos técnicos subsequentes a distância (polos Central\, Ipupiara e Xique-Xique) – IF Baiano
+END:VALARM
+END:VEVENT
+END:VCALENDAR

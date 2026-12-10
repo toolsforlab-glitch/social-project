@@ -6156,22 +6156,6 @@
 "titulo": "Auxiliar de Cozinha",
 "ultimo": "2026-12-10"
 },
-"curso-auxiliar-de-cozinha-c-a00d9ecb.html": {
-"cidades": [
-"Pindamonhangaba"
-],
-"desde": "2026-12-10",
-"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
-"id": "C-a00d9ecb",
-"local": "BR-SP",
-"regiao": "São Paulo",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Auxiliar de Cozinha",
-"ultimo": "2026-12-10"
-},
 "curso-auxiliar-de-cozinha-c-a4498252.html": {
 "cidades": [
 "Umuarama",
@@ -15303,6 +15287,24 @@
 ],
 "titulo": "Cursos técnicos a distância (Remanso)",
 "ultimo": "2026-12-08"
+},
+"curso-cursos-tecnicos-a-distancia-ribeira-do-pombal-paripiranga-e-c-0fd22676.html": {
+"cidades": [
+"Ribeira do Pombal",
+"Paripiranga",
+"Nova Soure"
+],
+"desde": "2026-12-10",
+"entidade": "IF Baiano",
+"id": "C-0fd22676",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Cursos técnicos a distância (Ribeira do Pombal, Paripiranga e Nova Soure) – IF Baiano",
+"ultimo": "2026-12-10"
 },
 "curso-cursos-tecnicos-a-distancia-ruy-barbosa-c-f87d83a8.html": {
 "cidades": [
@@ -30971,6 +30973,21 @@
 ],
 "titulo": "Libras Básico",
 "ultimo": "2026-12-09"
+},
+"curso-libras-basico-e-ingles-basico-modulo-1-centro-de-idiomas-do-c-6aadd0ee.html": {
+"cidades": [
+"Porto Velho"
+],
+"desde": "2026-12-10",
+"entidade": "IFRO – Instituto Federal de Rondônia (Campus Porto Velho Calama, Centro de Idiomas)",
+"id": "C-6aadd0ee",
+"local": "BR-RO",
+"regiao": "Rondônia",
+"temas": [
+"linguas"
+],
+"titulo": "Libras Básico e Inglês Básico (Módulo 1) – Centro de Idiomas do IFRO Porto Velho Calama",
+"ultimo": "2026-12-10"
 },
 "curso-libras-basico-i-lingua-brasileira-de-sinais-ifro-ji-parana-c-5c9f0969.html": {
 "cidades": [
@@ -55187,6 +55204,24 @@
 "titulo": "UX/UI Design - Experiência do Usuário e Interfaces",
 "ultimo": "2026-12-01"
 },
+"curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-11ae08fa.html": {
+"cidades": [
+"Central",
+"Ipupiara",
+"Xique-Xique"
+],
+"desde": "2026-12-10",
+"entidade": "IF Baiano",
+"id": "C-11ae08fa",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Vagas remanescentes: cursos técnicos subsequentes a distância (polos Central, Ipupiara e Xique-Xique) – IF Baiano",
+"ultimo": "2026-12-10"
+},
 "curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-6906e86e.html": {
 "cidades": [
 "Buerarema",
@@ -55205,6 +55240,54 @@
 ],
 "titulo": "Vagas remanescentes: cursos técnicos subsequentes a distância (polos Buerarema, Camacã, Itacaré e Uruçuca)",
 "ultimo": "2026-12-05"
+},
+"curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-a78c1657.html": {
+"cidades": [
+"Maracás",
+"Jequié",
+"Santa Inês"
+],
+"desde": "2026-12-10",
+"entidade": "IF Baiano",
+"id": "C-a78c1657",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Vagas remanescentes: cursos técnicos subsequentes a distância (polos Maracás, Jequié e Santa Inês) – IF Baiano",
+"ultimo": "2026-12-10"
+},
+"curso-vagas-remanescentes-tecnico-em-agropecuaria-e-tecnico-em-ali-c-a10bf556.html": {
+"cidades": [
+"Santa Inês"
+],
+"desde": "2026-12-10",
+"entidade": "IF Baiano",
+"id": "C-a10bf556",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Vagas remanescentes: Técnico em Agropecuária e Técnico em Alimentos integrados ao ensino médio – IF Baiano Santa Inês",
+"ultimo": "2026-12-10"
+},
+"curso-vagas-remanescentes-tecnico-em-meio-ambiente-subsequente-pre-c-4c03e71b.html": {
+"cidades": [
+"Xique-Xique"
+],
+"desde": "2026-12-10",
+"entidade": "IF Baiano",
+"id": "C-4c03e71b",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Vagas remanescentes: Técnico em Meio Ambiente (subsequente, presencial) – IF Baiano Xique-Xique",
+"ultimo": "2026-12-10"
 },
 "curso-vaqueiro-cria-e-recria-de-bezerras-alimentacao-c-cd8d6cb8.html": {
 "cidades": [],

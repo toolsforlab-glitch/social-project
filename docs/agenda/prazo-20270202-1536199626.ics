@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-1536199626@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Vagas remanescentes: Técnico em Meio Ambiente (subsequente\, presencial) – IF Baiano Xique-Xique
+DESCRIPTION:Xique-Xique. Inscreva-se até hoje. Confirme na página oficial: https://ingresso.ifbaiano.edu.br/concursos/subsequente-xique-xique-2027/
+URL:https://ingresso.ifbaiano.edu.br/concursos/subsequente-xique-xique-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Vagas remanescentes: Técnico em Meio Ambiente (subsequente\, presencial) – IF Baiano Xique-Xique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

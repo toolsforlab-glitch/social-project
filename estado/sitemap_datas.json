@@ -1547,10 +1547,6 @@
 "6c7f4ad83a41d82f",
 "2026-12-10"
 ],
-"curso-auxiliar-de-cozinha-c-a00d9ecb.html": [
-"6c7f4ad83a41d82f",
-"2026-12-10"
-],
 "curso-auxiliar-de-cozinha-c-a4498252.html": [
 "d5ff598a5e5df97d",
 "2026-12-10"
@@ -3684,7 +3680,7 @@
 "2026-12-10"
 ],
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cac-c-b6435511.html": [
-"831d90efe4eaac01",
+"26e0f9956f43f7cb",
 "2026-12-10"
 ],
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cam-c-6ff75e5c.html": [
@@ -3861,6 +3857,10 @@
 ],
 "curso-cursos-tecnicos-a-distancia-remanso-c-cc5db6c6.html": [
 "a48398ff4675861c",
+"2026-12-10"
+],
+"curso-cursos-tecnicos-a-distancia-ribeira-do-pombal-paripiranga-e-c-0fd22676.html": [
+"c7d7d95ec86cd1f2",
 "2026-12-10"
 ],
 "curso-cursos-tecnicos-a-distancia-ruy-barbosa-c-f87d83a8.html": [
@@ -7850,6 +7850,10 @@
 "curso-libras-basico-c-92cc6ef9.html": [
 "06ae149ff1cff3b9",
 "2026-12-09"
+],
+"curso-libras-basico-e-ingles-basico-modulo-1-centro-de-idiomas-do-c-6aadd0ee.html": [
+"574273573b847fb0",
+"2026-12-10"
 ],
 "curso-libras-basico-i-lingua-brasileira-de-sinais-ifro-ji-parana-c-5c9f0969.html": [
 "d3acdac104506474",
@@ -13895,8 +13899,24 @@
 "5dcfd267de46f4ee",
 "2026-12-10"
 ],
+"curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-11ae08fa.html": [
+"aceb71c45ed48849",
+"2026-12-10"
+],
 "curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-6906e86e.html": [
 "869c0186701a6d23",
+"2026-12-10"
+],
+"curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-a78c1657.html": [
+"ef122e0676b5a1a6",
+"2026-12-10"
+],
+"curso-vagas-remanescentes-tecnico-em-agropecuaria-e-tecnico-em-ali-c-a10bf556.html": [
+"8484f16489b78f9e",
+"2026-12-10"
+],
+"curso-vagas-remanescentes-tecnico-em-meio-ambiente-subsequente-pre-c-4c03e71b.html": [
+"81edb99f1b6ca2b9",
 "2026-12-10"
 ],
 "curso-vaqueiro-cria-e-recria-de-bezerras-alimentacao-c-cd8d6cb8.html": [
@@ -14168,7 +14188,7 @@
 "2026-12-10"
 ],
 "cursos-gratuitos-bahia.html": [
-"110748dac667feec",
+"b8664702694b77f9",
 "2026-12-10"
 ],
 "cursos-gratuitos-bandeirantes-pr.html": [
@@ -14680,7 +14700,7 @@
 "2026-12-10"
 ],
 "cursos-gratuitos-de-idiomas.html": [
-"4f938eb6b72782b8",
+"62ab1b216f1b5845",
 "2026-12-10"
 ],
 "cursos-gratuitos-de-informatica-bahia.html": [
@@ -14720,8 +14740,8 @@
 "2026-12-08"
 ],
 "cursos-gratuitos-de-tecnologia-bahia.html": [
-"23bed81451ecf116",
-"2026-12-08"
+"6dc9eb88e1dca03f",
+"2026-12-10"
 ],
 "cursos-gratuitos-de-tecnologia-ceara.html": [
 "02af699996c56569",
@@ -14732,8 +14752,8 @@
 "2026-12-09"
 ],
 "cursos-gratuitos-de-tecnologia.html": [
-"e4a0d6b3873e3e61",
-"2026-12-09"
+"15da1ba54e918889",
+"2026-12-10"
 ],
 "cursos-gratuitos-diamantina-mg.html": [
 "8fc77af28395095b",
@@ -15700,8 +15720,8 @@
 "2026-12-10"
 ],
 "cursos-gratuitos-porto-velho-ro.html": [
-"ab23a110a6d52285",
-"2026-12-09"
+"9487b6914cdc1bf3",
+"2026-12-10"
 ],
 "cursos-gratuitos-porto-walter-ac.html": [
 "596067aef48ce5ca",
@@ -15832,7 +15852,7 @@
 "2026-12-10"
 ],
 "cursos-gratuitos-rondonia.html": [
-"15fc518efa16836c",
+"5bc6205e7f1ff454",
 "2026-12-10"
 ],
 "cursos-gratuitos-roraima.html": [
@@ -16256,7 +16276,7 @@
 "2026-12-10"
 ],
 "cursos-por-lugar.html": [
-"6d758e33ed68a409",
+"abb89876a9bcb94b",
 "2026-12-10"
 ],
 "cursos-profissionalizantes-gratuitos-acre.html": [
@@ -16272,7 +16292,7 @@
 "2026-12-10"
 ],
 "cursos-profissionalizantes-gratuitos-bahia.html": [
-"3ffde7e18661c323",
+"b6a3c8fd8d6c9636",
 "2026-12-10"
 ],
 "cursos-profissionalizantes-gratuitos-ceara.html": [
@@ -16356,7 +16376,7 @@
 "2026-12-08"
 ],
 "cursos-profissionalizantes-gratuitos.html": [
-"56daecac614784ae",
+"2ddc461eb6f078cd",
 "2026-12-10"
 ],
 "eja-gratuita-terminar-a-escola-amapa.html": [
@@ -16384,8 +16404,8 @@
 "2026-12-09"
 ],
 "eja-gratuita-terminar-a-escola.html": [
-"12a527eaf46dde1c",
-"2026-12-09"
+"b3dde3b6f4b8a181",
+"2026-12-10"
 ],
 "encaminhar.html": [
 "23f1096fe7028cac",

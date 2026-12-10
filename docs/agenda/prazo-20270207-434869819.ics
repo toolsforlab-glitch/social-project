@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270207-434869819@cursos-gratuitos
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Último dia de inscrição: Libras Básico e Inglês Básico (Módulo 1) – Centro de Idiomas do IFRO Porto Velho Calama
+DESCRIPTION:Porto Velho. Inscreva-se até hoje. Confirme na página oficial: https://selecao.ifro.edu.br/extensao-calama/2104-edital-n-61-2026-selecao-e-rematricula-de-alunos-para-os-cursos-de-formacao-inicial-e-continuada-do-centro-de-idiomas
+URL:https://selecao.ifro.edu.br/extensao-calama/2104-edital-n-61-2026-selecao-e-rematricula-de-alunos-para-os-cursos-de-formacao-inicial-e-continuada-do-centro-de-idiomas
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Libras Básico e Inglês Básico (Módulo 1) – Centro de Idiomas do IFRO Porto Velho Calama
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -7,14 +7,14 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 58
+   "cursos_presenciais": 56
   },
   {
    "posicao": 2,
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 55
+   "cursos_presenciais": 56
   },
   {
    "posicao": 3,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 20
   },
   {
    "posicao": 9,
@@ -210,7 +210,7 @@
    "cidade": "São José dos Campos",
    "uf": "SP",
    "populacao": 697054,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 31,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 16
   },
   {
    "posicao": 38,
@@ -343,14 +343,14 @@
    "cidade": "Porto Velho",
    "uf": "RO",
    "populacao": 460434,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 50,
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 11
   },
   {
    "posicao": 51,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 3
   },
   {
    "posicao": 73,
@@ -546,7 +546,7 @@
    "cidade": "Cascavel",
    "uf": "PR",
    "populacao": 348051,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 6
   },
   {
    "posicao": 79,

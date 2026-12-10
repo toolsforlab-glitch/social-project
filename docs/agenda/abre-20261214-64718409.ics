@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261214-64718409@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Abre a inscrição: Vagas remanescentes: Técnico em Agropecuária e Técnico em Alimentos integrados ao ensino médio – IF Baiano Santa Inês
+DESCRIPTION:Santa Inês. A inscrição abre hoje. Confirme na página oficial: https://ifbaiano.edu.br/portal/campus-santa-ines-oferta-162-vagas-remanescentes-em-cursos-integrados-e-subsequentes-para-2027/
+URL:https://ifbaiano.edu.br/portal/campus-santa-ines-oferta-162-vagas-remanescentes-em-cursos-integrados-e-subsequentes-para-2027/
+END:VEVENT
+END:VCALENDAR

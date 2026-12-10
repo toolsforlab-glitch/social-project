@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270120-434869819@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Abre a inscrição: Libras Básico e Inglês Básico (Módulo 1) – Centro de Idiomas do IFRO Porto Velho Calama
+DESCRIPTION:Porto Velho. A inscrição abre hoje. Confirme na página oficial: https://selecao.ifro.edu.br/extensao-calama/2104-edital-n-61-2026-selecao-e-rematricula-de-alunos-para-os-cursos-de-formacao-inicial-e-continuada-do-centro-de-idiomas
+URL:https://selecao.ifro.edu.br/extensao-calama/2104-edital-n-61-2026-selecao-e-rematricula-de-alunos-para-os-cursos-de-formacao-inicial-e-continuada-do-centro-de-idiomas
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1753452426@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Power BI: funções DAX
+DESCRIPTION:Senac Tatuapé Cel. Luís Americano\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-power-bi-funcoes-dax#turma-9900395687
+URL:https://www.sp.senac.br/cursos-livres/curso-de-power-bi-funcoes-dax#turma-9900395687
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Power BI: funções DAX
+END:VALARM
+END:VEVENT
+END:VCALENDAR

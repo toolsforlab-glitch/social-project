@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1877669601@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Atendimento Multiprofissional ao Politraumatizado e Múltiplas Vítimas
+DESCRIPTION:Senac Piracicaba\, Piracicaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-atendimento-multiprofissional-ao-politraumatizado-e-multiplas-vitimas#turma-9900405954
+URL:https://www.sp.senac.br/cursos-livres/curso-de-atendimento-multiprofissional-ao-politraumatizado-e-multiplas-vitimas#turma-9900405954
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atendimento Multiprofissional ao Politraumatizado e Múltiplas Vítimas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

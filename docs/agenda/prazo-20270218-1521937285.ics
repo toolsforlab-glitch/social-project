@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270218-1521937285@cursos-gratuitos
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Último dia de inscrição: Maquiagem para Noivas
+DESCRIPTION:Senac Santo André\, Santo André. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-maquiagem-para-noivas#turma-9900394329
+URL:https://www.sp.senac.br/cursos-livres/curso-de-maquiagem-para-noivas#turma-9900394329
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiagem para Noivas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

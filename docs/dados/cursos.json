@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:08",
+ "atualizado": "2026-12-10T17:50",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -53985,6 +53985,71 @@
    "turmas_abertas": 45,
    "turmas_contadas_em": "2026-12-05",
    "turmas_unidade": "cursos por unidade"
+  },
+  {
+   "id": "C-65877a6d",
+   "titulo": "Cursos técnicos gratuitos do Senac RJ com o Governo do Estado (PROPAG), para quem já terminou o ensino médio",
+   "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
+   "url": "https://www.rj.senac.br/curso-tecnico-gratuito",
+   "pagina_propria": true,
+   "local": "BR-RJ",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Rio de Janeiro",
+   "cidade": "Nova Friburgo, Três Rios, Rio de Janeiro",
+   "descricao": "Cursos técnicos do Senac RJ, de graça, numa parceria com o Governo do Estado, para quem já terminou o ensino médio. Nas turmas que começam a 14/12/2026: Desenvolvimento de Sistemas e Guia de Turismo, nas unidades Nova Friburgo, Três Rios e Santa Luzia (Rio de Janeiro). O aluno pode receber uma bolsa permanência de R$ 400 e um prêmio de R$ 1.000 ao concluir. Não há prova nem sorteio: a vaga é de quem se matricula primeiro.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "Ter concluído o ensino médio (escola pública ou particular)",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "2026-12-13",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-10",
+   "inicio": "2026-12-14",
+   "duracao": "800 a 1.200 horas",
+   "matricula": "",
+   "primeiro_visto": "2026-11-27",
+   "como_me_inscrever": [
+    "Na página dos cursos técnicos gratuitos do Senac RJ, veja as turmas abertas e escolha o curso, a unidade e o turno.",
+    "Faça a inscrição pelo formulário da página (opção «Já concluí o Ensino Médio») ou vá direto à unidade do curso.",
+    "Conclua a matrícula presencialmente na unidade, com identidade, CPF e comprovante de conclusão do ensino médio. A vaga só fica garantida com a matrícula, enquanto houver vagas."
+   ],
+   "antes": [],
+   "idade_minima": null,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "sorteio",
+   "acessibilidade": [],
+   "turmas_abertas": 3,
+   "turmas_contadas_em": "2026-12-10",
+   "turmas_unidade": "turmas"
   },
   {
    "id": "C-b0d81ba7",
@@ -320865,7 +320930,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Brazlândia (Av. Veredinha S/N Área Especial nº 6 - Ao lado da Emater. CEP: 72720 - 660). 500 horas, 11 vagas com bolsa de 100%, de 08/03/2027 a 01/09/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321031,7 +321096,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 160 horas, 10 vagas com bolsa de 100%, de 22/02/2027 a 31/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321057,7 +321122,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 160 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 09/07/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321171,7 +321236,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 200 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 25/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Anos iniciais do Ensino Fundamental completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321337,7 +321402,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 180 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 19/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321363,7 +321428,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 180 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 11/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321529,7 +321594,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 212 horas, 10 vagas com bolsa de 100%, de 15/02/2027 a 24/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321555,7 +321620,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 212 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 21/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321581,7 +321646,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 212 horas, 5 vagas com bolsa de 100%, de 15/02/2027 a 30/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321747,7 +321812,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 80 horas, 19 vagas com bolsa de 100%, de 22/03/2027 a 19/04/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -321835,7 +321900,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 60 horas, 19 vagas com bolsa de 100%, de 15/02/2027 a 05/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321861,7 +321926,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 60 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 05/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -321949,7 +322014,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Candangolândia (QRO, Área Especial 1, Candangolândia. CEP: 71725 - 000). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 07/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -321975,7 +322040,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 02/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322001,7 +322066,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 19/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322027,7 +322092,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 02/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322053,7 +322118,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 100 horas, 6 vagas com bolsa de 100%, de 01/03/2027 a 28/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322219,7 +322284,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 42 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 24/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322307,7 +322372,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 17 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322395,7 +322460,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 160 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 09/07/2027, turno noturno, SEG , QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322509,7 +322574,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 160 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 04/05/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo (9º ano completo).",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322597,7 +322662,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 210 horas, 5 vagas com bolsa de 100%, de 08/03/2027 a 17/06/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I (1º ao 5º ano) completo; conhecimento: Conhecimento e prática em costura básica.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322685,7 +322750,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 60 horas, 20 vagas com bolsa de 100%, de 22/03/2027 a 12/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental incompleto; conhecimento: conhecimentos básicos do Sistema Operacional Windows.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322773,7 +322838,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1200 horas, 20 vagas com bolsa de 100%, de 08/03/2027 a 22/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 1º ano do Ensin o Médio , no mínimo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -322861,7 +322926,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1600 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 02/10/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -322887,7 +322952,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1600 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 02/11/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -323053,7 +323118,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -323167,7 +323232,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 12 vagas com bolsa de 100%, de 01/03/2027 a 07/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando Ensino Médio; conhecimento: Conhecimentos em Informática Básica.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -323255,7 +323320,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 72 horas, 4 vagas com bolsa de 100%, de 01/03/2027 a 30/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: candidato (a) deve estar cursando , n o m í nimo , o 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -323343,7 +323408,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 32 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 11/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental Completo; conhecimento: Conhecimentos básicos de informática, sistema operacional (Windows) e navegador de internet . Noções básicas de fotografia ou vídeo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -323431,7 +323496,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 190 horas, 3 vagas com bolsa de 100%, de 22/02/2027 a 18/06/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -323519,7 +323584,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 17 vagas com bolsa de 100%, de 15/02/2027 a 02/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Cursando; conhecimento: Para o bom desempenho no curso é importante que o aluno tenha conhecimentos mínimos em informática: Operador de Computador; Informática Windows e Office Fundamental; Assistente de Tecnologia; Informática Básica.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -323545,7 +323610,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 10 vagas com bolsa de 100%, de 22/03/2027 a 05/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Cursando; conhecimento: Para o bom desempenho no curso é importante que o aluno tenha conhecimentos mínimos em informática: Operador de Computador; Informática Windows e Office Fundamental; Assistente de Tecnologia; Informática Básica.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -323659,7 +323724,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 64 horas, 10 vagas com bolsa de 100%, de 02/03/2027 a 22/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 01/02/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-09",
+     "verificado_em": "2026-12-10",
      "reserva": "",
      "regra_vagas": ""
     },

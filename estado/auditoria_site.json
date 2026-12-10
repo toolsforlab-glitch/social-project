@@ -1,11 +1,15 @@
 {
  "data": "2026-12-09",
- "paginas": 4037,
- "cursos_abertos": 2045,
- "graves": {},
+ "paginas": 4081,
+ "cursos_abertos": 2082,
+ "graves": {
+  "cidade de curso sem localização": [
+   "PE «Jaboatão» em C-a18ac5f4 Cursos gratuitos de qualificação da Fundação Brade"
+  ]
+ },
  "avisos": {
   "títulos repetidos": [
-   "67 títulos em 174 páginas"
+   "68 títulos em 214 páginas"
   ]
  }
 }

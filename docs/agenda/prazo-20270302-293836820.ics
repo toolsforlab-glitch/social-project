@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270302-309524202@cursos-gratuitos
+UID:20270302-293836820@cursos-gratuitos
 DTSTAMP:20270302T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Último dia de inscrição: Programação em Python
-DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/programacao-em-python/102657#escola-110-2027-03-03-3ad50a
-URL:https://www.sp.senai.br/curso/programacao-em-python/102657#escola-110-2027-03-03-3ad50a
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/programacao-em-python/102657#escola-110-2027-03-03-54bf25
+URL:https://www.sp.senai.br/curso/programacao-em-python/102657#escola-110-2027-03-03-54bf25
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

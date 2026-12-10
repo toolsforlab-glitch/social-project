@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270123-1057362444@cursos-gratuitos
-DTSTAMP:20270123T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+UID:20270122-1057362444@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:Último dia de inscrição: BIM - Revit essencial
 DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900392857
 URL:https://www.sp.senac.br/cursos-livres/curso-de-bim-revit-essencial#turma-9900392857

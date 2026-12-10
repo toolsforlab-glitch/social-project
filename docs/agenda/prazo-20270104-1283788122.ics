@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-1283788122@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Técnicas para Pintura Predial
+DESCRIPTION:SENAI Mogi das Cruzes – Centro\, Mogi das Cruzes. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/tecnicas-para-pintura-predial/109009#escola-117-2027-01-05-59e1d2
+URL:https://www.sp.senai.br/curso/tecnicas-para-pintura-predial/109009#escola-117-2027-01-05-59e1d2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Pintura Predial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

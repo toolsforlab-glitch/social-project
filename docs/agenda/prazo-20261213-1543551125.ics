@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20261213-1580941310@cursos-gratuitos
+UID:20261213-1543551125@cursos-gratuitos
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Último dia de inscrição: Boas Práticas para o Mercado do Trabalho
-DESCRIPTION:SENAI Valinhos – Vila Santo Antonio\, Valinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/boas-praticas-para-o-mercado-do-trabalho/105290#escola-564-2026-12-14-7b72d4
-URL:https://www.sp.senai.br/curso/boas-praticas-para-o-mercado-do-trabalho/105290#escola-564-2026-12-14-7b72d4
+DESCRIPTION:SENAI Valinhos – Vila Santo Antonio\, Valinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/boas-praticas-para-o-mercado-do-trabalho/105290#escola-564-2026-12-14-78f134
+URL:https://www.sp.senai.br/curso/boas-praticas-para-o-mercado-do-trabalho/105290#escola-564-2026-12-14-78f134
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

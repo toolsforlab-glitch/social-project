@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270212-741350076@cursos-gratuitos
-DTSTAMP:20270212T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+UID:20270122-741350076@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:Último dia de inscrição: 5S Aplicado à Logística
 DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-5s-aplicado-a-logistica#turma-9900397501
 URL:https://www.sp.senac.br/cursos-livres/curso-de-5s-aplicado-a-logistica#turma-9900397501

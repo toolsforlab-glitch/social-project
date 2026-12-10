@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270503-493390912@cursos-gratuitos
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Último dia de inscrição: Adobe Photoshop
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/adobe-photoshop/102715#escola-134-2027-05-04-bf8438
+URL:https://www.sp.senai.br/curso/adobe-photoshop/102715#escola-134-2027-05-04-bf8438
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Adobe Photoshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

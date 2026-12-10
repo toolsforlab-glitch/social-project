@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from base import Base, gratuidade_comprovada
 
 B = "https://fundacao.bradesco/fic"
+ESTADOS = {"AC":"Acre","AL":"Alagoas","AP":"Amapá","AM":"Amazonas","BA":"Bahia","CE":"Ceará","DF":"Distrito Federal","ES":"Espírito Santo","GO":"Goiás","MA":"Maranhão","MT":"Mato Grosso","MS":"Mato Grosso do Sul","MG":"Minas Gerais","PA":"Pará","PB":"Paraíba","PR":"Paraná","PE":"Pernambuco","PI":"Piauí","RJ":"Rio de Janeiro","RN":"Rio Grande do Norte","RS":"Rio Grande do Sul","RO":"Rondônia","RR":"Roraima","SC":"Santa Catarina","SP":"São Paulo","SE":"Sergipe","TO":"Tocantins"}
 FIC_INFO = "https://fundacao.bradesco/como-atuamos/formacao-inicial-e-continuada-fic"
 HOJE = "2026-12-10"
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
@@ -39,7 +40,7 @@ for e in escolas:
         "ID": "C-" + secrets.token_hex(4), "Estado": "Publicado",
         "Título": f"Cursos gratuitos de qualificação da Fundação Bradesco em {cidade} (presenciais, inscrição na lista de interesse)",
         "Entidade": "Fundação Bradesco (cursos FIC presenciais)", "Link": link, "Local": "BR-" + e["cidadeuf"],
-        "Modalidade": "presencial", "País": "BR", "Região": "", "Cidade": cidade,
+        "Modalidade": "presencial", "País": "BR", "Região": ESTADOS.get(e["cidadeuf"], ""), "Cidade": cidade,
         "Descrição": (f"Cursos curtos de qualificação profissional (Formação Inicial e Continuada, FIC), gratuitos e presenciais, na escola "
                       f"da Fundação Bradesco em {endereco}. Catálogo da escola em {HOJE[8:]}/{HOJE[5:7]}/{HOJE[:4]} ({len(cat)} cursos): "
                       + "; ".join(nomes) + "."),

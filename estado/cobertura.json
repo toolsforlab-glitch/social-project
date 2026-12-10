@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "limiar": 3,
  "cidades": [
   {
@@ -14,7 +14,7 @@
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 54
+   "cursos_presenciais": 55
   },
   {
    "posicao": 3,
@@ -28,7 +28,7 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 6
   },
   {
    "posicao": 5,
@@ -49,7 +49,7 @@
    "cidade": "Manaus",
    "uf": "AM",
    "populacao": 2063689,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 8,
@@ -63,7 +63,7 @@
    "cidade": "Recife",
    "uf": "PE",
    "populacao": 1488920,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 10,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 25
+   "cursos_presenciais": 20
   },
   {
    "posicao": 13,
@@ -98,21 +98,21 @@
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 6
   },
   {
    "posicao": 15,
    "cidade": "São Luís",
    "uf": "MA",
    "populacao": 1037775,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 16,
    "cidade": "Maceió",
    "uf": "AL",
    "populacao": 957916,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 19
   },
   {
    "posicao": 17,
@@ -133,14 +133,14 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 20,
    "cidade": "João Pessoa",
    "uf": "PB",
    "populacao": 833932,
-   "cursos_presenciais": 25
+   "cursos_presenciais": 26
   },
   {
    "posicao": 21,
@@ -168,7 +168,7 @@
    "cidade": "Natal",
    "uf": "RN",
    "populacao": 751300,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 25,
@@ -182,7 +182,7 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 2
   },
   {
    "posicao": 27,
@@ -196,7 +196,7 @@
    "cidade": "Uberlândia",
    "uf": "MG",
    "populacao": 713224,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 9
   },
   {
    "posicao": 29,
@@ -217,14 +217,14 @@
    "cidade": "Cuiabá",
    "uf": "MT",
    "populacao": 650877,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 32,
    "cidade": "Jaboatão dos Guararapes",
    "uf": "PE",
    "populacao": 644037,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 4
   },
   {
    "posicao": 33,
@@ -245,7 +245,7 @@
    "cidade": "Feira de Santana",
    "uf": "BA",
    "populacao": 616272,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 36,
@@ -266,21 +266,21 @@
    "cidade": "Juiz de Fora",
    "uf": "MG",
    "populacao": 540756,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 39,
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 3
   },
   {
    "posicao": 40,
    "cidade": "Aparecida de Goiânia",
    "uf": "GO",
    "populacao": 527796,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 41,
@@ -329,7 +329,7 @@
    "cidade": "Vila Velha",
    "uf": "ES",
    "populacao": 467722,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 48,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 51,
@@ -413,7 +413,7 @@
    "cidade": "Boa Vista",
    "uf": "RR",
    "populacao": 413486,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 60,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 5
   },
   {
    "posicao": 62,
@@ -462,14 +462,14 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 67,
    "cidade": "Caruaru",
    "uf": "PE",
    "populacao": 378048,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 2
   },
   {
    "posicao": 68,
@@ -490,7 +490,7 @@
    "cidade": "Rio Branco",
    "uf": "AC",
    "populacao": 364756,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 71,
@@ -511,7 +511,7 @@
    "cidade": "Caucaia",
    "uf": "CE",
    "populacao": 355679,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 74,
@@ -567,14 +567,14 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 6
   },
   {
    "posicao": 82,
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 23
+   "cursos_presenciais": 20
   },
   {
    "posicao": 83,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 9
   },
   {
    "posicao": 88,
@@ -623,7 +623,7 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 90,

@@ -2894,6 +2894,8 @@
                 com_online: comOnline.checked ? "sim" : "nao" };
       Object.keys(extra || {}).forEach(function (k) { d[k] = extra[k]; });
       medir("encaminhar_botao", d);
+      // meta «Indicar cursos» no Analytics (pedido do responsável, 10/12/2026): os 4 botões desta página contam
+      medir("indicar_cursos", { botao: botao, municipio: d.municipio, estado: d.estado });
     }
     el("kit-imprimir").addEventListener("click", function () { medirBotao("imprimir_lista"); window.print(); });
     el("kit-whatsapp").addEventListener("click", function () { medirBotao("copiar_texto_whatsapp"); copiar(textoWhatsapp(), "Texto copiado. Cole no WhatsApp."); });
@@ -3030,6 +3032,8 @@
       if (a && a.classList.contains("lembrar")) { medir("lembrete_prazo", { curso: nomeCurso }); return; }
       if (a && /(^|\/)antes\.html#govbr$/.test(a.getAttribute("href") || "")) { medir("ver_passo_govbr", { curso: nomeCurso }); return; }
       if (a && /whatsapp\.com/i.test(a.href)) { medir("abrir_canal_whatsapp", {}); return; }
+      // «Mandar para o meu WhatsApp» no cartão: conta na meta «Indicar cursos» (10/12/2026)
+      if (a && a.classList.contains("whatsapp-eu")) { medir("indicar_cursos", { botao: "whatsapp_curso", curso: nomeCurso }); return; }
       if (a && a.closest(".aviso") && /envie o curso/i.test(a.textContent)) { medir("abrir_formulario_parceiros", {}); return; }
       if (a && a.closest(".guia")) { var g = a.closest(".guia"); medir("abrir_fonte_guia", { guia: g.id }); return; }
       if (a && a.classList.contains("botao") && curso) {

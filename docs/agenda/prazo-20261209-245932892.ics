@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261209-245932892@cursos-gratuitos
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Último dia de inscrição: Autocad Básico Para Eletricista
+DESCRIPTION:Av. Monsenhor Ângelo Sampaio\, 267\, Vila Eduardo\, Petrolina-PE\, Petrolina. Inscreva-se até hoje. Confirme na página oficial: https://www.pe.senai.br/wp-content/uploads/2026/12/EDITAL_-_APP_-_PETROLINA_-_225_VAGAS_-_PRESENCIAL_-__202612021659406490712.pdf#autocad-basico-para-eletricista
+URL:https://www.pe.senai.br/wp-content/uploads/2026/12/EDITAL_-_APP_-_PETROLINA_-_225_VAGAS_-_PRESENCIAL_-__202612021659406490712.pdf#autocad-basico-para-eletricista
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Autocad Básico Para Eletricista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

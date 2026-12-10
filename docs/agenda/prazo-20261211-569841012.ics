@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20261209-569841012@cursos-gratuitos
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+UID:20261211-569841012@cursos-gratuitos
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:Último dia de inscrição: Assistente de Produção 3d
 DESCRIPTION:SENAC – Centro de Educação Profissional Professor Raymundo Alberto Papaléo Paes. Endereço: Rua Aristides Lobo\, nº 1058. Entre Tv. Benjamin Constant e Tv. Rui Barbosa\, Bairro: Reduto.\, Belém. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/belem/3/290152980#assistente-de-producao-3d-2027-01-11
 URL:https://www.pa.senac.br/psg/selecao/detalhar/belem/3/290152980#assistente-de-producao-3d-2027-01-11

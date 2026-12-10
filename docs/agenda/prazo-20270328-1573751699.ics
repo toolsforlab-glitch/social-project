@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270328-1573751699@cursos-gratuitos
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Último dia de inscrição: Costureiro industrial do vestuário
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/87f01f4e-641b-4508-9647-103ef18cc99a?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-cbdb8a9a-4cb8-462c-8017-f64699162488
+URL:https://cotec.go.gov.br/curso/87f01f4e-641b-4508-9647-103ef18cc99a?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-cbdb8a9a-4cb8-462c-8017-f64699162488
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costureiro industrial do vestuário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

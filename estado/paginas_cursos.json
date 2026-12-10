@@ -517,7 +517,6 @@
 },
 "curso-administracao-custos-de-producao-c-644add3b.html": {
 "cidades": [
-"Andradas",
 "Itamonte",
 "Bom Jesus do Amparo"
 ],
@@ -1409,8 +1408,6 @@
 },
 "curso-agricultura-de-precisao-qgis-para-o-setor-rural-c-8de7383d.html": {
 "cidades": [
-"Querência do Norte",
-"Santa Cruz de Monte Castelo",
 "Santo Antônio da Platina"
 ],
 "desde": "2026-11-30",
@@ -2042,7 +2039,6 @@
 },
 "curso-analise-e-classificacao-de-soja-e-milho-c-0181c386.html": {
 "cidades": [
-"Capinópolis",
 "Paracatu",
 "Alfenas",
 "Tupaciguara",
@@ -2337,7 +2333,6 @@
 },
 "curso-apicultura-implantacao-de-apiarios-e-sistemas-de-criacao-rac-c-54033ae6.html": {
 "cidades": [
-"Nova Londrina",
 "Assaí"
 ],
 "desde": "2026-12-01",
@@ -6815,9 +6810,6 @@
 },
 "curso-barista-c-2ca84601.html": {
 "cidades": [
-"Boa Esperança",
-"Águas Formosas",
-"Alfenas",
 "Cássia",
 "Varginha",
 "Cordislândia",
@@ -6831,6 +6823,7 @@
 "Espera Feliz",
 "Elói Mendes",
 "Jequeri",
+"Boa Esperança",
 "São Lourenço",
 "Eugenópolis",
 "Tombos"
@@ -7180,7 +7173,6 @@
 },
 "curso-beneficiamento-de-verduras-e-legumes-c-91e2ab9b.html": {
 "cidades": [
-"Bambuí",
 "São João do Pacuí",
 "Riacho dos Machados"
 ],
@@ -7662,7 +7654,6 @@
 },
 "curso-bolachas-e-salgados-caseiros-c-00e37194.html": {
 "cidades": [
-"Camaquã",
 "Tapera",
 "Ibirubá",
 "Nonoai"
@@ -8059,7 +8050,6 @@
 },
 "curso-bovinocultura-de-leite-producao-de-silagem-c-bea16960.html": {
 "cidades": [
-"Valentim Gentil",
 "Caiua"
 ],
 "desde": "2026-11-30",
@@ -8262,8 +8252,6 @@
 },
 "curso-bovinos-leite-casqueamento-c-3023591c.html": {
 "cidades": [
-"Crucilândia",
-"Piranguinho",
 "Carmo da Mata"
 ],
 "desde": "2026-11-30",
@@ -9970,7 +9958,6 @@
 },
 "curso-colhedora-automotriz-de-cana-operacao-de-colheita-c-e0bfa582.html": {
 "cidades": [
-"Limeira do Oeste",
 "Campo Florido"
 ],
 "desde": "2026-11-30",
@@ -11250,7 +11237,6 @@
 },
 "curso-comunicacao-eficaz-tecnicas-e-praticas-para-falar-bem-c-f26c62fb.html": {
 "cidades": [
-"Cianorte",
 "Irati",
 "Cidade Gaúcha"
 ],
@@ -14042,7 +14028,6 @@
 },
 "curso-cultivo-de-plantas-medicinais-aromaticas-e-condimentares-ide-c-f0cc0164.html": {
 "cidades": [
-"Campo Bonito",
 "Realeza"
 ],
 "desde": "2026-11-30",
@@ -14356,7 +14341,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Aparecida de Goiânia (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Aparecida de Goiânia (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-bag-c-f283f3d6.html": {
@@ -14374,7 +14359,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Bagé (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Bagé (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-boa-c-4c94ad14.html": {
@@ -14392,7 +14377,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Boa Vista (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Boa Vista (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cac-c-b6435511.html": {
@@ -14410,7 +14395,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Cacoal (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Cacoal (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cam-c-6ff75e5c.html": {
@@ -14428,7 +14413,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Campinas (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Campinas (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cau-c-a204b0c7.html": {
@@ -14446,7 +14431,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Caucaia (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Caucaia (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cei-c-adde4172.html": {
@@ -14464,7 +14449,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Ceilândia (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Ceilândia (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-con-c-7781d764.html": {
@@ -14482,7 +14467,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Conceição do Araguaia (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Conceição do Araguaia (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-cui-c-bb4bfb59.html": {
@@ -14500,7 +14485,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Cuiabá (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Cuiabá (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-fei-c-096d10fd.html": {
@@ -14516,7 +14501,7 @@
 "profissao",
 "digital"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Feira de Santana (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Feira de Santana (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-gar-c-aff4ef14.html": {
@@ -14532,7 +14517,7 @@
 "profissao",
 "digital"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Garanhuns (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Garanhuns (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-gra-c-ea97eaff.html": {
@@ -14549,7 +14534,7 @@
 "digital",
 "negocio"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Gravataí (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Gravataí (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-ire-c-491b7f8b.html": {
@@ -14567,7 +14552,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Irecê (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Irecê (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-ita-c-01f69cc6.html": {
@@ -14585,7 +14570,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Itajubá (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Itajubá (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-jab-c-a18ac5f4.html": {
@@ -14603,7 +14588,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Jaboatão dos Guararapes (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Jaboatão dos Guararapes (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-joa-c-b59fa2bc.html": {
@@ -14621,7 +14606,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em João Pessoa (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em João Pessoa (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-lag-c-6f6246fe.html": {
@@ -14639,7 +14624,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Laguna (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Laguna (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-mac-c-f9daa43c.html": {
@@ -14657,7 +14642,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Maceió (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Maceió (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-man-c-b5b608d8.html": {
@@ -14675,7 +14660,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Manaus (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Manaus (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-mar-c-6d868d35.html": {
@@ -14693,7 +14678,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Marília (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Marília (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-nat-c-1328e5df.html": {
@@ -14711,7 +14696,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Natal (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Natal (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-osa-c-5217bee2.html": {
@@ -14729,7 +14714,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Osasco – Jardim Conceição (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Osasco – Jardim Conceição (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-osa-c-d5ea3223.html": {
@@ -14746,7 +14731,7 @@
 "digital",
 "negocio"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Osasco – Vila Campesina (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Osasco – Vila Campesina (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-par-c-45c2a113.html": {
@@ -14764,7 +14749,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Paragominas (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Paragominas (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-par-c-904b5666.html": {
@@ -14782,7 +14767,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Paranavaí (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Paranavaí (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-pin-c-054d2e05.html": {
@@ -14800,7 +14785,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Pinheiro (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Pinheiro (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-pro-c-eef03eaa.html": {
@@ -14818,7 +14803,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Propriá (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Propriá (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-reg-c-a7e71cd6.html": {
@@ -14836,7 +14821,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Registro (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Registro (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-rio-c-833b3eef.html": {
@@ -14854,7 +14839,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rio Branco (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rio Branco (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-rio-c-8b135230.html": {
@@ -14872,7 +14857,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rio de Janeiro (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rio de Janeiro (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-ros-c-1c273a10.html": {
@@ -14887,7 +14872,7 @@
 "temas": [
 "profissao"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rosário do Sul (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Rosário do Sul (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-sal-c-0a38465b.html": {
@@ -14905,7 +14890,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Salvador (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Salvador (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-san-c-a61d84c8.html": {
@@ -14922,7 +14907,7 @@
 "digital",
 "negocio"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Santana (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Santana (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-sao-c-09607c34.html": {
@@ -14940,7 +14925,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em São Luís (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em São Luís (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-sao-c-c95b3211.html": {
@@ -14958,7 +14943,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em São João Del Rei (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em São João Del Rei (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-ter-c-88b18cf8.html": {
@@ -14976,7 +14961,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Teresina (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Teresina (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-vil-c-c6dbc705.html": {
@@ -14994,7 +14979,7 @@
 "negocio",
 "linguas"
 ],
-"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Vila Velha (presenciais, inscrição na lista de interesse)",
+"titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Vila Velha (presenciais, inscrição na lista de espera)",
 "ultimo": "2026-12-10"
 },
 "curso-cursos-gratuitos-do-programa-senac-de-gratuidade-edital-01-2-c-5001d11d.html": {
@@ -15522,7 +15507,6 @@
 },
 "curso-defensivo-agricola-manual-c-70f51459.html": {
 "cidades": [
-"Itaúna",
 "Boa Esperança",
 "Iturama",
 "Jaíba",
@@ -15614,9 +15598,8 @@
 },
 "curso-defensivo-agricola-tratorizado-c-64cc6936.html": {
 "cidades": [
-"Tapira",
-"Três Pontas",
 "Campestre",
+"Três Pontas",
 "Carmo do Paranaíba",
 "Monte Carmelo",
 "Ibiá",
@@ -17585,8 +17568,6 @@
 },
 "curso-drone-asa-rotativa-pulverizacao-de-defensivos-agricolas-c-a1623093.html": {
 "cidades": [
-"Delfinópolis",
-"Conquista",
 "Capinópolis",
 "Poço Fundo",
 "Bueno Brandão",
@@ -19027,7 +19008,6 @@
 },
 "curso-emissao-de-nota-fiscal-eletronica-c-e997a011.html": {
 "cidades": [
-"Perobal",
 "Uraí"
 ],
 "desde": "2026-11-30",
@@ -19949,7 +19929,6 @@
 },
 "curso-equipamentos-de-ordenha-funcionamento-e-manutencao-c-d64331a6.html": {
 "cidades": [
-"Realeza",
 "Quedas do Iguaçu"
 ],
 "desde": "2026-11-30",
@@ -21757,7 +21736,6 @@
 },
 "curso-fabricacao-de-doce-de-leite-c-878a2928.html": {
 "cidades": [
-"Rio Pomba",
 "Pouso Alto",
 "Coronel Murta",
 "Passos",
@@ -23624,8 +23602,6 @@
 },
 "curso-frango-e-galinha-caipira-c-58a7b57c.html": {
 "cidades": [
-"Unaí",
-"Jordânia",
 "Josenópolis",
 "Manga",
 "Jaíba",
@@ -24019,7 +23995,6 @@
 },
 "curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
 "cidades": [
-"Mogi das Cruzes",
 "Bauru",
 "São Paulo"
 ],
@@ -25780,9 +25755,6 @@
 },
 "curso-guindauto-munck-c-6ff6738c.html": {
 "cidades": [
-"Capelinha",
-"João Pinheiro",
-"São João da Ponte",
 "Uberaba",
 "Pirajuba",
 "Pompéu"
@@ -28408,8 +28380,6 @@
 },
 "curso-instalador-de-sistemas-fotovoltaicos-celula-fotovoltaica-ins-c-35c3647e.html": {
 "cidades": [
-"Alvarenga",
-"Espinosa",
 "Guaraciama"
 ],
 "desde": "2026-11-30",
@@ -31681,8 +31651,6 @@
 },
 "curso-manejo-e-ordenha-boas-praticas-e-cuidados-com-o-rebanho-c-5f8a7240.html": {
 "cidades": [
-"Marilena",
-"Francisco Beltrão",
 "São José da Boa Vista",
 "Santa Mônica"
 ],
@@ -31716,7 +31684,6 @@
 },
 "curso-manejo-integrado-de-pragas-e-doencas-mip-d-c-16f547b9.html": {
 "cidades": [
-"São Gonçalo do Sapucaí",
 "Mutum",
 "Heliodora"
 ],
@@ -33196,7 +33163,17 @@
 },
 "curso-massagem-relaxante-c-b027c86f.html": {
 "cidades": [
-"São Carlos"
+"Americana",
+"São José do Rio Preto",
+"São Paulo",
+"Guaratinguetá",
+"Mogi Guaçu",
+"Guarulhos",
+"Bebedouro",
+"Limeira",
+"Marília",
+"Santos",
+"Jundiaí"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -34164,7 +34141,6 @@
 },
 "curso-mel-na-gastronomia-c-fdaa7b1e.html": {
 "cidades": [
-"Lunardelli",
 "Tuneiras do Oeste"
 ],
 "desde": "2026-11-30",
@@ -35700,7 +35676,6 @@
 },
 "curso-motosserra-operacao-e-manutencao-c-54e6271e.html": {
 "cidades": [
-"Sete Lagoas",
 "Bertópolis",
 "Montes Claros",
 "Teófilo Otoni",
@@ -36378,7 +36353,6 @@
 },
 "curso-nr-17-ergonomia-nas-atividades-agrarias-c-a46df362.html": {
 "cidades": [
-"Bom Jesus do Galho",
 "Conselheiro Pena",
 "Vargem Alegre"
 ],
@@ -36985,9 +36959,6 @@
 },
 "curso-olericultura-convencional-implantacao-c-de140d51.html": {
 "cidades": [
-"Bom Sucesso",
-"Virgolândia",
-"Itambacuri",
 "Arinos",
 "Careaçu",
 "Periquito"
@@ -37100,7 +37071,6 @@
 },
 "curso-operacao-de-carregadora-de-rodas-c-37585fdb.html": {
 "cidades": [
-"Campo Florido",
 "Abaeté",
 "Uberaba",
 "Felixlândia",
@@ -37171,10 +37141,6 @@
 },
 "curso-operacao-de-drones-c-c0457849.html": {
 "cidades": [
-"Bandeirantes",
-"Faxinal",
-"Maringá",
-"Terra Rica",
 "Mamborê",
 "Paranaguá",
 "Porto Rico",
@@ -37385,13 +37351,6 @@
 },
 "curso-operacao-de-tratores-agricolas-c-e5e8cd5d.html": {
 "cidades": [
-"Amparo",
-"Buritizal",
-"Capao Bonito",
-"Inubia Paulista",
-"Itai",
-"Pedregulho",
-"Suzanapolis",
 "Borborema",
 "Cedral",
 "Aracoiaba da Serra",
@@ -37465,8 +37424,6 @@
 },
 "curso-operacao-do-tap-empresas-24h-c-a479160c.html": {
 "cidades": [
-"Araporã",
-"Santa Juliana",
 "João Pinheiro",
 "Alvinópolis"
 ],
@@ -37583,9 +37540,6 @@
 },
 "curso-operacao-e-manutencao-de-rocadeira-c-95fcc6f3.html": {
 "cidades": [
-"Pouso Alto",
-"Araújos",
-"Jampruca",
 "Diamantina",
 "Águas Vermelhas",
 "Varginha",
@@ -37602,7 +37556,10 @@
 "Carmo do Cajuru",
 "Bueno Brandão",
 "Guaranésia",
-"Poços de Caldas"
+"Poços de Caldas",
+"Engenheiro Caldas",
+"Iapu",
+"Lagoa Formosa"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -37665,7 +37622,6 @@
 },
 "curso-operacao-e-manutencao-de-rocadora-lateral-c-bd824911.html": {
 "cidades": [
-"Dourado",
 "Piracicaba",
 "Penapolis"
 ],
@@ -37744,11 +37700,6 @@
 },
 "curso-operador-de-aeronaves-nao-tripuladas-drone-asa-rotativa-oper-c-8cd8c2ad.html": {
 "cidades": [
-"Carmo do Rio Claro",
-"Ubaí",
-"Uberaba",
-"Campestre",
-"Indianópolis",
 "Ninheira",
 "Guaxupé",
 "Martinho Campos",
@@ -37763,7 +37714,12 @@
 "Manga",
 "Patis",
 "Patos de Minas",
-"João Pinheiro"
+"João Pinheiro",
+"Inconfidentes",
+"Pai Pedro",
+"João Monlevade",
+"Guarani",
+"Turmalina"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -38039,8 +37995,6 @@
 },
 "curso-operador-de-empilhadeira-c-e0549e6a.html": {
 "cidades": [
-"Araguari",
-"Candeias",
 "São Gotardo",
 "Divinópolis",
 "São Sebastião do Rio Verde",
@@ -38065,7 +38019,6 @@
 },
 "curso-operador-de-escavadeira-hidraulica-c-bf1d69e4.html": {
 "cidades": [
-"Dom Bosco",
 "Santana da Vargem"
 ],
 "desde": "2026-11-30",
@@ -38292,8 +38245,6 @@
 },
 "curso-operador-de-motoniveladora-c-dc9370c4.html": {
 "cidades": [
-"Silveirânia",
-"Paiva",
 "Abaeté",
 "Bom Jesus do Amparo",
 "Antônio Prado de Minas",
@@ -38381,11 +38332,11 @@
 },
 "curso-operador-de-retroescavadeira-c-ca4c5a91.html": {
 "cidades": [
-"Guaxupé",
 "Jequitaí",
 "Medina",
 "Centralina",
 "Santo Antônio do Amparo",
+"Guaxupé",
 "Turvolândia",
 "Ituiutaba",
 "Campos Altos",
@@ -38815,7 +38766,6 @@
 },
 "curso-orquidea-c-cede0be0.html": {
 "cidades": [
-"Candido Mota",
 "Sao Jose do Rio Preto"
 ],
 "desde": "2026-11-30",
@@ -39875,7 +39825,6 @@
 },
 "curso-piscicultura-sistemas-de-cultivo-c-67b96b51.html": {
 "cidades": [
-"Nova Santa Rosa",
 "Cianorte"
 ],
 "desde": "2026-11-30",
@@ -40570,7 +40519,10 @@
 },
 "curso-podologia-esportiva-c-ed7ec850.html": {
 "cidades": [
-"São Carlos"
+"Guaratinguetá",
+"Campinas",
+"Santos",
+"Piracicaba"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -41009,7 +40961,6 @@
 },
 "curso-ppsc-alimentacao-saudavel-c-3b991dbf.html": {
 "cidades": [
-"Valentim Gentil",
 "Conchal"
 ],
 "desde": "2026-11-30",
@@ -42255,10 +42206,6 @@
 },
 "curso-primeiros-socorros-c-fa3508c8.html": {
 "cidades": [
-"Jacarezinho",
-"Jaguariaíva",
-"Reserva",
-"Paraíso do Norte",
 "Cidade Gaúcha",
 "Irati"
 ],
@@ -42497,7 +42444,6 @@
 },
 "curso-processamento-caseiro-de-banana-c-4cfaf292.html": {
 "cidades": [
-"Borborema",
 "Socorro"
 ],
 "desde": "2026-11-30",
@@ -42757,8 +42703,6 @@
 },
 "curso-processamento-caseiro-de-paes-c-ac57f2a7.html": {
 "cidades": [
-"Bauru",
-"Iracemapolis",
 "Jaborandi",
 "Duartina",
 "Barretos"
@@ -42813,7 +42757,6 @@
 },
 "curso-processamento-caseiro-de-salgados-massas-fermentadas-e-nao-f-c-f6388def.html": {
 "cidades": [
-"Garca",
 "Charqueada",
 "Nuporanga",
 "Santa Rita do Passa Quatro",
@@ -43306,7 +43249,6 @@
 },
 "curso-producao-artesanal-de-salgados-doces-e-bolos-festivos-c-661153df.html": {
 "cidades": [
-"Barbacena",
 "Brasília de Minas",
 "Minas Novas",
 "Machado",
@@ -43329,7 +43271,6 @@
 },
 "curso-producao-caseira-da-mandioca-e-seus-derivados-c-7b5ffe2c.html": {
 "cidades": [
-"Canguçu",
 "Santa Tereza"
 ],
 "desde": "2026-11-30",
@@ -43398,7 +43339,6 @@
 },
 "curso-producao-de-alimentos-a-base-de-arroz-e-derivados-c-55e2e239.html": {
 "cidades": [
-"Nonoai",
 "Júlio de Castilhos"
 ],
 "desde": "2026-11-30",
@@ -43462,7 +43402,6 @@
 },
 "curso-producao-de-biscoitos-e-bolachas-c-b46246ca.html": {
 "cidades": [
-"Mamborê",
 "Icaraíma"
 ],
 "desde": "2026-11-30",
@@ -45299,7 +45238,6 @@
 },
 "curso-qualidade-do-leite-c-39349cad.html": {
 "cidades": [
-"Luz",
 "Paula Cândido"
 ],
 "desde": "2026-11-30",
@@ -45758,7 +45696,6 @@
 },
 "curso-receitas-com-milho-c-a3b44770.html": {
 "cidades": [
-"Quedas do Iguaçu",
 "Faxinal"
 ],
 "desde": "2026-11-30",
@@ -46175,7 +46112,18 @@
 },
 "curso-reflexologia-das-maos-e-pes-c-4299fe1c.html": {
 "cidades": [
-"Bebedouro"
+"São José do Rio Preto",
+"Americana",
+"Bebedouro",
+"São Paulo",
+"Votuporanga",
+"Guaratinguetá",
+"Rio Claro",
+"Bauru",
+"Ourinhos",
+"Piracicaba",
+"Ribeirão Preto",
+"Catanduva"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -47021,7 +46969,6 @@
 },
 "curso-saude-da-mulher-c-a2a746fe.html": {
 "cidades": [
-"Machacalis",
 "Rubim"
 ],
 "desde": "2026-11-30",
@@ -47531,7 +47478,6 @@
 },
 "curso-seguranca-no-trabalho-em-espaco-confinado-nr-33-trabalhador-c-73a411f8.html": {
 "cidades": [
-"Espirito Santo do Turvo",
 "Guaira"
 ],
 "desde": "2026-11-30",
@@ -47548,8 +47494,6 @@
 },
 "curso-seguranca-no-trabalho-em-maquinas-equipamentos-e-implementos-c-6c6a7e4a.html": {
 "cidades": [
-"Guara",
-"Novo Horizonte",
 "Avare"
 ],
 "desde": "2026-11-30",
@@ -47582,7 +47526,6 @@
 },
 "curso-seguranca-no-uso-correto-de-agrotoxicos-nr-31-7-c-963b6847.html": {
 "cidades": [
-"Bocaina",
 "Gaviao Peixoto",
 "Guara"
 ],
@@ -47713,9 +47656,6 @@
 },
 "curso-seguranca-trabalho-em-altura-c-ba544cd7.html": {
 "cidades": [
-"Perdizes",
-"Carmo da Cachoeira",
-"Divinópolis",
 "Sacramento",
 "Patrocínio",
 "Santo Antônio do Amparo",
@@ -48608,10 +48548,6 @@
 },
 "curso-solda-a-arco-eletrico-eletrodo-revestido-c-ae006b92.html": {
 "cidades": [
-"Nepomuceno",
-"Poté",
-"Unaí",
-"Campos Altos",
 "Arinos",
 "Formiga",
 "Jequitaí",
@@ -48627,7 +48563,11 @@
 "Cachoeira de Pajeú",
 "Cristália",
 "Paula Cândido",
-"Jaboticatubas"
+"Unaí",
+"Jaboticatubas",
+"Simonésia",
+"Bela Vista de Minas",
+"Carmo da Cachoeira"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -53362,7 +53302,6 @@
 },
 "curso-torra-do-cafe-c-c3019658.html": {
 "cidades": [
-"Caratinga",
 "Camacho",
 "Inhapim",
 "Ilicínea",
@@ -53387,9 +53326,6 @@
 },
 "curso-tortas-e-docinhos-caseiros-c-805c6de8.html": {
 "cidades": [
-"Paraíso do Sul",
-"Pinheiro Machado",
-"Uruguaiana",
 "Canguçu",
 "Selbach",
 "Ijuí",
@@ -53546,7 +53482,6 @@
 },
 "curso-trabalhador-da-mecanizacao-agricola-gps-e-aplicativos-de-loc-c-028115f1.html": {
 "cidades": [
-"Salinas",
 "Berizal",
 "Pai Pedro",
 "Guarani"
@@ -53643,8 +53578,6 @@
 },
 "curso-trabalhador-na-manutencao-e-operacao-de-motocicletas-c-e3daf4d2.html": {
 "cidades": [
-"Malacacheta",
-"Santa Maria do Salto",
 "Caratinga",
 "Conselheiro Pena",
 "Jequeri",
@@ -53742,8 +53675,6 @@
 },
 "curso-trabalho-em-altura-nr-35-c-b9595964.html": {
 "cidades": [
-"Nova Esperança",
-"Cidade Gaúcha",
 "Ivaté",
 "Cianorte",
 "Guarapuava",
@@ -53768,7 +53699,6 @@
 },
 "curso-trabalho-em-espaco-confinado-nr-33-trabalhador-e-vigia-c-43941529.html": {
 "cidades": [
-"Ortigueira",
 "Santo Antônio da Platina",
 "Tibagi",
 "Luiziana",
@@ -54682,7 +54612,6 @@
 },
 "curso-vaqueiro-cria-e-recria-de-bezerras-praticas-zootecnicas-e-sa-c-83f0460f.html": {
 "cidades": [
-"Bocaiúva",
 "São Roque de Minas",
 "Ituiutaba",
 "Uberlândia"

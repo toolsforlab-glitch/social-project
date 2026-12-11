@@ -1379,9 +1379,12 @@
         if (d.minimo) el("acessos-minimo").textContent = d.minimo;
         el("acessos-data").textContent = "Atualizado de hora em hora; última mudança em " + new Date(d.atualizado).toLocaleString("pt-BR",
           { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
-        lista("acessos-hoje", d.hoje || [], "vez", "vezes", "Ainda não há cursos abertos 3 vezes hoje.");
-        lista("acessos-inscricoes", d.inscricoes || [], "clique", "cliques", "Ainda não há cursos com 3 cliques.");
-        barras("acessos-estados", d.estados || [], "vez", "vezes");
+        // só aparecem os blocos que têm números; sem nenhum, uma frase curta diz que o contador está a começar
+        var hoje = d.hoje || [], insc = d.inscricoes || [], est = d.estados || [];
+        lista("acessos-hoje", hoje, "vez", "vezes", ""); el("acessos-bloco-hoje").hidden = !hoje.length;
+        lista("acessos-inscricoes", insc, "clique", "cliques", ""); el("acessos-bloco-inscricoes").hidden = !insc.length;
+        barras("acessos-estados", est, "vez", "vezes"); el("acessos-bloco-estados").hidden = !(hoje.length || insc.length);
+        el("acessos-comecando").hidden = !!(hoje.length || insc.length);
         el("acessos-contador").hidden = false; caixa.hidden = false;
       }
       if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {

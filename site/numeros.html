@@ -56,13 +56,20 @@
   <div id="acessos-contador" hidden>
     <p>Quantas vezes a página de cada curso foi aberta e quantas vezes alguém clicou no botão que leva à inscrição. Um curso só aparece com pelo menos <span id="acessos-minimo">3</span> registros.</p>
     <p class="discreto"><strong>De onde vêm os números:</strong> um contador do próprio site, que soma os cliques sem guardar nada sobre quem visita. Cada pessoa conta uma vez por curso em cada visita. <span id="acessos-data"></span></p>
-    <h3>Cursos mais abertos hoje</h3>
-    <ol class="acessos-lista" id="acessos-hoje"></ol>
-    <h3>Cursos com mais cliques para se inscrever (últimos 7 dias)</h3>
-    <ol class="acessos-lista" id="acessos-inscricoes"></ol>
-    <h3>Cursos abertos em cada estado (últimos 7 dias)</h3>
-    <p class="discreto">O estado é o do curso, não o de quem visitou.</p>
-    <div class="barras" id="acessos-estados"></div>
+    <p id="acessos-comecando" hidden>O contador começou em 11 de dezembro de 2026. As listas aparecem aqui assim que algum curso for aberto pelo menos 3 vezes.</p>
+    <div id="acessos-bloco-hoje" hidden>
+      <h3>Cursos mais abertos hoje</h3>
+      <ol class="acessos-lista" id="acessos-hoje"></ol>
+    </div>
+    <div id="acessos-bloco-inscricoes" hidden>
+      <h3>Cursos com mais cliques para se inscrever (últimos 7 dias)</h3>
+      <ol class="acessos-lista" id="acessos-inscricoes"></ol>
+    </div>
+    <div id="acessos-bloco-estados" hidden>
+      <h3>Cursos abertos em cada estado (últimos 7 dias)</h3>
+      <p class="discreto">O estado é o do curso, não o de quem visitou.</p>
+      <div class="barras" id="acessos-estados"></div>
+    </div>
   </div>
   <div id="acessos-ga" hidden>
     <h3>Antes do contador: de 4 a 10 de dezembro</h3>

@@ -98,7 +98,7 @@
       "titulo": "IFB: abrem os cursos EJA-EPT 2027",
       "tarefa": "Hoje abrem as inscrições de ampla concorrência dos técnicos EJA-EPT 2027 do IFB (até 22/01/2027). Na aba Cursos estão linhas «Por abrir» (C-1735b440 Gama, C-e1f3a6b7 Taguatinga, C-f99a9c09 Brasília, C-36c2aba2 Recanto das Emas, C-5f74eef5 São Sebastião; C-c8f3c51e Samambaia abre a 21/12; C-719d7c89 Estrutural abre a 04/01/2027 se sobrarem vagas). Confirmar no Chrome a página https://www.ifb.edu.br/estude-no-ifb/noticias/49199-conheca-os-cursos-na-modalidade-eja-ept (o IFB pede CAPTCHA ao GitHub) e confirmar no site que as de hoje aparecem sem «Inscrições abrem em».",
       "precisa_do_responsavel": false,
-      "feito": ""
+      "feito": "2026-12-11: página do IFB conferida no Chrome: as 5 turmas que abriram hoje (Gama, Taguatinga, Brasília, Recanto das Emas, São Sebastião) já aparecem «Aberto» no site; prazo de 22/01/2027 acrescentado como data comprovada nas 7 linhas (Samambaia e Estrutural continuam «Por abrir», com itens próprios na agenda)."
     },
     {
       "data": "2026-12-13",
@@ -366,7 +366,7 @@
       "titulo": "IFCE Limoeiro do Norte – Técnico Integrado em Meio Ambiente (Edital 28/2026)",
       "tarefa": "Ler no Chrome o Edital 28/2026 do IFCE Limoeiro do Norte (portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-processo-seletivo-20271-curso-tecnico-integrado-em-meio-ambiente/; inscrições de 12/12 a 21/12/2026). Se a vaga for por sorteio ou ordem de inscrição (I8), criar o curso; se for por notas, fica fora (E3). Anotar na pendência da linha 143.",
       "precisa_do_responsavel": false,
-      "feito": "",
+      "feito": "2026-12-11: Edital 28/2026 lido no Chrome: seleção pelas notas do histórico escolar (item 1.2); fica fora (E3). Anotado na pendência da linha 143.",
       "notas": "2026-12-10: criado pela tarefa diária; o edital saiu a 10/12 e não foi lido hoje."
     }
   ]

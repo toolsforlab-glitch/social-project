@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-2094348562@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Técnicas de Serviços de Manicure
+DESCRIPTION:Senac Sobral\, Sobral. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-12-15-tecnicas-de-servicos-de-manicure/
+URL:https://psg.ce.senac.br/oportunidade/2027-12-15-tecnicas-de-servicos-de-manicure/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Serviços de Manicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

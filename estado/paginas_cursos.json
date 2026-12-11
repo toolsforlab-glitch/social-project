@@ -2168,6 +2168,23 @@
 "titulo": "Análise Termográfica",
 "ultimo": "2026-12-09"
 },
+"curso-analista-de-dados-c-1bd3bfa1.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-1bd3bfa1",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Analista de Dados",
+"ultimo": "2026-12-11"
+},
 "curso-analista-de-dados-c-fca3d387.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -5321,7 +5338,7 @@
 "negocio"
 ],
 "titulo": "Assistente Financeiro",
-"ultimo": "2026-12-02"
+"ultimo": "2026-12-11"
 },
 "curso-assistente-financeiro-c-3d642a0b.html": {
 "cidades": [
@@ -13182,7 +13199,8 @@
 },
 "curso-costureiro-c-5e97b4a5.html": {
 "cidades": [
-"Iguatu"
+"Iguatu",
+"Fortaleza"
 ],
 "desde": "2026-11-30",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
@@ -22846,6 +22864,23 @@
 "titulo": "Ferramentas de Marketing Digital",
 "ultimo": "2026-12-10"
 },
+"curso-ferramentas-de-marketing-digital-c-2c69f26c.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-2c69f26c",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Ferramentas de Marketing Digital",
+"ultimo": "2026-12-11"
+},
 "curso-ferramentas-de-marketing-digital-c-31df5511.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -23811,6 +23846,23 @@
 ],
 "titulo": "Formação - Programação em Python",
 "ultimo": "2026-12-10"
+},
+"curso-formacao-programacao-em-python-c-8de6dae9.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-8de6dae9",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Formação – Programação em Python",
+"ultimo": "2026-12-11"
 },
 "curso-formacao-tecnica-em-cozinha-c-266894aa.html": {
 "cidades": [
@@ -29056,6 +29108,23 @@
 "titulo": "Instagram para Negócios",
 "ultimo": "2026-12-10"
 },
+"curso-instagram-para-pequenos-negocios-c-7ec00fb5.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-7ec00fb5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Instagram para Pequenos Negócios",
+"ultimo": "2026-12-11"
+},
 "curso-instagram-para-produtores-rurais-c-8749b0dd.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -33515,6 +33584,22 @@
 "emprego"
 ],
 "titulo": "Maquiador",
+"ultimo": "2026-12-11"
+},
+"curso-maquiagem-avancada-c-434caf30.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-434caf30",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Maquiagem Avançada",
 "ultimo": "2026-12-11"
 },
 "curso-maquiagem-drag-c-2060a6f6.html": {
@@ -38923,6 +39008,23 @@
 "titulo": "Operador de Caixa.",
 "ultimo": "2026-12-10"
 },
+"curso-operador-de-caixa-c-8f9e644b.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-8f9e644b",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Operador de Caixa",
+"ultimo": "2026-12-11"
+},
 "curso-operador-de-caixa-c-bd749443.html": {
 "cidades": [
 "Maceió"
@@ -40552,6 +40654,22 @@
 ],
 "titulo": "Pensamento Crítico: análise crítica e resolução de problemas",
 "ultimo": "2026-12-10"
+},
+"curso-penteados-c-88be2173.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-88be2173",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Penteados",
+"ultimo": "2026-12-11"
 },
 "curso-penteados-contemporaneos-c-c9aced56.html": {
 "cidades": [
@@ -48158,6 +48276,22 @@
 "titulo": "Salgadeiro",
 "ultimo": "2026-12-11"
 },
+"curso-salgadeiro-c-c72586a0.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-c72586a0",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Salgadeiro",
+"ultimo": "2026-12-11"
+},
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
 "Florianópolis"
@@ -51465,6 +51599,22 @@
 ],
 "titulo": "Técnicas de Recepção em Meios de Hospedagem",
 "ultimo": "2026-12-10"
+},
+"curso-tecnicas-de-servicos-de-manicure-c-81407c38.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-81407c38",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Serviços de Manicure",
+"ultimo": "2026-12-11"
 },
 "curso-tecnicas-de-velas-artesanais-c-a6487096.html": {
 "cidades": [

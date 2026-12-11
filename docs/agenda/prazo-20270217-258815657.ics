@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-258815657@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Penteados
+DESCRIPTION:Senac Sobral\, Sobral. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-12-18-penteados/
+URL:https://psg.ce.senac.br/oportunidade/2027-12-18-penteados/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Penteados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

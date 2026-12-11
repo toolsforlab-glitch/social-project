@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-1000391030@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Costureiro
+DESCRIPTION:Senac Centro\, Fortaleza. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/costureiro-8/
+URL:https://psg.ce.senac.br/oportunidade/costureiro-8/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costureiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

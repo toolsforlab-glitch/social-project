@@ -482,3 +482,6 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .frase-topo label { font-size: 1rem; margin-bottom: .4rem; }
 .entrada-guia { font-size: 1.1rem; margin: 0 0 1rem; }
 .entrada-numeros-baixo { font-size: .98rem; color: var(--tinta-suave); margin: 0 0 1rem; }
+
+/* página Números: listas de acessos (11/12/2026) */
+.acessos-lista li { margin: .4em 0; }

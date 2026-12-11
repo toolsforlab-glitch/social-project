@@ -181,6 +181,34 @@
   }).observe(document.body, { childList: true, subtree: true });
 
   var pagina = document.body.getAttribute("data-pagina");
+  // Contador anônimo de acessos (11/12/2026, pedido do responsável; não depende dos cookies): manda ao servidor da busca
+  // só a ação e o código do curso, uma vez por curso e por ação em cada visita (sessionStorage). Nada que identifique a
+  // pessoa. «acesso» = página do curso aberta; «inscricao» = clique no botão que leva à inscrição. Totais na página Números.
+  var URL_CONTADOR = "https://estudar-busca-frase.tools-for-lab.workers.dev/visto";
+  function contar(acao, curso) {
+    if (!curso || !navigator.sendBeacon) return;
+    var chave = "contado-" + acao + "-" + curso;
+    try { if (sessionStorage.getItem(chave)) return; sessionStorage.setItem(chave, "1"); } catch (e) {}
+    try { navigator.sendBeacon(URL_CONTADOR, JSON.stringify({ a: acao, c: curso })); } catch (e) {}
+  }
+  function cursoDaPagina() {
+    var m = location.pathname.match(/\/curso-[^\/]*-c-([0-9a-f]{8})\.html$/i);
+    return m ? "C-" + m[1].toLowerCase() : "";
+  }
+  function cursoDoCartao(el) {
+    if (el.closest(".curso-pagina")) return cursoDaPagina();
+    var cartao = el.closest(".curso, .ficha"); if (!cartao) return "";
+    var m = (cartao.id || "").match(/^curso-C-([0-9a-f]{8})$/i);
+    if (m) return "C-" + m[1].toLowerCase();
+    var link = cartao.querySelector('a[href*="curso-"]');
+    m = link && (link.getAttribute("href") || "").match(/-c-([0-9a-f]{8})\.html/i);
+    return m ? "C-" + m[1].toLowerCase() : "";
+  }
+  if (cursoDaPagina()) contar("acesso", cursoDaPagina());
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a.botao");
+    if (a && a.closest(".curso, .ficha, .curso-pagina")) contar("inscricao", cursoDoCartao(a));
+  }, true);
   // Medição (Google Analytics): só envia se a pessoa aceitou os cookies (ver o bloco do aviso, mais abaixo).
   function medir(nome, dados) {
     if (!window.__gaLigado || typeof window.gtag !== "function") return;
@@ -1321,6 +1349,35 @@
         });
       }
     }).catch(function () { el("numeros-cartoes").innerHTML = '<p class="vazio">Não foi possível carregar os números agora.</p>'; });
+    acessosNumeros();
+  }
+  // «O que as pessoas mais procuram» (11/12/2026): totais do contador anônimo, gravados de hora em hora em
+  // dados/acessos.json pela rotina acessos.yml. A seção só aparece quando o arquivo existe.
+  function acessosNumeros() {
+    var caixa = el("acessos"); if (!caixa) return;
+    carregar("dados/acessos.json?h=" + Math.floor(Date.now() / 600000)).then(function (d) {
+      if (!d || !d.atualizado) return;
+      var vezes = function (n, um, varios) { return n.toLocaleString("pt-BR") + " " + (n === 1 ? um : varios); };
+      var lista = function (id, itens, um, varios, vazio) {
+        el(id).innerHTML = itens.length ? itens.map(function (c) {
+          var nome = c.pagina ? '<a href="' + esc(c.pagina) + '">' + esc(c.titulo) + "</a>" : esc(c.titulo);
+          return "<li>" + nome + '<span class="discreto"> · ' + esc([c.entidade, c.lugar].filter(Boolean).join(", ")) +
+            " · " + vezes(c.n, um, varios) + "</span></li>";
+        }).join("") : '<li class="vazio">' + vazio + "</li>";
+      };
+      if (d.minimo) el("acessos-minimo").textContent = d.minimo;
+      var q = new Date(d.atualizado);
+      el("acessos-data").textContent = "Números de " + q.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit",
+        hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília). Atualizados de hora em hora.";
+      lista("acessos-hoje", d.hoje || [], "acesso", "acessos", "Ainda não há cursos com acessos suficientes hoje.");
+      lista("acessos-inscricoes", d.inscricoes || [], "clique", "cliques", "Ainda não há cursos com cliques suficientes.");
+      var est = d.estados || [], maior = est.length ? est[0].n : 0;
+      el("acessos-estados").innerHTML = est.length ? est.map(function (e) {
+        return '<div class="barra"><span>' + esc(e.estado) + '</span><span class="barra-fundo"><span class="barra-cheia" style="width:' +
+          (maior ? e.n * 100 / maior : 0).toFixed(1) + '%"></span></span><span class="barra-valor">' + vezes(e.n, "acesso", "acessos") + "</span></div>";
+      }).join("") : '<p class="vazio">Ainda não há acessos registrados.</p>';
+      caixa.hidden = false;
+    }).catch(function () {});
   }
 
   // ------------------------------------------------------------ Cursos

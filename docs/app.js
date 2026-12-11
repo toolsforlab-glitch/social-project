@@ -185,6 +185,7 @@
   function medir(nome, dados) {
     if (!window.__gaLigado || typeof window.gtag !== "function") return;
     dados = dados || {}; dados.pagina = pagina;
+    if (saindo) dados.transport_type = "beacon";
     window.gtag("event", nome, dados);
   }
   // Evento seguido de mudança de página (busca por frase, 11/12/2026): sem esperar, o navegador sai antes de o GA enviar
@@ -197,6 +198,32 @@
     setTimeout(ir, 1000);
     window.gtag("event", nome, dados);
   }
+  // Clique num link do próprio site que abre na mesma aba (11/12/2026): segura a navegação até o GA confirmar (até 1 s).
+  // Ctrl, Cmd, Shift, botão do meio ou link para outra aba seguem normais (a página atual fica aberta). Dentro do Instagram,
+  // Facebook, TikTok e LinkedIn (APP_INTERNO) até o link «para outra aba» abre na mesma tela: aí também se segura.
+  function medirLink(ev, a, nome, dados) {
+    var mesmaAba = !a.target || a.target === "_self" || !!APP_INTERNO;
+    if (!mesmaAba || ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || a.hasAttribute("download")) {
+      medir(nome, dados); return;
+    }
+    ev.preventDefault();
+    medirEIr(nome, dados, a.href);
+  }
+  // Medições que esperam a pessoa parar (busca digitada, lista vazia, sugestão; 1,5 s): se ela sair da página
+  // ou trocar de aba antes, vão na hora, por beacon (11/12/2026). Antes perdiam-se.
+  var pendentes = {}, saindo = false;
+  function adiar(chave, fn, ms) {
+    cancelarAdiado(chave);
+    pendentes[chave] = { fn: fn, t: setTimeout(function () { delete pendentes[chave]; fn(); }, ms) };
+  }
+  function cancelarAdiado(chave) { if (pendentes[chave]) { clearTimeout(pendentes[chave].t); delete pendentes[chave]; } }
+  function despejarPendentes() {
+    saindo = true;
+    Object.keys(pendentes).forEach(function (k) { var p = pendentes[k]; clearTimeout(p.t); delete pendentes[k]; try { p.fn(); } catch (e) {} });
+    saindo = false;
+  }
+  window.addEventListener("pagehide", despejarPendentes);
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") despejarPendentes(); });
   // texto digitado na busca: curto e sem nada que pareça e-mail, telefone ou documento (ninguém deve ser identificável)
   function termoSeguro(s) {
     s = (s || "").toLowerCase().replace(/\s+/g, " ").trim().slice(0, 40);
@@ -2237,10 +2264,9 @@
       if (perto50.checked) medir("filtro", { filtro: "perto50", valor: cidade.value, estado: nomeOpcao(onde) });
     });
     // Medição: o que as pessoas procuram (e não encontram) e que filtros usam
-    var ultimaBusca = "", relogioBusca = null;
+    var ultimaBusca = "";
     function medirBusca(valor, n) {
-      clearTimeout(relogioBusca);
-      relogioBusca = setTimeout(function () {
+      adiar("busca", function () {
         var termo = termoSeguro(valor);
         if (termo.length < 2 || termo === ultimaBusca) return;
         ultimaBusca = termo;
@@ -2250,11 +2276,11 @@
       }, 1500);
     }
     // a sugestão «Você quis dizer…?»: quando aparece e quando é usada (7/12/2026)
-    var ultimaSugestao = "", relogioSugestao = null;
+    var ultimaSugestao = "";
     function medirSugestao(valor, sugestao) {
-      clearTimeout(relogioSugestao);
+      cancelarAdiado("sugestao");
       if (!sugestao) return;
-      relogioSugestao = setTimeout(function () {
+      adiar("sugestao", function () {
         var termo = termoSeguro(valor);
         if (termo.length < 2 || termo === ultimaSugestao) return;
         ultimaSugestao = termo;
@@ -2290,11 +2316,11 @@
       texto.value = a.getAttribute("data-sugestao");
       filtrar();
     });
-    var ultimaVazia = "", relogioVazia = null;
+    var ultimaVazia = "";
     function medirListaVazia(n, b) {
-      clearTimeout(relogioVazia);
+      cancelarAdiado("vazia");
       if (n) return;
-      relogioVazia = setTimeout(function () {
+      adiar("vazia", function () {
         var filtros = [];
         if (b.quero && b.quero.length) filtros.push("tema");
         if (b.facilita && b.facilita.length) filtros.push("facilita");
@@ -2558,7 +2584,7 @@
         var mostrarLugar = function (html, escolha, uf) {
           caixaLugar.innerHTML = html; caixaLugar.hidden = false;
           var a = caixaLugar.querySelector("a");
-          if (a) a.addEventListener("click", function () { medir("entrada_busca", { escolha: escolha, estado: uf }); });
+          if (a) a.addEventListener("click", function (ev) { medirLink(ev, a, "entrada_busca", { escolha: escolha, estado: uf }); });
           var esq = el("entrada-esquecer");
           if (esq) esq.addEventListener("click", function () {
             try { localStorage.removeItem("ultimo-lugar"); } catch (e) {}
@@ -3037,16 +3063,16 @@
       var curso = ev.target.closest(".curso, .ficha"), h = curso && curso.querySelector("h2, h3");
       var nomeCurso = h ? h.textContent.trim().slice(0, 100) : "";
       var a = ev.target.closest("a"), bt = ev.target.closest("button");
-      if (a && a.classList.contains("lembrar")) { medir("lembrete_prazo", { curso: nomeCurso }); return; }
-      if (a && /(^|\/)antes\.html#govbr$/.test(a.getAttribute("href") || "")) { medir("ver_passo_govbr", { curso: nomeCurso }); return; }
-      if (a && /whatsapp\.com/i.test(a.href)) { medir("abrir_canal_whatsapp", {}); return; }
+      if (a && a.classList.contains("lembrar")) { medirLink(ev, a, "lembrete_prazo", { curso: nomeCurso }); return; }  // no iPhone abre /agenda/… na mesma aba
+      if (a && /(^|\/)antes\.html#govbr$/.test(a.getAttribute("href") || "")) { medirLink(ev, a, "ver_passo_govbr", { curso: nomeCurso }); return; }
+      if (a && /whatsapp\.com/i.test(a.href)) { medirLink(ev, a, "abrir_canal_whatsapp", {}); return; }
       // «Mandar para o meu WhatsApp» no cartão: conta na meta «Indicar cursos» (10/12/2026)
-      if (a && a.classList.contains("whatsapp-eu")) { medir("indicar_cursos", { botao: "whatsapp_curso", curso: nomeCurso }); return; }
-      if (a && a.closest(".aviso") && /envie o curso/i.test(a.textContent)) { medir("abrir_formulario_parceiros", {}); return; }
-      if (a && a.closest(".guia")) { var g = a.closest(".guia"); medir("abrir_fonte_guia", { guia: g.id }); return; }
+      if (a && a.classList.contains("whatsapp-eu")) { medirLink(ev, a, "indicar_cursos", { botao: "whatsapp_curso", curso: nomeCurso }); return; }
+      if (a && a.closest(".aviso") && /envie o curso/i.test(a.textContent)) { medirLink(ev, a, "abrir_formulario_parceiros", {}); return; }
+      if (a && a.closest(".guia")) { var g = a.closest(".guia"); medirLink(ev, a, "abrir_fonte_guia", { guia: g.id }); return; }
       if (a && a.classList.contains("botao") && curso) {
         var dest = ""; try { dest = new URL(a.href, location.href).hostname; } catch (e) {}
-        medir("abrir_inscricao", { curso: nomeCurso, destino: dest }); return;
+        medirLink(ev, a, "abrir_inscricao", { curso: nomeCurso, destino: dest }); return;
       }
       // os botões da página «Para quem encaminha» (imprimir, WhatsApp, link, ficha) são medidos em encaminhar(),
       // no evento «encaminhar_botao», com o município e o estado

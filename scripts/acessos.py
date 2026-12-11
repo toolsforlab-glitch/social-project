@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,13 +27,32 @@ BRASILIA = dt.timezone(dt.timedelta(hours=-3))
 
 
 def consultar(sql):
-    conta, chave = os.environ.get("CF_CONTA", ""), os.environ.get("CF_TOKEN", "")
+    conta, chave = os.environ.get("CF_CONTA", "").strip(), os.environ.get("CF_TOKEN", "").strip()
     pedido = urllib.request.Request(
         f"https://api.cloudflare.com/client/v4/accounts/{conta}/analytics_engine/sql",
         data=(sql + " FORMAT JSON").encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {chave}", "Content-Type": "text/plain"})
-    with urllib.request.urlopen(pedido, timeout=60) as r:
-        return json.load(r).get("data", [])
+    try:
+        with urllib.request.urlopen(pedido, timeout=60) as r:
+            return json.load(r).get("data", [])
+    except urllib.error.HTTPError as e:
+        # mostra a resposta do Cloudflare (nunca a chave) para se saber porque recusou
+        print(f"Cloudflare recusou a consulta: HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+        diagnosticar(chave)
+        raise
+
+
+def diagnosticar(chave):
+    """Diz se a chave em si é válida (sem mostrar a chave): /user/tokens/verify."""
+    try:
+        p = urllib.request.Request("https://api.cloudflare.com/client/v4/user/tokens/verify",
+                                   headers={"Authorization": f"Bearer {chave}"})
+        with urllib.request.urlopen(p, timeout=30) as r:
+            d = json.load(r)
+        print("Verificação da chave:", json.dumps(d.get("result", {}), ensure_ascii=False), d.get("errors"))
+    except urllib.error.HTTPError as e:
+        print(f"Verificação da chave: HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}")
+    print(f"(tamanho da chave: {len(chave)} caracteres)")
 
 
 def por_curso(acao, desde_utc, limite):

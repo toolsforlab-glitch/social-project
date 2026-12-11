@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-1540492373@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Leitura e Interpretação de Projetos Mecânicos
+DESCRIPTION:SENAI São José dos Campos – Santana\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/leitura-e-interpretacao-de-projetos-mecanicos/111972#escola-302-2027-02-02-140661
+URL:https://www.sp.senai.br/curso/leitura-e-interpretacao-de-projetos-mecanicos/111972#escola-302-2027-02-02-140661
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Leitura e Interpretação de Projetos Mecânicos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

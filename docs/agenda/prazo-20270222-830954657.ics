@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-830954657@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Sistema de Pintura Airless
+DESCRIPTION:SENAI São José dos Campos – Santana\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/sistema-de-pintura-airless/109071#escola-302-2027-02-23-8b37a4
+URL:https://www.sp.senai.br/curso/sistema-de-pintura-airless/109071#escola-302-2027-02-23-8b37a4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Sistema de Pintura Airless
+END:VALARM
+END:VEVENT
+END:VCALENDAR

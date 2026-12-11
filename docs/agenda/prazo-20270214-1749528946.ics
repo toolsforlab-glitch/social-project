@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1749528946@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: AutoCAD 2D Aplicado à Construção Civil
+DESCRIPTION:SENAI São José dos Campos – Santana\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/autocad-2d-aplicado-a-construcao-civil/108947#escola-302-2027-02-15-0a1067
+URL:https://www.sp.senai.br/curso/autocad-2d-aplicado-a-construcao-civil/108947#escola-302-2027-02-15-0a1067
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: AutoCAD 2D Aplicado à Construção Civil
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270531-1089093431@cursos-gratuitos
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Último dia de inscrição: Criação de Agentes de IA com o Microsoft AI Foundry
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/criacao-de-agentes-de-ia-com-o-microsoft-ai-foundry/111634#escola-134-2027-06-01-231a49
+URL:https://www.sp.senai.br/curso/criacao-de-agentes-de-ia-com-o-microsoft-ai-foundry/111634#escola-134-2027-06-01-231a49
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Criação de Agentes de IA com o Microsoft AI Foundry
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-1733360693@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Excel Básico com IA Generativa
+DESCRIPTION:SENAI São Paulo – Vila Mariana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/excel-basico-com-ia-generativa/112958#escola-109-2027-01-04-41f7c8
+URL:https://www.sp.senai.br/curso/excel-basico-com-ia-generativa/112958#escola-109-2027-01-04-41f7c8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Excel Básico com IA Generativa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

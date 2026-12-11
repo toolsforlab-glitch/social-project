@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1823729057@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Técnicas para Assentamento de Revestimentos Cerâmicos
+DESCRIPTION:SENAI São José dos Campos – Santana\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/tecnicas-para-assentamento-de-revestimentos-ceramicos/109093#escola-302-2027-02-13-11ee05
+URL:https://www.sp.senai.br/curso/tecnicas-para-assentamento-de-revestimentos-ceramicos/109093#escola-302-2027-02-13-11ee05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Assentamento de Revestimentos Cerâmicos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

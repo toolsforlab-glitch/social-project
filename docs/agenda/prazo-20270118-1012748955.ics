@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-1012748955@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Power BI e Análise de Dados com IA
+DESCRIPTION:SENAI São Paulo – Tatuapé\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/power-bi-e-analise-de-dados-com-ia/113352#escola-126-2027-01-19-5b675c
+URL:https://www.sp.senai.br/curso/power-bi-e-analise-de-dados-com-ia/113352#escola-126-2027-01-19-5b675c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Power BI e Análise de Dados com IA
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270402-1836860176@cursos-gratuitos
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Último dia de inscrição: Edição de Vídeos com Adobe Premiere
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/edicao-de-videos-com-adobe-premiere/88091#escola-134-2027-04-03-f1de54
+URL:https://www.sp.senai.br/curso/edicao-de-videos-com-adobe-premiere/88091#escola-134-2027-04-03-f1de54
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Edição de Vídeos com Adobe Premiere
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270205-856983060@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Último dia de inscrição: Fabricação de Bolos Caseiros
+DESCRIPTION:SENAI Santa Bárbara d´Oeste – Cidade Industrial\, Santa Bárbara d´Oeste. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/fabricacao-de-bolos-caseiros/105672#escola-514-2027-02-06-ebbafc
+URL:https://www.sp.senai.br/curso/fabricacao-de-bolos-caseiros/105672#escola-514-2027-02-06-ebbafc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fabricação de Bolos Caseiros
+END:VALARM
+END:VEVENT
+END:VCALENDAR

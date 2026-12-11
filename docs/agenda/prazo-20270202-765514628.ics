@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-765514628@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Modelagem BIM para Instalações Elétricas
+DESCRIPTION:SENAI São José dos Campos – Santana\, São José dos Campos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/modelagem-bim-para-instalacoes-eletricas/109062#escola-302-2027-02-03-b870bf
+URL:https://www.sp.senai.br/curso/modelagem-bim-para-instalacoes-eletricas/109062#escola-302-2027-02-03-b870bf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem BIM para Instalações Elétricas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

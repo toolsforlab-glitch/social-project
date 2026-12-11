@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-1058542011@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Penteados
+DESCRIPTION:Escola de Gastronomia e Hotelaria do Ceará - Fortaleza. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2026-35-298-penteados/
+URL:https://psg.ce.senac.br/oportunidade/2026-35-298-penteados/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Penteados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

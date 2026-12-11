@@ -170,6 +170,23 @@
 "titulo": "A Arte de se Comunicar e de Vender Mais",
 "ultimo": "2026-12-01"
 },
+"curso-a-arte-de-se-comunicar-e-de-vender-mais-c-d52be937.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-d52be937",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "A Arte de se Comunicar e de Vender Mais",
+"ultimo": "2026-12-11"
+},
 "curso-a-arte-do-churrasco-sabores-e-perfeicao-na-grelha-c-1330f364.html": {
 "cidades": [
 "Engenheiro Beltrão",
@@ -8020,7 +8037,7 @@
 "negocio"
 ],
 "titulo": "Bolos, Recheios e Coberturas",
-"ultimo": "2026-11-19"
+"ultimo": "2026-12-11"
 },
 "curso-bombeiro-civil-c-9ca02820.html": {
 "cidades": [
@@ -17179,6 +17196,20 @@
 "titulo": "Design de Mechas e de Cor",
 "ultimo": "2026-12-02"
 },
+"curso-design-de-sobrancelhas-c-1671e88e.html": {
+"cidades": [],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-1671e88e",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design de Sobrancelhas",
+"ultimo": "2026-12-11"
+},
 "curso-design-de-sobrancelhas-c-27f742dd.html": {
 "cidades": [
 "Brasília"
@@ -24626,6 +24657,22 @@
 ],
 "titulo": "Frango e Galinha Caipira",
 "ultimo": "2026-12-09"
+},
+"curso-frentista-c-16719ea5.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-16719ea5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Frentista",
+"ultimo": "2026-12-11"
 },
 "curso-frentista-c-e974ea15.html": {
 "cidades": [
@@ -32165,7 +32212,7 @@
 "emprego"
 ],
 "titulo": "Limpeza de pele",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-11"
 },
 "curso-limpeza-de-pele-para-iniciantes-c-77ec2b68.html": {
 "cidades": [],
@@ -40996,6 +41043,22 @@
 ],
 "titulo": "Penteados Contemporâneos",
 "ultimo": "2026-12-01"
+},
+"curso-penteados-para-noivas-c-f53c90c4.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-11",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-f53c90c4",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Penteados para Noivas",
+"ultimo": "2026-12-11"
 },
 "curso-pequenos-criadores-com-inteligencia-artificial-c-c4673a80.html": {
 "cidades": [

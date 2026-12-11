@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261214-792157937@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Último dia de inscrição: A Arte de se Comunicar e de Vender Mais
+DESCRIPTION:Senac Centro\, Fortaleza. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/a-arte-de-se-comunicar-e-de-vender-mais/
+URL:https://psg.ce.senac.br/oportunidade/a-arte-de-se-comunicar-e-de-vender-mais/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: A Arte de se Comunicar e de Vender Mais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

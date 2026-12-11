@@ -1376,7 +1376,6 @@
       var d = r[0], g = r[1];
       // os dois quadros podem aparecer juntos; o do Google Analytics sai sozinho a 19/12/2026, quando o contador já tem 7 dias
       if (d && d.atualizado) {
-        if (d.minimo) el("acessos-minimo").textContent = d.minimo;
         el("acessos-data").textContent = "Atualizado de hora em hora; última mudança em " + new Date(d.atualizado).toLocaleString("pt-BR",
           { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
         // só aparecem os blocos que têm números; sem nenhum, uma frase curta diz que o contador está a começar
@@ -1386,7 +1385,7 @@
         barras("acessos-estados", est, "vez", "vezes"); el("acessos-bloco-estados").hidden = !(hoje.length || insc.length);
         // sem listas, a explicação do contador fica escondida e só uma frase no fim diz que ele começou (11/12/2026)
         var temListas = !!(hoje.length || insc.length);
-        el("acessos-contador").hidden = !temListas; el("acessos-comecando").hidden = temListas;
+        el("acessos-contador").hidden = !temListas;
         caixa.hidden = false;
       }
       if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {

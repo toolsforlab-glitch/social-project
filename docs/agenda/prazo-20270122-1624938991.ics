@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1624938991@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Técnico em Produção de Áudio e Vídeo integrado ao ensino médio (EJA-EPT) – IFB Campus Recanto das Emas
+DESCRIPTION:Recanto das Emas. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/recantodasemas/49052-processo-seletivo-para-ingresso-no-curso-tecnico-em-producao-de-audio-e-video-eja-ept
+URL:https://www.ifb.edu.br/recantodasemas/49052-processo-seletivo-para-ingresso-no-curso-tecnico-em-producao-de-audio-e-video-eja-ept
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Produção de Áudio e Vídeo integrado ao ensino médio (EJA-EPT) – IFB Campus Recanto das Emas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

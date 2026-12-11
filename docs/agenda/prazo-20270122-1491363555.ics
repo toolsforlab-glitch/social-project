@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1491363555@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Técnico em Modelagem do Vestuário integrado ao ensino médio (EJA-EPT) – IFB Campus Taguatinga
+DESCRIPTION:Taguatinga. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/gama/49023
+URL:https://www.ifb.edu.br/gama/49023
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Modelagem do Vestuário integrado ao ensino médio (EJA-EPT) – IFB Campus Taguatinga
+END:VALARM
+END:VEVENT
+END:VCALENDAR

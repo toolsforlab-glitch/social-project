@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-31450028@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA-EPT) – IFB Campus Gama
+DESCRIPTION:Gama. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/estude-no-ifb/noticias/49010
+URL:https://www.ifb.edu.br/estude-no-ifb/noticias/49010
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA-EPT) – IFB Campus Gama
+END:VALARM
+END:VEVENT
+END:VCALENDAR

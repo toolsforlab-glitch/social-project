@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-385530742@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Técnico em Meio Ambiente integrado ao ensino médio (EJA-EPT) – IFB Campus Estrutural
+DESCRIPTION:Estrutural (SCIA). Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/campus-estrutural/49081-curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja
+URL:https://www.ifb.edu.br/campus-estrutural/49081-curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Meio Ambiente integrado ao ensino médio (EJA-EPT) – IFB Campus Estrutural
+END:VALARM
+END:VEVENT
+END:VCALENDAR

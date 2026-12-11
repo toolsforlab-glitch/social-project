@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-89917986@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Controle e acompanhamento de desempenho em redes sociais
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/controle-e-acompanhamento-de-desempenho-em-redes-sociais/105688#escola-134-2027-01-27-54bf25
+URL:https://www.sp.senai.br/curso/controle-e-acompanhamento-de-desempenho-em-redes-sociais/105688#escola-134-2027-01-27-54bf25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Controle e acompanhamento de desempenho em redes sociais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

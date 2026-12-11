@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1956268544@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Assistente de Recursos Humanos
+DESCRIPTION:Senac Bertioga\, Bertioga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900404806
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900404806
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Recursos Humanos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

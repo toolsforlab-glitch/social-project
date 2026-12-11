@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1155229282@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Radialista - produção de rádio e TV
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-radialista-producao-de-radio-e-tv#turma-9900393451
+URL:https://www.sp.senac.br/cursos-livres/curso-de-radialista-producao-de-radio-e-tv#turma-9900393451
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Radialista - produção de rádio e TV
+END:VALARM
+END:VEVENT
+END:VCALENDAR

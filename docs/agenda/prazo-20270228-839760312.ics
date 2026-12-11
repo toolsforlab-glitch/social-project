@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-839760312@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Design Biofílico: ambientes integrados à natureza
+DESCRIPTION:Senac São Carlos\, São Carlos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-design-biofilico-ambientes-integrados-a-natureza#turma-9900396955
+URL:https://www.sp.senac.br/cursos-livres/curso-de-design-biofilico-ambientes-integrados-a-natureza#turma-9900396955
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Design Biofílico: ambientes integrados à natureza
+END:VALARM
+END:VEVENT
+END:VCALENDAR

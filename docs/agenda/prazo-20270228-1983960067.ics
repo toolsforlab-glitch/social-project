@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1983960067@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Técnico em Guia de Turismo
+DESCRIPTION:Senac Presidente Prudente\, Presidente Prudente. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-guia-de-turismo-presencial-ead#turma-9900399071
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-guia-de-turismo-presencial-ead#turma-9900399071
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Guia de Turismo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

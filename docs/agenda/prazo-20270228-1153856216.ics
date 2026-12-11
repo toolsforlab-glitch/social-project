@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1153856216@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Formação de Barista: técnicas de avaliação sensorial de cafés
+DESCRIPTION:Senac Penha\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-tecnicas-de-avaliacao-sensorial-de-cafes#turma-9900396762
+URL:https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-tecnicas-de-avaliacao-sensorial-de-cafes#turma-9900396762
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formação de Barista: técnicas de avaliação sensorial de cafés
+END:VALARM
+END:VEVENT
+END:VCALENDAR

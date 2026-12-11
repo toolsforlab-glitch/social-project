@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1690645760@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Turismo de Base Comunitária: singularidades e novos caminhos
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-turismo-de-base-comunitaria-singularidades-e-novos-caminhos#turma-9900392888
+URL:https://www.sp.senac.br/cursos-livres/curso-de-turismo-de-base-comunitaria-singularidades-e-novos-caminhos#turma-9900392888
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Turismo de Base Comunitária: singularidades e novos caminhos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

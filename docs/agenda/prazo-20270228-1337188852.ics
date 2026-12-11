@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1337188852@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Manicure e Pedicure
+DESCRIPTION:Senac Americana\, Americana. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-manicure-e-pedicure#turma-9900399512
+URL:https://www.sp.senac.br/cursos-livres/curso-de-manicure-e-pedicure#turma-9900399512
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

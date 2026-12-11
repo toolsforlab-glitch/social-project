@@ -667,7 +667,8 @@
 "cidades": [
 "Guaratinguetá",
 "Americana",
-"Osasco"
+"Osasco",
+"Santos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -1670,6 +1671,7 @@
 },
 "curso-alfaiataria-contemporanea-saia-camisa-e-calca-c-82fe8276.html": {
 "cidades": [
+"Araçatuba",
 "Pindamonhangaba"
 ],
 "desde": "2026-12-08",
@@ -4190,6 +4192,7 @@
 "Araçatuba",
 "Ourinhos",
 "São José do Rio Preto",
+"Bertioga",
 "Botucatu"
 ],
 "desde": "2026-12-08",
@@ -4496,6 +4499,22 @@
 "titulo": "Assistente de Design Gráfico para Interfaces Digitais",
 "ultimo": "2026-12-04"
 },
+"curso-assistente-de-e-commerce-c-33c46e8c.html": {
+"cidades": [
+"Bertioga"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-33c46e8c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de E-Commerce",
+"ultimo": "2026-12-11"
+},
 "curso-assistente-de-gestao-ambiental-c-8dfe7737.html": {
 "cidades": [
 "Juruti"
@@ -4708,7 +4727,8 @@
 "Franca",
 "Itapetininga",
 "Itapira",
-"Osasco"
+"Osasco",
+"Bertioga"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -5052,7 +5072,8 @@
 "São Paulo",
 "Bauru",
 "Ourinhos",
-"Itu"
+"Itu",
+"Bertioga"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -5264,6 +5285,22 @@
 ],
 "titulo": "Assistente de Tecnologias da Informação",
 "ultimo": "2026-12-01"
+},
+"curso-assistente-em-gestao-de-dados-c-922977ad.html": {
+"cidades": [
+"Bertioga"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-922977ad",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente em Gestão de Dados",
+"ultimo": "2026-12-11"
 },
 "curso-assistente-em-producao-para-editoriais-e-publicidade-c-33bf6321.html": {
 "cidades": [
@@ -5498,7 +5535,9 @@
 },
 "curso-atendente-de-farmacia-c-e757b991.html": {
 "cidades": [
-"Pindamonhangaba"
+"Pindamonhangaba",
+"Bebedouro",
+"Ourinhos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -6362,6 +6401,22 @@
 "titulo": "Auxiliar de Cozinha",
 "ultimo": "2026-12-10"
 },
+"curso-auxiliar-de-garcom-cumim-c-7f153da9.html": {
+"cidades": [
+"Sorocaba"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-7f153da9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Garçom (Cumim)",
+"ultimo": "2026-12-11"
+},
 "curso-auxiliar-de-garcom-cumim-c-abb85f48.html": {
 "cidades": [
 "Aracaju"
@@ -7164,6 +7219,22 @@
 "titulo": "Básico em Chás e Infusões",
 "ultimo": "2026-12-01"
 },
+"curso-basico-em-destilados-degustacao-harmonizacao-e-servico-c-ba3b2fd2.html": {
+"cidades": [
+"Ribeirão Preto"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-ba3b2fd2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Básico em Destilados: degustação, harmonização e serviço",
+"ultimo": "2026-12-11"
+},
 "curso-basico-em-logistica-c-04291c21.html": {
 "cidades": [
 "Jundiaí"
@@ -7437,7 +7508,8 @@
 "São Paulo",
 "Catanduva",
 "Bauru",
-"Sorocaba"
+"Sorocaba",
+"Taubaté"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -9517,7 +9589,8 @@
 },
 "curso-casamento-do-planejamento-a-celebracao-em-grande-estilo-c-019cb781.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -10143,7 +10216,7 @@
 "emprego"
 ],
 "titulo": "Coleta de Sangue em Hemoterapia: doador e paciente",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-b3d6e7e8.html": {
 "cidades": [],
@@ -11708,7 +11781,8 @@
 "curso-concierge-personalizacao-e-experiencia-do-cliente-c-df072ce4.html": {
 "cidades": [
 "Taubaté",
-"Campinas"
+"Campinas",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -13055,7 +13129,8 @@
 "Campinas",
 "Itapetininga",
 "São Bernardo do Campo",
-"Ourinhos"
+"Ourinhos",
+"Franca"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -13550,7 +13625,7 @@
 "emprego"
 ],
 "titulo": "Cozinheiro",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-credito-fundiario-na-pratica-c-f57338f8.html": {
 "cidades": [],
@@ -16955,7 +17030,8 @@
 "Mogi Guaçu",
 "Taubaté",
 "Piracicaba",
-"Ribeirão Preto"
+"Ribeirão Preto",
+"São Carlos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -17225,6 +17301,22 @@
 "negocio"
 ],
 "titulo": "Design na empresa",
+"ultimo": "2026-12-11"
+},
+"curso-design-para-criacao-de-layouts-c-b18998d0.html": {
+"cidades": [
+"Ourinhos"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-b18998d0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design para Criação de Layouts",
 "ultimo": "2026-12-11"
 },
 "curso-design-para-midias-digitais-c-bc128991.html": {
@@ -17565,7 +17657,7 @@
 "emprego"
 ],
 "titulo": "Dinâmicas de Grupo com Foco em Competências",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-direcao-lideranca-e-motivacao-na-empresa-rural-c-b3c9ec77.html": {
 "cidades": [],
@@ -18068,7 +18160,8 @@
 },
 "curso-doula-c-72f75693.html": {
 "cidades": [
-"Araraquara"
+"Araraquara",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -20315,7 +20408,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Administração",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-ensino-medio-tecnico-em-informatica-c-c8327377.html": {
 "cidades": [
@@ -20342,7 +20435,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Informática",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-ensino-medio-tecnico-em-inteligencia-artificial-c-b1473173.html": {
 "cidades": [
@@ -20359,7 +20452,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Inteligência Artificial",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-ensino-medio-tecnico-em-multimidia-c-065fa44b.html": {
 "cidades": [
@@ -20385,7 +20478,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Multimídia",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-ensino-medio-tecnico-em-publicidade-c-e63c7ef2.html": {
 "cidades": [
@@ -20402,7 +20495,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Publicidade",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-entenda-como-a-ia-afeta-voce-e-o-seu-governo-c-76cd0fee.html": {
 "cidades": [],
@@ -21263,7 +21356,8 @@
 "cidades": [
 "São Paulo",
 "São José dos Campos",
-"Osasco"
+"Osasco",
+"Americana"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -21296,7 +21390,8 @@
 "curso-especializacao-tecnica-em-enfermagem-em-unidade-de-terapia-i-c-af5d0b4d.html": {
 "cidades": [
 "Guaratinguetá",
-"São Paulo"
+"São Paulo",
+"Araraquara"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -21324,6 +21419,22 @@
 "emprego"
 ],
 "titulo": "Especialização Técnica em Enfermagem em Urgência e Emergência",
+"ultimo": "2026-12-01"
+},
+"curso-especializacao-tecnica-em-higiene-ocupacional-c-1a973f6d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-1a973f6d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Especialização Técnica em Higiene Ocupacional",
 "ultimo": "2026-12-01"
 },
 "curso-especializacao-tecnica-em-instrumentacao-cirurgica-c-588ed950.html": {
@@ -21394,7 +21505,8 @@
 },
 "curso-especializacao-tecnica-em-seguranca-do-trabalho-na-construca-c-4e990ebc.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Limeira"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -21983,7 +22095,9 @@
 "cidades": [
 "São Paulo",
 "Ribeirão Preto",
-"Piracicaba"
+"Piracicaba",
+"Americana",
+"Bauru"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -23546,7 +23660,8 @@
 },
 "curso-formacao-cisco-ccna-v7-0-c-e90ac32f.html": {
 "cidades": [
-"Ribeirão Preto"
+"Ribeirão Preto",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -23632,6 +23747,22 @@
 ],
 "titulo": "Formação de Barista: preparo e serviço de café espresso",
 "ultimo": "2026-12-01"
+},
+"curso-formacao-de-barista-tecnicas-de-avaliacao-sensorial-de-cafes-c-3f484ee0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-3f484ee0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Formação de Barista: técnicas de avaliação sensorial de cafés",
+"ultimo": "2026-12-11"
 },
 "curso-formacao-de-bartender-preparo-e-servico-de-coqueteis-c-5f625c8f.html": {
 "cidades": [
@@ -23727,7 +23858,8 @@
 },
 "curso-formacao-de-sommelier-vinhos-c-d66e67cf.html": {
 "cidades": [
-"São José do Rio Preto"
+"São José do Rio Preto",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -23757,6 +23889,22 @@
 ],
 "titulo": "Formação de Sommelier: vinhos do Brasil",
 "ultimo": "2026-12-01"
+},
+"curso-formacao-de-sommelier-vinhos-do-novo-mundo-c-959b7964.html": {
+"cidades": [
+"Bebedouro"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-959b7964",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Formação de Sommelier: vinhos do Novo Mundo",
+"ultimo": "2026-12-11"
 },
 "curso-formacao-de-sommelier-vinhos-do-velho-mundo-c-cef5780f.html": {
 "cidades": [
@@ -23793,7 +23941,8 @@
 "cidades": [
 "São José do Rio Preto",
 "Bauru",
-"Marília"
+"Marília",
+"Guarulhos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -23835,7 +23984,8 @@
 "Ourinhos",
 "Marília",
 "Registro",
-"Presidente Prudente"
+"Presidente Prudente",
+"São José do Rio Preto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -25170,7 +25320,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-garcom-c-9647ecc2.html": {
 "cidades": [
@@ -25502,7 +25652,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento do Tempo",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-gerenciamento-integrado-de-residuos-solidos-c-11980316.html": {
 "cidades": [
@@ -26017,7 +26167,8 @@
 "curso-gestao-de-perfil-para-redes-sociais-c-036b5bc6.html": {
 "cidades": [
 "São José do Rio Preto",
-"São Paulo"
+"São Paulo",
+"Santos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -27440,7 +27591,8 @@
 "curso-iluminacao-residencial-c-39e7fad1.html": {
 "cidades": [
 "São Paulo",
-"Registro"
+"Registro",
+"Presidente Prudente"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -28361,7 +28513,8 @@
 "Ourinhos",
 "Pindamonhangaba",
 "Americana",
-"Limeira"
+"Limeira",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -28630,7 +28783,6 @@
 "Ribeirão Preto",
 "Salto",
 "São José do Rio Preto",
-"Itapetininga",
 "Rio Claro",
 "Santo André",
 "São João da Boa Vista",
@@ -28790,7 +28942,9 @@
 "Itapetininga",
 "Franca",
 "Jaú",
-"Barretos"
+"Barretos",
+"Itu",
+"Rio Claro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -29690,8 +29844,8 @@
 },
 "curso-inteligencia-artificial-aplicada-aos-processos-de-rh-c-891dd2a2.html": {
 "cidades": [
-"Franca",
-"São Bernardo do Campo"
+"São Bernardo do Campo",
+"Franca"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -31832,7 +31986,8 @@
 "cidades": [
 "Presidente Prudente",
 "Jundiaí",
-"São José do Rio Preto"
+"São José do Rio Preto",
+"Jaboticabal"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -32020,7 +32175,8 @@
 "curso-lingua-brasileira-de-sinais-2-c-f816636a.html": {
 "cidades": [
 "São Paulo",
-"São Bernardo do Campo"
+"São Bernardo do Campo",
+"Ribeirão Preto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -32063,7 +32219,8 @@
 "São Carlos",
 "Bauru",
 "Bebedouro",
-"Jaú"
+"Jaú",
+"Votuporanga"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -32890,7 +33047,9 @@
 "Araraquara",
 "Franca",
 "Limeira",
-"Bauru"
+"Bauru",
+"Americana",
+"Guarulhos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -33092,7 +33251,7 @@
 "emprego"
 ],
 "titulo": "Manipulação de Fórmulas Veterinárias para Cães e Gatos",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-manipulacao-de-imagens-fotograficas-com-inteligencia-artific-c-de742dde.html": {
 "cidades": [
@@ -33130,8 +33289,8 @@
 },
 "curso-manipulacao-de-medicamentos-homeopaticos-e-florais-c-e5f97c6b.html": {
 "cidades": [
+"Limeira",
 "Campinas",
-"Taubaté",
 "São Paulo"
 ],
 "desde": "2026-12-02",
@@ -33569,7 +33728,8 @@
 "Araçatuba",
 "São José do Rio Preto",
 "Botucatu",
-"Guarulhos"
+"Guarulhos",
+"Bauru"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -33727,7 +33887,9 @@
 "Osasco",
 "São Bernardo do Campo",
 "Mogi Guaçu",
-"Santo André"
+"Santo André",
+"Bauru",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -33785,7 +33947,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Social",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-maquiagem-social-c-e4568c1f.html": {
 "cidades": [
@@ -36765,6 +36927,22 @@
 "titulo": "Montagem, Configuração e Manutenção de Computadores",
 "ultimo": "2026-12-10"
 },
+"curso-montagem-de-mesas-de-buffet-e-coffee-break-c-cb454c13.html": {
+"cidades": [
+"Sorocaba"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-cb454c13",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montagem de Mesas de Buffet e Coffee Break",
+"ultimo": "2026-12-11"
+},
 "curso-montagem-de-painel-e-sanca-em-drywall-c-5336cb65.html": {
 "cidades": [
 "Paulínia"
@@ -38012,7 +38190,8 @@
 "São Paulo",
 "Jundiaí",
 "Campinas",
-"Presidente Prudente"
+"Presidente Prudente",
+"Franca"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -40986,7 +41165,8 @@
 },
 "curso-pilotagem-de-drones-c-dc3c730d.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Bertioga"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -42958,7 +43138,8 @@
 "curso-preparacao-para-o-mundo-do-trabalho-c-3674d004.html": {
 "cidades": [
 "Itapira",
-"São Paulo"
+"São Paulo",
+"Bertioga"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -43524,7 +43705,8 @@
 "Campinas",
 "Taubaté",
 "Franca",
-"Piracicaba"
+"Piracicaba",
+"Bebedouro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -45308,12 +45490,13 @@
 "emprego"
 ],
 "titulo": "Produção de Vídeo Mobile",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-producao-de-videos-para-internet-c-8bdac115.html": {
 "cidades": [
 "São Bernardo do Campo",
-"Ourinhos"
+"Ourinhos",
+"Americana"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -45705,7 +45888,8 @@
 "São José dos Campos",
 "Botucatu",
 "Marília",
-"Ribeirão Preto"
+"Ribeirão Preto",
+"Piracicaba"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -47045,7 +47229,8 @@
 },
 "curso-radialista-analista-musical-c-27115144.html": {
 "cidades": [
-"Ribeirão Preto"
+"Ribeirão Preto",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -47058,6 +47243,38 @@
 ],
 "titulo": "Radialista - analista musical",
 "ultimo": "2026-12-08"
+},
+"curso-radialista-apresentacao-de-programas-de-televisao-c-98ed5ef4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-98ed5ef4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Radialista - apresentação de programas de televisão",
+"ultimo": "2026-12-11"
+},
+"curso-radialista-edicao-de-midia-audiovisual-c-62dccc15.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-62dccc15",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Radialista - edição de mídia audiovisual",
+"ultimo": "2026-12-11"
 },
 "curso-radialista-operacao-de-camera-c-b21f7334.html": {
 "cidades": [
@@ -47075,6 +47292,22 @@
 ],
 "titulo": "Radialista - operação de câmera",
 "ultimo": "2026-12-01"
+},
+"curso-radialista-producao-de-radio-e-tv-c-8205c75b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-8205c75b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Radialista - produção de rádio e TV",
+"ultimo": "2026-12-11"
 },
 "curso-radialista-setor-locucao-c-96dcefb6.html": {
 "cidades": [
@@ -47498,7 +47731,8 @@
 "Barretos",
 "São José dos Campos",
 "Taubaté",
-"São Paulo"
+"São Paulo",
+"Bauru"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -47810,7 +48044,7 @@
 "emprego"
 ],
 "titulo": "Reiki - master",
-"ultimo": "2026-12-10"
+"ultimo": "2026-12-11"
 },
 "curso-reiki-niveis-1-e-2-c-8a406a42.html": {
 "cidades": [
@@ -47845,7 +48079,8 @@
 },
 "curso-reiki-nivel-3-c-66694a66.html": {
 "cidades": [
-"Franca"
+"Jundiaí",
+"São Paulo"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -48251,6 +48486,22 @@
 ],
 "titulo": "Rochagem - Uso do pó de rocha na agricultura",
 "ultimo": "2026-12-07"
+},
+"curso-roteirizacao-de-cargas-c-6c1f7fba.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-6c1f7fba",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Roteirização de Cargas",
+"ultimo": "2026-12-11"
 },
 "curso-roteiros-para-videos-c-f0ff7f4a.html": {
 "cidades": [
@@ -51249,7 +51500,7 @@
 },
 "curso-tecnicas-de-cozinha-quente-canapes-finger-foods-e-salgadinho-c-39ced168.html": {
 "cidades": [
-"Marília"
+"Mogi Guaçu"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -52052,7 +52303,8 @@
 },
 "curso-tecnicas-para-cozinha-quente-peixes-e-frutos-do-mar-c-d1c28feb.html": {
 "cidades": [
-"Taboão da Serra"
+"Taboão da Serra",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -52329,7 +52581,10 @@
 "Jaboticabal",
 "Ribeirão Preto",
 "Jaú",
-"Pindamonhangaba"
+"Pindamonhangaba",
+"Guarulhos",
+"Presidente Prudente",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -52504,6 +52759,22 @@
 ],
 "titulo": "Técnico em Administração (subsequente) – IFC São Francisco do Sul 2027/1",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-agenciamento-de-viagens-c-43ffa1f7.html": {
+"cidades": [
+"Franca"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-43ffa1f7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Agenciamento de Viagens",
+"ultimo": "2026-12-11"
 },
 "curso-tecnico-em-agrimensura-subsequente-ifc-araquari-2027-1-c-b087fd25.html": {
 "cidades": [
@@ -52837,7 +53108,8 @@
 "Araçatuba",
 "Limeira",
 "Pindamonhangaba",
-"São Carlos"
+"São Carlos",
+"Sorocaba"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -52994,7 +53266,9 @@
 "Mogi Guaçu",
 "São José do Rio Preto",
 "Rio Claro",
-"São Carlos"
+"São Carlos",
+"Bauru",
+"Salto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53122,7 +53396,8 @@
 "São José do Rio Preto",
 "Bebedouro",
 "Bauru",
-"Marília"
+"Marília",
+"Campinas"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53195,7 +53470,8 @@
 "São José dos Campos",
 "Araçatuba",
 "Guaratinguetá",
-"Marília"
+"Marília",
+"Araraquara"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53315,7 +53591,8 @@
 },
 "curso-tecnico-em-gastronomia-turmas-a-partir-de-fevereiro-de-2027-c-f6d94a67.html": {
 "cidades": [
-"Taboão da Serra"
+"Taboão da Serra",
+"São Carlos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53336,7 +53613,9 @@
 "Ribeirão Preto",
 "Araçatuba",
 "Campinas",
-"Águas de São Pedro"
+"Águas de São Pedro",
+"Franca",
+"Presidente Prudente"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53402,7 +53681,8 @@
 },
 "curso-tecnico-em-hospedagem-c-0e9d3728.html": {
 "cidades": [
-"Sorocaba"
+"Sorocaba",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53599,7 +53879,8 @@
 "Catanduva",
 "Pindamonhangaba",
 "Salto",
-"São José do Rio Preto"
+"São José do Rio Preto",
+"Rio Claro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53637,7 +53918,10 @@
 "Araraquara",
 "Itapira",
 "São Paulo",
-"Marília"
+"Marília",
+"Bertioga",
+"Mogi Guaçu",
+"Presidente Prudente"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53739,7 +54023,9 @@
 "Santo André",
 "Guarulhos",
 "Jaboticabal",
-"São José do Rio Preto"
+"São José do Rio Preto",
+"Presidente Prudente",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -53785,6 +54071,22 @@
 ],
 "titulo": "Técnico em Manutenção Aeronáutica em Célula (subsequente, para quem já terminou o ensino médio) – IFMT Campus Primavera do Leste",
 "ultimo": "2026-11-27"
+},
+"curso-tecnico-em-manutencao-e-suporte-em-informatica-c-76517524.html": {
+"cidades": [
+"Limeira"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-76517524",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Manutenção e Suporte em Informática",
+"ultimo": "2026-12-11"
 },
 "curso-tecnico-em-manutencao-e-suporte-em-informatica-integrado-ao-c-11a3d436.html": {
 "cidades": [
@@ -53912,7 +54214,8 @@
 "Mogi Guaçu",
 "Bebedouro",
 "Americana",
-"Ribeirão Preto"
+"Ribeirão Preto",
+"Registro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54039,7 +54342,8 @@
 "curso-tecnico-em-modelagem-do-vestuario-c-2025df7c.html": {
 "cidades": [
 "São Paulo",
-"Jaú"
+"Jaú",
+"Taboão da Serra"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54089,7 +54393,8 @@
 "São Paulo",
 "Osasco",
 "Jaú",
-"Pindamonhangaba"
+"Pindamonhangaba",
+"São José dos Campos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54126,7 +54431,8 @@
 "São Paulo",
 "Ribeirão Preto",
 "São Carlos",
-"Taboão da Serra"
+"Taboão da Serra",
+"Mogi Guaçu"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54211,7 +54517,9 @@
 "Araraquara",
 "Santo André",
 "São Paulo",
-"Mogi Guaçu"
+"Mogi Guaçu",
+"Campinas",
+"Pindamonhangaba"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54358,7 +54666,8 @@
 "cidades": [
 "São Paulo",
 "Guarulhos",
-"Marília"
+"Marília",
+"Presidente Prudente"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54379,7 +54688,9 @@
 "Ourinhos",
 "Campinas",
 "Guaratinguetá",
-"São João da Boa Vista"
+"São João da Boa Vista",
+"Bebedouro",
+"São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54650,7 +54961,9 @@
 "Araraquara",
 "Jaboticabal",
 "Ribeirão Preto",
-"Marília"
+"Marília",
+"Limeira",
+"Rio Claro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -54813,7 +55126,8 @@
 "Americana",
 "São Paulo",
 "Limeira",
-"São João da Boa Vista"
+"São João da Boa Vista",
+"Mogi Guaçu"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -56031,6 +56345,22 @@
 "digital"
 ],
 "titulo": "Trilha de Empreendedorismo - UNISUAM",
+"ultimo": "2026-12-11"
+},
+"curso-turismo-de-base-comunitaria-singularidades-e-novos-caminhos-c-96606e89.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-11",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-96606e89",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Turismo de Base Comunitária: singularidades e novos caminhos",
 "ultimo": "2026-12-11"
 },
 "curso-turismo-empreendendo-o-turismo-no-espaco-rural-c-8a10de46.html": {

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1253500858@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Pilotagem de Drones
+DESCRIPTION:Senac Bertioga\, Bertioga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-pilotagem-de-drones#turma-9900398885
+URL:https://www.sp.senac.br/cursos-livres/curso-de-pilotagem-de-drones#turma-9900398885
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pilotagem de Drones
+END:VALARM
+END:VEVENT
+END:VCALENDAR

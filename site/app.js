@@ -1384,11 +1384,12 @@
         lista("acessos-hoje", hoje, "vez", "vezes", ""); el("acessos-bloco-hoje").hidden = !hoje.length;
         lista("acessos-inscricoes", insc, "clique", "cliques", ""); el("acessos-bloco-inscricoes").hidden = !insc.length;
         barras("acessos-estados", est, "vez", "vezes"); el("acessos-bloco-estados").hidden = !(hoje.length || insc.length);
-        el("acessos-comecando").hidden = !!(hoje.length || insc.length);
-        el("acessos-contador").hidden = false; caixa.hidden = false;
+        // sem listas, a explicação do contador fica escondida e só uma frase no fim diz que ele começou (11/12/2026)
+        var temListas = !!(hoje.length || insc.length);
+        el("acessos-contador").hidden = !temListas; el("acessos-comecando").hidden = temListas;
+        caixa.hidden = false;
       }
       if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {
-        el("acessos-ga-periodo").textContent = g.periodo || "";
         lista("acessos-ga-cursos", g.cursos, "pessoa", "pessoas", "");
         barras("acessos-ga-estados", g.estados || [], "pessoa", "pessoas");
         el("acessos-ga").hidden = false; caixa.hidden = false;

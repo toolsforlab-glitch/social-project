@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 56
+   "cursos_presenciais": 55
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 20
+   "cursos_presenciais": 19
   },
   {
    "posicao": 9,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 20
+   "cursos_presenciais": 15
   },
   {
    "posicao": 13,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 40,
@@ -322,7 +322,7 @@
    "cidade": "Ananindeua",
    "uf": "PA",
    "populacao": 478778,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 0
   },
   {
    "posicao": 47,
@@ -406,7 +406,7 @@
    "cidade": "Montes Claros",
    "uf": "MG",
    "populacao": 414240,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 59,
@@ -434,7 +434,7 @@
    "cidade": "Anápolis",
    "uf": "GO",
    "populacao": 398869,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 9
   },
   {
    "posicao": 63,
@@ -539,7 +539,7 @@
    "cidade": "Praia Grande",
    "uf": "SP",
    "populacao": 349935,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 78,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 20
+   "cursos_presenciais": 18
   },
   {
    "posicao": 83,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 88,

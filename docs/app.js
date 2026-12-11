@@ -187,6 +187,16 @@
     dados = dados || {}; dados.pagina = pagina;
     window.gtag("event", nome, dados);
   }
+  // Evento seguido de mudança de página (busca por frase, 11/12/2026): sem esperar, o navegador sai antes de o GA enviar
+  // e o evento perde-se. Envia por «beacon» e só muda de página quando o GA confirma, ou ao fim de 1 s, o que vier primeiro.
+  function medirEIr(nome, dados, url) {
+    var foi = false;
+    function ir() { if (!foi) { foi = true; location.href = url; } }
+    if (!window.__gaLigado || typeof window.gtag !== "function") { ir(); return; }
+    dados = dados || {}; dados.pagina = pagina; dados.transport_type = "beacon"; dados.event_callback = ir;
+    setTimeout(ir, 1000);
+    window.gtag("event", nome, dados);
+  }
   // texto digitado na busca: curto e sem nada que pareça e-mail, telefone ou documento (ninguém deve ser identificável)
   function termoSeguro(s) {
     s = (s || "").toLowerCase().replace(/\s+/g, " ").trim().slice(0, 40);
@@ -867,9 +877,8 @@
       if (ia && typeof ia.onde === "string") {
         var rIA = { onde: ia.onde, cidade: ia.cidade || "", perto: !!ia.perto, facilita: ia.facilita || [], quero: ia.quero || [],
                     certificado: !!ia.certificado, duracao: ia.duracao || "", texto: ia.texto || "", nao: ia.nao || [] };
-        medir("frase", { por: "ia", entendeu: [rIA.onde, rIA.cidade ? "cidade" : "", rIA.facilita.join("+"), rIA.quero.join("+")].filter(Boolean).join(" ").slice(0, 90),
-                         sobra: termoSeguro(rIA.texto), nao_entendi: naoEntendiSeguro(rIA.nao) });
-        location.href = urlDaFrase(rIA);
+        medirEIr("frase", { por: "ia", entendeu: [rIA.onde, rIA.cidade ? "cidade" : "", rIA.facilita.join("+"), rIA.quero.join("+")].filter(Boolean).join(" ").slice(0, 90),
+                         sobra: termoSeguro(rIA.texto), nao_entendi: naoEntendiSeguro(rIA.nao) }, urlDaFrase(rIA));
         return;
       }
       porRegras();
@@ -877,10 +886,9 @@
     function porRegras() {
     carregar("dados/municipios.json").catch(function () { return null; }).then(function (coords) {
       var r = lerFrase(limpa, locais, coords);
-      medir("frase", { entendeu: [r.onde ? "estado" : "", r.cidade ? "cidade" : "", r.perto ? "perto" : "", r.quero.join("+"),
+      medirEIr("frase", { entendeu: [r.onde ? "estado" : "", r.cidade ? "cidade" : "", r.perto ? "perto" : "", r.quero.join("+"),
         r.facilita.join("+"), r.certificado ? "certificado" : ""].filter(Boolean).join(" ").slice(0, 90), sobra: termoSeguro(r.texto),
-        nao_entendi: naoEntendiSeguro(r.nao) });
-      location.href = urlDaFrase(r);
+        nao_entendi: naoEntendiSeguro(r.nao) }, urlDaFrase(r));
     });
     }
   }

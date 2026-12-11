@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-2074490755@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Culinária: noções básicas de salgadeiro
+DESCRIPTION:Cotec Governador Onofre Quinan\, Abadiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=188cc3b7-2971-49e2-84fd-573c96536664#turma-a3c3816c-4d8a-4015-b644-4bc3bfb9ba81
+URL:https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=188cc3b7-2971-49e2-84fd-573c96536664#turma-a3c3816c-4d8a-4015-b644-4bc3bfb9ba81
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: noções básicas de salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

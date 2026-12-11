@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-136684897@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Massagista: drenagem linfática
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/77ec4b47-9b14-42b4-82ae-86a6e88ce1fa?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-b0f6fc95-cc74-4b32-92fb-334e672a9b4e
+URL:https://cotec.go.gov.br/curso/77ec4b47-9b14-42b4-82ae-86a6e88ce1fa?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-b0f6fc95-cc74-4b32-92fb-334e672a9b4e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagista: drenagem linfática
+END:VALARM
+END:VEVENT
+END:VCALENDAR

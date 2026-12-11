@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1327061798@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Instalações elétricas prediais de baixa tensão
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a3a7c8fe-8388-4d72-9da2-10de5adc9cd0?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-7aada461-9f24-4b4b-b439-270d71c2be0c
+URL:https://cotec.go.gov.br/curso/a3a7c8fe-8388-4d72-9da2-10de5adc9cd0?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-7aada461-9f24-4b4b-b439-270d71c2be0c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instalações elétricas prediais de baixa tensão
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-964827451@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: manicure e pedicure
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-2aac0861-1a35-4e86-98cc-9b12496a453b
+URL:https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-2aac0861-1a35-4e86-98cc-9b12496a453b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

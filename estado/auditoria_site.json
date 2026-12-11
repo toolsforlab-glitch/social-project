@@ -1,11 +1,26 @@
 {
- "data": "2026-12-10",
- "paginas": 4121,
- "cursos_abertos": 2105,
- "graves": {},
+ "data": "2026-12-11",
+ "paginas": 4195,
+ "cursos_abertos": 2122,
+ "graves": {
+  "cidade de curso sem localização": [
+   "TO «SENAC GURUPI» em C-54d7475c Cabeleireiro",
+   "TO «SENAC GURUPI» em C-7b369da2 Maquiador",
+   "TO «SENAC GURUPI» em C-7f13115a Depilador",
+   "TO «SENAC GURUPI» em C-8c6ba88f Massagista",
+   "TO «SENAC GURUPI» em C-a9a8225c Recepcionista em Serviços de Saúde",
+   "TO «SENAC GURUPI» em C-f8b270af Manicure e Pedicure",
+   "TO «SENAC PALMAS» em C-4fc179f0 Programador Web",
+   "TO «SENAC PALMAS» em C-6e6c5ac2 Operador de Computador",
+   "TO «SENAC PALMAS» em C-ca1cb0f9 Desenvolvimento de planilhas Excel inteligentes co",
+   "TO «SENAC PALMAS» em C-d2645568 Administrador de Banco de Dados",
+   "TO «SENAC PALMAS» em C-e688d23e Sistemas operacionais e ferramentas Digitais",
+   "TO «SENAC PALMAS» em C-ee5b20bd Business Intelligence com Power BI"
+  ]
+ },
  "avisos": {
   "títulos repetidos": [
-   "69 títulos em 215 páginas"
+   "68 títulos em 213 páginas"
   ]
  }
 }

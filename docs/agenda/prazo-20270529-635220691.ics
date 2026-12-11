@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270529-635220691@cursos-gratuitos
+DTSTAMP:20270529T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Último dia de inscrição: Saboaria e velas aromáticas
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/86a3d746-e3c2-43e4-9df4-0ce7bf1713ec?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-b0c7771e-51d1-470e-b8c9-e4fd57ef7b0f
+URL:https://cotec.go.gov.br/curso/86a3d746-e3c2-43e4-9df4-0ce7bf1713ec?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-b0c7771e-51d1-470e-b8c9-e4fd57ef7b0f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Saboaria e velas aromáticas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

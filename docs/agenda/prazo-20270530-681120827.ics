@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270530-681120827@cursos-gratuitos
+DTSTAMP:20270530T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Último dia de inscrição: Costura criativa: festas juninas
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/3f6f16f6-292f-48e2-942e-a65c61eb6866?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-17f32008-bedd-4ff5-a33c-adfd7d5659ed
+URL:https://cotec.go.gov.br/curso/3f6f16f6-292f-48e2-942e-a65c61eb6866?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-17f32008-bedd-4ff5-a33c-adfd7d5659ed
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: festas juninas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -41,6 +41,24 @@
    "inscricao_ate": "2026-12-10",
    "cursos": 1,
    "tentativas": 1
+  },
+  "01a25238-f444-72cd-b4b0-efdec60b8bad|2026-12-10T11:45:46.902Z": {
+   "data": "2026-12-11",
+   "inscricao_ate": "",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "01a2523b-c537-71d4-a5f9-202e9f35f660|2026-12-10T11:45:32.441Z": {
+   "data": "2026-12-11",
+   "inscricao_ate": "2026-12-11",
+   "cursos": 1,
+   "tentativas": 1
+  },
+  "01a25072-85aa-7c7c-9a33-13542493453a|2026-12-10T11:46:11.535Z": {
+   "data": "2026-12-11",
+   "inscricao_ate": "",
+   "cursos": 2,
+   "tentativas": 1
   }
  }
 }

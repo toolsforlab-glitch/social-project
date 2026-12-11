@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1235919970@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: manicure e pedicure
+DESCRIPTION:Cotec Governador Onofre Quinan\, Nerópolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=a6e28120-0632-4d6d-b28a-320586937378#turma-e5e53796-10a7-4258-a231-29414a65c1d2
+URL:https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=a6e28120-0632-4d6d-b28a-320586937378#turma-e5e53796-10a7-4258-a231-29414a65c1d2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

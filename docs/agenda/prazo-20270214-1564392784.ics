@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1564392784@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Oratória e comunicação
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-11fee463-95f5-487a-92c6-81b1a0382dce
+URL:https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-11fee463-95f5-487a-92c6-81b1a0382dce
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória e comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

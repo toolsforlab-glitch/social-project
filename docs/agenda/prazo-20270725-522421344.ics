@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270725-522421344@cursos-gratuitos
+DTSTAMP:20270725T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Último dia de inscrição: Programador Web
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - CENTRO DE EDUCAÇÃO PROFISSIONAL\, SENAC PALMAS. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-244079
+URL:https://www.to.senac.br/cursos/abertos#turma-244079
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Programador Web
+END:VALARM
+END:VEVENT
+END:VCALENDAR

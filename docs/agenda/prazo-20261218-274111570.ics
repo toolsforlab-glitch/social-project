@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-274111570@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Empreendedorismo Digital
+DESCRIPTION:Carreta Caminhos Digitais – Em frente ao Mercado Municipal\, Carrapateira. Inscreva-se até hoje. Confirme na página oficial: https://caminhosdigitais.com.br/inscricao/#carrapateira-empreendedorismo-digital-14h-as-15h-184
+URL:https://caminhosdigitais.com.br/inscricao/#carrapateira-empreendedorismo-digital-14h-as-15h-184
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Empreendedorismo Digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

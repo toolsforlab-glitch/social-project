@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-1138248484@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Inteligência Artificial: Princípios e Aplicações
+DESCRIPTION:Carreta Caminhos Digitais – Em frente ao Mercado Municipal\, Carrapateira. Inscreva-se até hoje. Confirme na página oficial: https://caminhosdigitais.com.br/inscricao/#carrapateira-inteligencia-artificial-principios-e-aplicacoes-16h-as-17h-186
+URL:https://caminhosdigitais.com.br/inscricao/#carrapateira-inteligencia-artificial-principios-e-aplicacoes-16h-as-17h-186
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inteligência Artificial: Princípios e Aplicações
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270404-1456889062@cursos-gratuitos
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Último dia de inscrição: Atendimento ao público
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a475e28f-e8cc-42dd-8e1a-908b15c5248d?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-0d8dcc69-03ed-4a86-8d71-0f3dec54bc95
+URL:https://cotec.go.gov.br/curso/a475e28f-e8cc-42dd-8e1a-908b15c5248d?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-0d8dcc69-03ed-4a86-8d71-0f3dec54bc95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atendimento ao público
+END:VALARM
+END:VEVENT
+END:VCALENDAR

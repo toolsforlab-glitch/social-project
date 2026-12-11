@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-2114332732@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Costura criativa: customização de roupas para o carnaval
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cbaea266-d65d-4b07-a5ac-1935bcc2d612?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-e94a261a-9fb7-4efe-9b0e-90de95b894d7
+URL:https://cotec.go.gov.br/curso/cbaea266-d65d-4b07-a5ac-1935bcc2d612?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-e94a261a-9fb7-4efe-9b0e-90de95b894d7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: customização de roupas para o carnaval
+END:VALARM
+END:VEVENT
+END:VCALENDAR

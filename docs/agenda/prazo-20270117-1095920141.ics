@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1095920141@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: penteados
+DESCRIPTION:Cotec Governador Onofre Quinan\, Nerópolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f0dffe81-57f0-48cd-8b82-9c55c246aae5?cidade=a6e28120-0632-4d6d-b28a-320586937378#turma-957d2358-50fa-4595-be07-a3aef977f7fa
+URL:https://cotec.go.gov.br/curso/f0dffe81-57f0-48cd-8b82-9c55c246aae5?cidade=a6e28120-0632-4d6d-b28a-320586937378#turma-957d2358-50fa-4595-be07-a3aef977f7fa
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: penteados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

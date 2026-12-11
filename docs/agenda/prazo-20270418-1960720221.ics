@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270418-1960720221@cursos-gratuitos
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Último dia de inscrição: Oratória
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-414c7692-de30-4aaa-97f8-a5f41f78212b
+URL:https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-414c7692-de30-4aaa-97f8-a5f41f78212b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória
+END:VALARM
+END:VEVENT
+END:VCALENDAR

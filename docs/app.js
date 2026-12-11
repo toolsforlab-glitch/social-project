@@ -1384,6 +1384,47 @@
           '%"></span></span><span class="barra-valor">' + vezes(c.n, um, varios) + "</span></div>";
       }).join("");
     };
+    // «Mais procurados no seu estado» (11/12/2026, pedido do responsável: o gráfico por estado não levava a nada). O estado
+    // da pessoa vem do último lugar buscado neste aparelho ou, se não houver, do estado aproximado pelo endereço de
+    // internet (o servidor da busca devolve só a sigla). Com cursos desse estado, mostra-os em barras com link; sem
+    // estado ou sem cursos com números suficientes, links «Ver os cursos de …» para os estados mais procurados.
+    var preposicao = function (nome) {
+      var no = ["Acre", "Amapá", "Amazonas", "Ceará", "Distrito Federal", "Espírito Santo", "Maranhão", "Mato Grosso",
+        "Mato Grosso do Sul", "Pará", "Paraná", "Piauí", "Rio de Janeiro", "Rio Grande do Norte", "Rio Grande do Sul", "Tocantins"];
+      return (no.indexOf(nome) >= 0 ? "no " : ["Bahia", "Paraíba"].indexOf(nome) >= 0 ? "na " : "em ") + nome;
+    };
+    var estadoDaPessoa = new Promise(function (resolve) {
+      var u = null;
+      try { u = JSON.parse(localStorage.getItem("ultimo-lugar") || "null"); } catch (e) { u = null; }
+      if (u && /^BR-[A-Z]{2}$/.test(u.onde || "")) return resolve(u.onde);
+      if (!BUSCA_IA_URL || !window.fetch) return resolve("");
+      var fim = setTimeout(function () { resolve(""); }, 3000);
+      fetch(BUSCA_IA_URL + "/onde").then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { clearTimeout(fim); resolve(d && /^[A-Z]{2}$/.test(d.uf || "") ? "BR-" + d.uf : ""); })
+        .catch(function () { clearTimeout(fim); resolve(""); });
+    });
+    var blocoEstado = function (pre, dados, um, varios) {
+      var est = dados.estados || [], por = dados.por_estado || {};
+      return estadoDaPessoa.then(function (uf) {
+        var nome = ((est.filter(function (e) { return e.id === uf; })[0]) || {}).estado || "";
+        var meus = uf && por[uf] ? por[uf] : [];
+        el(pre + "-estado-cursos").innerHTML = ""; el(pre + "-estado-links").innerHTML = "";
+        if (meus.length && nome) {
+          el(pre + "-estado-titulo").textContent = "Mais procurados " + preposicao(nome);
+          barrasCursos(pre + "-estado-cursos", meus, um, varios);
+          el(pre + "-estado-links").innerHTML = '<a href="cursos.html?onde=' + encodeURIComponent(uf) + '">Ver todos os cursos ' + esc(preposicao(nome)) + "</a>";
+        } else {
+          var outros = est.filter(function (e) { return e.id !== "online"; });
+          outros = outros.filter(function (e) { return e.id === uf; }).concat(outros.filter(function (e) { return e.id !== uf; })).slice(0, 6);
+          if (!outros.length) return false;
+          el(pre + "-estado-titulo").textContent = "Estados com mais procura";
+          el(pre + "-estado-links").innerHTML = outros.map(function (e) {
+            return '<a class="filtro-chip" href="cursos.html?onde=' + encodeURIComponent(e.id) + '">Ver os cursos ' + esc(preposicao(e.estado).replace(/^no /, "do ").replace(/^na /, "da ").replace(/^em /, "de ")) + "</a>";
+          }).join(" ") + (est.some(function (e) { return e.id === "online"; }) ? ' <a class="filtro-chip" href="cursos.html?onde=online">Ver os cursos on-line</a>' : "");
+        }
+        return true;
+      });
+    };
     var semNada = function () { return Promise.resolve(null); };
     Promise.all([carregar("dados/acessos.json").catch(semNada), carregar("dados/acessos_ga.json").catch(semNada),
                  carregar("dados/cursos-web.json").catch(semNada)]).then(function (r) {
@@ -1399,7 +1440,7 @@
         var hoje = d.hoje || [], insc = d.inscricoes || [], est = d.estados || [];
         barrasCursos("acessos-hoje", hoje, "vez", "vezes"); el("acessos-bloco-hoje").hidden = !hoje.length;
         barrasCursos("acessos-inscricoes", insc, "clique", "cliques"); el("acessos-bloco-inscricoes").hidden = !insc.length;
-        barras("acessos-estados", est, "vez", "vezes"); el("acessos-bloco-estados").hidden = !(hoje.length || insc.length);
+        if (hoje.length || insc.length) blocoEstado("acessos", d, "vez", "vezes").then(function (ok) { el("acessos-bloco-estado").hidden = !ok; });
         // sem listas, a explicação do contador fica escondida e só uma frase no fim diz que ele começou (11/12/2026)
         var temListas = !!(hoje.length || insc.length);
         el("acessos-contador").hidden = !temListas;
@@ -1407,7 +1448,7 @@
       }
       if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {
         barrasCursos("acessos-ga-cursos", g.cursos, "pessoa", "pessoas");
-        barras("acessos-ga-estados", g.estados || [], "pessoa", "pessoas");
+        blocoEstado("acessos-ga", g, "pessoa", "pessoas").then(function (ok) { el("acessos-ga-bloco-estado").hidden = !ok; });
         el("acessos-ga").hidden = false; caixa.hidden = false;
       }
     });
@@ -2325,7 +2366,8 @@
       var p = Math.floor(i / POR_PAGINA) + 1;
       if (p !== pagina) { pagina = p; manterPagina = true; filtrar(); }
       var alvo = document.getElementById(id);
-      if (alvo) { alvo.scrollIntoView(); alvo.classList.add("destacado"); }
+      // realce suave nas cores do site, que some em 3 s (11/12/2026: a moldura laranja fixa destoava)
+      if (alvo) { alvo.scrollIntoView(); alvo.classList.add("destacado"); setTimeout(function () { alvo.classList.remove("destacado"); }, 3000); }
       return true;
     }
     document.addEventListener("click", function (ev) {

@@ -248,7 +248,8 @@ a.lembrar::before { content: "🗓 "; }
 
 .turmas .guia-link { display: block; margin-top: .4rem; font-size: .95rem; color: var(--tinta-suave); }
 .curso > .guia-link { font-size: .95rem; color: var(--tinta-suave); margin: .75rem 0 .25rem; }
-.curso.destacado { outline: 3px solid #c2410c; outline-offset: 4px; }
+.curso { transition: box-shadow .8s ease, background-color .8s ease; }
+.curso.destacado { box-shadow: 0 0 0 4px var(--anil-claro); background-color: var(--anil-claro); border-radius: var(--raio); }
 
 /* Ligações: o texto que é ligação está sempre sublinhado e a azul; o que não é ligação nunca está.
    Ligações para fora do site levam a seta ↗ (abre o site de outra entidade). Ações são botões. */
@@ -493,3 +494,7 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .barras-cursos .barra { grid-template-columns: minmax(0, 15rem) 1fr 6.6rem; }
 .barra-sub { display: block; font-size: .8rem; color: var(--tinta-suave); line-height: 1.3; }
 @media (max-width: 34rem) { .barras-cursos .barra { grid-template-columns: minmax(0, 1fr) 4rem 5.2rem; } }
+/* «Mais procurados no seu estado» na página Números: links para a lista de cursos */
+.acessos-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 .4rem; }
+.acessos-links .filtro-chip { display: inline-block; padding: .3rem .75rem; border: 1px solid var(--pedra); border-radius: 999px; text-decoration: none; background: #fff; }
+.acessos-links .filtro-chip:hover { border-color: var(--anil); }

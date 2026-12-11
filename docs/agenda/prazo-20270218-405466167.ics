@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270218-405466167@cursos-gratuitos
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Último dia de inscrição: Salgados para Festas
+DESCRIPTION:Senac Cornélio Procópio\, Santa Cecília do Pavão. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=30&tc=202700016
+URL:https://www.pr.senac.br/cursos/?uep=30&tc=202700016
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Salgados para Festas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

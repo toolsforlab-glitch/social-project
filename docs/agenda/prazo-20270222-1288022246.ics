@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-1288022246@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Cuidador de Idoso
+DESCRIPTION:Senac Jacarezinho\, Cambará. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=19&tc=202700012
+URL:https://www.pr.senac.br/cursos/?uep=19&tc=202700012
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cuidador de Idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

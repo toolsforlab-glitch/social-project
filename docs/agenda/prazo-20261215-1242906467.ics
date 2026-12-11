@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-1242906467@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Curso de design de sobrancelhas – Emha Prospera (Cidade do Natal)
+DESCRIPTION:Campo Grande. Inscreva-se até hoje. Confirme na página oficial: https://www.campogrande.ms.gov.br/cgnoticias/noticia/cursos-gratuitos-na-cidade-do-natal-oferecem-oportunidades-de-geracao-de-renda/
+URL:https://www.campogrande.ms.gov.br/cgnoticias/noticia/cursos-gratuitos-na-cidade-do-natal-oferecem-oportunidades-de-geracao-de-renda/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Curso de design de sobrancelhas – Emha Prospera (Cidade do Natal)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

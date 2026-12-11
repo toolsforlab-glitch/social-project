@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-1672394109@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Padeiro
+DESCRIPTION:Senac Centro\, Fortaleza. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/padeiro/
+URL:https://psg.ce.senac.br/oportunidade/padeiro/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Padeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

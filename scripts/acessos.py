@@ -1,0 +1,91 @@
+"""Números de acessos para a página Números (11/12/2026, pedido do responsável).
+
+Lê o contador anônimo do servidor da busca (Workers Analytics Engine, conjunto «estudar_acessos», preenchido por
+POST /visto) e grava docs/dados/acessos.json com:
+  - hoje: os 10 cursos mais abertos no dia (horário de Brasília);
+  - estados: aberturas de cursos por estado nos últimos 7 dias (o estado vem do curso, não da pessoa);
+  - inscricoes: os 10 cursos com mais cliques no botão da inscrição nos últimos 7 dias.
+Um curso só entra nas listas com pelo menos MINIMO registos. Cursos que já saíram do site não aparecem.
+Precisa dos Secrets CLOUDFLARE_ANALYTICS_TOKEN (só leitura das estatísticas) e CLOUDFLARE_ACCOUNT_ID.
+Sem a chave, avisa e sai sem erro. Rotina: .github/workflows/acessos.yml (de hora em hora).
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+import urllib.request
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOCS = os.path.join(RAIZ, "docs")
+SAIDA = os.path.join(DOCS, "dados", "acessos.json")
+MINIMO = 3
+TOPO = 10
+BRASILIA = dt.timezone(dt.timedelta(hours=-3))
+
+
+def consultar(sql):
+    conta, chave = os.environ.get("CF_CONTA", ""), os.environ.get("CF_TOKEN", "")
+    pedido = urllib.request.Request(
+        f"https://api.cloudflare.com/client/v4/accounts/{conta}/analytics_engine/sql",
+        data=(sql + " FORMAT JSON").encode("utf-8"), method="POST",
+        headers={"Authorization": f"Bearer {chave}", "Content-Type": "text/plain"})
+    with urllib.request.urlopen(pedido, timeout=60) as r:
+        return json.load(r).get("data", [])
+
+
+def por_curso(acao, desde_utc, limite):
+    desde = desde_utc.strftime("%Y-%m-%d %H:%M:%S")
+    linhas = consultar(
+        "SELECT blob2 AS curso, SUM(_sample_interval) AS n FROM estudar_acessos "
+        f"WHERE blob1 = '{acao}' AND timestamp >= toDateTime('{desde}') "
+        f"GROUP BY curso ORDER BY n DESC LIMIT {limite}")
+    return [(x["curso"], int(float(x["n"]))) for x in linhas if re.fullmatch(r"C-[0-9a-f]{8}", x.get("curso", ""))]
+
+
+def main():
+    if not os.environ.get("CF_TOKEN") or not os.environ.get("CF_CONTA"):
+        print("Sem CLOUDFLARE_ANALYTICS_TOKEN ou CLOUDFLARE_ACCOUNT_ID: nada a fazer.")
+        return 0
+    with open(os.path.join(DOCS, "dados", "cursos.json"), encoding="utf-8") as f:
+        cursos = {c["id"]: c for c in json.load(f)["cursos"]}
+    with open(os.path.join(DOCS, "dados", "site.json"), encoding="utf-8") as f:
+        nomes = {l["id"]: re.sub(r"^Brasil\s*[–-]\s*", "", l["rotulo"]) for l in json.load(f).get("locais", [])}
+    nomes["online"] = "On-line"
+    paginas = {}
+    for p in glob.glob(os.path.join(DOCS, "curso-*.html")):
+        m = re.search(r"-c-([0-9a-f]{8})\.html$", p)
+        if m:
+            paginas["C-" + m.group(1)] = os.path.basename(p)
+
+    def item(cid, n):
+        c = cursos[cid]
+        lugar = c.get("cidade") or nomes.get(c.get("local", ""), "")
+        return {"id": cid, "titulo": c.get("titulo", ""), "entidade": c.get("entidade", ""), "lugar": lugar,
+                "pagina": paginas.get(cid, ""), "n": n}
+
+    agora = dt.datetime.now(dt.timezone.utc)
+    inicio_dia = agora.astimezone(BRASILIA).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(dt.timezone.utc)
+    sete_dias = agora - dt.timedelta(days=7)
+
+    hoje = [item(c, n) for c, n in por_curso("acesso", inicio_dia, 200) if n >= MINIMO and c in cursos][:TOPO]
+    estados = {}
+    for c, n in por_curso("acesso", sete_dias, 10000):
+        if c in cursos:
+            nome = nomes.get(cursos[c].get("local", ""), "")
+            if nome:
+                estados[nome] = estados.get(nome, 0) + n
+    inscricoes = [item(c, n) for c, n in por_curso("inscricao", sete_dias, 200) if n >= MINIMO and c in cursos][:TOPO]
+
+    dados = {"atualizado": agora.astimezone(BRASILIA).strftime("%Y-%m-%dT%H:%M:%S-03:00"), "minimo": MINIMO,
+             "hoje": hoje, "estados": sorted(({"estado": k, "n": v} for k, v in estados.items()), key=lambda x: -x["n"]),
+             "inscricoes": inscricoes}
+    with open(SAIDA, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Acessos: {len(hoje)} cursos hoje, {len(estados)} estados, {len(inscricoes)} cursos com inscrições.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

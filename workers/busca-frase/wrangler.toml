@@ -11,3 +11,14 @@ workers_dev = true
 name = "LIMITE"
 namespace_id = "1001"
 simple = { limit = 10, period = 60 }
+
+# contador anônimo de acessos (/visto, 11/12/2026): até 60 registos por minuto por visitante
+[[ratelimits]]
+name = "LIMITE_VISTO"
+namespace_id = "1002"
+simple = { limit = 60, period = 60 }
+
+# Workers Analytics Engine (plano gratuito; os dados apagam-se sozinhos em 3 meses). Lido pela rotina acessos.yml.
+[[analytics_engine_datasets]]
+binding = "ACESSOS"
+dataset = "estudar_acessos"

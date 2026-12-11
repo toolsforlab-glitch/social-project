@@ -68,6 +68,25 @@ export default {
       const uf = cf.country === "BR" && UFS.includes(cf.regionCode || "") ? cf.regionCode : "";
       return json({ uf }, 200, origem);
     }
+    // POST /visto: contador anônimo de acessos (11/12/2026, pedido do responsável). O site manda só a ação («acesso» =
+    // página do curso aberta; «inscricao» = clique no botão da inscrição) e o código do curso. Nada mais é gravado:
+    // nem endereço de internet, nem navegador, nem cookie. Robôs (pelo nome do navegador) não contam. Os números vão
+    // para o Workers Analytics Engine (apaga sozinho em 3 meses) e a rotina acessos.yml publica os totais.
+    if (req.method === "POST" && new URL(req.url).pathname === "/visto") {
+      if (!ORIGENS.includes(origem)) return new Response(null, { status: 403 });
+      if (/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit/i.test(req.headers.get("User-Agent") || ""))
+        return new Response(null, { status: 204, headers: cors(origem) });
+      if (env.LIMITE_VISTO) {
+        const { success } = await env.LIMITE_VISTO.limit({ key: req.headers.get("CF-Connecting-IP") || "sem-ip" });
+        if (!success) return new Response(null, { status: 429, headers: cors(origem) });
+      }
+      let v = {};
+      try { v = JSON.parse(await req.text()); } catch (e) { return new Response(null, { status: 400, headers: cors(origem) }); }
+      const acao = v.a === "acesso" || v.a === "inscricao" ? v.a : "", curso = /^C-[0-9a-f]{8}$/.test(v.c || "") ? v.c : "";
+      if (!acao || !curso) return new Response(null, { status: 400, headers: cors(origem) });
+      if (env.ACESSOS) env.ACESSOS.writeDataPoint({ blobs: [acao, curso], doubles: [1], indexes: [curso] });
+      return new Response(null, { status: 204, headers: cors(origem) });
+    }
     if (req.method !== "POST" || !ORIGENS.includes(origem)) return json({ erro: "não permitido" }, 403, origem);
     const ip = req.headers.get("CF-Connecting-IP") || "sem-ip";
     if (env.LIMITE) { const { success } = await env.LIMITE.limit({ key: ip }); if (!success) return json({ erro: "muitas buscas" }, 429, origem); }

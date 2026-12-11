@@ -2636,6 +2636,25 @@
       var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
         .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })
         .sort(function (a, b) { return a.nome.localeCompare(b.nome, "pt"); });
+      // «Inscrições que terminam em breve» personalizadas (11/12/2026, pedido do responsável): com o estado da pessoa
+      // (último lugar buscado neste aparelho ou estado aproximado pelo endereço de internet), os do estado primeiro e depois
+      // os on-line; sem estado, só os on-line. Até 5; o bloco some se não houver nenhum.
+      var ufPessoa = "", listaTerminam = null;
+      var desenharTerminam = function () {
+        var caixaT = el("entrada-terminam");
+        if (!caixaT || listaTerminam === null) return;
+        var doEstado = ufPessoa ? listaTerminam.filter(function (t) { return t[3] === ufPessoa; }) : [];
+        var online = listaTerminam.filter(function (t) { return t[3] === "online"; });
+        var mostrar = doEstado.concat(online).slice(0, 5);
+        var nome = ufPessoa ? (estadosEntrada.filter(function (x) { return x.id === ufPessoa; })[0] || {}).nome : "";
+        el("entrada-terminam-titulo").textContent = doEstado.length && nome ? "Inscrições que terminam em breve " + noLugar(nome) + (online.length ? " e on-line" : "")
+          : "Inscrições on-line que terminam em breve";
+        caixaT.hidden = !mostrar.length;
+        el("entrada-terminam-lista").innerHTML = mostrar.map(function (t) {
+          return '<li><a href="cursos.html' + (t[3] ? "?onde=" + encodeURIComponent(t[3]) : "") + "#" + esc(t[4]) + '">' + esc(t[0]) + "</a>" +
+            '<span class="meta">' + (t[1] ? esc(t[1]) + ". " : "") + "Inscrições até " + esc(dataBonita(t[2])) + "</span></li>";
+        }).join("");
+      };
       var desenharEntrada = function (r) {
         if (r) marcarAtualizacao(r.atualizado);
         var pe = (r && r.por_estado) || {};
@@ -2655,15 +2674,8 @@
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
         }
         // «Inscrições que terminam em breve» (antes na página inicial antiga; 1/12/2026): [título, lugar, prazo, onde, âncora]
-        var terminam = ((r && r.terminam) || []).filter(function (t) { var n = diasAte(t[2]); return n !== null && n >= 0; });
-        var caixaT = el("entrada-terminam");
-        if (caixaT) {
-          caixaT.hidden = !terminam.length;
-          el("entrada-terminam-lista").innerHTML = terminam.map(function (t) {
-            return '<li><a href="cursos.html' + (t[3] ? "?onde=" + encodeURIComponent(t[3]) : "") + "#" + esc(t[4]) + '">' + esc(t[0]) + "</a>" +
-              '<span class="meta">' + (t[1] ? esc(t[1]) + ". " : "") + "Inscrições até " + esc(dataBonita(t[2])) + "</span></li>";
-          }).join("");
-        }
+        listaTerminam = ((r && r.terminam) || []).filter(function (t) { var n = diasAte(t[2]); return n !== null && n >= 0; });
+        desenharTerminam();
       };
       // atalho de lugar na entrada (9/12/2026): o último lugar buscado neste aparelho; se não houver, o estado aproximado
       // pelo endereço de internet (o servidor da busca devolve só a sigla, sem guardar nada). Sempre uma sugestão, nunca um filtro.
@@ -2679,11 +2691,13 @@
           if (esq) esq.addEventListener("click", function () {
             try { localStorage.removeItem("ultimo-lugar"); } catch (e) {}
             caixaLugar.hidden = true; caixaLugar.innerHTML = "";
+            ufPessoa = ""; desenharTerminam();
           });
         };
         var ultimo = null;
         try { ultimo = JSON.parse(localStorage.getItem("ultimo-lugar") || "null"); } catch (e) { ultimo = null; }
         if (ultimo && typeof ultimo.onde === "string" && nomeUF(ultimo.onde)) {
+          ufPessoa = ultimo.onde; desenharTerminam();
           var cid = typeof ultimo.cidade === "string" ? ultimo.cidade.slice(0, 60) : "";
           var lugar = cid ? "em " + cid + " (" + ultimo.onde.slice(3) + ")" : noLugar(nomeUF(ultimo.onde));
           mostrarLugar("Da última vez, você buscou " + esc(lugar.slice(0, 3)) + "<strong>" + esc(lugar.slice(3)) + "</strong>. " +
@@ -2697,6 +2711,7 @@
             .then(function (resp) { clearTimeout(prazoLugar); return resp.ok ? resp.json() : null; })
             .then(function (d) {
               var uf = d && /^[A-Z]{2}$/.test(d.uf || "") ? "BR-" + d.uf : "";
+              if (uf && nomeUF(uf)) { ufPessoa = uf; desenharTerminam(); }
               if (!uf || !nomeUF(uf) || entrada.hidden) return;
               var no = noLugar(nomeUF(uf));
               mostrarLugar("Parece que você está " + esc(no.slice(0, 3)) + "<strong>" + esc(no.slice(3)) + "</strong>. " +

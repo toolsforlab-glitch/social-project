@@ -280,7 +280,8 @@ VAZIOS = ("", None, False, [], {})
 
 def terminam_em_breve(vis, dias=10, maximo=5):
     """«Inscrições que terminam em breve» na entrada da busca (1/12/2026; antes estava na página inicial antiga): os cursos
-    cujo prazo mais próximo (turma atual ou curso, como paginas_lugar.prazo_do_curso) acaba nos próximos 10 dias.
+    cujo prazo mais próximo (turma atual ou curso, como paginas_lugar.prazo_do_curso) acaba nos próximos 10 dias,
+    até `maximo` por estado e on-line.
     Cada um: [título, lugar, prazo AAAA-MM-DD, «onde» da busca, âncora do cartão]. O app.js volta a contar os dias."""
     import paginas_lugar
     hoje = datetime.date.today()
@@ -304,7 +305,15 @@ def terminam_em_breve(vis, dias=10, maximo=5):
         onde = "online" if online else (c.get("local") or "")
         lista.append([c.get("titulo", ""), lugar, prazo, onde, "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))])
     lista.sort(key=lambda x: (x[2], x[0]))
-    return lista[:maximo]
+    # 11/12/2026: a entrada escolhe no navegador os do estado da pessoa e os on-line; por isso vão até `maximo` por
+    # estado e on-line (não só os primeiros do país), sem repetir o mesmo título no mesmo lugar e prazo (turmas iguais)
+    vistos, por_onde, saida = set(), {}, []
+    for x in lista:
+        chave = (x[0].strip().lower(), x[1], x[2])
+        if chave in vistos or por_onde.get(x[3], 0) >= maximo:
+            continue
+        vistos.add(chave); por_onde[x[3]] = por_onde.get(x[3], 0) + 1; saida.append(x)
+    return saida
 
 
 ROBOS_IA = ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",

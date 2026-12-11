@@ -187,6 +187,8 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 - **Contador anônimo de acessos e «O que as pessoas mais procuram» na página Números** (11/12/2026, pedido do responsável; REGRAS T33). Servidor da busca com `POST /visto` e o Workers Analytics Engine; `site/app.js` (`contar`, `cursoDaPagina`, `cursoDoCartao`, `acessosNumeros`); `scripts/acessos.py` e a rotina `acessos.yml`; linha nova no Sobre (Privacidade). Conta todas as visitas (o Google Analytics só conta quem aceita os cookies).
   - Mesmo dia: contador no ar às 21:26 UTC (Analytics Engine ligado e chave de leitura criada pelo responsável; a primeira chave tinha o início da validade em 31/12/2027 e foi corrigida). Carga única do Google Analytics (4 a 10/12: 84 páginas de curso, 196 visualizações, contadas por pessoas) no quadro «Antes do contador», com a fonte por extenso, até 18/12.
 
+- **«Inscrições que terminam em breve» na entrada, pelo estado da pessoa** (11/12/2026, pedido do responsável: a lista do país mostrava só Maceió). Com o último lugar buscado no aparelho ou o estado aproximado pelo endereço de internet (`/onde`), mostra os do estado e depois os on-line (até 5); sem estado, só os on-line; sem nenhum, o bloco some. `terminam_em_breve` manda até 5 por estado e on-line, sem repetir título, lugar e prazo. Em 11/12 não havia nenhum on-line com prazo em 10 dias, então quem não é localizado não vê o bloco.
+
 ## Google Analytics (com aviso de cookies)
 
 - O ID de medição do GA4 (G-…) fica em `config.json` → `google_analytics`. Vazio = nada é carregado e o aviso não aparece.

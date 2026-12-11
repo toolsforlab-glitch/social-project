@@ -1371,17 +1371,34 @@
           (maior ? e.n * 100 / maior : 0).toFixed(1) + '%"></span></span><span class="barra-valor">' + vezes(e.n, um, varios) + "</span></div>";
       }).join("") : '<p class="vazio">Ainda não há números.</p>';
     };
+    // cursos como barras, no mesmo estilo dos estados (pedido do responsável, 11/12/2026); o nome só é link se o curso
+    // continua com inscrições abertas ou por abrir na lista do site (cursos-web.json)
+    var ativos = {};
+    var barrasCursos = function (id, itens, um, varios) {
+      var maior = itens.length ? itens[0].n : 0;
+      el(id).innerHTML = itens.map(function (c) {
+        var nome = c.pagina && ativos[c.id] ? '<a href="' + esc(c.pagina) + '">' + esc(c.titulo) + "</a>" : esc(c.titulo);
+        var quem = [(c.entidade || "").replace(/\s*\([^)]*\)\s*/g, " ").trim(), c.lugar].filter(Boolean).join(" · ");
+        return '<div class="barra"><span>' + nome + (quem ? '<small class="barra-sub">' + esc(quem) + "</small>" : "") +
+          '</span><span class="barra-fundo"><span class="barra-cheia" style="width:' + (maior ? c.n * 100 / maior : 0).toFixed(1) +
+          '%"></span></span><span class="barra-valor">' + vezes(c.n, um, varios) + "</span></div>";
+      }).join("");
+    };
     var semNada = function () { return Promise.resolve(null); };
-    Promise.all([carregar("dados/acessos.json").catch(semNada), carregar("dados/acessos_ga.json").catch(semNada)]).then(function (r) {
+    Promise.all([carregar("dados/acessos.json").catch(semNada), carregar("dados/acessos_ga.json").catch(semNada),
+                 carregar("dados/cursos-web.json").catch(semNada)]).then(function (r) {
       var d = r[0], g = r[1];
+      ((r[2] && r[2].cursos) || []).forEach(function (c) {
+        if ((c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c)) ativos[c.id] = 1;
+      });
       // os dois quadros podem aparecer juntos; o do Google Analytics sai sozinho a 19/12/2026, quando o contador já tem 7 dias
       if (d && d.atualizado) {
         el("acessos-data").textContent = "Atualizado de hora em hora; última mudança em " + new Date(d.atualizado).toLocaleString("pt-BR",
           { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
         // só aparecem os blocos que têm números; sem nenhum, uma frase curta diz que o contador está a começar
         var hoje = d.hoje || [], insc = d.inscricoes || [], est = d.estados || [];
-        lista("acessos-hoje", hoje, "vez", "vezes", ""); el("acessos-bloco-hoje").hidden = !hoje.length;
-        lista("acessos-inscricoes", insc, "clique", "cliques", ""); el("acessos-bloco-inscricoes").hidden = !insc.length;
+        barrasCursos("acessos-hoje", hoje, "vez", "vezes"); el("acessos-bloco-hoje").hidden = !hoje.length;
+        barrasCursos("acessos-inscricoes", insc, "clique", "cliques"); el("acessos-bloco-inscricoes").hidden = !insc.length;
         barras("acessos-estados", est, "vez", "vezes"); el("acessos-bloco-estados").hidden = !(hoje.length || insc.length);
         // sem listas, a explicação do contador fica escondida e só uma frase no fim diz que ele começou (11/12/2026)
         var temListas = !!(hoje.length || insc.length);
@@ -1389,7 +1406,7 @@
         caixa.hidden = false;
       }
       if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {
-        lista("acessos-ga-cursos", g.cursos, "pessoa", "pessoas", "");
+        barrasCursos("acessos-ga-cursos", g.cursos, "pessoa", "pessoas");
         barras("acessos-ga-estados", g.estados || [], "pessoa", "pessoas");
         el("acessos-ga").hidden = false; caixa.hidden = false;
       }

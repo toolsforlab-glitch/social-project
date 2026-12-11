@@ -3,7 +3,8 @@
 Lê o contador anônimo do servidor da busca (Workers Analytics Engine, conjunto «estudar_acessos», preenchido por
 POST /visto) e grava docs/dados/acessos.json com:
   - hoje: os 10 cursos mais abertos no dia (horário de Brasília);
-  - estados: aberturas de cursos por estado nos últimos 7 dias (o estado vem do curso, não da pessoa);
+  - por_estado e estados: por estado do curso (e on-line), os cursos mais abertos em 7 dias e o total, para o bloco
+    «Mais procurados no seu estado» (o estado vem do curso, não da pessoa);
   - inscricoes: os 10 cursos com mais cliques no botão da inscrição nos últimos 7 dias.
 Um curso só entra nas listas com pelo menos MINIMO registos. Cursos que já saíram do site não aparecem.
 Precisa dos Secrets CLOUDFLARE_ANALYTICS_TOKEN (só leitura das estatísticas) e CLOUDFLARE_ACCOUNT_ID.
@@ -23,6 +24,7 @@ DOCS = os.path.join(RAIZ, "docs")
 SAIDA = os.path.join(DOCS, "dados", "acessos.json")
 MINIMO = 3
 TOPO = 10
+TOPO_ESTADO = 5
 BRASILIA = dt.timezone(dt.timedelta(hours=-3))
 
 
@@ -83,23 +85,28 @@ def main():
         c = cursos[cid]
         lugar = c.get("cidade") or nomes.get(c.get("local", ""), "")
         return {"id": cid, "titulo": c.get("titulo", ""), "entidade": c.get("entidade", ""), "lugar": lugar,
-                "pagina": paginas.get(cid, ""), "n": n}
+                "local": c.get("local", ""), "pagina": paginas.get(cid, ""), "n": n}
 
     agora = dt.datetime.now(dt.timezone.utc)
     inicio_dia = agora.astimezone(BRASILIA).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(dt.timezone.utc)
     sete_dias = agora - dt.timedelta(days=7)
 
     hoje = [item(c, n) for c, n in por_curso("acesso", inicio_dia, 200) if n >= MINIMO and c in cursos][:TOPO]
-    estados = {}
+    # «Mais procurados no seu estado» (11/12/2026): por estado (e on-line), os cursos com MINIMO registos ou mais nos
+    # últimos 7 dias (até TOPO_ESTADO), e o total de cada estado para os links «Ver os cursos de …»
+    estados, por_estado = {}, {}
     for c, n in por_curso("acesso", sete_dias, 10000):
         if c in cursos:
-            nome = nomes.get(cursos[c].get("local", ""), "")
-            if nome:
-                estados[nome] = estados.get(nome, 0) + n
+            loc = cursos[c].get("local", "")
+            if loc in nomes:
+                estados[loc] = estados.get(loc, 0) + n
+                if n >= MINIMO and len(por_estado.setdefault(loc, [])) < TOPO_ESTADO:
+                    por_estado[loc].append(item(c, n))
     inscricoes = [item(c, n) for c, n in por_curso("inscricao", sete_dias, 200) if n >= MINIMO and c in cursos][:TOPO]
 
     dados = {"atualizado": agora.astimezone(BRASILIA).strftime("%Y-%m-%dT%H:%M:%S-03:00"), "minimo": MINIMO,
-             "hoje": hoje, "estados": sorted(({"estado": k, "n": v} for k, v in estados.items()), key=lambda x: -x["n"]),
+             "hoje": hoje, "por_estado": por_estado,
+             "estados": sorted(({"id": k, "estado": nomes[k], "n": v} for k, v in estados.items()), key=lambda x: -x["n"]),
              "inscricoes": inscricoes}
     with open(SAIDA, "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))

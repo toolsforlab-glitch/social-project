@@ -485,3 +485,4 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 
 /* página Números: listas de acessos (11/12/2026) */
 .acessos-lista li { margin: .4em 0; }
+.acessos-lista li.vazio { list-style: none; margin-left: -1.2em; }

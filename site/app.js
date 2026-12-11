@@ -1352,32 +1352,45 @@
     acessosNumeros();
   }
   // «O que as pessoas mais procuram» (11/12/2026): totais do contador anônimo, gravados de hora em hora em
-  // dados/acessos.json pela rotina acessos.yml. A seção só aparece quando o arquivo existe.
+  // dados/acessos.json pela rotina acessos.yml. Enquanto o contador não tem números, mostra a carga única do Google
+  // Analytics (dados/acessos_ga.json, 4 a 10/12/2026), com a fonte dita por extenso (pedido do responsável), até 18/12.
   function acessosNumeros() {
     var caixa = el("acessos"); if (!caixa) return;
-    carregar("dados/acessos.json?h=" + Math.floor(Date.now() / 600000)).then(function (d) {
-      if (!d || !d.atualizado) return;
-      var vezes = function (n, um, varios) { return n.toLocaleString("pt-BR") + " " + (n === 1 ? um : varios); };
-      var lista = function (id, itens, um, varios, vazio) {
-        el(id).innerHTML = itens.length ? itens.map(function (c) {
-          var nome = c.pagina ? '<a href="' + esc(c.pagina) + '">' + esc(c.titulo) + "</a>" : esc(c.titulo);
-          return "<li>" + nome + '<span class="discreto"> · ' + esc([c.entidade, c.lugar].filter(Boolean).join(", ")) +
-            " · " + vezes(c.n, um, varios) + "</span></li>";
-        }).join("") : '<li class="vazio">' + vazio + "</li>";
-      };
-      if (d.minimo) el("acessos-minimo").textContent = d.minimo;
-      var q = new Date(d.atualizado);
-      el("acessos-data").textContent = "Números de " + q.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit",
-        hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília). Atualizados de hora em hora.";
-      lista("acessos-hoje", d.hoje || [], "acesso", "acessos", "Ainda não há cursos com acessos suficientes hoje.");
-      lista("acessos-inscricoes", d.inscricoes || [], "clique", "cliques", "Ainda não há cursos com cliques suficientes.");
-      var est = d.estados || [], maior = est.length ? est[0].n : 0;
-      el("acessos-estados").innerHTML = est.length ? est.map(function (e) {
+    var vezes = function (n, um, varios) { return n.toLocaleString("pt-BR") + " " + (n === 1 ? um : varios); };
+    var lista = function (id, itens, um, varios, vazio) {
+      el(id).innerHTML = itens.length ? itens.map(function (c) {
+        var nome = c.pagina ? '<a href="' + esc(c.pagina) + '">' + esc(c.titulo) + "</a>" : esc(c.titulo);
+        return "<li>" + nome + '<span class="discreto"> · ' + esc([c.entidade, c.lugar].filter(Boolean).join(", ")) +
+          " · " + vezes(c.n, um, varios) + "</span></li>";
+      }).join("") : '<li class="vazio">' + vazio + "</li>";
+    };
+    var barras = function (id, est, um, varios) {
+      var maior = est.length ? est[0].n : 0;
+      el(id).innerHTML = est.length ? est.map(function (e) {
         return '<div class="barra"><span>' + esc(e.estado) + '</span><span class="barra-fundo"><span class="barra-cheia" style="width:' +
-          (maior ? e.n * 100 / maior : 0).toFixed(1) + '%"></span></span><span class="barra-valor">' + vezes(e.n, "acesso", "acessos") + "</span></div>";
-      }).join("") : '<p class="vazio">Ainda não há acessos registrados.</p>';
-      caixa.hidden = false;
-    }).catch(function () {});
+          (maior ? e.n * 100 / maior : 0).toFixed(1) + '%"></span></span><span class="barra-valor">' + vezes(e.n, um, varios) + "</span></div>";
+      }).join("") : '<p class="vazio">Ainda não há números.</p>';
+    };
+    var semNada = function () { return Promise.resolve(null); };
+    Promise.all([carregar("dados/acessos.json").catch(semNada), carregar("dados/acessos_ga.json").catch(semNada)]).then(function (r) {
+      var d = r[0], g = r[1];
+      // os dois quadros podem aparecer juntos; o do Google Analytics sai sozinho a 19/12/2026, quando o contador já tem 7 dias
+      if (d && d.atualizado) {
+        if (d.minimo) el("acessos-minimo").textContent = d.minimo;
+        el("acessos-data").textContent = "Atualizado de hora em hora; última mudança em " + new Date(d.atualizado).toLocaleString("pt-BR",
+          { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
+        lista("acessos-hoje", d.hoje || [], "vez", "vezes", "Ainda não há cursos abertos 3 vezes hoje.");
+        lista("acessos-inscricoes", d.inscricoes || [], "clique", "cliques", "Ainda não há cursos com 3 cliques.");
+        barras("acessos-estados", d.estados || [], "vez", "vezes");
+        el("acessos-contador").hidden = false; caixa.hidden = false;
+      }
+      if (g && (g.cursos || []).length && Date.now() < Date.parse("2026-12-19T03:00:00Z")) {
+        el("acessos-ga-periodo").textContent = g.periodo || "";
+        lista("acessos-ga-cursos", g.cursos, "pessoa", "pessoas", "");
+        barras("acessos-ga-estados", g.estados || [], "pessoa", "pessoas");
+        el("acessos-ga").hidden = false; caixa.hidden = false;
+      }
+    });
   }
 
   // ------------------------------------------------------------ Cursos

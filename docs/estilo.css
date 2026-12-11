@@ -489,3 +489,4 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 /* legenda de fonte e período sob cada gráfico da página Números (ícone genérico de barras, não é marca) */
 .fonte-legenda { display: flex; align-items: center; gap: .45em; margin: .4em 0 1.4em; font-size: .85em; color: var(--tinta-suave); }
 .fonte-icone { width: 1em; height: 1em; flex: none; fill: var(--anil); }
+.fonte-legenda .fonte-sep { margin-left: 1.2em; }

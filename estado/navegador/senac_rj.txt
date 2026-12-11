@@ -1,14 +1,15 @@
-#LIDO|2026-12-10|https://www.rj.senac.br|atualizado=10/12/2026|turmas=3
-F|principal|Curso Técnico Gratuito UMA PARCERIA DO GOVERNO DO ESTADO.Curso gratuito com Certificado SenacBolsa Permanência de R$ 400Prêmio Conclusão de R$ 1.000Vagas esgotadas
+#LIDO|2026-12-11|https://www.rj.senac.br|atualizado=10/12/2026|turmas=3
+F|principal|Curso Técnico Gratuito UMA PARCERIA DO GOVERNO DO ESTADO.Curso gratuito com Certificado SenacBolsa Permanência de R$ 400Prêmio Conclusão de R$ 1.000Últimas vagas
 F|principal|Curso Técnico Gratuito
 F|principal|Curso gratuito com Certificado Senac
 F|principal|Curso gratuito
 F|principal|Bolsa Permanência de R$ 400
 F|principal|Bolsa Permanência
-F|principal|Vagas esgotadas
+F|principal|Últimas vagas
 F|principal|Técnico em Desenvolvimento de SistemasCarga horária: 1.200h. Aprenda a desenvolver algoritmos e programar.Invista em uma das áreas que mais contratam no país. Últimas vagas
 F|principal|Técnico em Guia de TurismoCarga horária: 800h.Simulações de roteiros, excursões e procedimentos aeroportuários. Curso técnico exigido por lei para atuação profissional. Últimas vagas
 F|principal|Técnico em AdministraçãoCarga horária: 800h.Prepare-se para atuar em diversas áreas, incluindo o serviço público.Prática com software Alterdata. Vagas esgotadas
+F|principal|Vagas esgotadas
 F|principal|Técnico em EnfermagemCarga horária: 1.600h.Estágios garantidos em unidades públicas e privadas de saúde. Acompanhamento pedagógico e orientação profissional contínua. Vagas esgotadas
 F|principal|Técnico em EstéticaCarga horária: 1.200h.Parceria com marcas de cosméticos e equipamentos.Senac RJ: maior formador de profissionais de estética do estado. Vagas esgotadas
 F|principal|Técnico em LogísticaCarga horária: 800h.Aprenda a planejar e otimizar operações de estoque, transporte e distribuição. Desenvolva soluções para desafios reais do mundo do trabalho. Vagas esgotadas

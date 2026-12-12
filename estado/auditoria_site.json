@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
- "paginas": 4483,
- "cursos_abertos": 2305,
+ "paginas": 4730,
+ "cursos_abertos": 2533,
  "graves": {
   "cidade de curso sem localização": [
    "TO «SENAC GURUPI» em C-4076eeca Lógica de Programação",
@@ -42,7 +42,7 @@
  },
  "avisos": {
   "títulos repetidos": [
-   "87 títulos em 264 páginas"
+   "122 títulos em 452 páginas"
   ]
  }
 }

@@ -1389,8 +1389,8 @@
         var max = Math.max.apply(null, [0.1].concat(linhas.map(function (x) { return x.taxa; })));
         return linhas.map(function (x) {
           return '<div class="barra"><span>' + esc(x.nome) + '</span><span class="barra-fundo"><span class="barra-cheia" style="width:' +
-            (x.taxa * 100 / max).toFixed(1) + '%"></span></span><span class="barra-valor">' + num(x.taxa) + " (" +
-            x.n.toLocaleString("pt-BR") + " " + (x.n === 1 ? unidade[0] : unidade[1]) + ")</span></div>";
+            (x.taxa * 100 / max).toFixed(1) + '%"></span></span><span class="barra-valor" title="' + x.n.toLocaleString("pt-BR") + " " +
+            (x.n === 1 ? unidade[0] : unidade[1]) + '">' + num(x.taxa) + " (" + x.n.toLocaleString("pt-BR") + ")</span></div>";
         }).join("");
       };
       var estados = Object.keys(d.estados || {}).filter(function (uf) { return ativos[uf] && d.estados[uf] > 0; }).map(function (uf) {

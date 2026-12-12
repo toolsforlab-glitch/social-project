@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-564898070@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Técnico em Logística
+DESCRIPTION:Senac Sorocaba\, Sorocaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-logistica-presencial-ead#turma-9900397234
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-logistica-presencial-ead#turma-9900397234
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Logística
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270206-319770041@cursos-gratuitos
-DTSTAMP:20270206T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+UID:20270205-319770041@cursos-gratuitos
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
 SUMMARY:Último dia de inscrição: Inglês Básico - níveis 1\, 2 e 3
 DESCRIPTION:Senac Salto\, Salto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900398952
 URL:https://www.sp.senac.br/cursos-livres/curso-de-ingles-basico-niveis-1-2-e-3#turma-9900398952

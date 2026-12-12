@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-77893824@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Projeto de Mobiliário para Interiores
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-projeto-de-mobiliario-para-interiores#turma-9900400810
+URL:https://www.sp.senac.br/cursos-livres/curso-de-projeto-de-mobiliario-para-interiores#turma-9900400810
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Projeto de Mobiliário para Interiores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

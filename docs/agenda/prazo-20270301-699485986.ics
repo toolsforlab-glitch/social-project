@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-699485986@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Massagem Tui Ná
+DESCRIPTION:Senac Marília\, Marília. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-massagem-tui-na#turma-9900400182
+URL:https://www.sp.senac.br/cursos-livres/curso-de-massagem-tui-na#turma-9900400182
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagem Tui Ná
+END:VALARM
+END:VEVENT
+END:VCALENDAR

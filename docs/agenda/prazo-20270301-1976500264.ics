@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-1976500264@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Assistente de Recursos Humanos
+DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900397472
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900397472
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Recursos Humanos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

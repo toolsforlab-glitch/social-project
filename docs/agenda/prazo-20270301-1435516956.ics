@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-1435516956@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Desenvolvedor Front-end
+DESCRIPTION:Senac Bauru\, Bauru. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-desenvolvedor-front-end#turma-9900396039
+URL:https://www.sp.senac.br/cursos-livres/curso-de-desenvolvedor-front-end#turma-9900396039
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Desenvolvedor Front-end
+END:VALARM
+END:VEVENT
+END:VCALENDAR

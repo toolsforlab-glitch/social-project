@@ -191,6 +191,8 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 - **Números: «Mais procurados no seu estado» no lugar do gráfico por estado** (11/12/2026, pedido do responsável: o gráfico não levava a nada). Estado da pessoa pelo último lugar buscado ou pelo `/onde`; com cursos desse estado (3 registos ou mais), barras com link e «Ver todos os cursos no …»; sem isso, links «Ver os cursos do …» para os estados mais procurados (o da pessoa primeiro) e on-line. `acessos.py` e `acessos_ga.json` ganharam `por_estado` e o código do estado. Mesmo dia: o realce do curso aberto por link (moldura laranja fixa) passou a azul-claro, nas cores do site, e some em 3 s.
 
+- **Decisões do responsável, 12/12/2026:** (1) Portais (T28): nenhum respondeu na caixa contato@; o lote 4 (`jncorreio`) foi enviado; no GA, de 4/12 a 10/12, chegaram 6 visitas com marca (`ceees` 3, `jnbrusque` 1, `jnmural` 1, `zap` 1); lembrete e agradecimento ao São Gonçalo «não agora». (2) «Inscrições que terminam em breve» na entrada: quando o site não sabe o estado da pessoa e não há cursos on-line com prazo perto, o bloco some (não se mostra outro estado).
+
 ## Google Analytics (com aviso de cookies)
 
 - O ID de medição do GA4 (G-…) fica em `config.json` → `google_analytics`. Vazio = nada é carregado e o aviso não aparece.

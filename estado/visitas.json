@@ -1,0 +1,85 @@
+{
+ "atualizado": "2026-12-12T12:40:54-03:00",
+ "nota": "Contador próprio, sem cookies (desde 12/12/2026). parte_no_ga = (ja_aceitavam + aceitaram) / visitas.",
+ "sete_dias": {
+  "visitas": 6,
+  "ja_aceitavam": 1,
+  "ja_recusavam": 0,
+  "sem_resposta": 5,
+  "aceitaram": 1,
+  "recusaram": 0,
+  "parte_no_ga": 0.333
+ },
+ "dias": [
+  {
+   "dia": "2026-12-06",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-07",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-08",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-09",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-10",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-11",
+   "visitas": 0,
+   "ja_aceitavam": 0,
+   "ja_recusavam": 0,
+   "sem_resposta": 0,
+   "aceitaram": 0,
+   "recusaram": 0,
+   "parte_no_ga": null
+  },
+  {
+   "dia": "2026-12-12",
+   "visitas": 6,
+   "ja_aceitavam": 1,
+   "ja_recusavam": 0,
+   "sem_resposta": 5,
+   "aceitaram": 1,
+   "recusaram": 0,
+   "parte_no_ga": 0.333
+  }
+ ]
+}

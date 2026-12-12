@@ -69,4 +69,4 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: Pedir a leitura do contador de acessos
-        run: gh workflow run acessos.yml -R "$GITHUB_REPOSITORY" || true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/acessos.yml/dispatches" -f ref=main || true

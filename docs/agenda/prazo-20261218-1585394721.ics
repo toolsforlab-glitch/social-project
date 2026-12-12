@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-1585394721@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Cuidador de Idoso
+DESCRIPTION:Senac Marechal Cândido Rondon\, Marechal Cândido Rondon. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=37&tc=202600386
+URL:https://www.pr.senac.br/cursos/?uep=37&tc=202600386
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cuidador de Idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

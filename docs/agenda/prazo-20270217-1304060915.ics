@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270215-1304060915@cursos-gratuitos
-DTSTAMP:20270215T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+UID:20270217-1304060915@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
 SUMMARY:Último dia de inscrição: Assistente de Tecnologias da Informação
 DESCRIPTION:Senac Prudentópolis\, Prudentópolis. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=28&tc=202700022
 URL:https://www.pr.senac.br/cursos/?uep=28&tc=202700022

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270203-924846959@cursos-gratuitos
-DTSTAMP:20270203T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+UID:20270217-924846959@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
 SUMMARY:Último dia de inscrição: Flex
 DESCRIPTION:Senac Prudentópolis\, Prudentópolis. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=28&tc=202700021
 URL:https://www.pr.senac.br/cursos/?uep=28&tc=202700021

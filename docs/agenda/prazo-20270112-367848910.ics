@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-367848910@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Unhas Decoradas
+DESCRIPTION:Senac Ponta Grossa\, Ponta Grossa. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=8&tc=202700037
+URL:https://www.pr.senac.br/cursos/?uep=8&tc=202700037
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Unhas Decoradas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

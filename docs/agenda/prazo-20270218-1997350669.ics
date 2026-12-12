@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270218-1997350669@cursos-gratuitos
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Último dia de inscrição: Bases da Cozinha
+DESCRIPTION:Senac Marechal Cândido Rondon\, Entre Rios do Oeste. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=37&tc=202700018
+URL:https://www.pr.senac.br/cursos/?uep=37&tc=202700018
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bases da Cozinha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

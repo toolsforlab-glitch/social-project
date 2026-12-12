@@ -27851,22 +27851,6 @@
 "titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
 "ultimo": "2026-12-12"
 },
-"curso-gestao-de-qualidade-producao-e-manutencao-industrial-c-82ac4746.html": {
-"cidades": [
-"Campo do Tenente"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-82ac4746",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
-"ultimo": "2026-12-12"
-},
 "curso-gestao-de-salao-de-beleza-c-ea0f8ead.html": {
 "cidades": [
 "Osasco",
@@ -35560,22 +35544,6 @@
 "titulo": "Manutenção Elétrica Industrial",
 "ultimo": "2026-12-12"
 },
-"curso-manutencao-eletrica-industrial-c-ba8dcb2a.html": {
-"cidades": [
-"Bocaiúva do Sul"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-ba8dcb2a",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Manutenção Elétrica Industrial",
-"ultimo": "2026-12-12"
-},
 "curso-manutencao-eletrica-industrial-c-d2ca145b.html": {
 "cidades": [
 "Goioerê"
@@ -35607,22 +35575,6 @@
 ],
 "titulo": "Manutenção Mecânica",
 "ultimo": "2026-11-24"
-},
-"curso-manutencao-para-operadores-de-maquinas-c-38fa4005.html": {
-"cidades": [
-"Campo do Tenente"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-38fa4005",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Manutenção para Operadores de Máquinas",
-"ultimo": "2026-12-12"
 },
 "curso-manutencao-para-operadores-de-maquinas-c-8ecc02aa.html": {
 "cidades": [
@@ -37168,22 +37120,6 @@
 "titulo": "Mecânica de Automotiva",
 "ultimo": "2026-12-12"
 },
-"curso-mecanica-de-motos-c-22ef417d.html": {
-"cidades": [
-"Apucarana"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-22ef417d",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Mecânica de Motos",
-"ultimo": "2026-12-12"
-},
 "curso-mecanica-de-motos-c-3dee4ede.html": {
 "cidades": [
 "Paraíso do Norte"
@@ -37191,22 +37127,6 @@
 "desde": "2026-12-12",
 "entidade": "SENAI Paraná (Qualifica Paraná)",
 "id": "C-3dee4ede",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Mecânica de Motos",
-"ultimo": "2026-12-12"
-},
-"curso-mecanica-de-motos-c-6f003867.html": {
-"cidades": [
-"Colombo"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-6f003867",
 "local": "BR-PR",
 "regiao": "Paraná",
 "temas": [
@@ -53040,23 +52960,6 @@
 "titulo": "Sistema de Informações e Análise Econômico-Financeira Rural",
 "ultimo": "2026-12-12"
 },
-"curso-sistema-de-injecao-e-ignicao-eletronica-c-1b3d2a04.html": {
-"cidades": [
-"Agudos do Sul"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-1b3d2a04",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego",
-"tecnologia"
-],
-"titulo": "Sistema de Injeção e Ignição Eletrônica",
-"ultimo": "2026-12-12"
-},
 "curso-sistema-de-injecao-e-ignicao-eletronica-c-95be98dc.html": {
 "cidades": [
 "São Mateus do Sul"
@@ -54382,22 +54285,6 @@
 "titulo": "Técnicas de Costura e Acabamento",
 "ultimo": "2026-12-12"
 },
-"curso-tecnicas-de-costura-industrial-c-28fd9e8e.html": {
-"cidades": [
-"Antonina"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-28fd9e8e",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Técnicas de Costura Industrial",
-"ultimo": "2026-12-12"
-},
 "curso-tecnicas-de-costura-industrial-c-5683ecf3.html": {
 "cidades": [
 "Pinhais"
@@ -54754,22 +54641,6 @@
 "desde": "2026-12-12",
 "entidade": "SENAI Paraná (Qualifica Paraná)",
 "id": "C-1540a2d1",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
-},
-"curso-tecnicas-de-panificacao-e-confeitaria-c-15cba8a1.html": {
-"cidades": [
-"Cantagalo"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-15cba8a1",
 "local": "BR-PR",
 "regiao": "Paraná",
 "temas": [
@@ -63349,22 +63220,6 @@
 "desde": "2026-12-12",
 "entidade": "SENAI Paraná (Qualifica Paraná)",
 "id": "C-39cc2e1e",
-"local": "BR-PR",
-"regiao": "Paraná",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Tecnologia e Elétrica Automotiva",
-"ultimo": "2026-12-12"
-},
-"curso-tecnologia-e-eletrica-automotiva-c-4332aaa2.html": {
-"cidades": [
-"Agudos do Sul"
-],
-"desde": "2026-12-12",
-"entidade": "SENAI Paraná (Qualifica Paraná)",
-"id": "C-4332aaa2",
 "local": "BR-PR",
 "regiao": "Paraná",
 "temas": [

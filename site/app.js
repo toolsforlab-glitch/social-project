@@ -1926,10 +1926,15 @@
             nomes.slice().sort(function (a, b) { return a.length - b.length; }).slice(0, 2)) + " e mais " + (bases.length - 2) + " cursos" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
       var titulos = bases;
       var lista = cs.map(function (x) {
-        var det = [x.cidade, turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,
+        // 12/12/2026 (M8 revista): a cidade só aparece por curso quando o bloco tem mais de uma
+        var det = [cidades.length > 1 ? x.cidade : "", turnoComum ? "" : (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", "), x.duracao,
                    x.inicio ? "aulas começam em " + dataCurtaG(x.inicio) : ""].filter(Boolean);
         var soUm = cs.every(function (y) { return nomeBase(y.titulo) === nomeBase(x.titulo); });
-        var rotulo = x.titulo;
+        // 12/12/2026: na lista do bloco, o nome do curso sem as partes repetidas por todos («– Programa Trajetórias 2027
+        // (Senac-RS), Porto Alegre»), como no título do bloco; o título inteiro fica na página do curso
+        var rotulo = baseDe.get(x) || x.titulo;
+        // dois cursos do bloco com o mesmo nome curto (ex.: o mesmo técnico em dois campi da mesma cidade): título inteiro
+        if (cs.filter(function (y) { return baseDe.get(y) === rotulo; }).length > 1) rotulo = x.titulo;
         if (soUm) {
           var turnoX = (x.turnos || []).map(function (t) { return TURNO[t] || t; }).join(", ");
           rotulo = [cidades.length > 1 ? x.cidade : "", turnoX].filter(Boolean).join(" · ") || x.cidade || nomeBase(x.titulo);

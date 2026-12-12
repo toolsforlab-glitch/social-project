@@ -664,11 +664,37 @@ def data_por_extenso(t):
     return f"{m.group(3)}-{MESES[m.group(2)]:02d}-{int(m.group(1)):02d}" if m and m.group(2) in MESES else ""
 
 
+def _baixar_com_sessao(primeira, url, timeout=60):
+    """O fiema.org.br só mostra a lista de editais a quem já tem sessão (cookie): sem ela, a página diz «Nenhum
+    resultado foi encontrado» (visto a 12/12/2026). Abre-se primeiro a página para receber o cookie e só depois
+    se pede a lista, com o mesmo cookie."""
+    import http.cookiejar
+    import urllib.request
+    from comum import AGENTE, _contexto_com_intermedio
+    jarra = http.cookiejar.CookieJar()
+    try:
+        contexto = None
+        urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jarra)).open(
+            urllib.request.Request(primeira, headers={"User-Agent": AGENTE}), timeout=timeout).read()
+    except urllib.error.URLError as e:
+        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
+            raise
+        contexto = _contexto_com_intermedio(urllib.parse.urlparse(primeira).hostname)
+    abridor = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jarra),
+                                          urllib.request.HTTPSHandler(context=contexto))
+    if contexto is not None:
+        abridor.open(urllib.request.Request(primeira, headers={"User-Agent": AGENTE}), timeout=timeout).read()
+    return abridor.open(urllib.request.Request(url, headers={"User-Agent": AGENTE, "Referer": primeira}),
+                        timeout=timeout).read()
+
+
 def listar_senai_ma(fonte):
     """Senai Maranhão: a lista «Processos Seletivos – Alunos» (fiema.org.br) dá o código, a data de publicação e o
     período de inscrição de cada edital. Só entram os do Programa SENAI de Gratuidade Regimental com inscrição ainda
     aberta; o documento (PDF) está na página de cada edital."""
-    html = baixar(fonte["lista"] + "?page=1&per-page=30", timeout=60).decode("utf-8", "replace")
+    html = _baixar_com_sessao(fonte["lista"], fonte["lista"] + "?page=1&per-page=30").decode("utf-8", "replace")
+    if "/edital/" not in html:
+        print("Senai MA: a lista de editais veio vazia mesmo com sessão", file=sys.stderr)
     hoje = hoje_ceara()
     editais = []
     padrao = (r'<a href="(/edital/(\d+)/[^"]+)" title="([^"]+)">.*?C[óo]digo:</strong>\s*([^<]+)<br.*?'

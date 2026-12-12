@@ -48,11 +48,13 @@
       // nome vem logo depois de «Atenção você está navegando no Senac …», e a carga horária vem depois das datas
       r.tecnico = "0";
       if (!r.titulo) {
-        const inav = at(/^Atenção você está navegando no Senac/);
-        const idt = inav >= 0 ? at(/^\d{2}\/\d{2}\/\d{4}\s*a\s*\d{2}\/\d{2}\/\d{4}$/, inav) : -1;
-        if (inav >= 0 && idt > inav && /^(TÉCNICO|ESPECIALIZAÇÃO TÉCNICA)/i.test(L[inav + 1] || "")) {
+        // (entre o aviso e o nome há o texto das janelas do site; o nome é a última linha «TÉCNICO …» antes das datas)
+        const idt = at(/^\d{2}\/\d{2}\/\d{4}\s*a\s*\d{2}\/\d{2}\/\d{4}$/);
+        let inome = -1;
+        for (let k = idt - 1; k >= 0 && k >= idt - 8; k--) if (/^(TÉCNICO|ESPECIALIZAÇÃO TÉCNICA)\b/i.test(L[k])) { inome = k; break; }
+        if (idt > 0 && inome >= 0) {
           r.tecnico = "1";
-          r.titulo = L[inav + 1];
+          r.titulo = L[inome];
           r.cidade = L[idt - 1] || "";
           const m = L[idt].match(/(\d{2}\/\d{2}\/\d{4})\s*a\s*(\d{2}\/\d{2}\/\d{4})/);
           r.ini = m[1]; r.fim = m[2];

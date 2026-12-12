@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-1432228646@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Eletromecânico em Motocicletas
+DESCRIPTION:A inscrição abre hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4820/preenchimento-de-vagas-no-curso-de-qualificacao-profissional-na-modadalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-rafael-esmeraldo-lucche
+URL:https://www.fiema.org.br/edital/4820/preenchimento-de-vagas-no-curso-de-qualificacao-profissional-na-modadalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-rafael-esmeraldo-lucche
+END:VEVENT
+END:VCALENDAR

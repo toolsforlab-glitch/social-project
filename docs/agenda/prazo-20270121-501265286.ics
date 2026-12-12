@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-501265286@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: Técnico em Química
+DESCRIPTION:Centro de Educação Profissional e Tecnológica Emerson Fernandes dos Santos\, Balsas. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4809/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-edificacoes-tecnico-em-quimica-e-na-modalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de#tecnico-em-quimica
+URL:https://www.fiema.org.br/edital/4809/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-edificacoes-tecnico-em-quimica-e-na-modalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de#tecnico-em-quimica
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Química
+END:VALARM
+END:VEVENT
+END:VCALENDAR

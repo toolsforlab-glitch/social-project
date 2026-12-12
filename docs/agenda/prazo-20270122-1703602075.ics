@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1703602075@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Assistente Administrativo
+DESCRIPTION:O curso será realizado nas instalações do Centro de Educação Profissional e Tecnológica de Caxias\, Caxias. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4813/preenchimento-de-vagas-no-curso-de-qualificacao-profissional-na-modadalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-de-caxias-ma#assistente-administrativo
+URL:https://www.fiema.org.br/edital/4813/preenchimento-de-vagas-no-curso-de-qualificacao-profissional-na-modadalidade-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-de-caxias-ma#assistente-administrativo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente Administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

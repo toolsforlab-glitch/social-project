@@ -4303,6 +4303,22 @@
 "titulo": "Assistente Administrativo",
 "ultimo": "2026-12-12"
 },
+"curso-assistente-administrativo-c-38ebc9c7.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-38ebc9c7",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Administrativo",
+"ultimo": "2026-12-12"
+},
 "curso-assistente-administrativo-c-46c36442.html": {
 "cidades": [
 "Itabaiana",
@@ -12838,6 +12854,22 @@
 "titulo": "Construindo minha Proteção Financeira",
 "ultimo": "2026-12-12"
 },
+"curso-construtor-de-alvenaria-c-607c4b94.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-607c4b94",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Construtor de Alvenaria",
+"ultimo": "2026-12-12"
+},
 "curso-construtor-de-alvenaria-c-8ee1449d.html": {
 "cidades": [
 "São José dos Campos"
@@ -20536,6 +20568,23 @@
 "titulo": "Eletricista de Automóveis – Programa Trajetórias 2027 (SENAI-RS), Porto Alegre",
 "ultimo": "2026-12-12"
 },
+"curso-eletricista-de-instalacoes-prediais-c-beccab8d.html": {
+"cidades": [
+"Caxias",
+"Açailândia"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-beccab8d",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Instalações Prediais",
+"ultimo": "2026-12-12"
+},
 "curso-eletricista-de-instalacoes-prediais-senai-df-gratuidade-regi-c-ea7595c8.html": {
 "cidades": [
 "Gama",
@@ -20934,6 +20983,22 @@
 "emprego"
 ],
 "titulo": "Eletromecânico de Motores de Combustão Interna – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
+"curso-eletromecanico-em-motocicletas-c-72b4f8e1.html": {
+"cidades": [
+"Açailândia"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-72b4f8e1",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletromecânico em Motocicletas",
 "ultimo": "2026-12-12"
 },
 "curso-eletronica-embarcada-automotiva-c-9c28108d.html": {
@@ -31294,6 +31359,22 @@
 "emprego"
 ],
 "titulo": "Instalador de Sistemas Drywall",
+"ultimo": "2026-12-12"
+},
+"curso-instalador-de-sistemas-fotovoltaicos-c-7d56855f.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-7d56855f",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador de Sistemas Fotovoltaicos",
 "ultimo": "2026-12-12"
 },
 "curso-instalador-de-sistemas-fotovoltaicos-c-87d9fc58.html": {
@@ -41668,6 +41749,22 @@
 "emprego"
 ],
 "titulo": "Operador de Câmera",
+"ultimo": "2026-12-12"
+},
+"curso-operador-de-computador-c-5ee9a0a0.html": {
+"cidades": [
+"Açailândia"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-5ee9a0a0",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de computador",
 "ultimo": "2026-12-12"
 },
 "curso-operador-de-computador-c-6e6c5ac2.html": {
@@ -55588,6 +55685,22 @@
 "titulo": "Técnico em Administração – Breves (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-administracao-c-0eee236a.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-0eee236a",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Administração",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-administracao-c-23191d22.html": {
 "cidades": [
 "Brusque",
@@ -56777,6 +56890,22 @@
 "tecnologia"
 ],
 "titulo": "Técnico em Automação Industrial – Belém (PSA Sectet 2027/01)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-em-automacao-industrial-c-65e12d22.html": {
+"cidades": [
+"Açailândia"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-65e12d22",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Automação Industrial",
 "ultimo": "2026-12-12"
 },
 "curso-tecnico-em-automacao-industrial-concomitante-para-quem-esta-c-ff3c38b3.html": {
@@ -59680,6 +59809,22 @@
 "titulo": "Técnico em Manutenção e Suporte em Informática",
 "ultimo": "2026-12-11"
 },
+"curso-tecnico-em-manutencao-e-suporte-em-informatica-c-b98cb5f5.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-b98cb5f5",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Manutenção e Suporte em Informática",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-manutencao-e-suporte-em-informatica-integrado-ao-c-11a3d436.html": {
 "cidades": [
 "Corumbá"
@@ -60576,6 +60721,22 @@
 "titulo": "Técnico em Paisagismo",
 "ultimo": "2026-12-01"
 },
+"curso-tecnico-em-panificacao-c-c9af3cd6.html": {
+"cidades": [
+"São Luís"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-c9af3cd6",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Panificação",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-podologia-belem-psa-sectet-2027-01-c-ef0e8ba1.html": {
 "cidades": [
 "Belém"
@@ -60902,6 +61063,22 @@
 "titulo": "Técnico em Qualidade (subsequente, para quem já terminou o ensino médio) – IFMT Campus Lucas do Rio Verde",
 "ultimo": "2026-11-27"
 },
+"curso-tecnico-em-quimica-c-a9f247f5.html": {
+"cidades": [
+"Balsas"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-a9f247f5",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Química",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-quimica-ceprocamp-prefeitura-de-campinas-1-o-seme-c-a4a1d004.html": {
 "cidades": [
 "Campinas"
@@ -61125,6 +61302,22 @@
 "tecnologia"
 ],
 "titulo": "Técnico em Redes de Computadores – Belém (PSA Sectet 2027/01)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-em-redes-de-computadores-c-f448f5df.html": {
+"cidades": [
+"São Luís"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-f448f5df",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Redes de Computadores",
 "ultimo": "2026-12-12"
 },
 "curso-tecnico-em-redes-de-computadores-paragominas-psa-sectet-2027-c-135b5a52.html": {
@@ -61525,6 +61718,22 @@
 ],
 "titulo": "Técnico em Segurança do Trabalho",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-seguranca-do-trabalho-c-83b2874d.html": {
+"cidades": [
+"Codó"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-83b2874d",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Segurança do Trabalho",
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-seguranca-do-trabalho-c-843e4382.html": {
 "cidades": [

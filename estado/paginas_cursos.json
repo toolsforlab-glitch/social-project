@@ -4289,8 +4289,7 @@
 "Ponta Grossa",
 "São Mateus do Sul",
 "Paranaguá",
-"Medianeira",
-"Janiópolis"
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -5310,9 +5309,7 @@
 },
 "curso-assistente-de-recursos-humanos-c-61a69e45.html": {
 "cidades": [
-"Mallet",
-"Medianeira",
-"Terra Roxa"
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -6648,7 +6645,6 @@
 },
 "curso-auxiliar-de-confeitaria-c-d1b26cfc.html": {
 "cidades": [
-"Rebouças",
 "Cornélio Procópio",
 "Francisco Beltrão"
 ],
@@ -7589,8 +7585,7 @@
 },
 "curso-bases-da-cozinha-c-68ace93d.html": {
 "cidades": [
-"Irati",
-"Entre Rios do Oeste"
+"Irati"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -7762,9 +7757,7 @@
 },
 "curso-basico-em-trancista-c-5a85cbfc.html": {
 "cidades": [
-"Medianeira",
-"Jussara",
-"Goioerê"
+"Medianeira"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -9296,9 +9289,7 @@
 "curso-cabeleireiro-c-90527870.html": {
 "cidades": [
 "Irati",
-"União da Vitória",
 "Curitiba",
-"São Mateus do Sul",
 "Santo Antônio da Platina"
 ],
 "desde": "2026-12-02",
@@ -22151,7 +22142,6 @@
 "curso-escova-modelagem-dos-cabelos-c-767305a7.html": {
 "cidades": [
 "Ponta Grossa",
-"São Mateus do Sul",
 "Medianeira"
 ],
 "desde": "2026-12-02",
@@ -28391,10 +28381,7 @@
 "curso-hamburguer-gourmet-c-567c6edf.html": {
 "cidades": [
 "Francisco Beltrão",
-"Campo Largo",
-"Londrina",
-"São José das Palmeiras",
-"Bela Vista do Paraíso"
+"Campo Largo"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -30001,7 +29988,6 @@
 "Prudentópolis",
 "Ponta Grossa",
 "Palmas",
-"São Mateus do Sul",
 "Medianeira"
 ],
 "desde": "2026-12-02",
@@ -35004,7 +34990,6 @@
 "curso-manicure-e-pedicure-c-eb046089.html": {
 "cidades": [
 "Curitiba",
-"São Mateus do Sul",
 "União da Vitória",
 "Francisco Beltrão",
 "Cascavel",
@@ -35602,7 +35587,6 @@
 "Arapongas",
 "Irati",
 "União da Vitória",
-"São Mateus do Sul",
 "Guarapuava",
 "Cambará"
 ],
@@ -35794,8 +35778,7 @@
 "Prudentópolis",
 "São Mateus do Sul",
 "Curitiba",
-"São João do Triunfo",
-"Bela Vista do Paraíso"
+"São João do Triunfo"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -38391,9 +38374,7 @@
 },
 "curso-modelagem-e-henna-para-sobrancelhas-c-fb4e806e.html": {
 "cidades": [
-"Prudentópolis",
-"Londrina",
-"Bela Vista do Paraíso"
+"Prudentópolis"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -45539,12 +45520,7 @@
 },
 "curso-preparo-de-massas-frescas-e-recheadas-c-465909ea.html": {
 "cidades": [
-"Arapongas",
-"Jussara",
-"Goioerê",
-"Miraselva",
-"Porecatu",
-"Prado Ferreira"
+"Arapongas"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -45576,9 +45552,7 @@
 },
 "curso-preparo-de-pizzas-c-17bdb1ce.html": {
 "cidades": [
-"Londrina",
-"Francisco Beltrão",
-"Bela Vista do Paraíso"
+"Francisco Beltrão"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -45594,12 +45568,8 @@
 },
 "curso-preparo-de-salgados-c-98b93663.html": {
 "cidades": [
-"Arapongas",
 "Campo Largo",
-"Medianeira",
-"Londrina",
-"Quatro Pontes",
-"Bela Vista do Paraíso"
+"Medianeira"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -51051,7 +51021,8 @@
 },
 "curso-salgados-para-festas-c-b4ebf76b.html": {
 "cidades": [
-"Centenário do Sul"
+"Assaí",
+"Santa Cecília do Pavão"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -54183,8 +54154,7 @@
 "curso-tecnicas-de-maquiagem-c-35c7644f.html": {
 "cidades": [
 "Ponta Grossa",
-"Antônio Olinto",
-"Goioerê"
+"Antônio Olinto"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -54322,8 +54292,7 @@
 },
 "curso-tecnicas-de-producao-de-biscoitos-finos-e-artesanais-c-8d089f1b.html": {
 "cidades": [
-"Prudentópolis",
-"Bela Vista do Paraíso"
+"Prudentópolis"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -63099,8 +63068,7 @@
 "curso-tortas-e-quiches-c-c8747530.html": {
 "cidades": [
 "Arapongas",
-"Bela Vista do Paraíso",
-"Londrina"
+"Bela Vista do Paraíso"
 ],
 "desde": "2026-12-10",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",

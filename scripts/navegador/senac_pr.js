@@ -66,7 +66,7 @@
         }
       }
       const ic = r.tecnico === "1" ? -1 : at(/^Carga horária/);
-      r.carga = ic >= 0 ? ((L[ic].match(/(\d+)\s*h/) || [])[1] || "") : "";
+      if (r.tecnico !== "1") r.carga = ic >= 0 ? ((L[ic].match(/(\d+)\s*h/) || [])[1] || "") : "";
       if (ic >= 0) {
         r.cidade = L[ic + 1] || "";
         // 2/12/2026: 60 de 209 turmas vieram sem datas (a linha das datas nem sempre é a segunda depois da carga):

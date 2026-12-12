@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261218-1631182474@cursos-gratuitos
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Último dia de inscrição: Técnico em Informática
+DESCRIPTION:Centro de Educação Profissional e Tecnológica de Caxias\, Caxias. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4802/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-administracao-eletromecanica-informatica-edificacoes-eletrotecnica-manutencao-e-suporte-em-informatica-logistl#tecnico-em-informatica
+URL:https://www.fiema.org.br/edital/4802/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-administracao-eletromecanica-informatica-edificacoes-eletrotecnica-manutencao-e-suporte-em-informatica-logistl#tecnico-em-informatica
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Informática
+END:VALARM
+END:VEVENT
+END:VCALENDAR

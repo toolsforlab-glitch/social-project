@@ -10,25 +10,25 @@
    "data": "2026-12-12",
    "inscricao_ate": "2027-01-21",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4813|EJRe_tzpPJXeok8V1uxLO2EWwMdxpW8p.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-01-22",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4814|6SGdqDhBu9GBBl_IDh4CQCmha7DAt-Yk.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-01-22",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4815|9SxWN68Za0aH0YgeBVVFuIOzRUh4B3in.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-01-22",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4816|GFxQLrhXOahUltZUjtxZjnQDIaG1aaMb.pdf": {
    "data": "2026-12-12",
@@ -40,23 +40,41 @@
    "data": "2026-12-12",
    "inscricao_ate": "2027-01-18",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4818|dC3PKGjZXXn4C-qOG6JCw0tQWkom_nge.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-02-04",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4819|-qkCyZLT-CG08wam-v6-xjh6cKRNgzOM.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-02-04",
    "cursos": 0,
-   "tentativas": 1
+   "tentativas": 2
   },
   "senai-ma-4820|FM0-Ut-coS-zVmwMkbPkfwKqOMMAb47o.pdf": {
    "data": "2026-12-12",
    "inscricao_ate": "2027-02-04",
+   "cursos": 0,
+   "tentativas": 2
+  },
+  "senai-ma-4802|sXeIlfqKitvzH7HI5nbBywndgysOHjJo.pdf": {
+   "data": "2026-12-12",
+   "inscricao_ate": "2026-12-18",
+   "cursos": 3,
+   "tentativas": 1
+  },
+  "senai-ma-4803|DGLF-tPepyQ2eMtUEO8u1Mblm6iEZ35L.pdf": {
+   "data": "2026-12-12",
+   "inscricao_ate": "2026-12-18",
+   "cursos": 0,
+   "tentativas": 1
+  },
+  "senai-ma-4804|j5H5fe830MQjywwY_MdOX3j3fhwFSYAZ.pdf": {
+   "data": "2026-12-12",
+   "inscricao_ate": "2026-12-18",
    "cursos": 0,
    "tentativas": 1
   }

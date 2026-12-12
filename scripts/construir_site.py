@@ -981,6 +981,8 @@ def main():
     import json
     with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:
         cursos_site = json.load(f)["cursos"]
+    # para os títulos das páginas dos cursos sem repetições (paginas_cursos.desambiguar, 12/12/2026)
+    montar.encurtar, montar.cortar, montar.maximo = (lambda t: titulo_curto(t, nome)), cortar_palavra, TITULO_MAX
     lugares, datas_cursos = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
     # guias em páginas próprias, também os da planilha que antes só o app.js mostrava (30/11/2026)
     with open(os.path.join(docs, "dados", "guias.json"), encoding="utf-8") as f:

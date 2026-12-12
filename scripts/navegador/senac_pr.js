@@ -12,6 +12,7 @@
 //   #GRATIS|<frase das páginas com «vaga gratuita»>
 //   T|uep|tc|título|unidade|cidade|início|fim|horário|dias|carga|vagas PSG|inscrição de|inscrição até|curso 100% PSG (1/0)|
 //     só presencial (1/0)|indisponível (1/0)|requisitos (separados por « ; »)
+//   P|uep|tc|pede palavra-chave (1/0)|parceiro  (turma de um parceiro; com palavra-chave é fechada e não entra; 12/12/2026)
 (async () => {
   const P = window.__senacpr = { feito: false, erro: "", n: 0, total: 0 };
   try {
@@ -82,6 +83,11 @@
       }
       r.presencial = L.some(x => /Inscrição somente presencial/i.test(x)) ? "1" : "0";
       r.indisp = L.some(x => /inscrição indisponível/i.test(x)) ? "1" : "0";
+      // 12/12/2026: «Turma Parceria: <empresa ou prefeitura>» e «Informe a palavra-chave de ativação das inscrições»
+      // = turma fechada, só para o público do parceiro (eram 9 em 31 conferidas); não pode ir para o site
+      const ipar = L.findIndex(x => /^Turma Parceria\b/i.test(x));
+      r.parceria = ipar >= 0 ? L[ipar].replace(/^Turma Parceria:?\s*/i, "") || "sim" : "";
+      r.chave = L.some(x => /palavra-chave de ativação/i.test(x)) ? "1" : "0";
       return r;
     }
 
@@ -105,6 +111,7 @@
           if (r.titulo) {
             saida.push(["T", uep, tc, r.titulo, r.unidade, r.cidade, r.ini, r.fim, r.horario, r.dias, r.carga, r.vagas,
               r.de || "", r.ate || "", r.cursoPsg, r.presencial, r.indisp, r.req].map(limpa).join("|"));
+            if (r.parceria || r.chave === "1") saida.push(["P", uep, tc, r.chave, r.parceria].map(limpa).join("|"));
           }
         } catch (e) { saida.push(["#FALHA", uep, tc, limpa(e && e.message || e)].join("|")); }
         P.n++;

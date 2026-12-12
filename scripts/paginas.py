@@ -212,6 +212,31 @@ DESTINOS_FONTES = [
     (r"^https://www\.ifap\.edu\.br/documents/1317/Edital_PROEJA_2027\.pdf", {
         "tipo": "pdf", "nota": "Os cursos e as vagas estão no quadro da página 5 do edital. A inscrição é pela "
                                "internet, em processoseletivo.ifap.edu.br/ps, entrando com a conta gov.br."}),
+    # Cinco fontes sem destino até 12/12/2026 (aviso da auditoria); páginas abertas no navegador nesse dia:
+    # Senac PR: página própria da turma; a vaga gratuita pede-se no bloco «Programa Senac de Gratuidade», em «candidatar-se»
+    (r"^https://www\.pr\.senac\.br/cursos/\?uep=\d+&tc=\d+", {
+        "tipo": "curso", "nota": "Na página da turma, a vaga gratuita fica no quadro “Programa Senac de Gratuidade”: "
+                                 "clique em “candidatar-se”."}),
+    # Senac ES: página do curso; escolhe-se a cidade em «Selecione a localidade» e a turma tem «Inscrever-se Gratuitamente»
+    (r"^https://es\.senac\.br/cursos/", {
+        "tipo": "curso", "nota": "Na página do curso, escolha a cidade em “Selecione a localidade” e, na turma, clique "
+                                 "em “Inscrever-se Gratuitamente”. A página também mostra formas de pagamento: elas são "
+                                 "do curso pago."}),
+    # Senac DF: página geral do Programa de Bolsas; as turmas estão no PDF da oferta do trimestre e a inscrição é na
+    # plataforma do Senac DF (cadastro com RG, CPF e comprovante de residência)
+    (r"^https://www\.df\.senac\.br/programa-de-bolsas/", {
+        "tipo": "lista", "nome": "Senac DF", "conta": "conta na plataforma do Senac DF",
+        "nota": "As turmas estão em “Ver as ofertas (PDF)”. A inscrição é on-line, em “Login / Cadastro”; o cadastro "
+                "pede RG, CPF e comprovante de residência."}),
+    # Senac PB: página do PSG com as cidades; cada cidade abre os editais, que levam à inscrição na plataforma do Senac
+    (r"^https://pb\.senac\.br/programa-senac-de-gratuidade/", {
+        "tipo": "lista", "nome": "Senac PB",
+        "nota": "Na página, clique na cidade da turma e abra o edital do curso: o link leva à inscrição na plataforma "
+                "do Senac."}),
+    # Cotec (Goiás): página do curso, com as turmas por cidade em «Turmas Disponíveis» e o botão «Inscreva-se»
+    (r"^https://cotec\.go\.gov\.br/curso/", {
+        "tipo": "curso", "nota": "Na página do curso, confira a sua cidade em “Turmas Disponíveis” e clique em "
+                                 "“Inscreva-se”."}),
     # Editais do Senac e do SENAI (MA, AC, PI): o link abre o PDF do edital
     (r"\.pdf($|[?#])", {
         "tipo": "pdf", "nota": "Os cursos, as datas e as vagas estão na tabela do anexo, perto do fim."}),

@@ -59,6 +59,7 @@ def ler():
     if not os.path.exists(FICHEIRO):
         return None
     lido, gratis, turmas = "", "", []
+    fechadas = set()
     campos = ["uep", "tc", "titulo", "unidade", "cidade", "ini", "fim", "horario", "dias", "carga", "vagas", "de", "ate",
               "curso_psg", "presencial", "indisp", "req"]
     for linha in open(FICHEIRO, encoding="utf-8").read().replace("¶", "\n").splitlines():
@@ -71,12 +72,16 @@ def ler():
             DIAG["falhas"] += 1
         elif p[0] == "#GRATIS":
             gratis = "|".join(p[1:])
+        elif p[0] == "P" and len(p) >= 4 and p[3] == "1":  # só as que pedem a palavra-chave de ativação
+            fechadas.add((p[1], p[2]))
         elif p[0] == "T" and len(p) >= 18:
             t = dict(zip(campos, p[1:18]))
             # requisitos: só idade e escolaridade (a lista da página continua com a grade do curso e o local)
             t["req"] = " ; ".join(x.strip() for x in t["req"].split(";")
                                   if re.search(r"^\s*\d{2}\s*anos\s*$|ano do Ensino|Ensino (Fundamental|Médio|Superior)|alfabetizad", x, re.I))
             turmas.append(t)
+    for t in turmas:
+        t["fechada"] = (t["uep"], t["tc"]) in fechadas
     return lido, gratis, turmas
 
 
@@ -125,6 +130,11 @@ def main():
     for t in turmas:
         vagas = int(t["vagas"]) if t["vagas"].isdigit() else 0
         if not (vagas or t["curso_psg"] == "1"):
+            continue
+        if t.get("fechada"):
+            # «Turma Parceria» com palavra-chave: só para o público do parceiro (12/12/2026); se estava no site, sai
+            # (fica «Encerrada» mais abaixo, como as turmas que deixam de aparecer na leitura)
+            DIAG["parceria"] = DIAG.get("parceria", 0) + 1
             continue
         titulo = titulo_bonito(t["titulo"])
         if _TITULOS_FORA.search(titulo):
@@ -263,7 +273,8 @@ def main():
     cidades = sorted({t["Cidade"] for t in novas})
     print(f"Senac PR: {len(novas)} turmas novas, {len(alteracoes)} atualizadas, {abertas} abertas e {por_abrir} por abrir; "
           f"{len(cursos_novos)} cursos novos ({sum(1 for n in cursos_novos if n['Estado'] == 'Publicado')} publicados); "
-          f"{len(cidades)} cidades ({', '.join(cidades[:15])}); fora: {len(fora)}.")
+          f"{len(cidades)} cidades ({', '.join(cidades[:15])}); fora: {len(fora)}; "
+          f"turmas fechadas de parceiros (palavra-chave): {DIAG.get('parceria', 0)}.")
     return 0
 
 

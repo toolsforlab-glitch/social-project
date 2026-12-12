@@ -378,6 +378,16 @@ TEMAS = {
     "dinheiro": ("cursos-gratuitos-de-educacao-financeira.html", "Cursos e oficinas gratuitos de educação financeira"),
     "direitos": ("cursos-gratuitos-sobre-direitos.html", "Cursos e oficinas gratuitos sobre direitos e cidadania"),
 }
+# título curto (só no <title>) das páginas de tema por estado: com «Cursos e oficinas gratuitos …» o corte em 60
+# caracteres tirava o estado e 30 páginas ficavam com o mesmo título (auditoria de 12/12/2026)
+TEMAS_TITULO = {
+    "digital": "Cursos gratuitos de informática", "tecnologia": "Cursos gratuitos de tecnologia",
+    "portugues": "Cursos gratuitos de português", "linguas": "Cursos gratuitos de idiomas",
+    "profissao": "Cursos profissionalizantes gratuitos", "mudar": "Cursos gratuitos de desenvolvimento pessoal",
+    "escola": "Terminar a escola de graça (EJA)", "materias": "Cursos gratuitos de matérias da escola",
+    "emprego": "Cursos gratuitos para conseguir emprego", "negocio": "Cursos gratuitos de empreendedorismo",
+    "dinheiro": "Cursos gratuitos de educação financeira", "direitos": "Cursos gratuitos sobre direitos e cidadania",
+}
 MAX_TEMA_ONLINE = 40   # numa página de tema, até 40 cursos on-line e 12 por estado (as páginas com milhares
 MAX_TEMA_ESTADO = 12   # de cursos ficariam pesadas para quem usa dados móveis); o resto, pelo link para a lista
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_lugar.json")
@@ -637,7 +647,10 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         else:
             conteudo = cab + SEM_CURSOS.format(o_que="presenciais deste tema", onde=html.escape(em(nome_uf))) + f"\n<p>{veja}</p>\n" + rodape
         conteudo = conteudo.replace(rodape, paginas_guias.nota_tema(tid) + rodape)
-        gravar(fte, f"{titulo} | {nome_site}",
+        curto = f"{TEMAS_TITULO[tid]} {em(nome_uf)}"
+        if len(curto) > 60:  # «no Rio Grande do Norte» passa do limite: «no RN»
+            curto = f"{TEMAS_TITULO[tid]} {em(nome_uf).split(' ', 1)[0]} {uf.replace('BR-', '')}"
+        gravar(fte, f"{curto} | {nome_site}",
                f"{titulo}{'' if tid == 'escola' else ' (também workshops e minicursos)'}: presenciais e gratuitos, com datas, "
                f"requisitos e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 

@@ -169,6 +169,77 @@ def pagina_encerrada(info, nav, parecidos):
             "cursos parecidos com inscrições abertas.</p>\n" + nav + parecidos)
 
 
+def _parenteses_longos(t):
+    return re.sub(r"\s*\([^()]{13,}\)", "", t).strip()
+
+
+def desambiguar(paginas, encurtar, cortar_palavra, TITULO_MAX=60):
+    """Títulos (<title>) diferentes para páginas diferentes (auditoria de 12/12/2026: 122 títulos repetidos em 452
+    páginas). O título é encurtado para 60 caracteres e, nos cursos com o mesmo nome noutra cidade, escola ou edital, o
+    corte deixava só o nome («Técnico em Informática» em 20 cidades do Pará). Quando o título curto se repete, usa-se o
+    título completo de cada curso sem o que é igual no fim de todos («(PSA Sectet 2027/01)», «(Seleção Complementar …)»)
+    e sem parênteses longos; se ainda passar de 60, corta-se o começo comum e fica a parte que distingue. Se os nomes
+    forem iguais, junta-se a instituição e, depois, a sigla do estado. Devolve {ficheiro: título sem o nome do site}."""
+    if not encurtar or not cortar_palavra:
+        return {}
+    curtos = {f: encurtar(t) for f, t, _ in paginas}
+    grupos = {}
+    for f, t, info in paginas:
+        grupos.setdefault(curtos[f], []).append((f, t, info))
+    finais = {}
+    for curto, g in grupos.items():
+        if len(g) < 2:
+            continue
+        fim = " – inscrições encerradas" if " – inscrições encerradas" in curto else ""
+        nomes = [(info.get("titulo") or "").split() for _, _, info in g]
+        if len({" ".join(n) for n in nomes}) == len(g):
+            k = 0  # palavras iguais no fim de todos
+            while all(len(n) > k + 1 for n in nomes) and len({n[-1 - k] for n in nomes}) == 1:
+                k += 1
+            p = 0  # palavras iguais no começo de todos
+            while all(len(n) > p + 1 for n in nomes) and len({n[p] for n in nomes}) == 1:
+                p += 1
+            for (f, _, _), n in zip(g, nomes):
+                inteiro = _parenteses_longos(" ".join(n[:len(n) - k]).rstrip(" –-:"))
+                if len(inteiro + fim) <= TITULO_MAX:
+                    finais[f] = inteiro + fim
+                    continue
+                comeco, resto = " ".join(n[:p]).rstrip(" –-:"), _parenteses_longos(" ".join(n[p:len(n) - k]).strip(" –-:"))
+                sobra = TITULO_MAX - len(resto) - len(fim) - 3
+                finais[f] = ((cortar_palavra(comeco, sobra) + " – " if sobra >= 15 and comeco else "") + resto + fim)
+                finais[f] = cortar_palavra(finais[f], TITULO_MAX)
+        else:
+            # nomes iguais: o que distingue é a instituição, a cidade ou o estado (o primeiro que difere em todos)
+            def chaves(info):
+                ent = re.sub(r"\s*\(.*$", "", info.get("entidade") or "")
+                cid = (info.get("cidades") or [""])[0]
+                return [ent, cid, (info.get("local") or "").replace("BR-", "")]
+            vals = [chaves(info) for _, _, info in g]
+            escolha = max(range(3), key=lambda i: (len({v[i] for v in vals}), -i))
+            if len({v[escolha] for v in vals}) < 2:
+                continue  # o mesmo curso, da mesma instituição, no mesmo lugar: não há o que juntar ao título
+            for (f, _, info), v in zip(g, vals):
+                nome = re.sub(r"\s+", " ", info.get("titulo") or "").strip()
+                extra = v[escolha]
+                if not extra:
+                    continue
+                lugar = TITULO_MAX - len(fim) - 3
+                cabe = max(24, lugar - len(extra))  # o nome não fica com menos de 24 caracteres
+                finais[f] = cortar_palavra(nome, cabe) + " – " + cortar_palavra(extra, lugar - min(cabe, len(nome))) + fim
+        # o que ainda se repete leva a sigla do estado
+        vistos = {}
+        for f, _, info in g:
+            vistos.setdefault(finais.get(f, curto), []).append((f, info))
+        for t, fs in vistos.items():
+            if len(fs) > 1 and len({(info.get("local") or "") for _, info in fs}) > 1:
+                for f, info in fs:
+                    uf = (info.get("local") or "").replace("BR-", "")
+                    if uf and uf != "online":
+                        sem = t[: -len(fim)] if fim and t.endswith(fim) else t
+                        finais[f] = cortar_palavra(sem, TITULO_MAX - len(fim) - 5) + f" ({uf})" + fim
+    return finais
+
+
 def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidade, ficheiros_tema, guardar_registo=True):
     """Grava as páginas dos cursos. Devolve ({ficheiro: data da última mudança}, {id do curso: ficheiro})."""
     hoje = janela.hoje()  # data de Brasília, a mesma da exportação (janela.py)
@@ -226,6 +297,7 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
     estados = {l["id"]: re.sub(r"^Brasil\s*[–-]\s*", "", l.get("rotulo") or "") for l in cfg["cursos"]["locais"]
                if str(l.get("id", "")).startswith("BR-")}
     datas = {}
+    paginas = []
     for f, info in registo.items():
         from paginas_lugar import em  # «no Ceará», «na Bahia»
         info = dict(info, em_estado=em(estados[info["local"]]) if info.get("local") in estados else "")
@@ -257,7 +329,11 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
         corpo += seo.bloco(seo.migalhas(url_site, passos))
         if f in abertos:
             corpo += seo.bloco(seo.curso(c, url_site, f, cid, c.get("descricao") or desc))
-        with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
-            fh.write(montar(corpo, e(titulo), desc, f))
+        paginas.append((f, corpo, titulo, desc, info))
         datas[f] = (info.get("ultimo") or hoje)[:10]
+    finais = desambiguar([(f, t, info) for f, _, t, _, info in paginas], getattr(montar, "encurtar", None),
+                         getattr(montar, "cortar", None), getattr(montar, "maximo", 60))
+    for f, corpo, titulo, desc, _ in paginas:
+        with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
+            fh.write(montar(corpo, e(finais.get(f, titulo)), desc, f))
     return datas, mapa

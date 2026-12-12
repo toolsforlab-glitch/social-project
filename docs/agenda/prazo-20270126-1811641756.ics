@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-1811641756@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Gestão de Qualidade\, Produção e Manutenção Industrial
+DESCRIPTION:Lapa. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/f1fb77ba-8669-4d4c-b658-b349ed8924bc
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/f1fb77ba-8669-4d4c-b658-b349ed8924bc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão de Qualidade\, Produção e Manutenção Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

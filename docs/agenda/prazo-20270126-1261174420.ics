@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-1261174420@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Manutenção Elétrica Industrial
+DESCRIPTION:Bocaiúva do Sul. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/d8948819-df55-4912-ba67-43ff09e66b12
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/d8948819-df55-4912-ba67-43ff09e66b12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manutenção Elétrica Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

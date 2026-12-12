@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-562043272@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Manutenção Elétrica Industrial
+DESCRIPTION:Rolândia. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/5b8fd9f5-f950-4df9-b560-2ef3d60f468d
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/5b8fd9f5-f950-4df9-b560-2ef3d60f468d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manutenção Elétrica Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

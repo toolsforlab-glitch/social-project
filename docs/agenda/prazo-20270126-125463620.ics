@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-125463620@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Técnicas de Panificação e Confeitaria
+DESCRIPTION:Lindoeste. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/3d52b5d1-0837-409f-bb36-dedb559f4a0d
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/3d52b5d1-0837-409f-bb36-dedb559f4a0d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de Panificação e Confeitaria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

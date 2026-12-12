@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-1045319040@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Manutenção Elétrica Industrial
+DESCRIPTION:Pontal do Paraná. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/4ae680bf-454e-42b5-b298-8d4b79072901
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/4ae680bf-454e-42b5-b298-8d4b79072901
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manutenção Elétrica Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

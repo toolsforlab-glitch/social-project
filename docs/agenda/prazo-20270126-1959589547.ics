@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-1959589547@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Instalação e Manutenção de Computadores
+DESCRIPTION:Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/2377cf5d-0a11-4102-beb7-c8099159932f
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/2377cf5d-0a11-4102-beb7-c8099159932f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instalação e Manutenção de Computadores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

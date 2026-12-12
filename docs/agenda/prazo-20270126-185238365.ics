@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-185238365@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Mecânica de Motos
+DESCRIPTION:Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/be8b47ca-c7e9-4b36-9f7e-7c86ff9570cd
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/be8b47ca-c7e9-4b36-9f7e-7c86ff9570cd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mecânica de Motos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

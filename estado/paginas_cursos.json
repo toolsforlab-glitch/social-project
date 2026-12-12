@@ -27835,6 +27835,38 @@
 "titulo": "Gestão de Projetos: Introdução ao Scrum",
 "ultimo": "2026-11-28"
 },
+"curso-gestao-de-qualidade-producao-e-manutencao-industrial-c-11db05c7.html": {
+"cidades": [
+"Lapa"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-11db05c7",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-gestao-de-qualidade-producao-e-manutencao-industrial-c-82ac4746.html": {
+"cidades": [
+"Campo do Tenente"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-82ac4746",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
+"ultimo": "2026-12-12"
+},
 "curso-gestao-de-salao-de-beleza-c-ea0f8ead.html": {
 "cidades": [
 "Osasco",
@@ -30200,6 +30232,23 @@
 "titulo": "Informática intermediária ii",
 "ultimo": "2026-12-12"
 },
+"curso-informatica-para-o-mercado-de-trabalho-c-fe52bcb6.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-fe52bcb6",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Informática para o Mercado de Trabalho",
+"ultimo": "2026-12-12"
+},
 "curso-informatica-windows-e-office-fundamental-c-db8cda7f.html": {
 "cidades": [
 "Brasília"
@@ -31098,6 +31147,23 @@
 "emprego"
 ],
 "titulo": "Instalação e Manutenção de Ar Split – Programa Trajetórias 2027 (SENAI-RS), Porto Alegre",
+"ultimo": "2026-12-12"
+},
+"curso-instalacao-e-manutencao-de-computadores-c-53f31169.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-53f31169",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Instalação e Manutenção de Computadores",
 "ultimo": "2026-12-12"
 },
 "curso-instalacao-e-manutencao-de-redes-de-agua-fria-c-589ae57c.html": {
@@ -35288,6 +35354,22 @@
 "titulo": "Manutenção de Microcomputadores",
 "ultimo": "2026-12-01"
 },
+"curso-manutencao-de-motores-nauticos-c-02cc9a92.html": {
+"cidades": [
+"Guaratuba"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-02cc9a92",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção de Motores Náuticos",
+"ultimo": "2026-12-12"
+},
 "curso-manutencao-de-retroescavadeira-c-538312ca.html": {
 "cidades": [
 "Santa Cruz das Palmeiras"
@@ -35446,6 +35528,70 @@
 "titulo": "Manutenção e Operação de Carregadora de Rodas",
 "ultimo": "2026-12-06"
 },
+"curso-manutencao-eletrica-industrial-c-109ecc77.html": {
+"cidades": [
+"Pontal do Paraná"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-109ecc77",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Elétrica Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-manutencao-eletrica-industrial-c-1e5dc31a.html": {
+"cidades": [
+"Rolândia"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-1e5dc31a",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Elétrica Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-manutencao-eletrica-industrial-c-ba8dcb2a.html": {
+"cidades": [
+"Bocaiúva do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-ba8dcb2a",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Elétrica Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-manutencao-eletrica-industrial-c-d2ca145b.html": {
+"cidades": [
+"Goioerê"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-d2ca145b",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Elétrica Industrial",
+"ultimo": "2026-12-12"
+},
 "curso-manutencao-mecanica-c-48b31b69.html": {
 "cidades": [
 "Marabá"
@@ -35461,6 +35607,38 @@
 ],
 "titulo": "Manutenção Mecânica",
 "ultimo": "2026-11-24"
+},
+"curso-manutencao-para-operadores-de-maquinas-c-38fa4005.html": {
+"cidades": [
+"Campo do Tenente"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-38fa4005",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção para Operadores de Máquinas",
+"ultimo": "2026-12-12"
+},
+"curso-manutencao-para-operadores-de-maquinas-c-8ecc02aa.html": {
+"cidades": [
+"Lapa"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-8ecc02aa",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção para Operadores de Máquinas",
+"ultimo": "2026-12-12"
 },
 "curso-manutencao-predial-c-6a721ba8.html": {
 "cidades": [
@@ -36973,6 +37151,86 @@
 ],
 "titulo": "Mecânica Básica de Motos",
 "ultimo": "2026-11-28"
+},
+"curso-mecanica-de-automotiva-c-2a7545a0.html": {
+"cidades": [
+"Marechal Cândido Rondon"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-2a7545a0",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Automotiva",
+"ultimo": "2026-12-12"
+},
+"curso-mecanica-de-motos-c-22ef417d.html": {
+"cidades": [
+"Apucarana"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-22ef417d",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-12"
+},
+"curso-mecanica-de-motos-c-3dee4ede.html": {
+"cidades": [
+"Paraíso do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-3dee4ede",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-12"
+},
+"curso-mecanica-de-motos-c-6f003867.html": {
+"cidades": [
+"Colombo"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-6f003867",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-12"
+},
+"curso-mecanica-de-motos-c-df171de8.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-df171de8",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-12"
 },
 "curso-mecanica-de-revisao-veicular-programa-trajetorias-2027-senai-c-831e81b0.html": {
 "cidades": [
@@ -39681,6 +39939,54 @@
 ],
 "titulo": "Noções de Atendimento Humanizado em Saúde",
 "ultimo": "2026-12-06"
+},
+"curso-nocoes-de-climatizacao-residencial-e-refrigeracao-comercial-c-08037620.html": {
+"cidades": [
+"Ponta Grossa"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-08037620",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
+"ultimo": "2026-12-12"
+},
+"curso-nocoes-de-climatizacao-residencial-e-refrigeracao-comercial-c-686063f5.html": {
+"cidades": [
+"Laranjeiras do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-686063f5",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
+"ultimo": "2026-12-12"
+},
+"curso-nocoes-de-climatizacao-residencial-e-refrigeracao-comercial-c-c7527c78.html": {
+"cidades": [
+"Ivaiporã"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-c7527c78",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
+"ultimo": "2026-12-12"
 },
 "curso-nocoes-de-contabilidade-para-nao-contadores-c-58ba2019.html": {
 "cidades": [
@@ -46997,6 +47303,38 @@
 "titulo": "Processos Criativos em Moda",
 "ultimo": "2026-12-01"
 },
+"curso-processos-de-soldagem-eletrodo-revestido-mig-mag-e-tig-c-211851fd.html": {
+"cidades": [
+"Campo Largo"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-211851fd",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Processos de Soldagem Eletrodo Revestido, Mig Mag e Tig",
+"ultimo": "2026-12-12"
+},
+"curso-processos-de-soldagem-eletrodo-revestido-mig-mag-e-tig-c-c7ce6573.html": {
+"cidades": [
+"Araucária"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-c7ce6573",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Processos de Soldagem Eletrodo Revestido, Mig Mag e Tig",
+"ultimo": "2026-12-12"
+},
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
 "cidades": [
 "Divinópolis",
@@ -52702,6 +53040,40 @@
 "titulo": "Sistema de Informações e Análise Econômico-Financeira Rural",
 "ultimo": "2026-12-12"
 },
+"curso-sistema-de-injecao-e-ignicao-eletronica-c-1b3d2a04.html": {
+"cidades": [
+"Agudos do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-1b3d2a04",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Sistema de Injeção e Ignição Eletrônica",
+"ultimo": "2026-12-12"
+},
+"curso-sistema-de-injecao-e-ignicao-eletronica-c-95be98dc.html": {
+"cidades": [
+"São Mateus do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-95be98dc",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Sistema de Injeção e Ignição Eletrônica",
+"ultimo": "2026-12-12"
+},
 "curso-sistema-de-integracao-lavoura-pecuaria-floresta-ilpf-c-494e408b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -52774,6 +53146,23 @@
 "emprego"
 ],
 "titulo": "Sistemas de Armazenamento de Energia Elétrica - Tecnologias e Aplicações",
+"ultimo": "2026-12-12"
+},
+"curso-sistemas-de-automacao-industrial-com-clp-c-ce99a347.html": {
+"cidades": [
+"Arapongas"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-ce99a347",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Sistemas de Automação Industrial com CLP",
 "ultimo": "2026-12-12"
 },
 "curso-sistemas-de-cultivo-da-seringueira-e-producao-de-latex-c-9e3ede85.html": {
@@ -53993,6 +54382,70 @@
 "titulo": "Técnicas de Costura e Acabamento",
 "ultimo": "2026-12-12"
 },
+"curso-tecnicas-de-costura-industrial-c-28fd9e8e.html": {
+"cidades": [
+"Antonina"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-28fd9e8e",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Costura Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-costura-industrial-c-5683ecf3.html": {
+"cidades": [
+"Pinhais"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-5683ecf3",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Costura Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-costura-industrial-c-853a6cfa.html": {
+"cidades": [
+"Guaraniaçu"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-853a6cfa",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Costura Industrial",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-costura-industrial-c-e6c1ec84.html": {
+"cidades": [
+"Piraquara"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-e6c1ec84",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Costura Industrial",
+"ultimo": "2026-12-12"
+},
 "curso-tecnicas-de-cozinha-quente-buffet-para-eventos-c-751bc548.html": {
 "cidades": [
 "Ribeirão Preto"
@@ -54292,6 +54745,102 @@
 "emprego"
 ],
 "titulo": "Técnicas de Otimização das Pastagens e do Pastejo",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-1540a2d1.html": {
+"cidades": [
+"Juranda"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-1540a2d1",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-15cba8a1.html": {
+"cidades": [
+"Cantagalo"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-15cba8a1",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-3ea6e4e9.html": {
+"cidades": [
+"Guaíra"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-3ea6e4e9",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-844e316c.html": {
+"cidades": [
+"Umuarama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-844e316c",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-897865a1.html": {
+"cidades": [
+"Lindoeste"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-897865a1",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-acd1c99b.html": {
+"cidades": [
+"Três Barras do Paraná"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-acd1c99b",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
 "ultimo": "2026-12-12"
 },
 "curso-tecnicas-de-petiscos-e-comida-de-boteco-c-11aef040.html": {
@@ -62791,6 +63340,38 @@
 "emprego"
 ],
 "titulo": "Tecnologia de Aplicação | Inspeção Periódica de Pulverizadores",
+"ultimo": "2026-12-12"
+},
+"curso-tecnologia-e-eletrica-automotiva-c-39cc2e1e.html": {
+"cidades": [
+"São Mateus do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-39cc2e1e",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tecnologia e Elétrica Automotiva",
+"ultimo": "2026-12-12"
+},
+"curso-tecnologia-e-eletrica-automotiva-c-4332aaa2.html": {
+"cidades": [
+"Agudos do Sul"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-4332aaa2",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tecnologia e Elétrica Automotiva",
 "ultimo": "2026-12-12"
 },
 "curso-tecnologia-para-uso-eficiente-da-agua-no-campo-c-4026bfb3.html": {

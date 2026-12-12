@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-551561848@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Manutenção de Motores Náuticos
+DESCRIPTION:Guaratuba. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/78aec6dc-0e32-4dfa-a35b-96344d4eab15
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/78aec6dc-0e32-4dfa-a35b-96344d4eab15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manutenção de Motores Náuticos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -89,7 +89,7 @@ def populacao_uf():
     return out
 
 
-def gravar_onde(pop, conta, hoje):
+def gravar_onde(pop, conta, hoje, cursos_df=0):
     """docs/dados/onde.json para «Onde há mais e menos cursos gratuitos» na página Números (12/12/2026)."""
     try:
         estados = populacao_uf()
@@ -97,9 +97,10 @@ def gravar_onde(pop, conta, hoje):
         print(f"Onde: não consegui ler a população dos estados ({type(e).__name__}); onde.json não mudou.")
         return
     popm = {(m["uf"], norm(m["cidade"])): m["populacao"] for m in pop}
-    # Brasília: o Distrito Federal inteiro é o município (Gama, Taguatinga… são regiões administrativas)
+    # Brasília: o Distrito Federal inteiro é o município (Gama, Taguatinga… são regiões administrativas); conta-se cada
+    # curso do DF uma vez (cursos_df), não a soma por região
     capitais = [{"cidade": c, "uf": uf, "populacao": popm.get((uf, norm(c)), 0),
-                 "cursos": sum(n for (u, _), n in conta.items() if u == "DF") if uf == "DF" else conta.get((uf, norm(c)), 0)}
+                 "cursos": cursos_df if uf == "DF" else conta.get((uf, norm(c)), 0)}
                 for uf, c in sorted(CAPITAIS.items())]
     with open(ONDE, "w", encoding="utf-8") as f:
         json.dump({"atualizado": hoje, "fonte": "IBGE, Censo Demográfico 2022", "estados": estados, "capitais": capitais},
@@ -115,14 +116,17 @@ def main():
         return 0
     cursos = json.load(open(os.path.join(RAIZ, "docs", "dados", "cursos.json"), encoding="utf-8"))["cursos"]
     hoje = datetime.date.today().isoformat()
-    conta = {}
+    conta, cursos_df = {}, 0
     for c in cursos:
         if c.get("so_futuro") or paginas_lugar.online_nacional(c) or not str(c.get("local", "")).startswith("BR-"):
             continue
         uf = c["local"][3:5]
-        for cid in paginas_lugar.cidades_do_curso(c, hoje):
+        cidades = paginas_lugar.cidades_do_curso(c, hoje)
+        for cid in cidades:
             conta[(uf, norm(cid))] = conta.get((uf, norm(cid)), 0) + 1
-    gravar_onde(pop, conta, hoje)
+        if uf == "DF" and cidades:  # Brasília = o DF inteiro: cada curso conta uma vez, mesmo com turmas em várias regiões
+            cursos_df += 1
+    gravar_onde(pop, conta, hoje, cursos_df)
     tabela = []
     for i, m in enumerate(pop[:TOP], 1):
         n = conta.get((m["uf"], norm(m["cidade"])), 0)

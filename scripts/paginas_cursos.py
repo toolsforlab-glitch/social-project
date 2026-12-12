@@ -151,7 +151,8 @@ def onde_texto(c, cidades):
     if c.get("modalidade") == "online":
         return "On-line, de qualquer lugar"
     lugar = ", ".join(cidades[:8]) + (" e outras cidades" if len(cidades) > 8 else "") if cidades else ""
-    return f"Presencial: {lugar} ({c.get('regiao')})" if lugar else f"Presencial: {c.get('regiao') or ''}"
+    rotulo = "Presencial e on-line" if c.get("modalidade") == "misto" else "Presencial"  # como em app.js (12/12/2026)
+    return f"{rotulo}: {lugar} ({c.get('regiao')})" if lugar else f"{rotulo}: {c.get('regiao') or ''}"
 
 
 def pagina_aberta(c, hoje, cidades, nav, parecidos):

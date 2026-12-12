@@ -126,7 +126,9 @@ def item_html(c, hoje, onde, cidades):
     if c.get("modalidade") == "online":
         factos.append("On-line" if online_nacional(c) else "On-line, oferta do estado (confirme se aceitam alunos de fora)")
     elif cidades:
-        factos.append("Presencial em " + ", ".join(cidades[:6]) + (" e outras cidades" if len(cidades) > 6 else ""))
+        # «misto» (12/12/2026): turmas presenciais e on-line, ou aulas on-line com matrícula na escola (como em app.js)
+        factos.append(("Presencial e on-line em " if c.get("modalidade") == "misto" else "Presencial em ")
+                      + ", ".join(cidades[:6]) + (" e outras cidades" if len(cidades) > 6 else ""))
     else:
         factos.append("Presencial: " + (c.get("regiao") or ""))
     if c.get("duracao"):

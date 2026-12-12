@@ -1358,15 +1358,19 @@
           svg.querySelectorAll(".uf-forma.realce").forEach(function (f) { f.classList.remove("realce"); });
         });
       }
-      ondeNumeros(porUf, ativos, nomeUf);
+      // «Onde há mais e menos»: cada curso conta uma vez (12/12/2026, pedido do responsável: o Firjan SENAI traz as turmas
+      // uma a uma e a maioria das fontes não, por isso contar turmas comparava coisas diferentes entre estados)
+      var cursosUf = {};
+      todos.forEach(function (c) { if (c.modalidade !== "online" && /^BR-/.test(c.local || "")) cursosUf[c.local.slice(3)] = (cursosUf[c.local.slice(3)] || 0) + 1; });
+      ondeNumeros(cursosUf, ativos, nomeUf);
     }).catch(function () { el("numeros-cartoes").innerHTML = '<p class="vazio">Não foi possível carregar os números agora.</p>'; });
     acessosNumeros();
   }
   // «O que as pessoas mais procuram» (11/12/2026): totais do contador anônimo, gravados de hora em hora em
   // dados/acessos.json pela rotina acessos.yml. Enquanto o contador não tem números, mostra a carga única do Google
   // Analytics (dados/acessos_ga.json, 4 a 10/12/2026), com a fonte dita por extenso (pedido do responsável), até 18/12.
-  // «Onde há mais e menos cursos gratuitos» (12/12/2026, pedido do responsável): opções presenciais abertas por 100 mil
-  // moradores em cada estado (a mesma conta do mapa) e cursos presenciais abertos nas capitais (contados por
+  // «Onde há mais e menos cursos gratuitos» (12/12/2026, pedido do responsável): cursos presenciais abertos por 100 mil
+  // moradores em cada estado (cada curso conta uma vez, mesmo com várias turmas) e cursos presenciais abertos nas capitais (contados por
   // cobertura.py, com a regra das páginas por cidade). População do Censo 2022 (IBGE) em dados/onde.json.
   function ondeNumeros(porUf, ativos, nomeUf) {
     var caixa = el("onde");
@@ -1389,7 +1393,7 @@
         return { nome: c.cidade + " (" + c.uf + ")", n: c.cursos, taxa: c.cursos * 100000 / c.populacao };
       }).sort(function (a, b) { return b.taxa - a.taxa; });
       if (!estados.length) return;
-      el("onde-estados").innerHTML = barras(estados, ["opção", "opções"]);
+      el("onde-estados").innerHTML = barras(estados, ["curso", "cursos"]);
       el("onde-capitais").innerHTML = barras(capitais, ["curso", "cursos"]);
       if (d.atualizado) el("onde-data").textContent = "Contagem das capitais de " + dataBonita(d.atualizado) + ".";
       caixa.hidden = false;

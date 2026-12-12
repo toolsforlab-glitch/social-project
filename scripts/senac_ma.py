@@ -664,54 +664,87 @@ def data_por_extenso(t):
     return f"{m.group(3)}-{MESES[m.group(2)]:02d}-{int(m.group(1)):02d}" if m and m.group(2) in MESES else ""
 
 
-def _baixar_com_sessao(primeira, url, timeout=60):
-    """O fiema.org.br só mostra a lista de editais a quem já tem sessão (cookie): sem ela, a página diz «Nenhum
-    resultado foi encontrado» (visto a 12/12/2026). Abre-se primeiro a página para receber o cookie e só depois
-    se pede a lista, com o mesmo cookie."""
-    import http.cookiejar
-    import urllib.request
-    from comum import AGENTE, _contexto_com_intermedio
-    jarra = http.cookiejar.CookieJar()
-    try:
-        contexto = None
-        urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jarra)).open(
-            urllib.request.Request(primeira, headers={"User-Agent": AGENTE}), timeout=timeout).read()
-    except urllib.error.URLError as e:
-        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
-            raise
-        contexto = _contexto_com_intermedio(urllib.parse.urlparse(primeira).hostname)
-    abridor = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jarra),
-                                          urllib.request.HTTPSHandler(context=contexto))
-    if contexto is not None:
-        abridor.open(urllib.request.Request(primeira, headers={"User-Agent": AGENTE}), timeout=timeout).read()
-    return abridor.open(urllib.request.Request(url, headers={"User-Agent": AGENTE, "Referer": primeira}),
-                        timeout=timeout).read()
+SENAI_MA_ID_INICIAL = 4813  # edital mais recente visto a 12/12/2026 (Edital 04/2027, Caxias)
 
 
-def listar_senai_ma(fonte):
-    """Senai Maranhão: a lista «Processos Seletivos – Alunos» (fiema.org.br) dá o código, a data de publicação e o
-    período de inscrição de cada edital. Só entram os do Programa SENAI de Gratuidade Regimental com inscrição ainda
-    aberta; o documento (PDF) está na página de cada edital."""
-    html = _baixar_com_sessao(fonte["lista"], fonte["lista"] + "?page=1&per-page=30").decode("utf-8", "replace")
-    if "/edital/" not in html:
-        print("Senai MA: a lista de editais veio vazia mesmo com sessão", file=sys.stderr)
-    hoje = hoje_ceara()
-    editais = []
+def _senai_ma_ficha(num, html):
+    """Lê a página de um edital do fiema.org.br: título, categoria, código, datas e o primeiro PDF."""
+    titulo = re.search(r'<div id="conteudo">.*?<h3><strong>(.*?)</strong></h3>', html, flags=re.S)
+    campo = lambda nome: (re.search(nome + r'[^<]*</strong>\s*([^<]+?)\s*<br', html) or [None, ""])[1]
+    pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', html, flags=re.I)
+    if not titulo:
+        return None
+    titulo = _html.unescape(re.sub(r"<[^>]+>", "", titulo.group(1))).strip()
+    return {"num": num, "titulo": titulo, "categoria": _html.unescape(campo("Categoria:")).strip(),
+            "codigo": _html.unescape(campo("C[óo]digo:")).strip(), "pub": campo("Data de Publica[çc][ãa]o:"),
+            "ini": campo("Data de In[íi]cio:"), "fim": campo("Data Fim:"), "pdfs": pdfs}
+
+
+def _senai_ma_fichas(fonte):
+    """O fiema.org.br só mostra a lista «Processos Seletivos – Alunos» a quem já tem uma sessão aberta no navegador:
+    a quem chega sem ela (como o GitHub) a página diz «Nenhum resultado foi encontrado» (visto a 12/12/2026). As
+    páginas de cada edital abrem sem sessão e os números são sequenciais (partilhados com as outras categorias de
+    editais da FIEMA). Por isso, quando a lista vem vazia, abrem-se as páginas à volta do edital mais recente já
+    conhecido: até 40 números para trás (editais ainda abertos) e para a frente até 12 números seguidos sem página."""
+    html = baixar(fonte["lista"] + "?page=1&per-page=30", timeout=60).decode("utf-8", "replace")
     padrao = (r'<a href="(/edital/(\d+)/[^"]+)" title="([^"]+)">.*?C[óo]digo:</strong>\s*([^<]+)<br.*?'
               r'Data de Publica[çc][ãa]o: </strong>\s*([^<]+)<br.*?Data de In[íi]cio: </strong>\s*([^<]+?)\s*<br.*?'
               r'Data Fim: </strong>\s*([^<]+?)\s*<br')
-    for caminho, num, titulo, codigo, pub, ini, fim in re.findall(padrao, html, flags=re.S):
-        titulo = _html.unescape(titulo)
-        ini, fim, pub = data_por_extenso(ini), data_por_extenso(fim), data_por_extenso(pub)
-        if "GRATUIDADE" not in titulo.upper() or not fim or fim < hoje:
+    achados = re.findall(padrao, html, flags=re.S)
+    fichas = []
+    if achados:
+        for caminho, num, titulo, codigo, pub, ini, fim in achados:
+            fichas.append({"num": int(num), "titulo": _html.unescape(titulo), "categoria": "Processos Seletivos - Alunos",
+                           "codigo": _html.unescape(codigo).strip(), "pub": pub, "ini": ini, "fim": fim,
+                           "caminho": caminho})
+        return fichas
+    estado = ler_json(fonte["estado"], {"tratados": {}})
+    vistos = [int(m.group(1)) for k in estado.get("tratados", {}) for m in [re.match(r"senai-ma-(\d+)\|", k)] if m]
+    base = max(vistos + [SENAI_MA_ID_INICIAL])
+    num, sem_pagina, ultimo = base - 40, 0, base
+    while num <= ultimo + 12:
+        try:
+            pagina = baixar(f"https://www.fiema.org.br/edital/{num}/edital", timeout=60).decode("utf-8", "replace")
+            ficha = _senai_ma_ficha(num, pagina)
+        except Exception:
+            ficha = None
+        if ficha:
+            ultimo = max(ultimo, num)
+            if ficha["categoria"].startswith("Processos Seletivos - Alunos"):
+                fichas.append(ficha)
+        num += 1
+        time.sleep(0.5)
+    print(f"Senai MA: lista vazia sem sessão; abertas as páginas {base - 40}–{ultimo + 12}, "
+          f"{len(fichas)} editais de alunos", file=sys.stderr)
+    return fichas
+
+
+def _slug(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:200] or "edital"
+
+
+def listar_senai_ma(fonte):
+    """Senai Maranhão: os editais «Processos Seletivos – Alunos» (fiema.org.br) dão o código, a data de publicação e
+    o período de inscrição. Só entram os do Programa SENAI de Gratuidade Regimental com inscrição ainda aberta;
+    o documento (PDF) está na página de cada edital."""
+    hoje = hoje_ceara()
+    editais = []
+    for f in _senai_ma_fichas(fonte):
+        ini, fim, pub = data_por_extenso(f["ini"]), data_por_extenso(f["fim"]), data_por_extenso(f["pub"])
+        if "GRATUIDADE" not in f["titulo"].upper() or not fim or fim < hoje:
             continue
-        pagina = "https://www.fiema.org.br" + caminho
-        detalhe = baixar(pagina, timeout=60).decode("utf-8", "replace")
-        pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', detalhe, flags=re.I)
+        num = f["num"]
+        pagina = "https://www.fiema.org.br" + (f.get("caminho") or f"/edital/{num}/{_slug(f['titulo'])}")
+        pdfs = f.get("pdfs")
+        if pdfs is None:
+            detalhe = baixar(pagina, timeout=60).decode("utf-8", "replace")
+            pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', detalhe, flags=re.I)
         if not pdfs:
             continue
         editais.append({"id": f"senai-ma-{num}", "updated_at": pdfs[0].rsplit("/", 1)[-1],
-                        "number": _html.unescape(codigo).strip(), "published_at": pub, "title": titulo,
+                        "number": f["codigo"], "published_at": pub, "title": f["titulo"],
                         "pagina": pagina, "padrao": re.escape(f"/edital/{num}/"), "aditivo": False,
                         "periodo_lista": (ini, fim),
                         "documents": [{"type": "edital", "mime_type": "application/pdf",

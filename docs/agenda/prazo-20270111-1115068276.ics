@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1115068276@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Corte e costura
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Bom Jesus de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-4a4cb1af-ba01-44cc-88e1-dcbebddbf680
+URL:https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-4a4cb1af-ba01-44cc-88e1-dcbebddbf680
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e costura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

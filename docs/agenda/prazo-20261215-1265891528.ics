@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261215-1265891528@cursos-gratuitos
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Último dia de inscrição: Técnico em Informática – Ceprocamp (Prefeitura de Campinas)\, 1.º semestre de 2027
+DESCRIPTION:Campinas (Centro\, Cidade Satélite Íris e Jardim Santa Clara/Campo Grande). Inscreva-se até hoje. Confirme na página oficial: https://fumec.sp.gov.br/ceprocamp/
+URL:https://fumec.sp.gov.br/ceprocamp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Informática – Ceprocamp (Prefeitura de Campinas)\, 1.º semestre de 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

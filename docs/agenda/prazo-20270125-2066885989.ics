@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-2066885989@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Culinária: massas e molhos
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-936ea741-a986-4b36-a262-091b97a2bd09
+URL:https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-936ea741-a986-4b36-a262-091b97a2bd09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: massas e molhos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

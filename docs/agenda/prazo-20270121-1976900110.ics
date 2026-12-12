@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270121-1976900110@cursos-gratuitos
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último dia de inscrição: Drenagem Linfática Manual Pré e Pós-operatório
+DESCRIPTION:Senac Taquara\, Taquara. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-taquara-drenagem-linfatica-manual-pre-e-pos-operatorio-noite-2026-12-10
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-taquara-drenagem-linfatica-manual-pre-e-pos-operatorio-noite-2026-12-10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Drenagem Linfática Manual Pré e Pós-operatório
+END:VALARM
+END:VEVENT
+END:VCALENDAR

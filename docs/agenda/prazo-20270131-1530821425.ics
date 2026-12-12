@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1530821425@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Pilotagem de drone (VANT)
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0d87978a-0687-4503-a5fa-b4409e233797
+URL:https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0d87978a-0687-4503-a5fa-b4409e233797
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pilotagem de drone (VANT)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

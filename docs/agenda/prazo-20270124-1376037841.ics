@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1376037841@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Serviços de beleza: maquiagem profissional
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-abc831ae-ce8a-4a2f-bde0-df0df229c767
+URL:https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-abc831ae-ce8a-4a2f-bde0-df0df229c767
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: maquiagem profissional
+END:VALARM
+END:VEVENT
+END:VCALENDAR

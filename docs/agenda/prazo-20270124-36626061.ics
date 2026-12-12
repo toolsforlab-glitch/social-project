@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-36626061@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Operador de produção e processos minero-químicos
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d34a4836-6c79-47df-9543-2a593d2892c8?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-58a38c96-8886-457c-91e5-7dc6ae899735
+URL:https://cotec.go.gov.br/curso/d34a4836-6c79-47df-9543-2a593d2892c8?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-58a38c96-8886-457c-91e5-7dc6ae899735
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Operador de produção e processos minero-químicos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,26 +1,48 @@
 {
- "data": "2026-12-11",
- "paginas": 4241,
- "cursos_abertos": 2147,
+ "data": "2026-12-12",
+ "paginas": 4312,
+ "cursos_abertos": 2181,
  "graves": {
   "cidade de curso sem localização": [
+   "TO «SENAC GURUPI» em C-4076eeca Lógica de Programação",
+   "TO «SENAC GURUPI» em C-42c759ee Informática Básica com Inteligência Artificial",
    "TO «SENAC GURUPI» em C-54d7475c Cabeleireiro",
+   "TO «SENAC GURUPI» em C-6e5fcd61 Panificação e Confeitaria",
    "TO «SENAC GURUPI» em C-7b369da2 Maquiador",
    "TO «SENAC GURUPI» em C-7f13115a Depilador",
    "TO «SENAC GURUPI» em C-8c6ba88f Massagista",
+   "TO «SENAC GURUPI» em C-9b35e5b9 Desenvolvedor de Páginas Web",
    "TO «SENAC GURUPI» em C-a9a8225c Recepcionista em Serviços de Saúde",
+   "TO «SENAC GURUPI» em C-c999f15b Produção de Doces para Páscoa",
+   "TO «SENAC GURUPI» em C-ca1cb0f9 Desenvolvimento de planilhas Excel inteligentes co",
+   "TO «SENAC GURUPI» em C-ca2480c6 Preparação de Bolos e Tortas Contemporâneas",
+   "TO «SENAC GURUPI» em C-db970ef1 Doces Finos Para Festas",
+   "TO «SENAC GURUPI» em C-dcb83564 Desenvolvimento Front-end com IA",
+   "TO «SENAC GURUPI» em C-e382ae10 Confeiteiro",
+   "TO «SENAC GURUPI» em C-e688d23e Sistemas operacionais e ferramentas Digitais",
    "TO «SENAC GURUPI» em C-f8b270af Manicure e Pedicure",
+   "TO «SENAC PALMAS» em C-3b70e98d Costureiro",
    "TO «SENAC PALMAS» em C-4fc179f0 Programador Web",
+   "TO «SENAC PALMAS» em C-54d7475c Cabeleireiro",
    "TO «SENAC PALMAS» em C-6e6c5ac2 Operador de Computador",
+   "TO «SENAC PALMAS» em C-7b369da2 Maquiador",
+   "TO «SENAC PALMAS» em C-7f13115a Depilador",
    "TO «SENAC PALMAS» em C-ca1cb0f9 Desenvolvimento de planilhas Excel inteligentes co",
    "TO «SENAC PALMAS» em C-d2645568 Administrador de Banco de Dados",
    "TO «SENAC PALMAS» em C-e688d23e Sistemas operacionais e ferramentas Digitais",
-   "TO «SENAC PALMAS» em C-ee5b20bd Business Intelligence com Power BI"
+   "TO «SENAC PALMAS» em C-ee5b20bd Business Intelligence com Power BI",
+   "TO «SENAC TAQUARALTO» em C-0eb25e19 Programador de Sistemas",
+   "TO «SENAC TAQUARALTO» em C-4076eeca Lógica de Programação",
+   "TO «SENAC TAQUARALTO» em C-42c759ee Informática Básica com Inteligência Artificial",
+   "TO «SENAC TAQUARALTO» em C-627a6c6e Assistente de Tecnologias da Informação",
+   "TO «SENAC TAQUARALTO» em C-6e6c5ac2 Operador de Computador",
+   "TO «SENAC TAQUARALTO» em C-ca1cb0f9 Desenvolvimento de planilhas Excel inteligentes co",
+   "TO «SENAC TAQUARALTO» em C-e688d23e Sistemas operacionais e ferramentas Digitais"
   ]
  },
  "avisos": {
   "títulos repetidos": [
-   "69 títulos em 215 páginas"
+   "69 títulos em 218 páginas"
   ]
  }
 }

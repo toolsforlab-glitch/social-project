@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-485385227@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0e4cd8ac-db6c-4a2f-aa88-af8e7727eea1
+URL:https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0e4cd8ac-db6c-4a2f-aa88-af8e7727eea1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-493002656@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Eletricista de Automóveis – Programa Trajetórias 2027 (SENAI-RS)\, Porto Alegre
+DESCRIPTION:Porto Alegre. A inscrição abre hoje. Confirme na página oficial: https://prefeitura.poa.br/trajetorias
+URL:https://prefeitura.poa.br/trajetorias
+END:VEVENT
+END:VCALENDAR

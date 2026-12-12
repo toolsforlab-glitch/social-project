@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-2131902266@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Costura especializada
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/70eff095-ff1d-4bf3-990a-81f8de6f2d72?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-29a984be-71de-429f-9671-81e6436d6a48
+URL:https://cotec.go.gov.br/curso/70eff095-ff1d-4bf3-990a-81f8de6f2d72?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-29a984be-71de-429f-9671-81e6436d6a48
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura especializada
+END:VALARM
+END:VEVENT
+END:VCALENDAR

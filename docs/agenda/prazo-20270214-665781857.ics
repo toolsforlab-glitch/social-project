@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-665781857@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+DESCRIPTION:Cotec Irtes Alves de Castro Ribeiro\, Jaraguá. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=29bd85e9-7a56-4be6-8bff-96acd7c66880#turma-518c7304-d5a7-4003-8d58-090a20393b78
+URL:https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=29bd85e9-7a56-4be6-8bff-96acd7c66880#turma-518c7304-d5a7-4003-8d58-090a20393b78
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

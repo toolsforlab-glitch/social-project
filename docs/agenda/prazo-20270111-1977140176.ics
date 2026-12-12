@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1977140176@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Pilotagem de drone (VANT)
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Goiatuba. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-cb4b05d9-a257-4441-9bf1-df410f68c651
+URL:https://cotec.go.gov.br/curso/4ae3f2bb-2bf3-46c7-b8dd-2e2e42948cd5?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-cb4b05d9-a257-4441-9bf1-df410f68c651
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pilotagem de drone (VANT)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

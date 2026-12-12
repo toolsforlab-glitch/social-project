@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1277619996@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Cabeleireiro
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Goiatuba. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-d7ff472d-b93b-4d6e-b6ed-65a1648f9730
+URL:https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-d7ff472d-b93b-4d6e-b6ed-65a1648f9730
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

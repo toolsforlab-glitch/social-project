@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270209-1993060432@cursos-gratuitos
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-96ade092-0465-4050-8806-d26a34f4e36b
+URL:https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-96ade092-0465-4050-8806-d26a34f4e36b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

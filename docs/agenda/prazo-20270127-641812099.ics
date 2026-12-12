@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270127-641812099@cursos-gratuitos
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - CENTRO DE EDUCAÇÃO PROFISSIONAL\, SENAC PALMAS. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-245153
+URL:https://www.to.senac.br/cursos/abertos#turma-245153
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

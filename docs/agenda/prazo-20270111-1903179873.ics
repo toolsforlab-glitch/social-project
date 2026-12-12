@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1903179873@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Marketing e mídias para pequenos negócios
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Itumbiara. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fa82aecc-9095-4961-a129-584ace055c1d?cidade=b4d2a33b-2a5a-4f24-9563-7b8390639ca3#turma-a97aa65c-d25e-45c2-849e-cb293aa7dae2
+URL:https://cotec.go.gov.br/curso/fa82aecc-9095-4961-a129-584ace055c1d?cidade=b4d2a33b-2a5a-4f24-9563-7b8390639ca3#turma-a97aa65c-d25e-45c2-849e-cb293aa7dae2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing e mídias para pequenos negócios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

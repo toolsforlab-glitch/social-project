@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270613-1482455243@cursos-gratuitos
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Último dia de inscrição: Confeitaria: massas\, recheios e montagem de bolos e tortas
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Uruana. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/04d4d91c-3cef-452d-9032-438627d6f074?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-b61f4fe8-2425-4b9d-a60d-3357a697404f
+URL:https://cotec.go.gov.br/curso/04d4d91c-3cef-452d-9032-438627d6f074?cidade=709a5a20-0dda-4721-b767-a3c570d5acd8#turma-b61f4fe8-2425-4b9d-a60d-3357a697404f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria: massas\, recheios e montagem de bolos e tortas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

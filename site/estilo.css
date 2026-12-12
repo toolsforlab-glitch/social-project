@@ -316,12 +316,12 @@ a.lembrar::after { content: none !important; }
 .numero-cartao b { display: block; font-size: 2.1rem; line-height: 1.1; color: var(--anil); font-variant-numeric: tabular-nums; }
 .numero-cartao span { color: var(--tinta-suave); font-size: .95rem; }
 .barras { display: grid; gap: .45rem; margin: .5rem 0; max-width: 32rem; }  /* metade do comprimento (25/11/2026) */
-.barra { display: grid; grid-template-columns: 9.5rem 1fr 6.6rem; align-items: center; gap: .6rem; font-size: .95rem; }
+.barra { display: grid; grid-template-columns: 9.5rem minmax(3rem, 1fr) max-content; align-items: center; gap: .6rem; font-size: .95rem; }
 .barra-fundo { display: block; background: var(--anil-claro); border-radius: 4px; height: 1.1rem; overflow: hidden; }
 .barra-cheia { display: block; background: var(--anil); height: 100%; border-radius: 4px; }
-.barra-valor { text-align: right; font-variant-numeric: tabular-nums; }
+.barra-valor { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }  /* número numa linha só (12/12/2026) */
 /* tabela dos estados (sem marcadores; 25/11/2026) */
-@media (max-width: 30rem) { .barra { grid-template-columns: 7rem 1fr 5.8rem; } }
+@media (max-width: 30rem) { .barra { grid-template-columns: 7rem minmax(2.5rem, 1fr) max-content; } }
 p.avisar { margin: .35rem 0 0; font-size: .88rem; }
 p.avisar a { color: var(--tinta-suave); }
 .mapa-caixa { max-width: 34rem; margin: 1rem 0; position: relative; }
@@ -491,9 +491,9 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .fonte-legenda { margin: .4em 0 1.4em; font-size: .9rem; }
 /* barras dos cursos na página Números: nome do curso (link se ainda aberto) com quem oferece e onde por baixo */
 .barras-cursos { max-width: 40rem; }
-.barras-cursos .barra { grid-template-columns: minmax(0, 15rem) 1fr 6.6rem; }
+.barras-cursos .barra { grid-template-columns: minmax(0, 15rem) minmax(3rem, 1fr) max-content; }
 .barra-sub { display: block; font-size: .8rem; color: var(--tinta-suave); line-height: 1.3; }
-@media (max-width: 34rem) { .barras-cursos .barra { grid-template-columns: minmax(0, 1fr) 4rem 5.2rem; } }
+@media (max-width: 34rem) { .barras-cursos .barra { grid-template-columns: minmax(0, 1fr) 4rem max-content; } }
 /* «Mais procurados no seu estado» na página Números: links para a lista de cursos */
 .acessos-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 .4rem; }
 .acessos-links .filtro-chip { display: inline-block; padding: .3rem .75rem; border: 1px solid var(--pedra); border-radius: 999px; text-decoration: none; background: #fff; }

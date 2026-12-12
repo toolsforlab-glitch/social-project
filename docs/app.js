@@ -204,6 +204,16 @@
     m = link && (link.getAttribute("href") || "").match(/-c-([0-9a-f]{8})\.html/i);
     return m ? "C-" + m[1].toLowerCase() : "";
   }
+  // Cobertura do Google Analytics (12/12/2026, caminho B do responsável): o mesmo contador regista, sem cookie e sem
+  // nada que identifique a pessoa, uma «visita» por sessão com a escolha que já existia nos cookies («sim», «nao» ou
+  // «pendente», quando o aviso ainda não foi respondido) e os cliques em «Aceitar»/«Não aceitar» do aviso. Serve só
+  // para estimar quantas visitas o Google Analytics não vê; os totais ficam em estado/visitas.json, não no site.
+  function contarSite(acao, estado) {
+    if (!navigator.sendBeacon) return;
+    var chave = "contado-" + acao;
+    try { if (sessionStorage.getItem(chave)) return; sessionStorage.setItem(chave, "1"); } catch (e) {}
+    try { navigator.sendBeacon(URL_CONTADOR, JSON.stringify({ a: acao, e: estado || "" })); } catch (e) {}
+  }
   if (cursoDaPagina()) contar("acesso", cursoDaPagina());
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest && ev.target.closest("a.botao");
@@ -3207,6 +3217,7 @@
         var v = b.getAttribute("data-cookies");
         if (v === "mudar") { mostrarAviso(true); aviso.querySelector("button").focus(); return; }
         gravar(v); mostrarAviso(false);
+        contarSite(v === "sim" ? "cookies-sim" : "cookies-nao");
         if (v === "sim") ligar(); else desligar();
         return;
       }
@@ -3250,6 +3261,7 @@
     }
     document.addEventListener("click", function (ev) { var b = ev.target.closest('[data-cookies="sim"]'); if (b) setTimeout(medirChegada, 300); });
     var escolha = ler();
+    contarSite("visita", escolha === "sim" || escolha === "nao" ? escolha : "pendente");  // visitas internas já saíram acima
     if (escolha === "sim") { ligar(); setTimeout(medirChegada, 300); }
     else if (escolha !== "nao") mostrarAviso(true);
   })();

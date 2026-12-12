@@ -18094,7 +18094,9 @@
 "ultimo": "2026-12-02"
 },
 "curso-design-de-sobrancelhas-c-1671e88e.html": {
-"cidades": [],
+"cidades": [
+"Fortaleza"
+],
 "desde": "2026-12-11",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-1671e88e",
@@ -20897,7 +20899,7 @@
 "emprego"
 ],
 "titulo": "Eletrônica Embarcada Automotiva",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-12"
 },
 "curso-eletropneumatica-c-08e7df9b.html": {
 "cidades": [
@@ -21514,7 +21516,8 @@
 "curso-energia-solar-fotovoltaica-tecnologias-e-aplicacoes-c-a610477f.html": {
 "cidades": [
 "São Paulo",
-"São Caetano do Sul"
+"São Caetano do Sul",
+"Marília"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
@@ -26320,6 +26323,7 @@
 "curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
 "cidades": [
 "Bauru",
+"Marília",
 "São Paulo"
 ],
 "desde": "2026-12-02",
@@ -33322,7 +33326,9 @@
 "ultimo": "2026-11-24"
 },
 "curso-legislacao-trabalhista-c-d1e1ec27.html": {
-"cidades": [],
+"cidades": [
+"Barueri"
+],
 "desde": "2026-12-12",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
 "id": "C-d1e1ec27",
@@ -37880,7 +37886,23 @@
 "emprego"
 ],
 "titulo": "Microsoft Office Excel",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-12"
+},
+"curso-microsoft-office-power-point-c-603adb3e.html": {
+"cidades": [
+"Marília"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI São Paulo (Gratuidade Regimental)",
+"id": "C-603adb3e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Microsoft Office Power Point",
+"ultimo": "2026-12-12"
 },
 "curso-microsoft-office-power-point-c-603adb3e.html": {
 "cidades": [],
@@ -37914,7 +37936,8 @@
 },
 "curso-microsoft-power-bi-c-523dbd14.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Registro"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
@@ -44608,6 +44631,7 @@
 "São Caetano do Sul",
 "Votuporanga",
 "Bauru",
+"Marília",
 "Mogi das Cruzes"
 ],
 "desde": "2026-12-02",
@@ -54564,7 +54588,6 @@
 },
 "curso-tecnicas-para-assentamento-de-revestimentos-ceramicos-c-e6f3fe17.html": {
 "cidades": [
-"São Carlos",
 "Paulínia",
 "São José dos Campos"
 ],
@@ -54758,6 +54781,7 @@
 },
 "curso-tecnicas-para-montagem-de-sistemas-hidraulicos-prediais-c-07c466f4.html": {
 "cidades": [
+"Marília",
 "Votuporanga"
 ],
 "desde": "2026-12-08",

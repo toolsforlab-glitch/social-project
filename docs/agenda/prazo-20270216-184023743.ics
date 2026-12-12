@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-184023743@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Microsoft Office Power Point
+DESCRIPTION:SENAI Marília – Centro\, Marília. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/microsoft-office-power-point/102981#escola-927-2027-02-17-0bf94e
+URL:https://www.sp.senai.br/curso/microsoft-office-power-point/102981#escola-927-2027-02-17-0bf94e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Microsoft Office Power Point
+END:VALARM
+END:VEVENT
+END:VCALENDAR

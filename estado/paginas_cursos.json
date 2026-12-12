@@ -22603,6 +22603,39 @@
 "titulo": "Espanhol para turismo e hospitalidade I",
 "ultimo": "2026-11-28"
 },
+"curso-especializacao-tecnica-de-enfermagem-em-neonatologia-e-pedia-c-1d81175e.html": {
+"cidades": [
+"Foz do Iguaçu"
+],
+"desde": "2026-12-12",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-1d81175e",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Especialização Técnica de Enfermagem em Neonatologia e Pediatria",
+"ultimo": "2026-12-12"
+},
+"curso-especializacao-tecnica-de-enfermagem-em-urgencia-e-emergenci-c-d4a5572b.html": {
+"cidades": [
+"Londrina",
+"São José dos Pinhais"
+],
+"desde": "2026-12-12",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-d4a5572b",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Especialização Técnica de Enfermagem em Urgência e Emergência",
+"ultimo": "2026-12-12"
+},
 "curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-c-a611c80b.html": {
 "cidades": [
 "Limeira",
@@ -22658,6 +22691,23 @@
 ],
 "titulo": "Especialização Técnica em Enfermagem do Trabalho",
 "ultimo": "2026-12-01"
+},
+"curso-especializacao-tecnica-em-enfermagem-do-trabalho-c-ef4204be.html": {
+"cidades": [
+"Cascavel",
+"Paranaguá"
+],
+"desde": "2026-12-12",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-ef4204be",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Especialização Técnica em Enfermagem do Trabalho",
+"ultimo": "2026-12-12"
 },
 "curso-especializacao-tecnica-em-enfermagem-em-neonatologia-e-pedia-c-012f247b.html": {
 "cidades": [
@@ -22724,6 +22774,22 @@
 ],
 "titulo": "Especialização Técnica em Higiene Ocupacional",
 "ultimo": "2026-12-01"
+},
+"curso-especializacao-tecnica-em-instrumentacao-cirurgica-c-111a15b7.html": {
+"cidades": [
+"Foz do Iguaçu"
+],
+"desde": "2026-12-12",
+"entidade": "Senac Paraná (Programa Senac de Gratuidade)",
+"id": "C-111a15b7",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Especialização Técnica em Instrumentação Cirúrgica",
+"ultimo": "2026-12-12"
 },
 "curso-especializacao-tecnica-em-instrumentacao-cirurgica-c-588ed950.html": {
 "cidades": [
@@ -55158,7 +55224,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Administração",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-administracao-c-53e0646d.html": {
 "cidades": [
@@ -56881,7 +56947,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Design Gráfico",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-design-grafico-c-c0a97eab.html": {
 "cidades": [
@@ -57282,7 +57348,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Enfermagem",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-enfermagem-castanhal-psa-sectet-2027-01-c-7902f72e.html": {
 "cidades": [
@@ -57497,7 +57563,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Estética",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-estetica-curuca-psa-sectet-2027-01-c-cae90bc6.html": {
 "cidades": [
@@ -57888,7 +57954,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Gastronomia",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-gastronomia-c-49613942.html": {
 "cidades": [
@@ -58367,7 +58433,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Informática",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-informatica-cameta-psa-sectet-2027-01-c-b22f20b2.html": {
 "cidades": [
@@ -58819,7 +58885,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Inteligência Artificial",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-inteligencia-artificial-c-1ce87afc.html": {
 "cidades": [
@@ -58988,7 +59054,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Logística",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-logistica-c-d8a7308e.html": {
 "cidades": [
@@ -59346,7 +59412,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Massoterapia",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-massoterapia-c-ef130741.html": {
 "cidades": [
@@ -60024,7 +60090,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Óptica",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-paisagismo-c-3e153bf7.html": {
 "cidades": [
@@ -60111,7 +60177,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Podologia",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-podologia-paragominas-psa-sectet-2027-01-c-aa015f52.html": {
 "cidades": [
@@ -60258,7 +60324,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Produção de Moda",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-programacao-de-jogos-digitais-c-4ac3c3a6.html": {
 "cidades": [
@@ -60416,7 +60482,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Radiologia",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-recursos-humanos-ananindeua-psa-sectet-2027-01-c-e94c36b6.html": {
 "cidades": [
@@ -60484,7 +60550,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Recursos Humanos",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-recursos-humanos-c-37855ee9.html": {
 "cidades": [
@@ -60944,7 +61010,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Segurança do Trabalho",
-"ultimo": "2026-11-28"
+"ultimo": "2026-12-12"
 },
 "curso-tecnico-em-seguranca-do-trabalho-c-32afc249.html": {
 "cidades": [

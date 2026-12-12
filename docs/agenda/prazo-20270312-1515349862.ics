@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270312-1515349862@cursos-gratuitos
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Último dia de inscrição: Técnico em Administração
+DESCRIPTION:Senac Palmas\, Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=31&tc=202700003
+URL:https://www.pr.senac.br/cursos/?uep=31&tc=202700003
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração
+END:VALARM
+END:VEVENT
+END:VCALENDAR

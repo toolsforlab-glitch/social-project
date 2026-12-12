@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270312-2003256727@cursos-gratuitos
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Último dia de inscrição: Técnico em Segurança do Trabalho
+DESCRIPTION:Senac Ponta Grossa\, Ponta Grossa. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=8&tc=202700004
+URL:https://www.pr.senac.br/cursos/?uep=8&tc=202700004
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Segurança do Trabalho
+END:VALARM
+END:VEVENT
+END:VCALENDAR

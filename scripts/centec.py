@@ -78,6 +78,8 @@ def ler_cartoes(bloco_html, online):
         if not h3:
             continue
         nome = limpo(h3.group(1))
+        if not re.search(r"[A-Za-zÀ-ÿ]{3}", nome):  # cartão sem nome de curso (título «-», 12/12/2026)
+            continue
         alt = re.search(r'alt="([^"]*)"', b)
         botao = re.search(r"(?s)<a\s([^>]*)>\s*Inscreva-se", b)
         atributos = dict(re.findall(r'([\w-]+)="([^"]*)"', botao.group(1))) if botao else {}
@@ -239,6 +241,8 @@ def main(pedir_pagina=pedir, ler_pagina=None):
     novas, alteracoes, historico, cursos_novos, vistos = [], [], [], [], set()
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
     for c in cartoes:
+        if not re.search(r"[A-Za-zÀ-ÿ]{3}", c["curso"]):  # sem nome de curso (título «-», carga «h/aula»; 12/12/2026)
+            continue
         k = (chave(titulo_legivel(c["curso"])), c["online"])
         if k in ocultos:
             continue

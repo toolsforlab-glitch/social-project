@@ -459,6 +459,14 @@ def gravar_resumo_busca(cursos, atualizado):
         fim = str(c.get("inscricoes_ate") or "") or "9999-12-31"
         return fim >= h
 
+    def ofertas(c):
+        # curso por cidade (12/12/2026, decisão do responsável; ofertasAbertas em app.js, ofertas em paginas_lugar.py)
+        if c.get("turmas") and not opcoes(c):
+            return 0
+        if c.get("modalidade") == "online" or c.get("local") == "BR-DF":
+            return 1
+        return max(1, len(paginas_lugar.cidades_do_curso(c, h)))
+
     vis = [c for c in cursos if not c.get("so_futuro") and na_janela(c)]
     pres = [c for c in vis if c.get("modalidade") != "online"]
     por_estado, cidades = {}, set()
@@ -470,13 +478,13 @@ def gravar_resumo_busca(cursos, atualizado):
                 cidades.add((c.get("local"), t["cidade"]))
         if c.get("cidade"):
             cidades.add((c.get("local"), c["cidade"]))
-    op_total = sum(opcoes(c) for c in vis)
-    op_online = sum(opcoes(c) for c in vis if c.get("modalidade") == "online")
+    op_total = sum(ofertas(c) for c in vis)
+    op_online = sum(ofertas(c) for c in vis if c.get("modalidade") == "online")
     out = {"atualizado": atualizado, "cursos": len(vis), "presenciais": len(pres),
            "online": len(vis) - len(pres), "cidades": len(cidades), "estados": len(por_estado),
            "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
            "oportunidades": op_total, "oportunidades_presenciais": op_total - op_online, "oportunidades_online": op_online,
-           "oportunidades_certificado": sum(opcoes(c) for c in vis if c.get("certificado") == "gratuito"),
+           "oportunidades_certificado": sum(ofertas(c) for c in vis if c.get("certificado") == "gratuito"),
            # o que a opção «On-line (em qualquer lugar)» da busca mostra: on-line para todo o Brasil (9/12/2026)
            "online_brasil": sum(1 for c in vis if c.get("modalidade") == "online" and not str(c.get("local") or "").startswith("BR-")),
            "por_estado": por_estado, "terminam": terminam_em_breve(vis)}

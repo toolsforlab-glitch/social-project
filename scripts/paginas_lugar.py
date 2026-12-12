@@ -106,6 +106,14 @@ def cidades_do_curso(c, hoje):
     return separar_cidades(brutas)
 
 
+def ofertas(c, hoje):
+    """Oportunidades de um curso = cidades onde é oferecido (12/12/2026, decisão do responsável; ofertasAbertas em app.js).
+    On-line conta 1; no Distrito Federal o município é um só (Brasília), por isso cada curso conta 1."""
+    if c.get("modalidade") == "online" or c.get("local") == "BR-DF":
+        return 1
+    return max(1, len(cidades_do_curso(c, hoje)))
+
+
 def prazo_do_curso(c, hoje):
     prazos = [t["prazo"] for t in turmas_atuais(c, hoje) if t.get("prazo")]
     if c.get("inscricoes_ate") and not c.get("data_por_confirmar"):
@@ -330,11 +338,17 @@ def contagem(hoje_br, n, adjetivo="gratuitas"):
     return f"Na atualização de {hoje_br}, {'era' if n == 1 else 'eram'} {oportunidades(n, adjetivo)}"
 
 
-def contagem_presencial(hoje_br, lista):
+def contagem_presencial(hoje_br, lista, hoje=None):
     """A contagem «presenciais» só conta os presenciais; os cursos on-line de instituições do estado, que também estão na
-    lista, vão à parte (auditoria de 8/12/2026: «eram 102 presenciais» com 14 on-line no meio)."""
+    lista, vão à parte (auditoria de 8/12/2026: «eram 102 presenciais» com 14 on-line no meio).
+    Com `hoje` (páginas de estado e de tema por estado), conta curso por cidade, como a página Números (12/12/2026), e diz
+    quantos cursos são quando o número é outro; nas páginas de cidade cada curso conta 1."""
     n_on = sum(1 for c in lista if c.get("modalidade") == "online")
-    texto = contagem(hoje_br, len(lista) - n_on, "presenciais gratuitas")
+    n_cursos = len(lista) - n_on
+    n = sum(ofertas(c, hoje) for c in lista if c.get("modalidade") != "online") if hoje else n_cursos
+    texto = contagem(hoje_br, n, "presenciais gratuitas")
+    if n != n_cursos:
+        texto += f" em {num(n_cursos)} cursos (cada curso conta uma vez em cada cidade onde é oferecido)"
     if n_on:
         texto += (", mais 1 on-line de instituição do estado," if n_on == 1
                   else f", mais {num(n_on)} on-line de instituições do estado,")
@@ -510,7 +524,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                                                  for n, f in sorted(temas_uf)) + "."
         cab = f"<h1>Cursos e oficinas gratuitos {html.escape(em(nome_uf))}</h1>\n"
         if lista:
-            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista)} com "
+            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista, hoje)} com "
                         f"inscrições abertas {html.escape(em(nome_uf))}.{frase_instituicoes(lista)}{ligacoes} "
                         f"Há também {link_online}, que podem ser feitos de qualquer lugar.</p>\n"
                         + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
@@ -617,7 +631,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         veja = (f'Veja também os <a href="{TEMAS[tid][0]}">cursos on-line e de outros estados deste tema</a> e '
                 f'<a href="{ficheiro_estado[uf]}">todos os cursos e oficinas {html.escape(em(nome_uf))}</a>.')
         if v:
-            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, v)} com inscrições abertas neste tema "
+            conteudo = (cab + f"<p>{contagem_presencial(hoje_br, v, hoje)} com inscrições abertas neste tema "
                         f"{html.escape(em(nome_uf))}.{frase_instituicoes(v)} {veja}</p>\n"
                         + lista_html(v, hoje, uf, chave_cidades) + "\n" + rodape)
         else:

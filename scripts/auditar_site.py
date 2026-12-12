@@ -125,6 +125,9 @@ def auditar(docs):
         itens = re.findall(r'<li class="curso">.*?</li>', lista.group(1), re.S)
         pres = sum(1 for i in itens if "On-line" not in i)
         n = int(m.group(1).replace(".", ""))
+        m2 = re.search(r"eram [\d.]+ oportunidades? presencia(?:l|is) gratuitas? \([^)]*\) em ([\d.]+) cursos \(cada curso", t)
+        if m2:  # páginas de estado: curso por cidade, com o número de cursos ao lado (12/12/2026)
+            n = int(m2.group(1).replace(".", ""))
         if n != pres and "Ver todos" not in t and "ver a lista completa" not in t.lower():
             avisos["contagem escrita diferente dos itens presenciais"].append(f"{f}: texto {n}, lista {pres}")
 

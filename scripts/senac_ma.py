@@ -675,7 +675,7 @@ def _senai_ma_ficha(num, html):
     if not titulo:
         return None
     titulo = _html.unescape(re.sub(r"<[^>]+>", "", titulo.group(1))).strip()
-    return {"num": num, "titulo": titulo, "categoria": _html.unescape(campo("Categoria:")).strip(),
+    return {"num": num, "html": html, "titulo": titulo, "categoria": _html.unescape(campo("Categoria:")).strip(),
             "codigo": _html.unescape(campo("C[óo]digo:")).strip(), "pub": campo("Data de Publica[çc][ãa]o:"),
             "ini": campo("Data de In[íi]cio:"), "fim": campo("Data Fim:"), "pdfs": pdfs}
 
@@ -737,16 +737,26 @@ def listar_senai_ma(fonte):
             continue
         num = f["num"]
         pagina = "https://www.fiema.org.br" + (f.get("caminho") or f"/edital/{num}/{_slug(f['titulo'])}")
-        pdfs = f.get("pdfs")
-        if pdfs is None:
-            detalhe = baixar(pagina, timeout=60).decode("utf-8", "replace")
-            pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', detalhe, flags=re.I)
+        # títulos do SESI (escolas de ensino médio, processos internos dos alunos) não são cursos do SENAI
+        if re.search(r"\bSESI\b|ENSINO M[ÉE]DIO", f["titulo"].upper()):
+            continue
+        detalhe = f.get("html") or baixar(pagina, timeout=60).decode("utf-8", "replace")
+        pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', detalhe, flags=re.I)
         if not pdfs:
             continue
+        # o texto da página do edital (cursos, turnos, vagas e período de inscrição, escritos à mão pelo SENAI-MA):
+        # os PDFs são digitalizados e o OCR parte as tabelas; a página serve de segunda fonte para a prova
+        bloco = re.search(r'<p class="text-justify">(.*?)</div>', detalhe, flags=re.S)
+        texto_pagina = ""
+        if bloco:
+            t = re.sub(r"<(?:/p|br\s*/?)>", "\n", bloco.group(1))
+            t = _html.unescape(re.sub(r"<[^>]+>", " ", t)).replace("\xa0", " ")
+            t = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines() if l.strip())
+            texto_pagina = f["titulo"] + "\n" + t
         editais.append({"id": f"senai-ma-{num}", "updated_at": pdfs[0].rsplit("/", 1)[-1],
                         "number": f["codigo"], "published_at": pub, "title": f["titulo"],
                         "pagina": pagina, "padrao": re.escape(f"/edital/{num}/"), "aditivo": False,
-                        "periodo_lista": (ini, fim),
+                        "periodo_lista": (ini, fim), "texto_pagina": texto_pagina,
                         "documents": [{"type": "edital", "mime_type": "application/pdf",
                                        "url": "https://www.fiema.org.br" + pdfs[0]}]})
     return editais
@@ -1420,7 +1430,11 @@ def correr(fonte):
         if (os.environ.get("RELER_ABERTOS") and isinstance(feito, dict) and feito.get("cursos")
                 and (feito.get("inscricao_ate") or "") >= hoje):
             feito = None
-        if (e.get("published_at") and e["published_at"][:10] < corte) or (feito and (not isinstance(feito, dict)
+        # um edital publicado há mais de DIAS_RECENTES dias ainda entra se a lista oficial disser que a inscrição
+        # continua aberta (SENAI MA: inscrições de um a dois meses)
+        recente = not (e.get("published_at") and e["published_at"][:10] < corte) or (
+            (e.get("periodo_lista") or ("", ""))[1] >= hoje)
+        if not recente or (feito and (not isinstance(feito, dict)
                                                                        or feito.get("tentativas", 0) >= MAX_TENTATIVAS
                                                                        or feito.get("cursos"))):
             continue

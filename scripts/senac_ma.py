@@ -1599,8 +1599,10 @@ def correr(fonte):
                     cands = [b for b in cands if chave(turno) in chave(b)] or cands
                 if len(cands) == 1:
                     t["frase"] = cands[0]
-                    if m_t:  # o turno sai do nome do curso e fica no horário
-                        t["curso"] = re.sub(r"\s*\((matutino|vespertino|noturno)\)", "", curso, flags=re.I).strip()
+                    # o nome fica como na página: sem o turno «(Matutino)» nem a modalidade «- Semipresencial»
+                    # (o turno passa ao horário; a modalidade vem do edital)
+                    t["curso"] = nome.strip()
+                    if m_t:
                         t["horario"] = t.get("horario") or m_t.group(1).capitalize()
         if fonte.get("prova_janela") and isinstance(res, dict):
             # tabela com o nome do curso, a data e o turno partidos em colunas à volta da linha da carga horária

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1188612221@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Curso de Extensão Introdução ao Aprendizado de Máquina 2027.1 – IFCE campus Limoeiro do Norte
+DESCRIPTION:Limoeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-de-extensao-introducao-ao-aprendizado-de-maquina-20271/
+URL:https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-de-extensao-introducao-ao-aprendizado-de-maquina-20271/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Curso de Extensão Introdução ao Aprendizado de Máquina 2027.1 – IFCE campus Limoeiro do Norte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

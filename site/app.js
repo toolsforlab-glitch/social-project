@@ -204,10 +204,10 @@
     m = link && (link.getAttribute("href") || "").match(/-c-([0-9a-f]{8})\.html/i);
     return m ? "C-" + m[1].toLowerCase() : "";
   }
-  // Cobertura do Google Analytics (12/12/2026, caminho B do responsável): o mesmo contador regista, sem cookie e sem
-  // nada que identifique a pessoa, uma «visita» por sessão com a escolha que já existia nos cookies («sim», «nao» ou
-  // «pendente», quando o aviso ainda não foi respondido) e os cliques em «Aceitar»/«Não aceitar» do aviso. Serve só
-  // para estimar quantas visitas o Google Analytics não vê; os totais ficam em estado/visitas.json, não no site.
+  // Cobertura do Google Analytics (12/12/2026): o mesmo contador regista, sem cookie e sem nada que identifique a pessoa,
+  // uma «visita» por sessão («sim» = medida pelo GA, «nao» = pediu para não ser medida; até ao fim do aviso de cookies,
+  // também «pendente») e os cliques no botão da página Sobre («cookies-nao» = deixar de ser medido, «cookies-sim» =
+  // voltar). Os totais ficam em estado/visitas.json, não no site.
   function contarSite(acao, estado) {
     if (!navigator.sendBeacon) return;
     var chave = "contado-" + acao;
@@ -3200,14 +3200,16 @@
     }).catch(function () { lista.innerHTML = '<p class="vazio">Não foi possível carregar os cursos. Atualize a página daqui a pouco.</p>'; });
   }
 
-  // Google Analytics só com consentimento (LGPD; decisão do responsável, 22/11/2026).
-  // Sem ID configurado (config.json → google_analytics) não aparece aviso nem se carrega nada.
-  // Antes de a pessoa aceitar, nenhum script do Google é carregado e nenhum cookie é gravado.
+  // Google Analytics sem aviso de cookies (12/12/2026, decisão do responsável, depois de o contador próprio mostrar que
+  // 4 de 6 visitas ignoravam o aviso): mede-se por legítimo interesse (LGPD art. 7.º, IX; guia de cookies da ANPD, 2022),
+  // só para contar visitas e ver o que interessa, sem sinais do Google e sem uso para anúncios (allow_google_signals e
+  // allow_ad_personalization_signals desligados abaixo e na propriedade). Quem não quiser ser medido usa o botão da página
+  // Sobre (data-medicao), que grava «nao» neste navegador; quem tinha recusado no aviso antigo continua de fora.
+  // Antes (22/11 a 12/12/2026) o GA só carregava depois de «Aceitar» no aviso. Sem ID configurado não se carrega nada.
   (function () {
     var id = document.body.getAttribute("data-ga") || "";
-    var aviso = document.getElementById("aviso-cookies");
-    var mudar = document.querySelectorAll('[data-cookies="mudar"]');
-    if (!/^G-[A-Z0-9]+$/.test(id) || !aviso) { mudar.forEach(function (b) { b.hidden = true; }); return; }
+    var mudar = document.querySelectorAll("[data-medicao]");
+    if (!/^G-[A-Z0-9]+$/.test(id)) { mudar.forEach(function (b) { b.hidden = true; }); return; }
     // Visitas internas (4/12/2026, pedido do responsável): abrir o site uma vez com «?interno=1» marca este navegador
     // e ele deixa de contar no Analytics (o responsável e as tarefas que correm no Chrome dele); «?interno=0» desfaz.
     try {
@@ -3234,7 +3236,7 @@
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag("js", new Date());
-      window.gtag("config", id);
+      window.gtag("config", id, { allow_google_signals: false, allow_ad_personalization_signals: false });
       var s = document.createElement("script"); s.async = true;
       s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
       document.head.appendChild(s);
@@ -3250,18 +3252,21 @@
         }
       });
     }
-    function mostrarAviso(sim) {
-      aviso.hidden = !sim;
-      document.body.style.paddingBottom = sim ? aviso.offsetHeight + "px" : "";
+    function rotular() {
+      var fora = ler() === "nao";
+      mudar.forEach(function (b) {
+        b.textContent = fora ? "Voltar a ser medido pelo Google Analytics" : "Não quero ser medido pelo Google Analytics";
+      });
+      var nota = document.getElementById("medicao-estado");
+      if (nota) nota.textContent = fora ? "Neste navegador, você não está sendo medido pelo Google Analytics."
+                                        : "Neste navegador, o Google Analytics está medindo as visitas.";
     }
     document.addEventListener("click", function (ev) {
-      var b = ev.target.closest("[data-cookies]");
+      var b = ev.target.closest("[data-medicao]");
       if (b) {
-        var v = b.getAttribute("data-cookies");
-        if (v === "mudar") { mostrarAviso(true); aviso.querySelector("button").focus(); return; }
-        gravar(v); mostrarAviso(false);
-        contarSite(v === "sim" ? "cookies-sim" : "cookies-nao");
-        if (v === "sim") ligar(); else desligar();
+        if (ler() === "nao") { gravar("sim"); ligar(); contarSite("cookies-sim"); }
+        else { gravar("nao"); desligar(); contarSite("cookies-nao"); }
+        rotular();
         return;
       }
       // Quem aceitou: cliques que interessam (inscrição, lembretes, gov.br, fichas, canais)
@@ -3302,11 +3307,11 @@
       q.delete("de");  // tira a marca do endereço, para não contar outra vez se a pessoa recarregar ou passar o link adiante
       history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q.toString() : "") + location.hash);
     }
-    document.addEventListener("click", function (ev) { var b = ev.target.closest('[data-cookies="sim"]'); if (b) setTimeout(medirChegada, 300); });
-    var escolha = ler();
-    contarSite("visita", escolha === "sim" || escolha === "nao" ? escolha : "pendente");  // visitas internas já saíram acima
-    if (escolha === "sim") { ligar(); setTimeout(medirChegada, 300); }
-    else if (escolha !== "nao") mostrarAviso(true);
+    // visita: «sim» = medida pelo GA, «nao» = pediu para não ser medida (visitas internas já saíram acima)
+    var fora = ler() === "nao";
+    contarSite("visita", fora ? "nao" : "sim");
+    rotular();
+    if (!fora) { ligar(); setTimeout(medirChegada, 300); }
   })();
 
   // «Informações úteis na sua cidade» (30/11/2026): onde fazer o CadÚnico e as ocupações com mais admissões

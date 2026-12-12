@@ -1,6 +1,6 @@
 # Estudar de Graça (antes «Estude de Graça» e «Projeto Social»)
 
-Site com cursos, oficinas e formações gratuitas e informação útil, para todo o Brasil (começou pelo **Ceará**, a 11/2026). Tudo é gerido numa planilha do Google Sheets e publicado sozinho pelo GitHub Actions, com o Claude (API da Anthropic) a pesquisar, verificar e escrever em linguagem simples.
+Site com cursos, oficinas e formações gratuitas e informação útil, para todo o Brasil (começou pelo **Ceará**, a 11/2026). O site está em **[estudardegraca.com.br](https://estudardegraca.com.br)**. Tudo é gerido numa planilha do Google Sheets e publicado sozinho pelo GitHub Actions, com o Claude (API da Anthropic) a pesquisar, verificar e escrever em linguagem simples.
 
 ## Regras, rotinas e fontes
 

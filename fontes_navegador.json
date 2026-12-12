@@ -165,7 +165,7 @@
    "regiao": "",
    "cidade": "",
    "entidade": "Senac EAD (Programa Senac de Gratuidade)",
-   "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12)."
+   "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12). 2026-12-12: os 9 cursos com o selo «Inscrições abertas» continuam com períodos já passados (julho e 19 a 28/10/2026) ou sem período na página; nada criado."
   },
   {
    "nome": "Senac São Paulo – bolsas integrais do Programa Senac de Gratuidade",
@@ -345,7 +345,7 @@
    "regiao": "Pernambuco",
    "cidade": "",
    "entidade": "Senac Pernambuco (Programa Senac de Gratuidade)",
-   "nota": "Catalogada a 30/11/2026 (ronda de fontes novas MA/PE/SE). Portal em JavaScript (#/consulta-de-vagas): o GitHub não o lê. Em 2026 o Senac PE abriu editais do PSG várias vezes (ex.: 21/10/2026, 234 vagas em 13 municípios, inscrições até 22/10, «As vagas são preenchidas por ordem de inscrição»). A 30/11 a «Consulta de Vagas» dizia «Em breve!!!». Ver também as notícias em pe.senac.br (categoria Programa Senac de Gratuidade). Criar os cursos com o edital de cada oferta. Sondada de novo a 30/11/2026: a «Consulta de vagas» (partials/vagas.html) só tem um link para intranet.pe.senac.br/dr/nova/psgnet; sem lista legível por código."
+   "nota": "Catalogada a 30/11/2026 (ronda de fontes novas MA/PE/SE). Portal em JavaScript (#/consulta-de-vagas): o GitHub não o lê. Em 2026 o Senac PE abriu editais do PSG várias vezes (ex.: 21/10/2026, 234 vagas em 13 municípios, inscrições até 22/10, «As vagas são preenchidas por ordem de inscrição»). A 30/11 a «Consulta de Vagas» dizia «Em breve!!!». Ver também as notícias em pe.senac.br (categoria Programa Senac de Gratuidade). Criar os cursos com o edital de cada oferta. Sondada de novo a 30/11/2026: a «Consulta de vagas» (partials/vagas.html) só tem um link para intranet.pe.senac.br/dr/nova/psgnet; sem lista legível por código. 2026-12-12: o wp-json de pe.senac.br responde no Chrome; as notícias recentes são de cursos pagos (Gestão Estratégica de Vendas, R$ 90; Make & Hair, R$ 399); nada do PSG."
   },
   {
    "nome": "Senac Goiás – Programa Senac de Gratuidade (edital e aditivos)",
@@ -390,7 +390,7 @@
    "regiao": "São Paulo",
    "cidade": "Guarulhos",
    "entidade": "Prefeitura de Guarulhos",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-04: /noticias dá 404; a lista de todas as notícias está em /index.php/todas-noticias (o GitHub continua sem acesso: tempo esgotado)."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-04: /noticias dá 404; a lista de todas as notícias está em /index.php/todas-noticias (o GitHub continua sem acesso: tempo esgotado). 2026-12-12: /index.php/todas-noticias abriu no Chrome (redireciona para /todas-noticias): só oficina de feltro de um dia; nada a criar."
   },
   {
    "nome": "Prefeitura de São Bernardo do Campo (cursos gratuitos de qualificação)",
@@ -400,7 +400,7 @@
    "regiao": "São Paulo",
    "cidade": "São Bernardo do Campo",
    "entidade": "Prefeitura de São Bernardo do Campo",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-12: /noticias abriu no Chrome, mas só mostra as notícias do dia; buscas na web só trouxeram ofertas de julho (oficinas culturais, Caminho da Capacitação); nada a criar."
   },
   {
    "nome": "Prefeitura de Diadema (cursos gratuitos de qualificação)",
@@ -410,7 +410,7 @@
    "regiao": "São Paulo",
    "cidade": "Diadema",
    "entidade": "Prefeitura de Diadema",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-12: o wp-json (/wp-json/wp/v2/posts) responde até a partir de outra origem no Chrome; nada de cursos com inscrição nos últimos 20 dias."
   },
   {
    "nome": "Prefeitura de Juiz de Fora (cursos gratuitos de qualificação)",
@@ -530,7 +530,7 @@
    "regiao": "Bahia",
    "cidade": "Camaçari",
    "entidade": "Prefeitura de Camaçari",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-12: o wp-json responde no Chrome; oficinas do Acessuas (27/11) têm 1h30 e fecharam a 30/11 (I11, E9); Sedec e Senac (26/11) já na base."
   },
   {
    "nome": "Prefeitura de Petrolina (cursos gratuitos de qualificação)",

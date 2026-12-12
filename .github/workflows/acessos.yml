@@ -4,7 +4,7 @@ name: Acessos aos cursos (página Números)
 # Precisa dos Secrets CLOUDFLARE_ANALYTICS_TOKEN (só leitura das estatísticas da conta) e CLOUDFLARE_ACCOUNT_ID.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write

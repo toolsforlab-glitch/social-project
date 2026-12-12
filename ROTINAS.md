@@ -14,7 +14,7 @@ O que roda, quando, e de onde vêm os cursos de cada estado. As regras estão em
 | **Contratações da região** (`caged.yml`) | todos os dias, 03:41 UTC; só trabalha quando o Novo Caged publica um mês novo | lê os microdados do Novo Caged no FTP do MTE (código) e grava `estado/caged.json` para a página «Informações úteis na sua cidade» (regra M23) |
 | **Publicar a busca por frase** (`busca-frase.yml`) | à mão, depois de mudar `workers/busca-frase/` ou trocar a chave | publica o servidor da busca no Cloudflare (Wrangler 4) com a chave `ANTHROPIC_API_KEY_BUSCA` (REGRAS T32) |
 | **Vigiar a busca por frase** (`vigiar-busca.yml`) | todos os dias, 16:43 UTC (perto das 17h de Lisboa) | lê no Cloudflare as últimas 24 horas do servidor `estudar-busca-frase`; acima de 10.000 pedidos, 1.000 perguntas à IA ou 20% de erros, abre um aviso (issue) e a rodada falha, o que manda e-mail ao responsável |
-| **Acessos aos cursos** (`acessos.yml`) | de hora em hora, aos :17 | lê o contador anônimo do servidor da busca (Workers Analytics Engine) e grava `docs/dados/acessos.json` para a página Números; só faz commit quando os números mudam; sem a chave `CLOUDFLARE_ANALYTICS_TOKEN` não faz nada (REGRAS T33) |
+| **Acessos aos cursos** (`acessos.yml`) | de hora em hora, aos :23 | lê o contador anônimo do servidor da busca (Workers Analytics Engine) e grava `docs/dados/acessos.json` para a página Números; só faz commit quando os números mudam; sem a chave `CLOUDFLARE_ANALYTICS_TOKEN` não faz nada (REGRAS T33) |
 | **Rodar um passo** (`verificar.yml`) | à mão | Roda um só script (lista no próprio arquivo) e publica o site |
 
 A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe.

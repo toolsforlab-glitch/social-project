@@ -30,8 +30,6 @@ PT_PT = ["secção", "secções", "ficheiro", "telemóvel", "ecrã", "utilizador
 # M8 (12/12/2026): cartões gerais com a lista de cursos dentro que continuam permitidos, cada um com o motivo.
 ENTIDADES_CARTAO_GERAL = ["Fundação Bradesco"]  # catálogo por escola e lista de espera, sem turmas nem datas (10/12)
 CARTAO_GERAL_PERMITIDO = {
-    "C-6cbf89e6": "SENAI DF, Edital 01/2027: 80 cursos; fica geral até haver leitor que os separe",
-    "C-2f885012": "IFCE, seleção complementar multicampi: 57 cursos; fica geral até haver leitor que os separe",
     "C-6bd83298": "Fundação Paulistana: catálogo com pré-inscrição contínua, sem turmas nem datas (como a Fundação Bradesco)",
     "C-65877a6d": "Senac RJ (PROPAG): cartão único atualizado turma a turma pelo leitor senac_rj_navegador.py",
     "C-1fba6d23": "FADEX, Qualifica Piauí: 8 cursos em 28 cidades, mas o edital não diz que curso há em que cidade (as turmas ainda vão ser divulgadas)",

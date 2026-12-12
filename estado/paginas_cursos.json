@@ -45597,40 +45597,6 @@
 "titulo": "Processo de Julgamento e Tomada de Decisões Responsáveis",
 "ultimo": "2026-12-12"
 },
-"curso-processo-seletivo-complementar-2027-1-cursos-tecnicos-multic-c-2f885012.html": {
-"cidades": [
-"Aracati",
-"Baturité",
-"Canindé",
-"Cedro",
-"Crato",
-"Guaramiranga",
-"Iguatu",
-"Itapipoca",
-"Jaguaribe",
-"Jaguaruana",
-"Juazeiro do Norte",
-"Limoeiro do Norte",
-"Maranguape",
-"Mombaça",
-"Paracuru",
-"Pecém",
-"Sobral",
-"Tauá",
-"Umirim"
-],
-"desde": "2026-12-05",
-"entidade": "IFCE",
-"id": "C-2f885012",
-"local": "BR-CE",
-"regiao": "Ceará",
-"temas": [
-"profissao",
-"escola"
-],
-"titulo": "Processo Seletivo Complementar 2027.1 - Cursos Técnicos - Multicampi (Edital 26/2026)",
-"ultimo": "2026-12-05"
-},
 "curso-processos-criativos-em-moda-c-bef84419.html": {
 "cidades": [
 "São Bernardo do Campo"
@@ -50634,25 +50600,6 @@
 ],
 "titulo": "Seminário - Prevenção e combate a incêndios florestais",
 "ultimo": "2026-12-09"
-},
-"curso-senai-df-cursos-gratuitos-de-qualificacao-e-aperfeicoamento-c-6cbf89e6.html": {
-"cidades": [
-"Gama",
-"Brasília",
-"Taguatinga",
-"Sobradinho"
-],
-"desde": "2026-11-30",
-"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
-"id": "C-6cbf89e6",
-"local": "BR-DF",
-"regiao": "Distrito Federal",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "SENAI DF – cursos gratuitos de qualificação e aperfeiçoamento (Gratuidade Regimental, Edital 01/2027)",
-"ultimo": "2026-11-27"
 },
 "curso-sera-que-sou-empreendedor-c-8c0f9b4a.html": {
 "cidades": [],

@@ -45,6 +45,15 @@ def limpo(s):
     return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
+
+def cidade_do_lugar(lugar):
+    """12/12/2026: o campo «place» passou a vir como «SENAC PALMAS» / «SENAC GURUPI» (nome da unidade), e a cidade
+    deixava de ter lugar no mapa (auditoria: «cidade de curso sem localização»). Tira o «SENAC» e põe em minúsculas."""
+    t = re.sub(r"^\s*senac\s+", "", limpo(lugar), flags=re.I)
+    if t.isupper():
+        t = " ".join(p if p in ("de", "da", "do", "das", "dos") else p.capitalize() for p in t.lower().split())
+    return t
+
 def br(d):
     return f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else ""
 
@@ -76,7 +85,7 @@ def ler_turmas(cursos):
             f = psg[0]
             lidas.append({
                 "id": str(t.get("external_id") or t.get("class_id") or t.get("id")), "codigo": str(t.get("class_id") or ""),
-                "nome": limpo(c.get("name")), "unidade": limpo(t.get("promoter")), "cidade": limpo(t.get("place")),
+                "nome": limpo(c.get("name")), "unidade": limpo(t.get("promoter")), "cidade": cidade_do_lugar(t.get("place")),
                 "bairro": "", "forma": t.get("method_execution") or "", "ini": dia(t.get("start_date")),
                 "fim": dia(t.get("end_date")), "prazo": dia(t.get("end_date_subscription")) or dia(t.get("start_date")),
                 "prazo_online": "", "prazo_presencial": "", "vagas": f.get("vagas"), "livres": f.get("vagasDisponiveis"),

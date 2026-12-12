@@ -32,6 +32,14 @@ UF_SIGLA = {"Acre": "AC", "Alagoas": "AL", "Amapá": "AP", "Amazonas": "AM", "Ba
             "Rio Grande do Sul": "RS", "Rondônia": "RO", "Roraima": "RR", "Santa Catarina": "SC", "São Paulo": "SP",
             "Sergipe": "SE", "Tocantins": "TO"}
 SIGLAS = set(UF_SIGLA.values())
+SIDRA_UF = "https://apisidra.ibge.gov.br/values/t/4709/n3/all/v/93/p/2022"
+POP_UF = os.path.join(RAIZ, "estado", "populacao_uf.json")
+ONDE = os.path.join(RAIZ, "docs", "dados", "onde.json")
+CAPITAIS = {"AC": "Rio Branco", "AL": "Maceió", "AP": "Macapá", "AM": "Manaus", "BA": "Salvador", "CE": "Fortaleza",
+            "DF": "Brasília", "ES": "Vitória", "GO": "Goiânia", "MA": "São Luís", "MT": "Cuiabá", "MS": "Campo Grande",
+            "MG": "Belo Horizonte", "PA": "Belém", "PB": "João Pessoa", "PR": "Curitiba", "PE": "Recife", "PI": "Teresina",
+            "RJ": "Rio de Janeiro", "RN": "Natal", "RS": "Porto Alegre", "RO": "Porto Velho", "RR": "Boa Vista",
+            "SC": "Florianópolis", "SP": "São Paulo", "SE": "Aracaju", "TO": "Palmas"}
 TOP = 100
 LIMIAR = 3
 LINK = "https://estudardegraca.com.br/#cobertura"
@@ -63,6 +71,42 @@ def populacao():
     return out
 
 
+def populacao_uf():
+    """População de cada estado no Censo 2022 (IBGE, SIDRA 4709), guardada em estado/populacao_uf.json (12/12/2026)."""
+    if os.path.exists(POP_UF):
+        return json.load(open(POP_UF, encoding="utf-8"))
+    req = urllib.request.Request(SIDRA_UF, headers={"User-Agent": "Mozilla/5.0 (estudardegraca.com.br)"})
+    dados = json.load(urllib.request.urlopen(req, timeout=60))
+    out = {}
+    for r in dados[1:]:
+        nome = next((v for k, v in r.items() if k.endswith("N") and v in UF_SIGLA), "")
+        if nome and str(r.get("V", "")).isdigit():
+            out[UF_SIGLA[nome]] = int(r["V"])
+    if len(out) != 27:
+        raise ValueError(f"o IBGE devolveu {len(out)} estados")
+    with open(POP_UF, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
+    return out
+
+
+def gravar_onde(pop, conta, hoje):
+    """docs/dados/onde.json para «Onde há mais e menos cursos gratuitos» na página Números (12/12/2026)."""
+    try:
+        estados = populacao_uf()
+    except Exception as e:  # noqa: BLE001
+        print(f"Onde: não consegui ler a população dos estados ({type(e).__name__}); onde.json não mudou.")
+        return
+    popm = {(m["uf"], norm(m["cidade"])): m["populacao"] for m in pop}
+    # Brasília: o Distrito Federal inteiro é o município (Gama, Taguatinga… são regiões administrativas)
+    capitais = [{"cidade": c, "uf": uf, "populacao": popm.get((uf, norm(c)), 0),
+                 "cursos": sum(n for (u, _), n in conta.items() if u == "DF") if uf == "DF" else conta.get((uf, norm(c)), 0)}
+                for uf, c in sorted(CAPITAIS.items())]
+    with open(ONDE, "w", encoding="utf-8") as f:
+        json.dump({"atualizado": hoje, "fonte": "IBGE, Censo Demográfico 2022", "estados": estados, "capitais": capitais},
+                  f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Onde: {len(estados)} estados e {sum(1 for c in capitais if c['populacao'])} capitais com população.")
+
+
 def main():
     try:
         pop = populacao()
@@ -78,6 +122,7 @@ def main():
         uf = c["local"][3:5]
         for cid in paginas_lugar.cidades_do_curso(c, hoje):
             conta[(uf, norm(cid))] = conta.get((uf, norm(cid)), 0) + 1
+    gravar_onde(pop, conta, hoje)
     tabela = []
     for i, m in enumerate(pop[:TOP], 1):
         n = conta.get((m["uf"], norm(m["cidade"])), 0)

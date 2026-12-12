@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:23",
+ "atualizado": "2026-12-11T23:08",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -389838,7 +389838,7 @@
    "pais": "BR",
    "regiao": "Rio Grande do Sul",
    "cidade": "Porto Alegre",
-   "descricao": "Cursos gratuitos de qualificação do Programa Trajetórias, da Prefeitura de Porto Alegre, dados pelo Senac-RS: Assistente de Marketing e Vendas (25 vagas), Auxiliar de Cozinha (16), Barbeiro (15), Corte e Costura, Ajustes e Reformas do Vestuário (20), Cuidador de Idoso (25 por turno, manhã e tarde), Depilador (15), Informática Fundamental: Office Mobile (16), Libras Básico, Intermediário e Avançado (20 cada), Manicure/Pedicure (15), Panificação, Técnicas e Bases (16), Portaria e Zeladoria (25), Produção de Conteúdos para Redes Sociais (15), Serviços Administrativos (25), Técnica para Serviços Domésticos (25), Técnicas Básicas de Confeitaria (16) e Técnicas de Serviços de Recepção Hoteleira (25). Quem participa recebe bolsa-auxílio e vale-transporte.",
+   "descricao": "Cursos gratuitos de qualificação do Programa Trajetórias, da Prefeitura de Porto Alegre, dados pelo Senac-RS: Assistente de Marketing e Vendas (25 vagas), Auxiliar de Cozinha (16), Barbeiro (15), Corte e Costura, Ajustes e Reformas do Vestuário (20), Cuidador de Idoso (25 por turno, manhã e tarde), Depilador (15), Informática Fundamental: Office Mobile (16), Libras Básico, Intermediário e Avançado (20 cada), Manicure/Pedicure (15), Panificação, Técnicas e Bases (16), Portaria e Zeladoria (25), Produção de Conteúdos para Redes Sociais (15), Serviços Administrativos (25), Técnica para Serviços Domésticos (25), Técnicas Básicas de Confeitaria (16) e Técnicas de Serviços de Recepção Hoteleira (25). Quem for selecionado recebe bolsa-auxílio e vale-transporte, que dependem da frequência às aulas.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
@@ -389878,10 +389878,10 @@
    "cadunico": "",
    "turnos": [],
    "internet": "",
-   "ajuda": "Bolsa-auxílio e vale-transporte (a página não diz os valores)",
+   "ajuda": "Bolsa-auxílio e vale-transporte para os selecionados, ligados à frequência (a página não diz os valores)",
    "documentos": "",
    "etiquetas": [],
-   "ajuda_rotulo": "Bolsa ou ajuda de custo e ajuda de transporte",
+   "ajuda_rotulo": "Bolsa ou ajuda de custo e ajuda de transporte (com condições)",
    "vagas": "",
    "acessibilidade": [],
    "turmas_abertas": null,
@@ -389906,7 +389906,7 @@
    "pais": "BR",
    "regiao": "Rio Grande do Sul",
    "cidade": "Porto Alegre",
-   "descricao": "Cursos gratuitos de qualificação do Programa Trajetórias, da Prefeitura de Porto Alegre, dados pelo SENAI-RS: Costura Industrial (25 vagas), Eletricista de Automóveis (25), Instalação e Manutenção de Ar Split (25), Instalações Elétricas (25), Instalações Hidráulicas Prediais (25), Mecânica de Revisão Veicular (25) e Pintura de Obras (25 por turno, tarde e noite). Quem participa recebe bolsa-auxílio e vale-transporte.",
+   "descricao": "Cursos gratuitos de qualificação do Programa Trajetórias, da Prefeitura de Porto Alegre, dados pelo SENAI-RS: Costura Industrial (25 vagas), Eletricista de Automóveis (25), Instalação e Manutenção de Ar Split (25), Instalações Elétricas (25), Instalações Hidráulicas Prediais (25), Mecânica de Revisão Veicular (25) e Pintura de Obras (25 por turno, tarde e noite). Quem for selecionado recebe bolsa-auxílio e vale-transporte, que dependem da frequência às aulas.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
@@ -389944,10 +389944,10 @@
    "cadunico": "",
    "turnos": [],
    "internet": "",
-   "ajuda": "Bolsa-auxílio e vale-transporte (a página não diz os valores)",
+   "ajuda": "Bolsa-auxílio e vale-transporte para os selecionados, ligados à frequência (a página não diz os valores)",
    "documentos": "",
    "etiquetas": [],
-   "ajuda_rotulo": "Bolsa ou ajuda de custo e ajuda de transporte",
+   "ajuda_rotulo": "Bolsa ou ajuda de custo e ajuda de transporte (com condições)",
    "vagas": "",
    "acessibilidade": [],
    "turmas_abertas": null,

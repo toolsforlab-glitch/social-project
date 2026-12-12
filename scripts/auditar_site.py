@@ -9,7 +9,8 @@ Corre depois de gerar o site, a cada publicação, e confere em docs/ as mesmas 
 6. números do dia diferentes entre llms.txt, resumo-busca.json e dados/cursos.json;
 7. dados estruturados (JSON-LD) inválidos e data da página diferente da do sitemap;
 8. palavras de Portugal nos textos que o próprio site escreve (modelos em site/ e scripts/);
-9. títulos repetidos (só informa).
+9. títulos repetidos (só informa);
+10. cartão com uma lista de cursos dentro, fora das exceções da M8 (12/12/2026).
 Só avisa, nunca impede a publicação: grava estado/auditoria_site.json e, se houver problemas graves, abre uma
 pendência em «Pendências para verificar» (a tarefa diária trata). Sem planilha (uso local), só imprime.
 Uso: python3 auditar_site.py [pasta docs] [--sem-planilha]
@@ -26,6 +27,14 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.join(AQUI, "..")
 PT_PT = ["secção", "secções", "ficheiro", "telemóvel", "ecrã", "utilizador", "noutro", "noutra", "contacto", "registo ",
          "equipa", "palavra-passe", "descarregar", "até à ", "está a ", "estão a "]
+# M8 (12/12/2026): cartões gerais com a lista de cursos dentro que continuam permitidos, cada um com o motivo.
+ENTIDADES_CARTAO_GERAL = ["Fundação Bradesco"]  # catálogo por escola e lista de espera, sem turmas nem datas (10/12)
+CARTAO_GERAL_PERMITIDO = {
+    "C-6cbf89e6": "SENAI DF, Edital 01/2027: 80 cursos; fica geral até haver leitor que os separe",
+    "C-2f885012": "IFCE, seleção complementar multicampi: 57 cursos; fica geral até haver leitor que os separe",
+    "C-6bd83298": "Fundação Paulistana: catálogo com pré-inscrição contínua, sem turmas nem datas (como a Fundação Bradesco)",
+    "C-65877a6d": "Senac RJ (PROPAG): cartão único atualizado turma a turma pelo leitor senac_rj_navegador.py",
+}
 
 
 def ler(caminho):
@@ -54,6 +63,21 @@ def auditar(docs):
         av = str(c.get("aviso") or "").strip()
         if av and (len(av) < 20 or re.fullmatch(r"[\d.,\s]+", av)):
             graves["aviso no site que não é uma frase (coluna da planilha trocada?)"].append(f"{c.get('id')} «{av[:30]}»")
+    # cartão geral com uma lista de cursos dentro (M8, 12/12/2026): cursos diferentes com a mesma inscrição entram
+    # um a um e o site junta-os (agrupar, app.js). Só as exceções da M8 podem ser um cartão geral.
+    for c in dados:
+        if c.get("modalidade") != "presencial" or c.get("id") in CARTAO_GERAL_PERMITIDO \
+                or any(e in (c.get("entidade") or "") for e in ENTIDADES_CARTAO_GERAL):
+            continue
+        texto = f"{c.get('titulo') or ''} {c.get('descricao') or ''}"
+        n = [int(x) for x in re.findall(r"\b(\d{1,3})\s+cursos\b", texto, re.I)]
+        itens = len(re.findall(r"\(\d+(?:\s+vagas?)?(?:[^)]{0,30})\)", c.get("descricao") or ""))
+        lista_titulo = re.search(r":([^:]*)$", c.get("titulo") or "")
+        lista_desc = re.search(r"\bCursos?:\s*([^.]+)", c.get("descricao") or "")
+        if (n and max(n) >= 3) or itens >= 4 or len(re.findall(r"Técnico em ", texto)) >= 3 \
+                or (lista_titulo and lista_titulo.group(1).count(",") >= 3) \
+                or (lista_desc and lista_desc.group(1).count(",") >= 3):
+            graves["cartão com vários cursos dentro (M8: um curso por linha da planilha)"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
     if not any(c.get("turmas_abertas") for c in dados):
         avisos["nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)"].append("cursos.json")
 

@@ -12,6 +12,7 @@
 //   #GRATIS|<frase das páginas com «vaga gratuita»>
 //   T|uep|tc|título|unidade|cidade|início|fim|horário|dias|carga|vagas PSG|inscrição de|inscrição até|curso 100% PSG (1/0)|
 //     só presencial (1/0)|indisponível (1/0)|requisitos (separados por « ; »)
+//   X|uep|tc|curso técnico (1/0)|vagas gratuitas esgotadas, só lista de espera (1/0)  (12/12/2026)
 //   P|uep|tc|pede palavra-chave (1/0)|parceiro  (turma de um parceiro; com palavra-chave é fechada e não entra; 12/12/2026)
 (async () => {
   const P = window.__senacpr = { feito: false, erro: "", n: 0, total: 0 };
@@ -43,7 +44,26 @@
       const r = {};
       const io = at(/^Objetivo$/);
       r.titulo = io > 0 ? L[io - 1] : "";
-      const ic = at(/^Carga horária/);
+      // 12/12/2026: os cursos técnicos (página «?ehtec=1&…», 79 das 83 turmas que não abriam) não têm «Objetivo»: o
+      // nome vem logo depois de «Atenção você está navegando no Senac …», e a carga horária vem depois das datas
+      r.tecnico = "0";
+      if (!r.titulo) {
+        const inav = at(/^Atenção você está navegando no Senac/);
+        const idt = inav >= 0 ? at(/^\d{2}\/\d{2}\/\d{4}\s*a\s*\d{2}\/\d{2}\/\d{4}$/, inav) : -1;
+        if (inav >= 0 && idt > inav && /^(TÉCNICO|ESPECIALIZAÇÃO TÉCNICA)/i.test(L[inav + 1] || "")) {
+          r.tecnico = "1";
+          r.titulo = L[inav + 1];
+          r.cidade = L[idt - 1] || "";
+          const m = L[idt].match(/(\d{2}\/\d{2}\/\d{4})\s*a\s*(\d{2}\/\d{2}\/\d{4})/);
+          r.ini = m[1]; r.fim = m[2];
+          r.horario = /\d{1,2}h/.test(L[idt + 1] || "") ? L[idt + 1] : "";
+          r.dias = /\b(seg|ter|qua|qui|sex|sáb|sab|dom)\b/i.test(L[idt + 2] || "") ? L[idt + 2] : "";
+          const ich = at(/^Carga horária/, idt);
+          r.carga = ich >= 0 ? ((L[ich].match(/(\d+)\s*h/) || [])[1] || "") : "";
+          r.amostra = "";
+        }
+      }
+      const ic = r.tecnico === "1" ? -1 : at(/^Carga horária/);
       r.carga = ic >= 0 ? ((L[ic].match(/(\d+)\s*h/) || [])[1] || "") : "";
       if (ic >= 0) {
         r.cidade = L[ic + 1] || "";
@@ -66,7 +86,8 @@
       const req = [];
       if (idoc >= 0) {
         for (let i = idoc + 1; i < L.length && i < idoc + 10; i++) {
-          if (L[i].toLowerCase() === r.titulo.toLowerCase() || /^(Regimento Escolar|Unidades Curriculares|C\.H\.)$/.test(L[i])) break;
+          if (L[i].toLowerCase() === r.titulo.toLowerCase() || /^(Regimento Escolar|Unidades Curriculares|C\.H\.)$/.test(L[i]) ||
+              /^DOCUMENTOS OBRIGATÓRIOS/i.test(L[i])) break;
           req.push(L[i]);
         }
       }
@@ -75,6 +96,8 @@
       const ig = at(/^Programa Senac de Gratuidade$/);
       const iv = ig >= 0 ? at(/^Disponibilidade$/, ig) : -1;
       r.vagas = iv >= 0 && iv - ig <= 2 ? ((L[iv + 1] || "").match(/(\d+)\s*vagas?/) || [])[1] || "" : "";
+      // «Disponibilidade / entre na lista de espera»: as vagas gratuitas da turma já foram preenchidas (12/12/2026)
+      r.espera = iv >= 0 && iv - ig <= 2 && /lista de espera/i.test(L[iv + 1] || "") ? "1" : "0";
       r.gratis = L.find(x => /vaga gratuita/.test(x)) || "";
       const ip = at(/^período para candidatar-se$/i);
       if (ip >= 0) {
@@ -112,6 +135,7 @@
             saida.push(["T", uep, tc, r.titulo, r.unidade, r.cidade, r.ini, r.fim, r.horario, r.dias, r.carga, r.vagas,
               r.de || "", r.ate || "", r.cursoPsg, r.presencial, r.indisp, r.req].map(limpa).join("|"));
             if (r.parceria || r.chave === "1") saida.push(["P", uep, tc, r.chave, r.parceria].map(limpa).join("|"));
+            if (r.tecnico === "1" || r.espera === "1") saida.push(["X", uep, tc, r.tecnico, r.espera].join("|"));
           }
         } catch (e) { saida.push(["#FALHA", uep, tc, limpa(e && e.message || e)].join("|")); }
         P.n++;

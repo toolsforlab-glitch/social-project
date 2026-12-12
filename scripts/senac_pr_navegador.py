@@ -30,6 +30,13 @@ MAX_DIAS = 3
 SITE = "https://www.pr.senac.br"
 ENTIDADE = "Senac Paraná (Programa Senac de Gratuidade)"
 FRASE_GRATIS = "poderá se candidatar à uma vaga gratuita"
+# cursos técnicos (12/12/2026): Edital de Processo Seletivo nº 003/2026 do PSG, lido no navegador nesse dia
+EDITAL_TEC = "https://www.pr.senac.br/cursos/contratos/2027_01/Edital_misto_2027-1.pdf"
+EDITAL_TEC_ORDEM = ("As matrículas dos candidatos selecionados para as vagas de gratuidade serão realizadas conforme a "
+                    "ordem de inscrição")
+EDITAL_TEC_FALTA = ("Curso técnico do PSG (Edital 003/2026 do Senac PR): as vagas gratuitas vão por ordem de inscrição, de "
+                    "13/10/2026 a 26/02/2027; de 27/02 a 12/03/2027 a inscrição serve só para a lista de espera. Renda familiar "
+                    "de até 2 salários mínimos por pessoa. A página não diz se o diploma tem custo.")
 PAGINA_PSG = SITE + "/psg/"
 _TITULOS_FORA = re.compile(r"aprendiz", re.I)
 
@@ -59,7 +66,7 @@ def ler():
     if not os.path.exists(FICHEIRO):
         return None
     lido, gratis, turmas = "", "", []
-    fechadas = set()
+    fechadas, extras = set(), {}
     campos = ["uep", "tc", "titulo", "unidade", "cidade", "ini", "fim", "horario", "dias", "carga", "vagas", "de", "ate",
               "curso_psg", "presencial", "indisp", "req"]
     for linha in open(FICHEIRO, encoding="utf-8").read().replace("¶", "\n").splitlines():
@@ -72,6 +79,8 @@ def ler():
             DIAG["falhas"] += 1
         elif p[0] == "#GRATIS":
             gratis = "|".join(p[1:])
+        elif p[0] == "X" and len(p) >= 5:
+            extras[(p[1], p[2])] = {"tecnico": p[3] == "1", "espera": p[4] == "1"}
         elif p[0] == "P" and len(p) >= 4 and p[3] == "1":  # só as que pedem a palavra-chave de ativação
             fechadas.add((p[1], p[2]))
         elif p[0] == "T" and len(p) >= 18:
@@ -82,6 +91,7 @@ def ler():
             turmas.append(t)
     for t in turmas:
         t["fechada"] = (t["uep"], t["tc"]) in fechadas
+        t.update(extras.get((t["uep"], t["tc"]), {"tecnico": False, "espera": False}))
     return lido, gratis, turmas
 
 
@@ -129,7 +139,7 @@ def main():
     novas, alteracoes, cursos_novos, vistos, fora = [], [], [], set(), []
     for t in turmas:
         vagas = int(t["vagas"]) if t["vagas"].isdigit() else 0
-        if not (vagas or t["curso_psg"] == "1"):
+        if not (vagas or t["curso_psg"] == "1" or t.get("espera")):
             continue
         if t.get("fechada"):
             # «Turma Parceria» com palavra-chave: só para o público do parceiro (12/12/2026); se estava no site, sai
@@ -165,6 +175,8 @@ def main():
         mais = (f"Inscrições de {br(de)} a {br(ate)}. " if de and ate else "") + \
                f"Aulas de {br(ini)} a {br(fim)}" + (f", {quando}" if quando else "") + f". {unidade}." + \
                (f" Vagas gratuitas (PSG): {vagas}." if vagas else "") + \
+               (" As vagas gratuitas desta turma já foram preenchidas: quem se candidata agora entra na lista de espera e "
+                "pode ser chamado se houver desistências." if t.get("espera") else "") + \
                (" Inscrição somente presencial no Senac." if t["presencial"] == "1" else "") + \
                (f" Requisitos: {t['req']}." if t["req"] else "")
         campos = {
@@ -209,14 +221,17 @@ def main():
                 "Nota da verificação": f"{hoje}: curso criado a partir das turmas PSG do Senac PR, lidas no Chrome a {dia}.",
                 **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",
                 "Evidência": " | ".join(x for x in [
-                    f"gratuito: «{FRASE_GRATIS}» e «Programa Senac de Gratuidade — Disponibilidade {vagas} vagas» ({link}; lido no "
+                    f"gratuito: «{FRASE_GRATIS}» e «Programa Senac de Gratuidade — Disponibilidade "
+                    f"{'entre na lista de espera' if t.get('espera') else str(vagas) + ' vagas'}» ({link}; lido no "
                     f"Chrome a {dia}, conferido por código)" if gratuito else "",
+                    f"vagas: «{EDITAL_TEC_ORDEM}» ({EDITAL_TEC})" if t.get("tecnico") else "",
                     f"idade: «{m_idade.group(0)}» ({link}; requisitos da turma)" if m_idade else "",
                     f"escolaridade: «{escolaridade}» ({link}; requisitos da turma)" if escolaridade else ""] if x)[:1500],
                 "Campos comprovados": ",".join(x for x in ["gratuito" if gratuito else "", "idade" if m_idade else "",
                                                            "escolaridade" if escolaridade else ""] if x),
                 "Página do curso": link, "Destino do link": "curso",
-                "O que falta confirmar": ("A página não diz como os inscritos são escolhidos («Acompanhe a página do edital de "
+                "O que falta confirmar": (EDITAL_TEC_FALTA if t.get("tecnico") else
+                                          "A página não diz como os inscritos são escolhidos («Acompanhe a página do edital de "
                                           "resultados») nem as regras de renda do PSG; não diz se o certificado tem custo."),
                 "Mudança a rever": "FALSE",
             }

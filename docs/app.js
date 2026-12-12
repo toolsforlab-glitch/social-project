@@ -1358,12 +1358,43 @@
           svg.querySelectorAll(".uf-forma.realce").forEach(function (f) { f.classList.remove("realce"); });
         });
       }
+      ondeNumeros(porUf, ativos, nomeUf);
     }).catch(function () { el("numeros-cartoes").innerHTML = '<p class="vazio">Não foi possível carregar os números agora.</p>'; });
     acessosNumeros();
   }
   // «O que as pessoas mais procuram» (11/12/2026): totais do contador anônimo, gravados de hora em hora em
   // dados/acessos.json pela rotina acessos.yml. Enquanto o contador não tem números, mostra a carga única do Google
   // Analytics (dados/acessos_ga.json, 4 a 10/12/2026), com a fonte dita por extenso (pedido do responsável), até 18/12.
+  // «Onde há mais e menos cursos gratuitos» (12/12/2026, pedido do responsável): opções presenciais abertas por 100 mil
+  // moradores em cada estado (a mesma conta do mapa) e cursos presenciais abertos nas capitais (contados por
+  // cobertura.py, com a regra das páginas por cidade). População do Censo 2022 (IBGE) em dados/onde.json.
+  function ondeNumeros(porUf, ativos, nomeUf) {
+    var caixa = el("onde");
+    if (!caixa) return;
+    carregar("dados/onde.json").then(function (d) {
+      var num = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+      var barras = function (linhas, unidade) {
+        var max = Math.max.apply(null, [0.1].concat(linhas.map(function (x) { return x.taxa; })));
+        return linhas.map(function (x) {
+          return '<div class="barra"><span>' + esc(x.nome) + '</span><span class="barra-fundo"><span class="barra-cheia" style="width:' +
+            (x.taxa * 100 / max).toFixed(1) + '%"></span></span><span class="barra-valor">' + num(x.taxa) + " (" +
+            x.n.toLocaleString("pt-BR") + " " + (x.n === 1 ? unidade[0] : unidade[1]) + ")</span></div>";
+        }).join("");
+      };
+      var estados = Object.keys(d.estados || {}).filter(function (uf) { return ativos[uf] && d.estados[uf] > 0; }).map(function (uf) {
+        var n = porUf[uf] || 0;
+        return { nome: nomeUf[uf] || uf, n: n, taxa: n * 100000 / d.estados[uf] };
+      }).sort(function (a, b) { return b.taxa - a.taxa; });
+      var capitais = (d.capitais || []).filter(function (c) { return ativos[c.uf] && c.populacao > 0; }).map(function (c) {
+        return { nome: c.cidade + " (" + c.uf + ")", n: c.cursos, taxa: c.cursos * 100000 / c.populacao };
+      }).sort(function (a, b) { return b.taxa - a.taxa; });
+      if (!estados.length) return;
+      el("onde-estados").innerHTML = barras(estados, ["opção", "opções"]);
+      el("onde-capitais").innerHTML = barras(capitais, ["curso", "cursos"]);
+      if (d.atualizado) el("onde-data").textContent = "Contagem das capitais de " + dataBonita(d.atualizado) + ".";
+      caixa.hidden = false;
+    }).catch(function () {});
+  }
   function acessosNumeros() {
     var caixa = el("acessos"); if (!caixa) return;
     var vezes = function (n, um, varios) { return n.toLocaleString("pt-BR") + " " + (n === 1 ? um : varios); };

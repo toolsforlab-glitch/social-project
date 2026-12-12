@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 72
+   "cursos_presenciais": 96
   },
   {
    "posicao": 4,
@@ -672,7 +672,7 @@
    "cidade": "Juazeiro do Norte",
    "uf": "CE",
    "populacao": 286120,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 97,

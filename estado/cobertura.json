@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 6,
@@ -77,14 +77,14 @@
    "cidade": "Porto Alegre",
    "uf": "RS",
    "populacao": 1332845,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 26
   },
   {
    "posicao": 12,
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 15
+   "cursos_presenciais": 14
   },
   {
    "posicao": 13,
@@ -98,7 +98,7 @@
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 11
   },
   {
    "posicao": 15,
@@ -112,7 +112,7 @@
    "cidade": "Maceió",
    "uf": "AL",
    "populacao": 957916,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 1
   },
   {
    "posicao": 17,
@@ -161,7 +161,7 @@
    "cidade": "Nova Iguaçu",
    "uf": "RJ",
    "populacao": 785867,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 10
   },
   {
    "posicao": 24,
@@ -224,7 +224,7 @@
    "cidade": "Jaboatão dos Guararapes",
    "uf": "PE",
    "populacao": 644037,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 33,
@@ -266,14 +266,14 @@
    "cidade": "Juiz de Fora",
    "uf": "MG",
    "populacao": 540756,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 39,
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 6
   },
   {
    "posicao": 40,
@@ -434,7 +434,7 @@
    "cidade": "Anápolis",
    "uf": "GO",
    "populacao": 398869,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 12
   },
   {
    "posicao": 63,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 82,

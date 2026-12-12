@@ -139,6 +139,11 @@ jobs:
         timeout-minutes: 5
         run: cd scripts && python3 senar_navegador.py
 
+      - name: Cursos gratuitos do SENAI DF (lidos no Chrome uma vez por semana; aqui só se passam para a base)
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 senai_df_navegador.py
+
       - name: Cursos gratuitos do SENAI Pará (páginas das unidades, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

@@ -34,6 +34,7 @@ CHROME = {
     "uberlandia_navegador.py": ("navegador/uberlandia.js", "diária (3b)", "https://www.uberlandia.mg.gov.br/"),
     "senac_rj_navegador.py": ("navegador/senac_rj.js", "diária (3b)", "https://www.rj.senac.br/curso-tecnico-gratuito/turmas"),
     "senac_df_navegador.py": ("navegador/senac_df.js", "diária (3b)", "https://www.df.senac.br/programa-de-bolsas/"),
+    "senai_df_navegador.py": ("navegador/senai_df.js", "semanal (segundas)", "https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php"),
     "senar_navegador.py": ("navegador/senar_rs.js + senar_sp.js", "semanal (segundas)", "https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/"),
 }
 # Ferramentas do Chrome sem leitor próprio, coladas na página quando é preciso (ex.: PDFs, regra T18): não são órfãs.
@@ -69,7 +70,7 @@ def recolher():
     wf, opcoes, faltam = {}, set(), []
     for f in sorted(glob.glob(os.path.join(RAIZ, ".github", "workflows", "*.yml"))):
         nome, t = os.path.basename(f), ler(f)
-        for s in re.findall(r"python3 (?:scripts/)?([a-z_0-9]+\.py)", t) + re.findall(r"node (?:scripts/)?([a-z_0-9]+\.js)", t):
+        for s in re.findall(r"python3? (?:scripts/)?([a-z_0-9]+\.py)", t) + re.findall(r"node (?:scripts/)?([a-z_0-9]+\.js)", t):
             wf.setdefault(s, set()).add(WORKFLOWS.get(nome, nome))
         m = re.search(r"options:\s*\[([^\]]+)\]", t)
         if m:

@@ -31,7 +31,7 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
   O passo 3b lê turma a turma, no Chrome, os sites que recusam o GitHub e passa o texto à base pelo `verificar.yml`: Senac SP, SENAI-SP, Senac PR, Guia Curitiba, Uberlândia, desde 4/12 Senac RJ (PROPAG) e, desde 5/12, Senac DF (bolsas do PSG) (lista na seção 3, «Leituras no Chrome»; tem de bater com o passo 3b da tarefa). O texto gravado de cada leitura fica também no Drive, em «Estudar de Graça/Leituras do Chrome».
 
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
-- **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`).
+- **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`) e, desde 12/12/2026, para a lista dos cursos gratuitos do SENAI DF (`navegador/senai_df.js` + `senai_df_navegador.py`; os 80 cursos do Edital 01/2027, um por linha).
 - Os 17 lembretes soltos antigos do Projeto Social (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` a 28/11 e foram apagados a 2/12/2026 (decisão do responsável).
 - **Estudar de Graça – backup semanal** (domingos, 22:13 em Lisboa, no computador do responsável; desde 7/12/2026): guarda no Drive, em «Backups\AAAA-MM-DD», o repositório (.bundle), o site (zip), a planilha (.xlsx) e as leituras do Chrome; atualiza «Codigo (copia do GitHub)» e o RETOMAR.md; ficam os 4 pacotes mais recentes.
 - **Lembretes desta conversa** (agendados no Claude, voltam a esta conversa; lista de 8/12/2026): «Auditoria semanal do site» às terças, às 16:47 em Lisboa (o próprio lembrete marca o da semana seguinte; o primeiro é a 15/12/2026); «Estudar de Graça: resultado da divulgação nos portais» a 11/12 (regra T28); «Resultado dos e-mails às instituições» a 13/12; «Indexação no Google do site» a 16/12; «Quantos cursos têm ajuda de custo» a 28/12; «Rever buscas sem resultado (sinônimos)» a 05/01/2027; «Rever frequência das pesquisas» a 11/01/2027. Lembretes de cursos e editais com data ficam em `estado/agenda_manual.json` (T21), não aqui.
@@ -69,7 +69,7 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Roraima** (1) | Escola Barão de Parima (à mão a 27/11) · Senac RR (`senac_rr.py`, código; turmas todas fechadas a 26/11) · Escolegis da ALE-RR e Governo de Roraima (notícias oficiais) |
 | **Tocantins** (1) | Senac TO (`senac_to.py`, código) · Prefeitura de Palmas (notícias oficiais) |
 | **Goiás** (4) | Prefeitura de Goiânia, EJA 2027 «Por abrir» a 04/01 (à mão, auditoria 5) · Seduc-GO, EJA (à mão, 27/11) · IF Goiano Porangatu, 2 técnicos integrados por sorteio (Edital 001/2026, até 03/12; à mão, regra I8, 27/11) · IF Goiano Morrinhos e Urutaí, integrados por histórico escolar: fora (E3) · IFG integrados: prova, fechou a 01/11 · Cotec, Colégios Tecnológicos de Goiás, capacitações presenciais turma a turma (`cotec.py`, código, desde 5/12; técnicos com edital ficam fora, E3) · Escolas do Futuro de Goiás, vigia do catálogo (`vigiar.py`, desde 5/12; a 5/12 os 364 cursos estavam com inscrições indisponíveis; os técnicos de 2026/1 abriram em janeiro) · a fazer: Senac GO (edital PSG 2027, agenda a 26/01), SENAI GO |
-| **Distrito Federal** (9) | Sedet-DF, Jornada da Mulher Trabalhadora (à mão, 27/11) · IFB, 7 cursos técnicos EJA-EPT 2027 «Por abrir» (à mão, 27/11; o IFB pede CAPTCHA ao GitHub) · SENAI DF, Gratuidade Regimental, Edital 01/2027 (curso geral à mão, 27/11; o site não responde ao GitHub; na tarefa do navegador) · Senac DF, bolsas de 100% do PSG, oferta do trimestre em PDF (Chrome, `senac_df_navegador.py`, desde 5/12; o site recusa o GitHub com «AFD - WAF Block», mas abre no Chrome com IP do Brasil; 1.º trimestre de 2027: inscrições de 17/11/2026 a 10/01/2027, ordem de inscrição) |
+| **Distrito Federal** (9) | Sedet-DF, Jornada da Mulher Trabalhadora (à mão, 27/11) · IFB, 7 cursos técnicos EJA-EPT 2027 «Por abrir» (à mão, 27/11; o IFB pede CAPTCHA ao GitHub) · SENAI DF, Gratuidade Regimental, Edital 01/2027 (80 cursos, um por linha desde 12/12; o site não responde ao GitHub; lista lida no Chrome às segundas, `senai_df_navegador.py`; editais novos na tarefa do navegador) · Senac DF, bolsas de 100% do PSG, oferta do trimestre em PDF (Chrome, `senac_df_navegador.py`, desde 5/12; o site recusa o GitHub com «AFD - WAF Block», mas abre no Chrome com IP do Brasil; 1.º trimestre de 2027: inscrições de 17/11/2026 a 10/01/2027, ordem de inscrição) |
 | **Mato Grosso** (8) | IFMT, 7 cursos técnicos subsequentes (vagas remanescentes, Edital 234/2026, até 13/12; à mão, auditoria 5) · IFMT, vagas remanescentes dos técnicos integrados por sorteio (Edital 205/2026, até 08/12; à mão, regra I8, 27/11) · notícias do SENAI MT (`noticias_oficiais.py`) · Senac MT (sem lista de vagas: inscrição por WhatsApp ou na unidade) · SER Família Capacita (SENAI MT e Governo de MT, 50 mil vagas para pessoas vulneráveis; o painel do Power BI só tem turmas de julho de 2026) · IFMT: seleções 2027/1 já fechadas (agosto e setembro); selecao.ifmt.edu.br com erro de certificado |
 | **Mato Grosso do Sul** (12) | Senac MS (`senac_ms.py`, código: consulta de vagas e editais em PDF) · IFMS, 8 cursos técnicos EJA EPT 2027.1 (à mão, 27/11; o IFMS recusa o GitHub e a VPN, abre no Chrome sem VPN; o 2027.2 abre inscrições em maio) · notícias do SENAI MS (`noticias_oficiais.py`) |
 | **São Paulo** (355) | Senac SP, bolsas do PSG turma a turma (Chrome, `senac_sp_navegador.py`, diário) · SENAI-SP, cursos livres gratuitos turma a turma (Chrome, `senai_sp_navegador.py`, diário) · Qualifica PG, Praia Grande (`qualifica_pg.py`, código, desde 2/12) · Fundo Social SP, página inicial (notícias oficiais; cursos de Natal nas Praças) · Prefeituras de Osasco, Suzano e São Vicente (notícias oficiais) · Guarulhos, São Bernardo e Diadema (Chrome, pendentes de VPN) · Ceprocamp (Campinas), 6 técnicos 2027/1 (8 turmas), inscrições de 01 a 15/12 (C-e0d84aaf; a Fumec recusa o GitHub; edital relido no Chrome a 5/12) · EJA da rede municipal de SP (C-b0d81ba7, matrícula o ano todo) · Fundação Paulistana, pré-inscrição contínua (C-6bd83298, 24 cursos) · Caminho da Capacitação do Fundo Social, 34.º ciclo a partir de 07/12 (C-3328009c; ver os ciclos seguintes na página do programa) · Senac SP, cartão geral das bolsas integrais do PSG (à mão, 27/11; o site recusa o GitHub, tarefa do navegador; a 27/11 havia 293 turmas abertas em 38 cidades) · SENAI-SP, cartão geral dos cursos livres gratuitos (388 a 27/11; turmas só no Chrome) · Senar SP, próximas turmas dos 305 cursos (no Chrome uma vez por semana: `scripts/navegador/senar_sp.js` + `senar_navegador.py`, desde 29/11; regra I10) · Qualifica SP, Portal Trampolim (`qualifica_sp.py`, código, desde 2/12; a 28/11 não havia turmas abertas) · Escola de Ouro Andreense, Santo André (`escola_ouro.py`, código, desde 2/12) · IFSP (3.235 vagas, sorteio, até 04/12) à espera de decisão do responsável: taxa de inscrição de R$ 30 · a fazer: EJA de SP, cursos a distância do SENAI-SP (certificado gratuito, falta saber se abertos a todo o Brasil) |
@@ -108,10 +108,11 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (65)
+### Rotinas do GitHub (68)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
+| `acessos.py` | acessos.yml |  | Números de acessos para a página Números (11/12/2026, pedido do responsável). |
 | `ajuda_custo.py` | Cursos do dia |  | Ajuda de custo, transporte ou alimentação lida da página oficial de cada curso, por código (6/12/2026, pedido do responsável). Para cada curso visível no site,… |
 | `aprenda_mais.py` | Cursos do dia | sim | Cursos on-line abertos (MOOCs) dos institutos federais na plataforma Aprenda Mais, do MEC, com prova por código. |
 | `arquivar.py` | Semana |  | Tira da base os cursos e as turmas que já terminaram, sem os apagar: passam para separadores de arquivo. |
@@ -156,11 +157,11 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senac_ma.py` | Cursos do dia, Semana | sim | Editais do Programa Senac de Gratuidade do Maranhão (Senac MA) e do Acre (Senac AC): turmas lidas do documento oficial. A lista de editais muda de um Senac para o… |
 | `senac_ms.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade em Mato Grosso do Sul, lidas da página oficial, sem Claude (27/11/2026). |
 | `senac_pa.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade no Pará, lidas do portal oficial do PSG, sem Claude (24/11/2026). |
+| `senac_pb.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade na Paraíba, lidas dos editais da plataforma de ingresso, sem Claude (9/12/2026). |
 | `senac_rr.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade em Roraima, lidas do portal de seleções oficial, sem Claude (25/11/2026). |
-| `senac_se.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade em Sergipe, lidas da lista pública do portal do PSG (psg.se.senac.br/api/course/filter), sem Claude; datas convertidas de UTC para Brasília (9/12/2026). |
-| `senac_pb.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade na Paraíba: links dos editais na página do PSG e texto de cada edital pela API pública da plataforma de ingresso do Senac (obter-dados-iniciais-inscricao), sem Claude; quadro de vagas lido linha a linha (curso, pré-requisitos, documentos, turno, vagas, datas) (9/12/2026). |
 | `senac_rs.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade no Rio Grande do Sul, lidas da «Consulta Vagas» oficial, sem Claude (28/11/2026). |
 | `senac_sc.py` | Cursos do dia |  | Turmas gratuitas do Programa Senac de Gratuidade em Santa Catarina, lidas do portal oficial, sem Claude (28/11/2026). |
+| `senac_se.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade em Sergipe, lidas da lista pública do portal do PSG, sem Claude (9/12/2026). |
 | `senac_to.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade no Tocantins, lidas da lista oficial de cursos do site, sem Claude (25/11/2026). |
 | `senai_es.py` | Cursos do dia |  | Turmas gratuitas do SENAI Espírito Santo (Gratuidade Regimental), lidas dos comunicados oficiais, sem Claude (30/11/2026, pedido do responsável: mais cursos nos… |
 | `senai_pa.py` | Cursos do dia |  | Cursos gratuitos do SENAI Pará (Gratuidade Regimental), lidos das páginas oficiais das unidades, sem Claude (24/11/2026). |
@@ -180,7 +181,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `vigiar_spam.py` | Semana |  | Procura, uma vez por semana, links de apostas ou de remédios escondidos nos sites para onde o site manda as pessoas (regra de 28/11/2026, depois do caso do Moodle do… |
 | `vixcursos.py` | Cursos do dia |  | Turmas dos cursos de qualificação da Prefeitura de Vitória (QualificaVix, com o Senac ES e o SENAI ES), lidas do portal Vix Cursos, sem Claude (28/11/2026). |
 
-### Leituras no Chrome (texto gravado no Chrome, passado à base no GitHub) (8)
+### Leituras no Chrome (texto gravado no Chrome, passado à base no GitHub) (9)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -189,6 +190,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senac_pr_navegador.py` | diária (3b): `navegador/senac_pr.js` em https://www.pr.senac.br/busca/?p=psg |  | Turmas com vagas do Programa Senac de Gratuidade (PSG) do Senac Paraná, lidas no Chrome do responsável. Sem Claude: este script só passa para a base o que a leitura… |
 | `senac_rj_navegador.py` | diária (3b): `navegador/senac_rj.js` em https://www.rj.senac.br/curso-tecnico-gratuito/turmas |  | Turmas dos cursos técnicos gratuitos do Senac RJ com o Governo do Estado (PROPAG), lidas no Chrome do responsável. Sem Claude: este script só passa para a base o que… |
 | `senac_sp_navegador.py` | diária (3b): `navegador/senac_sp.js` em https://www.sp.senac.br/bolsas-de-estudo |  | Turmas com bolsa integral do Senac São Paulo (Programa Senac de Gratuidade), lidas no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
+| `senai_df_navegador.py` | semanal (segundas): `navegador/senai_df.js` em https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php; também em Cursos do dia |  | Cursos gratuitos do SENAI DF (Gratuidade Regimental, Edital 01/2027), da lista do site lida no Chrome. Sem Claude: este script só passa para a base o que a leitura no… |
 | `senai_sp_navegador.py` | diária (3b): `navegador/senai_sp.js` em https://www.sp.senai.br/cursos/cursos-livres/0?gratuito=1 |  | Turmas dos cursos livres gratuitos do SENAI-SP (Gratuidade Regimental), lidas no Chrome do responsável. Sem Claude: este script só passa para a base o que a leitura… |
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
@@ -228,10 +230,10 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Lista | Quantas |
 |---|---|
-| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 107 |
-| Vigias (`vigiar.py`, lista `VIGIAS`) | 54 |
-| Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 14 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 66 |
+| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 133 |
+| Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
+| Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 76 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 28 |
 

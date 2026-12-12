@@ -155,7 +155,7 @@
    "regiao": "Distrito Federal",
    "cidade": "",
    "entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
-   "nota": "O site sistemafibra.org.br não responde ao GitHub. Os editais estão em https://www.sistemafibra.org.br/senai/editais/gratuidade/edital-gratuidade (um por trimestre; o PDF tem a lista de turmas nos Anexos I e II). Edital 01/2027 (inscrições de 17/11/2026 a 15/03/2027) já criado a 27/11/2026 como curso geral. Quando sair o edital seguinte (02/2027), criar outro curso geral com as frases do novo edital e fechar o anterior. Regra M12: contar as linhas Escola/Turno de todas as tabelas de cursos (a 27/11: 260 em 80 cursos) e escrever em «Turmas abertas (cartão geral)» e «Turmas contadas em» do C-6cbf89e6."
+   "nota": "O site sistemafibra.org.br não responde ao GitHub. Desde 12/12/2026 os 80 cursos do Edital 01/2027 estão um por linha e a lista é lida no Chrome às segundas, na tarefa semanal dos Senar (scripts/navegador/senai_df.js + senai_df_navegador.py): cursos novos entram, os que saem ficam Encerrados. Aqui só falta ver os editais em https://www.sistemafibra.org.br/senai/editais/gratuidade/edital-gratuidade (um por trimestre): quando sair o 02/2027, avisar, para mudar o sufixo do título, o prazo e a evidência em senai_df_navegador.py."
   },
   {
    "nome": "Senac EAD – Programa Senac de Gratuidade (cursos a distância, vagas por estado)",

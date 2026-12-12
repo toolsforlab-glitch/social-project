@@ -1,0 +1,341 @@
+#LIDO|2026-12-12|https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
+C|7257|Qualificação Profissional|Administrador de Banco de Dados|Projetar, modelar e implementar bancos de dados relacionais, utilizando Sistemas de Gerenciamento (SGBDs) e a linguagem SQL para consulta e manipulação de dados.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
+T|7257|Senai Gama|Noturno|200
+T|7257|Senai Gama|Vespertino|200
+T|7257|Senai Gama|Matutino|200
+T|7257|Senai Brasília|Noturno|200
+T|7257|Senai Taguatinga|Matutino|200
+T|7257|Senai Taguatinga|Noturno|200
+T|7257|Senai Taguatinga|Vespertino|200
+C|7052|Qualificação Profissional|Almoxarife|Recepcionar, conferir e armazenar produtos e materiais em almoxarifados, armazéns, silos e depósitos. Fazer os lançamentos da movimentação de entradas e saídas e controlar os estoques. Distribuir produtos e materiais. Organizar o almoxarifado para facilitar a movimentação dos itens armazenados e a armazenar.|Idade mínima de 16 anos completos. Ensino Fundamental completo. Ter acesso à Internet com conexão de, no mínimo, 1 Mbps. Ter acesso ao pacote office, Word, Excel, PowerPoint ou ferramentas correlatas.
+T|7052|Senai Brasília|Online|200
+T|7052|Senai Gama|Online|200
+T|7052|Senai Sobradinho|Online|200
+T|7052|Senai Taguatinga|Online|200
+C|7297|Qualificação Profissional|Armador de Estrutura de Concreto Armado|Confeccionar armações em aço para estruturas de concreto, considerando os padrões, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos.
+T|7297|Senai Taguatinga|Vespertino|200
+C|7053|Qualificação Profissional|Assistente Administrativo|Executar trabalhos pertinentes às áreas administrativas de indústrias e de departamentos comerciais de acordo com a legislação vigente, procedimentos internos, normas técnicas, ambientais, de qualidade e de segurança e saúde no trabalho.|Ter concluído o Ensino Fundamental. Ter no mínimo 14 anos completos. Ter acesso à Internet com conexão de, no mínimo, 1 Mbps. Ter acesso ao pacote office, Word, Excel e PowerPoint.
+T|7053|Senai Brasília|Online|250
+T|7053|Senai Gama|Online|250
+T|7053|Senai Sobradinho|Online|250
+T|7053|Senai Taguatinga|Online|250
+C|6499|Qualificação Profissional|Assistente de Contabilidade|Organizar documentos e efetuar sua classificação contábil. Gerar lançamentos contábeis, auxiliar na apuração dos impostos, conciliar contas e preenchimento de guias de recolhimento e de solicitações junto a órgãos do governo. Emitir notas de venda e de transferência entre outras. Realizar o arquivo de documentos.|Idade mínima: 16 anos. Ensino Fundamental Completo. Ter conhecimento básico em Informática. Ter acesso à internet.
+T|6499|Senai Brasília|Online|160
+T|6499|Senai Gama|Online|160
+T|6499|Senai Sobradinho|Online|160
+T|6499|Senai Taguatinga|Online|160
+C|6419|Qualificação Profissional|Assistente de Controle de Qualidade|Realizar controle do processo de qualidade, aplicando as ferramentas da qualidade, seguindo procedimentos de trabalho e normas da qualidade, saúde, segurança e meio ambiente. Aplicar normas técnicas na implantação de programas de qualidade conforme padrões específicos definidos.|Idade mínima: 16 anos. Ensino Fundamental Completo. Ter conhecimento básico em Informática. Ter acesso à internet.
+T|6419|Senai Brasília|Online|180
+T|6419|Senai Gama|Online|180
+T|6419|Senai Sobradinho|Online|180
+T|6419|Senai Taguatinga|Online|180
+C|7280|Qualificação Profissional|Assistente de Instrumentação Industrial|O profissional qualificado está apto a auxiliar no suporte, montagem, medição e análise de circuitos eletroeletrônicos e sistemas de medição e controle aplicados a processos industriais, utilizando tecnologias habilitadoras da Indústria 4.0 e cumprindo normas técnicas, de qualidade, saúde, segurança e sustentabilidade.|Escolaridade Mínima: Ensino Fundamental Completo. Idade Mínima: 16 anos completos.
+T|7280|Senai Brasília|Online|220
+T|7280|Senai Gama|Online|220
+T|7280|Senai Sobradinho|Online|220
+T|7280|Senai Taguatinga|Online|220
+C|6500|Qualificação Profissional|Assistente de Operações Logísticas|O curso de Assistente de Operações Logísticas visa qualificar profissionais capazes de planejar e executar atividades conexas à logística no processo produtivo de uma indústria, utilizando as metodologias e tecnologias.|Obedecer ao limite de vagas disponíveis: Ter acesso à internet. Idade mínima: 16 anos completos. Preferencialmente que tenha concluído um curso de aperfeiçoamento na área de logística. Escolaridade mínima: Ensino fundamental completo.
+T|6500|Senai Brasília|Online|166
+T|6500|Senai Gama|Online|166
+T|6500|Senai Sobradinho|Online|166
+T|6500|Senai Taguatinga|Online|166
+C|5949|Qualificação Profissional|Assistente de Projetos|O Assistente de projetos em sua competência geral deverá ser capaz de apoiar na gestão de projetos e na coordenação de equipes em atividades correlatas, no nível operacional, utilizando ferramentas tecnológicas e de gestão, seguindo Legislação e Normas da Qualidade, Saúde e Segurança, Meio Ambiente e Proteção de Dados|Idade mínima: 16 anos completos; Ensino Fundamental Completo.
+T|5949|Senai Taguatinga|Online|160
+C|6410|Qualificação Profissional|Assistente de Recursos Humanos|O desenho curricular nacional da Qualificação Profissional em Assistente de Recursos Humanos é a concepção da oferta formativa que deve propiciar o desenvolvimento das competências identificadas no perfil profissional. Trata-se de uma decodificação de informações do mundo do trabalho para o mundo da educação, traduzindo-se pedagogicamente as competências do perfil profissional da Qualificação Profissional em capacidades técnicas, sociais, organizativas e metodológicas.|Idade mínima: 16 anos. Ensino Fundamental Completo. Ter conhecimento básico em Informática. Ter acesso à internet.
+T|6410|Senai Brasília|Online|160
+T|6410|Senai Gama|Online|160
+T|6410|Senai Sobradinho|Online|160
+T|6410|Senai Taguatinga|Online|160
+C|5525|Qualificação Profissional|Auxiliar de Manutenção Eletrônica|Executar montagem e reparos nos circuitos eletrônicos, por meio de instrumentos, ferramentas, procedimentos e métodos, de acordo com normas técnicas e de segurança do trabalho e dar suporte em áreas afins no que tange a eletrônica.|Ensino Fundamental II completo . A partir de 18 anos.
+T|5525|Senai Taguatinga|Vespertino|200
+C|7294|Qualificação Profissional|Carpinteiro de Obras|Preparar madeiras e construir sistemas de formas e estruturas de madeira para edificações, considerando os padrões, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 18 anos.
+T|7294|Senai Taguatinga|Matutino|200
+C|7263|Qualificação Profissional|Comprador|Executar atividades relacionadas ao processo de compras, utilizando ferramentas tecnológicas e de gestão, seguindo procedimentos internos, legislação e normas aplicáveis à Qualidade, Saúde e Segurança, Meio Ambiente e Proteção de Dados.|Ter concluído 1º ano do Ensino Médio. Idade mínima: 18 anos.
+T|7263|Senai Gama|Matutino|200
+T|7263|Senai Taguatinga|Noturno|200
+C|7178|Qualificação Profissional|Confeiteiro|Formar profissionais capacitados para planejar a produção e fabricar diversos tipos de bolos, tortas, sobremesas, doces, salgados, bolachas, biscoitos, recheios, coberturas e similares em conformidade com as normas e procedimentos técnicos e de qualidade, segurança do trabalho e dos alimentos, higiene, saúde e preservação ambiental.|6º ano do Ensino Fundamental. Idade mínima: 16 anos.
+T|7178|Senai Gama|Noturno|220
+T|7178|Senai Gama|Noturno|220
+T|7178|Senai Gama|Vespertino|220
+T|7178|Senai Gama|Matutino|220
+T|7178|Senai Taguatinga|Noturno|220
+T|7178|Senai Taguatinga|Noturno|220
+T|7178|Senai Taguatinga|Vespertino|220
+T|7178|Senai Taguatinga|Matutino|220
+C|6086|Qualificação Profissional|Construtor de Alvenaria|Construir alvenarias com e sem função estrutural, considerando os padrões, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 18 anos.
+T|6086|Senai Taguatinga|Matutino|200
+T|6086|Senai Taguatinga|Vespertino|200
+C|6501|Qualificação Profissional|Controlador e Programador de Produção|Realizar a programação e manutenção logística de uma linha de produção, preservando os requisitos de qualidade e consumo, de acordo com normas, padrões e especificações de produtos e/ou serviços|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
+T|6501|Senai Brasília|Online|160
+T|6501|Senai Gama|Online|160
+T|6501|Senai Sobradinho|Online|160
+T|6501|Senai Taguatinga|Online|160
+C|7292|Qualificação Profissional|Desenhista Técnico de Edificações|Produzir desenhos para projetos de edificações (planta baixa, corte, fachada, planta de situação, implantação e cobertura), considerando os padrões, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos.
+T|7292|Senai Taguatinga|Matutino|200
+T|7292|Senai Taguatinga|Noturno|200
+T|7292|Senai Taguatinga|Vespertino|200
+C|7281|Qualificação Profissional|Desenvolvedor de Jogos Digitais 2D|Desenvolvem sistemas e aplicações, determinando interfaces interativas, critérios ergonômicos de navegação, montagem da estrutura de banco de dados, codificação, testes de programas, aplicativos e suas funcionalidades; projetam, implantam e realizam manutenção de sites, sistemas e aplicações; selecionam recursos de desenvolvimento de sistemas e aplicações, participando da seleção de metodologias de desenvolvimento de sistemas, de linguagem de programação, de tecnologia e de ferramentas de desenvolvimento; planejam etapas e ações de trabalho.|Idade Mínima: 16 anos completos. Escolaridade Mínima: Ensino Fundamental Completo.
+T|7281|Senai Brasília|Online|256
+T|7281|Senai Gama|Online|256
+T|7281|Senai Sobradinho|Online|256
+T|7281|Senai Taguatinga|Online|256
+C|7285|Qualificação Profissional|Desenvolvedor de Sistemas Júnior|Desenvolvem sistemas e aplicações, determinando interfaces interativas, critérios ergonômicos de navegação, montagem da estrutura de banco de dados, codificação, testes de programas, aplicativos e suas funcionalidades; projetam, implantam e realizam manutenção de sites, sistemas e aplicações; selecionam recursos de desenvolvimento de sistemas e aplicações, participando da seleção de metodologias de desenvolvimento de sistemas, de linguagem de programação, de tecnologia e de ferramentas de desenvolvimento; planejam etapas e ações de trabalho.|Idade Mínima: 16 anos completos. Escolaridade Mínima: Ensino Fundamental Completo.
+T|7285|Senai Brasília|Online|250
+T|7285|Senai Gama|Online|250
+T|7285|Senai Sobradinho|Online|250
+T|7285|Senai Taguatinga|Online|250
+C|3472|Qualificação Profissional|Desenvolvedor Front-End|Desenvolver capacidades básicas, técnicas e socioemocionais para produzir Interfaces para internet, de acordo com metodologia e padrões de qualidade, usabilidade, interatividade, robustez, acessibilidade e segurança da informação.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
+T|3472|Senai Brasília|Noturno|200
+T|3472|Senai Gama|Matutino|200
+T|3472|Senai Gama|Vespertino|200
+T|3472|Senai Gama|Noturno|200
+T|3472|Senai Taguatinga|Vespertino|200
+T|3472|Senai Taguatinga|Matutino|200
+T|3472|Senai Taguatinga|Noturno|200
+C|7290|Qualificação Profissional|Desenvolvedor Mobile Multiplataforma|O egresso do curso de Desenvolvedor Mobile Multiplataforma com Flutter deve ser capaz de produzir interfaces e desenvolver funcionalidades aplicadas a dispositivos móveis multiplataformas (Android e IOS), considerando as boas práticas de mercado, bem como normas, padrões e requisitos técnicos, de qualidade, saúde e segurança e de sustentabilidade.|Ter concluído o ensino fundamental. Ter, no mínimo, 16 anos. Ter acesso à Internet com conexão de, no mínimo, 10 Mbps.
+T|7290|Senai Brasília|Online|428
+T|7290|Senai Gama|Online|428
+T|7290|Senai Sobradinho|Online|428
+T|7290|Senai Taguatinga|Online|428
+C|6867|Qualificação Profissional|Desenvolvedor Python|Desenvolver capacidades básicas, técnicas e socioemocionais referentes ao desenvolvimento utilizando a linguagem Python.|Noções de Informática. Ensino médio completo ou cursando. Idade mínima: 16 anos.
+T|6867|Senai Brasília|Noturno|200
+T|6867|Senai Gama|Vespertino|200
+T|6867|Senai Gama|Noturno|200
+T|6867|Senai Gama|Matutino|200
+T|6867|Senai Taguatinga|Matutino|200
+T|6867|Senai Taguatinga|Vespertino|200
+T|6867|Senai Taguatinga|Noturno|200
+C|5182|Qualificação Profissional|Design Gráfico Criativo|Projetar produtos gráficos inovadores em suportes variados; desenvolvimento de layouts de embalagem; brinquedos e brindes em suportes gráficos; artigos gráficos personalizados para eventos (festas); peças gráficas promocionais (cartaz, banner, folder); peças promocionais digitais (banner digital, mídias sociais); equipamentos e aplicativos gráficos específicos de design gráfico (Adobe Ilustrator, Adobe Photoshop); aplicar técnicas de criatividade; perceber e entender as demandas mercadológicas; aplicar as técnicas gráficas observando tecnologias de produção; montagem de portfólio.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática.
+T|5182|Senai Brasília|Noturno|200
+T|5182|Senai Gama|Matutino|200
+T|5182|Senai Gama|Vespertino|200
+T|5182|Senai Taguatinga|Vespertino|200
+T|5182|Senai Taguatinga|Noturno|200
+T|5182|Senai Taguatinga|Online|200
+T|5182|Senai Taguatinga|Matutino|200
+C|5921|Qualificação Profissional|Design Gráfico Editorial|Diagramar e confeccionar layouts de impressos Editoriais (livro técnico; revista); utilizando técnicas de desenho artístico e publicitário, equipamentos e aplicativos gráficos específicos de informática, diagramar obedecendo a normas técnicas gráficas observando tecnologias de produção: pré-impressão, impressão e pós-impressão, dentro dos padrões de qualidade, segurança física, patrimonial e ambiental, adaptando ou readaptando os itens necessários ao acompanhamento e gestão do processo produtivo.|Ensino fundamental completo; Idade: Mínima de 16 anos; Operador de Microcomputador (Demonstrar conhecimento em Windows e Pacote Office básico)
+T|5921|Senai Brasília|Noturno|200
+T|5921|Senai Brasília|Noturno|200
+T|5921|Senai Gama|Matutino|200
+T|5921|Senai Gama|Vespertino|200
+T|5921|Senai Taguatinga|Vespertino|200
+T|5921|Senai Taguatinga|Matutino|200
+T|5921|Senai Taguatinga|Noturno|200
+T|5921|Senai Taguatinga|Noturno|200
+C|6280|Qualificação Profissional|Eletricista de Instalações Prediais|Executar e manter as instalações elétricas em edificações atendendo aos requisitos técnicos, de qualidade, de saúde, higiene e segurança, e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 18 anos.
+T|6280|Senai Gama|Noturno|200
+T|6280|Senai Gama|Vespertino|200
+T|6280|Senai Gama|Matutino|200
+T|6280|Senai Gama|Matutino|200
+T|6280|Senai Gama|Vespertino|200
+T|6280|Senai Sobradinho|Noturno|200
+T|6280|Senai Taguatinga|Matutino|200
+T|6280|Senai Taguatinga|Noturno|200
+T|6280|Senai Taguatinga|Vespertino|200
+T|6280|Senai Taguatinga|Vespertino|200
+T|6280|Senai Taguatinga|Matutino|200
+C|7318|Qualificação Profissional|Eletricista de Sistemas Eletroeletrônicos Veiculares|Realizar a manutenção dos sistemas eletroeletrônicos veiculares, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto.
+T|7318|Senai Taguatinga|Noturno|200
+T|7318|Senai Taguatinga|Noturno|200
+T|7318|Senai Taguatinga|Vespertino|200
+T|7318|Senai Taguatinga|Vespertino|200
+C|5345|Qualificação Profissional|Eletricista Industrial|Executar trabalhos de montagem e manutenção de instalações elétricas em baixa tensão, e de sistemas elétricos de máquinas e equipamentos, interpretando esquemas e diagramas, realizando levantamento de cargas, montagem de quadro de distribuição e de comando, instalação de dispositivos, componentes e materiais, e programando controladores lógicos, de acordo com normas técnicas, ambientais, de qualidade e de segurança e saúde no trabalho.|Idade 18 anos completos;ter concluído 6ª série do Ensino Fundamental;acesso à Internet;curso/conhecimento em instalações residências ou prediais.
+T|5345|Senai Gama|Matutino|220
+T|5345|Senai Gama|Vespertino|220
+T|5345|Senai Sobradinho|Vespertino|220
+T|5345|Senai Taguatinga|Vespertino|220
+C|7330|Qualificação Profissional|Eletromecânico de Freio, Suspensão e Direção de Veículos Leves|Realizar a manutenção dos sistemas de freios, suspensão e direção, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos . Ensino fundamental incompleto.
+T|7330|Senai Taguatinga|Vespertino|200
+T|7330|Senai Taguatinga|Vespertino|200
+T|7330|Senai Taguatinga|Noturno|200
+T|7330|Senai Taguatinga|Noturno|200
+C|7287|Qualificação Profissional|Eletromecânico de Motocicletas|Executar serviços de manutenção em sistemas mecânicos e eletroeletrônicos de motocicletas, atendendo normas e padrões técnicos, de qualidade, saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto .
+T|7287|Senai Gama|Noturno|260
+C|7264|Qualificação Profissional|Eletromecânico de Motores de Combustão Interna|Realizar a manutenção dos sistemas de motores de combustão interna, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto.
+T|7264|Senai Gama|Vespertino|200
+T|7264|Senai Taguatinga|Noturno|200
+T|7264|Senai Taguatinga|Vespertino|200
+T|7264|Senai Taguatinga|Noturno|200
+T|7264|Senai Taguatinga|Vespertino|200
+C|5530|Qualificação Profissional|Encarregado de Projetos e Custos da Construção Civil|Elaborar orçamento de obras por meio de custos, matemática financeira, aplicativos computacionais, aliada à visão sistêmica de projetos de construção civil, considerando normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído o ensino médio. Ter, no mínimo, 18 anos.
+T|5530|Senai Taguatinga|Matutino|200
+T|5530|Senai Taguatinga|Online|200
+T|5530|Senai Taguatinga|Vespertino|200
+C|4953|Qualificação Profissional|Instalador Hidráulico|Operacionalizar projetos de instalação de tubulações. Definir traçados e dimensionar tubulações. Especificar, quantificar e inspecionar materiais, além de preparar locais para instalações e realizar pré-montagem operacionais de pressão de fluídos e testes de estanqueidade. Proteger instalações e fazer manutenção em equipamentos e acessórios.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental; Ter, no mínimo, 18 anos.
+T|4953|Senai Taguatinga|Noturno|200
+T|4953|Senai Taguatinga|Vespertino|200
+C|4632|Qualificação Profissional|Marceneiro de Móveis Planejados|Confeccionar móveis sob medida pelo esboço, interpretar projetos, conhecer ferramentas de projetos de ambientes e moveis planejados respeitando procedimentos e normas técnicas, ambientais, de qualidade, de saúde e de segurança.|Ter concluído o 6º ano do Ensino Fundamental. Idade mínima: 18 anos.
+T|4632|Senai Taguatinga|Vespertino|200
+T|4632|Senai Taguatinga|Noturno|200
+T|4632|Senai Taguatinga|Matutino|200
+C|7324|Qualificação Profissional|Mecânico de Climatização Residencial|Instalar e assegurar o funcionamento de sistemas de climatização residencial, seguindo legislação e normas técnicas, ambientais, de saúde e segurança no trabalho vigentes, utilizando as tecnologias inovadoras disponíveis e as boas práticas.|Ensino fundamental completo. Idade mínima de 18 anos.
+T|7324|Senai Gama|Vespertino|220
+T|7324|Senai Taguatinga|Noturno|220
+T|7324|Senai Taguatinga|Noturno|220
+T|7324|Senai Taguatinga|Vespertino|220
+T|7324|Senai Taguatinga|Vespertino|220
+C|3349|Qualificação Profissional|Mecânico de Manutenção em Motocicletas|Realizar a manutenção de sistemas mecânicos e eletroeletrônicos de motocicletas, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
+T|3349|Senai Gama|Noturno|280
+T|3349|Senai Gama|Vespertino|280
+C|7267|Qualificação Profissional|Mecânico de Refrigeração Residencial|Desenvolver as capacidades básicas, técnicas e socioemocionais para assegurar o funcionamento dos sistemas de refrigeração residencial, seguindo legislação e normas técnicas vigentes, na esfera ambiental, da saúde e da segurança no trabalho, utilizando as tecnologias inovadoras disponíveis e as boas práticas aplicadas ao segmento profissional e compatíveis com a Indústria 4.0 .|Ensino Fundamental completo. Idade mínima de 18 anos.
+T|7267|Senai Gama|Vespertino|220
+T|7267|Senai Gama|Vespertino|220
+T|7267|Senai Gama|Noturno|220
+T|7267|Senai Taguatinga|Noturno|220
+T|7267|Senai Taguatinga|Vespertino|220
+T|7267|Senai Taguatinga|Vespertino|220
+T|7267|Senai Taguatinga|Noturno|220
+C|7165|Qualificação Profissional|Montador de Sistemas de Construção a Seco|Instalar sistemas de construção a seco, considerando os padrões, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 18 anos.
+T|7165|Senai Taguatinga|Vespertino|200
+T|7165|Senai Taguatinga|Matutino|200
+C|6315|Qualificação Profissional|Montador e Reparador de Computadores|Realizar manutenção em computadores. Documentar, montar, instalar, reparar e configurar computadores e dispositivos de hardware (periféricos). Identificar, instalar e configurar sistemas operacionais e software aplicativos.|Informática básica. Idade mínima 16 anos. Ensino Médio Incompleto.
+T|6315|Senai Gama|Noturno|230
+T|6315|Senai Gama|Vespertino|230
+T|6315|Senai Gama|Matutino|230
+T|6315|Senai Taguatinga|Matutino|230
+T|6315|Senai Taguatinga|Noturno|230
+T|6315|Senai Taguatinga|Vespertino|230
+C|6329|Qualificação Profissional|Operador de Computador com IA|Desenvolver capacidades básicas, técnicas e socioemocionais para operar sistema operacional, aplicativos de escritório, produtividade e colaboração, IA seguindo normas e políticas da informação e de respeito à propriedade intelectual.|Idade mínima 14 anos. Ensino Médio Incompleto. Informática Básica.
+T|6329|Senai Brasília|Noturno|230
+T|6329|Senai Gama|Matutino|230
+T|6329|Senai Gama|Vespertino|230
+T|6329|Senai Gama|Noturno|230
+T|6329|Senai Taguatinga|Vespertino|230
+T|6329|Senai Taguatinga|Matutino|230
+T|6329|Senai Taguatinga|Noturno|230
+C|7335|Qualificação Profissional|Operador de Telemarketing|O desenho curricular nacional da Qualificação Profissional em Operador de Telemarketing é a concepção da oferta formativa que deve propiciar o desenvolvimento das competências identificadas no perfil profissional. Trata-se de uma decodificação de informações do mundo do trabalho para o mundo da educação, traduzindo-se pedagogicamente as competências do perfil profissional da Qualificação Profissional em capacidades técnicas, sociais, organizativas e metodológicas.|Ter concluído o ensino médio (para oferta subsequente) ou comprovar matrícula no ensino médio (para matrícula concomitante). Ter acesso à Internet. Ter acesso ao pacote office, Word, Excel e PowerPoint. Ter acesso ao programa gravação de vídeo.
+T|7335|Senai Brasília|Online|160
+T|7335|Senai Gama|Online|160
+T|7335|Senai Sobradinho|Online|160
+T|7335|Senai Taguatinga|Online|160
+C|6096|Qualificação Profissional|Padeiro|Planejar a produção e preparar massas de pão e similares. Fazer pães de massas salgadas, doces e semi-doces. Redigir documentos, tais como, requisição de materiais registros de saída de materiais e relatórios de produção. Trabalhar em conformidade com as normas e procedimentos técnicos e de qualidade, segurança, higiene, saúde e preservação ambiental. Realizar tarefas observando a segurança e a saúde do seu trabalho para prevenir acidentes e doenças ocupacionais.|Idade mínima: 16 anos. Ter conhecimentos básicos em informática. Ensino fundamental completo.
+T|6096|Senai Gama|Matutino|220
+T|6096|Senai Gama|Noturno|220
+T|6096|Senai Gama|Vespertino|220
+T|6096|Senai Gama|Matutino|220
+T|6096|Senai Taguatinga|Noturno|220
+T|6096|Senai Taguatinga|Matutino|220
+T|6096|Senai Taguatinga|Noturno|220
+C|6250|Qualificação Profissional|Projetista Moveleiro|Elaborar projetos de móveis planejados, utilizando os softwares SketchUp e Promob, aplicando normas técnicas, ergonomia, estética e viabilidade de produção.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos. Conhecimento Básico em Informática. Acesso a internet.
+T|6250|Senai Taguatinga|Noturno|200
+T|6250|Senai Taguatinga|Vespertino|200
+C|7305|Qualificação Profissional|Soldador Eletrodo Revestido|Soldar chapas e tubulações de aço carbono pela utilização de processo Eletrodo Revestido, cumprindo os procedimentos e normas técnicas, de saúde, de segurança e meio ambiente.|Ensino fundamental completo. Idade mínima: 18 anos.
+T|7305|Senai Gama|Noturno|200
+C|6534|Qualificação Profissional|Torneiro Mecânico|Executar os processos de usinagem em tornos mecânicos, respeitando procedimentos e normas técnicas, de qualidade, de saúde e segurança, e de meio ambiente.|Idade mínima de 16 anos; Ensino Fundamental incompleto; Conhecimento básico em em Manutenção de Máquinas e Informática
+T|6534|Senai Gama|Vespertino|240
+C|6929|Aperfeiçoamento/Especialização Profissional|Administrador de Sistemas 1 com Red Hat|Administrar sistemas Red Hat Enterprise Linux, gerenciando arquivos, usuários, serviços (systemd), acesso remoto (SSH) e software (DNF), demonstrando competência nos principais conceitos de linha de comando e ferramentas de nível empresarial.|Idade mínima 16 anos. Ensino Médio incompleto.Familiaridade básica com sistemas computacionais como usuário. (Não é necessário experiência prévia em Linux).
+T|6929|Senai Sobradinho|Online|40
+C|7254|Aperfeiçoamento/Especialização Profissional|Análise de Vibração|Desenvolver capacidades técnicas e socioemocionais para executar o monitoramento da condição de máquinas rotativas industriais por análise de vibração em nível global, atendendo normas e padrões técnicos, de qualidade, saúde e segurança e de meio ambiente.|Escolaridade mínima: Ensino Fundamental (a partir do 6º ano). Idade mínima: 18 anos.
+T|7254|Senai Gama|Vespertino|36
+C|7123|Aperfeiçoamento/Especialização Profissional|AWS Generative AI Foundations|Aplicar fundamentos de inteligência artificial generativa em ambiente de nuvem AWS, configurando modelos de base e técnicas de engenharia de prompt seguindo princípios de IA responsável.|Conhecimentos básicos de computação em nuvem (equivalente ao AWS Cloud Foundations).
+T|7123|Senai Sobradinho|Online|20
+C|7248|Aperfeiçoamento/Especialização Profissional|Camisaria|Executar a modelagem, corte e costura sob medida de camisa seguindo padrões de qualidade e sustentabilidade da empresa, normas técnicas e regulamentadoras aplicáveis à ocupação.|Ensino Fundamental incompleto. Idade mínima: 16 anos.
+T|7248|Senai Gama|Noturno|60
+C|7253|Aperfeiçoamento/Especialização Profissional|Costura – Acabamentos Finos|Executar acabamentos finos na costura de produtos em tecido malha e tecido plano, respeitando procedimentos e normas técnicas de qualidade, produtividade, saúde e segurança do trabalho.|Ter conhecimentos ou experiências anteriores na área de Costura, adquiridos em outros cursos, no trabalho e ou em outros meios informais. Ensino Fundamental completo. Idade mínima: 16 anos.
+T|7253|Senai Taguatinga|Matutino|60
+C|7249|Aperfeiçoamento/Especialização Profissional|Costura Criativa|Planejar e confeccionar acessórios e artigos decorativos em tecido, aplicando técnicas de corte, montagem, estruturação e finalização profissional, seguindo padrões de qualidade e estética.|Ensino fundamental – anos iniciais (5º ano) concluído. Idade mínima: 16 anos.
+T|7249|Senai Gama|Vespertino|60
+C|7108|Aperfeiçoamento/Especialização Profissional|Criação e Edição com Adobe Photoshop|Construir e manipular ilustraçõe bitmaps e realizar composições, utilizando diversas técnicas e materiais, bem como softwares específicos observando procedimentos técnicos e padrões de qualidade da empresa.|Idade mínima: 16 anos . Ter conhecimentos básicos em informática . Ensino fundamental completo.
+T|7108|Senai Brasília|Noturno|60
+T|7108|Senai Taguatinga|Noturno|60
+T|7108|Senai Taguatinga|Matutino|60
+C|7109|Aperfeiçoamento/Especialização Profissional|Diagramação com Adobe InDesign|Proporcionar a aquisição de capacidades técnicas relativas à utilização de recursos computacionais para criação e diagramação de diferentes projetos gráficos editoriais tendo em vista mídias impressas e digitais, bem como o desenvolvimento de capacidades sociais, organizativas e metodológicas adequadas a diferentes situações profissionais|Idade mínima: 16 anos. Ter conhecimentos básicos em informática. Ensino fundamental completo.
+T|7109|Senai Brasília|Noturno|60
+T|7109|Senai Taguatinga|Matutino|60
+T|7109|Senai Taguatinga|Vespertino|60
+C|7110|Aperfeiçoamento/Especialização Profissional|Dimensionamento de Instalações Elétricas Prediais|Planejar serviços elétricos, realizar instalação de distribuição de alta e baixa tensão. Montar e reparar instalações elétricas e equipamentos auxiliares em residências, estabelecimentos industriais, comerciais e de serviços. Instalar e reparar equipamentos de iluminação de cenários ou palcos.|Conhecimento em Eletricidade Predial; Ensino fundamental completo; Idade: Acima de 18 anos.
+T|7110|Senai Brasília|Noturno|40
+T|7110|Senai Gama|Vespertino|40
+T|7110|Senai Gama|Noturno|40
+T|7110|Senai Taguatinga|Matutino|40
+T|7110|Senai Taguatinga|Vespertino|40
+C|7272|Aperfeiçoamento/Especialização Profissional|Dimensionamento de Sistemas Hidráulicos Industriais|Dimensionar componentes de sistemas hidráulicos industriais (atuadores, bomba, válvulas, tubulações e reservatório) a partir dos requisitos de força, velocidade e ciclo da máquina, validando o circuito por simulação e ensaio, conforme normas técnicas e de segurança.|Idade mínima de 18 anos, ensino fundamental completo e noções de hidráulica industrial.
+T|7272|Senai Gama|Noturno|36
+C|5913|Aperfeiçoamento/Especialização Profissional|Estamparia Digital|Construir ilustrações e realizar composições, utilizando diversas técnicas e materiais, bem como softwares específicos observando procedimentos técnicos e padrões de qualidade da empresa.|Idade mínima: 16 anos. Ter conhecimentos básicos em informática. Ensino fundamental completo.
+T|5913|Senai Taguatinga|Noturno|60
+T|5913|Senai Taguatinga|Vespertino|60
+C|6512|Aperfeiçoamento/Especialização Profissional|Fabricação de Ovos de Páscoa|Desenvolver as capacidades técnicas e socioemocionais requeridas para a elaboração de diferentes tipos de ovos de Páscoa, considerando padrões técnicos, de qualidade e as boas práticas de fabricação, seja para fins profissionais. Aperfeiçoar competências profissionais de pessoas que atuam ou pretendem atuar nos segmentos de chocolateria.|Idade mínima: 16 anos. Ensino fundamental completo. Ter realizado algum curso na área de alimentos (apresentar o certificado de conclusão comprovando)
+T|6512|Senai Gama|Vespertino|20
+T|6512|Senai Gama|Matutino|20
+T|6512|Senai Taguatinga|Vespertino|20
+T|6512|Senai Taguatinga|Noturno|20
+C|7111|Aperfeiçoamento/Especialização Profissional|Fechameno de Arquivo|Proporcionar a aquisição de capacidades técnicas relativas à utilização de recursos computacionais para o fechamento de arquivo, bem como o desenvolvimento de capacidades sociais, organizativas e metodológicas adequadas a diferentes situações profissionais.|Idade mínima: 16 anos . Ter conhecimentos básicos em informática. Ensino fundamental completo.
+T|7111|Senai Brasília|Noturno|60
+T|7111|Senai Taguatinga|Vespertino|60
+T|7111|Senai Taguatinga|Matutino|60
+C|7124|Aperfeiçoamento/Especialização Profissional|Fundamentos da Análise de Dados|Desenvolver capacidades técnicas e socioemocionais para a manipulação, transformação, organização e visualização de dados utilizando ferramentas de planilhas eletrônicas (Excel), SQL, ferramentas de Business Intelligence (Tableau) e programação em Python, a fim de extrair insights e apoiar a tomada de decisões.|Idade mínima 16 anos, ensino médio incompleto. Conhecimentos básicos em informática.
+T|7124|Senai Sobradinho|Online|30
+C|7125|Aperfeiçoamento/Especialização Profissional|Fundamentos de Cloud|Ampliar as competências dos profissionais que atuam no desenvolvimento de interfaces e funcionalidades para dispositivos móveis Android, de acordo com metodologia e padrão de qualidade, usabilidade, ergonomia, acessibilidade e segurança; Desenvolvimento de interfaces e funcionalidades para dispositivos móveis IOS, de acordo com metodologia e padrão de qualidade, usabilidade, ergonomia, acessibilidade e segurança; Desenvolvimento de interfaces e funcionalidades para dispositivos móveis Multiplataformas, de acordo com metodologia e padrão de qualidade, usabilidade, ergonomia, acessibilidade e segurança.|Ter concluído o curso de Qualificação Profissional Desenvolvedor Mobile ou curso Qualificação Profissional Programador Full-Stack ou Qualificação Profissional Programador Back-End ou o curso Técnico em Desenvolvimento para Web ou o curso Técnico em Desenvolvimento de Sistemas ou comprovar certificação ou experiência em programação mobile ou web.
+T|7125|Senai Sobradinho|Online|40
+C|7126|Aperfeiçoamento/Especialização Profissional|Fundamentos de Python 2|Desenvolver aplicações em Python utilizando o paradigma de Orientação a Objetos e ferramentas de gestão de módulos.|Conhecimentos básicos em Python (Python Essentials 1) ou lógica de programação.
+T|7126|Senai Sobradinho|Online|40
+C|7170|Aperfeiçoamento/Especialização Profissional|Fundamentos de Segurança Cibernética|Desenvolver capacidades básicas, técnicas e socioemocionais para identificar e mitigar ameaças cibernéticas, aplicando conceitos de inteligência de ameaças, segurança de rede e gerenciamento de riscos, a fim de proteger indivíduos e organizações contra ataques digitais, preparando o profissional para atuar em cargos de nível básico como Analista de Segurança Cibernética Júnior ou Técnico de Cibersegurança.|Conhecimento básico em redes de computadores e sistemas operacionais é recomendado.
+T|7170|Senai Sobradinho|Online|70
+C|7127|Aperfeiçoamento/Especialização Profissional|Fundamentos do Python 1|Desenvolver aplicações de software utilizando a linguagem Python, aplicando tipos de dados, estruturas de controle, listas e funções de acordo com as melhores práticas de programação.|Idade mínima 16 anos, ensino médio incompleto.
+T|7127|Senai Sobradinho|Online|30
+C|7282|Aperfeiçoamento/Especialização Profissional|Gestão de Estoques|Planejar e controlar estoques aplicando métodos de estocagem, cálculo de demanda, inventários e indicadores de desempenho.|Idade mínima de 16 anos e ensino fundamental completo.
+T|7282|Senai Gama|Noturno|24
+T|7282|Senai Taguatinga|Noturno|24
+C|7295|Aperfeiçoamento/Especialização Profissional|Gestão de Processos|Realizar a estruturação, identificação e padronização de processos da organização.|Idade mínima de 16 anos e ensino fundamental completo.
+T|7295|Senai Gama|Vespertino|24
+T|7295|Senai Taguatinga|Matutino|24
+C|7227|Aperfeiçoamento/Especialização Profissional|Gestão Financeira na Prática|Desenvolver capacidades técnicas e socioemocionais para organizar informações financeiras, realizar cálculos e controles simples, planejar recursos, analisar alternativas de crédito e consumo, calcular custos e preços e tomar decisões financeiras responsáveis em situações do cotidiano e do trabalho.|Cursando o 2º Ano do Ensino Médio ou ter concluído.
+T|7227|Senai Gama|Matutino|50
+T|7227|Senai Gama|Noturno|50
+T|7227|Senai Taguatinga|Noturno|50
+T|7227|Senai Taguatinga|Matutino|50
+C|7171|Aperfeiçoamento/Especialização Profissional|Hacker Ético|Executar testes de penetração e avaliações de vulnerabilidade em redes, aplicações e nuvem, seguindo preceitos éticos e metodologias de segurança ofensiva.|Conhecimentos prévios em Redes (CCNA) e Segurança Cibernética (CyberOps).
+T|7171|Senai Sobradinho|Online|70
+C|7114|Aperfeiçoamento/Especialização Profissional|Ilustração Digital com Adobe Illustrator|Utilização de software específico para realizar desenho vetorial e manipulação de imagens, bem como o desenvolvimento das capacidades sociais, organizativas e metodológicas adequadas a diferentes situações profissionais|Idade mínima: 16 anos . Ter conhecimentos básicos em informática . Ensino fundamental completo.
+T|7114|Senai Brasília|Noturno|60
+T|7114|Senai Taguatinga|Matutino|60
+T|7114|Senai Taguatinga|Noturno|60
+C|6944|Aperfeiçoamento/Especialização Profissional|Instalação de Carregador Elétrico Veicular (WALLBOX)|Executar processos de instalação e manutenção em sistemas elétricos prediais e instalar infraestrutura elétrica para Carregadores elétricos veiculares, seguindo procedimentos e Normas Técnicas, de Qualidade, de Segurança, Saúde e Sustentabilidade.|Ter concluído Ensino Fundamental. Ter, no mínimo, 18 anos. Conhecimentos de Eletricidade Predial.
+T|6944|Senai Gama|Matutino|8
+T|6944|Senai Gama|Noturno|8
+T|6944|Senai Gama|Vespertino|8
+T|6944|Senai Taguatinga|Vespertino|8
+T|6944|Senai Taguatinga|Matutino|8
+T|6944|Senai Taguatinga|Noturno|8
+C|7130|Aperfeiçoamento/Especialização Profissional|Linux Profissional 2 com Red Hat|Gerenciar e manter sistemas operacionais Linux Red Hat em nível profissional, configurando serviços de rede, automatizando tarefas, aplicando políticas de segurança e preparando-se para a certificação oficial.|Acesso à internet e computador com suporte aos requisitos mínimos para rodar o software VirtualBox. Noções básicas de redes. Noções básicas de sistemas operacionais (Linux). Noções básicas de comunicação Client-Server. Noções básicas de lógica de programação.
+T|7130|Senai Sobradinho|Online|40
+C|7298|Aperfeiçoamento/Especialização Profissional|Metodologias Ágeis: Melhorando a Produtividade e Resultados|Aplicar metodologias ágeis na gestão de projetos, processos e equipes de trabalho, utilizando frameworks, ferramentas e práticas colaborativas que favoreçam a melhoria contínua, a produtividade e a entrega de valor nas organizações.|Idade mínima: 16 anos; Escolaridade mínima: Ensino Fundamental Completo (recomendável Ensino Médio).
+T|7298|Senai Gama|Matutino|60
+T|7298|Senai Gama|Vespertino|60
+T|7298|Senai Taguatinga|Noturno|60
+T|7298|Senai Taguatinga|Matutino|60
+T|7298|Senai Taguatinga|Vespertino|60
+C|7252|Aperfeiçoamento/Especialização Profissional|Pacote Adobe para Design de Moda|Realizar coleções cápsula em Adobe Illustrator e Adobe Photoshop no que diz respeito a produtos de moda de acordo com procedimentos técnicos, normas ambientais e de segurança.|Conhecimentos relativos à modelagem plana e/ou costura. Informática intermediária. Estar cursando ou ter concluído curso técnico ou formação superior correlata à área (com comprovação de conhecimentos relativos ao mesmo). Idade mínima: 16 anos. Ensino Médio.
+T|7252|Senai Taguatinga|Noturno|60
+C|7308|Aperfeiçoamento/Especialização Profissional|Processo Eleitoral da CIPA|Elaborar e executar todas as etapas do processo eleitoral da CIPA, de modo a orientar, acompanhar e fiscalizar o processo, alinhado às boas práticas de saúde e segurança no trabalho.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos.
+T|7308|Senai Gama|Vespertino|12
+T|7308|Senai Gama|Noturno|12
+T|7308|Senai Taguatinga|Vespertino|12
+T|7308|Senai Taguatinga|Noturno|12
+C|6896|Aperfeiçoamento/Especialização Profissional|Produção de Portfólio Criativo|Conceber, esboçar, pesquisar, organizar, elaborar, diagramar, desenhar e executar leiaute, arte-final digital off e online e impressas, de portfólio criativo.|Ensino Fundamental II completo. Idade mínima: 16 anos. Informática Básica e conhecimentos prévios em design.
+T|6896|Senai Brasília|Noturno|80
+T|6896|Senai Brasília|Online|80
+T|6896|Senai Sobradinho|Online|80
+T|6896|Senai Taguatinga|Noturno|80
+T|6896|Senai Taguatinga|Vespertino|80
+C|7105|Aperfeiçoamento/Especialização Profissional|Produtividade e Liderança|Liderar equipes com alta produtividade, considerando metas de produção e as referências legais, normativas, éticas, humanas e organizacionais estabelecidas.|Cursando o 2º Ano do Ensino Médio ou ter concluído.
+T|7105|Senai Gama|Noturno|40
+C|6815|Aperfeiçoamento/Especialização Profissional|Projetos Elétricos com AutoCAD|Elaborar projetos elétricos de baixa tensão utilizando ferramentas de computação gráfica (CAD), interpretando normas e especificações técnicas.|Ensino fundamental completo
+T|6815|Senai Brasília|Noturno|40
+T|6815|Senai Gama|Noturno|40
+T|6815|Senai Taguatinga|Vespertino|40
+C|7276|Aperfeiçoamento/Especialização Profissional|Recursos Humanos: Legislação, Equipes e Carreiras|Aperfeiçoar os processos relacionados à legislação e práticas trabalhistas, considerando direitos, benefícios e obrigações e ainda ampliar as oportunidades de profissionais que já atuam ou pretendem atuar em Departamentos de Pessoal nas organizações.|Cursando, no mínimo, 2° ano do Ensino Médio. Idade mínima: 16 anos. É recomendado que o participante tenha conhecimentos básicos em informática, especialmente no uso de planilhas eletrônicas e sistemas de gestão. É desejável familiaridade com processos de recursos humanos
+T|7276|Senai Gama|Vespertino|80
+T|7276|Senai Gama|Matutino|80
+T|7276|Senai Taguatinga|Matutino|80
+T|7276|Senai Taguatinga|Vespertino|80
+C|7306|Aperfeiçoamento/Especialização Profissional|Técnicas Industriais de Manutenção em Rolamentos|Substituir e manter rolamentos de máquinas industriais, selecionando o rolamento pela designação, aplicando o método de montagem e desmontagem adequado, a lubrificação correta e a análise da causa de falha, conforme as recomendações do fabricante e as normas de segurança.|Idade mínima de 18 anos, ensino fundamental completo e formação ou experiência em manutenção mecânica.
+T|7306|Senai Gama|Vespertino|36
+C|7213|Aperfeiçoamento/Especialização Profissional|Tingimento Natural e Estamparia Botânica|Realizar tingimento de fibras e tecidos com corantes naturais e estamparia botânica, aplicando técnicas de mordentagem e fixação, com práticas de produção responsável e reaproveitamento de materiais.|Ensino fundamental – anos iniciais (5º ano) concluído. Idade mínima: 16 anos.
+T|7213|Senai Taguatinga|Vespertino|40
+C|7250|Aperfeiçoamento/Especialização Profissional|Trajes Juninos - Técnicas de Acabamento e Ornamentação|Executar acabamentos finos e ornamentação de figurinos juninos, operando máquinas de costura e aplicando elementos decorativos com foco na durabilidade e estética do espetáculo.|Ensino Fundamental incompleto. Idade mínima: 16 anos.
+T|7250|Senai Gama|Matutino|120
+T|7250|Senai Taguatinga|Vespertino|120
+C|5979|Aperfeiçoamento/Especialização Profissional|Uso e Operação de Drone|Executar pilotagem remota de drone e realizar manobras de decolagem, navegação, inspeção, cadastro regularização, homologação e pouso assegurando a segurança das pessoas, do patrimônio e do espaço aéreo, considerando os padrões, requisitos, normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído o ensino médio. Ter, no mínimo, 18 anos.
+T|5979|Senai Taguatinga|Vespertino|40
+T|5979|Senai Taguatinga|Matutino|40

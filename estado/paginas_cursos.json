@@ -56894,7 +56894,7 @@
 },
 "curso-tecnico-em-automacao-industrial-c-65e12d22.html": {
 "cidades": [
-"Açailândia"
+"Imperatriz"
 ],
 "desde": "2026-12-12",
 "entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
@@ -57482,6 +57482,22 @@
 "titulo": "Técnico em Design de Interiores – Redenção (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-design-de-moveis-c-178aef00.html": {
+"cidades": [
+"Imperatriz"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-178aef00",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Design de Móveis",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-design-grafico-c-00ec38dc.html": {
 "cidades": [
 "Curitiba"
@@ -57632,6 +57648,22 @@
 "titulo": "Técnico em Edificações (subsequente) – IFC Fraiburgo 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-eletromecanica-c-f35120dc.html": {
+"cidades": [
+"Imperatriz"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-f35120dc",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Eletromecânica",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-eletromecanica-tailandia-psa-sectet-2027-01-c-75225fdc.html": {
 "cidades": [
 "Tailândia"
@@ -57682,6 +57714,22 @@
 "escola"
 ],
 "titulo": "Técnico em Eletrotécnica – Belém (PSA Sectet 2027/01)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-em-eletrotecnica-c-05b175a5.html": {
+"cidades": [
+"Imperatriz"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-05b175a5",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Eletrotécnica",
 "ultimo": "2026-12-12"
 },
 "curso-tecnico-em-eletrotecnica-c-a4f23747.html": {
@@ -59221,6 +59269,22 @@
 "titulo": "Técnico em Informática para Internet",
 "ultimo": "2026-12-04"
 },
+"curso-tecnico-em-informatica-para-internet-c-3a0e5546.html": {
+"cidades": [
+"Imperatriz"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-3a0e5546",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Informática para Internet",
+"ultimo": "2026-12-12"
+},
 "curso-tecnico-em-informatica-para-internet-monte-alegre-psa-sectet-c-f189f81f.html": {
 "cidades": [
 "Monte Alegre"
@@ -60082,6 +60146,22 @@
 "escola"
 ],
 "titulo": "Técnico em Mecânica – Belém (PSA Sectet 2027/01)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-em-mecanica-c-8b4d2041.html": {
+"cidades": [
+"Imperatriz"
+],
+"desde": "2026-12-12",
+"entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)",
+"id": "C-8b4d2041",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Mecânica",
 "ultimo": "2026-12-12"
 },
 "curso-tecnico-em-mecanica-concomitante-para-quem-esta-no-ensino-me-c-273e7a5a.html": {

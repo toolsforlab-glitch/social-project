@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1559877500@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Técnico em Mecânica
+DESCRIPTION:Centro de Educação Profissional e Tecnológica de Imperatriz\, Imperatriz. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4806/processo-seletivo-para-acesso-aos-cursos-de-educacao-profissional-tecnica-de-nivel-medio-em-tecnico-em-automacao-industrial-tecnico-em-design-de-moveis-tecnico-em-eletromecanica-tecnico-em-eletrotecni#tecnico-em-mecanica
+URL:https://www.fiema.org.br/edital/4806/processo-seletivo-para-acesso-aos-cursos-de-educacao-profissional-tecnica-de-nivel-medio-em-tecnico-em-automacao-industrial-tecnico-em-design-de-moveis-tecnico-em-eletromecanica-tecnico-em-eletrotecni#tecnico-em-mecanica
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Mecânica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

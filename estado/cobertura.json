@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 50
   },
   {
    "posicao": 13,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 10
   },
   {
    "posicao": 38,
@@ -322,7 +322,7 @@
    "cidade": "Ananindeua",
    "uf": "PA",
    "populacao": 478778,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 6
   },
   {
    "posicao": 47,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 30
   },
   {
    "posicao": 83,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 19
   },
   {
    "posicao": 92,

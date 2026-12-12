@@ -733,7 +733,7 @@ def listar_senai_ma(fonte):
     editais = []
     for f in _senai_ma_fichas(fonte):
         ini, fim, pub = data_por_extenso(f["ini"]), data_por_extenso(f["fim"]), data_por_extenso(f["pub"])
-        if "GRATUIDADE" not in f["titulo"].upper() or not fim or fim < hoje:
+        if not fim or fim < hoje:
             continue
         num = f["num"]
         pagina = "https://www.fiema.org.br" + (f.get("caminho") or f"/edital/{num}/{_slug(f['titulo'])}")
@@ -741,6 +741,11 @@ def listar_senai_ma(fonte):
         if re.search(r"\bSESI\b|ENSINO M[ÉE]DIO", f["titulo"].upper()):
             continue
         detalhe = f.get("html") or baixar(pagina, timeout=60).decode("utf-8", "replace")
+        # do Programa SENAI de Gratuidade: o título o diz, ou a página do edital fala de vagas gratuitas (o Edital
+        # 01/2027 de Imperatriz não tem «gratuidade» no título, mas a página diz «180 vagas GRATUITAS»)
+        if "GRATUIDADE" not in f["titulo"].upper() and not re.search(r"vagas\s+gratuitas", _html.unescape(
+                re.sub(r"<[^>]+>", " ", detalhe)), flags=re.I):
+            continue
         pdfs = re.findall(r'href="(/uploads/edital/\d+/[^"]+\.pdf)"', detalhe, flags=re.I)
         if not pdfs:
             continue

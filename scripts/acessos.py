@@ -6,6 +6,9 @@ POST /visto) e grava docs/dados/acessos.json com:
   - por_estado e estados: por estado do curso (e on-line), os cursos mais abertos em 7 dias e o total, para o bloco
     «Mais procurados no seu estado» (o estado vem do curso, não da pessoa);
   - inscricoes: os 10 cursos com mais cliques no botão da inscrição nos últimos 7 dias.
+Desde 12/12/2026 grava também estado/visitas.json (só para nós, não vai para o site): por dia, as visitas ao site
+(uma por sessão, com a escolha no aviso de cookies: sim, nao ou pendente) e os cliques em «Aceitar» e «Não aceitar»,
+para estimar que parte das visitas o Google Analytics vê.
 Um curso só entra nas listas com pelo menos MINIMO registos. Cursos que já saíram do site não aparecem.
 Precisa dos Secrets CLOUDFLARE_ANALYTICS_TOKEN (só leitura das estatísticas) e CLOUDFLARE_ACCOUNT_ID.
 Sem a chave, avisa e sai sem erro. Rotina: .github/workflows/acessos.yml (de hora em hora).
@@ -66,6 +69,38 @@ def por_curso(acao, desde_utc, limite):
     return [(x["curso"], int(float(x["n"]))) for x in linhas if re.fullmatch(r"C-[0-9a-f]{8}", x.get("curso", ""))]
 
 
+VISITAS = os.path.join(RAIZ, "estado", "visitas.json")
+
+
+def visitas(agora):
+    """Visitas por dia (horário de Brasília), últimos 7 dias, e a parte que o Google Analytics vê (estimativa)."""
+    hoje = agora.astimezone(BRASILIA).replace(hour=0, minute=0, second=0, microsecond=0)
+    dias, soma = [], {"visitas": 0, "ja_aceitavam": 0, "ja_recusavam": 0, "sem_resposta": 0, "aceitaram": 0, "recusaram": 0}
+    for k in range(6, -1, -1):
+        ini = (hoje - dt.timedelta(days=k)).astimezone(dt.timezone.utc)
+        fim = ini + dt.timedelta(days=1)
+        linhas = consultar(
+            "SELECT blob1 AS a, blob3 AS e, SUM(_sample_interval) AS n FROM estudar_acessos "
+            "WHERE blob1 IN ('visita', 'cookies-sim', 'cookies-nao') "
+            f"AND timestamp >= toDateTime('{ini:%Y-%m-%d %H:%M:%S}') AND timestamp < toDateTime('{fim:%Y-%m-%d %H:%M:%S}') "
+            "GROUP BY a, e")
+        n = {(x["a"], x["e"]): int(float(x["n"])) for x in linhas}
+        d = {"dia": (hoje - dt.timedelta(days=k)).strftime("%Y-%m-%d"),
+             "visitas": sum(v for (a, _), v in n.items() if a == "visita"),
+             "ja_aceitavam": n.get(("visita", "sim"), 0), "ja_recusavam": n.get(("visita", "nao"), 0),
+             "sem_resposta": n.get(("visita", "pendente"), 0),
+             "aceitaram": n.get(("cookies-sim", "-"), 0), "recusaram": n.get(("cookies-nao", "-"), 0)}
+        for c in soma:
+            soma[c] += d[c]
+        dias.append(d)
+    for d in dias + [soma]:
+        # o Google Analytics vê quem já tinha aceitado e quem aceita durante a visita
+        d["parte_no_ga"] = round(min(1.0, (d["ja_aceitavam"] + d["aceitaram"]) / d["visitas"]), 3) if d["visitas"] else None
+    return {"atualizado": agora.astimezone(BRASILIA).strftime("%Y-%m-%dT%H:%M:%S-03:00"),
+            "nota": "Contador próprio, sem cookies (desde 12/12/2026). parte_no_ga = (ja_aceitavam + aceitaram) / visitas.",
+            "sete_dias": soma, "dias": dias}
+
+
 def main():
     if not os.environ.get("CF_TOKEN") or not os.environ.get("CF_CONTA"):
         print("Sem CLOUDFLARE_ANALYTICS_TOKEN ou CLOUDFLARE_ACCOUNT_ID: nada a fazer.")
@@ -110,6 +145,10 @@ def main():
              "inscricoes": inscricoes}
     with open(SAIDA, "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+    v = visitas(agora)
+    with open(VISITAS, "w", encoding="utf-8") as f:
+        json.dump(v, f, ensure_ascii=False, indent=1)
+    print(f"Visitas em 7 dias: {v['sete_dias']['visitas']}; parte no Google Analytics: {v['sete_dias']['parte_no_ga']}.")
     print(f"Acessos: {len(hoje)} cursos hoje, {len(estados)} estados, {len(inscricoes)} cursos com inscrições.")
     return 0
 

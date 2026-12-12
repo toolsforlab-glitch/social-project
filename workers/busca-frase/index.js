@@ -70,7 +70,7 @@ export default {
     }
     // POST /visto: contador anônimo de acessos (11/12/2026, pedido do responsável). O site manda só a ação («acesso» =
     // página do curso aberta; «inscricao» = clique no botão da inscrição) e o código do curso. Nada mais é gravado:
-    // nem endereço de internet, nem navegador, nem cookie. Robôs (pelo nome do navegador) não contam. Os números vão
+    // nem endereço de internet, nem navegador, nem cookie (desde 12/12/2026 também «visita», «cookies-sim» e «cookies-nao», abaixo). Robôs (pelo nome do navegador) não contam. Os números vão
     // para o Workers Analytics Engine (apaga sozinho em 3 meses) e a rotina acessos.yml publica os totais.
     if (req.method === "POST" && new URL(req.url).pathname === "/visto") {
       if (!ORIGENS.includes(origem)) return new Response(null, { status: 403 });
@@ -82,6 +82,14 @@ export default {
       }
       let v = {};
       try { v = JSON.parse(await req.text()); } catch (e) { return new Response(null, { status: 400, headers: cors(origem) }); }
+      // 12/12/2026: visitas ao site e respostas ao aviso de cookies, para estimar o que o Google Analytics não vê.
+      // Só a ação e, na «visita», a escolha que a pessoa já tinha feito no aviso (sim, nao ou pendente).
+      if (v.a === "visita" || v.a === "cookies-sim" || v.a === "cookies-nao") {
+        const estado = v.a === "visita" ? (["sim", "nao", "pendente"].includes(v.e) ? v.e : "") : "-";
+        if (!estado) return new Response(null, { status: 400, headers: cors(origem) });
+        if (env.ACESSOS) env.ACESSOS.writeDataPoint({ blobs: [v.a, "", estado], doubles: [1], indexes: ["site"] });
+        return new Response(null, { status: 204, headers: cors(origem) });
+      }
       const acao = v.a === "acesso" || v.a === "inscricao" ? v.a : "", curso = /^C-[0-9a-f]{8}$/.test(v.c || "") ? v.c : "";
       if (!acao || !curso) return new Response(null, { status: 400, headers: cors(origem) });
       if (env.ACESSOS) env.ACESSOS.writeDataPoint({ blobs: [acao, curso], doubles: [1], indexes: [curso] });

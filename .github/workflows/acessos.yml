@@ -1,6 +1,6 @@
 name: Acessos aos cursos (página Números)
 # De hora em hora: lê o contador anônimo do servidor da busca (Workers Analytics Engine) e grava
-# docs/dados/acessos.json, que a página Números mostra. Só faz commit quando os números mudam. 11/12/2026.
+# docs/dados/acessos.json, que a página Números mostra, e estado/visitas.json (visitas e aviso de cookies, só para nós; 12/12/2026). Só faz commit quando os números mudam. 11/12/2026.
 # Precisa dos Secrets CLOUDFLARE_ANALYTICS_TOKEN (só leitura das estatísticas da conta) e CLOUDFLARE_ACCOUNT_ID.
 on:
   schedule:
@@ -27,16 +27,20 @@ jobs:
         run: python scripts/acessos.py
       - name: Guardar (só se os números mudaram)
         run: |
-          f=docs/dados/acessos.json
-          [ -f "$f" ] || exit 0
-          if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
-            novo=$(python -c "import json;d=json.load(open('$f'));d.pop('atualizado',None);print(json.dumps(d,sort_keys=True))")
-            velho=$(git show HEAD:"$f" | python -c "import json,sys;d=json.load(sys.stdin);d.pop('atualizado',None);print(json.dumps(d,sort_keys=True))")
-            [ "$novo" = "$velho" ] && { echo "Sem mudanças."; exit 0; }
-          fi
+          mudou=""
+          for f in docs/dados/acessos.json estado/visitas.json; do
+            [ -f "$f" ] || continue
+            if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
+              novo=$(python -c "import json;d=json.load(open('$f'));d.pop('atualizado',None);print(json.dumps(d,sort_keys=True))")
+              velho=$(git show HEAD:"$f" | python -c "import json,sys;d=json.load(sys.stdin);d.pop('atualizado',None);print(json.dumps(d,sort_keys=True))")
+              [ "$novo" = "$velho" ] && continue
+            fi
+            mudou="$mudou $f"
+          done
+          [ -z "$mudou" ] && { echo "Sem mudanças."; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add "$f"
+          git add $mudou
           git commit -m "Acessos aos cursos ($(date -u +%H:%M) UTC)"
           for i in 1 2 3 4 5; do
             git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0

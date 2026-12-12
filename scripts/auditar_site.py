@@ -34,6 +34,7 @@ CARTAO_GERAL_PERMITIDO = {
     "C-2f885012": "IFCE, seleção complementar multicampi: 57 cursos; fica geral até haver leitor que os separe",
     "C-6bd83298": "Fundação Paulistana: catálogo com pré-inscrição contínua, sem turmas nem datas (como a Fundação Bradesco)",
     "C-65877a6d": "Senac RJ (PROPAG): cartão único atualizado turma a turma pelo leitor senac_rj_navegador.py",
+    "C-1fba6d23": "FADEX, Qualifica Piauí: 8 cursos em 28 cidades, mas o edital não diz que curso há em que cidade (as turmas ainda vão ser divulgadas)",
 }
 
 

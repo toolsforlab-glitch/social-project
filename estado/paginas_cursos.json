@@ -15792,21 +15792,6 @@
 "titulo": "Cursos técnicos a distância (Santo Estêvão)",
 "ultimo": "2026-12-01"
 },
-"curso-cursos-tecnicos-gratuitos-do-ceprocamp-prefeitura-de-campina-c-e0d84aaf.html": {
-"cidades": [
-"Campinas"
-],
-"desde": "2026-11-30",
-"entidade": "Ceprocamp – Fundação Municipal para Educação Comunitária (Fumec), Prefeitura de Campinas",
-"id": "C-e0d84aaf",
-"local": "BR-SP",
-"regiao": "São Paulo",
-"temas": [
-"profissao"
-],
-"titulo": "Cursos técnicos gratuitos do Ceprocamp (Prefeitura de Campinas): Administração, Enfermagem, Informática, Logística, Química e Segurança do Trabalho, 1.º semestre de 2027",
-"ultimo": "2026-11-28"
-},
 "curso-cursos-tecnicos-gratuitos-do-senac-rj-com-o-governo-do-estad-c-65877a6d.html": {
 "cidades": [
 "Nova Friburgo",
@@ -46076,40 +46061,6 @@
 ],
 "titulo": "Programa sucessão familiar rural - Módulo iv",
 "ultimo": "2026-12-06"
-},
-"curso-programa-trajetorias-2027-em-porto-alegre-18-cursos-379-vaga-c-f25357e6.html": {
-"cidades": [
-"Porto Alegre"
-],
-"desde": "2026-12-11",
-"entidade": "Prefeitura de Porto Alegre (Programa Trajetórias, com o Senac-RS)",
-"id": "C-f25357e6",
-"local": "BR-RS",
-"regiao": "Rio Grande do Sul",
-"temas": [
-"profissao",
-"emprego",
-"digital",
-"linguas"
-],
-"titulo": "Programa Trajetórias 2027 em Porto Alegre: 18 cursos, 379 vagas do Senac-RS, com bolsa-auxílio e vale-transporte",
-"ultimo": "2026-12-12"
-},
-"curso-programa-trajetorias-2027-em-porto-alegre-7-cursos-200-vagas-c-1c01cf9f.html": {
-"cidades": [
-"Porto Alegre"
-],
-"desde": "2026-12-11",
-"entidade": "Prefeitura de Porto Alegre (Programa Trajetórias, com o SENAI-RS)",
-"id": "C-1c01cf9f",
-"local": "BR-RS",
-"regiao": "Rio Grande do Sul",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Programa Trajetórias 2027 em Porto Alegre: 7 cursos, 200 vagas do SENAI-RS, com bolsa-auxílio e vale-transporte",
-"ultimo": "2026-12-12"
 },
 "curso-programa-vencer-2026-3a-edicao-cursos-de-qualificacao-do-sen-c-09b3246d.html": {
 "cidades": [

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270125-108388636@cursos-gratuitos
-DTSTAMP:20270125T000000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+UID:20270122-108388636@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:Último dia de inscrição: Procedimentos de Enfermagem e Protocolos de Aplicabilidade na Prática Clínica
 DESCRIPTION:Senac Itaquera\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-na-pratica-clinica#turma-9900395214
 URL:https://www.sp.senac.br/cursos-livres/curso-de-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-na-pratica-clinica#turma-9900395214

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:53",
+ "atualizado": "2026-12-11T21:57",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -358959,114 +358959,6 @@
    "turmas_unidade": ""
   },
   {
-   "id": "C-9d91c8f6",
-   "titulo": "-",
-   "entidade": "Instituto Centec (Rede CVT)",
-   "url": "https://www.centec.org.br/cursos-formacao-inicial-continuada/#online",
-   "pagina_propria": false,
-   "local": "BR-CE",
-   "modalidade": "online",
-   "destino": {
-    "tipo": "lista",
-    "conta": "",
-    "nota": "A inscrição é feita na unidade, com o CPF.",
-    "procurar": "-",
-    "frase": "",
-    "nome": "Centec"
-   },
-   "pais": "BR",
-   "regiao": "Ceará",
-   "cidade": "",
-   "descricao": "Curso de qualificação profissional da Rede CVT, com h/aula.",
-   "descricao_origem": "resumo",
-   "gratuidade_comprovada": true,
-   "necessidades": [
-    "profissao",
-    "emprego"
-   ],
-   "exclusivo_para": "",
-   "requisitos": "Ter 16 anos ou mais",
-   "certificado": "",
-   "certificado_comprovado": false,
-   "inscricoes_ate": "",
-   "data_por_confirmar": false,
-   "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "",
-   "turmas": [
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
-     "link": "https://academy.centec.org.br/enrol/index.php?id=3517",
-     "unidade": "CVT IGUATU",
-     "cidade": "Iguatu",
-     "local": {
-      "nome": "CVT Iguatu",
-      "municipio": "Iguatu",
-      "site": "https://www.centec.org.br/unidades/cvt-iguatu/",
-      "bairro": "Santo Antônio",
-      "morada": "Av. Dário Rabêlo, s/n",
-      "telefone": "(88) 99651-0043",
-      "whatsapp": "",
-      "horario": "",
-      "o_que_levar": "CPF"
-     },
-     "inicio": "2027-01-04",
-     "fim": "2027-01-15",
-     "horario": "18:00 - 22:00",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "16",
-     "escolaridade": "ENSINO MÉDIO (1º AO 3º) - INCOMPLETO / TER NOÇÕES EM INFORMÁTICA",
-     "documentos": "",
-     "local_texto": "AV. DARIO RABELO, S/N - CAMPUS MULTI-INSTITUCIONAL HUMBERTO TEIXEIRA.",
-     "titulo_fonte": "FUNDAMENTOS EM DESENVOLVIMENTO WEB - CVT IGUATU",
-     "destino": {
-      "tipo": "acesso",
-      "conta": "Centec Academy",
-      "nota": "Se ainda não tem conta, clique em “Criar uma conta” (são pedidos CPF, RG, e-mail, endereço e telefone). Depois de entrar, a inscrição nesta turma vai abrir; se não abrir, clique de novo no botão.",
-      "procurar": "",
-      "frase": ""
-     },
-     "telefone": "3066-7000",
-     "inscricao": "online",
-     "info": "",
-     "verificado_em": "2026-12-11",
-     "reserva": "",
-     "regra_vagas": ""
-    }
-   ],
-   "em_revisao": false,
-   "aviso": "",
-   "onde_inscrever": [],
-   "verificado_em": "2026-12-11",
-   "inicio": "",
-   "duracao": "h/aula",
-   "matricula": "",
-   "primeiro_visto": "2026-12-08",
-   "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
-   "idade_minima": 16,
-   "idade_maxima": null,
-   "escolaridade": "",
-   "renda": "",
-   "cadunico": "",
-   "turnos": [],
-   "internet": "Sim",
-   "ajuda": "",
-   "documentos": "Cópia do RG e CPF; comprovante de residência; declaração de escolaridade (se necessário)",
-   "etiquetas": [],
-   "ajuda_rotulo": "",
-   "vagas": "",
-   "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
-  },
-  {
    "id": "C-a01c8301",
    "titulo": "Tecnologias de Jogos para Inovação -",
    "entidade": "Instituto Centec (Rede CVT)",
@@ -373178,7 +373070,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373247,7 +373139,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373316,7 +373208,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373385,7 +373277,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373454,7 +373346,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373523,7 +373415,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373592,7 +373484,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373661,7 +373553,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373730,7 +373622,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373797,7 +373689,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373864,7 +373756,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -373932,7 +373824,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374001,7 +373893,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374070,7 +373962,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374139,7 +374031,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374208,7 +374100,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374277,7 +374169,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374346,7 +374238,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374414,7 +374306,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374483,7 +374375,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374552,7 +374444,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374621,7 +374513,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374690,7 +374582,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374758,7 +374650,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374827,7 +374719,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374896,7 +374788,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -374965,7 +374857,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375034,7 +374926,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375103,7 +374995,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375172,7 +375064,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375241,7 +375133,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375307,7 +375199,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375376,7 +375268,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375445,7 +375337,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375514,7 +375406,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375583,7 +375475,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -375652,7 +375544,7 @@
     "Abra o catálogo da escola e veja os cursos e os pré-requisitos de cada um.",
     "Clique em «Mais informações» no curso que quiser e depois em «Inscreva-se na lista de espera».",
     "Confirme o cadastro pelo link enviado para o seu e-mail.",
-    "Aguarde ser convocado pela escola quando a turma for formada."
+    "Aguarde ser convocado pela escola quando a turma for formada. O cadastro não garante a vaga: se for convocado, terá de comprovar os dados do cadastro e apresentar os documentos. Quem tem menos de 18 anos precisa da autorização do responsável."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -389722,6 +389614,204 @@
    "internet": "Não",
    "ajuda": "",
    "documentos": "RG, CPF e valor da renda bruta familiar mensal",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-b2b18bf4",
+   "titulo": "Flash-Grammar Gramática Rápida do Inglês em Camaçari (curso rápido Sedec e Senac)",
+   "entidade": "Senac Bahia (parceria com a Prefeitura de Camaçari – Sedec)",
+   "url": "https://www.camacari.ba.gov.br/sedec-e-senac-inscrevem-para-cursos-rapidos-em-dezembro/",
+   "pagina_propria": true,
+   "local": "BR-BA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Bahia",
+   "cidade": "Camaçari",
+   "descricao": "Curso rápido e gratuito de 12 horas, presencial, no Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro): 14/12 a 17/12, de segunda a quinta, das 8h às 11h. Parceria da Prefeitura de Camaçari (Sedec) com o Senac.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "A partir do Ensino Fundamental Incompleto (6º ao 9º). A partir de 15 anos.",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": true,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-12",
+   "inicio": "2026-12-14",
+   "duracao": "12 horas",
+   "matricula": "",
+   "primeiro_visto": "2026-12-12",
+   "como_me_inscrever": [
+    "Vá ao Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro), de segunda a sexta das 8h às 21h ou sábado das 8h às 12h, até 14/12 (ou antes, se as vagas acabarem).",
+    "Leve: RG, CPF, comprovante de endereço atualizado, histórico escolar, atestado de conclusão e/ou matrícula (caso ainda esteja estudando); menor de idade leva também RG e CPF do responsável.",
+    "Dúvidas: WhatsApp (71) 3186-4000."
+   ],
+   "antes": [],
+   "idade_minima": 15,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-f8845f51",
+   "titulo": "Criando Gráficos Criativos no Excel em Camaçari (curso rápido Sedec e Senac)",
+   "entidade": "Senac Bahia (parceria com a Prefeitura de Camaçari – Sedec)",
+   "url": "https://www.camacari.ba.gov.br/sedec-e-senac-inscrevem-para-cursos-rapidos-em-dezembro/",
+   "pagina_propria": true,
+   "local": "BR-BA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Bahia",
+   "cidade": "Camaçari",
+   "descricao": "Curso rápido e gratuito de 8 horas, presencial, no Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro): 15/12 e 17/12, terça e quinta, das 13h às 17h. Parceria da Prefeitura de Camaçari (Sedec) com o Senac.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "A partir do Ensino Fundamental Incompleto 6° ano. A partir de 15 anos.",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": true,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-12",
+   "inicio": "2026-12-15",
+   "duracao": "8 horas",
+   "matricula": "",
+   "primeiro_visto": "2026-12-12",
+   "como_me_inscrever": [
+    "Vá ao Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro), de segunda a sexta das 8h às 21h ou sábado das 8h às 12h, até 15/12 (ou antes, se as vagas acabarem).",
+    "Leve: RG, CPF, comprovante de endereço atualizado, histórico escolar, atestado de conclusão e/ou matrícula (caso ainda esteja estudando); menor de idade leva também RG e CPF do responsável.",
+    "Dúvidas: WhatsApp (71) 3186-4000."
+   ],
+   "antes": [],
+   "idade_minima": 15,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-76deae2f",
+   "titulo": "Noções Básicas das Rotinas Administrativas em Camaçari (curso rápido Sedec e Senac)",
+   "entidade": "Senac Bahia (parceria com a Prefeitura de Camaçari – Sedec)",
+   "url": "https://www.camacari.ba.gov.br/sedec-e-senac-inscrevem-para-cursos-rapidos-em-dezembro/",
+   "pagina_propria": true,
+   "local": "BR-BA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Bahia",
+   "cidade": "Camaçari",
+   "descricao": "Curso rápido e gratuito de 20 horas, presencial, no Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro): 15/12 a 21/12, de segunda a sexta, das 8h às 12h. Parceria da Prefeitura de Camaçari (Sedec) com o Senac.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "A partir do Ensino Fundamental Completo. A partir de 16 anos.",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": true,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-12",
+   "inicio": "2026-12-15",
+   "duracao": "20 horas",
+   "matricula": "",
+   "primeiro_visto": "2026-12-12",
+   "como_me_inscrever": [
+    "Vá ao Senac da Casa do Trabalho (Rua Vera Lúcia Pestana Frois, antiga Rua do Migrante, s/n, Centro), de segunda a sexta das 8h às 21h ou sábado das 8h às 12h, até 15/12 (ou antes, se as vagas acabarem).",
+    "Leve: RG, CPF, comprovante de endereço atualizado, histórico escolar, atestado de conclusão e/ou matrícula (caso ainda esteja estudando); menor de idade leva também RG e CPF do responsável.",
+    "Dúvidas: WhatsApp (71) 3186-4000."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
    "etiquetas": [],
    "ajuda_rotulo": "",
    "vagas": "",

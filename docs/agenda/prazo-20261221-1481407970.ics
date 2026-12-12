@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261221-1481407970@cursos-gratuitos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Último dia de inscrição: Técnico Subsequente em Panificação – IFCE campus Sobral (Seleção Complementar 2027.1)
+DESCRIPTION:Sobral. Inscreva-se até hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/reitoria/estude-no-ifce/processo-seletivo-complementar-20271-cursos-tecnicos-multicampi-edital-262026/
+URL:https://portal.ifce.edu.br/campus/reitoria/estude-no-ifce/processo-seletivo-complementar-20271-cursos-tecnicos-multicampi-edital-262026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico Subsequente em Panificação – IFCE campus Sobral (Seleção Complementar 2027.1)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

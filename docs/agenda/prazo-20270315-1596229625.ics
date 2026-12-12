@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270315-1596229625@cursos-gratuitos
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Último dia de inscrição: Montador de Sistemas de Construção a Seco – SENAI DF (Gratuidade Regimental\, Edital 01/2027)
+DESCRIPTION:Taguatinga. Inscreva-se até hoje. Confirme na página oficial: https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
+URL:https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Montador de Sistemas de Construção a Seco – SENAI DF (Gratuidade Regimental\, Edital 01/2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

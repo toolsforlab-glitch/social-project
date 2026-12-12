@@ -1036,6 +1036,25 @@
 "titulo": "Administrador de Banco de Dados",
 "ultimo": "2026-12-12"
 },
+"curso-administrador-de-banco-de-dados-senai-df-gratuidade-regiment-c-3a32753a.html": {
+"cidades": [
+"Gama",
+"Brasília",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-3a32753a",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Administrador de Banco de Dados – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-administrador-de-bancos-de-dados-c-6d8f8de7.html": {
 "cidades": [
 "Volta Redonda"
@@ -1064,6 +1083,23 @@
 ],
 "titulo": "Administrador de Organizações Civis: Direitos Humanos e Justiça",
 "ultimo": "2026-11-28"
+},
+"curso-administrador-de-sistemas-1-com-red-hat-senai-df-gratuidade-c-e2885159.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-e2885159",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Administrador de Sistemas 1 com Red Hat – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-administrando-banco-de-dados-c-39c4a087.html": {
 "cidades": [],
@@ -1908,6 +1944,25 @@
 "titulo": "Almoxarife de Obras",
 "ultimo": "2026-11-24"
 },
+"curso-almoxarife-senai-df-gratuidade-regimental-edital-01-2027-c-9b92da98.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-9b92da98",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Almoxarife – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-alongamento-de-cilios-e-lash-lifting-c-90f4cfd8.html": {
 "cidades": [
 "Bebedouro",
@@ -2123,6 +2178,22 @@
 ],
 "titulo": "Análise de Vendas: indicadores-chave de performance (KPI)",
 "ultimo": "2026-12-01"
+},
+"curso-analise-de-vibracao-senai-df-gratuidade-regimental-edital-01-c-671d75ed.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-671d75ed",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Análise de Vibração – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-analise-e-classificacao-de-soja-e-milho-c-0181c386.html": {
 "cidades": [
@@ -3083,6 +3154,22 @@
 ],
 "titulo": "Argiloterapia: um recurso natural geoterapêutico",
 "ultimo": "2026-12-01"
+},
+"curso-armador-de-estrutura-de-concreto-armado-senai-df-gratuidade-c-ce78a644.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-ce78a644",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Armador de Estrutura de Concreto Armado – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-armazenagem-de-graos-c-af2718c2.html": {
 "cidades": [],
@@ -4363,6 +4450,25 @@
 "titulo": "Assistente administrativo",
 "ultimo": "2026-12-12"
 },
+"curso-assistente-administrativo-senai-df-gratuidade-regimental-edi-c-0ccc339f.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-0ccc339f",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Administrativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-assistente-de-arte-c-4a1968d5.html": {
 "cidades": [
 "Americana"
@@ -4445,6 +4551,25 @@
 "titulo": "Assistente de Contabilidade",
 "ultimo": "2026-12-11"
 },
+"curso-assistente-de-contabilidade-senai-df-gratuidade-regimental-e-c-ec682588.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-ec682588",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Contabilidade – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-assistente-de-controle-da-qualidade-c-eea47147.html": {
 "cidades": [
 "Santarém"
@@ -4476,6 +4601,25 @@
 ],
 "titulo": "Assistente de Controle da Qualidade",
 "ultimo": "2026-12-11"
+},
+"curso-assistente-de-controle-de-qualidade-senai-df-gratuidade-regi-c-4f2dbf31.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-4f2dbf31",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Controle de Qualidade – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-assistente-de-criacao-e-producao-publicitaria-c-7b527ce1.html": {
 "cidades": [
@@ -4618,6 +4762,25 @@
 ],
 "titulo": "Assistente de Gestão Ambiental",
 "ultimo": "2026-11-24"
+},
+"curso-assistente-de-instrumentacao-industrial-senai-df-gratuidade-c-ec113c31.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-ec113c31",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Instrumentação Industrial – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-assistente-de-laboratorio-industrial-c-134076a8.html": {
 "cidades": [],
@@ -4961,6 +5124,25 @@
 "titulo": "Assistente de Operações em Logística",
 "ultimo": "2026-12-12"
 },
+"curso-assistente-de-operacoes-logisticas-senai-df-gratuidade-regim-c-259d19f1.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-259d19f1",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Operações Logísticas – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-assistente-de-pessoal-c-b31052fa.html": {
 "cidades": [
 "Aracaju"
@@ -5038,6 +5220,22 @@
 "emprego"
 ],
 "titulo": "Assistente de produção gráfica",
+"ultimo": "2026-12-12"
+},
+"curso-assistente-de-projetos-senai-df-gratuidade-regimental-edital-c-db8db213.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-db8db213",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Projetos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-assistente-de-recursos-humanos-c-1106ba77.html": {
@@ -5177,6 +5375,26 @@
 ],
 "titulo": "Assistente de Recursos Humanos",
 "ultimo": "2026-12-11"
+},
+"curso-assistente-de-recursos-humanos-senai-df-gratuidade-regimenta-c-9f594720.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-9f594720",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Assistente de Recursos Humanos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-assistente-de-secretaria-escolar-c-f5a3e3d7.html": {
 "cidades": [],
@@ -6585,6 +6803,22 @@
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
 "ultimo": "2026-12-11"
 },
+"curso-auxiliar-de-manutencao-eletronica-senai-df-gratuidade-regime-c-6984738f.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-6984738f",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Manutenção Eletrônica – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-auxiliar-de-padaria-e-confeitaria-c-b179a138.html": {
 "cidades": [
 "Rio de Janeiro",
@@ -6906,6 +7140,23 @@
 ],
 "titulo": "AVV - Gestão de Marketing",
 "ultimo": "2026-12-06"
+},
+"curso-aws-generative-ai-foundations-senai-df-gratuidade-regimental-c-d6ab54c7.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-d6ab54c7",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "AWS Generative AI Foundations – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-banana-colheita-e-comercializacao-c-f35f0fc2.html": {
 "cidades": [
@@ -9508,6 +9759,22 @@
 "titulo": "Caminho da Capacitação (Fundo Social de São Paulo): cursos gratuitos em carretas na Grande São Paulo, 34.º ciclo a partir de 7/12",
 "ultimo": "2026-11-27"
 },
+"curso-camisaria-senai-df-gratuidade-regimental-edital-01-2027-c-2379a604.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-2379a604",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Camisaria – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-campanhas-politicas-em-ambientes-digitais-c-3acc9517.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -9747,6 +10014,22 @@
 "emprego"
 ],
 "titulo": "Carpinteiro de Obras",
+"ultimo": "2026-12-12"
+},
+"curso-carpinteiro-de-obras-senai-df-gratuidade-regimental-edital-0-c-90738fa1.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-90738fa1",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Carpinteiro de Obras – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-carregadora-florestal-grua-nr-31-12-c-75b44902.html": {
@@ -11558,6 +11841,24 @@
 "titulo": "Comprador",
 "ultimo": "2026-11-24"
 },
+"curso-comprador-senai-df-gratuidade-regimental-edital-01-2027-c-a2a9afca.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-a2a9afca",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Comprador – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-compras-e-administracao-de-materiais-c-02ac81a5.html": {
 "cidades": [
 "São José do Rio Preto"
@@ -12354,6 +12655,23 @@
 "titulo": "Confeiteiro",
 "ultimo": "2026-12-12"
 },
+"curso-confeiteiro-senai-df-gratuidade-regimental-edital-01-2027-c-45845052.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-45845052",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Confeiteiro – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-conhecendo-e-valorizando-o-seu-cliente-c-99e97b03.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12503,6 +12821,22 @@
 ],
 "titulo": "Construtor de Alvenaria",
 "ultimo": "2026-12-11"
+},
+"curso-construtor-de-alvenaria-senai-df-gratuidade-regimental-edita-c-5f62d027.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-5f62d027",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Construtor de Alvenaria – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-construtor-de-moveis-por-meio-de-processos-convencionais-c-a9fbcc8b.html": {
 "cidades": [
@@ -12707,6 +13041,25 @@
 ],
 "titulo": "Controlador e Programador de Produção EAD",
 "ultimo": "2026-12-08"
+},
+"curso-controlador-e-programador-de-producao-senai-df-gratuidade-re-c-45384993.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-45384993",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controlador e Programador de Produção – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-controle-agroecologico-de-pragas-e-doencas-c-753bcdfb.html": {
 "cidades": [
@@ -13422,6 +13775,22 @@
 "titulo": "Cosmetologia Aplicada para Cabeleireiro",
 "ultimo": "2026-12-11"
 },
+"curso-costura-acabamentos-finos-senai-df-gratuidade-regimental-edi-c-5122cfe8.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-5122cfe8",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Costura – Acabamentos Finos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-costura-criativa-customizacao-de-roupas-para-o-carnaval-c-a1bc6a9a.html": {
 "cidades": [
 "Anápolis"
@@ -13484,6 +13853,22 @@
 "emprego"
 ],
 "titulo": "Costura criativa: festas juninas",
+"ultimo": "2026-12-12"
+},
+"curso-costura-criativa-senai-df-gratuidade-regimental-edital-01-20-c-793629f8.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-793629f8",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Costura Criativa – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-costura-especializada-c-09b29088.html": {
@@ -14151,6 +14536,24 @@
 ],
 "titulo": "Criação e Desenvolvimento de Figurino",
 "ultimo": "2026-12-01"
+},
+"curso-criacao-e-edicao-com-adobe-photoshop-senai-df-gratuidade-reg-c-03404dcb.html": {
+"cidades": [
+"Brasília",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-03404dcb",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Criação e Edição com Adobe Photoshop – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-criacao-e-manejo-de-abelhas-indigenas-sem-ferrao-c-b8002769.html": {
 "cidades": [
@@ -16879,6 +17282,22 @@
 "titulo": "Desenhista Mecânico",
 "ultimo": "2026-11-24"
 },
+"curso-desenhista-tecnico-de-edificacoes-senai-df-gratuidade-regime-c-840b66c1.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-840b66c1",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenhista Técnico de Edificações – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-desenhista-tecnico-mecanico-c-7baa4b44.html": {
 "cidades": [
 "Sertãozinho"
@@ -17036,6 +17455,26 @@
 "titulo": "Desenvolvedor de Conteúdos Youtube",
 "ultimo": "2026-12-12"
 },
+"curso-desenvolvedor-de-jogos-digitais-2d-senai-df-gratuidade-regim-c-35e1e481.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-35e1e481",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Desenvolvedor de Jogos Digitais 2D – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-desenvolvedor-de-pagina-web-c-df2a5c94.html": {
 "cidades": [
 "João Pessoa"
@@ -17119,6 +17558,45 @@
 "titulo": "Desenvolvedor de Projetos Maker em Fablab",
 "ultimo": "2026-12-12"
 },
+"curso-desenvolvedor-de-sistemas-junior-senai-df-gratuidade-regimen-c-d16695a9.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-d16695a9",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Desenvolvedor de Sistemas Júnior – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
+"curso-desenvolvedor-front-end-senai-df-gratuidade-regimental-edita-c-f0f20c3b.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-f0f20c3b",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Desenvolvedor Front-End – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-desenvolvedor-full-stack-c-66287146.html": {
 "cidades": [
 "Bauru"
@@ -17150,6 +17628,45 @@
 "tecnologia"
 ],
 "titulo": "Desenvolvedor Fullstack",
+"ultimo": "2026-12-12"
+},
+"curso-desenvolvedor-mobile-multiplataforma-senai-df-gratuidade-reg-c-3416b2e9.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-3416b2e9",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Desenvolvedor Mobile Multiplataforma – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
+"curso-desenvolvedor-python-senai-df-gratuidade-regimental-edital-0-c-1c2919a0.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-1c2919a0",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Desenvolvedor Python – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-desenvolvedor-web-front-end-1-html-e-css-c-a4d2eb31.html": {
@@ -17684,6 +18201,24 @@
 "titulo": "Design Gráfico com Canva - do Básico ao Avançado",
 "ultimo": "2026-12-09"
 },
+"curso-design-grafico-criativo-senai-df-gratuidade-regimental-edita-c-d17747e4.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-d17747e4",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design Gráfico Criativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-design-grafico-digital-programa-cimatec-plural-para-pessoas-c-9b2f7fb7.html": {
 "cidades": [
 "Salvador"
@@ -17700,6 +18235,24 @@
 ],
 "titulo": "Design Gráfico Digital (Programa CIMATEC Plural, para pessoas com deficiência)",
 "ultimo": "2026-12-07"
+},
+"curso-design-grafico-editorial-senai-df-gratuidade-regimental-edit-c-7b2d2d39.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-7b2d2d39",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Design Gráfico Editorial – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-design-grafico-programa-municipal-de-qualificacao-pmqer-da-p-c-2545b760.html": {
 "cidades": [
@@ -17980,6 +18533,24 @@
 "titulo": "Diagnóstico por meio de Osciloscópio e Scanner Automotivo",
 "ultimo": "2026-12-06"
 },
+"curso-diagramacao-com-adobe-indesign-senai-df-gratuidade-regimenta-c-13645bc6.html": {
+"cidades": [
+"Brasília",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-13645bc6",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Diagramação com Adobe InDesign – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-diagramacao-e-montagem-de-fotolivros-c-b8fc9e6e.html": {
 "cidades": [
 "São Paulo"
@@ -18054,6 +18625,24 @@
 "titulo": "Digital Skills: Inteligência Artificial e ChatGPT",
 "ultimo": "2026-11-30"
 },
+"curso-dimensionamento-de-instalacoes-eletricas-prediais-senai-df-g-c-c32a33c9.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-c32a33c9",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Dimensionamento de Instalações Elétricas Prediais – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-dimensionamento-de-sistemas-de-aterramentos-eletricos-c-d9543517.html": {
 "cidades": [
 "São Caetano do Sul"
@@ -18069,6 +18658,22 @@
 ],
 "titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
 "ultimo": "2026-12-11"
+},
+"curso-dimensionamento-de-sistemas-hidraulicos-industriais-senai-df-c-28faeb2d.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-28faeb2d",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Dimensionamento de Sistemas Hidráulicos Industriais – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-dinamicas-de-grupo-com-foco-em-competencias-c-c0465475.html": {
 "cidades": [
@@ -19863,6 +20468,24 @@
 "titulo": "Eletricista de Automóveis – Programa Trajetórias 2027 (SENAI-RS), Porto Alegre",
 "ultimo": "2026-12-12"
 },
+"curso-eletricista-de-instalacoes-prediais-senai-df-gratuidade-regi-c-ea7595c8.html": {
+"cidades": [
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-ea7595c8",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Instalações Prediais – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-eletricista-de-manutencao-eletroeletronica-c-b6de34c5.html": {
 "cidades": [
 "Rio de Janeiro",
@@ -19951,6 +20574,22 @@
 "titulo": "Eletricista de Redes de Distribuição de Energia Elétrica",
 "ultimo": "2026-12-08"
 },
+"curso-eletricista-de-sistemas-eletroeletronicos-veiculares-senai-d-c-abfa65a6.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-abfa65a6",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista de Sistemas Eletroeletrônicos Veiculares – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-eletricista-industrial-c-355a5606.html": {
 "cidades": [
 "Canaã dos Carajás"
@@ -20001,6 +20640,24 @@
 ],
 "titulo": "Eletricista Industrial",
 "ultimo": "2026-11-26"
+},
+"curso-eletricista-industrial-senai-df-gratuidade-regimental-edital-c-049ffd18.html": {
+"cidades": [
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-049ffd18",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Industrial – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-eletricista-instalacoes-eletricas-baixa-tensao-c-71f7d71d.html": {
 "cidades": [],
@@ -20161,6 +20818,55 @@
 ],
 "titulo": "Eletrocardiograma: boas práticas na interpretação do traçado",
 "ultimo": "2026-12-01"
+},
+"curso-eletromecanico-de-freio-suspensao-e-direcao-de-veiculos-leve-c-00f24106.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-00f24106",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletromecânico de Freio, Suspensão e Direção de Veículos Leves – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
+"curso-eletromecanico-de-motocicletas-senai-df-gratuidade-regimenta-c-99d49a51.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-99d49a51",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletromecânico de Motocicletas – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
+"curso-eletromecanico-de-motores-de-combustao-interna-senai-df-grat-c-1f7d87e6.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-1f7d87e6",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletromecânico de Motores de Combustão Interna – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-eletronica-embarcada-automotiva-c-9c28108d.html": {
 "cidades": [
@@ -20743,6 +21449,22 @@
 ],
 "titulo": "Encarregado de Obras e Instalações",
 "ultimo": "2026-11-24"
+},
+"curso-encarregado-de-projetos-e-custos-da-construcao-civil-senai-d-c-840ba753.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-840ba753",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Encarregado de Projetos e Custos da Construção Civil – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-energia-fotovoltaica-c-04f6b6d5.html": {
 "cidades": [],
@@ -22078,6 +22800,22 @@
 "titulo": "Estamparia Digital",
 "ultimo": "2026-12-01"
 },
+"curso-estamparia-digital-senai-df-gratuidade-regimental-edital-01-c-49f1e90b.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-49f1e90b",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Estamparia Digital – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-estatistica-conceitos-e-representacoes-c-aba501de.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -23130,6 +23868,23 @@
 "titulo": "Fabricação de Ovos de Páscoa",
 "ultimo": "2026-12-11"
 },
+"curso-fabricacao-de-ovos-de-pascoa-senai-df-gratuidade-regimental-c-7403b585.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-7403b585",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fabricação de Ovos de Páscoa – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-fabricacao-de-paes-especiais-c-9bbdc670.html": {
 "cidades": [
 "Jacareí"
@@ -23399,6 +24154,23 @@
 "emprego"
 ],
 "titulo": "Favela é potência, bora decolar!",
+"ultimo": "2026-12-12"
+},
+"curso-fechameno-de-arquivo-senai-df-gratuidade-regimental-edital-0-c-91be8670.html": {
+"cidades": [
+"Brasília",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-91be8670",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fechameno de Arquivo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-felicidade-c-27e4a57d.html": {
@@ -25341,6 +26113,23 @@
 "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
 "ultimo": "2026-11-24"
 },
+"curso-fundamentos-da-analise-de-dados-senai-df-gratuidade-regiment-c-7d10df7a.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-7d10df7a",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos da Análise de Dados – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-fundamentos-da-experiencia-do-cliente-c-b3ccb329.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -25463,6 +26252,23 @@
 "titulo": "Fundamentos das Relações Internacionais",
 "ultimo": "2026-11-24"
 },
+"curso-fundamentos-de-cloud-senai-df-gratuidade-regimental-edital-0-c-116f7ec0.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-116f7ec0",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos de Cloud – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-fundamentos-de-computacao-e-informatica-c-2bb601cf.html": {
 "cidades": [
 "Princesa Isabel"
@@ -25554,6 +26360,23 @@
 "titulo": "Fundamentos de Power BI",
 "ultimo": "2026-11-28"
 },
+"curso-fundamentos-de-python-2-senai-df-gratuidade-regimental-edita-c-b9faac92.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-b9faac92",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos de Python 2 – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-fundamentos-de-seguranca-cibernetica-c-3b9af55c.html": {
 "cidades": [
 "São José do Rio Preto"
@@ -25569,6 +26392,23 @@
 ],
 "titulo": "Fundamentos de Segurança Cibernética",
 "ultimo": "2026-12-01"
+},
+"curso-fundamentos-de-seguranca-cibernetica-senai-df-gratuidade-reg-c-13c1a974.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-13c1a974",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos de Segurança Cibernética – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-fundamentos-de-seguranca-da-informacao-na-transformacao-digi-c-ae6f43f4.html": {
 "cidades": [],
@@ -25669,6 +26509,23 @@
 ],
 "titulo": "Fundamentos do Python 1",
 "ultimo": "2026-12-11"
+},
+"curso-fundamentos-do-python-1-senai-df-gratuidade-regimental-edita-c-753b458e.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-753b458e",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos do Python 1 – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-fundamentos-e-diretrizes-do-sus-c-51fbcb2d.html": {
 "cidades": [],
@@ -26590,6 +27447,24 @@
 "titulo": "Gestão de Estoques",
 "ultimo": "2026-12-06"
 },
+"curso-gestao-de-estoques-senai-df-gratuidade-regimental-edital-01-c-732444fa.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-732444fa",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Gestão de Estoques – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-gestao-de-financas-pessoais-c-2204a779.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -26743,6 +27618,24 @@
 ],
 "titulo": "Gestão de Pessoas em Unidades de Alimentação e Nutrição (UAN)",
 "ultimo": "2026-12-01"
+},
+"curso-gestao-de-processos-senai-df-gratuidade-regimental-edital-01-c-41ea49a7.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-41ea49a7",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Gestão de Processos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-gestao-de-projetos-com-msproject-2016-c-8f9aec21.html": {
 "cidades": [],
@@ -27027,6 +27920,24 @@
 ],
 "titulo": "Gestão Financeira | Como Planejar e Controlar seu Negócio",
 "ultimo": "2026-12-01"
+},
+"curso-gestao-financeira-na-pratica-senai-df-gratuidade-regimental-c-6f1a7884.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-6f1a7884",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Gestão Financeira na Prática – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-gestao-financeira-para-moda-c-700405dd.html": {
 "cidades": [],
@@ -27351,6 +28262,23 @@
 "emprego"
 ],
 "titulo": "Habilitação de Aplicadores de Defensivos Agrícolas",
+"ultimo": "2026-12-12"
+},
+"curso-hacker-etico-senai-df-gratuidade-regimental-edital-01-2027-c-6dbb841c.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-6dbb841c",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Hacker Ético – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-hamburguer-artesanal-c-dc960e8f.html": {
@@ -28137,6 +29065,24 @@
 ],
 "titulo": "Iluminação Residencial",
 "ultimo": "2026-12-01"
+},
+"curso-ilustracao-digital-com-adobe-illustrator-senai-df-gratuidade-c-1803b6e1.html": {
+"cidades": [
+"Brasília",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-1803b6e1",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Ilustração Digital com Adobe Illustrator – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-ilustracao-digital-para-animacao-2d-c-f013b189.html": {
 "cidades": [
@@ -29931,6 +30877,23 @@
 "titulo": "Instagram para Produtores Rurais",
 "ultimo": "2026-12-12"
 },
+"curso-instalacao-de-carregador-eletrico-veicular-wallbox-senai-df-c-566bbab1.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-566bbab1",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalação de Carregador Elétrico Veicular (WALLBOX) – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-instalacao-de-drywall-c-f8c43e3b.html": {
 "cidades": [
 "São José dos Campos"
@@ -30239,6 +31202,22 @@
 ],
 "titulo": "Instalador Hidráulico Predial",
 "ultimo": "2026-12-08"
+},
+"curso-instalador-hidraulico-senai-df-gratuidade-regimental-edital-c-2e8a77ce.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-2e8a77ce",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador Hidráulico – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-instalar-e-configurar-componentes-de-hardware-c-e72c7ec8.html": {
 "cidades": [
@@ -33107,6 +34086,23 @@
 "titulo": "Linux Essentials",
 "ultimo": "2026-11-24"
 },
+"curso-linux-profissional-2-com-red-hat-senai-df-gratuidade-regimen-c-86f14485.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-86f14485",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Linux Profissional 2 com Red Hat – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-linux-unhatched-c-4f355a45.html": {
 "cidades": [
 "Belém"
@@ -34815,6 +35811,22 @@
 "titulo": "Marceneiro",
 "ultimo": "2026-12-12"
 },
+"curso-marceneiro-de-moveis-planejados-senai-df-gratuidade-regiment-c-5746d7f7.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-5746d7f7",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Marceneiro de Móveis Planejados – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-marcos-legais-antirracistas-para-igualdade-racial-c-66b14c4b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -35884,6 +36896,23 @@
 "titulo": "Mecânico de Climatização Residencial",
 "ultimo": "2026-12-12"
 },
+"curso-mecanico-de-climatizacao-residencial-senai-df-gratuidade-reg-c-39b4b298.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-39b4b298",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Climatização Residencial – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-mecanico-de-equipamentos-de-mineracao-c-33baa842.html": {
 "cidades": [
 "Paragominas"
@@ -36041,6 +37070,22 @@
 "emprego"
 ],
 "titulo": "Mecânico de Manutenção em Máquina de Costura",
+"ultimo": "2026-12-12"
+},
+"curso-mecanico-de-manutencao-em-motocicletas-senai-df-gratuidade-r-c-9ab0d65b.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-9ab0d65b",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção em Motocicletas – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-mecanico-de-manutencao-em-motores-ciclo-otto-c-51542719.html": {
@@ -36206,6 +37251,23 @@
 "emprego"
 ],
 "titulo": "Mecânico de Refrigeração e Climatização Residencial",
+"ultimo": "2026-12-12"
+},
+"curso-mecanico-de-refrigeracao-residencial-senai-df-gratuidade-reg-c-59a24eee.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-59a24eee",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Refrigeração Residencial – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-mecanico-de-transmissao-mecanica-de-veiculos-leves-c-82dd6d5f.html": {
@@ -36504,6 +37566,24 @@
 "emprego"
 ],
 "titulo": "Método PPP - Pessoas, Processos e Planejamento",
+"ultimo": "2026-12-12"
+},
+"curso-metodologias-ageis-melhorando-a-produtividade-e-resultados-s-c-463b9dfb.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-463b9dfb",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Metodologias Ágeis: Melhorando a Produtividade e Resultados – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-metodologias-ativas-de-aprendizagem-para-educadores-c-d5da9233.html": {
@@ -37630,6 +38710,22 @@
 "titulo": "Montador de Painéis Elétricos Industriais",
 "ultimo": "2026-12-11"
 },
+"curso-montador-de-sistemas-de-construcao-a-seco-senai-df-gratuidad-c-822b12ce.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-822b12ce",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montador de Sistemas de Construção a Seco – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-montador-e-operador-de-computador-c-d587d929.html": {
 "cidades": [
 "João Pessoa"
@@ -37694,6 +38790,24 @@
 ],
 "titulo": "Montador e Reparador de Computadores",
 "ultimo": "2026-11-23"
+},
+"curso-montador-e-reparador-de-computadores-senai-df-gratuidade-reg-c-74dcae7f.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-74dcae7f",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Montador e Reparador de Computadores – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-montagem-configuracao-e-manutencao-de-computadores-c-7ae32d1f.html": {
 "cidades": [
@@ -40260,6 +41374,25 @@
 "titulo": "Operador de Computador",
 "ultimo": "2026-12-12"
 },
+"curso-operador-de-computador-com-ia-senai-df-gratuidade-regimental-c-1c0f5105.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-1c0f5105",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Operador de Computador com IA – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-operador-de-computador-integrado-ao-ensino-medio-eja-curso-f-c-18821eaa.html": {
 "cidades": [
 "Ceará-Mirim",
@@ -40715,6 +41848,25 @@
 "emprego"
 ],
 "titulo": "Operador de telemarketing",
+"ultimo": "2026-12-12"
+},
+"curso-operador-de-telemarketing-senai-df-gratuidade-regimental-edi-c-d33d1235.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-d33d1235",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operador de Telemarketing – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-operador-de-turismo-receptivo-c-2503b63e.html": {
@@ -41254,6 +42406,23 @@
 "titulo": "Pá Carregadora | NR 31.12",
 "ultimo": "2026-12-06"
 },
+"curso-pacote-adobe-para-design-de-moda-senai-df-gratuidade-regimen-c-f761e6c0.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-f761e6c0",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Pacote Adobe para Design de Moda – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-pacote-office-2016-trilhas-de-conhecimento-c-4b227a3c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -41332,6 +42501,23 @@
 ],
 "titulo": "Padeiro",
 "ultimo": "2026-12-11"
+},
+"curso-padeiro-senai-df-gratuidade-regimental-edital-01-2027-c-8ebfadbe.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-8ebfadbe",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Padeiro – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-paisagismo-elementos-e-composicao-c-a18cf8e1.html": {
 "cidades": [
@@ -45597,6 +46783,23 @@
 "titulo": "Processo de Julgamento e Tomada de Decisões Responsáveis",
 "ultimo": "2026-12-12"
 },
+"curso-processo-eleitoral-da-cipa-senai-df-gratuidade-regimental-ed-c-e53027ba.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-e53027ba",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Processo Eleitoral da CIPA – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-processos-criativos-em-moda-c-bef84419.html": {
 "cidades": [
 "São Bernardo do Campo"
@@ -46285,6 +47488,24 @@
 "titulo": "Produção de Pólen e Própolis - Módulo 3",
 "ultimo": "2026-11-29"
 },
+"curso-producao-de-portfolio-criativo-senai-df-gratuidade-regimenta-c-95b44847.html": {
+"cidades": [
+"Brasília",
+"Sobradinho",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-95b44847",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produção de Portfólio Criativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-producao-de-propolis-c-91ef9b88.html": {
 "cidades": [
 "Contagem"
@@ -46578,6 +47799,23 @@
 ],
 "titulo": "Produtividade Colaborativa com IA",
 "ultimo": "2026-11-24"
+},
+"curso-produtividade-e-lideranca-senai-df-gratuidade-regimental-edi-c-f07d6ae0.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-f07d6ae0",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Produtividade e Liderança – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-produtividade-pessoal-com-ia-c-afcc59a8.html": {
 "cidades": [],
@@ -47478,6 +48716,22 @@
 "titulo": "Projetista de Móveis",
 "ultimo": "2026-12-12"
 },
+"curso-projetista-moveleiro-senai-df-gratuidade-regimental-edital-0-c-4f13b4af.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-4f13b4af",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Projetista Moveleiro – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-projeto-atelie-criativo-oferece-oficinas-gratuitas-em-belfor-c-6a0bdf91.html": {
 "cidades": [
 "Belford Roxo"
@@ -47508,6 +48762,24 @@
 ],
 "titulo": "Projeto de Espaços Efêmeros",
 "ultimo": "2026-12-10"
+},
+"curso-projetos-eletricos-com-autocad-senai-df-gratuidade-regimenta-c-25086723.html": {
+"cidades": [
+"Brasília",
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-25086723",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Projetos Elétricos com AutoCAD – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-projetos-praticos-de-ia-no-agro-c-2220e188.html": {
 "cidades": [],
@@ -48706,6 +49978,24 @@
 "emprego"
 ],
 "titulo": "Recuperação de Pastagens Degradadas",
+"ultimo": "2026-12-12"
+},
+"curso-recursos-humanos-legislacao-equipes-e-carreiras-senai-df-gra-c-47bd5c2c.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-47bd5c2c",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Recursos Humanos: Legislação, Equipes e Carreiras – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-redacao-de-textos-empresariais-e-oficiais-c-b116b711.html": {
@@ -51709,6 +52999,22 @@
 "titulo": "Soldador - Eletrodo Revestido, MIG, MAG e TIG",
 "ultimo": "2026-12-03"
 },
+"curso-soldador-eletrodo-revestido-senai-df-gratuidade-regimental-e-c-dea713bb.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-dea713bb",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Soldador Eletrodo Revestido – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-soldador-mecanico-c-2000bf2e.html": {
 "cidades": [
 "Três Rios"
@@ -53179,6 +54485,22 @@
 "emprego"
 ],
 "titulo": "Técnicas em Serviços de Restaurantes, Bares e Similares",
+"ultimo": "2026-12-12"
+},
+"curso-tecnicas-industriais-de-manutencao-em-rolamentos-senai-df-gr-c-8fca7784.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-8fca7784",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas Industriais de Manutenção em Rolamentos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-12"
 },
 "curso-tecnicas-laboratoriais-de-imuno-hematologia-c-53e5016a.html": {
@@ -56323,6 +57645,997 @@
 "titulo": "Técnico em Zootecnia integrado ao ensino médio (EJA EPT) – IFMS Campus Nova Andradina",
 "ultimo": "2026-11-27"
 },
+"curso-tecnico-integrado-em-administracao-ifce-campus-mombaca-selec-c-48a769fd.html": {
+"cidades": [
+"Mombaça"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-48a769fd",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Administração – IFCE campus Mombaça (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-agroindustria-eja-ifce-campus-taua-sele-c-d7a5f7b9.html": {
+"cidades": [
+"Tauá"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-d7a5f7b9",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Agroindústria (EJA) – IFCE campus Tauá (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-agroindustria-ifce-campus-crato-selecao-c-a590af30.html": {
+"cidades": [
+"Crato"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-a590af30",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Agroindústria – IFCE campus Crato (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-agropecuaria-ifce-campus-crato-selecao-c-006849eb.html": {
+"cidades": [
+"Crato"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-006849eb",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Agropecuária – IFCE campus Crato (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-agropecuaria-ifce-campus-umirim-selecao-c-87e17131.html": {
+"cidades": [
+"Umirim"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-87e17131",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Agropecuária – IFCE campus Umirim (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-automacao-industrial-ifce-campus-jaguar-c-babda422.html": {
+"cidades": [
+"Jaguaribe"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-babda422",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Automação Industrial – IFCE campus Jaguaribe (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-edificacoes-ifce-campus-itapipoca-selec-c-94dab06c.html": {
+"cidades": [
+"Itapipoca"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-94dab06c",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Edificações – IFCE campus Itapipoca (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-eletromecanica-ifce-campus-jaguaribe-se-c-5aa09140.html": {
+"cidades": [
+"Jaguaribe"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-5aa09140",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Eletromecânica – IFCE campus Jaguaribe (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-eletronica-ifce-campus-caninde-selecao-c-e384f029.html": {
+"cidades": [
+"Canindé"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-e384f029",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Eletrônica – IFCE campus Canindé (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-eletrotecnica-proeja-ifce-campus-cedro-c-3fee8794.html": {
+"cidades": [
+"Cedro"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-3fee8794",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Eletrotécnica (PROEJA) – IFCE campus Cedro (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-eventos-ifce-campus-caninde-selecao-com-c-10dcc492.html": {
+"cidades": [
+"Canindé"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-10dcc492",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Eventos – IFCE campus Canindé (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-gastronomia-ifce-campus-guaramiranga-se-c-a70936c5.html": {
+"cidades": [
+"Guaramiranga"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-a70936c5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Gastronomia – IFCE campus Guaramiranga (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-informatica-ifce-campus-itapipoca-selec-c-d38006d7.html": {
+"cidades": [
+"Itapipoca"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-d38006d7",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico Integrado em Informática – IFCE campus Itapipoca (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-informatica-ifce-campus-mombaca-selecao-c-1558e93f.html": {
+"cidades": [
+"Mombaça"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-1558e93f",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico Integrado em Informática – IFCE campus Mombaça (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-informatica-ifce-campus-umirim-selecao-c-d9e34fcb.html": {
+"cidades": [
+"Umirim"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-d9e34fcb",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico Integrado em Informática – IFCE campus Umirim (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-informatica-para-internet-ifce-campus-c-c-866c3b7f.html": {
+"cidades": [
+"Crato"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-866c3b7f",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico Integrado em Informática para Internet – IFCE campus Crato (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-informatica-para-internet-ifce-campus-j-c-0c3eb361.html": {
+"cidades": [
+"Jaguaribe"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-0c3eb361",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico Integrado em Informática para Internet – IFCE campus Jaguaribe (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-lazer-ifce-campus-crato-selecao-complem-c-1fb70e18.html": {
+"cidades": [
+"Crato"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-1fb70e18",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Lazer – IFCE campus Crato (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-integrado-em-mecanica-ifce-campus-itapipoca-selecao-c-564b419c.html": {
+"cidades": [
+"Itapipoca"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-564b419c",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico Integrado em Mecânica – IFCE campus Itapipoca (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-administracao-ead-ifce-campus-cedro-s-c-c8839c95.html": {
+"cidades": [
+"Cedro"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-c8839c95",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Administração (EaD) – IFCE campus Cedro (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-administracao-ead-ifce-campus-guarami-c-3f49a527.html": {
+"cidades": [
+"Guaramiranga"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-3f49a527",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Administração (EaD) – IFCE campus Guaramiranga (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-administracao-ifce-campus-baturite-se-c-85cb9c49.html": {
+"cidades": [
+"Baturité"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-85cb9c49",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Administração – IFCE campus Baturité (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-administracao-ifce-campus-jaguaruana-c-6f58c936.html": {
+"cidades": [
+"Jaguaruana"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-6f58c936",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Administração – IFCE campus Jaguaruana (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agroindustria-ifce-campus-iguatu-sele-c-bd8a30c2.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-bd8a30c2",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agroindústria – IFCE campus Iguatu (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agroindustria-ifce-campus-sobral-sele-c-46a3ab30.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-46a3ab30",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agroindústria – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agropecuaria-ifce-campus-crato-seleca-c-e0e23157.html": {
+"cidades": [
+"Crato"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-e0e23157",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agropecuária – IFCE campus Crato (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agropecuaria-ifce-campus-iguatu-selec-c-210cb027.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-210cb027",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agropecuária – IFCE campus Iguatu (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agropecuaria-ifce-campus-sobral-selec-c-8e643ee7.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-8e643ee7",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agropecuária – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-agropecuaria-ifce-campus-umirim-selec-c-79bfd6d8.html": {
+"cidades": [
+"Umirim"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-79bfd6d8",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Agropecuária – IFCE campus Umirim (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-automacao-industrial-ifce-campus-pece-c-b559ef5e.html": {
+"cidades": [
+"São Gonçalo do Amarante"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-b559ef5e",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Automação Industrial – IFCE campus Pecém (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-comercio-ifce-campus-iguatu-selecao-c-c-78ccfe6b.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-78ccfe6b",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Comércio – IFCE campus Iguatu (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-computacao-grafica-ifce-campus-jaguar-c-29dfe488.html": {
+"cidades": [
+"Jaguaruana"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-29dfe488",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Computação Gráfica – IFCE campus Jaguaruana (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-edificacoes-ifce-campus-itapipoca-sel-c-85db1ee3.html": {
+"cidades": [
+"Itapipoca"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-85db1ee3",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Edificações – IFCE campus Itapipoca (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-eletromecanica-ifce-campus-jaguaribe-c-ae59638b.html": {
+"cidades": [
+"Jaguaribe"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-ae59638b",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Eletromecânica – IFCE campus Jaguaribe (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-eletromecanica-ifce-campus-pecem-sele-c-11d72ec8.html": {
+"cidades": [
+"São Gonçalo do Amarante"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-11d72ec8",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Eletromecânica – IFCE campus Pecém (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-eletrotecnica-ifce-campus-pecem-selec-c-a7653300.html": {
+"cidades": [
+"São Gonçalo do Amarante"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-a7653300",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Eletrotécnica – IFCE campus Pecém (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-eletrotecnica-ifce-campus-sobral-sele-c-f17dc3de.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-f17dc3de",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Eletrotécnica – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-eventos-ead-ifce-campus-baturite-sele-c-38fa964e.html": {
+"cidades": [
+"Baturité"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-38fa964e",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Eventos (EaD) – IFCE campus Baturité (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-geoprocessamento-ifce-campus-juazeiro-c-44469724.html": {
+"cidades": [
+"Juazeiro do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-44469724",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Geoprocessamento – IFCE campus Juazeiro do Norte (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-guia-de-turismo-ifce-campus-aracati-s-c-5eae573d.html": {
+"cidades": [
+"Aracati"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-5eae573d",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Guia de Turismo – IFCE campus Aracati (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-ifce-campus-caninde-selec-c-e5e05598.html": {
+"cidades": [
+"Canindé"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-e5e05598",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática – IFCE campus Canindé (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-ifce-campus-iguatu-seleca-c-c3a9b36a.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-c3a9b36a",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática – IFCE campus Iguatu (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-ifce-campus-jaguaruana-se-c-034687ef.html": {
+"cidades": [
+"Jaguaruana"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-034687ef",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática – IFCE campus Jaguaruana (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-para-internet-ead-ifce-ca-c-0bd3a884.html": {
+"cidades": [
+"Limoeiro do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-0bd3a884",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática para Internet (EaD) – IFCE campus Limoeiro do Norte (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-para-internet-ead-ifce-ca-c-a8b1c1da.html": {
+"cidades": [
+"Paracuru"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-a8b1c1da",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática para Internet (EaD) – IFCE campus Paracuru (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-informatica-para-internet-ifce-campus-c-e7eac6f4.html": {
+"cidades": [
+"Tauá"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-e7eac6f4",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Informática para Internet – IFCE campus Tauá (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-manutencao-e-suporte-em-informatica-i-c-8443be26.html": {
+"cidades": [
+"Guaramiranga"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-8443be26",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Manutenção e Suporte em Informática – IFCE campus Guaramiranga (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-mecanica-ifce-campus-itapipoca-seleca-c-57944998.html": {
+"cidades": [
+"Itapipoca"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-57944998",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Mecânica – IFCE campus Itapipoca (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-mecanica-ifce-campus-sobral-selecao-c-c-519ee2ec.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-519ee2ec",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Mecânica – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-meio-ambiente-ifce-campus-limoeiro-do-c-2a2dfbc6.html": {
+"cidades": [
+"Limoeiro do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-2a2dfbc6",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Meio Ambiente – IFCE campus Limoeiro do Norte (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-meio-ambiente-ifce-campus-paracuru-se-c-fff5dcde.html": {
+"cidades": [
+"Paracuru"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-fff5dcde",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Meio Ambiente – IFCE campus Paracuru (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-meio-ambiente-ifce-campus-sobral-sele-c-1e0ab7a1.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-1e0ab7a1",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Meio Ambiente – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-nutricao-e-dietetica-ifce-campus-igua-c-b07fde75.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-b07fde75",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Nutrição e Dietética – IFCE campus Iguatu (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-panificacao-ifce-campus-baturite-sele-c-461f78f5.html": {
+"cidades": [
+"Baturité"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-461f78f5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Panificação – IFCE campus Baturité (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-panificacao-ifce-campus-limoeiro-do-n-c-3afd213f.html": {
+"cidades": [
+"Limoeiro do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-3afd213f",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Panificação – IFCE campus Limoeiro do Norte (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-panificacao-ifce-campus-sobral-seleca-c-b847b012.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-b847b012",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Panificação – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-quimica-ifce-campus-pecem-selecao-com-c-d7dd33c0.html": {
+"cidades": [
+"São Gonçalo do Amarante"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-d7dd33c0",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Química – IFCE campus Pecém (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-redes-de-computadores-ifce-campus-par-c-21665759.html": {
+"cidades": [
+"Paracuru"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-21665759",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Técnico Subsequente em Redes de Computadores – IFCE campus Paracuru (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-restaurante-e-bar-ead-ifce-campus-mar-c-f7f22ed0.html": {
+"cidades": [
+"Maranguape"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-f7f22ed0",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Restaurante e Bar (EaD) – IFCE campus Maranguape (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-seguranca-do-trabalho-ifce-campus-sob-c-8e90d819.html": {
+"cidades": [
+"Sobral"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-8e90d819",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Segurança do Trabalho – IFCE campus Sobral (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
+"curso-tecnico-subsequente-em-sistemas-de-energia-renovavel-ifce-ca-c-c7e00f7e.html": {
+"cidades": [
+"Juazeiro do Norte"
+],
+"desde": "2026-12-12",
+"entidade": "IFCE",
+"id": "C-c7e00f7e",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico Subsequente em Sistemas de Energia Renovável – IFCE campus Juazeiro do Norte (Seleção Complementar 2027.1)",
+"ultimo": "2026-12-12"
+},
 "curso-tecnologia-da-informacao-na-educacao-ticseduca-c-6a225708.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -56577,6 +58890,22 @@
 "titulo": "TI como Elemento Estratégico nas Organizações",
 "ultimo": "2026-11-28"
 },
+"curso-tingimento-natural-e-estamparia-botanica-senai-df-gratuidade-c-89683530.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-89683530",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tingimento Natural e Estamparia Botânica – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
+},
 "curso-tomate-inspecao-de-pragas-e-doencas-c-cd4c6a59.html": {
 "cidades": [
 "Caconde"
@@ -56660,6 +58989,22 @@
 ],
 "titulo": "Torneio de pesca",
 "ultimo": "2026-12-04"
+},
+"curso-torneiro-mecanico-senai-df-gratuidade-regimental-edital-01-2-c-b33e304e.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-b33e304e",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Torneiro Mecânico – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-torra-do-cafe-c-c3019658.html": {
 "cidades": [
@@ -57168,6 +59513,23 @@
 ],
 "titulo": "Tráfego Pago Como Anunciar no Instagram e Facebook",
 "ultimo": "2026-12-11"
+},
+"curso-trajes-juninos-tecnicas-de-acabamento-e-ornamentacao-senai-d-c-0d7de4fe.html": {
+"cidades": [
+"Gama",
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-0d7de4fe",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Trajes Juninos - Técnicas de Acabamento e Ornamentação – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-trancas-afro-tecnicas-e-estilos-c-d1213149.html": {
 "cidades": [
@@ -57945,6 +60307,22 @@
 ],
 "titulo": "Uso de café na culinária caseira",
 "ultimo": "2026-12-02"
+},
+"curso-uso-e-operacao-de-drone-senai-df-gratuidade-regimental-edita-c-755507b9.html": {
+"cidades": [
+"Taguatinga"
+],
+"desde": "2026-12-12",
+"entidade": "SENAI Distrito Federal (Gratuidade Regimental)",
+"id": "C-755507b9",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Uso e Operação de Drone – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-12"
 },
 "curso-utilize-seo-e-sem-c-be9ea4cd.html": {
 "cidades": [],

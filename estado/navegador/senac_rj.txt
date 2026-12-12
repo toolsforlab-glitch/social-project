@@ -1,4 +1,4 @@
-#LIDO|2026-12-11|https://www.rj.senac.br|atualizado=10/12/2026|turmas=3
+#LIDO|2026-12-12|https://www.rj.senac.br|atualizado=10/12/2026|turmas=3
 F|principal|Curso Técnico Gratuito UMA PARCERIA DO GOVERNO DO ESTADO.Curso gratuito com Certificado SenacBolsa Permanência de R$ 400Prêmio Conclusão de R$ 1.000Últimas vagas
 F|principal|Curso Técnico Gratuito
 F|principal|Curso gratuito com Certificado Senac

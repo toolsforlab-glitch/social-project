@@ -1580,13 +1580,28 @@ def correr(fonte):
                 curso, frase = str(t.get("curso") or "").strip(), str(t.get("frase") or "")
                 if not curso or (citacao_valida(frase, texto) and chave(curso) in chave(frase)):
                     continue
-                nome = re.sub(r"\s*[-–]\s*(semi)?presencial$", "", curso, flags=re.I)
+                # o turno pode vir no nome («… (Matutino)») ou só no horário («das 13:00 às 17:00h»)
+                m_t = re.search(r"\((matutino|vespertino|noturno)\)", curso, flags=re.I)
+                nome = re.sub(r"\s*\((matutino|vespertino|noturno)\)", "", curso, flags=re.I)
+                nome = re.sub(r"\s*[-–]\s*(semi)?presencial$", "", nome, flags=re.I)
                 cands = [b for b in blocos if chave(nome) in chave(b) or parecido_na_frase(nome, b)]
-                turno = str(t.get("horario") or t.get("turno") or "")
+                hor = str(t.get("horario") or t.get("turno") or "")
+                turno = m_t.group(1) if m_t else ""
+                if not turno:
+                    m_p = re.search(r"(matutino|vespertino|noturno)", hor, flags=re.I)
+                    m_h = re.search(r"(\d{1,2})\s*[:h]", hor)
+                    if m_p:
+                        turno = m_p.group(1)
+                    elif m_h:
+                        h = int(m_h.group(1))
+                        turno = "matutino" if h < 12 else "vespertino" if h < 18 else "noturno"
                 if len(cands) > 1 and turno:
-                    cands = [b for b in cands if chave(turno.split()[0]) in chave(b)] or cands
+                    cands = [b for b in cands if chave(turno) in chave(b)] or cands
                 if len(cands) == 1:
                     t["frase"] = cands[0]
+                    if m_t:  # o turno sai do nome do curso e fica no horário
+                        t["curso"] = re.sub(r"\s*\((matutino|vespertino|noturno)\)", "", curso, flags=re.I).strip()
+                        t["horario"] = t.get("horario") or m_t.group(1).capitalize()
         if fonte.get("prova_janela") and isinstance(res, dict):
             # tabela com o nome do curso, a data e o turno partidos em colunas à volta da linha da carga horária
             # (SENAI AP): a prova é a única janela de linhas do PDF, à volta de uma linha com essa carga horária, que

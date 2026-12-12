@@ -370,6 +370,16 @@
   }
   // opções abertas de um cartão: as turmas atuais; num cartão geral (ex.: Senac SP), as turmas que reúne; senão 1 (28/11/2026)
   function opcoesAbertas(c) { return (c.turmas || []).length ? turmasAtuais(c).filter(function (t) { return !turmaAbreEmBreve(t); }).length : (c.turmas_abertas || 1); }
+  // Oportunidades = curso por cidade (12/12/2026, decisão do responsável, que substitui a contagem por turma de 28/11 e
+  // 9/12): o mesmo curso na mesma cidade conta 1, tenha uma turma ou vinte; o mesmo curso em três cidades conta 3. Umas
+  // instituições publicam cada turma e outras não, e contar turmas comparava coisas diferentes (o Firjan SENAI era 38% do
+  // total). On-line conta 1; no Distrito Federal o município é um só (Brasília), por isso cada curso conta 1.
+  // A mesma regra está em construir_site.py (gravar_resumo_busca) e em paginas_lugar.py (ofertas).
+  function ofertasAbertas(c) {
+    if ((c.turmas || []).length && !opcoesAbertas(c)) return 0;
+    if (c.modalidade === "online" || c.local === "BR-DF") return 1;
+    return Math.max(1, cidadesDe(c).length);
+  }
   // Busca por cidade (pedido do responsável, 2/12/2026): mostra também as turmas cuja inscrição abre nos próximos
   // DIAS_POR_ABRIR dias, com a data de abertura em destaque, para quem procura na sua cidade não achar a lista vazia.
   // Só a lista de cursos liga isto (comPorAbrir), e só sem período escolhido no calendário.
@@ -1270,11 +1280,11 @@
       var todos = semFuturos(d.cursos).filter(function (c) {
         return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c);
       });
-      // Oportunidades: cada turma aberta conta 1; curso sem turmas conta 1 (ou as turmas que reúne). É a mesma conta da
+      // Oportunidades: curso por cidade (ofertasAbertas, 12/12/2026). É a mesma conta da
       // entrada da busca (resumo-busca.json, construir_site.py/gravar_resumo_busca). On-line é todo curso on-line, também
       // o que só aceita moradores de um estado (9/12/2026, pedido do responsável: números iguais, nas unidades maiores;
       // antes o on-line de um estado contava como presencial).
-      var soma = function (lista) { return lista.reduce(function (n, c) { return n + opcoesAbertas(c); }, 0); };
+      var soma = function (lista) { return lista.reduce(function (n, c) { return n + ofertasAbertas(c); }, 0); };
       var resultados = todos.length;
       var total = soma(todos);
       var online = soma(todos.filter(function (c) { return c.modalidade === "online"; }));
@@ -1299,7 +1309,7 @@
       todos.forEach(function (c) {
         var h = horas(c), i = limites.length;
         if (h !== null) limites.forEach(function (x, k) { if (h > x[2] && h <= x[3]) i = k; });
-        faixas[i][1] += opcoesAbertas(c);
+        faixas[i][1] += ofertasAbertas(c);
       });
       el("numeros-duracao").innerHTML = faixas.map(function (f) {
         // o fundo da barra é o total (100%); a parte azul é a parcela desta faixa (pedido do responsável, 25/11/2026)
@@ -1310,7 +1320,7 @@
       (site.locais || []).forEach(function (l) { if (/^BR-/.test(l.id)) ativos[l.id.slice(3)] = 1; });
       // cada turma aberta conta como uma opção: curso com turmas conta as turmas atuais; cartão geral (ex.: Senac SP)
       // conta as turmas que reúne; os outros contam 1 (pedido do responsável, 28/11/2026)
-      var opcoes = opcoesAbertas;
+      var opcoes = ofertasAbertas;
       todos.forEach(function (c) { if (c.modalidade !== "online" && /^BR-/.test(c.local || "")) porUf[c.local.slice(3)] = (porUf[c.local.slice(3)] || 0) + opcoes(c); });
       var max = Math.max.apply(null, [1].concat(Object.keys(porUf).map(function (k) { return porUf[k]; })));
       var svg = el("mapa-brasil"), g = el("mapa-bolinhas");
@@ -1318,7 +1328,7 @@
       function textoDica(uf) {
         var n = porUf[uf] || 0;
         return (nomeUf[uf] || uf) + ": " + (!ativos[uf] ? "ainda não faz parte do site"
-          : n === 1 ? "1 opção presencial (curso ou turma)" : n.toLocaleString("pt-BR") + " opções presenciais (cursos e turmas)");
+          : n === 1 ? "1 oportunidade presencial" : n.toLocaleString("pt-BR") + " oportunidades presenciais");
       }
       if (svg && g) {
         var marcas = "";
@@ -1360,9 +1370,7 @@
       }
       // «Onde há mais e menos»: cada curso conta uma vez (12/12/2026, pedido do responsável: o Firjan SENAI traz as turmas
       // uma a uma e a maioria das fontes não, por isso contar turmas comparava coisas diferentes entre estados)
-      var cursosUf = {};
-      todos.forEach(function (c) { if (c.modalidade !== "online" && /^BR-/.test(c.local || "")) cursosUf[c.local.slice(3)] = (cursosUf[c.local.slice(3)] || 0) + 1; });
-      ondeNumeros(cursosUf, ativos, nomeUf);
+      ondeNumeros(porUf, ativos, nomeUf);  // a mesma conta do mapa: curso por cidade (12/12/2026)
     }).catch(function () { el("numeros-cartoes").innerHTML = '<p class="vazio">Não foi possível carregar os números agora.</p>'; });
     acessosNumeros();
   }
@@ -1393,8 +1401,8 @@
         return { nome: c.cidade + " (" + c.uf + ")", n: c.cursos, taxa: c.cursos * 100000 / c.populacao };
       }).sort(function (a, b) { return b.taxa - a.taxa; });
       if (!estados.length) return;
-      el("onde-estados").innerHTML = barras(estados, ["curso", "cursos"]);
-      el("onde-capitais").innerHTML = barras(capitais, ["curso", "cursos"]);
+      el("onde-estados").innerHTML = barras(estados, ["oportunidade", "oportunidades"]);
+      el("onde-capitais").innerHTML = barras(capitais, ["oportunidade", "oportunidades"]);
       if (d.atualizado) el("onde-data").textContent = "Contagem das capitais de " + dataBonita(d.atualizado) + ".";
       caixa.hidden = false;
     }).catch(function () {});
@@ -2202,7 +2210,7 @@
       if (o && o !== "online" && res.length) resumo += res.length === 1 ? " presencial" : " presenciais";
       // cartões gerais reúnem muitas turmas: a contagem diz também o total de turmas abertas (pedido do responsável, 28/11/2026)
       if (res.some(function (c) { return c.turmas_abertas; })) {
-        var nOpcoes = res.reduce(function (s, c) { return s + opcoesAbertas(c); }, 0);
+        var nOpcoes = res.reduce(function (s, c) { return s + ofertasAbertas(c); }, 0);
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
         resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
           (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";

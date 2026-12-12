@@ -1581,9 +1581,12 @@ def correr(fonte):
                 if not curso or (citacao_valida(frase, texto) and chave(curso) in chave(frase)):
                     continue
                 # o turno pode vir no nome («… (Matutino)») ou só no horário («das 13:00 às 17:00h»)
-                m_t = re.search(r"\((matutino|vespertino|noturno)\)", curso, flags=re.I)
-                nome = re.sub(r"\s*\((matutino|vespertino|noturno)\)", "", curso, flags=re.I)
-                nome = re.sub(r"\s*[-–]\s*(semi)?presencial$", "", nome, flags=re.I)
+                # o modelo escreve o nome de muitas maneiras: «… - Semipresencial (Matutino)», «… (Semipresencial) -
+                # Vespertino»; tiram-se o turno e a modalidade, onde estiverem
+                m_t = re.search(r"\b(matutino|vespertino|noturno)\b", curso, flags=re.I)
+                nome = re.sub(r"[(\[]?\s*\b(?:semi-?presencial|presencial|matutino|vespertino|noturno)\b\s*[)\]]?", " ",
+                              curso, flags=re.I)
+                nome = re.sub(r"\s*[-–]\s*(?=[-–]|$)", "", re.sub(r"\s+", " ", nome)).strip(" -–")
                 cands = [b for b in blocos if chave(nome) in chave(b) or parecido_na_frase(nome, b)]
                 hor = str(t.get("horario") or t.get("turno") or "")
                 turno = m_t.group(1) if m_t else ""
@@ -1597,6 +1600,8 @@ def correr(fonte):
                         turno = "matutino" if h < 12 else "vespertino" if h < 18 else "noturno"
                 if len(cands) > 1 and turno:
                     cands = [b for b in cands if chave(turno) in chave(b)] or cands
+                if len(cands) != 1:
+                    print(f"    prova pela página: {len(blocos)} blocos, {len(cands)} candidatos para «{nome}» (turno «{turno}»)")
                 if len(cands) == 1:
                     t["frase"] = cands[0]
                     # o nome fica como na página: sem o turno «(Matutino)» nem a modalidade «- Semipresencial»

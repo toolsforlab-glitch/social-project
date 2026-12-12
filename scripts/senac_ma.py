@@ -52,7 +52,7 @@ FONTES = [
      "lista": "https://portal.ac.senac.br/psg/editais", "prefixo_turma": "https://portal.ac.senac.br/psg/assets/arquivos/"},
     {"nome": "Senai MA", "uf": "MA", "local": "BR-MA", "regiao": "Maranhão",
      "entidade": "Senai Maranhão (Programa SENAI de Gratuidade Regimental)", "estado": "estado/senai_ma.json",
-     "programa": "Programa SENAI de Gratuidade Regimental", "listar": "senai_ma",
+     "programa": "Programa SENAI de Gratuidade Regimental", "listar": "senai_ma", "prova_pagina": True,
      "lista": "https://www.fiema.org.br/editais/11/Processos+Seletivos+-+Alunos",
      "prefixo_turma": "https://www.fiema.org.br/edital/"},
     {"nome": "Senac PI", "uf": "PI", "local": "BR-PI", "regiao": "Piauí",
@@ -1558,6 +1558,30 @@ def correr(fonte):
             for t in res.get("turmas") or []:
                 if m_link and not t.get("link_inscricao"):
                     t["link_inscricao"] = m_link.group(1)
+        if fonte.get("prova_pagina") and e.get("texto_pagina") and isinstance(res, dict):
+            # SENAI MA (12/12/2026): o PDF é digitalizado e o OCR parte a tabela dos cursos; a página oficial do edital
+            # escreve, à mão, «Curso: … Turno: … (Vagas: …)». Quando a frase proposta não prova o curso, a prova passa a
+            # ser o bloco dessa página com o nome do curso (e o turno, se houver mais de um bloco com o mesmo nome).
+            # A data de início só fica se estiver no bloco (provar() limpa-a); o resto vem do documento, como sempre.
+            lp = [l for l in e["texto_pagina"].split("\n")]
+            blocos = []
+            for i, l in enumerate(lp):
+                if re.match(r"\s*curso\b", l, flags=re.I):
+                    j = i + 1
+                    while j < len(lp) and j < i + 3 and not re.match(r"\s*(curso\b|per[íi]odo)", lp[j], flags=re.I):
+                        j += 1
+                    blocos.append("\n".join(lp[i:j]))
+            for t in res.get("turmas") or []:
+                curso, frase = str(t.get("curso") or "").strip(), str(t.get("frase") or "")
+                if not curso or (citacao_valida(frase, texto) and chave(curso) in chave(frase)):
+                    continue
+                nome = re.sub(r"\s*[-–]\s*(semi)?presencial$", "", curso, flags=re.I)
+                cands = [b for b in blocos if chave(nome) in chave(b) or parecido_na_frase(nome, b)]
+                turno = str(t.get("horario") or t.get("turno") or "")
+                if len(cands) > 1 and turno:
+                    cands = [b for b in cands if chave(turno.split()[0]) in chave(b)] or cands
+                if len(cands) == 1:
+                    t["frase"] = cands[0]
         if fonte.get("prova_janela") and isinstance(res, dict):
             # tabela com o nome do curso, a data e o turno partidos em colunas à volta da linha da carga horária
             # (SENAI AP): a prova é a única janela de linhas do PDF, à volta de uma linha com essa carga horária, que

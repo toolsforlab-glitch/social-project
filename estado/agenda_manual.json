@@ -358,7 +358,7 @@
       "titulo": "IFCE Limoeiro do Norte: edital do Curso de Extensão Introdução ao Aprendizado de Máquina 2027.1",
       "tarefa": "A página do processo (portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-de-extensao-introducao-ao-aprendizado-de-maquina-20271/) marca a publicação do edital a 11/12/2026 (11h às 21h) e as inscrições de 14/12/2026 (11h) a 14/01/2027. Ler o edital: entra se for gratuito, sem prova (sorteio, ordem de inscrição ou análise de documentos sem notas) e aberto ao público (regras I2, I5, E3, E4). Criar o curso pela seção 7 do REGRAS.md (Por abrir até 14/12, depois Aberto). Pendência de origem: linha 137 de «Pendências para verificar» (vigiar.py, 09/12/2026).",
       "precisa_do_responsavel": false,
-      "feito": "",
+      "feito": "2026-12-12: Edital 34/2026 lido no Chrome (gratuito, ordem de envio do formulário, inscrições de 14/12/2026 a 14/01/2027): criado C-3ac15281 (Publicado, «Por abrir»).",
       "notas": "2026-12-09: o endereço antigo do IFCE redireciona para o portal novo (portal.ifce.edu.br); o edital ainda não saiu."
     },
     {
@@ -368,6 +368,22 @@
       "precisa_do_responsavel": false,
       "feito": "2026-12-11: Edital 28/2026 lido no Chrome: seleção pelas notas do histórico escolar (item 1.2); fica fora (E3). Anotado na pendência da linha 143.",
       "notas": "2026-12-10: criado pela tarefa diária; o edital saiu a 10/12 e não foi lido hoje."
+    },
+    {
+      "data": "2027-01-20",
+      "titulo": "Qualifica Paraná (SENAI PR, Escolas Móveis): 62 turmas com inscrições a partir de 27/01/2027",
+      "tarefa": "A lista pública (https://back-projetoseducacionais.azurewebsites.net/courses/details, lida pela página https://www.senaipr.org.br/qualifica-parana/) tinha a 12/12/2026 62 turmas em 30 cidades, com inscrições de 27/01/2027 a 05–18/03/2027. Ver se o leitor próprio já existe (pendência 163 de «Pendências para verificar»); se não existir, criar os cursos pela seção 7 do REGRAS.md (um por curso e cidade, M8), com «A página não diz como as vagas são preenchidas» em «O que falta confirmar» (I5).",
+      "precisa_do_responsavel": false,
+      "feito": "",
+      "notas": "2026-12-12: criado pela tarefa diária (pendência 163, vigiar.py)."
+    },
+    {
+      "data": "2026-12-15",
+      "titulo": "PSA Sectet 2027/01 (Pará): separar os cursos técnicos por escola, curso e cidade (C-4cfefca5 em Rever)",
+      "tarefa": "O Edital 008/2026 CETEC/DETEC/SECTET (https://www.sectet.pa.gov.br/sites/default/files/Edital%20de%20Alunos%20N%C2%B0%20008.2026_09.12.2026.docx.pdf) tem 16.145 vagas gratuitas em cursos técnicos (integrado, concomitante, subsequente e EJATEC), pré-matrícula de 14/12/2026 a 10/01/2027 por ordem de conclusão. O Anexo II (quadro de vagas por município, escola, curso e turno) precisa de leitura por código (o texto no navegador sai com as letras separadas). Ver se o responsável decidiu (separar por código numa conversa, regra M8, ou exceção do cartão geral) e, conforme a decisão, publicar antes de 10/01/2027.",
+      "precisa_do_responsavel": true,
+      "feito": "",
+      "notas": "2026-12-12: criado pela tarefa diária (pendência 169, Agência Pará)."
     }
   ]
 }

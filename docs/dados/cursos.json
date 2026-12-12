@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:10",
+ "atualizado": "2026-12-11T22:13",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -389844,10 +389844,8 @@
    "necessidades": [
     "profissao",
     "emprego",
-    "comercio",
-    "beleza",
-    "cozinha",
-    "digital"
+    "digital",
+    "linguas"
    ],
    "exclusivo_para": "Morar em Porto Alegre",
    "requisitos": "Morar em Porto Alegre\nTer 16 anos ou mais (alguns cursos exigem 18)\nEscolaridade a partir do ensino fundamental incompleto, conforme o curso",
@@ -389913,9 +389911,7 @@
    "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
-    "emprego",
-    "construcao",
-    "industria"
+    "emprego"
    ],
    "exclusivo_para": "Morar em Porto Alegre",
    "requisitos": "Morar em Porto Alegre\nTer 16 anos ou mais (alguns cursos exigem 18)\nEscolaridade a partir do ensino fundamental incompleto, conforme o curso",

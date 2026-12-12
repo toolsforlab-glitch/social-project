@@ -374,7 +374,7 @@
       "titulo": "Qualifica Paraná (SENAI PR, Escolas Móveis): 62 turmas com inscrições a partir de 27/01/2027",
       "tarefa": "A lista pública (https://back-projetoseducacionais.azurewebsites.net/courses/details, lida pela página https://www.senaipr.org.br/qualifica-parana/) tinha a 12/12/2026 62 turmas em 30 cidades, com inscrições de 27/01/2027 a 05–18/03/2027. Ver se o leitor próprio já existe (pendência 163 de «Pendências para verificar»); se não existir, criar os cursos pela seção 7 do REGRAS.md (um por curso e cidade, M8), com «A página não diz como as vagas são preenchidas» em «O que falta confirmar» (I5).",
       "precisa_do_responsavel": false,
-      "feito": "",
+      "feito": "2026-12-12: feito numa conversa: 36 cursos criados (um por curso e cidade, Publicado, inscrições até 26/01/2027, decisão do responsável sobre o botão «Cadastre-se agora»). Falta o leitor diário (turmas novas chegam pelo vigia).",
       "notas": "2026-12-12: criado pela tarefa diária (pendência 163, vigiar.py)."
     },
     {

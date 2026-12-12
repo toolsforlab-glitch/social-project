@@ -8,7 +8,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Último dia de inscrição: Lógica de Programação
-DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, SENAC GURUPI. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-245886
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, Gurupi. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-245886
 URL:https://www.to.senac.br/cursos/abertos#turma-245886
 BEGIN:VALARM
 ACTION:DISPLAY

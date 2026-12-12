@@ -8,7 +8,7 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Último dia de inscrição: Depilador
-DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, SENAC GURUPI. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-242541
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, Gurupi. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-242541
 URL:https://www.to.senac.br/cursos/abertos#turma-242541
 BEGIN:VALARM
 ACTION:DISPLAY

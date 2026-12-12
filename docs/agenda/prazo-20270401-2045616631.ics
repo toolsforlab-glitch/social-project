@@ -8,7 +8,7 @@ DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Último dia de inscrição: Massagista
-DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, SENAC GURUPI. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-242835
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA GURUPI\, Gurupi. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-242835
 URL:https://www.to.senac.br/cursos/abertos#turma-242835
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -8,7 +8,7 @@ DTSTAMP:20270208T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Último dia de inscrição: Business Intelligence com Power BI
-DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - CENTRO DE EDUCAÇÃO PROFISSIONAL\, SENAC PALMAS. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-243426
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - CENTRO DE EDUCAÇÃO PROFISSIONAL\, Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-243426
 URL:https://www.to.senac.br/cursos/abertos#turma-243426
 BEGIN:VALARM
 ACTION:DISPLAY

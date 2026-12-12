@@ -57,3 +57,16 @@ jobs:
           corpo="Uso fora do normal no servidor da busca por frase ($PERIODO):"$'\n\n'"$motivos"$'\n'"O que fazer: conferir o gasto no Console da Anthropic (Usage, workspace «Busca do site») e pedir ao Claude para pôr os limites guardados no HISTORICO.md («Travas contra abuso da busca com IA»). O teto de US\$ 5 por mês continua valendo: acima dele, o site usa só as regras."
           gh issue create -R "$GITHUB_REPOSITORY" --title "Busca por frase: uso fora do normal ($(date -u +%d/%m/%Y))" --body "$corpo" || true
           echo "$corpo"; exit 1
+
+  # 12/12/2026: o horário de hora em hora de acessos.yml não dispara sozinho; esta rotina também chama a leitura
+  # do contador de acessos (página Números), mesmo quando o aviso de uso fora do normal faz a rodada falhar.
+  contador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pedir a leitura do contador de acessos
+        run: gh workflow run acessos.yml -R "$GITHUB_REPOSITORY" || true

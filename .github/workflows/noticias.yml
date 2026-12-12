@@ -345,3 +345,18 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs estado
           git diff --cached --quiet || (git commit -q -m "Notícias e site $(date -u +%F)" && bash scripts/enviar.sh)
+
+  # 12/12/2026: o horário de hora em hora de acessos.yml não dispara sozinho; esta rotina chama a leitura do
+  # contador de acessos (página Números) no fim de cada rodada, para os números não ficarem parados.
+  contador:
+    needs: [vez, diario]
+    if: ${{ always() && vars.ROTINAS_ATIVAS == 'sim' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pedir a leitura do contador de acessos
+        run: gh workflow run acessos.yml -R "$GITHUB_REPOSITORY" || true

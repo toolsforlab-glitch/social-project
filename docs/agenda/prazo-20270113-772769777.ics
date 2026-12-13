@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-772769777@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede municipal de Nossa Senhora do Socorro
+DESCRIPTION:Nossa Senhora do Socorro. Inscreva-se até hoje. Confirme na página oficial: https://socorro.se.gov.br/Nossa-Senhora-do-Socorro-divulga-calendario-de-matriculas-nas-escolas-da-rede-publica-municipal-para-2027
+URL:https://socorro.se.gov.br/Nossa-Senhora-do-Socorro-divulga-calendario-de-matriculas-nas-escolas-da-rede-publica-municipal-para-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula 2027 na EJA da rede municipal de Nossa Senhora do Socorro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

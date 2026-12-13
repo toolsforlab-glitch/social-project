@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261214-1133215005@cursos-gratuitos
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede municipal de Fortaleza
+DESCRIPTION:Fortaleza. A inscrição abre hoje. Confirme na página oficial: https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-abre-matriculas-2027-para-alunos-novatos-nesta-segunda-feira-14-12
+URL:https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-abre-matriculas-2027-para-alunos-novatos-nesta-segunda-feira-14-12
+END:VEVENT
+END:VCALENDAR

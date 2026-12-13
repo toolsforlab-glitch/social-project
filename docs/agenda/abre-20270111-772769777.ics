@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270111-772769777@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede municipal de Nossa Senhora do Socorro
+DESCRIPTION:Nossa Senhora do Socorro. A inscrição abre hoje. Confirme na página oficial: https://socorro.se.gov.br/Nossa-Senhora-do-Socorro-divulga-calendario-de-matriculas-nas-escolas-da-rede-publica-municipal-para-2027
+URL:https://socorro.se.gov.br/Nossa-Senhora-do-Socorro-divulga-calendario-de-matriculas-nas-escolas-da-rede-publica-municipal-para-2027
+END:VEVENT
+END:VCALENDAR

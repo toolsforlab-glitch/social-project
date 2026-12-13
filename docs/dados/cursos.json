@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:38",
+ "atualizado": "2026-12-13T13:51",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -66919,7 +66919,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-12-13",
    "inicio": "2027-02-15",
    "duracao": "",
    "matricula": "",
@@ -387256,7 +387256,7 @@
    "url": "https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-lanca-catalogo-com-154-cursos-online-gratuitos-e-de-curta-duracao",
    "pagina_propria": true,
    "local": "BR-PR",
-   "modalidade": "presencial",
+   "modalidade": "online",
    "destino": {
     "tipo": "curso",
     "procurar": "",

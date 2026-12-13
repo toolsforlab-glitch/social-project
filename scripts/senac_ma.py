@@ -221,6 +221,7 @@ FONTES = [
 MESES = {m: i + 1 for i, m in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
                                           "setembro", "outubro", "novembro", "dezembro"])}
 MAX_RECENTES_SEM_DATA = 20  # Acre: a lista não tem datas; só os 20 editais mais recentes do ano entram
+DIAS_LISTA_VAZIA = 30  # dias seguidos com a lista oficial vazia até ficar uma pendência para conferir
 DIAS_RECENTES = 15       # inscrições duram 3 a 7 dias: editais mais antigos já não têm inscrição aberta
 MAX_POR_EXECUCAO = 12    # limite de documentos lidos com o Claude por execução (controla o custo)
 MAX_CARACTERES = 30000
@@ -1410,6 +1411,22 @@ def correr(fonte):
         registar_pendencia(base, f"{fonte['nome']}: a lista oficial de editais não abriu ({type(e).__name__}).",
                            "Se a página abre no seu navegador e se os editais mudaram de endereço.", fonte["lista"],
                            origem="senac_ma.py")
+    else:
+        # uma lista que deixa de trazer editais pode ser só falta de editais novos, ou uma página que mudou e o leitor
+        # já não percebe (o SENAI MA passou 12 dias assim sem ninguém notar, 30/11–12/12/2026): conta-se há quantos dias
+        # a lista vem vazia e, a partir de DIAS_LISTA_VAZIA, fica uma pendência para conferir no navegador
+        if editais:
+            print(f"{fonte['nome']}: {len(editais)} editais na lista oficial (depois dos filtros da fonte)")
+            estado.pop("lista_vazia_desde", None)
+        else:
+            desde = estado.setdefault("lista_vazia_desde", hoje)
+            dias = (datetime.date.fromisoformat(hoje) - datetime.date.fromisoformat(desde)).days
+            print(f"{fonte['nome']}: a lista oficial não trouxe nenhum edital (vazia desde {desde}, {dias} dias)")
+            if dias >= DIAS_LISTA_VAZIA:
+                registar_pendencia(base, f"{fonte['nome']}: a lista oficial não traz nenhum edital há {DIAS_LISTA_VAZIA} dias ou mais.",
+                                   "Abrir a lista no navegador: se tem editais com inscrição aberta, o leitor deixou de os "
+                                   "perceber (página mudou); se não tem, é só falta de editais novos.", fonte["lista"],
+                                   origem="senac_ma.py")
     corte = (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=DIAS_RECENTES)).isoformat()
 
     linhas_cursos = [r for r in base.tabela("Cursos") if r.get("ID") and (r.get("Link") or "").startswith(fonte["lista"])]

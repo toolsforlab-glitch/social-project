@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:01",
+ "atualizado": "2026-12-12T21:06",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -455216,6 +455216,32 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [
+    {
+     "por_abrir": false,
+     "abertura": "2026-11-18",
+     "situacao": "Aberta",
+     "link": "https://www.fiema.org.br/edital/4803/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-seguranca-do-trabalho-na-modalidade-semipresencial-no-programa-senai-de-gratuidade-regimental-centro-de-educac#tecnico-em-seguranca-do-trabalho",
+     "unidade": "Centro de Educação Profissional e Tecnológica de Caxias",
+     "cidade": "Caxias",
+     "local": null,
+     "inicio": "2027-02-01",
+     "fim": "2028-06-23",
+     "horario": "",
+     "dias": "quintas-feiras",
+     "prazo": "2026-12-18",
+     "idade_minima": "",
+     "escolaridade": "",
+     "documentos": "",
+     "local_texto": "Centro de Educação Profissional e Tecnológica de Caxias",
+     "titulo_fonte": "Técnico em Segurança do Trabalho",
+     "destino": null,
+     "telefone": "",
+     "inscricao": "presencial",
+     "info": "Inscrições de 18/11/2026 a 18/12/2026",
+     "verificado_em": "2026-12-12",
+     "reserva": "",
+     "regra_vagas": ""
+    },
     {
      "por_abrir": false,
      "abertura": "2026-11-17",

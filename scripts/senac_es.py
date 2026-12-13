@@ -121,6 +121,14 @@ def main():
     gratuito = citacao_valida(FRASE_GRATUIDADE, texto_psg)
     renda = citacao_valida(FRASE_RENDA, texto_psg)
     ordem = citacao_valida(FRASE_ORDEM, texto_psg)
+    if not urls:
+        # 13/12/2026: o site respondeu sem a lista (0 cursos e sem a frase do PSG, numa leitura da madrugada) e as 38
+        # turmas abertas foram dadas como encerradas. Lista vazia é tratada como página que não abriu: nada se altera.
+        print(f"Senac ES: a lista «Curso Gratuito» veio vazia (frase do PSG {'presente' if gratuito else 'ausente'}). "
+              "Nada alterado; fica para a próxima leitura.")
+        registar_pendencia(base, "Senac ES (PSG): a lista de cursos gratuitos veio vazia; nada foi alterado.",
+                           "Se a lista abre no seu navegador com cursos.", LISTA, origem="senac_es.py")
+        return 0
     print(f"Senac ES: {len(urls)} cursos na lista «Curso Gratuito»; gratuidade {'conferida' if gratuito else 'NÃO conferida'}; "
           f"renda {'conferida' if renda else 'não'}; ordem de inscrição {'conferida' if ordem else 'não'}.")
     if not gratuito:

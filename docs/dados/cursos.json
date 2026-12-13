@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:45",
+ "atualizado": "2026-12-13T00:52",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -50522,9 +50522,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": 8,
-   "turmas_contadas_em": "2026-12-05",
-   "turmas_unidade": "cursos"
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
   },
   {
    "id": "C-2e08ce9b",
@@ -52457,9 +52457,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": 45,
-   "turmas_contadas_em": "2026-12-05",
-   "turmas_unidade": "cursos por unidade"
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
   },
   {
    "id": "C-65877a6d",

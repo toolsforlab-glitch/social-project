@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-707182818@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Técnico em Eletrônica
+DESCRIPTION:Centro de Educação Profissional e Tecnológica Raimundo Franco Teixeira\, São Luís. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4814/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-eletronica-na-modalidade-semipresencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissi#tecnico-em-eletronica-turno
+URL:https://www.fiema.org.br/edital/4814/processo-seletivo-para-acesso-ao-curso-de-educacao-profissional-tecnica-de-nivel-medio-em-eletronica-na-modalidade-semipresencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissi#tecnico-em-eletronica-turno
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Eletrônica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

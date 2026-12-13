@@ -25,7 +25,7 @@ WORKFLOWS = {"noticias.yml": "Cursos do dia", "semanal.yml": "Semana", "site.yml
              "verificar.yml": "à mão"}
 
 # Leituras no Chrome do responsável. TEM de bater com as tarefas agendadas «Projeto Social – trabalho manual (diário)»
-# (passo 3b) e «Projeto Social – Senar RS e SP no Chrome (semanal)». Mudou uma? Muda a outra.
+# (passo 3b) e «Projeto Social – Senar RS e SP, SENAI DF e SER Família MT no Chrome (semanal)». Mudou uma? Muda a outra.
 CHROME = {
     "senac_sp_navegador.py": ("navegador/senac_sp.js", "diária (3b)", "https://www.sp.senac.br/bolsas-de-estudo"),
     "senai_sp_navegador.py": ("navegador/senai_sp.js", "diária (3b)", "https://www.sp.senai.br/cursos/cursos-livres/0?gratuito=1"),

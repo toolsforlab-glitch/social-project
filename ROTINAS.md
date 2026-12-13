@@ -31,7 +31,7 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
   O passo 3b lê turma a turma, no Chrome, os sites que recusam o GitHub e passa o texto à base pelo `verificar.yml`: Senac SP, SENAI-SP, Senac PR, Guia Curitiba, Uberlândia, desde 4/12 Senac RJ (PROPAG) e, desde 5/12, Senac DF (bolsas do PSG) (lista na seção 3, «Leituras no Chrome»; tem de bater com o passo 3b da tarefa). O texto gravado de cada leitura fica também no Drive, em «Estudar de Graça/Leituras do Chrome».
 
   Lembretes novos entram em `agenda_manual.json`, não em lembretes soltos. Se o computador estiver desligado à hora marcada, a tarefa fica suspensa («computador ausente») e é preciso reativá-la.
-- **Projeto Social – Senar RS e SP no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`) e, desde 12/12/2026, para a lista dos cursos gratuitos do SENAI DF (`navegador/senai_df.js` + `senai_df_navegador.py`; os 80 cursos do Edital 01/2027, um por linha).
+- **Projeto Social – Senar RS e SP, SENAI DF e SER Família MT no Chrome (semanal)** (segundas, 11:37 em Lisboa): mesmo método do passo 3b, para os dois Senar (`senar_navegador.py`) e, desde 12/12/2026, para a lista dos cursos gratuitos do SENAI DF (`navegador/senai_df.js` + `senai_df_navegador.py`; os 80 cursos do Edital 01/2027, um por linha). Desde 13/12/2026 também lê o painel do SER Família Capacita (Mato Grosso, Power BI) e só avisa quando houver turmas com início futuro; não cria nada.
 - Os 17 lembretes soltos antigos do Projeto Social (EJA de RS, AP, BA, ES, MG e Rio; IFB; SENAI ES e AM; Cetam; UFPI; Seduc PI; IFFar/IFC; IFSP; chave da API) passaram para `estado/agenda_manual.json` a 28/11 e foram apagados a 2/12/2026 (decisão do responsável).
 - **Estudar de Graça – backup semanal** (domingos, 22:13 em Lisboa, no computador do responsável; desde 7/12/2026): guarda no Drive, em «Backups\AAAA-MM-DD», o repositório (.bundle), o site (zip), a planilha (.xlsx) e as leituras do Chrome; atualiza «Codigo (copia do GitHub)» e o RETOMAR.md; ficam os 4 pacotes mais recentes.
 - **Lembretes desta conversa** (agendados no Claude, voltam a esta conversa; lista de 8/12/2026): «Auditoria semanal do site» às terças, às 16:47 em Lisboa (o próprio lembrete marca o da semana seguinte; o primeiro é a 15/12/2026); «Estudar de Graça: resultado da divulgação nos portais» a 11/12 (regra T28); «Resultado dos e-mails às instituições» a 13/12; «Indexação no Google do site» a 16/12; «Quantos cursos têm ajuda de custo» a 28/12; «Rever buscas sem resultado (sinônimos)» a 05/01/2027; «Rever frequência das pesquisas» a 11/01/2027. Lembretes de cursos e editais com data ficam em `estado/agenda_manual.json` (T21), não aqui.
@@ -233,7 +233,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 133 |
 | Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 76 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 78 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 28 |
 

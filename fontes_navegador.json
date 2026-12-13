@@ -660,7 +660,17 @@
    "regiao": "Mato Grosso",
    "cidade": "Cuiabá",
    "entidade": "Senac Mato Grosso",
-   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a lista de notícias é montada por JavaScript). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a lista de notícias é montada por JavaScript). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 13/12/2026: a «Consulta de vagas» do PSG (www.mt.senac.br/psg/#/consulta-de-vagas) não trouxe nenhuma vaga em nenhuma das 7 unidades; a loja (ecommerce.mt.senac.br) só tem cursos pagos, sem marca de gratuidade; o menu «Cursos Gratuitos» leva de volta ao PSG. As vagas gratuitas saem por notícia e WhatsApp: rever estas notícias e voltar à Consulta de vagas."
+  },
+  {
+   "nome": "SER Família Capacita (Governo de Mato Grosso e SENAI MT) – painel de turmas",
+   "url": "https://novidades.senaimt.ind.br/ser-familia-capacita",
+   "tipo": "painel",
+   "local": "BR-MT",
+   "regiao": "Mato Grosso",
+   "cidade": "",
+   "entidade": "SENAI Mato Grosso e Governo de Mato Grosso",
+   "nota": "Acrescentada a 13/12/2026. Cursos gratuitos para pessoas do programa SER Família. As turmas ficam só num painel público do Power BI embutido na página (tabela CURSO / DATA INICIO / TURNO, mais requisito, cidade e formulário de inscrição). A 13/12/2026 todas as turmas visíveis eram de julho de 2026. Lido toda segunda-feira no passo 3b da tarefa semanal no Chrome; quando houver turmas com início futuro, criar os cursos cidade a cidade (M8), com a gratuidade e a inscrição que o painel e a página mostram."
   },
   {
    "nome": "Instituto Federal do Amazonas (IFAM) – Campus Manaus Zona Leste, editais",

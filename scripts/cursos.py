@@ -278,6 +278,11 @@ def rodizio(tarefas, hoje=None, historico=None):
     return [t for t in tarefas if t["id"] not in fora]
 
 
+# Sites da aba de sites de confiança que a pesquisa na web da API recusa («The following domains are not accessible to
+# our user agent»): ficam fora da lista de cada pesquisa (13/12/2026; continuam válidos como fonte na verificação).
+DOMINIOS_RECUSADOS_API = {"estadao.com.br", "correiodopovo.com.br"}
+
+
 def guardar_rendimento(resultados, hoje_txt):
     dados = ler_rendimento()
     for tid, n in resultados.items():
@@ -313,7 +318,7 @@ def main():
     novos, alteracoes, falhas, custo_total, pesquisas_web = [], [], 0, 0.0, 0
     resultados = {}
     for t in tarefas:
-        dominios = cfg["dominios"].get(t["local"], [])
+        dominios = [d for d in cfg["dominios"].get(t["local"], []) if d not in DOMINIOS_RECUSADOS_API]
         if not dominios:
             print(f"\n== {t['id']} == sem sites de confiança para {t['local']}; ignorada")
             continue
@@ -323,7 +328,17 @@ def main():
             ferramenta["user_location"] = LOCALIZACAO[t["local"]]
         print(f"\n== {t['id']} ==")
         try:
-            texto, uso = claude(modelo, SISTEMA, pedido_para(t, cfg), max_tokens=16000, ferramentas=[ferramenta])
+            try:
+                texto, uso = claude(modelo, SISTEMA, pedido_para(t, cfg), max_tokens=16000, ferramentas=[ferramenta])
+            except ErroClaude as e:
+                # 13/12/2026: a API recusa alguns sites («not accessible to our user agent») e a pesquisa inteira falhava
+                # (todas as de SP e RS a 7/12, por estadao.com.br e correiodopovo.com.br). Tira esses e tenta uma vez mais.
+                recusados = re.findall(r"'([a-z0-9.-]+\.[a-z]{2,})'", str(e)) if "not accessible to our user agent" in str(e) else []
+                if not recusados:
+                    raise
+                print(f"  a API recusa {', '.join(recusados)}; pesquisa repetida sem esses sites (ponha-os em DOMINIOS_RECUSADOS_API)")
+                ferramenta["allowed_domains"] = [d for d in ferramenta["allowed_domains"] if d not in recusados]
+                texto, uso = claude(modelo, SISTEMA, pedido_para(t, cfg), max_tokens=16000, ferramentas=[ferramenta])
         except ErroClaude as e:
             print(f"  ERRO: {e}")
             falhas += 1

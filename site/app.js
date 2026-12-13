@@ -1483,7 +1483,7 @@
       });
       // os dois quadros podem aparecer juntos; o do Google Analytics sai sozinho a 19/12/2026, quando o contador já tem 7 dias
       if (d && d.atualizado) {
-        el("acessos-data").textContent = "Atualizada de hora em hora; última atualização em " + new Date(d.atualizado).toLocaleString("pt-BR",
+        el("acessos-data").textContent = "Atualizada algumas vezes por dia; última atualização em " + new Date(d.atualizado).toLocaleString("pt-BR",
           { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
         // só aparecem os blocos que têm números; sem nenhum, uma frase curta diz que o contador está a começar
         var hoje = d.hoje || [], insc = d.inscricoes || [], est = d.estados || [];

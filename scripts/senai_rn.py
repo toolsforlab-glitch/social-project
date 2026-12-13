@@ -1,8 +1,8 @@
 """Vagas gratuitas regimentais do SENAI Rio Grande do Norte, lidas da lista «Oportunidades» e do edital, sem Claude
 (26/11/2026).
 
-A página https://www.rn.senai.br/oportunidades/ («Consulte as oportunidades de vagas gratuitas regimentais
-disponíveis…») carrega as turmas abertas de uma lista pública (api-oportunidades.php, abre a partir do GitHub): curso,
+A página https://rn.senai.br/oportunidades/ («Confira as oportunidades de vagas gratuitas em Educação Profissional
+do SENAI…») carrega as turmas abertas de uma lista pública (api-oportunidades.php, abre a partir do GitHub): curso,
 carga horária, vagas, link de inscrição, período de inscrição, turno, local, tipo (presencial/EAD), modalidade, período
 do curso e pré-requisitos. As regras de cada rodada (gratuidade, forma de seleção, requisitos) estão num edital em PDF
 publicado em https://www.rn.senai.br/publicacoes/ (ex.: Edital 012/2026, 4 turmas técnicas em Natal, 25 a 29/11/2026).
@@ -33,10 +33,13 @@ from turmas import chave, hoje_ceara, necessidades
 
 SITE = "https://www.rn.senai.br"
 API = SITE + "/transparencia/includes/api/api-oportunidades.php?acao=resultado&modalidade=&produto=&cidade=&area=&curso="
-LISTA = SITE + "/oportunidades/"
+# 13/12/2026: em www.rn.senai.br/oportunidades/ a lista não carrega (a página pede a API a rn.senai.br e o navegador
+# recusa por CORS: «Não foi possível carregar as oportunidades»); sem «www» a página e a lista abrem. Os links usam esta.
+LISTA = "https://rn.senai.br/oportunidades/"
 PUBLICACOES = SITE + "/publicacoes/"
 ENTIDADE = "SENAI Rio Grande do Norte (Gratuidade Regimental)"
-FRASE_LISTA = "Consulte as oportunidades de vagas gratuitas regimentais disponíveis"
+# 12/12/2026: a página trocou «Consulte as oportunidades de vagas gratuitas regimentais disponíveis» por esta frase
+FRASE_LISTA = "Confira as oportunidades de vagas gratuitas em Educação Profissional do SENAI do seu Departamento Regional."
 ROTULOS = ["Curso", "Carga Horária", "Quantidade de vagas", "Inscrições", "Período de inscrições", "Turno", "Local",
            "Tipo de Curso", "Modalidade", "Período previsto de realização do curso", "Pré-requisito"]
 DIAS_POR_ABRIR = 60
@@ -237,7 +240,7 @@ def main():
             "Duração": f"{ts[0]['ch']} horas" if ts[0]["ch"] else "", "Link verificado": "SIM",
             "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "edital",
             "Notas": f"{hoje}: criado por senai_rn.py a partir da lista «Oportunidades»" + (f" e do edital {edital}" if edital else "") + ".",
-            "Como me inscrever": (f"1. Entre na página «Oportunidades» do SENAI RN (www.rn.senai.br/oportunidades) entre "
+            "Como me inscrever": (f"1. Entre na página «Oportunidades» do SENAI RN (rn.senai.br/oportunidades) entre "
                                   f"{br(abre)} e {br(prazo)} e procure «{nome}».\n2. Siga o link de inscrição da turma e "
                                   f"preencha o formulário on-line.\n3. As regras completas estão no edital"
                                   + (f" ({edital})." if edital else ", na página de publicações do SENAI RN.")),

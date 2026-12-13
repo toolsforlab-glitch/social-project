@@ -1,40 +1,6 @@
 {
- "atualizado": "2026-12-13T02:42",
+ "atualizado": "2026-12-13T03:17",
  "guias": [
-  {
-   "id": "cpf",
-   "titulo": "Tirar o CPF",
-   "para_que": "O CPF é pedido na inscrição de muitos cursos (os CVTs do Centec pedem o CPF) e no Cadastro Único.",
-   "passos": [
-    "Pela internet é de graça: preencha o formulário \"Inscrever no CPF\" no site gov.br, com os dados iguais aos dos seus documentos.",
-    "Se preferir ir pessoalmente, pode ir a um cartório de registro civil, ao Banco do Brasil, à Caixa ou aos Correios. Nesses lugares cobram R$ 7,00.",
-    "Leve um documento oficial com foto. Se ele não mostrar onde você nasceu, o nome dos pais e a data de nascimento, leve também a certidão de nascimento ou de casamento.",
-    "Com 16 ou 17 anos, você mesmo pode pedir, levando o seu documento com foto.",
-    "Não é preciso intermediário."
-   ],
-   "onde": "Pela internet, no site gov.br, ou em um cartório de registro civil, Banco do Brasil, Caixa ou Correios",
-   "custo": "Grátis. Nos cartórios, Banco do Brasil, Caixa e Correios cobram R$ 7,00.",
-   "tempo": "Em média 15 minutos",
-   "fonte": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
-   "verificado_em": "2026-12-09"
-  },
-  {
-   "id": "govbr",
-   "titulo": "Criar a conta gov.br e subir para prata",
-   "para_que": "O nível da conta gov.br decide que serviços digitais do governo você pode usar. Alguns cursos on-line pedem para entrar com a conta gov.br.",
-   "passos": [
-    "Crie a conta gov.br pelo formulário na internet, ou pessoalmente em uma agência do INSS ou em uma unidade do Balcão gov.br. Ela começa no nível bronze.",
-    "Para subir para prata, abra o aplicativo gov.br e toque em \"Aumentar nível\" na tela de Início. No site, entre na conta e procure \"Selos de Confiabilidade\".",
-    "Escolha uma forma: reconhecimento facial com a foto da sua carteira de motorista (CNH), ou validação pelo internet banking de um banco credenciado.",
-    "Se usar o banco, ative antes no banco o envio de mensagens para o seu celular, para receber o código.",
-    "Para chegar a ouro: reconhecimento facial com a foto da Justiça Eleitoral, leitura do QR Code da nova Carteira de Identidade Nacional, ou certificado digital."
-   ],
-   "onde": "Aplicativo gov.br ou site gov.br. Para criar a conta pessoalmente: agências do INSS e unidades do Balcão gov.br",
-   "custo": "",
-   "tempo": "",
-   "fonte": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
-   "verificado_em": "2026-12-09"
-  },
   {
    "id": "cadunico",
    "titulo": "Fazer o Cadastro Único (CadÚnico)",
@@ -50,7 +16,7 @@
    "custo": "Grátis",
    "tempo": "Cerca de 1 hora de entrevista",
    "fonte": "https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal",
-   "verificado_em": "2026-12-09"
+   "verificado_em": "2026-12-13"
   },
   {
    "id": "jovem-aprendiz",
@@ -68,7 +34,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/manual-da-aprendizagem-profissional-semlogo-1.pdf",
-   "verificado_em": "2026-12-09"
+   "verificado_em": "2026-12-13"
   }
  ]
 }

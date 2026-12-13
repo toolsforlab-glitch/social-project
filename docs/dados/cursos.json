@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T02:42",
+ "atualizado": "2026-12-13T03:17",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -49,9 +49,7 @@
     "Depois de inscrito, você terá 30 dias para completar todos os módulos do curso.",
     "Para dúvidas, entre em contato pelo e-mail educacaofinanceira@bcb.gov.br ou pelo Fale Conosco da EV.G."
    ],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -161,9 +159,7 @@
     "Clique em \"Quero me inscrever\" e siga as instruções do site.",
     "Veja a página \"Bolsas de estudos\" para saber o que precisa para garantir a sua vaga."
    ],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -328,9 +324,7 @@
     "No site psg.ce.senac.br/oportunidades, clique em \"Quero me inscrever\" e siga as instruções do formulário.",
     "Para saber o que precisa para garantir a vaga, veja a página \"Bolsas de estudos\" indicada no site."
    ],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -503,9 +497,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-14",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -610,9 +602,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-14",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -718,9 +708,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-14",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -867,9 +855,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-14",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -975,9 +961,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-14",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -1727,9 +1711,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-16",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -23313,6 +23295,38 @@
     },
     {
      "por_abrir": true,
+     "abertura": "2027-01-11",
+     "situacao": "Por abrir",
+     "link": "https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf#assistente-administrativo-14-00-18-00",
+     "unidade": "Senac – Centro de Educação Profissional Carlos Milito, Rua Pedro Paulino, nº 77 – Poço – Maceió/AL",
+     "cidade": "Maceió",
+     "local": null,
+     "inicio": "",
+     "fim": "2027-04-07",
+     "horario": "14:00 - 18:00",
+     "dias": "Segunda a Sexta",
+     "prazo": "2027-01-20",
+     "idade_minima": "",
+     "escolaridade": "",
+     "documentos": "",
+     "local_texto": "Senac – Centro de Educação Profissional Carlos Milito, Rua Pedro Paulino, nº 77 – Poço – Maceió/AL",
+     "titulo_fonte": "Assistente Administrativo",
+     "destino": {
+      "tipo": "pdf",
+      "conta": "",
+      "nota": "Os cursos, as datas e as vagas estão na tabela do anexo, perto do fim.",
+      "procurar": "",
+      "frase": ""
+     },
+     "telefone": "",
+     "inscricao": "presencial",
+     "info": "Inscrições de 11/01/2027 a 20/01/2027",
+     "verificado_em": "2026-12-13",
+     "reserva": "",
+     "regra_vagas": ""
+    },
+    {
+     "por_abrir": true,
      "abertura": "2027-01-18",
      "situacao": "Por abrir",
      "link": "https://psg.al.senac.br/admin/wp-content/uploads/2026/11/Edital-de-Bolsas-Gratuitas-24-2026_2027.pdf#assistente-administrativo-13-00-17-00",
@@ -23885,7 +23899,7 @@
    "em_revisao": true,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-08",
+   "verificado_em": "2026-12-13",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -23953,7 +23967,7 @@
    "em_revisao": true,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-08",
+   "verificado_em": "2026-12-13",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -45363,9 +45377,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-25",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -45495,9 +45507,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-25",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -45628,9 +45638,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-25",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -51742,9 +51750,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-27",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -51849,9 +51855,7 @@
    "matricula": "",
    "primeiro_visto": "2026-11-27",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -67150,8 +67154,8 @@
    "pais": "BR",
    "regiao": "Paraná",
    "cidade": "Todo o estado do Paraná",
-   "descricao": "",
-   "descricao_origem": "",
+   "descricao": "Conclua o Ensino Fundamental II (6º ao 9º ano) ou o Ensino Médio (1º ao 3º ano). Serve para concluir o Ensino Fundamental ou o Ensino Médio e chegar ao diploma.",
+   "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "escola"
@@ -67169,7 +67173,7 @@
    "em_revisao": true,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-08",
+   "verificado_em": "2026-12-13",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -367847,9 +367851,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -367919,9 +367921,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -367991,9 +367991,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368063,9 +368061,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368135,9 +368131,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368207,9 +368201,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368279,9 +368271,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368351,9 +368341,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368423,9 +368411,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -368495,9 +368481,7 @@
     "Escolha o turno e clique em «Inscreva-se».",
     "As inscrições vão até 07/12/2026; as aulas começam a 14/12/2026."
    ],
-   "antes": [
-    "govbr"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "ser alfabetizado",
@@ -381566,9 +381550,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-04",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": 16,
    "idade_maxima": null,
    "escolaridade": "",
@@ -384604,9 +384586,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-04",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -385146,6 +385126,72 @@
    "internet": "",
    "ajuda": "",
    "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-b08e2ad1",
+   "titulo": "Governo do Paraná lança catálogo com 154 cursos online gratuitos e de curta duração",
+   "entidade": "Governo do Paraná",
+   "url": "https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-lanca-catalogo-com-154-cursos-online-gratuitos-e-de-curta-duracao",
+   "pagina_propria": true,
+   "local": "BR-PR",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Paraná",
+   "cidade": "",
+   "descricao": "",
+   "descricao_origem": "",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-13",
+   "inicio": "",
+   "duracao": "",
+   "matricula": "",
+   "primeiro_visto": "2026-12-05",
+   "como_me_inscrever": [
+    "Entre na plataforma da Universidade Virtual do Paraná (UVPR).",
+    "Informe seu nome, seu e-mail e o número do seu CPF.",
+    "Escolha o curso que quer fazer. Você precisa ter 16 anos ou mais.",
+    "Se precisar de recurso de acessibilidade, peça à equipe de suporte da plataforma."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "Nenhuma",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "Sim",
+   "ajuda": "",
+   "documentos": "bastando apenas informar o nome, o e-mail e o número de registro no Cadastro da Pessoa Física (CPF)",
    "etiquetas": [],
    "ajuda_rotulo": "",
    "vagas": "",
@@ -399750,9 +399796,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-07",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -399858,9 +399902,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-07",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -403824,9 +403866,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-08",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": 16,
    "idade_maxima": null,
    "escolaridade": "",
@@ -431591,9 +431631,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -431740,9 +431778,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -431879,9 +431915,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -431987,9 +432021,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -432094,9 +432126,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -432202,9 +432232,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -432310,9 +432338,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -432418,9 +432444,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -434986,9 +435010,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -435235,9 +435257,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -435332,9 +435352,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",
@@ -435439,9 +435457,7 @@
    "matricula": "",
    "primeiro_visto": "2026-12-11",
    "como_me_inscrever": [],
-   "antes": [
-    "cpf"
-   ],
+   "antes": [],
    "idade_minima": null,
    "idade_maxima": null,
    "escolaridade": "",

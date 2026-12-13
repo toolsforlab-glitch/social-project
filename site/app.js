@@ -1297,7 +1297,11 @@
         return v < 0.05 ? "<0,1%" : v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%";
       };
       var quando = d.atualizado ? dataBonita(d.atualizado.slice(0, 10)) + ", às " + d.atualizado.slice(11, 16) : "";
-      el("numeros-data").textContent = "Lista atualizada em " + quando + " (horário de Brasília).";
+      el("numeros-data").textContent = "Fonte: base interna do site. Lista atualizada em " + quando + " (horário de Brasília).";
+      // números que não vêm do Google Analytics: fonte «base interna» e data da última atualização (pedido do responsável, 13/12/2026)
+      Array.prototype.forEach.call(document.querySelectorAll(".fonte-interna"), function (x) {
+        x.textContent = "Fonte: base interna do site, atualizada em " + quando + " (horário de Brasília).";
+      });
       el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " cursos e oficinas)"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")", onlineBrasil && onlineBrasil < online ? onlineBrasil.toLocaleString("pt-BR") + " para todo o Brasil" : ""],
         [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
@@ -1397,13 +1401,9 @@
         var n = porUf[uf] || 0;
         return { nome: nomeUf[uf] || uf, n: n, taxa: n * 100000 / d.estados[uf] };
       }).sort(function (a, b) { return b.taxa - a.taxa; });
-      var capitais = (d.capitais || []).filter(function (c) { return ativos[c.uf] && c.populacao > 0; }).map(function (c) {
-        return { nome: c.cidade + " (" + c.uf + ")", n: c.cursos, taxa: c.cursos * 100000 / c.populacao };
-      }).sort(function (a, b) { return b.taxa - a.taxa; });
+      // as capitais saíram da página a 13/12/2026 (pedido do responsável: «deixar o dos Estados»)
       if (!estados.length) return;
       el("onde-estados").innerHTML = barras(estados, ["oportunidade", "oportunidades"]);
-      el("onde-capitais").innerHTML = barras(capitais, ["oportunidade", "oportunidades"]);
-      if (d.atualizado) el("onde-data").textContent = "Contagem das capitais de " + dataBonita(d.atualizado) + ".";
       caixa.hidden = false;
     }).catch(function () {});
   }
@@ -1467,13 +1467,9 @@
           barrasCursos(pre + "-estado-cursos", meus, um, varios);
           el(pre + "-estado-links").innerHTML = '<a href="cursos.html?onde=' + encodeURIComponent(uf) + '">Ver todos os cursos ' + esc(preposicao(nome)) + "</a>";
         } else {
-          var outros = est.filter(function (e) { return e.id !== "online"; });
-          outros = outros.filter(function (e) { return e.id === uf; }).concat(outros.filter(function (e) { return e.id !== uf; })).slice(0, 6);
-          if (!outros.length) return false;
-          el(pre + "-estado-titulo").textContent = "Estados com mais procura";
-          el(pre + "-estado-links").innerHTML = outros.map(function (e) {
-            return '<a class="filtro-chip" href="cursos.html?onde=' + encodeURIComponent(e.id) + '">Ver os cursos ' + esc(preposicao(e.estado).replace(/^no /, "do ").replace(/^na /, "da ").replace(/^em /, "de ")) + "</a>";
-          }).join(" ") + (est.some(function (e) { return e.id === "online"; }) ? ' <a class="filtro-chip" href="cursos.html?onde=online">Ver os cursos on-line</a>' : "");
+          // sem o estado da pessoa (ou sem cursos dele), o bloco não aparece: os links «Estados com mais procura» saíram
+          // a 13/12/2026, a pedido do responsável
+          return false;
         }
         return true;
       });
@@ -1487,7 +1483,7 @@
       });
       // os dois quadros podem aparecer juntos; o do Google Analytics sai sozinho a 19/12/2026, quando o contador já tem 7 dias
       if (d && d.atualizado) {
-        el("acessos-data").textContent = "Atualizado de hora em hora; última mudança em " + new Date(d.atualizado).toLocaleString("pt-BR",
+        el("acessos-data").textContent = "Atualizada de hora em hora; última atualização em " + new Date(d.atualizado).toLocaleString("pt-BR",
           { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " (horário de Brasília).";
         // só aparecem os blocos que têm números; sem nenhum, uma frase curta diz que o contador está a começar
         var hoje = d.hoje || [], insc = d.inscricoes || [], est = d.estados || [];

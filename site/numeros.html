@@ -11,7 +11,38 @@
 <section aria-labelledby="duracao-titulo">
   <h2 id="duracao-titulo">Duração dos cursos</h2>
   <div class="barras" id="numeros-duracao"></div>
-  <p class="discreto">A duração só conta quando a página oficial diz quantas horas o curso tem.</p>
+  <p class="discreto">A duração só conta quando a página oficial diz quantas horas o curso tem. <span class="fonte-interna"></span></p>
+</section>
+
+<section aria-labelledby="acessos-titulo" id="acessos" hidden>
+  <h2 id="acessos-titulo">O que as pessoas mais procuram</h2>
+  <div id="acessos-contador" hidden>
+    <div id="acessos-bloco-hoje" hidden>
+      <h3>Cursos mais acessados hoje</h3>
+      <div class="barras barras-cursos" id="acessos-hoje"></div>
+    </div>
+    <div id="acessos-bloco-inscricoes" hidden>
+      <h3>Cursos com mais cliques para se inscrever (últimos 7 dias)</h3>
+      <div class="barras barras-cursos" id="acessos-inscricoes"></div>
+    </div>
+    <div id="acessos-bloco-estado" hidden>
+      <h3 id="acessos-estado-titulo"></h3>
+      <div class="barras barras-cursos" id="acessos-estado-cursos"></div>
+      <p class="acessos-links" id="acessos-estado-links"></p>
+    </div>
+    <p class="discreto">Fonte: base interna do site (contador próprio, que não guarda nada sobre quem visita). <span id="acessos-data"></span></p>
+  </div>
+  <div id="acessos-ga" hidden>
+    <h3>Cursos mais acessados</h3>
+    <div class="barras barras-cursos" id="acessos-ga-cursos"></div>
+    <p class="discreto fonte-legenda">Fonte: Google Analytics. Período: 4 a 10 de dezembro de 2026. Só conta quem aceitou os cookies do site.</p>
+    <div id="acessos-ga-bloco-estado" hidden>
+      <h3 id="acessos-ga-estado-titulo"></h3>
+      <div class="barras barras-cursos" id="acessos-ga-estado-cursos"></div>
+      <p class="acessos-links" id="acessos-ga-estado-links"></p>
+      <p class="discreto fonte-legenda">Fonte: Google Analytics. Período: 4 a 10 de dezembro de 2026. Só conta quem aceitou os cookies do site.</p>
+    </div>
+  </div>
 </section>
 
 <section aria-labelledby="mapa-titulo">
@@ -49,49 +80,14 @@
 <g id="mapa-bolinhas"></g>
 </svg>
   </div>
-  <p class="discreto">Os cursos on-line servem em qualquer estado e não entram no mapa. Mapa: <a href="https://github.com/VictorCazanave/svg-maps" rel="noopener">SVG Maps</a> (CC BY 4.0).</p>
+  <p class="discreto">Os cursos on-line servem em qualquer estado e não entram no mapa. <span class="fonte-interna"></span> Mapa: <a href="https://github.com/VictorCazanave/svg-maps" rel="noopener">SVG Maps</a> (CC BY 4.0).</p>
 </section>
 
 <section aria-labelledby="onde-titulo" id="onde" hidden>
   <h2 id="onde-titulo">Onde há mais e menos cursos gratuitos</h2>
-  <p>Para comparar lugares de tamanhos diferentes, a conta é por 100 mil moradores: quantas oportunidades presenciais com inscrições abertas o site tem para cada 100 mil pessoas que moram no lugar, contadas como no resto da página. Entre parênteses, o número de oportunidades. Os números mostram o que o site encontrou até hoje, não todos os cursos que existem. Um número baixo pode querer dizer que ainda faltam fontes desse lugar no site.</p>
-  <h3>Por estado</h3>
+  <p>Para comparar lugares de tamanhos diferentes, a conta é por 100 mil moradores: quantas oportunidades presenciais com inscrições abertas o site tem para cada 100 mil pessoas que moram no estado, contadas como no resto da página. Entre parênteses, o número de oportunidades. Os números mostram o que o site encontrou até hoje, não todos os cursos que existem. Um número baixo pode querer dizer que ainda faltam fontes desse lugar no site.</p>
   <div class="barras" id="onde-estados"></div>
-  <h3>Nas capitais</h3>
-  <p>Oportunidades presenciais com inscrições abertas na capital, para cada 100 mil moradores. Entre parênteses, o número de oportunidades.</p>
-  <div class="barras" id="onde-capitais"></div>
-  <p class="discreto">Fonte: lista de cursos do site, hoje. População: IBGE, Censo Demográfico 2022. Os cursos on-line não entram nesta conta. <span id="onde-data"></span></p>
-</section>
-
-<section aria-labelledby="acessos-titulo" id="acessos" hidden>
-  <h2 id="acessos-titulo">O que as pessoas mais procuram</h2>
-  <div id="acessos-contador" hidden>
-    <div id="acessos-bloco-hoje" hidden>
-      <h3>Cursos mais acessados hoje</h3>
-      <div class="barras barras-cursos" id="acessos-hoje"></div>
-    </div>
-    <div id="acessos-bloco-inscricoes" hidden>
-      <h3>Cursos com mais cliques para se inscrever (últimos 7 dias)</h3>
-      <div class="barras barras-cursos" id="acessos-inscricoes"></div>
-    </div>
-    <div id="acessos-bloco-estado" hidden>
-      <h3 id="acessos-estado-titulo"></h3>
-      <div class="barras barras-cursos" id="acessos-estado-cursos"></div>
-      <p class="acessos-links" id="acessos-estado-links"></p>
-    </div>
-    <p class="discreto">Fonte: contador do próprio site, que não guarda nada sobre quem visita. <span id="acessos-data"></span></p>
-  </div>
-  <div id="acessos-ga" hidden>
-    <h3>Cursos mais acessados</h3>
-    <div class="barras barras-cursos" id="acessos-ga-cursos"></div>
-    <p class="discreto fonte-legenda">Fonte: Google Analytics. Período: 4 a 10 de dezembro de 2026. Só conta quem aceitou os cookies do site.</p>
-    <div id="acessos-ga-bloco-estado" hidden>
-      <h3 id="acessos-ga-estado-titulo"></h3>
-      <div class="barras barras-cursos" id="acessos-ga-estado-cursos"></div>
-      <p class="acessos-links" id="acessos-ga-estado-links"></p>
-      <p class="discreto fonte-legenda">Fonte: Google Analytics. Período: 4 a 10 de dezembro de 2026. Só conta quem aceitou os cookies do site.</p>
-    </div>
-  </div>
+  <p class="discreto"><span class="fonte-interna"></span> População: IBGE, Censo Demográfico 2022. Os cursos on-line não entram nesta conta.</p>
 </section>
 
 <p><a class="botao" href="cursos.html">Ver cursos e oficinas</a></p>

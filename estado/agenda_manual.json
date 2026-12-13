@@ -105,7 +105,7 @@
    "titulo": "EJA RS: abre a 2.ª chamada",
    "tarefa": "Conferir no Chrome com a VPN se https://escola.rs.gov.br/matriculas já aceita inscrições na EJA (curso C-1ad03f17, «Por abrir» até 13/12) e se as datas (até 06/01/2027; efetivação 18 a 22/01) se mantêm; se mudaram, corrigir o curso (regra T14).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "2026-12-13: escola.rs.gov.br/matriculas, lida no Chrome, confirma «Abertura da 2ª chamada: as inscrições para ingresso, reingresso e transferência estarão disponíveis a partir do dia 13/12 às 8h.»; o prazo de 06/01/2027 não aparece nessa página (a página da EJA ainda mostra só a 1.ª fase) e mantém-se o da notícia oficial; C-1ad03f17 sem mudanças (passa a Aberto sozinho, M5)."
   },
   {
    "data": "2026-12-15",

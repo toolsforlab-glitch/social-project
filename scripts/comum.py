@@ -13,6 +13,33 @@ URL_ANTHROPIC = "https://api.anthropic.com/v1/messages"
 AGENTE = "Mozilla/5.0 (compatible; ProjetoSocialBot/1.0; +https://github.com)"
 
 
+def url_ascii(url):
+    """Endereço só com ASCII (13/12/2026): links com acentos ou espaços no caminho (notícias de Várzea Grande, do IFFar…)
+    davam «UnicodeEncodeError» e a página contava como «não abriu». Codifica o caminho e a pesquisa com %XX e o nome do
+    site em IDNA; o que já está codificado fica como está."""
+    try:
+        url.encode("ascii")
+        return url
+    except UnicodeEncodeError:
+        pass
+    p = urllib.parse.urlsplit(url)
+    host = p.hostname.encode("idna").decode("ascii") if p.hostname else ""
+    netloc = host + (f":{p.port}" if p.port else "")
+    if p.username:
+        netloc = p.username + (":" + p.password if p.password else "") + "@" + netloc
+    return urllib.parse.urlunsplit((p.scheme, netloc, urllib.parse.quote(p.path, safe="/%:@!$&'()*+,;=~-._"),
+                                    urllib.parse.quote(p.query, safe="=&%+/:?@!$'()*,;~-._"), urllib.parse.quote(p.fragment, safe="")))
+
+
+class _RedirecionarASCII(urllib.request.HTTPRedirectHandler):
+    """Segue redirecionamentos para endereços com acentos (o urllib rebentava com UnicodeEncodeError)."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return super().redirect_request(req, fp, code, msg, headers, url_ascii(newurl))
+
+
+urllib.request.install_opener(urllib.request.build_opener(_RedirecionarASCII()))
+
+
 def caminho(*partes):
     return os.path.join(RAIZ, *partes)
 
@@ -181,7 +208,7 @@ def custo_estimado(uso, modelo):
 def verificar_link(url, timeout=25):
     """Devolve o código HTTP final (0 se não respondeu)."""
     for metodo in ("HEAD", "GET"):
-        req = urllib.request.Request(url, method=metodo, headers={
+        req = urllib.request.Request(url_ascii(url), method=metodo, headers={
             "User-Agent": AGENTE, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
             "Accept-Language": "pt-PT,pt-BR;q=0.9,pt;q=0.8,en;q=0.5"})
         try:
@@ -225,7 +252,7 @@ def _contexto_com_intermedio(host):
 
 
 def baixar(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "*/*"})
+    req = urllib.request.Request(url_ascii(url), headers={"User-Agent": AGENTE, "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.read()
@@ -240,7 +267,7 @@ def baixar(url, timeout=30):
 def baixar_final(url, timeout=30):
     """Como baixar(), mas devolve também o endereço onde se chegou depois dos redirecionamentos
     (ex.: um link de inscrição que, sem sessão iniciada, vai parar à página de acesso)."""
-    req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "*/*"})
+    req = urllib.request.Request(url_ascii(url), headers={"User-Agent": AGENTE, "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.read(), r.geturl()

@@ -1524,6 +1524,10 @@
       var rotTexto = document.querySelector('label[for="cursos-texto"]');
       if (rotTexto) rotTexto.textContent = "Buscar por palavra ou frase";
       texto.placeholder = "Ex.: costura perto de Recife";
+      // a caixa «O que você procura?», no topo dos resultados, faz as duas coisas; esta sai da coluna dos filtros
+      // (pedido do responsável, 13/12/2026) mas fica escondida: guarda a palavra dos links «?texto=»
+      var campoTexto = texto.closest(".campo");
+      if (campoTexto) campoTexto.style.display = "none";
       // Enter numa frase com lugar, horário, idade…: vira filtros; uma ou duas palavras soltas continuam como hoje
       texto.addEventListener("keydown", function (ev) {
         if (ev.key !== "Enter") return;
@@ -2107,6 +2111,10 @@
     function copiaBusca(b) { var c = {}; for (var k in b) c[k] = b[k]; return c; }
 
     function filtrar() {
+      // a palavra buscada aparece na caixa do topo (vinda de um link «?texto=», de «Você quis dizer» ou da caixa);
+      // numa lista que veio de uma frase, a caixa mostra a frase inteira, como antes
+      var topoTexto = el("frase-topo-texto");
+      if (FRASE_ATIVA && !deFrase && topoTexto && document.activeElement !== topoTexto) topoTexto.value = texto.value;
       if (!dadosProntos) { carregarCursos(); return; }
       var o = onde.value;
       var buscaAtual = { quero: escolhidas, onde: o, facilita: barreiras, marca: marcaEscolhida, cidade: cidade.value,
@@ -2713,8 +2721,24 @@
       if (deFrase) { try { el("frase-topo-texto").value = sessionStorage.getItem("ultimaFrase") || ""; } catch (e) {} }
       fraseTopo.addEventListener("submit", function (ev) {
         ev.preventDefault();
-        medir("entrada_busca", { escolha: "frase", onde: "topo" });
-        irParaFrase(el("frase-topo-texto").value, site.locais);
+        var v = el("frase-topo-texto").value.trim();
+        if (!v) { if (texto.value) { texto.value = ""; filtrar(); } return; }
+        // uma ou duas palavras sem lugar, horário, idade… refinam a lista e mantêm os filtros escolhidos (como fazia a
+        // caixa «Buscar por palavra», que saiu da coluna dos filtros a 13/12/2026); o resto é uma frase, como antes
+        // (3 palavras ou mais vão para a IA, que não muda)
+        carregar("dados/municipios.json").catch(function () { return null; }).then(function (coords) {
+          var r = lerFrase(v, site.locais, coords);
+          var lugarOuMais = r.onde || r.cidade || r.perto || r.facilita.length || r.certificado ||
+            /\b(em|perto|proximo|moro|sou de)\b/.test(semAcentos(v));
+          if (v.split(/\s+/).length <= 2 && !lugarOuMais) {
+            medir("entrada_busca", { escolha: "palavra", onde: "topo" });
+            texto.value = v.slice(0, 60); textoSoTitulo = null;
+            filtrar();
+            return;
+          }
+          medir("entrada_busca", { escolha: "frase", onde: "topo" });
+          irParaFrase(v, site.locais);
+        });
       });
     }
     // no celular, os filtros vêm abertos e são longos: a caixa da frase (entrada e topo dos resultados) sobe para

@@ -67,6 +67,9 @@ FONTES = [
     {"nome": "Senac AL", "uf": "AL", "local": "BR-AL", "regiao": "Alagoas",
      "entidade": "Senac Alagoas (Programa Senac de Gratuidade)", "estado": "estado/senac_al.json",
      "listar": "senac_al", "lista": "https://psg.al.senac.br/editais", "max_caracteres": 48000, "inicio_opcional": True,
+     # 13/12/2026: os editais 13/2026_2027 (24 páginas, cinco cidades) e 23/2026_2027 voltaram duas vezes com resposta
+     # vazia: o raciocínio gastava o limite de 6000. Como nos editais com tabelas longas, lê-se sem raciocínio e com mais espaço.
+     "sem_raciocinio": True, "max_tokens": 32000,
      "prefixo_turma": "https://psg.al.senac.br/admin/wp-content/uploads/",
      "nota": "Os editais do Senac Alagoas chamam-se «Edital de Bolsas Gratuitas» (a frase de gratuidade pode ser "
              "a do título ou do preâmbulo, ex.: «concessão de bolsas gratuitas nos cursos»). A inscrição costuma "

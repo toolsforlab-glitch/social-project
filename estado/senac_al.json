@@ -1,11 +1,5 @@
 {
  "tratados": {
-  "senac-al-edital-de-bolsas-gratuitas-23-2026-2027-manifesto-pdf|Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf": {
-   "data": "2026-11-24",
-   "inscricao_ate": "",
-   "cursos": 0,
-   "tentativas": 2
-  },
   "senac-al-edital-de-bolsas-gratuitas-22-2026-manifesto-pdf|Edital-de-Bolsas-Gratuitas-22-2026-manifesto.pdf": {
    "data": "2026-11-23",
    "inscricao_ate": "2026-11-23",
@@ -30,29 +24,11 @@
    "cursos": 10,
    "tentativas": 1
   },
-  "senac-al-edital-13-2026-manifesto-pdf|Edital-13-2026-manifesto.pdf": {
-   "data": "2026-11-24",
-   "inscricao_ate": "",
-   "cursos": 0,
-   "tentativas": 2
-  },
   "senac-al-edital-14-2026-2027-pdf|Edital-14-2026_2027.pdf": {
    "data": "2026-11-28",
    "inscricao_ate": "2027-01-28",
    "cursos": 5,
    "tentativas": 1
-  },
-  "senac-al-edital-de-bolsas-gratuitas-23-2026-2027-manifesto-pdf|Edital-de-Bolsas-Gratuitas-23-2026_2027-manifesto.pdf|Comunicado-01-Edital-de-Bolsas-Gratuitas-23-2026-manifesto.pdf": {
-   "data": "2026-12-01",
-   "inscricao_ate": "",
-   "cursos": 0,
-   "tentativas": 2
-  },
-  "senac-al-edital-13-2026-manifesto-pdf|Edital-13-2026-manifesto.pdf|Comunicado-01-Edital-13-2026-manifesto.pdf": {
-   "data": "2026-12-06",
-   "inscricao_ate": "",
-   "cursos": 0,
-   "tentativas": 2
   }
  }
 }

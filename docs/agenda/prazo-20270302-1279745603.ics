@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270302-1279745603@cursos-gratuitos
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Último dia de inscrição: Técnico em Meio Ambiente
+DESCRIPTION:Senac Jabaquara\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-meio-ambiente-presencial-ead#turma-9900397322
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-meio-ambiente-presencial-ead#turma-9900397322
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Meio Ambiente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

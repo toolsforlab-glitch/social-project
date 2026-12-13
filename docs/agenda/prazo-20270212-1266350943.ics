@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-1266350943@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Design de Jogos Digitais
+DESCRIPTION:SENAI São Paulo – Vila Mariana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/design-de-jogos-digitais/102965#escola-109-2027-02-13-1de1cb
+URL:https://www.sp.senai.br/curso/design-de-jogos-digitais/102965#escola-109-2027-02-13-1de1cb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Design de Jogos Digitais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

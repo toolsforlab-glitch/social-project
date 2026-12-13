@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270202-1176894201@cursos-gratuitos
-DTSTAMP:20270202T000000Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
+UID:20270201-1176894201@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:Último dia de inscrição: Assistente de Marketing e Vendas
 DESCRIPTION:Senac Itapira\, Itapira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-marketing-e-vendas-presencial-ead#turma-9900402062
 URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-marketing-e-vendas-presencial-ead#turma-9900402062

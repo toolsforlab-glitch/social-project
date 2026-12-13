@@ -1584,8 +1584,9 @@ def correr(fonte):
                 # o modelo escreve o nome de muitas maneiras: «… - Semipresencial (Matutino)», «… (Semipresencial) -
                 # Vespertino»; tiram-se o turno e a modalidade, onde estiverem
                 m_t = re.search(r"\b(matutino|vespertino|noturno)\b", curso, flags=re.I)
-                nome = re.sub(r"[(\[]?\s*\b(?:semi-?presencial|presencial|matutino|vespertino|noturno)\b\s*[)\]]?", " ",
-                              curso, flags=re.I)
+                nome = re.sub(r"[(\[]?\s*(?:turno\s*:?\s*)?\b(?:semi-?presencial|presencial|matutino|vespertino|noturno)\b"
+                              r"\s*[)\]]?", " ", curso, flags=re.I)
+                nome = re.sub(r"\(\s*(?:turno\s*:?)?\s*(?:\)|$)", " ", nome, flags=re.I)  # parênteses vazios que sobraram
                 nome = re.sub(r"\s*[-–]\s*(?=[-–]|$)", "", re.sub(r"\s+", " ", nome)).strip(" -–")
                 cands = [b for b in blocos if chave(nome) in chave(b) or parecido_na_frase(nome, b)]
                 hor = str(t.get("horario") or t.get("turno") or "")

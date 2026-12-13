@@ -384,6 +384,20 @@
       "precisa_do_responsavel": true,
       "feito": "2026-12-12: feito pelo Claude. O Anexo II foi lido no navegador (estado/navegador/sectet_pa.txt: 273 ofertas, 16.145 vagas, igual ao edital) e virou 228 cursos, um por curso e cidade (M8, M28), com escolas, formas, turnos e vagas na descrição; C-4cfefca5 ficou Oculto.",
       "notas": "2026-12-12: criado pela tarefa diária (pendência 169, Agência Pará)."
+    },
+    {
+      "data": "2027-01-12",
+      "titulo": "SENAI Acre: cursos gratuitos novos para 2027 (Rio Branco e Cruzeiro do Sul)",
+      "tarefa": "Abrir https://senaiac.org.br/category/cursos/senai-hub-inovacao-e-tecnologia/, /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. Cada curso tem página com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO e «VALOR: GRATUIDADE»; a inscrição é presencial na unidade. A 13/12/2026 todos os cursos listados já tinham começado. Se houver cursos novos com início futuro, criá-los (um por curso e cidade, M8) e, se a página se mantiver estável, propor um leitor por código (as páginas abrem sem JavaScript; catalogada em fontes_navegador.json).",
+      "precisa_do_responsavel": false,
+      "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Acre)."
+    },
+    {
+      "data": "2027-01-20",
+      "titulo": "Cetam (Amazonas): edital de cursos presenciais de qualificação em Manaus para 2027",
+      "tarefa": "Em 2026 o Edital 001/2026 (capital) teve inscrições de 28 a 30/01 em https://cursos.cetam.am.gov.br. Ver em https://www.cetam.am.gov.br/tudo-sobre-inscricoes/ se saiu o edital de 2027 e se o leitor cetam.py o apanha; se não apanhar, ver porquê.",
+      "precisa_do_responsavel": false,
+      "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas)."
     }
   ]
 }

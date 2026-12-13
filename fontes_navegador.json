@@ -315,7 +315,7 @@
    "regiao": "Maranhão",
    "cidade": "",
    "entidade": "SENAI Maranhão (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026. Editais do Programa SENAI de Gratuidade Regimental em São Luís, Imperatriz, Caxias, Bacabal, Açailândia; inscrições muitas vezes presenciais na unidade. A lista é montada por JavaScript (o GitHub não a vê). Ver também as notícias do SENAI em https://www.fiema.org.br/senai. 30/11/2026: a página de editais de alunos mostrou «Nenhum resultado foi encontrado»."
+   "nota": "Desde 12/12/2026 lida por código todos os dias (scripts/senac_ma.py, fonte Senai MA). A lista só aparece a quem já tem sessão aberta no navegador; sem sessão diz «Nenhum resultado foi encontrado» (por isso o leitor abre a página de cada edital pelo número). Os PDFs são digitalizados: o leitor usa também o texto da página do edital. Na ronda manual, conferir as turmas que ficam em Rever (datas de início só no PDF). Catalogada a 29/11/2026."
   },
   {
    "nome": "Firjan SENAI (RJ) – cursos gratuitos da gratuidade regimental",
@@ -721,6 +721,16 @@
    "cidade": "São Paulo, Osasco, Diadema, São Bernardo do Campo, Santos, Iguape",
    "entidade": "Fábricas de Cultura (Secretaria da Cultura do Estado de SP)",
    "nota": "Acrescentada a 9/12/2026 (rodada das cidades grandes: Osasco e Diadema com zero cursos). O site é montado por JavaScript (sonda a partir do GitHub: sem texto no HTML). As pré-inscrições do 1.º semestre costumam abrir na primeira semana de janeiro (em 2026: de 6 a 11/01) e as vagas remanescentes seguem até 45 dias depois do início das aulas. Na unidade, conferir a lista de cursos com idade, dias e horários; criar um curso por unidade (ou por curso, se a página da unidade listar as turmas), com a página oficial de inscrição. Há cursos para crianças: entram só os de jovens e adultos."
+  },
+  {
+   "nome": "SENAI Acre – programação de cursos (Escola SENAI, SENAI Hub, Unidade Integrada no Juruá)",
+   "url": "https://senaiac.org.br/category/cursos/senai-hub-inovacao-e-tecnologia/",
+   "tipo": "lista",
+   "local": "BR-AC",
+   "regiao": "Acre",
+   "cidade": "",
+   "entidade": "SENAI Acre",
+   "nota": "Catalogada a 13/12/2026. Cada curso tem página própria com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO, HORÁRIO, «VALOR: GRATUIDADE» e PRÉ-REQUISITOS; inscrição presencial na unidade (Rio Branco: Escola SENAI, Av. Epaminondas Jácome, 1.260; SENAI Hub; Cruzeiro do Sul: Unidade Integrada no Juruá). As outras listas: /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. A 13/12/2026 todos os cursos listados já tinham começado (novembro); a Aprendizagem Industrial 2027 fica de fora (as empresas escolhem os aprendizes). Quando houver cursos novos, vale um leitor por código (as páginas abrem sem JavaScript)."
   }
  ]
 }

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270115-730450510@cursos-gratuitos
-DTSTAMP:20270115T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
+UID:20270122-730450510@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:Último dia de inscrição: Inteligência Artificial Aplicada aos Pequenos Negócios
 DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-aos-pequenos-negocios#turma-9900398919
 URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-aplicada-aos-pequenos-negocios#turma-9900398919

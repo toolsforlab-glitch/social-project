@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270119-1980797198@cursos-gratuitos
-DTSTAMP:20270119T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
+UID:20270131-1980797198@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 SUMMARY:Último dia de inscrição: Língua Brasileira de Sinais 1
 DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-lingua-brasileira-de-sinais-1#turma-9900392881
 URL:https://www.sp.senac.br/cursos-livres/curso-de-lingua-brasileira-de-sinais-1#turma-9900392881

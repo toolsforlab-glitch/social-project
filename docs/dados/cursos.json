@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:11",
+ "atualizado": "2026-12-12T21:01",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -67011,7 +67011,7 @@
    "inscricoes_ate": "2027-01-06",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-13",
    "turmas": [],
    "em_revisao": false,

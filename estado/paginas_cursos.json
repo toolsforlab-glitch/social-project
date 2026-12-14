@@ -475,6 +475,22 @@
 "titulo": "Acredita no Primeiro Passo – Eletricista Instalador Predial e Instalador de Sistemas Fotovoltaicos (Caxias, MA)",
 "ultimo": "2026-11-27"
 },
+"curso-acredita-no-primeiro-passo-instalador-de-sistemas-fotovoltai-c-43e27f2c.html": {
+"cidades": [
+"Caxias"
+],
+"desde": "2026-12-14",
+"entidade": "FADEX e IFMA – Programa Acredita no Primeiro Passo",
+"id": "C-43e27f2c",
+"local": "BR-MA",
+"regiao": "Maranhão",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Acredita no Primeiro Passo – Instalador de Sistemas Fotovoltaicos (Povoado Brejinho, Caxias, MA)",
+"ultimo": "2026-12-14"
+},
 "curso-acredita-no-primeiro-passo-qualifica-piaui-8-cursos-de-quali-c-1fba6d23.html": {
 "cidades": [
 "Parnaíba",
@@ -23719,6 +23735,22 @@
 "titulo": "Excel 2016 (do básico ao avançado) - Trilhas de conhecimento",
 "ultimo": "2026-12-14"
 },
+"curso-excel-aplicado-c-81a44cfd.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-14",
+"entidade": "SENAI Sergipe",
+"id": "C-81a44cfd",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"digital",
+"profissao"
+],
+"titulo": "Excel Aplicado",
+"ultimo": "2026-12-14"
+},
 "curso-excel-aprimorando-suas-planilhas-eletronicas-c-342194f2.html": {
 "cidades": [
 "Alvorada do Sul"
@@ -27978,6 +28010,22 @@
 ],
 "titulo": "Gestão de Frotas",
 "ultimo": "2026-12-01"
+},
+"curso-gestao-de-indicadores-com-excel-e-power-bi-desktop-c-d1b971d3.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-14",
+"entidade": "SENAI Sergipe",
+"id": "C-d1b971d3",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"digital",
+"profissao"
+],
+"titulo": "Gestão de Indicadores com Excel e Power BI Desktop",
+"ultimo": "2026-12-14"
 },
 "curso-gestao-de-marketing-c-506d16ea.html": {
 "cidades": [],
@@ -36656,6 +36704,22 @@
 "negocio"
 ],
 "titulo": "Marca e Posicionamento no Agronegócio",
+"ultimo": "2026-12-14"
+},
+"curso-marcenaria-hobby-c-272685db.html": {
+"cidades": [
+"Aracaju"
+],
+"desde": "2026-12-14",
+"entidade": "SENAI Sergipe",
+"id": "C-272685db",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Marcenaria Hobby",
 "ultimo": "2026-12-14"
 },
 "curso-marceneiro-c-36b5e61e.html": {

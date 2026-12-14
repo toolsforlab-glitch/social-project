@@ -41,6 +41,7 @@
   "BR-GO|Piranhas": "2026-12-11",
   "BR-GO|Santa Helena de Goiás": "2026-12-05",
   "BR-GO|Uruana": "2026-12-11",
+  "BR-MA|Balsas": "2026-12-14",
   "BR-MA|Caxias": "2026-12-12",
   "BR-MA|Imperatriz": "2026-12-12",
   "BR-MG|Abaeté": "2026-11-29",
@@ -541,7 +542,8 @@
   "BR-TO|Palmas": "2026-12-08",
   "BR-TO|SENAC GURUPI": "2026-12-11",
   "BR-TO|SENAC PALMAS": "2026-12-11",
-  "BR-TO|SENAC TAQUARALTO": "2026-12-12"
+  "BR-TO|SENAC TAQUARALTO": "2026-12-12",
+  "BR-TO|Taquaralto": "2026-12-14"
  },
  "tema_estado": {
   "digital|BR-BA": "2026-12-09",

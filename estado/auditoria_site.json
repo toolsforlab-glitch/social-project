@@ -1,8 +1,18 @@
 {
  "data": "2026-12-14",
- "paginas": 4819,
- "cursos_abertos": 2485,
- "graves": {},
+ "paginas": 4821,
+ "cursos_abertos": 2482,
+ "graves": {
+  "cidade de curso sem localização": [
+   "TO «Taquaralto» em C-0eb25e19 Programador de Sistemas",
+   "TO «Taquaralto» em C-4076eeca Lógica de Programação",
+   "TO «Taquaralto» em C-42c759ee Informática Básica com Inteligência Artificial",
+   "TO «Taquaralto» em C-627a6c6e Assistente de Tecnologias da Informação",
+   "TO «Taquaralto» em C-6e6c5ac2 Operador de Computador",
+   "TO «Taquaralto» em C-ca1cb0f9 Desenvolvimento de planilhas Excel inteligentes co",
+   "TO «Taquaralto» em C-e688d23e Sistemas operacionais e ferramentas Digitais"
+  ]
+ },
  "avisos": {
   "nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)": [
    "cursos.json"

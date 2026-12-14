@@ -40531,6 +40531,22 @@
 "titulo": "Noções de matemática aplicada à enfermagem",
 "ultimo": "2026-12-14"
 },
+"curso-nocoes-em-instalacoes-eletricas-c-a898c5cd.html": {
+"cidades": [
+"Granja"
+],
+"desde": "2026-12-14",
+"entidade": "Instituto Centec (Rede CVT)",
+"id": "C-a898c5cd",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Noções em Instalações Elétricas",
+"ultimo": "2026-12-14"
+},
 "curso-nocoes-gerais-de-auditoria-c-5d5d32f1.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -45814,7 +45830,7 @@
 },
 "curso-praticas-administrativas-c-50ce7a69.html": {
 "cidades": [
-"Horizonte"
+"Granja"
 ],
 "desde": "2026-11-30",
 "entidade": "Instituto Centec (Rede CVT)",
@@ -45826,7 +45842,7 @@
 "emprego"
 ],
 "titulo": "Práticas Administrativas",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-14"
 },
 "curso-praticas-administrativas-c-f968011b.html": {
 "cidades": [

@@ -77,7 +77,7 @@
    "cidade": "Porto Alegre",
    "uf": "RS",
    "populacao": 1332845,
-   "cursos_presenciais": 26
+   "cursos_presenciais": 28
   },
   {
    "posicao": 12,
@@ -553,7 +553,7 @@
    "cidade": "Canoas",
    "uf": "RS",
    "populacao": 347657,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 80,
@@ -602,7 +602,7 @@
    "cidade": "Pelotas",
    "uf": "RS",
    "populacao": 325685,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 87,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 16
   },
   {
    "posicao": 92,

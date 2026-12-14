@@ -291,6 +291,8 @@
       return '<a class="tel" href="' + (whatsapp ? "https://wa.me/55" + d : "tel:+55" + d) + '"' + (whatsapp ? ' rel="noopener"' : "") + ">" + m + "</a>";
     });
   }
+  // números com ponto de milhar (2.497), em todo o site (pedido do responsável, 14/12/2026)
+  function mil(n) { return Number(n).toLocaleString("pt-BR"); }
   function dataBonita(iso) {
     if (!iso) return "";
     var p = iso.slice(0, 10).split("-");
@@ -1162,7 +1164,7 @@
     return '<h2 id="titulo-buscas-salvas">Suas buscas salvas</h2><ul class="buscas-salvas">' + l.map(function (b, i) {
       var n = cursos ? novosNaBusca(cursos, b) : 0, aqui = atual && chaveBusca(b.q) === atual;
       return '<li><a href="cursos.html?' + esc(b.q) + '"' + (aqui ? ' aria-current="true"' : "") + ">" + esc(b.nome) + "</a>" +
-        (n ? ' <span class="novos">' + (n === 1 ? "1 curso novo" : n + " cursos novos") + "</span>" : "") +
+        (n ? ' <span class="novos">' + (n === 1 ? "1 curso novo" : mil(n) + " cursos novos") + "</span>" : "") +
         ' <button type="button" class="ler-mais" data-remover-busca="' + i + '">remover</button></li>';
     }).join("") + '</ul><p class="discreto">Ficam só neste aparelho. Ninguém recebe seus dados.</p>';
   }
@@ -2014,7 +2016,7 @@
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
-        lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : titulos.length + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "", true) +
+        lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : mil(titulos.length) + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "", true) +
         '<p class="verificado">' + (verif ? 'Verificado em <time datetime="' + esc(verif.slice(0, 10)) + '">' + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }
@@ -2212,7 +2214,7 @@
         " porque falta um requisito, pelas suas respostas em «Este curso é para mim?»." : "";
       notaPerfil.hidden = !escondidosPerfil;
       var presenciais = res.filter(function (c) { return c.modalidade !== "online"; }).length;
-      var resumo = res.length === 1 ? "1 curso" : res.length + " cursos";
+      var resumo = res.length === 1 ? "1 curso" : mil(res.length) + " cursos";
       if (o && o !== "online" && res.length) resumo += res.length === 1 ? " presencial" : " presenciais";
       // cartões gerais reúnem muitas turmas: a contagem diz também o total de turmas abertas (pedido do responsável, 28/11/2026)
       if (res.some(function (c) { return c.turmas_abertas; })) {
@@ -2224,12 +2226,12 @@
       var nBreve = res.filter(soAbreEmBreve).length;
       if (nBreve && !nVizinhos) {
         var nAgora = res.length - nBreve;
-        resumo = (nAgora === 1 ? "1 curso com inscrições abertas" : nAgora + " cursos com inscrições abertas") + " em " + cidade.value +
-          " e " + (nBreve === 1 ? "1 com inscrições a abrir" : nBreve + " com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";
+        resumo = (nAgora === 1 ? "1 curso com inscrições abertas" : mil(nAgora) + " cursos com inscrições abertas") + " em " + cidade.value +
+          " e " + (nBreve === 1 ? "1 com inscrições a abrir" : mil(nBreve) + " com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";
       }
       if (nVizinhos && !res.some(function (c) { return c.turmas_abertas; })) {
-        resumo = (nCidade === 1 ? "1 curso" : nCidade + " cursos") + " em " + cidade.value + " e " +
-          (nVizinhos === 1 ? "1 em outra cidade" : nVizinhos + " em outras cidades") + " até 50 km";
+        resumo = (nCidade === 1 ? "1 curso" : mil(nCidade) + " cursos") + " em " + cidade.value + " e " +
+          (nVizinhos === 1 ? "1 em outra cidade" : mil(nVizinhos) + " em outras cidades") + " até 50 km";
       }
       contagem.textContent = res.length ? resumo : "";
       var botaoVer = el("cursos-ver-lista");
@@ -2400,8 +2402,8 @@
         return '<li><button type="button" class="botao secundario pequeno" data-pagina="' + i + '"' +
           (aria ? ' aria-label="' + aria + '"' : "") + ">" + rotulo + "</button></li>";
       };
-      var html = '<p class="paginacao-texto">Mostrando ' + ini + "–" + fim + " de " + n + (n === ultimoRes.length ? " cursos" : " resultados") + " (página " + pagina +
-        " de " + total + ")</p><ul>" + (pagina > 1 ? botao(pagina - 1, "‹ Anterior", "Página anterior") : "");
+      var html = '<p class="paginacao-texto">Mostrando ' + mil(ini) + "–" + mil(fim) + " de " + mil(n) + (n === ultimoRes.length ? " cursos" : " resultados") + " (página " + pagina +
+        " de " + mil(total) + ")</p><ul>" + (pagina > 1 ? botao(pagina - 1, "‹ Anterior", "Página anterior") : "");
       var anterior = 0;
       for (var i = 1; i <= total; i++) {
         if (i !== 1 && i !== total && Math.abs(i - pagina) > 1) continue;
@@ -2779,6 +2781,9 @@
       };
       var desenharEntrada = function (r) {
         if (r) marcarAtualizacao(r.atualizado);
+        // depois da meia-noite, os números do dia de hoje (r.dias, calculados na montagem para os próximos dias): assim
+        // batem com a busca e a página Números, que contam no navegador (14/12/2026, pedido do responsável)
+        if (r && r.dias && r.dias[hojeIso()]) { var doDia = r.dias[hojeIso()]; r = Object.assign({}, r, doDia); }
         var pe = (r && r.por_estado) || {};
         selEntrada.innerHTML = '<option value="">Escolha o estado</option>' + estadosEntrada.map(function (e) {
           var n = pe[e.id];
@@ -3089,7 +3094,7 @@
       var alto = Math.max(0, fichas.offsetHeight - botoes) * Math.max(0.6, Math.min(2, fichas.offsetWidth / 718));
       var folhas = Math.ceil(alto / 950);  // 950 e não 1047: calibrado com PDFs reais (8/12/2026), que dão um pouco mais de folhas
       if (folhas > 3) {
-        avisoPaginas.textContent = "Esta lista tem " + n + (n === 1 ? " curso" : " cursos") + " e dá cerca de " + folhas +
+        avisoPaginas.textContent = "Esta lista tem " + mil(n) + (n === 1 ? " curso" : " cursos") + " e dá cerca de " + folhas +
           " páginas. Para imprimir menos, escreva uma palavra-chave acima (ex.: costura, informática).";
         avisoPaginas.hidden = false;
       } else avisoPaginas.hidden = true;

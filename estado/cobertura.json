@@ -14,7 +14,7 @@
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "populacao": 6211223,
-   "cursos_presenciais": 56
+   "cursos_presenciais": 55
   },
   {
    "posicao": 3,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 31
+   "cursos_presenciais": 32
   },
   {
    "posicao": 9,
@@ -217,7 +217,7 @@
    "cidade": "Cuiabá",
    "uf": "MT",
    "populacao": 650877,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 32,

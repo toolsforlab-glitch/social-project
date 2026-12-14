@@ -620,7 +620,8 @@
 },
 "curso-administracao-de-operacoes-logisticas-c-b90d39fa.html": {
 "cidades": [
-"São José do Rio Preto"
+"São José do Rio Preto",
+"Sorocaba"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -2065,6 +2066,7 @@
 },
 "curso-analise-de-coloracao-pessoal-c-4ff1bbf3.html": {
 "cidades": [
+"Sorocaba",
 "São Paulo",
 "Osasco",
 "Santos",
@@ -3268,7 +3270,8 @@
 "Votuporanga",
 "Guaratinguetá",
 "Limeira",
-"Osasco"
+"Osasco",
+"São José do Rio Preto"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -6525,7 +6528,8 @@
 "Presidente Prudente",
 "Bauru",
 "Itapetininga",
-"Santo André"
+"Santo André",
+"Franca"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -9203,6 +9207,22 @@
 "titulo": "Burnout: Reconhecimento, Prevenção e Cuidado",
 "ultimo": "2026-11-29"
 },
+"curso-business-intelligence-com-excel-c-34f0c595.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-14",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-34f0c595",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Business Intelligence com Excel",
+"ultimo": "2026-12-14"
+},
 "curso-business-intelligence-com-power-bi-c-ee5b20bd.html": {
 "cidades": [
 "Palmas"
@@ -10070,7 +10090,8 @@
 "Bebedouro",
 "São Paulo",
 "Ourinhos",
-"São Carlos"
+"São Carlos",
+"Marília"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -10801,7 +10822,7 @@
 "emprego"
 ],
 "titulo": "Coleta de Sangue em Hemoterapia: doador e paciente",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-b3d6e7e8.html": {
 "cidades": [],
@@ -13056,7 +13077,8 @@
 "Jundiaí",
 "Itapira",
 "São Paulo",
-"Piracicaba"
+"Piracicaba",
+"São José do Rio Preto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -14288,6 +14310,7 @@
 "Bebedouro",
 "Santos",
 "Mogi Guaçu",
+"Sorocaba",
 "São Paulo",
 "Jundiaí",
 "Pindamonhangaba"
@@ -14446,7 +14469,7 @@
 "emprego"
 ],
 "titulo": "Cozinheiro",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-credito-fundiario-na-pratica-c-f57338f8.html": {
 "cidades": [],
@@ -17386,6 +17409,22 @@
 ],
 "titulo": "Descomplicando o Cálculo de Medicação e Soroterapia",
 "ultimo": "2026-12-01"
+},
+"curso-desenhista-de-maquete-eletronica-c-2e5da97f.html": {
+"cidades": [
+"Ribeirão Preto"
+],
+"desde": "2026-12-14",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-2e5da97f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Desenhista de Maquete Eletrônica",
+"ultimo": "2026-12-14"
 },
 "curso-desenhista-de-moda-c-aa070e56.html": {
 "cidades": [
@@ -21857,7 +21896,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Administração",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-ensino-medio-tecnico-em-informatica-c-c8327377.html": {
 "cidades": [
@@ -21884,7 +21923,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Informática",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-ensino-medio-tecnico-em-inteligencia-artificial-c-b1473173.html": {
 "cidades": [
@@ -21901,7 +21940,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Inteligência Artificial",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-ensino-medio-tecnico-em-multimidia-c-065fa44b.html": {
 "cidades": [
@@ -21927,7 +21966,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Multimídia",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-ensino-medio-tecnico-em-publicidade-c-e63c7ef2.html": {
 "cidades": [
@@ -21944,7 +21983,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Publicidade",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-entenda-como-a-ia-afeta-voce-e-o-seu-governo-c-76cd0fee.html": {
 "cidades": [],
@@ -23749,7 +23788,8 @@
 "Ribeirão Preto",
 "Piracicaba",
 "Americana",
-"Bauru"
+"Bauru",
+"Taubaté"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -25436,7 +25476,8 @@
 "Sorocaba",
 "São Bernardo do Campo",
 "Bebedouro",
-"Campinas"
+"Campinas",
+"Ribeirão Preto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -27149,7 +27190,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-14"
 },
 "curso-garcom-c-9647ecc2.html": {
 "cidades": [
@@ -27664,7 +27705,8 @@
 },
 "curso-gestao-de-brechos-c-0e28fea8.html": {
 "cidades": [
-"Bauru"
+"Bauru",
+"São Paulo"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -34581,8 +34623,7 @@
 },
 "curso-lingua-brasileira-de-sinais-3-c-c870ea48.html": {
 "cidades": [
-"Ribeirão Preto",
-"Limeira"
+"Ribeirão Preto"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -35682,7 +35723,8 @@
 "cidades": [
 "São Carlos",
 "Ourinhos",
-"Barretos"
+"Barretos",
+"Botucatu"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -35791,6 +35833,22 @@
 ],
 "titulo": "Manutenção de colheitadeira automotriz - Soja",
 "ultimo": "2026-11-29"
+},
+"curso-manutencao-de-drones-c-4b5fbbbe.html": {
+"cidades": [
+"Franca"
+],
+"desde": "2026-12-14",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-4b5fbbbe",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção de Drones",
+"ultimo": "2026-12-14"
 },
 "curso-manutencao-de-maquinas-de-beneficiamento-de-cafe-c-d22b95f8.html": {
 "cidades": [
@@ -37111,8 +37169,8 @@
 "cidades": [
 "Americana",
 "São José do Rio Preto",
-"São Paulo",
 "Guaratinguetá",
+"São Paulo",
 "Mogi Guaçu",
 "Guarulhos",
 "Bebedouro",
@@ -48688,7 +48746,8 @@
 "Araraquara",
 "São Paulo",
 "Ribeirão Preto",
-"Registro"
+"Registro",
+"Guaratinguetá"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -49109,6 +49168,7 @@
 },
 "curso-programa-educacao-para-o-trabalho-trampolim-c-dffb10f8.html": {
 "cidades": [
+"Americana",
 "São José do Rio Preto",
 "São Paulo",
 "Presidente Prudente",
@@ -51364,8 +51424,7 @@
 },
 "curso-reiki-master-c-eb6a0e32.html": {
 "cidades": [
-"Santo André",
-"São Paulo"
+"Santo André"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -55955,7 +56014,8 @@
 "curso-tecnicas-para-cozinha-quente-peixes-e-frutos-do-mar-c-d1c28feb.html": {
 "cidades": [
 "Taboão da Serra",
-"São Paulo"
+"São Paulo",
+"Presidente Prudente"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -66193,6 +66253,22 @@
 ],
 "titulo": "Visão Geral das Relações de Trabalho",
 "ultimo": "2026-11-24"
+},
+"curso-visual-merchandising-para-varejo-de-moda-c-e5e95f57.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-14",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-e5e95f57",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Visual Merchandising para Varejo de Moda",
+"ultimo": "2026-12-14"
 },
 "curso-vitrinista-c-793a8bd8.html": {
 "cidades": [

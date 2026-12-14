@@ -8,7 +8,7 @@ DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Último dia de inscrição: Programador de Sistemas
-DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA TAQUARALTO\, Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-244681
+DESCRIPTION:SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL - UNIDADE OPERATIVA TAQUARALTO\, Taquaralto. Inscreva-se até hoje. Confirme na página oficial: https://www.to.senac.br/cursos/abertos#turma-244681
 URL:https://www.to.senac.br/cursos/abertos#turma-244681
 BEGIN:VALARM
 ACTION:DISPLAY

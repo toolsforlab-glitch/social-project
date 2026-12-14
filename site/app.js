@@ -1376,7 +1376,9 @@
       // uma a uma e a maioria das fontes não, por isso contar turmas comparava coisas diferentes entre estados)
       ondeNumeros(porUf, ativos, nomeUf);  // a mesma conta do mapa: curso por cidade (12/12/2026)
     }).catch(function () { el("numeros-cartoes").innerHTML = '<p class="vazio">Não foi possível carregar os números agora.</p>'; });
-    acessosNumeros();
+    // «O que as pessoas mais procuram» fora da página desde 14/12/2026 (pedido do responsável: só dados do Google
+    // Analytics, e o quadro fica de fora até haver números consistentes). O contador (acessos.yml) continua a gravar.
+    // acessosNumeros();
   }
   // «O que as pessoas mais procuram» (11/12/2026): totais do contador anônimo, gravados de hora em hora em
   // dados/acessos.json pela rotina acessos.yml. Enquanto o contador não tem números, mostra a carga única do Google

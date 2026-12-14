@@ -311,6 +311,10 @@ a.lembrar::after { content: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .numeros-cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin: .5rem 0 1.5rem; }
 .numeros-turmas { grid-column: 1 / -1; margin: 0; }
+/* Números: mais ar entre as secções, com um traço fino a separá-las (pedido do responsável, 14/12/2026) */
+body[data-pagina="numeros"] main > section + section { margin-top: 3.5rem; padding-top: 2.25rem; border-top: 1px solid var(--pedra); }
+body[data-pagina="numeros"] main > section > h2 { margin-top: 0; margin-bottom: .9rem; }
+body[data-pagina="numeros"] main > section > p { margin: .6rem 0; }
 .numero-detalhe { display: block; margin-top: .2rem; font-size: .9rem; color: var(--tinta-suave); }
 .numero-cartao { background: #fff; border: 1px solid var(--pedra); border-radius: var(--raio); padding: .9rem 1rem; }
 .numero-cartao b { display: block; font-size: 2.1rem; line-height: 1.1; color: var(--anil); font-variant-numeric: tabular-nums; }

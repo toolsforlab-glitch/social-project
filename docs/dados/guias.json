@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T03:20",
+ "atualizado": "2026-12-14T06:50",
  "guias": [
   {
    "id": "cadunico",
@@ -16,7 +16,7 @@
    "custo": "Grátis",
    "tempo": "Cerca de 1 hora de entrevista",
    "fonte": "https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal",
-   "verificado_em": "2026-12-13"
+   "verificado_em": "2026-12-14"
   },
   {
    "id": "jovem-aprendiz",
@@ -34,7 +34,7 @@
    "custo": "",
    "tempo": "",
    "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/manual-da-aprendizagem-profissional-semlogo-1.pdf",
-   "verificado_em": "2026-12-13"
+   "verificado_em": "2026-12-14"
   }
  ]
 }

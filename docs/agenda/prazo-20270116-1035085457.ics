@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270116-1035085457@cursos-gratuitos
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Último dia de inscrição: Edital nº 32/2026: Processo Seletivo para Curso de Formação Inicial e Continuada em Operador de Computador Integrado ao Ensino Médio na Modalidade EJA
+DESCRIPTION:Palmas. Inscreva-se até hoje. Confirme na página oficial: https://www.ifto.edu.br/araguaina/campus-araguaina/seletivos-araguaina/edital-no-31-2026-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-em-operador-de-computador-integrado-ao-ensino-medio-na-modalidade-eja
+URL:https://www.ifto.edu.br/araguaina/campus-araguaina/seletivos-araguaina/edital-no-31-2026-processo-seletivo-para-curso-de-formacao-inicial-e-continuada-em-operador-de-computador-integrado-ao-ensino-medio-na-modalidade-eja
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Edital nº 32/2026: Processo Seletivo para Curso de Formação Inicial e Continuada em Operador de Computador Integrado ao Ensino Médio na Modalidade EJA
+END:VALARM
+END:VEVENT
+END:VCALENDAR

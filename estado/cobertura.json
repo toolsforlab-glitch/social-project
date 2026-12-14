@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 51
+   "cursos_presenciais": 53
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 32
+   "cursos_presenciais": 35
   },
   {
    "posicao": 9,
@@ -252,7 +252,7 @@
    "cidade": "Aracaju",
    "uf": "SE",
    "populacao": 602757,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 3
   },
   {
    "posicao": 37,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 51,

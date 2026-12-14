@@ -1,9 +1,12 @@
 Abelhas sem ferrão
 Apicultura - Produção de Geleia Real
+Apicultura - Produção de Própolis
 Aplicação Correta e Segura de Defensivos Agrícolas - NR-31
+Aproveitamento Integral de Alimentos
 Artesanato - Bonecos de Pano
 Artesanato - Bordados a Mão
 Artesanato - Confecção Básica do Vestuário Feminino
+Artesanato - Confecção Básica do Vestuário Masculino
 Artesanato - Introdução a Costura e Transformação das Peças do Vestuário
 Artesanato - Macramê
 Artesanato - Material Reciclável
@@ -23,6 +26,7 @@ Drones na agricultura - presencial
 Educação Ambiental
 Eletricista Rural
 Excel Básico - Gestão Rural
+Fabricação de Queijos
 Ferrageamento de Equídeos
 Guasqueiro - Trabalhar o Couro
 Inclusão Digital Rural - Windows (kit móvel)
@@ -37,7 +41,9 @@ Manejo da Terneira e da Novilha Leiteira
 Manejo de Equinos
 Motoniveladoras
 NR 31.12 - PREVENÇÃO DE ACIDENTES COM MÁQUINAS AGRÍCOLAS
+NR20 Segurança e Saúde no Trabalho - Inflamáveis e Combustíveis para Trabalhadores no Meio Rural
 Nota Fiscal Avulsa - Eletrônica NFA-E
+Nutrição de Gado Leiteiro
 Operação e Manutenção de Motosserra
 PGR - IMPOSTO DE RENDA NA GESTÃO RURAL
 Panificação Caseira
@@ -50,7 +56,9 @@ Produção de Derivados de Leite
 Produção de Embutidos e Defumados
 Produção de Frangos e Ovos Caipiras
 Produção de Hortaliças - Básico
+Regulagem e Manutenção de Colheitadeiras
 Reprodução de Bovinos de Corte
+Reprodução e Melhoramento Genético de Bovinos de Leite
 Retroescavadeira - Manutenção e Operação
 Roçadeira - Operação e Manutenção
 Soldador Rural - Básico

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270214-1092992564@cursos-gratuitos
-DTSTAMP:20270214T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
+UID:20270225-1092992564@cursos-gratuitos
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
 SUMMARY:Último dia de inscrição: Concept Art para Animação 2D
 DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-concept-art-para-animacao-2d#turma-9900402614
 URL:https://www.sp.senac.br/cursos-livres/curso-de-concept-art-para-animacao-2d#turma-9900402614

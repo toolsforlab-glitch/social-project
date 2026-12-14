@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270131-1478608371@cursos-gratuitos
-DTSTAMP:20270131T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+UID:20270201-1478608371@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:Último dia de inscrição: Cores para Ambientes
 DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cores-para-ambientes#turma-9900402556
 URL:https://www.sp.senac.br/cursos-livres/curso-de-cores-para-ambientes#turma-9900402556

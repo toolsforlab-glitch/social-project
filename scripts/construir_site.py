@@ -278,13 +278,14 @@ TURMA_SO_ROTINAS = ("titulo_fonte", "regra_vagas", "reserva")
 VAZIOS = ("", None, False, [], {})
 
 
-def terminam_em_breve(vis, dias=10, maximo=5):
+def terminam_em_breve(vis, dias=10, maximo=5, h=None):
     """«Inscrições que terminam em breve» na entrada da busca (1/12/2026; antes estava na página inicial antiga): os cursos
     cujo prazo mais próximo (turma atual ou curso, como paginas_lugar.prazo_do_curso) acaba nos próximos 10 dias,
     até `maximo` por estado e on-line.
     Cada um: [título, lugar, prazo AAAA-MM-DD, «onde» da busca, âncora do cartão]. O app.js volta a contar os dias."""
     import paginas_lugar
-    hoje = datetime.date.today()
+    # dia de Brasília (14/12/2026: antes era o dia do servidor, em UTC, que vira o dia às 21h de Brasília)
+    hoje = datetime.date.fromisoformat(h or janela.hoje())
     limite = (hoje + datetime.timedelta(days=dias)).isoformat()
     lista = []
     for c in vis:
@@ -431,7 +432,26 @@ def gravar_resumo_busca(cursos, atualizado):
     # Mesma contagem da página Números (app.js/numeros, opcoesAbertas e janelaCurso): cada turma aberta é uma
     # oportunidade; curso sem turmas conta 1 (ou as turmas que reúne). On-line é todo curso on-line, também o que só
     # aceita moradores de um estado (9/12/2026, pedido do responsável: números iguais nos dois lugares, nas unidades maiores).
-    h = janela.hoje()
+    # Os números valem para o dia em que o site é montado; à meia-noite saem os cursos que fecharam, e a busca e a página
+    # Números (que contam no navegador) já não os mostram. Por isso o ficheiro leva também os números dos dois dias seguintes
+    # («dias»), e a entrada usa os do dia de hoje (14/12/2026, pedido do responsável: os números têm de bater).
+    def resumo_em(h):
+        return _resumo_busca(cursos, h)
+
+    hoje = janela.hoje()
+    out = {"atualizado": atualizado, **resumo_em(hoje)}
+    d0 = datetime.date.fromisoformat(hoje)
+    out["dias"] = {}
+    for k in (1, 2):  # o site é montado todo dia; dois dias de reserva chegam (o ficheiro fica leve na entrada)
+        dia = (d0 + datetime.timedelta(days=k)).isoformat()
+        r = resumo_em(dia)
+        out["dias"][dia] = r
+    with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def _resumo_busca(cursos, h):
+    """Os números da entrada da busca para o dia `h` (AAAA-MM-DD)."""
 
     def opcoes(c):
         turmas = c.get("turmas") or []
@@ -480,16 +500,14 @@ def gravar_resumo_busca(cursos, atualizado):
             cidades.add((c.get("local"), c["cidade"]))
     op_total = sum(ofertas(c) for c in vis)
     op_online = sum(ofertas(c) for c in vis if c.get("modalidade") == "online")
-    out = {"atualizado": atualizado, "cursos": len(vis), "presenciais": len(pres),
+    return {"cursos": len(vis), "presenciais": len(pres),
            "online": len(vis) - len(pres), "cidades": len(cidades), "estados": len(por_estado),
            "certificado_gratuito": sum(1 for c in vis if c.get("certificado") == "gratuito"),
            "oportunidades": op_total, "oportunidades_presenciais": op_total - op_online, "oportunidades_online": op_online,
            "oportunidades_certificado": sum(ofertas(c) for c in vis if c.get("certificado") == "gratuito"),
            # o que a opção «On-line (em qualquer lugar)» da busca mostra: on-line para todo o Brasil (9/12/2026)
            "online_brasil": sum(1 for c in vis if c.get("modalidade") == "online" and not str(c.get("local") or "").startswith("BR-")),
-           "por_estado": por_estado, "terminam": terminam_em_breve(vis)}
-    with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+           "por_estado": por_estado, "terminam": terminam_em_breve(vis, h=h)}
 
 
 def gravar_versao_web(cursos, atualizado):
@@ -712,7 +730,7 @@ def gravar_coords_cidades(cursos):
         print("aviso: municipios.json não gravado:", e)
 
 
-def exportar_dados(base, cfg):
+def exportar_dados(base, cfg, atualizado=None):
     locais = {l["id"] for l in cfg["cursos"]["locais"]}
     piloto = cfg.get("territorio_piloto", "")
     pais_piloto = "BR" if piloto.startswith("BR") else "PT" if piloto == "PT" else ""
@@ -872,7 +890,8 @@ def exportar_dados(base, cfg):
                                "Com menos de 4 horas, fica fora.", (r.get("Link") or "") + "#formato-curto", origem="construir_site.py")
         except Exception as e:  # noqa: BLE001 — a pendência não pode impedir o site de sair
             print("aviso: pendência de formato curto não registada:", e)
-    atualizado = datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")  # horário de Brasília (1/12/2026)
+    # horário de Brasília (1/12/2026); vem de main() para ser o mesmo da frase «Última atualização» da busca (14/12/2026)
+    atualizado = atualizado or datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")
     gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
     gravar_versao_web(cursos, atualizado)
     gravar_coords_cidades(cursos)
@@ -945,6 +964,13 @@ def main():
                                               ' aria-current="page"' if p == pagina else "")
         return pagina_html
 
+    # «Última atualização: 13 de dez. de 2026, às 21:47 (horário de Brasília)» na busca (pedido do responsável, 14/12/2026,
+    # no lugar de «A lista é atualizada todo dia»): a mesma hora gravada em cursos.json
+    atualizado = datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")
+    _MESES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
+    _d = datetime.datetime.strptime(atualizado, "%Y-%m-%dT%H:%M")
+    texto_atualizado = f"{_d.day} de {_MESES[_d.month - 1]} de {_d.year}, às {_d:%H:%M} (horário de Brasília)"
+
     for ficheiro, (pagina, titulo) in PAGINAS.items():
         if ficheiro == "apoiar.html" and not bloco_apoiar:
             continue
@@ -952,7 +978,7 @@ def main():
         # cursos.html continua a existir igual (links antigos, WhatsApp, buscas guardadas) e aponta para a raiz como canónica
         with open(caminho("site", "cursos.html" if ficheiro == "index.html" else ficheiro), encoding="utf-8") as f:
             conteudo = f.read()
-        conteudo = (conteudo.replace("{{NOME}}", nome)
+        conteudo = (conteudo.replace("{{NOME}}", nome).replace("{{ATUALIZADO}}", texto_atualizado)
                     .replace("{{PARCEIROS}}", bloco_parceiros)
                     .replace("{{APOIAR}}", bloco_apoiar)
                     .replace("{{SUGESTOES}}", bloco_sugestoes)
@@ -976,7 +1002,7 @@ def main():
         "formulario": cfg.get("formulario_sugestoes") or {},
         "temas": cfg["noticias"]["temas"], "url_site": cfg.get("url_site", ""),
     })
-    n_cursos, n_noticias = exportar_dados(base, cfg)
+    n_cursos, n_noticias = exportar_dados(base, cfg, atualizado)
     # páginas fixas por estado e cidade, com a lista no HTML, e o sitemap (pedido do responsável, 29/11/2026)
     import json
     with open(os.path.join(docs, "dados", "cursos.json"), encoding="utf-8") as f:

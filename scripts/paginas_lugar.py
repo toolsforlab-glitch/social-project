@@ -68,7 +68,9 @@ def turmas_atuais(c, hoje):
     """As turmas que o site mostra hoje (a mesma ideia de turmasAtuais em app.js, sem as que ainda vão abrir)."""
     out = []
     for t in c.get("turmas") or []:
-        if t.get("por_abrir"):
+        # «por abrir» só fica de fora enquanto a abertura não chegou (14/12/2026: a turma com abertura já passada está
+        # aberta, e app.js/turmasAtuais mostra-a; antes ficava fora daqui e as contas da montagem davam menos)
+        if t.get("por_abrir") and (not t.get("abertura") or str(t["abertura"])[:10] > hoje):
             continue
         if t.get("prazo") and t["prazo"] < hoje:
             continue

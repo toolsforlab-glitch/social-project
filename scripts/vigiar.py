@@ -432,12 +432,19 @@ def vigiar_itens(base, v):
     import re
     import urllib.parse
     from comum import gravar_json, ler_json
-    achados, brutos = {}, 0
+    achados, brutos, falhas = {}, 0, 0
     for url in v["itens"]:
         try:
             pagina = baixar(url, timeout=40).decode("utf-8", "replace")
+            falhas = 0
         except Exception as e:  # noqa: BLE001
             print(f"{v['nome']}: {url} não abriu ({type(e).__name__}).")
+            # 14/12/2026: com o site do IFRO fora do ar, cada página esperava 40 s e o passo esgotou os 5 minutos
+            # (a rotina diária ficou «falhada» e o site do dia não foi publicado). Duas falhas seguidas: fica para amanhã.
+            falhas += 1
+            if falhas >= 2:
+                print(f"{v['nome']}: o site não está a responder; as outras páginas ficam para amanhã.")
+                return
             continue
         for m in re.finditer(v["item"], pagina, flags=re.S | re.I):
             brutos += 1

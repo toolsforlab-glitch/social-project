@@ -1,9 +1,14 @@
 {
  "data": "2026-12-14",
- "paginas": 4822,
- "cursos_abertos": 2499,
+ "paginas": 4833,
+ "cursos_abertos": 2529,
  "graves": {
+  "cartão com vários cursos dentro (M8: um curso por linha da planilha)": [
+   "C-0763ae07 PGR - Imposto de Renda na Gestão Rural",
+   "C-25346660 Drones na agricultura - presencial"
+  ],
   "cidade de curso sem localização": [
+   "RS «Santana do Livramento» em C-f4968e07 Tratores Agrícolas - Manutenção e Operação",
    "TO «Taquaralto» em C-0eb25e19 Programador de Sistemas",
    "TO «Taquaralto» em C-4076eeca Lógica de Programação",
    "TO «Taquaralto» em C-42c759ee Informática Básica com Inteligência Artificial",

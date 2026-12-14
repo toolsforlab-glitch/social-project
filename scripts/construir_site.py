@@ -1019,7 +1019,7 @@ def main():
         pagina_antes = f.read()
     with open(antes, "w", encoding="utf-8") as f:
         f.write(pagina_antes.replace("<!--GUIAS_ESTATICOS-->", paginas_guias.lista_estatica_antes(guias_planilha)))
-    paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos)
+    paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos, nome=cfg["nome"])
     gravar_robots_llms(docs, url_site, nome)
     print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026

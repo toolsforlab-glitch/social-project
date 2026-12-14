@@ -740,7 +740,7 @@ def data_da_mudanca(docs, ficheiros, guardar=True):
 MARCA_DATA = re.compile(r'<script type="application/ld\+json" data-pagina>.*?</script>\n?', re.S)
 
 
-def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje):
+def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje, nome=""):
     """Data da última mudança real de cada página em formato que a máquina lê (WebPage com dateModified), a mesma do
     sitemap. Pedido do responsável de 8/12/2026, depois do Ahrefs («Article page missing machine-readable dates»).
     A data é tirada do resumo que compara as versões (SEM_DATAS), por isso não muda a data da página sozinha."""
@@ -754,7 +754,10 @@ def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje):
         if "</body>" not in texto:
             continue
         obj = {"@context": "https://schema.org", "@type": "WebPage", "url": base + ("" if f == "index.html" else f),
-               "inLanguage": "pt-BR", "dateModified": datas.get(f, hoje)}
+               "inLanguage": "pt-BR", "dateModified": datas.get(f, hoje),
+               # o site a que a página pertence (14/12/2026): ajuda o Google a reconhecer o nome «Estudar de Graça» e a
+               # mostrá-lo acima do link, em vez de o pôr na frente do título da página
+               **({"isPartOf": {"@type": "WebSite", "name": nome, "url": base}} if nome else {})}
         bloco = ('<script type="application/ld+json" data-pagina>'
                  + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>\n")
         texto = MARCA_DATA.sub("", texto).replace("</body>", bloco + "</body>", 1)
@@ -762,7 +765,7 @@ def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje):
             fh.write(texto)
 
 
-def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True):
+def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True, nome=""):
     """A data de cada página no sitemap é a da última mudança real do seu conteúdo (data_da_mudanca); datas (as
     páginas dos cursos) só serve para juntar ficheiros que não vieram na lista."""
     hoje = janela.hoje()
@@ -771,7 +774,7 @@ def gravar_sitemap(docs, url_site, ficheiros, datas=None, guardar=True):
     datas = data_da_mudanca(docs, ficheiros, guardar)
     base = url_site.rstrip("/") + "/"
     # cursos.html é a mesma busca da página inicial (canónico para a raiz): leva a data da página inicial
-    marcar_data_da_pagina(docs, base, ficheiros + ["cursos.html"], dict(datas, **{"cursos.html": datas.get("index.html", hoje)}), hoje)
+    marcar_data_da_pagina(docs, base, ficheiros + ["cursos.html"], dict(datas, **{"cursos.html": datas.get("index.html", hoje)}), hoje, nome)
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for f in ficheiros:
         linhas.append(f"<url><loc>{html.escape(base + ('' if f == 'index.html' else f))}</loc><lastmod>{datas.get(f, hoje)}</lastmod></url>")

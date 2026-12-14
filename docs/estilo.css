@@ -326,6 +326,13 @@ body[data-pagina="numeros"] main > section > p { margin: .6rem 0; }
 .barra-valor { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }  /* número numa linha só (12/12/2026) */
 /* tabela dos estados (sem marcadores; 25/11/2026) */
 @media (max-width: 30rem) { .barra { grid-template-columns: 7rem minmax(2.5rem, 1fr) max-content; } }
+/* fundo das barras com o mesmo comprimento em todas as linhas (14/12/2026): as linhas partilham as colunas do quadro
+   (subgrid), em vez de cada uma medir a sua coluna do número; navegadores sem subgrid ficam como antes */
+@supports (grid-template-columns: subgrid) {
+  .barras { grid-template-columns: 9.5rem minmax(3rem, 1fr) max-content; column-gap: .6rem; }
+  .barras > .barra { grid-column: 1 / -1; grid-template-columns: subgrid; }
+  @media (max-width: 30rem) { .barras { grid-template-columns: 7rem minmax(2.5rem, 1fr) max-content; } }
+}
 p.avisar { margin: .35rem 0 0; font-size: .88rem; }
 p.avisar a { color: var(--tinta-suave); }
 .mapa-caixa { max-width: 34rem; margin: 1rem 0; position: relative; }
@@ -498,6 +505,11 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .barras-cursos .barra { grid-template-columns: minmax(0, 15rem) minmax(3rem, 1fr) max-content; }
 .barra-sub { display: block; font-size: .8rem; color: var(--tinta-suave); line-height: 1.3; }
 @media (max-width: 34rem) { .barras-cursos .barra { grid-template-columns: minmax(0, 1fr) 4rem max-content; } }
+@supports (grid-template-columns: subgrid) {
+  .barras.barras-cursos { grid-template-columns: minmax(0, 15rem) minmax(3rem, 1fr) max-content; }
+  .barras.barras-cursos > .barra { grid-template-columns: subgrid; }
+  @media (max-width: 34rem) { .barras.barras-cursos { grid-template-columns: minmax(0, 1fr) 4rem max-content; } }
+}
 /* «Mais procurados no seu estado» na página Números: links para a lista de cursos */
 .acessos-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 .4rem; }
 .acessos-links .filtro-chip { display: inline-block; padding: .3rem .75rem; border: 1px solid var(--pedra); border-radius: 999px; text-decoration: none; background: #fff; }

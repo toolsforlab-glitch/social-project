@@ -969,7 +969,7 @@ def main():
     atualizado = datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")
     _MESES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
     _d = datetime.datetime.strptime(atualizado, "%Y-%m-%dT%H:%M")
-    texto_atualizado = f"{_d.day} de {_MESES[_d.month - 1]} de {_d.year}, às {_d:%H:%M} (horário de Brasília)"
+    texto_atualizado = f"{_d.day} de {_MESES[_d.month - 1]}, às {_d:%H:%M} (horário de Brasília)"  # sem o ano (pedido de 14/12/2026)
 
     for ficheiro, (pagina, titulo) in PAGINAS.items():
         if ficheiro == "apoiar.html" and not bloco_apoiar:

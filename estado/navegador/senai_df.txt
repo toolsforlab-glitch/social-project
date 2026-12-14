@@ -1,4 +1,4 @@
-#LIDO|2026-12-12|https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
+#LIDO|2026-12-14|https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
 C|7257|Qualificação Profissional|Administrador de Banco de Dados|Projetar, modelar e implementar bancos de dados relacionais, utilizando Sistemas de Gerenciamento (SGBDs) e a linguagem SQL para consulta e manipulação de dados.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
 T|7257|Senai Gama|Noturno|200
 T|7257|Senai Gama|Vespertino|200

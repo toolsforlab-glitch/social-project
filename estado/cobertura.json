@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 52
+   "cursos_presenciais": 51
   },
   {
    "posicao": 2,
@@ -28,7 +28,7 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 15
+   "cursos_presenciais": 14
   },
   {
    "posicao": 5,
@@ -98,7 +98,7 @@
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 10
   },
   {
    "posicao": 15,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 30,
@@ -231,7 +231,7 @@
    "cidade": "Contagem",
    "uf": "MG",
    "populacao": 621863,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 34,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 14
   },
   {
    "posicao": 38,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 2
   },
   {
    "posicao": 46,
@@ -378,7 +378,7 @@
    "cidade": "Piracicaba",
    "uf": "SP",
    "populacao": 423323,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 55,
@@ -406,7 +406,7 @@
    "cidade": "Montes Claros",
    "uf": "MG",
    "populacao": 414240,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 59,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 5
   },
   {
    "posicao": 62,
@@ -546,7 +546,7 @@
    "cidade": "Cascavel",
    "uf": "PR",
    "populacao": 348051,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 79,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 4
   },
   {
    "posicao": 82,
@@ -623,7 +623,7 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 90,

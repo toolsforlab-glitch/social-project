@@ -256,6 +256,9 @@ copiado tal como aparece no texto que recebes (começa no nome do curso e inclui
 estudo" sozinhas também não (decisão do responsável, 24/11/2026: bolsa pressupõe concorrência); se não houver, null.
 - "selecao": a frase exata que diz como as vagas são preenchidas, se for por ordem de inscrição (ou de chegada) \
 ou por sorteio; senão null.
+- "concorrencia": a frase exata que diz que os candidatos são escolhidos por conhecimento ou desempenho: prova \
+(objetiva, escrita, de nivelamento), redação, entrevista, análise de currículo, análise do histórico escolar, \
+boletim ou notas, ENEM, teste; senão null (regra do responsável: concorrência fica fora do site).
 - "renda": a frase exata com o critério de renda, se existir.
 - "reserva": a frase exata que reserva vagas ou dá prioridade a um grupo de pessoas (ex.: pessoas com deficiência, \
 mulheres, pessoas negras, quilombolas), se existir; senão null.
@@ -267,7 +270,7 @@ Devolve só JSON entre <json></json>:
 {"inscricao": {"inicio": "AAAA-MM-DD", "fim": "AAAA-MM-DD", "frase": "..."} ou null,
  "modo": "presencial|online|ambos" ou null, "local_inscricao": "..." ou null, "frase_local": "..." ou null,
  "gratuidade": "..." ou null, "renda": "..." ou null, "reserva": "..." ou null, "acessibilidade": "..." ou null,
- "selecao": "..." ou null,
+ "selecao": "..." ou null, "concorrencia": "..." ou null,
  "turmas": [{"curso": "...", "cidade": "...", "inicio_aulas": "AAAA-MM-DD" ou null, "fim_aulas": "AAAA-MM-DD" ou null,
    "horario": "..." ou null, "dias": "..." ou null, "vagas": "..." ou null, "carga_horaria": "..." ou null,
    "local_curso": "..." ou null, "frase": "...",
@@ -479,6 +482,14 @@ def palavras_em_ordem(nome, frase):
     return True
 
 
+# seleção por conhecimento ou desempenho (E3): o edital inteiro fica fora do site
+RE_CONCORRENCIA = re.compile(
+    r"an[áa]lise\s+d[oe]s?\s+(?:hist[óo]rico|boletim|notas|curr[íi]culo)|hist[óo]rico\s+escolar\s+(?:e|ou|e/ou)\s+boletim"
+    r"|boletim\s+escolar\s+(?:e|ou|e/ou)\s+hist[óo]rico|prova\s+(?:objetiva|escrita|de\s+nivelamento|de\s+conhecimentos)"
+    r"|teste\s+(?:de\s+)?(?:conhecimentos|seletivo|de\s+nivelamento)|entrevista\s+(?:individual|t[ée]cnica|classificat[óo]ria)"
+    r"|nota\s+do\s+enem|resultado\s+do\s+enem|reda[çc][ãa]o\s+(?:classificat|eliminat)", re.I)
+
+
 def provar(res, texto, publicado, continua=False, tabela_partida=False, janela=60):
     # texto lido em colunas (Senac AL): as colunas estão separadas por « | »; as frases copiadas podem trazer ou não
     # essas barras, por isso compara-se sem elas (o resto da frase tem de estar igual)
@@ -532,6 +543,19 @@ def provar(res, texto, publicado, continua=False, tabela_partida=False, janela=6
         selecao = ""
     elif tabela_partida:
         selecao = sel_limpa  # guarda-se sem as barras das colunas (o site procura «ordem de … inscrição»)
+    # seleção por concorrência (E3; 15/12/2026, auditoria de 13/12: 16 cursos técnicos do SENAI MA escolhiam por
+    # «análise do histórico escolar ou boletim» ou «prova objetiva» e entraram, porque só se guardava a seleção
+    # boa). Conta a frase da IA, se estiver no documento, ou as expressões no próprio texto, sem depender da IA.
+    concorrencia = str(res.get("concorrencia") or "")
+    if not (_cv(concorrencia, texto) and RE_CONCORRENCIA.search(re.sub(r"\s+", " ", concorrencia))):
+        concorrencia = ""
+    concorrencia_ia = bool(concorrencia)
+    if not concorrencia:
+        m = RE_CONCORRENCIA.search(re.sub(r"\s+", " ", texto))
+        if m:
+            antes = re.sub(r"\s+", " ", texto)[max(0, m.start() - 60):m.start()]
+            if not re.search(r"\b(n[ãa]o|sem|dispensad\w*|isent\w*)\b[^.]{0,40}$", antes, re.I):
+                concorrencia = re.sub(r"\s+", " ", texto)[max(0, m.start() - 60):m.end() + 60].strip()
     acess = str(res.get("acessibilidade") or "")
     if not (_cv(acess, texto) and etiquetas_acessibilidade(acess)):
         acess = ""  # a frase tem de estar no documento e nomear um recurso concreto
@@ -576,7 +600,7 @@ def provar(res, texto, publicado, continua=False, tabela_partida=False, janela=6
     return {"ini": ini, "fim": fim, "ate_vagas": ate_vagas, "frase_insc": frase_insc if (fim or ate_vagas) else "",
             "local": local, "modo": modo,
             "gratuito": gratuito, "renda": renda, "reserva": reserva, "acessibilidade": acess, "selecao": selecao,
-            "turmas": turmas}, problemas
+            "concorrencia": concorrencia, "concorrencia_ia": concorrencia_ia, "turmas": turmas}, problemas
 
 
 def auditar(t, edital, problemas_edital, inicio_opcional=False):
@@ -1651,6 +1675,17 @@ def correr(fonte):
                     t["frase"] = cands.pop()
         edital, problemas = provar(res, texto, e.get("published_at") or "", fonte.get("inscricao_continua", False),
                                     fonte.get("layout", False), fonte.get("janela_inscricao", 60))
+        if edital.get("concorrencia"):
+            print(f"  - edital {e.get('number')}: seleção por concorrência («{edital['concorrencia'][:140]}»); fica fora do site (E3)")
+            estado["tratados"][chave_estado] = {"data": hoje, "inscricao_ate": edital.get("fim") or "", "cursos": 0,
+                                                "fora": "E3: " + edital["concorrencia"][:200]}
+            if not edital.get("concorrencia_ia"):
+                # só as expressões do texto o apanharam (a IA não viu concorrência): confirma-se à mão uma vez
+                registar_pendencia(base, f"{fonte['nome']}: edital {e.get('number')} ficou fora por seleção por concorrência "
+                                   f"(«{edital['concorrencia'][:120]}»), achada só no texto.",
+                                   "Se o edital escolhe mesmo por prova, histórico, notas ou entrevista; se não, tirar "
+                                   "a marca do edital em estado e ler de novo.", pagina, origem="senac_ma.py")
+            continue
         if e.get("datas_pagina") and edital["fim"] and edital["fim"] not in e["datas_pagina"]:
             # segunda prova: a página oficial também escreve o período de inscrição
             problemas.append(f"o fim da inscrição no documento ({edital['fim']}) não aparece na página oficial")

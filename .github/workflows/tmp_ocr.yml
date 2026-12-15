@@ -1,12 +1,16 @@
-name: Temporário - diagnóstico Senar SC (apagar depois)
+name: Temporário - arrumar pendências (apagar depois)
 on: workflow_dispatch
 jobs:
-  ler:
+  arrumar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    env:
+      GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+      FOLHA_ID: ${{ secrets.FOLHA_ID }}
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt
-      - run: cd scripts && python3 tmp_teste/senar_sc_diag.py
+      - run: cd scripts && python3 tmp_teste/fechar_pendencias.py

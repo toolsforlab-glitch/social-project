@@ -26,7 +26,7 @@ import unicodedata
 import uuid
 import urllib.request
 
-from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim, texto_de_html
+from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim, texto_de_html, fechar_pendencia
 from comum import baixar
 from turmas import ABA, chave, garantir_aba, hoje_ceara, id_curso, id_turma, necessidades, registo
 
@@ -138,6 +138,8 @@ def main():
         registar_pendencia(base, f"Senar SC: a agenda de treinamentos não foi lida ({type(e).__name__}).",
                            "Se a página abre e se o mapa das regiões ainda funciona.", AGENDA, origem="senar_sc.py")
         return 0
+    # 15/12/2026: a agenda veio vazia uma manhã e voltou à tarde; a pendência de falha fecha-se sozinha quando lê
+    fechar_pendencia(base, AGENDA, f"a agenda voltou a ser lida ({len(eventos)} eventos).")
     print(f"Senar SC: {len(eventos)} eventos na agenda ({len(REGIOES)} regiões); {len(catalogo)} treinamentos no catálogo; "
           f"gratuidade (CNA) {'conferida' if gratuito else 'NÃO conferida'}.")
     if not gratuito:

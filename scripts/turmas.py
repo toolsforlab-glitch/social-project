@@ -166,10 +166,13 @@ def ler_turma(pagina_html):
         # 15/12/2026: algumas turmas (Senac Cedro, Senac Juazeiro do Norte) vêm sem «| cidade»; o nome da unidade é o
         # nome do município. Só se aceita se for mesmo um município do Ceará (lista de coordenadas do site).
         nome = re.sub(r"^Senac\s+", "", d["unidade"] or unidade_cidade, flags=re.I).strip()
+        # «Cadeia Criativa de Sobral»: o município pode vir no fim, depois de «de», «do» ou «da»
+        candidatos = [nome] + [m.group(1).strip() for m in re.finditer(r"\b(?:de|do|da|em)\s+(.+)$", nome)]
+        candidatos += [re.split(r"\s+-\s+", nome)[-1].strip()]  # «Café Senac - Viçosa»
+        candidatos += [c + " do Ceará" for c in candidatos]  # «Viçosa» → «Viçosa do Ceará»
         try:
             from paginas_lugar import coordenadas
-            if nome and coordenadas("BR-CE", nome):
-                d["cidade"] = nome
+            d["cidade"] = next((c for c in candidatos if c and coordenadas("BR-CE", c)), "")
         except Exception:  # noqa: BLE001
             pass
     datas = [limpo(x) for x in re.findall(r'(?s)<p class="item-content__info date_hour">(.*?)</p>', pagina_html)]

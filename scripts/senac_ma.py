@@ -108,6 +108,7 @@ FONTES = [
              "COMUNICADOS no fim, eles prevalecem."},
     {"nome": "Senai PE", "uf": "PE", "local": "BR-PE", "regiao": "Pernambuco",
      "entidade": "SENAI Pernambuco (Gratuidade Regimental)", "estado": "estado/senai_pe.json",
+     "gratuidade_regimental": True,  # 15/12/2026: «Gratuidade Regimental» / «bolsas integrais de estudo» valem como gratuito
      "programa": "Gratuidade Regimental do SENAI", "listar": "senai_pe",
      "lista": "https://www.pe.senai.br/editais/",
      "prefixo_turma": "https://www.pe.senai.br/wp-content/uploads/",
@@ -116,9 +117,9 @@ FONTES = [
              "os dias X a Y». A tabela de cursos está no ANEXO I e, para cada turma, o texto pode ter um link de "
              "inscrição (depois de «INSCRIÇÃO:»): devolve-o em «link_inscricao», copiado letra a letra, ou null. "
              "Atenção: «A inscrição no processo seletivo é gratuita» NÃO prova que o curso é gratuito (fala só da "
-             "inscrição); «bolsas integrais» ou «bolsas de estudo» também NÃO provam (bolsa não garante gratuidade, decisão do "
-             "responsável de 25/11/2026): para «gratuidade» só serve uma frase que diga que o curso é gratuito ou sem custo; "
-             "senão, null. "
+             "inscrição). Em «gratuidade» copia a frase que diga que o curso é gratuito ou sem custo; se não houver, a "
+             "frase que concede as «bolsas integrais de estudo» da Gratuidade Regimental (decisão do responsável de "
+             "15/12/2026: no SENAI PE vale como gratuito); senão, null. "
              "Se no fim do texto houver ERRATAS ou NOTAS DE CANCELAMENTO, elas mudam o edital: usa as datas novas e, "
              "nessa informação, a frase da errata."},
     {"nome": "Senac AM", "uf": "AM", "local": "BR-AM", "regiao": "Amazonas",
@@ -1675,6 +1676,14 @@ def correr(fonte):
                     t["frase"] = cands.pop()
         edital, problemas = provar(res, texto, e.get("published_at") or "", fonte.get("inscricao_continua", False),
                                     fonte.get("layout", False), fonte.get("janela_inscricao", 60))
+        if fonte.get("gratuidade_regimental") and not edital.get("gratuito"):
+            # 15/12/2026, decisão do responsável: no SENAI PE, a «Gratuidade Regimental» / «bolsas integrais de estudo»
+            # do edital vale como prova de que o curso é gratuito (exceção à E2 só para esta fonte)
+            m = re.search(r"[^.\n]{0,160}(?:gratuidade\s+regimental|bolsas?\s+integra(?:l|is)\s+de\s+estudos?)[^.\n]{0,160}",
+                          texto, flags=re.I)
+            if m:
+                edital["gratuito"] = True
+                res["gratuidade"] = re.sub(r"\s+", " ", m.group(0)).strip()
         if edital.get("concorrencia"):
             print(f"  - edital {e.get('number')}: seleção por concorrência («{edital['concorrencia'][:140]}»); fica fora do site (E3)")
             estado["tratados"][chave_estado] = {"data": hoje, "inscricao_ate": edital.get("fim") or "", "cursos": 0,

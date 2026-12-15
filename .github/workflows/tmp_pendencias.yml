@@ -1,0 +1,24 @@
+name: Temporário - arrumar pendências (apagar depois)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  arrumar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+      FOLHA_ID: ${{ secrets.FOLHA_ID }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: cd scripts && python3 tmp_teste/fechar_pendencias.py
+      - name: Guardar o estado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado
+          git diff --cached --quiet || (git commit -q -m "Passo temporário: pendências arrumadas" && bash scripts/enviar.sh)

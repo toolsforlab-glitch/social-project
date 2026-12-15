@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1442626889@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Senac Juazeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-11-39-maquiador/
+URL:https://psg.ce.senac.br/oportunidade/2027-11-39-maquiador/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

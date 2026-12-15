@@ -5754,7 +5754,7 @@
 "tecnologia"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-828e167a.html": {
 "cidades": [
@@ -8660,7 +8660,7 @@
 "negocio"
 ],
 "titulo": "Bolos, Recheios e Coberturas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-bombeiro-civil-c-9ca02820.html": {
 "cidades": [
@@ -9428,6 +9428,20 @@
 ],
 "titulo": "Cabeleireiro Assistente",
 "ultimo": "2026-12-14"
+},
+"curso-cabeleireiro-c-14117737.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-14117737",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cabeleireiro",
+"ultimo": "2026-12-15"
 },
 "curso-cabeleireiro-c-3429b1e2.html": {
 "cidades": [
@@ -14289,7 +14303,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-costureiro-c-621949bf.html": {
 "cidades": [
@@ -15174,6 +15188,20 @@
 ],
 "titulo": "Cuidador de Idoso",
 "ultimo": "2026-12-01"
+},
+"curso-cuidador-de-idoso-c-c14f3693.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-c14f3693",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cuidador de Idoso",
+"ultimo": "2026-12-15"
 },
 "curso-cuidador-de-idoso-c-ca167773.html": {
 "cidades": [],
@@ -16774,7 +16802,7 @@
 "profissao"
 ],
 "titulo": "Cursos técnicos a distância (Remanso)",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-cursos-tecnicos-a-distancia-ribeira-do-pombal-paripiranga-e-c-0fd22676.html": {
 "cidades": [
@@ -16808,7 +16836,7 @@
 "profissao"
 ],
 "titulo": "Cursos técnicos a distância (Ruy Barbosa)",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-cursos-tecnicos-a-distancia-santo-estevao-c-bbd64b5d.html": {
 "cidades": [
@@ -17348,6 +17376,20 @@
 ],
 "titulo": "Depilador",
 "ultimo": "2026-12-14"
+},
+"curso-depilador-c-0fe8cad4.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Senac Ceará",
+"id": "C-0fe8cad4",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Depilador",
+"ultimo": "2026-12-15"
 },
 "curso-depilador-c-11bd372c.html": {
 "cidades": [
@@ -17976,7 +18018,7 @@
 "tecnologia"
 ],
 "titulo": "Desenvolvedor Fullstack",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-desenvolvedor-mobile-multiplataforma-senai-df-gratuidade-reg-c-3416b2e9.html": {
 "cidades": [
@@ -18455,7 +18497,7 @@
 "emprego"
 ],
 "titulo": "Design de Sobrancelhas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-design-de-sobrancelhas-c-27f742dd.html": {
 "cidades": [
@@ -28794,7 +28836,7 @@
 "profissao"
 ],
 "titulo": "Governo do Paraná lança catálogo com 154 cursos online gratuitos e de curta duração",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-gramatica-do-portugues-c-4f57fe2c.html": {
 "cidades": [],
@@ -33298,7 +33340,7 @@
 "emprego"
 ],
 "titulo": "Introdução ao ChatGPT e Aplicações de IA Generativa",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-introducao-ao-excel-c-22651031.html": {
 "cidades": [],
@@ -35849,6 +35891,20 @@
 "titulo": "Manicure e Pedicure",
 "ultimo": "2026-12-14"
 },
+"curso-manicure-e-pedicure-c-f86a3d46.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-f86a3d46",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manicure e Pedicure",
+"ultimo": "2026-12-15"
+},
 "curso-manicure-e-pedicure-c-f8b270af.html": {
 "cidades": [
 "Gurupi"
@@ -36559,6 +36615,20 @@
 "titulo": "Maquiador",
 "ultimo": "2026-12-15"
 },
+"curso-maquiador-c-a273352e.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-a273352e",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Maquiador",
+"ultimo": "2026-12-15"
+},
 "curso-maquiador-c-b4e8fad3.html": {
 "cidades": [
 "Cajazeiras",
@@ -36591,7 +36661,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Avançada",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-maquiagem-drag-c-2060a6f6.html": {
 "cidades": [
@@ -40806,7 +40876,7 @@
 "emprego"
 ],
 "titulo": "Noções em Instalações Elétricas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-nocoes-gerais-de-auditoria-c-5d5d32f1.html": {
 "cidades": [],
@@ -40901,7 +40971,7 @@
 "escola"
 ],
 "titulo": "Nova EJA do Sesi no Paraná – ensino fundamental e médio (80% on-line)",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-nr-05-comissao-interna-de-prevencao-de-acidentes-e-de-assedi-c-c6bdb068.html": {
 "cidades": [],
@@ -42467,7 +42537,7 @@
 },
 "curso-operador-de-caixa-c-8f9e644b.html": {
 "cidades": [
-"Fortaleza"
+"Sobral"
 ],
 "desde": "2026-12-11",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
@@ -42480,7 +42550,7 @@
 "negocio"
 ],
 "titulo": "Operador de Caixa",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-operador-de-caixa-c-bd749443.html": {
 "cidades": [
@@ -43752,7 +43822,7 @@
 "emprego"
 ],
 "titulo": "Padeiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-padeiro-c-7024c9fb.html": {
 "cidades": [
@@ -44278,7 +44348,7 @@
 "emprego"
 ],
 "titulo": "Penteados",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-penteados-contemporaneos-c-c9aced56.html": {
 "cidades": [
@@ -44311,7 +44381,7 @@
 "emprego"
 ],
 "titulo": "Penteados para Noivas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-pequenos-criadores-com-inteligencia-artificial-c-c4673a80.html": {
 "cidades": [
@@ -44906,7 +44976,7 @@
 "emprego"
 ],
 "titulo": "Pizzas Doces e Salgadas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-pizzas-e-calzones-tecnicas-de-preparo-c-d6b66a93.html": {
 "cidades": [
@@ -46100,7 +46170,7 @@
 "emprego"
 ],
 "titulo": "Práticas Administrativas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-praticas-administrativas-c-f968011b.html": {
 "cidades": [
@@ -52266,7 +52336,7 @@
 "emprego"
 ],
 "titulo": "Salgadeiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
@@ -55862,7 +55932,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Serviços de Manicure",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-servicos-de-recepcao-hoteleira-programa-trajetor-c-12fae5a8.html": {
 "cidades": [
@@ -62786,6 +62856,21 @@
 "titulo": "Técnico em Segurança do Trabalho",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-seguranca-do-trabalho-c-fe103405.html": {
+"cidades": [
+"Goiânia"
+],
+"desde": "2026-12-15",
+"entidade": "Cotec (Colégio Tecnológico do Estado de Goiás)",
+"id": "C-fe103405",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Segurança do Trabalho",
+"ultimo": "2026-12-15"
+},
 "curso-tecnico-em-seguranca-do-trabalho-cameta-psa-sectet-2027-01-c-4d0fe5f8.html": {
 "cidades": [
 "Cametá"
@@ -64480,7 +64565,7 @@
 "emprego"
 ],
 "titulo": "Tecnologias de Jogos para Inovação -",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnologias-digitais-voltadas-a-economia-circular-c-f1c54580.html": {
 "cidades": [

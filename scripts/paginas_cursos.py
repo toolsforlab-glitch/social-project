@@ -169,6 +169,14 @@ def pagina_encerrada(info, nav, parecidos):
             "cursos parecidos com inscrições abertas.</p>\n" + nav + parecidos)
 
 
+def pagina_fora(info, nav, parecidos):
+    """Curso tirado do site por uma regra (Estado «Oculto»; 15/12/2026): não se diz que as inscrições fecharam."""
+    return (f"<h1>{e(info.get('titulo'))}</h1>\n<p class=\"meta\">{e(info.get('entidade'))}</p>\n"
+            "<p class=\"aviso\"><strong>Este curso não está mais no site.</strong> O Estudar de Graça só mostra cursos "
+            "gratuitos em que a vaga não se disputa por prova, notas ou entrevista, e que estão abertos a qualquer pessoa. "
+            "Veja abaixo cursos parecidos com inscrições abertas.</p>\n" + nav + parecidos)
+
+
 def _parenteses_longos(t):
     return re.sub(r"\s*\([^()]{13,}\)", "", t).strip()
 
@@ -190,7 +198,7 @@ def desambiguar(paginas, encurtar, cortar_palavra, TITULO_MAX=60):
     for curto, g in grupos.items():
         if len(g) < 2:
             continue
-        fim = " – inscrições encerradas" if " – inscrições encerradas" in curto else ""
+        fim = next((x for x in (" – inscrições encerradas", " – não está mais no site") if x in curto), "")
         nomes = [(info.get("titulo") or "").split() for _, _, info in g]
         if len({" ".join(n) for n in nomes}) == len(g):
             k = 0  # palavras iguais no fim de todos
@@ -313,6 +321,10 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
                     + (" on-line" if c.get("modalidade") == "online" else f" presencial em {onde}")
                     + ("" if gratis else ", gratuidade por confirmar")
                     + f". {situacao_texto(c, hoje)}. Requisitos, como se inscrever e o link oficial.")
+        elif info.get("id") in (cfg.get("_cursos_ocultos") or ()):
+            corpo = pagina_fora(info, nav(info), parecidos(info, f))
+            titulo = f"{info.get('titulo', '')} – não está mais no site | {cfg['nome']}"
+            desc = f"{info.get('titulo', '')}, de {info.get('entidade', '')}: este curso não está mais no site. Veja cursos parecidos abertos."
         else:
             corpo = pagina_encerrada(info, nav(info), parecidos(info, f))
             titulo = f"{info.get('titulo', '')} – inscrições encerradas | {cfg['nome']}"

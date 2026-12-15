@@ -765,7 +765,12 @@ def exportar_dados(base, cfg, atualizado=None):
 
     cursos = []
     curtos_sem_horas = []
+    # cursos tirados do site por uma regra (Estado «Oculto»): a página antiga não diz «inscrições encerradas»
+    # (paginas_cursos.gerar; 15/12/2026, técnicos do SENAI MA com seleção por histórico continuavam com inscrições abertas)
+    cfg["_cursos_ocultos"] = set()
     for r in base.tabela("Cursos"):
+        if (r.get("Estado") or "").strip() == "Oculto" and r.get("ID"):
+            cfg["_cursos_ocultos"].add(r["ID"].strip())
         if (visivel(r.get("Estado"), cfg) and (r.get("Situação das inscrições") or "").strip() != "Encerrado"
                 and not formato_curto_valido(r)):
             curtos_sem_horas.append(r)  # regra I11: formato curto sem 4 horas provadas não vai para o site

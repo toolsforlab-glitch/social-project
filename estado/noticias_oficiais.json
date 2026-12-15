@@ -633,5 +633,361 @@
   "Sesc Roraima – notícias (PCG)",
   "Sesc Amazonas – notícias (PCG)",
   "Sesc Nacional – notícias (Sesc EAD EJA)"
- ]
+ ],
+ "falhas": {
+  "Prefeitura de Fortaleza": {
+   "desde": "2026-11-27",
+   "ultima": "2026-12-14",
+   "erro": "HTTPError",
+   "link": "https://www.fortaleza.ce.gov.br/noticias"
+  },
+  "Governo do Ceará – Cagece Capacita": {
+   "desde": "2026-11-27",
+   "ultima": "2026-12-14",
+   "erro": "HTTPError",
+   "link": "https://www.ce.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Palmas": {
+   "desde": "2026-11-28",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.palmas.to.gov.br/core/noticias/"
+  },
+  "IEMA – editais de cursos FIC": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-15",
+   "erro": "TimeoutError",
+   "link": "https://iema.ma.gov.br/"
+  },
+  "Governo de Goiás (portal goias.gov.br)": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-15",
+   "erro": "HTTPError",
+   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-15",
+   "erro": "HTTPError",
+   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
+  },
+  "Centro Paula Souza (Etecs e Fatecs)": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-15",
+   "erro": "TimeoutError",
+   "link": "https://www.cps.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura Municipal de Canoas": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-13",
+   "erro": "URLError",
+   "link": "https://www.canoas.rs.gov.br/"
+  },
+  "Prefeitura Municipal de Gurupi": {
+   "desde": "2026-12-01",
+   "ultima": "2026-12-15",
+   "erro": "JSONDecodeError",
+   "link": "https://gurupi.to.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Osasco": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-14",
+   "erro": "RemoteDisconnected",
+   "link": "https://www.osasco.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "Agência Minas (Governo de MG) – RSS": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-08",
+   "erro": "TimeoutError",
+   "link": "https://www.agenciaminas.mg.gov.br/rss"
+  },
+  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-15",
+   "erro": "RemoteDisconnected",
+   "link": "https://fgtas.rs.gov.br/noticias"
+  },
+  "Prefeitura de Fortaleza – Fortaleza Inclusiva": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-02",
+   "erro": "URLError",
+   "link": "https://www.fortaleza.ce.gov.br/fortaleza-inclusiva"
+  },
+  "Governo de Roraima": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-14",
+   "erro": "HTTPError",
+   "link": "https://portal.rr.gov.br/wp-json/wp/v2/posts"
+  },
+  "Setrabes – Secretaria do Trabalho e Bem-Estar Social de Roraima": {
+   "desde": "2026-12-02",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://setrabes.rr.gov.br/wp-json/wp/v2/posts"
+  },
+  "Instituto Federal de Alagoas (IFAL) – Pró-Reitoria de Extensão, editais 2026": {
+   "desde": "2026-12-03",
+   "ultima": "2026-12-03",
+   "erro": "URLError",
+   "link": "https://www2.ifal.edu.br/o-ifal/extensao/editais/editais-2026"
+  },
+  "Instituto Federal de Roraima (IFRR) – Seletivos e Editais": {
+   "desde": "2026-12-03",
+   "ultima": "2026-12-14",
+   "erro": "RemoteDisconnected",
+   "link": "https://www.ifrr.edu.br/seletivos/"
+  },
+  "SESI Rio Grande do Norte (Sistema FIERN)": {
+   "desde": "2026-12-04",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.rn.sesi.org.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria da Assistência Social, Trabalho e Direitos Humanos do Piauí (SASC)": {
+   "desde": "2026-12-04",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://portal.pi.gov.br/sasc/wp-json/wp/v2/posts"
+  },
+  "Prefeitura Municipal de Rio Branco": {
+   "desde": "2026-12-04",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Pernambuco – SEDEPE (Qualifica PE)": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.sedepe.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Anápolis (inclui Sine Anápolis)": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.anapolis.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Utramig – Fundação de Educação para o Trabalho de MG": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "JSONDecodeError",
+   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Nova Iguaçu": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Porto Alegre – notícias": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "HTTPError",
+   "link": "https://prefeitura.poa.br/noticias"
+  },
+  "Prefeitura de Porto Alegre – tema «qualificação profissional»": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-06",
+   "erro": "HTTPError",
+   "link": "https://prefeitura.poa.br/taxonomy/term/4231"
+  },
+  "Prefeitura de Salvador (portal salvador.ba.gov.br)": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.salvador.ba.gov.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria de Estado da Educação do Maranhão (Seduc-MA)": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.educacao.ma.gov.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria de Educação de Pernambuco (SEE-PE) – inclui Escolas Técnicas Estaduais (ETEs) e EJA": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://portal.educacao.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria da Educação da Bahia (SEC-BA) – educação profissional, Pronatec e EJA": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-08",
+   "erro": "URLError",
+   "link": "https://www.ba.gov.br/educacao/noticias?title=cursos"
+  },
+  "Secretaria do Trabalho, Emprego, Renda e Esporte da Bahia (SETRE) – SineBahia, Qualifica Bahia, Funtrad": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-08",
+   "erro": "URLError",
+   "link": "https://www.ba.gov.br/trabalho/noticias?title=qualifica"
+  },
+  "Prefeitura Municipal de Macapá – Agência de Notícias": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-14",
+   "erro": "JSONDecodeError",
+   "link": "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts"
+  },
+  "Instituto Federal do Tocantins (IFTO) – notícias (RSS)": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-11",
+   "erro": "URLError",
+   "link": "https://www.ifto.edu.br/noticias/ultimas-noticias/RSS"
+  },
+  "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-11",
+   "erro": "URLError",
+   "link": "https://www.ifto.edu.br/editais/em-aberto"
+  },
+  "Prefeitura de Campo Grande – CGNotícias": {
+   "desde": "2026-12-05",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias"
+  },
+  "Prefeitura de Pelotas – notícias": {
+   "desde": "2026-12-09",
+   "ultima": "2026-12-13",
+   "erro": "TimeoutError",
+   "link": "https://www.pelotas.com.br/noticias"
+  },
+  "Prefeitura de Mogi das Cruzes – notícias": {
+   "desde": "2026-12-09",
+   "ultima": "2026-12-13",
+   "erro": "HTTPError",
+   "link": "https://www.mogidascruzes.sp.gov.br/noticias"
+  },
+  "Governo de Rondônia – IDEP": {
+   "desde": "2026-12-10",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://rondonia.ro.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Porto Velho": {
+   "desde": "2026-12-10",
+   "ultima": "2026-12-13",
+   "erro": "URLError",
+   "link": "https://www.portovelho.ro.gov.br/noticias"
+  },
+  "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
+   "desde": "2026-12-10",
+   "ultima": "2026-12-10",
+   "erro": "TimeoutError",
+   "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
+  },
+  "Secretaria de Estado da Educação de Santa Catarina (SED)": {
+   "desde": "2026-12-10",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria de Estado da Ciência, Tecnologia e Inovação de SC (SCTI) – programa SCTEC": {
+   "desde": "2026-12-10",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.scti.sc.gov.br/wp-json/wp/v2/posts"
+  },
+  "Sesc Sergipe – notícias (PCG)": {
+   "desde": "2026-12-11",
+   "ultima": "2026-12-11",
+   "erro": "HTTPError",
+   "link": "https://www.sesc-se.com.br/noticias/"
+  },
+  "Prefeitura de Camaragibe – notícias (RSS)": {
+   "desde": "2026-12-11",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.camaragibe.pe.gov.br/feed/"
+  },
+  "Prefeitura de Belo Horizonte – notícias": {
+   "desde": "2026-12-12",
+   "ultima": "2026-12-15",
+   "erro": "TimeoutError",
+   "link": "https://prefeitura.pbh.gov.br/noticias"
+  },
+  "Prefeitura de Blumenau – notícias": {
+   "desde": "2026-12-12",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
+  },
+  "Prefeitura de Ananindeua – Ananews (agência de notícias)": {
+   "desde": "2026-12-12",
+   "ultima": "2026-12-13",
+   "erro": "HTTPError",
+   "link": "https://ananews.com.br/"
+  },
+  "Governo do Pará – Agência Pará (editoria Trabalho, Emprego e Renda)": {
+   "desde": "2026-12-12",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.agenciapara.com.br/noticias?a=33"
+  },
+  "Prefeitura do Natal – Semtas": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://natal.rn.gov.br/semtas"
+  },
+  "Prefeitura de Cotia": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://www.cotia.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Nossa Senhora do Socorro": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-13",
+   "erro": "URLError",
+   "link": "https://socorro.se.gov.br/noticias"
+  },
+  "Sesc Rio Grande do Norte – notícias (PCG)": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-14",
+   "erro": "JSONDecodeError",
+   "link": "https://sescrn.com.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Feira de Santana – notícias (RSS)": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-13",
+   "erro": "HTTPError",
+   "link": "https://www.feiradesantana.ba.gov.br/feed/"
+  },
+  "Prefeitura de Olinda – notícias": {
+   "desde": "2026-12-13",
+   "ultima": "2026-12-13",
+   "erro": "URLError",
+   "link": "https://olinda.pe.gov.br/noticias"
+  },
+  "Prefeitura de Queimados": {
+   "desde": "2026-12-14",
+   "ultima": "2026-12-15",
+   "erro": "HTTPError",
+   "link": "https://www.queimados.rj.gov.br/wp-json/wp/v2/posts"
+  },
+  "Instituto Federal de Mato Grosso (IFMT) – reitoria e campi": {
+   "desde": "2026-12-14",
+   "ultima": "2026-12-14",
+   "erro": "URLError",
+   "link": "https://ifmt.edu.br/wp-json/wp/v2/posts"
+  },
+  "Sesc Amazonas – notícias (PCG)": {
+   "desde": "2026-12-15",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.sesc-am.com.br/"
+  },
+  "Prefeitura de Senador Canedo": {
+   "desde": "2026-12-15",
+   "ultima": "2026-12-15",
+   "erro": "HTTPError",
+   "link": "https://www.senadorcanedo.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura Municipal de Joinville": {
+   "desde": "2026-12-15",
+   "ultima": "2026-12-15",
+   "erro": "URLError",
+   "link": "https://www.joinville.sc.gov.br/"
+  }
+ }
 }

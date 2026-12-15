@@ -189,6 +189,8 @@ ALIASES_CIDADE = {
     ("SP", "Luiz Antonio"): "Luís Antônio",        # grafia do IBGE
     ("SC", "Herval do Oeste"): "Herval d'Oeste",   # grafia do IBGE
     ("CE", "Pecém"): "São Gonçalo do Amarante",    # Pecém é distrito de São Gonçalo do Amarante (campus Pecém do IFCE)
+    ("RS", "Santana do Livramento"): "Sant'Ana do Livramento",  # grafia do IBGE (15/12/2026)
+    ("TO", "Taquaralto"): "Palmas",                # Taquaralto é uma região de Palmas (unidade do Senac TO; 15/12/2026)
 }
 
 

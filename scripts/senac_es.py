@@ -162,6 +162,13 @@ def main():
             fora.add(url)
             continue
         area = _AREA.search("\n".join(c["itens"]))
+        # I4 (15/12/2026, auditoria do ChatGPT de 13/12): o «Termo de Preenchimento de requisito/conhecimento específico»
+        # que aceita certificado de qualificação ou autodeclaração de experiência não exige ser da área: o curso entra,
+        # com o requisito copiado e a nota em «O que falta confirmar» (como o «Comprovante de Conhecimento Específico» do Senac SC)
+        termo = next((it for it in c["itens"] if re.search(r"conhecimentos? espec[íi]ficos?", it, re.I)
+                      and re.search(r"autodeclara|certificado", it, re.I)), "")
+        if area and termo and re.search(r"conhecimentos? espec[íi]ficos?", area.group(0), re.I):
+            area = _AREA.search("\n".join(x for x in c["itens"] if x != termo))
         if area:
             print(f"  - fora (exige ser da área: «{area.group(0)}»): {c['titulo'][:50]}")
             fora.add(url)
@@ -216,7 +223,7 @@ def main():
             elif situacao == "Aberta":
                 curso = cursos.get(url)
                 if not curso:
-                    reqs = "\n".join(x for x in [REQUISITO_RENDA if renda else "", esc] if x)
+                    reqs = "\n".join(x for x in [REQUISITO_RENDA if renda else "", esc, termo] if x)
                     novo = {
                         "ID": id_curso(url, c["titulo"]), "Estado": "Novo", "Título": c["titulo"][:200], "Entidade": ENTIDADE,
                         "Link": url, "Local": "BR-ES", "Modalidade": "presencial", "País": "BR", "Região": "Espírito Santo",
@@ -238,7 +245,10 @@ def main():
                         "Campos comprovados": ", ".join(x for x in ["gratuito" if gratuito else "", "renda" if renda else "",
                                                                     "vagas" if ordem else ""] if x),
                         "Renda máxima": REQUISITO_RENDA if renda else "",
-                        "O que falta confirmar": "" if gratuito else "A página oficial não diz que o curso é gratuito.",
+                        "O que falta confirmar": " ".join(x for x in [
+                            "" if gratuito else "A página oficial não diz que o curso é gratuito.",
+                            ("O curso pede um termo de conhecimento específico: vale certificado de qualificação, declaração "
+                             "do empregador ou autodeclaração de experiência (confirme com o Senac).") if termo else ""] if x),
                     }
                     cursos_novos.append(novo)
                     curso = cursos[url] = novo["ID"]

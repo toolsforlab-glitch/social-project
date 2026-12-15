@@ -1802,7 +1802,10 @@ def correr(fonte):
                 novo = {
                     "ID": id_curso(fonte["lista"], titulo), "Estado": "Novo", "Título": titulo[:200],
                     "Entidade": fonte["entidade"], "Link": fonte["lista"], "Página do curso": pagina,
-                    "Local": fonte["local"], "Modalidade": "presencial", "País": "BR", "Região": fonte["regiao"],
+                    "Local": fonte["local"],
+                    # 15/12/2026 (auditoria de 13/12): edital «na modalidade semipresencial» → misto, não presencial
+                    "Modalidade": "misto" if re.search(r"semipresencial|semi-presencial", f"{e.get('title') or ''} {texto[:3000]}", re.I) else "presencial",
+                    "País": "BR", "Região": fonte["regiao"],
                     "Cidade": "", "Descrição": "", "Necessidades": necessidades("", titulo),
                     "Perfis": ", ".join(perfis_da_frase(edital["reserva"])) or "todos",
                     "Condição de acesso": "", "Requisitos": requisito_fixo, "Certificado": "desconhecido", "Inscrições até": "",

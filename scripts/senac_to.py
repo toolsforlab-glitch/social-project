@@ -52,7 +52,11 @@ def cidade_do_lugar(lugar):
     t = re.sub(r"^\s*senac\s+", "", limpo(lugar), flags=re.I)
     if t.isupper():
         t = " ".join(p if p in ("de", "da", "do", "das", "dos") else p.capitalize() for p in t.lower().split())
-    return t
+    # unidades com nome de bairro (15/12/2026: «SENAC TAQUARALTO» é uma unidade de Palmas, não uma cidade)
+    return UNIDADE_CIDADE.get(t, t)
+
+
+UNIDADE_CIDADE = {"Taquaralto": "Palmas"}
 
 def br(d):
     return f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else ""

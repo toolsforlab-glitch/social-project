@@ -6395,6 +6395,23 @@
 "titulo": "Atitude Empreendedora",
 "ultimo": "2026-12-14"
 },
+"curso-atitude-empreendedora-c-239c16d1.html": {
+"cidades": [
+"Inocência"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Mato Grosso do Sul (Programa Senac de Gratuidade)",
+"id": "C-239c16d1",
+"local": "BR-MS",
+"regiao": "Mato Grosso do Sul",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Atitude Empreendedora",
+"ultimo": "2026-12-15"
+},
 "curso-atitude-empreendedora-c-dab317a0.html": {
 "cidades": [
 "São Paulo"
@@ -18978,6 +18995,20 @@
 "titulo": "Design e Ativismo",
 "ultimo": "2026-12-01"
 },
+"curso-design-e-photoshop-c-225a261b.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Centro Paula Souza (Cursos livres MOOC, Governo de SP)",
+"id": "C-225a261b",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"digital"
+],
+"titulo": "Design e Photoshop",
+"ultimo": "2026-12-15"
+},
 "curso-design-grafico-com-canva-do-basico-ao-avancado-c-9588b371.html": {
 "cidades": [
 "Santarém"
@@ -20607,7 +20638,7 @@
 "profissao"
 ],
 "titulo": "Edital nº15/2026- Processo Seletivo Simplificado para preenchimento de vagas remanescentes e formação de cadastro de reserva nos cursos técnicos integrados ao ensino médio do Campus Pedro Afonso",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-editor-de-projeto-visual-grafico-c-09769cbe.html": {
 "cidades": [
@@ -22744,7 +22775,8 @@
 "cidades": [
 "Inhapim",
 "Caxambu",
-"Chácara"
+"Chácara",
+"Pai Pedro"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -30117,7 +30149,7 @@
 "emprego"
 ],
 "titulo": "IA para Previsão e Análise de Dados",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ia-para-seu-novo-emprego-c-24152039.html": {
 "cidades": [],
@@ -33550,6 +33582,19 @@
 ],
 "titulo": "Introdução à Análise de Dados - Microsoft Power BI",
 "ultimo": "2026-11-24"
+},
+"curso-introducao-a-analise-de-imagens-historicas-c-694c6dd4.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "FGV (Cursos gratuitos, Open Education Global)",
+"id": "C-694c6dd4",
+"local": "online",
+"regiao": "",
+"temas": [
+"materias"
+],
+"titulo": "Introdução à Análise de Imagens Históricas",
+"ultimo": "2026-12-15"
 },
 "curso-introducao-a-audiodescricao-c-5f569122.html": {
 "cidades": [],
@@ -45252,6 +45297,20 @@
 "titulo": "Pigmentação Natural e Pintura",
 "ultimo": "2026-12-15"
 },
+"curso-pilares-do-esg-entendendo-metricas-de-avaliacao-nas-organiza-c-91aa9f69.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "FGV (Cursos gratuitos, Open Education Global)",
+"id": "C-91aa9f69",
+"local": "online",
+"regiao": "",
+"temas": [
+"emprego",
+"mudar"
+],
+"titulo": "Pilares do ESG: Entendendo Métricas de Avaliação nas Organizações",
+"ultimo": "2026-12-15"
+},
 "curso-pilotagem-de-drone-vant-c-25eb5cef.html": {
 "cidades": [
 "Goiatuba",
@@ -50789,7 +50848,7 @@
 "emprego"
 ],
 "titulo": "Projetista de Móveis",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-projetista-moveleiro-senai-df-gratuidade-regimental-edital-0-c-4f13b4af.html": {
 "cidades": [
@@ -50820,7 +50879,7 @@
 "profissao"
 ],
 "titulo": "Projeto Ateliê Criativo oferece oficinas gratuitas em Belford Roxo",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-projeto-de-espacos-efemeros-c-15749848.html": {
 "cidades": [
@@ -64084,7 +64143,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Vendas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-veterinaria-belem-psa-sectet-2027-01-c-69a52165.html": {
 "cidades": [
@@ -66573,6 +66632,21 @@
 "digital"
 ],
 "titulo": "Trilha de Empreendedorismo - UNISUAM",
+"ultimo": "2026-12-15"
+},
+"curso-trilha-para-quem-acabou-de-ficar-desempregado-c-1a4c0cbd.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Escola do Trabalhador 4.0 (Ministério do Trabalho e Emprego e Microsoft)",
+"id": "C-1a4c0cbd",
+"local": "online",
+"regiao": "",
+"temas": [
+"emprego",
+"digital",
+"mudar"
+],
+"titulo": ". Trilha para quem acabou de ficar desempregado",
 "ultimo": "2026-12-15"
 },
 "curso-turismo-de-base-comunitaria-singularidades-e-novos-caminhos-c-96606e89.html": {

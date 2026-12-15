@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-769046715@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede estadual do Acre (1º semestre)
+DESCRIPTION:Todo o estado do Acre. Inscreva-se até hoje. Confirme na página oficial: https://agencia.ac.gov.br/educacao-do-acre-divulga-calendario-de-matriculas-da-rede-estadual-para-2027/
+URL:https://agencia.ac.gov.br/educacao-do-acre-divulga-calendario-de-matriculas-da-rede-estadual-para-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula 2027 na EJA da rede estadual do Acre (1º semestre)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

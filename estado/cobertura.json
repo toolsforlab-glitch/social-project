@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 52
+   "cursos_presenciais": 53
   },
   {
    "posicao": 2,
@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 34
+   "cursos_presenciais": 37
   },
   {
    "posicao": 9,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 50
+   "cursos_presenciais": 49
   },
   {
    "posicao": 13,
@@ -133,7 +133,7 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 20,
@@ -161,7 +161,7 @@
    "cidade": "Nova Iguaçu",
    "uf": "RJ",
    "populacao": 785867,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 24,
@@ -238,7 +238,7 @@
    "cidade": "Joinville",
    "uf": "SC",
    "populacao": 616317,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 35,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 13
   },
   {
    "posicao": 38,
@@ -273,14 +273,14 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 6
   },
   {
    "posicao": 40,
    "cidade": "Aparecida de Goiânia",
    "uf": "GO",
    "populacao": 527796,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 6
   },
   {
    "posicao": 41,
@@ -294,7 +294,7 @@
    "cidade": "Campos dos Goytacazes",
    "uf": "RJ",
    "populacao": 483540,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 43,
@@ -308,7 +308,7 @@
    "cidade": "Niterói",
    "uf": "RJ",
    "populacao": 481749,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 17
   },
   {
    "posicao": 45,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 10
   },
   {
    "posicao": 51,
@@ -434,7 +434,7 @@
    "cidade": "Anápolis",
    "uf": "GO",
    "populacao": 398869,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 15
   },
   {
    "posicao": 63,
@@ -567,14 +567,14 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 82,
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 30
+   "cursos_presenciais": 31
   },
   {
    "posicao": 83,
@@ -595,7 +595,7 @@
    "cidade": "São José dos Pinhais",
    "uf": "PR",
    "populacao": 329628,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 5
   },
   {
    "posicao": 86,
@@ -637,14 +637,14 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 27
+   "cursos_presenciais": 26
   },
   {
    "posicao": 92,
    "cidade": "Camaçari",
    "uf": "BA",
    "populacao": 300372,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 93,
@@ -658,7 +658,7 @@
    "cidade": "Limeira",
    "uf": "SP",
    "populacao": 291869,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 95,
@@ -672,7 +672,7 @@
    "cidade": "Juazeiro do Norte",
    "uf": "CE",
    "populacao": 286120,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 8
   },
   {
    "posicao": 97,
@@ -693,7 +693,7 @@
    "cidade": "Petrópolis",
    "uf": "RJ",
    "populacao": 278881,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 100,

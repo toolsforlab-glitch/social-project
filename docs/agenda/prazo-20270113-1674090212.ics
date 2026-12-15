@@ -8,7 +8,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Último dia de inscrição: Operador de Caixa
-DESCRIPTION:Senac Sobral\, Sobral. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/operador-de-caixa-2/
+DESCRIPTION:Cadeia Criativa de Sobral. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/operador-de-caixa-2/
 URL:https://psg.ce.senac.br/oportunidade/operador-de-caixa-2/
 BEGIN:VALARM
 ACTION:DISPLAY

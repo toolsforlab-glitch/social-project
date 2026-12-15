@@ -1,12 +1,9 @@
 {
  "data": "2026-12-15",
- "paginas": 4943,
- "cursos_abertos": 2587,
+ "paginas": 4963,
+ "cursos_abertos": 2605,
  "graves": {},
  "avisos": {
-  "nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)": [
-   "cursos.json"
-  ],
   "títulos repetidos": [
    "8 títulos em 16 páginas"
   ]

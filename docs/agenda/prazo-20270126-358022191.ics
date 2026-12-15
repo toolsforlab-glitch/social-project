@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-358022191@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Gestão de Qualidade\, Produção e Manutenção Industrial
+DESCRIPTION:Campo do Tenente. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/ac770b6b-641c-41d9-9405-7e544fa9b27a
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/ac770b6b-641c-41d9-9405-7e544fa9b27a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Gestão de Qualidade\, Produção e Manutenção Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

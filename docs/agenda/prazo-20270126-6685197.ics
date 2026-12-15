@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-6685197@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Mecânica de Motos
+DESCRIPTION:Apucarana. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/5bee0370-3d9d-423b-906e-331fb0fe9ae9
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/5bee0370-3d9d-423b-906e-331fb0fe9ae9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Mecânica de Motos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

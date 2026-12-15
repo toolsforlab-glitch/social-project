@@ -473,7 +473,7 @@
 "renda"
 ],
 "titulo": "Acredita no Primeiro Passo – Eletricista Instalador Predial e Instalador de Sistemas Fotovoltaicos (Caxias, MA)",
-"ultimo": "2026-11-27"
+"ultimo": "2026-12-15"
 },
 "curso-acredita-no-primeiro-passo-instalador-de-sistemas-fotovoltai-c-43e27f2c.html": {
 "cidades": [
@@ -2939,6 +2939,22 @@
 ],
 "titulo": "Apoio à Pessoa com Transtorno do Espectro Autista -5 Sudeste MDS",
 "ultimo": "2026-11-28"
+},
+"curso-app-clicks-construcao-rapida-de-apps-para-midias-digitais-c-e7b82d92.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-15",
+"entidade": "Instituto Federal do Pará (IFPA) – Campus Santarém, Programa Pronatec Empreender",
+"id": "C-e7b82d92",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "App Clicks: Construção Rápida de Apps para Mídias Digitais",
+"ultimo": "2026-12-15"
 },
 "curso-aprenda-a-planejar-as-estrategias-do-seu-negocio-c-a2e880a2.html": {
 "cidades": [],
@@ -7115,6 +7131,22 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Garçom (Cumim)",
+"ultimo": "2026-12-15"
+},
+"curso-auxiliar-de-geoprocessamento-integrado-ao-ensino-medio-eja-p-c-4a31010d.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Instituto Federal do Tocantins (IFTO) – Campus Palmas",
+"id": "C-4a31010d",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Auxiliar de Geoprocessamento integrado ao ensino médio (EJA/Proeja) – IFTO Palmas",
 "ultimo": "2026-12-15"
 },
 "curso-auxiliar-de-gestao-financeira-c-15fb51f7.html": {
@@ -17210,16 +17242,17 @@
 "curso-cursos-gratuitos-do-programa-senac-de-gratuidade-no-senac-ri-c-16e96bdf.html": {
 "cidades": [
 "Rio de Janeiro",
-"Duque de Caxias",
-"Nova Iguaçu",
-"Niterói",
-"Petrópolis",
-"Nova Friburgo",
 "Angra dos Reis",
 "Barra do Piraí",
 "Barra Mansa",
 "Cabo Frio",
-"Itaperuna"
+"Campos dos Goytacazes",
+"Conceição de Macabu",
+"Duque de Caxias",
+"Itaperuna",
+"Rio das Ostras",
+"Teresópolis",
+"Três Rios"
 ],
 "desde": "2026-11-30",
 "entidade": "Senac Rio de Janeiro (Programa Senac de Gratuidade)",
@@ -17230,7 +17263,7 @@
 "profissao"
 ],
 "titulo": "Cursos gratuitos do Programa Senac de Gratuidade no Senac Rio de Janeiro",
-"ultimo": "2026-11-27"
+"ultimo": "2026-12-15"
 },
 "curso-cursos-livres-gratuitos-do-senai-sp-gratuidade-regimental-c-97c84bf3.html": {
 "cidades": [],
@@ -20331,6 +20364,22 @@
 "titulo": "Drone - Pilotagem e Operação - Modalidade Presencial",
 "ultimo": "2026-12-08"
 },
+"curso-drones-e-impressoras-3d-operacao-e-manutencao-c-c47cf7d2.html": {
+"cidades": [
+"Santarém"
+],
+"desde": "2026-12-15",
+"entidade": "Instituto Federal do Pará (IFPA) – Campus Santarém, Programa Pronatec Empreender",
+"id": "C-c47cf7d2",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones e Impressoras 3D: Operação e Manutenção",
+"ultimo": "2026-12-15"
+},
 "curso-drones-na-agricultura-presencial-c-25346660.html": {
 "cidades": [
 "Herval",
@@ -20662,18 +20711,19 @@
 },
 "curso-edital-no-32-2026-processo-seletivo-para-curso-de-formacao-i-c-6cd7eb77.html": {
 "cidades": [
-"Palmas"
+"Araguaína"
 ],
 "desde": "2026-12-14",
-"entidade": "Instituto Federal do Tocantins (IFTO) – editais em aberto",
+"entidade": "Instituto Federal do Tocantins (IFTO) – Campus Araguaína",
 "id": "C-6cd7eb77",
 "local": "BR-TO",
 "regiao": "Tocantins",
 "temas": [
-"profissao"
+"escola",
+"digital"
 ],
-"titulo": "Edital nº 32/2026: Processo Seletivo para Curso de Formação Inicial e Continuada em Operador de Computador Integrado ao Ensino Médio na Modalidade EJA",
-"ultimo": "2026-12-14"
+"titulo": "Operador de Computador integrado ao ensino médio (EJA) – IFTO Araguaína",
+"ultimo": "2026-12-15"
 },
 "curso-edital-no-43-2026-processo-seletivo-simplificado-para-ingres-c-f4891bef.html": {
 "cidades": [
@@ -29031,7 +29081,23 @@
 "emprego"
 ],
 "titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-gestao-de-qualidade-producao-e-manutencao-industrial-c-82ac4746.html": {
+"cidades": [
+"Campo do Tenente"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-82ac4746",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gestão de Qualidade, Produção e Manutenção Industrial",
+"ultimo": "2026-12-15"
 },
 "curso-gestao-de-salao-de-beleza-c-ea0f8ead.html": {
 "cidades": [
@@ -31479,7 +31545,7 @@
 "tecnologia"
 ],
 "titulo": "Informática para o Mercado de Trabalho",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-informatica-windows-e-office-fundamental-c-db8cda7f.html": {
 "cidades": [
@@ -32575,7 +32641,7 @@
 "tecnologia"
 ],
 "titulo": "Instalação e Manutenção de Computadores",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-instalacao-e-manutencao-de-redes-de-agua-fria-c-589ae57c.html": {
 "cidades": [
@@ -36893,7 +36959,7 @@
 "emprego"
 ],
 "titulo": "Manutenção de Motores Náuticos",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-manutencao-de-retroescavadeira-c-538312ca.html": {
 "cidades": [
@@ -37067,7 +37133,7 @@
 "emprego"
 ],
 "titulo": "Manutenção Elétrica Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-manutencao-eletrica-industrial-c-1e5dc31a.html": {
 "cidades": [
@@ -37083,7 +37149,23 @@
 "emprego"
 ],
 "titulo": "Manutenção Elétrica Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-manutencao-eletrica-industrial-c-ba8dcb2a.html": {
+"cidades": [
+"Bocaiúva do Sul"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-ba8dcb2a",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Elétrica Industrial",
+"ultimo": "2026-12-15"
 },
 "curso-manutencao-eletrica-industrial-c-d2ca145b.html": {
 "cidades": [
@@ -37099,7 +37181,7 @@
 "emprego"
 ],
 "titulo": "Manutenção Elétrica Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-manutencao-mecanica-c-48b31b69.html": {
 "cidades": [
@@ -37117,6 +37199,22 @@
 "titulo": "Manutenção Mecânica",
 "ultimo": "2026-11-24"
 },
+"curso-manutencao-para-operadores-de-maquinas-c-38fa4005.html": {
+"cidades": [
+"Campo do Tenente"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-38fa4005",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção para Operadores de Máquinas",
+"ultimo": "2026-12-15"
+},
 "curso-manutencao-para-operadores-de-maquinas-c-8ecc02aa.html": {
 "cidades": [
 "Lapa"
@@ -37131,7 +37229,7 @@
 "emprego"
 ],
 "titulo": "Manutenção para Operadores de Máquinas",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-manutencao-predial-c-6a721ba8.html": {
 "cidades": [
@@ -38455,6 +38553,19 @@
 "titulo": "Matrícula 2027 na EJA da rede estadual de Pernambuco",
 "ultimo": "2026-11-25"
 },
+"curso-matricula-2027-na-eja-da-rede-estadual-do-acre-1o-semestre-c-63615286.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Secretaria de Estado de Educação e Cultura do Acre (SEE)",
+"id": "C-63615286",
+"local": "BR-AC",
+"regiao": "Acre",
+"temas": [
+"escola"
+],
+"titulo": "Matrícula 2027 na EJA da rede estadual do Acre (1º semestre)",
+"ultimo": "2026-12-15"
+},
 "curso-matricula-2027-na-eja-da-rede-estadual-do-parana-ensino-fund-c-4549402b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38758,7 +38869,23 @@
 "emprego"
 ],
 "titulo": "Mecânica de Automotiva",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-mecanica-de-motos-c-22ef417d.html": {
+"cidades": [
+"Apucarana"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-22ef417d",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-15"
 },
 "curso-mecanica-de-motos-c-3dee4ede.html": {
 "cidades": [
@@ -38774,7 +38901,23 @@
 "emprego"
 ],
 "titulo": "Mecânica de Motos",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-mecanica-de-motos-c-6f003867.html": {
+"cidades": [
+"Colombo"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-6f003867",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica de Motos",
+"ultimo": "2026-12-15"
 },
 "curso-mecanica-de-motos-c-df171de8.html": {
 "cidades": [
@@ -38790,7 +38933,7 @@
 "emprego"
 ],
 "titulo": "Mecânica de Motos",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-mecanica-de-revisao-veicular-programa-trajetorias-2027-senai-c-831e81b0.html": {
 "cidades": [
@@ -38997,6 +39140,22 @@
 ],
 "titulo": "Mecânico de Manutenção de Máquinas Industriais",
 "ultimo": "2026-11-24"
+},
+"curso-mecanico-de-manutencao-de-motocicletas-c-6edfa0e0.html": {
+"cidades": [
+"Nossa Senhora do Socorro"
+],
+"desde": "2026-12-15",
+"entidade": "Prefeitura de Nossa Senhora do Socorro – Setrab (Programa Qualifica Socorro), com o Senai",
+"id": "C-6edfa0e0",
+"local": "BR-SE",
+"regiao": "Sergipe",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Manutenção de Motocicletas",
+"ultimo": "2026-12-15"
 },
 "curso-mecanico-de-manutencao-de-motores-diesel-c-32eadeee.html": {
 "cidades": [
@@ -41579,7 +41738,7 @@
 "emprego"
 ],
 "titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-nocoes-de-climatizacao-residencial-e-refrigeracao-comercial-c-686063f5.html": {
 "cidades": [
@@ -41595,7 +41754,7 @@
 "emprego"
 ],
 "titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-nocoes-de-climatizacao-residencial-e-refrigeracao-comercial-c-c7527c78.html": {
 "cidades": [
@@ -41611,7 +41770,7 @@
 "emprego"
 ],
 "titulo": "Noções de Climatização Residencial e Refrigeração Comercial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-nocoes-de-contabilidade-para-nao-contadores-c-58ba2019.html": {
 "cidades": [
@@ -43355,9 +43514,7 @@
 "ultimo": "2026-12-14"
 },
 "curso-operador-de-caixa-c-8f9e644b.html": {
-"cidades": [
-"Sobral"
-],
+"cidades": [],
 "desde": "2026-12-11",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-8f9e644b",
@@ -43588,6 +43745,22 @@
 ],
 "titulo": "Operador de Computador integrado ao ensino médio (EJA, curso FIC)",
 "ultimo": "2026-12-14"
+},
+"curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-7285b283.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Instituto Federal do Tocantins (IFTO) – Campus Palmas",
+"id": "C-7285b283",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"escola",
+"digital"
+],
+"titulo": "Operador de Computador integrado ao ensino médio (EJA/Proeja) – IFTO Palmas",
+"ultimo": "2026-12-15"
 },
 "curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-f18ea754.html": {
 "cidades": [
@@ -49042,7 +49215,7 @@
 },
 "curso-processos-de-soldagem-eletrodo-revestido-mig-mag-e-tig-c-211851fd.html": {
 "cidades": [
-"Campo Largo"
+"Campo Magro"
 ],
 "desde": "2026-12-12",
 "entidade": "SENAI Paraná (Qualifica Paraná)",
@@ -49054,7 +49227,7 @@
 "emprego"
 ],
 "titulo": "Processos de Soldagem Eletrodo Revestido, Mig Mag e Tig",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-processos-de-soldagem-eletrodo-revestido-mig-mag-e-tig-c-c7ce6573.html": {
 "cidades": [
@@ -49070,7 +49243,7 @@
 "emprego"
 ],
 "titulo": "Processos de Soldagem Eletrodo Revestido, Mig Mag e Tig",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
 "cidades": [
@@ -50336,6 +50509,21 @@
 ],
 "titulo": "Programa Educação para o Trabalho - trampolim",
 "ultimo": "2026-12-01"
+},
+"curso-programa-join-cubo-capacitacao-para-empreendedores-turma-202-c-b299a1c1.html": {
+"cidades": [
+"Joinville"
+],
+"desde": "2026-12-15",
+"entidade": "Prefeitura de Joinville – Secretaria de Desenvolvimento Econômico e Inovação",
+"id": "C-b299a1c1",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"negocio"
+],
+"titulo": "Programa Join.Cubo: capacitação para empreendedores (turma 2027/1)",
+"ultimo": "2026-12-15"
 },
 "curso-programa-sucessao-familiar-rural-modulo-iv-c-50cd7236.html": {
 "cidades": [],
@@ -54936,6 +55124,22 @@
 "titulo": "Sistema de Informações e Análise Econômico-Financeira Rural",
 "ultimo": "2026-12-15"
 },
+"curso-sistema-de-injecao-e-ignicao-eletronica-c-1b3d2a04.html": {
+"cidades": [
+"Agudos do Sul"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-1b3d2a04",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Sistema de Injeção e Ignição Eletrônica",
+"ultimo": "2026-12-15"
+},
 "curso-sistema-de-injecao-e-ignicao-eletronica-c-95be98dc.html": {
 "cidades": [
 "São Mateus do Sul"
@@ -54951,7 +55155,7 @@
 "tecnologia"
 ],
 "titulo": "Sistema de Injeção e Ignição Eletrônica",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-sistema-de-integracao-lavoura-pecuaria-floresta-ilpf-c-494e408b.html": {
 "cidades": [],
@@ -55029,7 +55233,7 @@
 },
 "curso-sistemas-de-automacao-industrial-com-clp-c-ce99a347.html": {
 "cidades": [
-"Arapongas"
+"Campo Largo"
 ],
 "desde": "2026-12-12",
 "entidade": "SENAI Paraná (Qualifica Paraná)",
@@ -55038,11 +55242,10 @@
 "regiao": "Paraná",
 "temas": [
 "profissao",
-"emprego",
-"tecnologia"
+"emprego"
 ],
 "titulo": "Sistemas de Automação Industrial com CLP",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-sistemas-de-cultivo-da-seringueira-e-producao-de-latex-c-9e3ede85.html": {
 "cidades": [],
@@ -56259,6 +56462,22 @@
 "titulo": "Técnicas de Costura e Acabamento",
 "ultimo": "2026-12-15"
 },
+"curso-tecnicas-de-costura-industrial-c-28fd9e8e.html": {
+"cidades": [
+"Antonina"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-28fd9e8e",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Costura Industrial",
+"ultimo": "2026-12-15"
+},
 "curso-tecnicas-de-costura-industrial-c-5683ecf3.html": {
 "cidades": [
 "Pinhais"
@@ -56273,7 +56492,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Costura Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-costura-industrial-c-853a6cfa.html": {
 "cidades": [
@@ -56289,7 +56508,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Costura Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-costura-industrial-c-e6c1ec84.html": {
 "cidades": [
@@ -56305,7 +56524,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Costura Industrial",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-cozinha-quente-buffet-para-eventos-c-751bc548.html": {
 "cidades": [
@@ -56639,7 +56858,23 @@
 "emprego"
 ],
 "titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-tecnicas-de-panificacao-e-confeitaria-c-15cba8a1.html": {
+"cidades": [
+"Cantagalo"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-15cba8a1",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Panificação e Confeitaria",
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-panificacao-e-confeitaria-c-3ea6e4e9.html": {
 "cidades": [
@@ -56655,7 +56890,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-panificacao-e-confeitaria-c-844e316c.html": {
 "cidades": [
@@ -56671,7 +56906,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-panificacao-e-confeitaria-c-897865a1.html": {
 "cidades": [
@@ -56687,7 +56922,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-panificacao-e-confeitaria-c-acd1c99b.html": {
 "cidades": [
@@ -56703,7 +56938,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Panificação e Confeitaria",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-petiscos-e-comida-de-boteco-c-11aef040.html": {
 "cidades": [
@@ -65529,7 +65764,23 @@
 "emprego"
 ],
 "titulo": "Tecnologia e Elétrica Automotiva",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
+},
+"curso-tecnologia-e-eletrica-automotiva-c-4332aaa2.html": {
+"cidades": [
+"Agudos do Sul"
+],
+"desde": "2026-12-15",
+"entidade": "SENAI Paraná (Qualifica Paraná)",
+"id": "C-4332aaa2",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tecnologia e Elétrica Automotiva",
+"ultimo": "2026-12-15"
 },
 "curso-tecnologia-para-uso-eficiente-da-agua-no-campo-c-4026bfb3.html": {
 "cidades": [],

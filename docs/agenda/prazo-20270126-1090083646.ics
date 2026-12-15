@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-1090083646@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Sistema de Injeção e Ignição Eletrônica
+DESCRIPTION:Agudos do Sul. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/2ad8f0ba-156b-4ff9-a45e-870e477c1565
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/2ad8f0ba-156b-4ff9-a45e-870e477c1565
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Sistema de Injeção e Ignição Eletrônica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

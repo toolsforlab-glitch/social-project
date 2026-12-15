@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261217-1733205550@cursos-gratuitos
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Abre a inscrição: App Clicks: Construção Rápida de Apps para Mídias Digitais
+DESCRIPTION:Santarém. A inscrição abre hoje. Confirme na página oficial: https://prosel.ifpa.edu.br/fic-pronatec-empreender-app-clicks-e-drones-e-impressoras-3d-santarem-2027
+URL:https://prosel.ifpa.edu.br/fic-pronatec-empreender-app-clicks-e-drones-e-impressoras-3d-santarem-2027
+END:VEVENT
+END:VCALENDAR

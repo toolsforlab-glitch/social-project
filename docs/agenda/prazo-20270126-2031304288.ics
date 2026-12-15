@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-2031304288@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Processos de Soldagem Eletrodo Revestido\, Mig Mag e Tig
+DESCRIPTION:Campo Magro. Inscreva-se até hoje. Confirme na página oficial: https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/ab689e8c-b9e7-4824-ba63-e624def952de
+URL:https://senaiprojetoseducacionais.sistemafiep.org.br/course-information/pre/ab689e8c-b9e7-4824-ba63-e624def952de
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Processos de Soldagem Eletrodo Revestido\, Mig Mag e Tig
+END:VALARM
+END:VEVENT
+END:VCALENDAR

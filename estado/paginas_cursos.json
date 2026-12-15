@@ -4300,7 +4300,7 @@
 "emprego"
 ],
 "titulo": "Assistência de enfermagem em saúde mental",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-assistencia-de-enfermagem-materno-infantil-c-849ee036.html": {
 "cidades": [],
@@ -4590,7 +4590,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-administrativo-c-9e3cf3e8.html": {
 "cidades": [
@@ -4624,7 +4624,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-administrativo-c-f332cfe0.html": {
 "cidades": [
@@ -5032,7 +5032,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Logística",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-logistica-c-443c565d.html": {
 "cidades": [
@@ -5218,7 +5218,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Marketing e Vendas",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-marketing-e-vendas-c-25aa806f.html": {
 "cidades": [
@@ -5509,7 +5509,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-recursos-humanos-c-2a9bd5c1.html": {
 "cidades": [
@@ -6596,7 +6596,7 @@
 "emprego"
 ],
 "titulo": "Auriculoterapia",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-auriculoterapia-integrada-c-e1ed5d95.html": {
 "cidades": [
@@ -9669,6 +9669,22 @@
 "titulo": "Cabeleireiro",
 "ultimo": "2026-12-14"
 },
+"curso-cabeleireiro-c-92f4f71c.html": {
+"cidades": [
+"Joaçaba"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Santa Catarina (Programa Senac de Gratuidade)",
+"id": "C-92f4f71c",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cabeleireiro",
+"ultimo": "2026-12-15"
+},
 "curso-cabeleireiro-c-9d6a06ae.html": {
 "cidades": [
 "Itumbiara",
@@ -10009,7 +10025,7 @@
 "emprego"
 ],
 "titulo": "Cálculos e segurança na administração de medicamentos",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-calculos-utilizados-na-dispensacao-e-controle-de-estoque-de-c-6632d666.html": {
 "cidades": [
@@ -11104,7 +11120,7 @@
 "emprego"
 ],
 "titulo": "Colaboração: Trabalho em Equipe",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-coleta-de-exames-laboratoriais-c-e702f666.html": {
 "cidades": [
@@ -13453,7 +13469,7 @@
 "emprego"
 ],
 "titulo": "Consultoria em Imagem e Estilo",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-contabilidade-empresarial-c-c3bfbbae.html": {
 "cidades": [],
@@ -19152,7 +19168,7 @@
 "emprego"
 ],
 "titulo": "Design Thinking",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-design-thinking-melhore-seus-resultados-nas-midias-sociais-c-1fc204d0.html": {
 "cidades": [],
@@ -20561,7 +20577,7 @@
 "profissao"
 ],
 "titulo": "Edital nº 43/2026 - Processo Seletivo Simplificado para ingresso em 2027/1 do curso Técnico em Agropecuária na modalidade subsequente ao Ensino Médio para o Campus Araguatins,",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-edital-no-78-2026-processo-seletivo-simplificado-para-ingres-c-b4353b29.html": {
 "cidades": [
@@ -22570,6 +22586,19 @@
 ],
 "titulo": "Ensino Médio Técnico em Publicidade",
 "ultimo": "2026-12-14"
+},
+"curso-entenda-a-politica-nacional-de-cultura-viva-e-sua-aplicabili-c-5c3dd0ff.html": {
+"cidades": [],
+"desde": "2026-12-15",
+"entidade": "Escola Virtual de Governo (EV.G)",
+"id": "C-5c3dd0ff",
+"local": "online",
+"regiao": "",
+"temas": [
+"direitos"
+],
+"titulo": "Entenda a Política Nacional de Cultura Viva e sua aplicabilidade na Diversidade Cultural Brasileira",
+"ultimo": "2026-12-15"
 },
 "curso-entenda-como-a-ia-afeta-voce-e-o-seu-governo-c-76cd0fee.html": {
 "cidades": [],
@@ -25339,7 +25368,7 @@
 "emprego"
 ],
 "titulo": "Ferramentas de Gestão de Saúde e Segurança do Trabalho",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ferramentas-de-gestao-qualidade-modulo-inovacao-c-ecc50e46.html": {
 "cidades": [],
@@ -31031,7 +31060,7 @@
 "digital"
 ],
 "titulo": "Informática Básica e Mídias Sociais",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-informatica-basica-excel-inicial-c-82d07e71.html": {
 "cidades": [
@@ -31218,7 +31247,7 @@
 "emprego"
 ],
 "titulo": "Informática Essencial",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-informatica-essencial-windows-e-office-c-cc01eda7.html": {
 "cidades": [
@@ -33074,7 +33103,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial em Educação e Aprendizagem",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-inteligencia-artificial-generativa-c-79321995.html": {
 "cidades": [],
@@ -36316,7 +36345,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-manicure-e-pedicure-c-53c499da.html": {
 "cidades": [
@@ -37846,7 +37875,7 @@
 "emprego"
 ],
 "titulo": "Marketing Turístico",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-marketplace-para-produtores-rurais-c-cb7dac2b.html": {
 "cidades": [],
@@ -41620,7 +41649,7 @@
 "emprego"
 ],
 "titulo": "NR-1 e Gestão de Riscos Psicossociais nas Organizações",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-nr-10-complementar-seguranca-no-sistema-eletrico-de-potencia-c-d4480876.html": {
 "cidades": [],
@@ -47202,7 +47231,7 @@
 "profissao"
 ],
 "titulo": "Prefeitura de Niterói oferece mais de 1600 vagas em cursos gratuitos nas Plataformas Digitais",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-prepara-do-sesi-rs-preparacao-gratuita-e-on-line-para-o-encc-c-a832de24.html": {
 "cidades": [],
@@ -47886,7 +47915,7 @@
 "emprego"
 ],
 "titulo": "Primeiros socorros",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-primeiros-socorros-c-3e4ee467.html": {
 "cidades": [
@@ -50305,7 +50334,7 @@
 "emprego"
 ],
 "titulo": "Programação em Java",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-programacao-em-python-c-57d9fa41.html": {
 "cidades": [
@@ -53170,7 +53199,7 @@
 "profissao"
 ],
 "titulo": "Saspe tem mais 60 vagas em cursos de beleza e estética pelo ‘Caminho da Capacitação’",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-saude-bucal-c-36a1b76b.html": {
 "cidades": [
@@ -55686,7 +55715,7 @@
 "emprego"
 ],
 "titulo": "Talento Pessoal: Desenvolvendo Habilidades para o Futuro",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-tanque-escavado-c-1fe6ba77.html": {
 "cidades": [
@@ -57427,7 +57456,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Administração",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-administracao-c-2d462e9a.html": {
 "cidades": [
@@ -57516,7 +57545,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Administração",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-administracao-c-a38ab106.html": {
 "cidades": [
@@ -59655,6 +59684,7 @@
 },
 "curso-tecnico-em-enfermagem-c-7a4d4716.html": {
 "cidades": [
+"Jaraguá do Sul",
 "Joaçaba",
 "Xanxerê",
 "São Miguel do Oeste"
@@ -59669,7 +59699,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Enfermagem",
-"ultimo": "2026-12-12"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-enfermagem-c-c7f8e598.html": {
 "cidades": [
@@ -61763,7 +61793,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Marketing",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-marketing-c-4f8d27d0.html": {
 "cidades": [
@@ -63066,7 +63096,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Recursos Humanos",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-recursos-humanos-c-6d1725b8.html": {
 "cidades": [

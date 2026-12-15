@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-1556154605@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Entenda a Política Nacional de Cultura Viva e sua aplicabilidade na Diversidade Cultural Brasileira
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.escolavirtual.gov.br/cursos/entenda-a-politica-nacional-de-cultura-viva-e-sua-aplicabilidade-na-diversidade-cultural-brasileira
+URL:https://www.escolavirtual.gov.br/cursos/entenda-a-politica-nacional-de-cultura-viva-e-sua-aplicabilidade-na-diversidade-cultural-brasileira
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Entenda a Política Nacional de Cultura Viva e sua aplicabilidade na Diversidade Cultural Brasileira
+END:VALARM
+END:VEVENT
+END:VCALENDAR

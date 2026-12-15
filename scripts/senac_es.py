@@ -166,7 +166,10 @@ def main():
         # que aceita certificado de qualificação ou autodeclaração de experiência não exige ser da área: o curso entra,
         # com o requisito copiado e a nota em «O que falta confirmar» (como o «Comprovante de Conhecimento Específico» do Senac SC)
         termo = next((it for it in c["itens"] if re.search(r"conhecimentos? espec[íi]ficos?", it, re.I)
-                      and re.search(r"autodeclara|certificado", it, re.I)), "")
+                      and re.search(r"autodeclara|certificado|conforme informado no campo descri", it, re.I)), "")
+        # «conforme informado no campo Descrição» sem nada na descrição: como o «Comprovante de Conhecimento Específico»
+        # do Senac SC (decisão de 29/11/2026), entra com a dúvida em «O que falta confirmar»
+        termo_vago = bool(termo) and bool(re.search(r"conforme informado no campo descri", termo, re.I))
         if area and termo and re.search(r"conhecimentos? espec[íi]ficos?", area.group(0), re.I):
             area = _AREA.search("\n".join(x for x in c["itens"] if x != termo))
         if area:
@@ -247,6 +250,8 @@ def main():
                         "Renda máxima": REQUISITO_RENDA if renda else "",
                         "O que falta confirmar": " ".join(x for x in [
                             "" if gratuito else "A página oficial não diz que o curso é gratuito.",
+                            ("A página pede um requisito de conhecimento específico «conforme informado no campo Descrição», "
+                             "mas a descrição não diz qual (confirme com o Senac).") if termo_vago else
                             ("O curso pede um termo de conhecimento específico: vale certificado de qualificação, declaração "
                              "do empregador ou autodeclaração de experiência (confirme com o Senac).") if termo else ""] if x),
                     }

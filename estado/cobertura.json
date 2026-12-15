@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 53
+   "cursos_presenciais": 52
   },
   {
    "posicao": 2,
@@ -28,14 +28,14 @@
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 5
   },
   {
    "posicao": 5,
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 35
+   "cursos_presenciais": 34
   },
   {
    "posicao": 9,
@@ -70,7 +70,7 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 6
   },
   {
    "posicao": 11,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 82,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 88,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 27
   },
   {
    "posicao": 92,

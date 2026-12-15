@@ -421,7 +421,31 @@
    "tarefa": "Ler no Chrome (leitor de PDF em JS, T18) os editais da Formação Básica em Circo (crianças de 7 a 9 anos, inscrições até 05/01/2027) e da Formação Básica em Dança (8 a 13 anos, até 20/01/2027), ligados na notícia de 11/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/vila-das-artes-oferta-mais-de-150-vagas-em-editais-de-selecao-no-mes-de-dezembro). Ver a forma de seleção (sorteio entra pela I5; teste, audição ou entrevista fica fora pela E3), a gratuidade e o certificado; criar os cursos que cumprirem as regras.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram."
+   "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram. 2026-12-15 (tarefa diária): pergunta levada ao relatório (cursos de arte só para crianças entram?)."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "EJA da rede estadual do Maranhão 2027: cidades (C-efd60d2c em Rever)",
+   "tarefa": "A matrícula da EJA estadual do Maranhão é de 04 a 15/01/2027, direto nos Centros de Ensino (Edital 018/2026 da Seduc-MA). O edital não lista as cidades nem as escolas com EJA. O responsável decide se o curso leva «Todo o estado do Maranhão» (M14); se disser que sim, ou se a Seduc-MA publicar a lista, preencher a Cidade e passar a Publicado.",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "EJA do Acre: conferir a abertura da matrícula (C-63615286)",
+   "tarefa": "A matrícula de alunos novos da EJA estadual do Acre abre a 04/01/2027 (até 29/01). Conferir no Chrome em www.see.ac.gov.br se o pedido on-line (Rio Branco e Cruzeiro do Sul) está aberto e se há lista de escolas com EJA; atualizar o link e os passos.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Qualifica Natal Turismo: turmas com inscrição aberta",
+   "tarefa": "A Prefeitura de Natal (Semtas, https://natal.rn.gov.br/semtas) anunciou 124 turmas gratuitas do Qualifica Natal Turismo até novembro de 2027. Ver no Chrome se há página oficial com turmas e inscrição aberta; criar os cursos que cumprirem as regras.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
   }
  ]
 }

@@ -420,7 +420,7 @@
    "regiao": "Minas Gerais",
    "cidade": "Juiz de Fora",
    "entidade": "Prefeitura de Juiz de Fora",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-15: 403 no Chrome mesmo com IP do Brasil."
   },
   {
    "nome": "Prefeitura de João Pessoa (Sedest, Qualifica João Pessoa, Centro Cultural de Mangabeira)",
@@ -480,7 +480,7 @@
    "regiao": "São Paulo",
    "cidade": "Franca",
    "entidade": "Prefeitura de Franca",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: rede inalcançável). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: rede inalcançável). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: não carregou no Chrome com IP do Brasil."
   },
   {
    "nome": "Prefeitura de Cariacica (cursos gratuitos de qualificação)",
@@ -490,7 +490,7 @@
    "regiao": "Espírito Santo",
    "cidade": "Cariacica",
    "entidade": "Prefeitura de Cariacica",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: erro no Chrome com IP do Brasil."
   },
   {
    "nome": "Prefeitura de Vila Velha (cursos gratuitos de qualificação)",
@@ -504,13 +504,13 @@
   },
   {
    "nome": "Prefeitura de Foz do Iguaçu (cursos gratuitos de qualificação)",
-   "url": "https://www.pmfi.pr.gov.br/noticias",
+   "url": "https://www.foz.pr.gov.br/noticias/",
    "tipo": "noticias",
    "local": "BR-PR",
    "regiao": "Paraná",
    "cidade": "Foz do Iguaçu",
    "entidade": "Prefeitura de Foz do Iguaçu",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: endereço corrigido (o antigo era https://www.pmfi.pr.gov.br/noticias)."
   },
   {
    "nome": "Prefeitura de Caxias do Sul (cursos gratuitos de qualificação)",
@@ -530,7 +530,7 @@
    "regiao": "Bahia",
    "cidade": "Camaçari",
    "entidade": "Prefeitura de Camaçari",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-12: o wp-json responde no Chrome; oficinas do Acessuas (27/11) têm 1h30 e fecharam a 30/11 (I11, E9); Sedec e Senac (26/11) já na base."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: tempo esgotado). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-12: o wp-json responde no Chrome; oficinas do Acessuas (27/11) têm 1h30 e fecharam a 30/11 (I11, E9); Sedec e Senac (26/11) já na base. 2026-12-15: tempo esgotado no Chrome com IP do Brasil."
   },
   {
    "nome": "Prefeitura de Petrolina (cursos gratuitos de qualificação)",
@@ -570,7 +570,7 @@
    "regiao": "Espírito Santo",
    "cidade": "Serra",
    "entidade": "Prefeitura da Serra",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: «Server Error» no Chrome com IP do Brasil."
   },
   {
    "nome": "Senac DF – Programa de Bolsas (PSG), oferta do trimestre",
@@ -640,7 +640,7 @@
    "regiao": "Amapá",
    "cidade": "",
    "entidade": "Sesc Amapá",
-   "nota": "Acrescentada a 9/12/2026 (Sesc em todos os estados, pedido do responsável; sonda a partir do GitHub: a página é feita em JavaScript e não traz as notícias no HTML). Procurar «PCG», «Programa de Comprometimento e Gratuidade», «vagas gratuitas», «bolsas», «EJA», «cursos»; o PCG também tem cursos de cultura e esporte e atividades para crianças: criar o curso só quando for curso com edital oficial do Sesc (vagas gratuitas pelo PCG, quem pode, como se inscrever)."
+   "nota": "Acrescentada a 9/12/2026 (Sesc em todos os estados, pedido do responsável; sonda a partir do GitHub: a página é feita em JavaScript e não traz as notícias no HTML). Procurar «PCG», «Programa de Comprometimento e Gratuidade», «vagas gratuitas», «bolsas», «EJA», «cursos»; o PCG também tem cursos de cultura e esporte e atividades para crianças: criar o curso só quando for curso com edital oficial do Sesc (vagas gratuitas pelo PCG, quem pode, como se inscrever). 2026-12-15: este endereço é do SESCAP/AP (sindicato), não do Sesc Amapá; falta achar o site certo do Sesc Amapá."
   },
   {
    "nome": "IFB Campus Ceilândia – seleções em andamento (FIC)",
@@ -720,7 +720,7 @@
    "regiao": "Tocantins",
    "cidade": "",
    "entidade": "SENAI Tocantins",
-   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: a página abre mas a lista de notícias não vem no HTML). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-15: não abriu no Chrome com IP do Brasil."
   },
   {
    "nome": "Fábricas de Cultura (Governo de SP) – cursos gratuitos por unidade",

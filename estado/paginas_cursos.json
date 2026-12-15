@@ -8856,7 +8856,9 @@
 "ultimo": "2026-12-01"
 },
 "curso-bolos-recheios-e-coberturas-c-fa5789f3.html": {
-"cidades": [],
+"cidades": [
+"Fortaleza"
+],
 "desde": "2026-11-30",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-fa5789f3",
@@ -43514,7 +43516,9 @@
 "ultimo": "2026-12-14"
 },
 "curso-operador-de-caixa-c-8f9e644b.html": {
-"cidades": [],
+"cidades": [
+"Sobral"
+],
 "desde": "2026-12-11",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-8f9e644b",
@@ -45331,6 +45335,7 @@
 },
 "curso-penteados-c-88be2173.html": {
 "cidades": [
+"Fortaleza",
 "Sobral"
 ],
 "desde": "2026-12-11",

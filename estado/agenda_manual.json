@@ -108,11 +108,12 @@
    "feito": "2026-12-13: escola.rs.gov.br/matriculas, lida no Chrome, confirma «Abertura da 2ª chamada: as inscrições para ingresso, reingresso e transferência estarão disponíveis a partir do dia 13/12 às 8h.»; o prazo de 06/01/2027 não aparece nessa página (a página da EJA ainda mostra só a 1.ª fase) e mantém-se o da notícia oficial; C-1ad03f17 sem mudanças (passa a Aberto sozinho, M5)."
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-18",
    "titulo": "SENAI AM: Chamada Pública 2027",
    "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12."
   },
   {
    "data": "2026-12-18",
@@ -256,9 +257,10 @@
    "feito": "2026-12-02: resolvido segundo o REGRAS.md (T24 e T25): domínio estudardegraca.com.br no Registro.br, DNS com GitHub Pages e Zoho, HTTPS e e-mail contato@ ativos."
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-30",
    "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
-   "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois."
+   "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
+   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12."
   },
   {
    "data": "2026-12-07",
@@ -417,8 +419,9 @@
    "data": "2026-12-15",
    "titulo": "Vila das Artes (Fortaleza): formações básicas em circo e dança 2027",
    "tarefa": "Ler no Chrome (leitor de PDF em JS, T18) os editais da Formação Básica em Circo (crianças de 7 a 9 anos, inscrições até 05/01/2027) e da Formação Básica em Dança (8 a 13 anos, até 20/01/2027), ligados na notícia de 11/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/vila-das-artes-oferta-mais-de-150-vagas-em-editais-de-selecao-no-mes-de-dezembro). Ver a forma de seleção (sorteio entra pela I5; teste, audição ou entrevista fica fora pela E3), a gratuidade e o certificado; criar os cursos que cumprirem as regras.",
-   "precisa_do_responsavel": false,
-   "feito": ""
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram."
   }
  ]
 }

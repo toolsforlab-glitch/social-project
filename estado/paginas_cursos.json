@@ -9585,7 +9585,9 @@
 "ultimo": "2026-12-15"
 },
 "curso-cabeleireiro-c-14117737.html": {
-"cidades": [],
+"cidades": [
+"Juazeiro do Norte"
+],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-14117737",
@@ -15534,7 +15536,9 @@
 "ultimo": "2026-12-01"
 },
 "curso-cuidador-de-idoso-c-c14f3693.html": {
-"cidades": [],
+"cidades": [
+"Juazeiro do Norte"
+],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-c14f3693",
@@ -17808,7 +17812,9 @@
 "ultimo": "2026-12-15"
 },
 "curso-depilador-c-0fe8cad4.html": {
-"cidades": [],
+"cidades": [
+"Juazeiro do Norte"
+],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará",
 "id": "C-0fe8cad4",
@@ -36568,7 +36574,9 @@
 "ultimo": "2026-12-14"
 },
 "curso-manicure-e-pedicure-c-f86a3d46.html": {
-"cidades": [],
+"cidades": [
+"Juazeiro do Norte"
+],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-f86a3d46",
@@ -37292,7 +37300,9 @@
 "ultimo": "2026-12-15"
 },
 "curso-maquiador-c-a273352e.html": {
-"cidades": [],
+"cidades": [
+"Juazeiro do Norte"
+],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
 "id": "C-a273352e",
@@ -45748,7 +45758,8 @@
 },
 "curso-pizzas-doces-e-salgadas-c-83784e23.html": {
 "cidades": [
-"Iguatu"
+"Iguatu",
+"Juazeiro do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",

@@ -8,7 +8,7 @@ DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Último dia de inscrição: Cabeleireiro
-DESCRIPTION:Senac Juazeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-11-35-cabeleireiro/
+DESCRIPTION:Senac Juazeiro do Norte\, Juazeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-11-35-cabeleireiro/
 URL:https://psg.ce.senac.br/oportunidade/2027-11-35-cabeleireiro/
 BEGIN:VALARM
 ACTION:DISPLAY

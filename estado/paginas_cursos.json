@@ -596,6 +596,22 @@
 "titulo": "Administração de Associações e Sindicatos Rurais",
 "ultimo": "2026-12-14"
 },
+"curso-administracao-de-contas-a-pagar-contas-a-receber-e-tesourari-c-4de50375.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-4de50375",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Administração de Contas a Pagar, Contas a Receber e Tesouraria",
+"ultimo": "2026-12-15"
+},
 "curso-administracao-de-contas-a-pagar-contas-a-receber-e-tesourari-c-8e31d322.html": {
 "cidades": [
 "Brasília"
@@ -1045,7 +1061,7 @@
 "emprego"
 ],
 "titulo": "Administrador de Banco de Dados",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-administrador-de-banco-de-dados-senai-df-gratuidade-regiment-c-3a32753a.html": {
 "cidades": [
@@ -1704,6 +1720,22 @@
 ],
 "titulo": "Ajustador mecânico",
 "ultimo": "2026-12-14"
+},
+"curso-ajustes-e-reformas-do-vestuario-c-500f0894.html": {
+"cidades": [
+"Gurupi"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-500f0894",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Ajustes e Reformas do Vestuário",
+"ultimo": "2026-12-15"
 },
 "curso-alcance-seu-cliente-melhorando-a-divulgacao-do-seu-negocio-c-d104312d.html": {
 "cidades": [],
@@ -4366,6 +4398,23 @@
 "titulo": "Assistente Administrativo",
 "ultimo": "2026-12-14"
 },
+"curso-assistente-administrativo-c-162610d6.html": {
+"cidades": [
+"Palmas",
+"Gurupi"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-162610d6",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Administrativo",
+"ultimo": "2026-12-15"
+},
 "curso-assistente-administrativo-c-1e78a592.html": {
 "cidades": [
 "Marechal Cândido Rondon",
@@ -5066,6 +5115,22 @@
 "titulo": "Assistente de Marketing e Vendas",
 "ultimo": "2026-12-01"
 },
+"curso-assistente-de-marketing-e-vendas-c-05c8104d.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-05c8104d",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Marketing e Vendas",
+"ultimo": "2026-12-15"
+},
 "curso-assistente-de-marketing-e-vendas-c-16e20ef3.html": {
 "cidades": [
 "Lages",
@@ -5576,6 +5641,22 @@
 "titulo": "Assistente de Suporte e Manutenção de Computadores",
 "ultimo": "2026-12-01"
 },
+"curso-assistente-de-suporte-e-manutencao-de-computadores-c-9e74eacc.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-9e74eacc",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Suporte e Manutenção de Computadores",
+"ultimo": "2026-12-15"
+},
 "curso-assistente-de-tecnologias-da-informacao-c-012f93da.html": {
 "cidades": [
 "Redenção"
@@ -5644,7 +5725,7 @@
 },
 "curso-assistente-de-tecnologias-da-informacao-c-627a6c6e.html": {
 "cidades": [
-"Taquaralto"
+"Palmas"
 ],
 "desde": "2026-12-12",
 "entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
@@ -5656,7 +5737,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-74894571.html": {
 "cidades": [
@@ -9264,7 +9345,7 @@
 "emprego"
 ],
 "titulo": "Business Intelligence com Power BI",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-business-intelligence-com-power-bi-c-efa327f3.html": {
 "cidades": [
@@ -9395,7 +9476,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-cabeleireiro-c-6b5e4705.html": {
 "cidades": [
@@ -12845,7 +12926,7 @@
 "emprego"
 ],
 "titulo": "Confeiteiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-confeiteiro-senai-df-gratuidade-regimental-edital-01-2027-c-45845052.html": {
 "cidades": [
@@ -14146,7 +14227,8 @@
 },
 "curso-costureiro-c-3b70e98d.html": {
 "cidades": [
-"Palmas"
+"Palmas",
+"Gurupi"
 ],
 "desde": "2026-12-12",
 "entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
@@ -14158,7 +14240,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-costureiro-c-439baa77.html": {
 "cidades": [
@@ -17335,7 +17417,7 @@
 "emprego"
 ],
 "titulo": "Depilador",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-depilador-c-fbbe78e8.html": {
 "cidades": [
@@ -17755,7 +17837,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvedor de Páginas Web",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-desenvolvedor-de-paginas-web-c-c943d3af.html": {
 "cidades": [
@@ -18048,7 +18130,6 @@
 "curso-desenvolvimento-de-planilhas-excel-inteligentes-com-calculos-c-ca1cb0f9.html": {
 "cidades": [
 "Palmas",
-"Taquaralto",
 "Gurupi"
 ],
 "desde": "2026-12-11",
@@ -18061,7 +18142,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de planilhas Excel inteligentes com cálculos financeiros",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-desenvolvimento-de-sistemas-web-css-e-html-c-18ac0a23.html": {
 "cidades": [],
@@ -18140,7 +18221,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento Front-end com IA",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-desenvolvimento-gerencial-c-f3e3af58.html": {
 "cidades": [
@@ -19339,7 +19420,7 @@
 "emprego"
 ],
 "titulo": "Doces Finos Para Festas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-doces-finos-preparo-e-decoracao-c-127b0b6b.html": {
 "cidades": [
@@ -30384,7 +30465,7 @@
 },
 "curso-informatica-basica-com-inteligencia-artificial-c-42c759ee.html": {
 "cidades": [
-"Taquaralto",
+"Palmas",
 "Gurupi"
 ],
 "desde": "2026-12-12",
@@ -30398,7 +30479,7 @@
 "digital"
 ],
 "titulo": "Informática Básica com Inteligência Artificial",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-informatica-basica-e-midias-sociais-c-474f05ae.html": {
 "cidades": [
@@ -35067,7 +35148,7 @@
 },
 "curso-logica-de-programacao-c-4076eeca.html": {
 "cidades": [
-"Taquaralto",
+"Palmas",
 "Gurupi"
 ],
 "desde": "2026-12-12",
@@ -35080,7 +35161,7 @@
 "emprego"
 ],
 "titulo": "Lógica de Programação",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-logica-de-programacao-c-b8e9a616.html": {
 "cidades": [],
@@ -35782,7 +35863,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-manicure-pedicure-programa-trajetorias-2027-senac-rs-porto-a-c-d736b83c.html": {
 "cidades": [
@@ -36476,7 +36557,7 @@
 "emprego"
 ],
 "titulo": "Maquiador",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-maquiador-c-b4e8fad3.html": {
 "cidades": [
@@ -37383,7 +37464,7 @@
 "emprego"
 ],
 "titulo": "Massagista",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-massagista-c-a6af4946.html": {
 "cidades": [
@@ -39436,6 +39517,23 @@
 ],
 "titulo": "Modelista",
 "ultimo": "2026-12-14"
+},
+"curso-modelista-c-5747dd55.html": {
+"cidades": [
+"Palmas",
+"Gurupi"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-5747dd55",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Modelista",
+"ultimo": "2026-12-15"
 },
 "curso-modelista-c-7fcf0c3c.html": {
 "cidades": [
@@ -42448,8 +42546,7 @@
 },
 "curso-operador-de-computador-c-6e6c5ac2.html": {
 "cidades": [
-"Palmas",
-"Taquaralto"
+"Palmas"
 ],
 "desde": "2026-12-11",
 "entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
@@ -42461,7 +42558,7 @@
 "emprego"
 ],
 "titulo": "Operador de Computador",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-operador-de-computador-c-88b16495.html": {
 "cidades": [
@@ -43772,7 +43869,7 @@
 "emprego"
 ],
 "titulo": "Panificação e Confeitaria",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-panificacao-rural-c-3ee976fe.html": {
 "cidades": [
@@ -46405,7 +46502,7 @@
 "emprego"
 ],
 "titulo": "Preparação de Bolos e Tortas Contemporâneas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-preparacao-de-ovos-de-pascoa-c-484b8a61.html": {
 "cidades": [
@@ -48406,7 +48503,7 @@
 "emprego"
 ],
 "titulo": "Produção de Doces para Páscoa",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-producao-de-embutidos-e-defumados-c-38a6d04a.html": {
 "cidades": [
@@ -49654,7 +49751,7 @@
 },
 "curso-programador-de-sistemas-c-0eb25e19.html": {
 "cidades": [
-"Taquaralto"
+"Palmas"
 ],
 "desde": "2026-12-12",
 "entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
@@ -49666,7 +49763,7 @@
 "emprego"
 ],
 "titulo": "Programador de Sistemas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-programador-de-sistemas-c-2c09f4b3.html": {
 "cidades": [
@@ -49817,7 +49914,7 @@
 "emprego"
 ],
 "titulo": "Programador Web",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-programador-web-c-5de73067.html": {
 "cidades": [
@@ -50068,6 +50165,22 @@
 ],
 "titulo": "Promoção e Defesa dos Direitos das Pessoas LGBTQIA+",
 "ultimo": "2026-12-14"
+},
+"curso-promotor-de-vendas-c-e662ce05.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-e662ce05",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Promotor de vendas",
+"ultimo": "2026-12-15"
 },
 "curso-prospeccao-de-clientes-identifique-seus-clientes-potenciais-c-8797eb26.html": {
 "cidades": [
@@ -51117,7 +51230,7 @@
 "emprego"
 ],
 "titulo": "Recepcionista em Serviços de Saúde",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-recepcionista-em-servicos-de-saude-c-ac20a9d9.html": {
 "cidades": [
@@ -53962,7 +54075,6 @@
 "curso-sistemas-operacionais-e-ferramentas-digitais-c-e688d23e.html": {
 "cidades": [
 "Palmas",
-"Taquaralto",
 "Gurupi"
 ],
 "desde": "2026-12-11",
@@ -53975,7 +54087,7 @@
 "emprego"
 ],
 "titulo": "Sistemas operacionais e ferramentas Digitais",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-sistemas-produtivos-e-manejos-culturais-na-floricultura-c-0a64f3df.html": {
 "cidades": [],
@@ -56599,6 +56711,22 @@
 ],
 "titulo": "Técnico em Administração",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-administracao-c-d8f5bad3.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-d8f5bad3",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Administração",
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-administracao-c-f3977e53.html": {
 "cidades": [
@@ -62123,6 +62251,22 @@
 ],
 "titulo": "Técnico em Recursos Humanos",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-recursos-humanos-c-a3d4becc.html": {
+"cidades": [
+"Palmas"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Tocantins (Programa Senac de Gratuidade)",
+"id": "C-a3d4becc",
+"local": "BR-TO",
+"regiao": "Tocantins",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Recursos Humanos",
+"ultimo": "2026-12-15"
 },
 "curso-tecnico-em-recursos-humanos-capanema-psa-sectet-2027-01-c-131201dc.html": {
 "cidades": [

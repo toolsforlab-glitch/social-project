@@ -419,8 +419,8 @@
    "data": "2026-12-15",
    "titulo": "Vila das Artes (Fortaleza): formações básicas em circo e dança 2027",
    "tarefa": "Ler no Chrome (leitor de PDF em JS, T18) os editais da Formação Básica em Circo (crianças de 7 a 9 anos, inscrições até 05/01/2027) e da Formação Básica em Dança (8 a 13 anos, até 20/01/2027), ligados na notícia de 11/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/vila-das-artes-oferta-mais-de-150-vagas-em-editais-de-selecao-no-mes-de-dezembro). Ver a forma de seleção (sorteio entra pela I5; teste, audição ou entrevista fica fora pela E3), a gratuidade e o certificado; criar os cursos que cumprirem as regras.",
-   "precisa_do_responsavel": true,
-   "feito": "2026-12-15: decisão do responsável: cursos só para crianças ficam fora por enquanto (E15, provisória). Nada criado.",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-15: decisão do responsável, definitiva: o site é de formação e capacitação profissional do jovem aprendiz (14 anos) em diante; cursos só para crianças ficam fora (E15). Nada criado.",
    "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram. 2026-12-15 (tarefa diária): pergunta levada ao relatório (cursos de arte só para crianças entram?)."
   },
   {

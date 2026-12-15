@@ -874,6 +874,13 @@ def exportar_dados(base, cfg, atualizado=None):
         if idade and idade not in [e["texto"] for e in cursos[-1]["etiquetas"]]:
             frase = " ".join(re.findall(r"idade(?: máxima)?: «(.+?)»", r.get("Evidência") or ""))
             cursos[-1]["etiquetas"].append({"texto": idade, "frase": frase or idade})
+    # E15 (decisão do responsável, 15/12/2026): o site é de formação e capacitação do jovem aprendiz (14 anos) em
+    # diante; curso só para crianças (idade máxima abaixo de 14 anos) não entra, venha de que fonte vier
+    infantis = [c for c in cursos if c.get("idade_maxima") is not None and c["idade_maxima"] < 14]
+    if infantis:
+        print(f"  E15: {len(infantis)} curso(s) só para crianças (idade máxima < 14) fora do site: "
+              + ", ".join(c["id"] for c in infantis))
+        cursos = [c for c in cursos if c not in infantis]
     # Curso presencial sem nenhuma cidade (nem na coluna Cidade, nem nas turmas, nem nos locais de inscrição) some do
     # filtro «Cidade» assim que a pessoa escolhe uma (caso do Acredita no Primeiro Passo, 28/11/2026): vira pendência.
     for c in cursos:

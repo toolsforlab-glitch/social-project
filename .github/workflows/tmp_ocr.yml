@@ -1,0 +1,15 @@
+name: Temporário - ensaio do leitor do Qualifica Paraná (apagar depois)
+on: workflow_dispatch
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SECO: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: cd scripts && python3 qualifica_pr.py

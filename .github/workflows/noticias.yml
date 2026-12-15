@@ -164,6 +164,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 senac_se.py
 
+      - name: Qualifica Paraná (SENAI PR, Escolas Móveis; lista pública, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 qualifica_pr.py
+
       - name: Turmas do Programa Senac de Gratuidade na Paraíba (editais da plataforma de ingresso, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

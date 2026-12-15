@@ -1,11 +1,12 @@
-name: Temporário - ensaio do leitor do Qualifica Paraná (apagar depois)
+name: Temporário - primeira leitura do leitor do Qualifica Paraná (apagar depois)
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   ler:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      ENSAIO_PLANILHA: "1"
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
       FOLHA_ID: ${{ secrets.FOLHA_ID }}
       PYTHONUNBUFFERED: "1"
@@ -15,3 +16,19 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt
       - run: cd scripts && python3 qualifica_pr.py
+      - name: Fechar a pendência do vigia do Qualifica Paraná
+        run: |
+          cd scripts && python3 - <<'PY'
+          from base import PENDENCIAS, Base, sim
+          b = Base(); alts = []
+          for r in b.tabela(PENDENCIAS):
+              if not sim(r.get("Feito")) and (r.get("Problema") or "").startswith("Qualifica Paraná (SENAI PR, Escolas Móveis): apareceram"):
+                  n = ((r.get("Notas") or "").strip() + "\n2026-12-15: leitor diário pronto (qualifica_pr.py, na rotina diária; o vigia saiu); na primeira leitura entraram os cursos que faltavam.").strip()
+                  alts.append((r["_linha"], {"Feito": "TRUE", "Visto pela última vez": "2026-12-15", "Notas": n}))
+          b.atualizar(PENDENCIAS, alts); print("pendências fechadas:", len(alts))
+          PY
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado; git diff --cached --quiet || (git commit -q -m "Qualifica Paraná: primeira leitura" && bash scripts/enviar.sh)

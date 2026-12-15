@@ -39,14 +39,7 @@ VIGIAS = [
     # 0 cursos. Conta-se meta.totalItems.
     # Senac Sergipe (PSG): o vigia achou as primeiras 22 turmas a 9/12/2026; desde então a lista é lida todos os dias
     # pelo leitor próprio senac_se.py (psg.se.senac.br/api/course/filter).
-    # Qualifica Paraná (SENAI PR e Governo do Paraná; cursos gratuitos nas Escolas Móveis, alguns com bolsa auxílio): a
-    # página senaipr.org.br/qualifica-parana/ lê a lista pública abaixo (campos courseName, courseCity, courseUrl,
-    # registrationStart/End, minAge, vacancies, segundo o cursos.js da página); em 28/11/2026 estava vazia.
-    {"nome": "Qualifica Paraná (SENAI PR, Escolas Móveis)",
-     "url": "https://back-projetoseducacionais.azurewebsites.net/courses/details",
-     "contar_json": True, "link": "https://www.senaipr.org.br/qualifica-parana/",
-     "verificar": "Apareceram cursos no Qualifica Paraná (gratuitos, nas Escolas Móveis do SENAI PR): peça ao Claude para "
-                  "montar o leitor próprio a partir da lista pública enquanto estão abertos."},
+    # Qualifica Paraná (SENAI PR, Escolas Móveis): desde 15/12/2026 tem leitor próprio (qualifica_pr.py), já não é vigiado.
     # SENAI PR, cursos técnicos gratuitos (Programa de Gratuidade do Sistema Fiep): o edital 001/2027 teve inscrições de
     # 16/10 a 15/11/2026 (já fechadas em 28/11/2026). Quando a página mostrar outro período, há edital novo.
     {"nome": "SENAI Paraná (cursos técnicos gratuitos, Programa de Gratuidade)",

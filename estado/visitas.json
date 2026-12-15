@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-15T05:01:28-03:00",
+ "atualizado": "2026-12-15T08:24:08-03:00",
  "nota": "Contador próprio, sem cookies (desde 12/12/2026). parte_no_ga = (ja_aceitavam + aceitaram) / visitas.",
  "sete_dias": {
-  "visitas": 453,
-  "ja_aceitavam": 444,
+  "visitas": 460,
+  "ja_aceitavam": 451,
   "ja_recusavam": 2,
   "sem_resposta": 7,
   "aceitaram": 1,
   "recusaram": 0,
-  "parte_no_ga": 0.982
+  "parte_no_ga": 0.983
  },
  "dias": [
   {
@@ -73,8 +73,8 @@
   },
   {
    "dia": "2026-12-15",
-   "visitas": 14,
-   "ja_aceitavam": 14,
+   "visitas": 21,
+   "ja_aceitavam": 21,
    "ja_recusavam": 0,
    "sem_resposta": 0,
    "aceitaram": 0,

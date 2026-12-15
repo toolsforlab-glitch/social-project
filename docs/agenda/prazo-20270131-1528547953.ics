@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1528547953@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Cabeleireiro
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-1683290c-d4cb-40c9-b683-20278f3d3653
+URL:https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-1683290c-d4cb-40c9-b683-20278f3d3653
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

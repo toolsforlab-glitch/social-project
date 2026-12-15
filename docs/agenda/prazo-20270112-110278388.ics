@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-110278388@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Novo Gama. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-56d2f6f9-cb29-4480-be92-f4251067f11e
+URL:https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-56d2f6f9-cb29-4480-be92-f4251067f11e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1568322341@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Goiatuba. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-bfd19671-c8e0-4c4c-942d-d2e528868e03
+URL:https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-bfd19671-c8e0-4c4c-942d-d2e528868e03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

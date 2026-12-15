@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-731334788@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Bom Jesus de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-d58bdd4e-0db3-418c-8b64-da9fb6d571e5
+URL:https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-d58bdd4e-0db3-418c-8b64-da9fb6d571e5
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

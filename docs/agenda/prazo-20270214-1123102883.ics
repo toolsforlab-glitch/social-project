@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1123102883@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Cabeleireiro
+DESCRIPTION:Cotec Padre Antônio Vérmey\, São Luís de Montes Belos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-ad890af4-ffe5-4c31-868c-85d9acdb55c7
+URL:https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-ad890af4-ffe5-4c31-868c-85d9acdb55c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

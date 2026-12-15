@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1562284271@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Serviços de beleza: limpeza de pele
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-7dbf99da-c09f-456f-bff0-27da565cff33
+URL:https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-7dbf99da-c09f-456f-bff0-27da565cff33
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: limpeza de pele
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-336275683@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Culinária: noções básicas de salgadeiro
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Orizona. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=dee5335c-3330-452c-b8fe-983c7127f1a5#turma-f87853e1-3916-4071-8a51-cf08c8563b7c
+URL:https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=dee5335c-3330-452c-b8fe-983c7127f1a5#turma-f87853e1-3916-4071-8a51-cf08c8563b7c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: noções básicas de salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

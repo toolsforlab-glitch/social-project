@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1265928900@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Serviços de beleza: manicure e pedicure
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Caldas Novas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-7677099a-77f3-4fc7-8146-50a5ab918992
+URL:https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-7677099a-77f3-4fc7-8146-50a5ab918992
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

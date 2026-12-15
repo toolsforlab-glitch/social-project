@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270328-222305831@cursos-gratuitos
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Último dia de inscrição: Corte e costura
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-3e7939d2-f83c-4f49-94e8-0b4df2ad6ce4
+URL:https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-3e7939d2-f83c-4f49-94e8-0b4df2ad6ce4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e costura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

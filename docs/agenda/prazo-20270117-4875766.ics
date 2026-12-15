@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-4875766@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Oratória e comunicação
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-18d941be-428b-45f0-9ae0-fc12f3442ffd
+URL:https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-18d941be-428b-45f0-9ae0-fc12f3442ffd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória e comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1193528787@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Assistente de logística
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/9d1e2983-a7ed-4491-a011-6c9363d9c41f?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-83fc2295-8a8e-4047-bf3e-38804c49c26d
+URL:https://cotec.go.gov.br/curso/9d1e2983-a7ed-4491-a011-6c9363d9c41f?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-83fc2295-8a8e-4047-bf3e-38804c49c26d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de logística
+END:VALARM
+END:VEVENT
+END:VCALENDAR

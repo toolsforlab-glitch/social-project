@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-179978009@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Instalações elétricas prediais de baixa tensão
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a3a7c8fe-8388-4d72-9da2-10de5adc9cd0?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-a0713ab0-8c5e-47c7-8134-333e51f37807
+URL:https://cotec.go.gov.br/curso/a3a7c8fe-8388-4d72-9da2-10de5adc9cd0?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-a0713ab0-8c5e-47c7-8134-333e51f37807
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instalações elétricas prediais de baixa tensão
+END:VALARM
+END:VEVENT
+END:VCALENDAR

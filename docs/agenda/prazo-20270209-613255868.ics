@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270209-613255868@cursos-gratuitos
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Último dia de inscrição: Nail designer e técnicas de manicure e pedicure
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4be4e2d6-5cfb-4a81-bceb-9a4829821dd5?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-652b4371-251b-4efd-b0c8-9d3d6df49242
+URL:https://cotec.go.gov.br/curso/4be4e2d6-5cfb-4a81-bceb-9a4829821dd5?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-652b4371-251b-4efd-b0c8-9d3d6df49242
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Nail designer e técnicas de manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

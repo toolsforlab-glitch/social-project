@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1579300830@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Planilhas para o trabalho
+DESCRIPTION:Cotec Governador Onofre Quinan\, Alexânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0f4983a6-52bc-452e-9257-edae895ef10d?cidade=854730e1-d379-4503-ab25-c39c799b4b8d#turma-8983c345-31df-40af-bdca-053a04afe99d
+URL:https://cotec.go.gov.br/curso/0f4983a6-52bc-452e-9257-edae895ef10d?cidade=854730e1-d379-4503-ab25-c39c799b4b8d#turma-8983c345-31df-40af-bdca-053a04afe99d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Planilhas para o trabalho
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1167390439@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Aplicações básicas de inteligência artificial
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Novo Planalto. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/50dda981-5a2f-4321-bbd4-1ed8dec66b8f?cidade=39b5ece1-2f82-4e5d-8df7-e651cdeb3ef1#turma-a860dd54-03ea-492d-ade9-4d8e7aa11241
+URL:https://cotec.go.gov.br/curso/50dda981-5a2f-4321-bbd4-1ed8dec66b8f?cidade=39b5ece1-2f82-4e5d-8df7-e651cdeb3ef1#turma-a860dd54-03ea-492d-ade9-4d8e7aa11241
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aplicações básicas de inteligência artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

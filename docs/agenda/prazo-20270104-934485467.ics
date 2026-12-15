@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-934485467@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Manicure e Pedicure
+DESCRIPTION:Núcleo de Educação Profissional do Senac em Barcarena - Avenida Cônego Batista Campos\, quadra 377\, s/nº - Vila dos Cabanos. Barcarena/PA\, Barcarena. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/barcarena/9/7760#manicure-e-pedicure-2027-02-16
+URL:https://www.pa.senac.br/psg/selecao/detalhar/barcarena/9/7760#manicure-e-pedicure-2027-02-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

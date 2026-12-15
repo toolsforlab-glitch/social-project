@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-59151373@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Cotec Padre Antônio Vérmey\, São Luís de Montes Belos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-04cade2d-f051-40d7-b393-ec958db453bf
+URL:https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-04cade2d-f051-40d7-b393-ec958db453bf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

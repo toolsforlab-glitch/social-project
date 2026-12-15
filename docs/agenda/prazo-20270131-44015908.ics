@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-44015908@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Almoxarife
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Ipameri. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/2036930a-f8d4-45a0-8752-e6659b226c28?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-907b8bff-201b-4411-bb1a-b4726df8f91d
+URL:https://cotec.go.gov.br/curso/2036930a-f8d4-45a0-8752-e6659b226c28?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-907b8bff-201b-4411-bb1a-b4726df8f91d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Almoxarife
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1691708486@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Goiatuba. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-8e7d0443-139b-4a93-8a06-7c9088f302d0
+URL:https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-8e7d0443-139b-4a93-8a06-7c9088f302d0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

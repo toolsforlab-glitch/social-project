@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1979265370@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Doçuras de páscoa: bombons\, sobremesas e ovos de chocolate
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/56a16eca-c08b-4b8a-a533-62f11be1ac7e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-51e1d4b0-04cf-45a0-98f4-998587596040
+URL:https://cotec.go.gov.br/curso/56a16eca-c08b-4b8a-a533-62f11be1ac7e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-51e1d4b0-04cf-45a0-98f4-998587596040
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doçuras de páscoa: bombons\, sobremesas e ovos de chocolate
+END:VALARM
+END:VEVENT
+END:VCALENDAR

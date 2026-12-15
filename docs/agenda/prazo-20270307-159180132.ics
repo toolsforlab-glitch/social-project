@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-159180132@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Informática avançada i
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/9ef82156-c62c-4eae-884a-891d68d779b2?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-a37a3fee-a2be-4a18-bfa9-0bc10dd97a48
+URL:https://cotec.go.gov.br/curso/9ef82156-c62c-4eae-884a-891d68d779b2?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-a37a3fee-a2be-4a18-bfa9-0bc10dd97a48
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática avançada i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-910058439@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Diversidade e inclusão na educação
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/eba2abe1-2c18-4e31-b88c-d5760e18f5a6?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-f428c0c9-063f-4353-8c9d-4c5cb76035ad
+URL:https://cotec.go.gov.br/curso/eba2abe1-2c18-4e31-b88c-d5760e18f5a6?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-f428c0c9-063f-4353-8c9d-4c5cb76035ad
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Diversidade e inclusão na educação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

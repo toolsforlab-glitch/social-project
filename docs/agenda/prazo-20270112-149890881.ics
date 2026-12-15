@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-149890881@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Serviços de beleza: maquiagem profissional
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Novo Gama. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-e865ab7f-98c0-44e5-a731-398c726bab35
+URL:https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-e865ab7f-98c0-44e5-a731-398c726bab35
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: maquiagem profissional
+END:VALARM
+END:VEVENT
+END:VCALENDAR

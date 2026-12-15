@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-276374085@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Serviços de beleza: colorimetria capilar
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Bom Jesus de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-db74280c-201e-4a63-b4d6-27059ac2a2f2
+URL:https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=bc05199e-e2d2-4c02-ba69-ee5bc7747b88#turma-db74280c-201e-4a63-b4d6-27059ac2a2f2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: colorimetria capilar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

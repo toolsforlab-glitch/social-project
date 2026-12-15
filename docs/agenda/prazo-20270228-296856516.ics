@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-296856516@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Culinária: noções básicas de salgadeiro
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Formosa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-c07924b2-6d97-4669-979f-937c3f7bb8da
+URL:https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-c07924b2-6d97-4669-979f-937c3f7bb8da
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: noções básicas de salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1967634017@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Serviços de beleza: maquiagem profissional
+DESCRIPTION:Cotec Sebastião de Siqueira\, Aparecida de Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-e90db8af-248d-4564-8a08-4ba5a96f42ad
+URL:https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-e90db8af-248d-4564-8a08-4ba5a96f42ad
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: maquiagem profissional
+END:VALARM
+END:VEVENT
+END:VCALENDAR

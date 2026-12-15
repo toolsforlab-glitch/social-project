@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1547986570@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Auxiliar de gestão financeira
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/b09c4dc7-153a-488d-847b-f4187b070af1?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-2a5c50c9-4974-455e-b84d-e611e02716e4
+URL:https://cotec.go.gov.br/curso/b09c4dc7-153a-488d-847b-f4187b070af1?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-2a5c50c9-4974-455e-b84d-e611e02716e4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de gestão financeira
+END:VALARM
+END:VEVENT
+END:VCALENDAR

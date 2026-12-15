@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-2129168935@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Morrinhos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=8e6d7822-985f-4f10-a599-32acea8f70aa#turma-fb8ef211-1e8b-4c7e-94ac-339708400e13
+URL:https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=8e6d7822-985f-4f10-a599-32acea8f70aa#turma-fb8ef211-1e8b-4c7e-94ac-339708400e13
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

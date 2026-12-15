@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1411615103@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Informática intermediária ii
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-3840d001-a5f8-4aaf-a439-07005b745443
+URL:https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-3840d001-a5f8-4aaf-a439-07005b745443
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária ii
+END:VALARM
+END:VEVENT
+END:VCALENDAR

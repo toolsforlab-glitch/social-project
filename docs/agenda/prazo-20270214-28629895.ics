@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-28629895@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Culinária: massas frescas e recheios
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/87cf1452-6975-4fe7-900b-d8642ff36bdb?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-87a52091-19b6-44bb-a12f-2978111fd5bb
+URL:https://cotec.go.gov.br/curso/87cf1452-6975-4fe7-900b-d8642ff36bdb?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-87a52091-19b6-44bb-a12f-2978111fd5bb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: massas frescas e recheios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

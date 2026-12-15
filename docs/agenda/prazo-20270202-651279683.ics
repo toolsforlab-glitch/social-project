@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-651279683@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Cabeleireiro
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Ipameri. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-04b66001-bdb4-435d-9e5c-361f7e343a7a
+URL:https://cotec.go.gov.br/curso/925bab1e-5d68-4dd9-9bdf-ed2a62130fb9?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-04b66001-bdb4-435d-9e5c-361f7e343a7a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cabeleireiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

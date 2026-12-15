@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270209-1415649088@cursos-gratuitos
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Último dia de inscrição: Informática avançada i
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Pires do Rio. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/9ef82156-c62c-4eae-884a-891d68d779b2?cidade=e488e7c7-0566-449d-a0b3-21f8040021d2#turma-10d34ed7-ebd5-42b7-a76a-6782bf71d5f0
+URL:https://cotec.go.gov.br/curso/9ef82156-c62c-4eae-884a-891d68d779b2?cidade=e488e7c7-0566-449d-a0b3-21f8040021d2#turma-10d34ed7-ebd5-42b7-a76a-6782bf71d5f0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática avançada i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

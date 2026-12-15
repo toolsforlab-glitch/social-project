@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1678701810@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Massagista: drenagem linfática
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/77ec4b47-9b14-42b4-82ae-86a6e88ce1fa?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-b3e6c283-ee58-4a1f-a421-712f507401a4
+URL:https://cotec.go.gov.br/curso/77ec4b47-9b14-42b4-82ae-86a6e88ce1fa?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-b3e6c283-ee58-4a1f-a421-712f507401a4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagista: drenagem linfática
+END:VALARM
+END:VEVENT
+END:VCALENDAR

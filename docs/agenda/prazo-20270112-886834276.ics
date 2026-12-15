@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-886834276@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-a0891859-3b70-4887-ba41-9cb401da547e
+URL:https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-a0891859-3b70-4887-ba41-9cb401da547e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

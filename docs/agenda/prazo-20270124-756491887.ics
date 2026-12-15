@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-756491887@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Culinária: cozinha internacional
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Formosa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/de76b32f-5d44-4a66-bdda-77d758f64de4?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-0795df7b-7a75-4648-8126-9c0e45dd07bf
+URL:https://cotec.go.gov.br/curso/de76b32f-5d44-4a66-bdda-77d758f64de4?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-0795df7b-7a75-4648-8126-9c0e45dd07bf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: cozinha internacional
+END:VALARM
+END:VEVENT
+END:VCALENDAR

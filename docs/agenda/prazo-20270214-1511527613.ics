@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1511527613@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+DESCRIPTION:Cotec Padre Antônio Vérmey\, São Luís de Montes Belos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-9407a937-b62a-424f-8056-5ee9d0373dcd
+URL:https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-9407a937-b62a-424f-8056-5ee9d0373dcd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-1508013393@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Classificador de grãos
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/1b4949d4-5282-4dc9-8b50-f537e72d70b2?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-8224b0f4-de00-4e87-a9d0-170ac4bdc9ac
+URL:https://cotec.go.gov.br/curso/1b4949d4-5282-4dc9-8b50-f537e72d70b2?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-8224b0f4-de00-4e87-a9d0-170ac4bdc9ac
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Classificador de grãos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

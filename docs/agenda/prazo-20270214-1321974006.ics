@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1321974006@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Ética e cuidados básicos do idoso
+DESCRIPTION:Cotec Padre Antônio Vérmey\, São Luís de Montes Belos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/69d7c256-59fd-4671-88a3-27d5c3bf5e28?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-f9a9cdf2-18bc-4ddc-b5bb-801e39aa106d
+URL:https://cotec.go.gov.br/curso/69d7c256-59fd-4671-88a3-27d5c3bf5e28?cidade=0d987f4f-143a-4996-bc1a-f3e06668e706#turma-f9a9cdf2-18bc-4ddc-b5bb-801e39aa106d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ética e cuidados básicos do idoso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

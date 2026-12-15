@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-424986828@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Caldas Novas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-ac5ab661-f70f-4536-8736-41bc26cb459e
+URL:https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-ac5ab661-f70f-4536-8736-41bc26cb459e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261223-83093180@cursos-gratuitos
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Último dia de inscrição: Letramento Digital
+DESCRIPTION:Carreta Caminhos Digitais\, Caldas Brandão. Inscreva-se até hoje. Confirme na página oficial: https://caminhosdigitais.com.br/inscricao/#caldas-brandao-letramento-digital-08h-as-09h-187
+URL:https://caminhosdigitais.com.br/inscricao/#caldas-brandao-letramento-digital-08h-as-09h-187
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Letramento Digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

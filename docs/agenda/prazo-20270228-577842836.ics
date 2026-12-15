@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-577842836@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Massas
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/6d1dbeeb-1b5d-4dfb-b819-a44f00c14bc0?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-a79aa63e-b5a3-4ad5-be2b-7ea3640cf9d6
+URL:https://cotec.go.gov.br/curso/6d1dbeeb-1b5d-4dfb-b819-a44f00c14bc0?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-a79aa63e-b5a3-4ad5-be2b-7ea3640cf9d6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

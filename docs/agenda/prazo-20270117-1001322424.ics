@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1001322424@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Culinária: salgados fritos e assados
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/caf8bb6a-b186-45a8-bf99-a2d9a9053432?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-d8396688-7754-4be7-b9b4-4781e0e5aa99
+URL:https://cotec.go.gov.br/curso/caf8bb6a-b186-45a8-bf99-a2d9a9053432?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-d8396688-7754-4be7-b9b4-4781e0e5aa99
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: salgados fritos e assados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

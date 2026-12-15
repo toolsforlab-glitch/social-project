@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-2060865796@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Novo Gama. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-a953ea55-27dd-46b2-a66c-28ec2644a435
+URL:https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=01e6ff38-0dd7-48c0-9078-b8281d94aeb2#turma-a953ea55-27dd-46b2-a66c-28ec2644a435
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

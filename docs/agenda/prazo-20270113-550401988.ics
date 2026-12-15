@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-550401988@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Costura criativa: customização de roupas para o carnaval
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cbaea266-d65d-4b07-a5ac-1935bcc2d612?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-c7216fa7-1bf2-4401-8da7-29f2e39184ee
+URL:https://cotec.go.gov.br/curso/cbaea266-d65d-4b07-a5ac-1935bcc2d612?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-c7216fa7-1bf2-4401-8da7-29f2e39184ee
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: customização de roupas para o carnaval
+END:VALARM
+END:VEVENT
+END:VCALENDAR

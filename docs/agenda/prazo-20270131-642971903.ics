@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-642971903@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Oratória e comunicação
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Caldas Novas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-90ffec21-9fa3-4256-8fab-5688d9f1ba8e
+URL:https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-90ffec21-9fa3-4256-8fab-5688d9f1ba8e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória e comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

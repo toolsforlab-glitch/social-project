@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270203-152516149@cursos-gratuitos
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Último dia de inscrição: Libras intermediário
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Ipameri. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a583550e-af5b-451c-8ed3-f34c44c042ac?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-db933541-4d4b-472e-b23c-71abd42717ba
+URL:https://cotec.go.gov.br/curso/a583550e-af5b-451c-8ed3-f34c44c042ac?cidade=9f77e526-e0a1-4955-bfc2-86cd1f1216ad#turma-db933541-4d4b-472e-b23c-71abd42717ba
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Libras intermediário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

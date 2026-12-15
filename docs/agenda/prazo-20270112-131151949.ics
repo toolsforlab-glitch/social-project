@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-131151949@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Barbeiro
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/57850978-4ec0-4be0-a4c1-1d9c397dcf81?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-6f881d00-4a92-48d8-813a-1e7d42d44877
+URL:https://cotec.go.gov.br/curso/57850978-4ec0-4be0-a4c1-1d9c397dcf81?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-6f881d00-4a92-48d8-813a-1e7d42d44877
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

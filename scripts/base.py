@@ -700,6 +700,40 @@ def registar_pendencia(base, problema, verificar, link1, link2="", origem="rotin
         print(f"  ! não foi possível registar a pendência ({e})")
 
 
+def pendencia_resumo(base, link1, problema, verificar, notas, origem="rotina"):
+    """Uma só linha aberta por assunto (16/12/2026): procura a linha aberta com este «Link 1» e reescreve o problema,
+    as notas e a data de «Visto pela última vez»; se não houver, cria-a. Usada para listas que mudam todo dia (ex.:
+    as fontes que não abriram a partir do GitHub), para não abrir uma linha por fonte."""
+    hoje = datetime.date.today().isoformat()
+    try:
+        linhas = base.tabela(PENDENCIAS)
+        abertas = [r for r in linhas if not sim(r.get("Feito")) and (r.get("Link 1") or "").strip() == link1]
+        campos = {"Visto pela última vez": hoje, "Problema": problema[:500], "O que verificar": verificar[:500],
+                  "Notas": notas[:45000]}
+        if abertas:
+            base.atualizar(PENDENCIAS, [(abertas[0]["_linha"], campos)])
+        else:
+            base.acrescentar(PENDENCIAS, [{"Feito": "FALSE", "Aberta em": hoje, "Link 1": link1, "Link 2": "",
+                                           "Origem": origem, **campos}])
+        print(f"  → pendência (resumo) atualizada: {problema[:90]}")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! não foi possível atualizar a pendência-resumo ({e})")
+
+
+def fechar_pendencia(base, link1, nota):
+    """Marca como feita a linha aberta com este «Link 1» (quando o problema deixou de existir)."""
+    hoje = datetime.date.today().isoformat()
+    try:
+        for r in base.tabela(PENDENCIAS):
+            if not sim(r.get("Feito")) and (r.get("Link 1") or "").strip() == link1:
+                notas = ((r.get("Notas") or "").strip() + f"\n{hoje}: {nota}").strip()
+                base.atualizar(PENDENCIAS, [(r["_linha"], {"Feito": "TRUE", "Visto pela última vez": hoje,
+                                                            "Notas": notas[:45000]})])
+                print(f"  → pendência fechada: {nota[:90]}")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! não foi possível fechar a pendência ({e})")
+
+
 # Data de matrícula do edital (regra do responsável, 25/11/2026): a pessoa aprovada que falha a matrícula perde a vaga,
 # por isso o site mostra «Se for aprovado: matrícula de … a …» — só com a frase do edital como prova. Lê a linha do
 # cronograma «Matrícula(s) 04 a 08/01/2027» / «Matrícula 04/01/2027 a 08/01/2027»; não conta «Convocação para

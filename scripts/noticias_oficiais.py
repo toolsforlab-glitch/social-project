@@ -22,7 +22,7 @@ import re
 import sys
 import urllib.parse
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, registar_pendencia
+from base import VERIFICACAO_INICIAL, Base, carregar_config, fechar_pendencia, pendencia_resumo
 from comum import baixar, baixar_final, gravar_json, ler_json
 from cursos import id_curso
 
@@ -450,6 +450,28 @@ def noticias_da_api(fonte, hoje):
     return achadas
 
 
+LINK_FALHAS = "https://github.com/toolsforlab-glitch/social-project/blob/main/estado/noticias_oficiais.json#falhas"
+
+
+def atualizar_pendencia_falhas(base, estado, falhas_hoje):
+    """Uma linha só na aba de pendências com as fontes de notícias que não abriram a partir do GitHub (16/12/2026).
+    Fonte que voltou a abrir sai da lista; sem nenhuma, a linha é marcada como feita."""
+    nomes_fontes = {f["nome"] for f in FONTES}
+    falhas = {n: d for n, d in estado.get("falhas", {}).items() if n in falhas_hoje and n in nomes_fontes}
+    estado["falhas"] = falhas
+    if not falhas:
+        fechar_pendencia(base, LINK_FALHAS, "todas as fontes de notícias voltaram a abrir a partir do GitHub.")
+        return
+    ordem = sorted(falhas.items(), key=lambda kv: (kv[1].get("desde", ""), kv[0]))
+    notas = "\n".join(f"{n} — {d.get('link', '')} — sem abrir desde {d.get('desde', '')} ({d.get('erro', '')})"
+                       for n, d in ordem)
+    pendencia_resumo(base, LINK_FALHAS,
+                     f"Notícias oficiais: {len(falhas)} fonte(s) não abriram hoje a partir do GitHub "
+                     "(lista nas Notas, das mais antigas para as mais novas).",
+                     "A tarefa diária do navegador tenta ler estas páginas no Chrome (regra T10). A lista é refeita "
+                     "todo dia: a fonte que volta a abrir sai sozinha.", notas, origem="noticias_oficiais.py")
+
+
 def main():
     base = Base()
     carregar_config(base)
@@ -457,6 +479,8 @@ def main():
     estado = ler_json(ESTADO, {"vistas": {}})
     links_na_base = {(r.get("Link") or "").strip().rstrip("/") for r in base.tabela("Cursos")}
     novos = []
+    falhas = estado.setdefault("falhas", {})
+    falhas_hoje = set()
     for f in FONTES:
         try:
             sem_data = set()
@@ -466,11 +490,12 @@ def main():
                 achadas = noticias_da_api(f, hoje) if f.get("api") else noticias_da_pagina(f)
         except Exception as e:  # noqa: BLE001
             print(f"{f['nome']}: a página não abriu ({type(e).__name__}); fica para amanhã.")
-            # regra T10 (26/11/2026): o que o GitHub não abre é tentado no Chrome do responsável pela tarefa diária
-            registar_pendencia(base, f"{f['nome']}: a página não abriu a partir do GitHub ({type(e).__name__}).",
-                               "A tarefa diária do navegador tenta ler esta página no Chrome (regra T10).",
-                               f.get("pagina") or (f.get("buscas") or [""])[0] or f["api"].split("?")[0],
-                               origem="noticias_oficiais.py")
+            # regra T10 (26/11/2026): o que o GitHub não abre é tentado no Chrome do responsável pela tarefa diária.
+            # Desde 16/12/2026 vai para uma só linha de pendência (lista de fontes), não uma linha por fonte.
+            falha = falhas.setdefault(f["nome"], {"desde": hoje})
+            falha.update({"ultima": hoje, "erro": type(e).__name__,
+                          "link": f.get("pagina") or (f.get("buscas") or [""])[0] or f["api"].split("?")[0]})
+            falhas_hoje.add(f["nome"])
             continue
         primeira = f["nome"] not in estado["vistas"]
         vistas = estado["vistas"].setdefault(f["nome"], {})
@@ -510,6 +535,7 @@ def main():
     if novos:
         base.acrescentar("Cursos", novos)
     base.guardar()
+    atualizar_pendencia_falhas(base, estado, falhas_hoje)
     gravar_json(ESTADO, estado)
     print(f"Notícias oficiais: {len(novos)} cursos novos para a verificação.")
     return 0

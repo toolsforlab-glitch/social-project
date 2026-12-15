@@ -6,6 +6,7 @@ Não muda cursos nem turmas.
 """
 import urllib.parse
 import json
+import re
 import sys
 
 from base import Base, carregar_config, registar_pendencia
@@ -27,7 +28,11 @@ VIGIAS = [
             "%7B%22search%22%3A%22%22%2C%22nivel%22%3A%5B%5D%2C%22area%22%3A%22%22%2C%22cidade%22%3A%22%22%2C"
             "%22unidade%22%3A%22%22%2C%22tpFormacao%22%3A%5B%225%22%5D%2C%22turnos%22%3A%5B%5D%2C"
             "%22dataInicial%22%3A%22%22%2C%22dataFinal%22%3A%22%22%7D",
-     "contar_json": True, "link": "https://pb.senac.br/matriculas/matricula/cursos-tecnicos/index.php",
+     # 15/12/2026: a resposta é {"turmas": [...], "avisos": [...]} e o filtro «tpFormacao» não é aplicado (vêm todas
+     # as 179 turmas, todas com vagas «Comercial», pagas); contava-se as 2 chaves e dava «apareceram 2 turmas» todo dia.
+     # Agora contam-se só as turmas da lista cujo tipo de formação ou tipo de vaga diz PSG ou gratuidade.
+     "contar_json": True, "caminho": ["turmas"], "filtro_json": r"PSG|gratuid",
+     "link": "https://pb.senac.br/matriculas/matricula/cursos-tecnicos/index.php",
      "verificar": "Apareceram turmas «Seleção PSG» (gratuitas) no catálogo do Senac PB: peça ao Claude para montar o "
                   "leitor próprio enquanto estão abertas (filtro «Tipo de formação: Seleção PSG»)."},
     # Senac Sergipe: o portal do PSG (psg.se.senac.br/cursos) lê a lista pública /api/course/filter; em 23/11/2026 tinha
@@ -46,7 +51,9 @@ VIGIAS = [
     # 16/10 a 15/11/2026 (já fechadas em 28/11/2026). Quando a página mostrar outro período, há edital novo.
     {"nome": "SENAI Paraná (cursos técnicos gratuitos, Programa de Gratuidade)",
      "url": "https://www.sistemafiep.org.br/gratuidade/cursostecnicos/",
-     "fechado": "16/10 a 15/11/2026",
+     # 15/12/2026: a página já não mostra «16/10 a 15/11/2026» (só o passo a passo com as datas soltas) e está nas
+     # chamadas para matrícula do edital 2027; enquanto houver a lista de convocados, não há edital novo.
+     "fechado": "Baixar lista de convocados",
      "verificar": "A página dos cursos técnicos gratuitos do SENAI PR mudou o período de inscrições: veja se há edital "
                   "novo aberto e peça ao Claude para o ler."},
     # Programa Vencer (Governo de Rondônia, SEAS; cursos do SENAI e do Senac para quem está no CadÚnico, com auxílio):
@@ -54,7 +61,8 @@ VIGIAS = [
     # a frase das datas mudar, abriu outra edição ou reabertura (27/11/2026).
     {"nome": "Programa Vencer (Governo de Rondônia, SEAS)",
      "url": "https://rondoniasocial.ro.gov.br/vencer/",
-     "fechado": "Fim (Reabertura) 30/11/2026",
+     # 15/12/2026: desde 01/12 a página diz «INSCRIÇÕES ENCERRADAS» (3.ª edição fechada); quando sair, abriu outra.
+     "fechado": "ENCERRADAS",
      "verificar": "A página do Programa Vencer mudou as datas (nova edição ou reabertura): leia o edital novo e atualize "
                   "ou crie o curso (Edital nº 6/2026/SEAS-CODS era o da 3ª edição)."},
     # SENAI Rio Grande do Norte: desde 26/11/2026 tem leitor próprio (senai_rn.py), já não é vigiado.
@@ -189,6 +197,8 @@ VIGIAS = [
      "wp": ["https://ifbaiano.edu.br/portal/wp-json/wp/v2/posts?search=FIC&orderby=date&per_page=30&_fields=link,title,modified",
             "https://ifbaiano.edu.br/portal/wp-json/wp/v2/posts?search=inscri%C3%A7%C3%B5es&orderby=date&per_page=30&_fields=link,title,modified"],
      "estado": "estado/ifbaiano_noticias.json", "dias": 10,
+     "excluir": r"mestrado|doutorado|p[óo]s-gradua|especializa[çc][ãa]o|cursos? superiores?|gradua[çc][ãa]o|"
+                r"interc[âa]mbio|jaif|jogos|esportiv|bananicultura|cient[íi]fic|aprova[çc][ãa]o na primeira chamada",
      "link": "https://ifbaiano.edu.br/portal/",
      "verificar": "Notícia nova do IF Baiano sobre inscrições. Se for curso para a comunidade (FIC, Mulheres Mil, "
                   "subsequente, EJA), abra o edital: entra se for gratuito, sem prova e com inscrições abertas (costumam "
@@ -300,6 +310,10 @@ _ULTIMO_GN = 0.0
 _GN_BLOQUEADO = False
 
 
+ESTADO_NOTICIAS = "estado/vigiar_noticias.json"  # notícias já levadas às pendências (15/12/2026)
+_PRIMEIRA_RODADA_NOTICIAS = None  # sem o ficheiro, a primeira rodada só marca como vistas (as de hoje já estão nas pendências)
+
+
 def vigiar_rss(base, v):
     """Notícias recentes (Google Notícias) que o leitor próprio ainda não apanhou."""
     import datetime
@@ -358,8 +372,30 @@ def vigiar_rss(base, v):
         print("   ", r[:200])
     if base is None:  # ensaio (SECO=1)
         return
-    registar_pendencia(base, f"{v['nome']}: {resumo} ({recentes[0][:200]}).",
+    # 15/12/2026: a mesma notícia «recente» abria uma pendência nova todos os dias em que continuava na janela de
+    # dias (e no mês seguinte, com o link «#AAAA-MM» novo), mesmo depois de tratada e fechada. Agora guarda-se a
+    # lista das notícias já levadas às pendências e só uma notícia nova abre (ou reabre) a pendência.
+    from comum import gravar_json
+    vistas_todas = ler_json(ESTADO_NOTICIAS, {}) or {}
+    vistas = set(vistas_todas.get(v["nome"], []))
+    global _PRIMEIRA_RODADA_NOTICIAS
+    if _PRIMEIRA_RODADA_NOTICIAS is None:
+        import os as _os
+        from comum import caminho
+        _PRIMEIRA_RODADA_NOTICIAS = not _os.path.exists(caminho(ESTADO_NOTICIAS))
+    novas = [r for r in recentes if r not in vistas]
+    if _PRIMEIRA_RODADA_NOTICIAS:
+        vistas_todas[v["nome"]] = sorted(vistas | set(recentes))[-60:]
+        gravar_json(ESTADO_NOTICIAS, vistas_todas)
+        print(f"{v['nome']}: primeira rodada com a lista de notícias vistas; as {len(recentes)} ficam marcadas.")
+        return
+    if not novas:
+        print(f"{v['nome']}: as {len(recentes)} notícias recentes já foram levadas às pendências antes; nada novo.")
+        return
+    registar_pendencia(base, f"{v['nome']}: {resumo} ({novas[0][:200]}).",
                        v["verificar"], v["link"] + "#" + hoje.strftime("%Y-%m"), origem="vigiar.py")
+    vistas_todas[v["nome"]] = sorted(vistas | set(recentes))[-60:]
+    gravar_json(ESTADO_NOTICIAS, vistas_todas)
 
 
 def vigiar_senac_mg(base, v):
@@ -419,7 +455,13 @@ def vigiar_wp(base, v):
     if not novas:
         print(f"{v['nome']}: sem páginas novas.")
         return
+    # 15/12/2026: títulos que só falam de graduação, pós-graduação, intercâmbio, desporto ou ciência (E11 e fora do
+    # assunto) não abrem pendência; ficam só no registo da rodada
+    fora = re.compile(v["excluir"], re.I) if v.get("excluir") else None
     for link, titulo, mod in novas:
+        if fora and fora.search(titulo or ""):
+            print(f"{v['nome']}: página nova fora do assunto (não abre pendência): {titulo}")
+            continue
         print(f"{v['nome']}: página nova: {titulo} ({mod}) {link}")
         if base is not None:
             registar_pendencia(base, f"{v['nome']}: página nova «{titulo or link}» (alterada em {mod}).",
@@ -560,6 +602,12 @@ def main():
                 dado = json.loads(html)
                 for k in v.get("caminho", []):
                     dado = dado[k]
+                if v.get("filtro_json") and isinstance(dado, list):
+                    # só os campos do tipo de formação e do tipo de vaga (nada de preços nem dados de pagamento)
+                    dado = [t for t in dado if isinstance(t, dict) and re.search(
+                        v["filtro_json"], " ".join([str(t.get("DESC_TPFORMACAO") or "")]
+                                                   + [str(r.get("nome") or "") for r in (t.get("RECURSOS") or [])
+                                                      if isinstance(r, dict)]), re.I)]
                 n = dado if isinstance(dado, int) else len(dado)
             except (ValueError, KeyError, TypeError):
                 print(f"{v['nome']}: a resposta não é a lista esperada; fica para amanhã.")

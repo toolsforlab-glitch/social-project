@@ -162,6 +162,16 @@ def ler_turma(pagina_html):
     m = re.search(r'(?s)<p class="item-content__info unit_name">(.*?)</p>', pagina_html)
     d["unidade"] = limpo(m.group(1)) if m else unidade_cidade.split("|")[0].strip()
     d["cidade"] = unidade_cidade.rsplit("|", 1)[1].strip() if "|" in unidade_cidade else ""
+    if not d["cidade"]:
+        # 15/12/2026: algumas turmas (Senac Cedro, Senac Juazeiro do Norte) vêm sem «| cidade»; o nome da unidade é o
+        # nome do município. Só se aceita se for mesmo um município do Ceará (lista de coordenadas do site).
+        nome = re.sub(r"^Senac\s+", "", d["unidade"] or unidade_cidade, flags=re.I).strip()
+        try:
+            from paginas_lugar import coordenadas
+            if nome and coordenadas("BR-CE", nome):
+                d["cidade"] = nome
+        except Exception:  # noqa: BLE001
+            pass
     datas = [limpo(x) for x in re.findall(r'(?s)<p class="item-content__info date_hour">(.*?)</p>', pagina_html)]
     d["inicio_texto"] = datas[0] if datas else ""
     d["fim_texto"] = datas[1] if len(datas) > 1 else ""

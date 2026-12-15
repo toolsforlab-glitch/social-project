@@ -420,7 +420,7 @@
    "titulo": "Vila das Artes (Fortaleza): formações básicas em circo e dança 2027",
    "tarefa": "Ler no Chrome (leitor de PDF em JS, T18) os editais da Formação Básica em Circo (crianças de 7 a 9 anos, inscrições até 05/01/2027) e da Formação Básica em Dança (8 a 13 anos, até 20/01/2027), ligados na notícia de 11/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/vila-das-artes-oferta-mais-de-150-vagas-em-editais-de-selecao-no-mes-de-dezembro). Ver a forma de seleção (sorteio entra pela I5; teste, audição ou entrevista fica fora pela E3), a gratuidade e o certificado; criar os cursos que cumprirem as regras.",
    "precisa_do_responsavel": true,
-   "feito": "",
+   "feito": "2026-12-15: decisão do responsável: cursos só para crianças ficam fora por enquanto (E15, provisória). Nada criado.",
    "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram. 2026-12-15 (tarefa diária): pergunta levada ao relatório (cursos de arte só para crianças entram?)."
   },
   {
@@ -429,7 +429,7 @@
    "tarefa": "A matrícula da EJA estadual do Maranhão é de 04 a 15/01/2027, direto nos Centros de Ensino (Edital 018/2026 da Seduc-MA). O edital não lista as cidades nem as escolas com EJA. O responsável decide se o curso leva «Todo o estado do Maranhão» (M14); se disser que sim, ou se a Seduc-MA publicar a lista, preencher a Cidade e passar a Publicado.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório."
+   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório. 2026-12-15 (conversa): o Claude recomendou manter em Rever, sem «Todo o estado», até haver lista de cidades; falta a resposta do responsável."
   },
   {
    "data": "2027-01-05",
@@ -446,6 +446,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
+   "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site."
   }
  ]
 }

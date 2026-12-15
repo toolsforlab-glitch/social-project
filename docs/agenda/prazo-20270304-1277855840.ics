@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270304-1277855840@cursos-gratuitos
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Último dia de inscrição: Consultoria de Imagem
+DESCRIPTION:Senac Bauru\, Bauru. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-consultoria-de-imagem#turma-9900398391
+URL:https://www.sp.senac.br/cursos-livres/curso-de-consultoria-de-imagem#turma-9900398391
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Consultoria de Imagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

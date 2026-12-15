@@ -9770,6 +9770,22 @@
 "titulo": "Cacau - Plantio, manejo e colheita",
 "ultimo": "2026-12-09"
 },
+"curso-cad-cam-em-protese-fixa-primeiros-passos-na-ferramenta-digit-c-85b063be.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-15",
+"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
+"id": "C-85b063be",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "CAD/CAM em Prótese Fixa: primeiros passos na ferramenta digital",
+"ultimo": "2026-12-15"
+},
 "curso-cadastro-ambiental-rural-car-c-e1a929e6.html": {
 "cidades": [
 "Mostardas"
@@ -13441,7 +13457,8 @@
 "Taboão da Serra",
 "Campinas",
 "São Paulo",
-"Osasco"
+"Osasco",
+"Bauru"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -14159,6 +14176,22 @@
 "emprego"
 ],
 "titulo": "Corte e costura",
+"ultimo": "2026-12-15"
+},
+"curso-corte-e-costura-de-pecas-com-artesanato-aperfeicoamento-so-p-c-ff558bbd.html": {
+"cidades": [
+"Icapuí"
+],
+"desde": "2026-12-15",
+"entidade": "Instituto Federal do Ceará (IFCE) – Campus Aracati, Projeto Capacita Icapuí",
+"id": "C-ff558bbd",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Corte e Costura de Peças com Artesanato (aperfeiçoamento, só para mulheres) – IFCE em Icapuí",
 "ultimo": "2026-12-15"
 },
 "curso-corte-e-escova-c-a240a6e6.html": {
@@ -14935,7 +14968,7 @@
 "emprego"
 ],
 "titulo": "Cozinheiro",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-credito-fundiario-na-pratica-c-f57338f8.html": {
 "cidades": [],
@@ -15089,7 +15122,7 @@
 "emprego"
 ],
 "titulo": "Criação de Moda com Inteligência Artificial",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-15"
 },
 "curso-criacao-de-novos-produtos-c-57de3c52.html": {
 "cidades": [],
@@ -18926,7 +18959,7 @@
 "emprego"
 ],
 "titulo": "Design de Sobrancelhas",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-15"
 },
 "curso-design-de-sobrancelhas-c-4e2208f6.html": {
 "cidades": [
@@ -19912,7 +19945,8 @@
 "cidades": [
 "São Paulo",
 "São José do Rio Preto",
-"Mogi Guaçu"
+"Mogi Guaçu",
+"Taubaté"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -22529,7 +22563,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Administração",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ensino-medio-tecnico-em-informatica-c-c8327377.html": {
 "cidades": [
@@ -22556,7 +22590,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Informática",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ensino-medio-tecnico-em-inteligencia-artificial-c-b1473173.html": {
 "cidades": [
@@ -22573,7 +22607,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Inteligência Artificial",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ensino-medio-tecnico-em-multimidia-c-065fa44b.html": {
 "cidades": [
@@ -22599,7 +22633,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Multimídia",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ensino-medio-tecnico-em-publicidade-c-e63c7ef2.html": {
 "cidades": [
@@ -22616,7 +22650,7 @@
 "emprego"
 ],
 "titulo": "Ensino Médio Técnico em Publicidade",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-entenda-a-politica-nacional-de-cultura-viva-e-sua-aplicabili-c-5c3dd0ff.html": {
 "cidades": [],
@@ -23037,8 +23071,8 @@
 "Campinas",
 "Araçatuba",
 "Ourinhos",
-"São José do Rio Preto",
 "Rio Claro",
+"São José do Rio Preto",
 "São Bernardo do Campo"
 ],
 "desde": "2026-12-08",
@@ -23620,7 +23654,7 @@
 "emprego"
 ],
 "titulo": "Especialização Técnica em Atendimento Podológico ao Paciente com Diabetes",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-15"
 },
 "curso-especializacao-tecnica-em-auxiliar-de-enfermagem-do-trabalho-c-8728b863.html": {
 "cidades": [
@@ -27901,7 +27935,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-garcom-c-9647ecc2.html": {
 "cidades": [
@@ -31909,6 +31943,7 @@
 "Franca",
 "Guaratinguetá",
 "São José do Rio Preto",
+"Ourinhos",
 "São Carlos",
 "Santos",
 "Campinas",
@@ -31916,7 +31951,6 @@
 "Presidente Prudente",
 "Araçatuba",
 "Bertioga",
-"Botucatu",
 "Catanduva"
 ],
 "desde": "2026-12-08",
@@ -37340,8 +37374,7 @@
 "cidades": [
 "São Paulo",
 "Osasco",
-"Ourinhos",
-"São Bernardo do Campo"
+"Ourinhos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -37421,7 +37454,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Social",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-15"
 },
 "curso-maquiagem-social-c-e4568c1f.html": {
 "cidades": [
@@ -37939,8 +37972,7 @@
 "curso-marmitas-tecnicas-de-preparo-c-15dd82b1.html": {
 "cidades": [
 "São Paulo",
-"Bebedouro",
-"São Carlos"
+"Bebedouro"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -42194,7 +42226,8 @@
 "Campinas",
 "Santos",
 "Presidente Prudente",
-"Itapira"
+"Itapira",
+"Barretos"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -45230,7 +45263,8 @@
 "cidades": [
 "São Paulo",
 "Guaratinguetá",
-"Sorocaba"
+"Sorocaba",
+"Limeira"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -48159,7 +48193,10 @@
 },
 "curso-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-n-c-c1a06901.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Presidente Prudente",
+"Bauru",
+"Santos"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -51705,7 +51742,6 @@
 "Piracicaba",
 "São Bernardo do Campo",
 "São Carlos",
-"Sorocaba",
 "Presidente Prudente"
 ],
 "desde": "2026-12-08",
@@ -55030,7 +55066,7 @@
 "emprego"
 ],
 "titulo": "Sketchup Pro na Prática: modelagem 3D para iniciantes",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-15"
 },
 "curso-sociologia-c-8ba9dca4.html": {
 "cidades": [],
@@ -55617,7 +55653,9 @@
 "ultimo": "2026-12-15"
 },
 "curso-substituicao-tributaria-do-icms-c-b6064fdb.html": {
-"cidades": [],
+"cidades": [
+"São Paulo"
+],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
 "id": "C-b6064fdb",

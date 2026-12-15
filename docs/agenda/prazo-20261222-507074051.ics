@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261222-507074051@cursos-gratuitos
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Último dia de inscrição: Corte e Costura de Peças com Artesanato (aperfeiçoamento\, só para mulheres) – IFCE em Icapuí
+DESCRIPTION:Icapuí. Inscreva-se até hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/aracati/estude-no-ifce/aracati-selecao-participantes-curso-de-corte-e-costura-edital-302026/
+URL:https://portal.ifce.edu.br/campus/aracati/estude-no-ifce/aracati-selecao-participantes-curso-de-corte-e-costura-edital-302026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e Costura de Peças com Artesanato (aperfeiçoamento\, só para mulheres) – IFCE em Icapuí
+END:VALARM
+END:VEVENT
+END:VCALENDAR

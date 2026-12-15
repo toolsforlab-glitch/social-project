@@ -5,7 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      SECO: "1"
+      ENSAIO_PLANILHA: "1"
+      GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+      FOLHA_ID: ${{ secrets.FOLHA_ID }}
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v5

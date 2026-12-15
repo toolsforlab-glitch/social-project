@@ -83,6 +83,11 @@ def ler():
         if x.get("isDeleted"):
             continue
         nome, cidade = (x.get("courseName") or "").strip(), (x.get("courseCity") or "").strip()
+        # «Curitiba  (Bairro CIC)», «Curitiba (Tatuquara)»: a cidade é a parte antes dos parênteses; o bairro fica
+        # na descrição
+        bairro = (re.search(r"\((?:Bairro\s+)?([^)]+)\)", cidade) or [None, ""])[1].strip()
+        cidade = re.sub(r"\s*\(.*?\)\s*", " ", cidade).strip()
+        x["_bairro"] = bairro
         if not nome or not cidade or not x.get("id"):
             continue
         grupos.setdefault((nome, cidade), []).append(x)
@@ -107,7 +112,7 @@ def resumo(nome, cidade, turmas, hoje):
         "fim": max(fins) if fins else None, "prazo": (ini - datetime.timedelta(days=1)) if ini else None,
         "ch": t0.get("courseWorkload") or "", "idade": t0.get("minAge") or "", "vagas_turno": m.group(1) if m else "",
         "horarios": horarios, "turnos": sorted({turno(t.get("startTime")) for t in turmas if turno(t.get("startTime"))}),
-        "texto": apresentacao(t0.get("about")), "bolsa": bool((t0.get("project") or {}).get("hasFinancialAid")),
+        "bairro": t0.get("_bairro", ""), "texto": apresentacao(t0.get("about")), "bolsa": bool((t0.get("project") or {}).get("hasFinancialAid")),
     }
 
 
@@ -126,7 +131,8 @@ def auditar(c, hoje):
 
 def curso_novo(c, hoje, gratuito):
     h = f"{c['ch']} horas" if c["ch"] else ""
-    descricao = (f"Curso gratuito do SENAI Paraná pelo Qualifica Paraná, em {c['cidade']}, nas Escolas Móveis (carretas). "
+    descricao = (f"Curso gratuito do SENAI Paraná pelo Qualifica Paraná, em {c['cidade']}"
+                 + (f" (bairro {c['bairro']})" if c["bairro"] else "") + ", nas Escolas Móveis (carretas). "
                  f"{c['texto']} " + (f"São {h}. " if h else "")
                  + ("Turmas: " if len(c["horarios"]) > 1 else "Turma: ") + "; ".join(c["horarios"]) + ". "
                  + (f"A partir de {c['idade']} anos. " if c["idade"] else "")
@@ -228,6 +234,9 @@ def main():
         registar_pendencia(base, "Qualifica Paraná: a frase de gratuidade não foi achada na página do programa; os "
                                  "cursos novos ficaram em Rever.", "Se o programa continua gratuito.", PROGRAMA,
                            origem="qualifica_pr.py")
+    if os.environ.get("ENSAIO_PLANILHA"):  # lê a planilha e mostra o que faria, sem gravar
+        print(f"\nENSAIO: {len(alteracoes)} atualizações e {len(novos)} cursos novos (nada gravado).")
+        return 0
     base.atualizar("Cursos", alteracoes)
     base.acrescentar("Cursos", novos)
     base.guardar()

@@ -191,7 +191,6 @@
 },
 "curso-a-arte-do-churrasco-sabores-e-perfeicao-na-grelha-c-1330f364.html": {
 "cidades": [
-"Engenheiro Beltrão",
 "Medianeira"
 ],
 "desde": "2026-11-30",
@@ -208,7 +207,6 @@
 },
 "curso-a-arte-do-churrasco-tecnicas-cortes-e-temperos-c-f0224e80.html": {
 "cidades": [
-"Matelândia",
 "Medianeira"
 ],
 "desde": "2026-11-30",
@@ -828,7 +826,6 @@
 },
 "curso-administracao-gestao-financeira-c-76347dc1.html": {
 "cidades": [
-"Guaxupé",
 "Chapada Gaúcha",
 "Perdões",
 "Corinto",
@@ -1791,7 +1788,6 @@
 },
 "curso-alimentacao-suplementar-e-manejo-de-entressafra-c-ad580c16.html": {
 "cidades": [
-"Pouso Alto",
 "Betim"
 ],
 "desde": "2026-11-30",
@@ -5644,7 +5640,7 @@
 "tecnologia"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-627a6c6e.html": {
 "cidades": [
@@ -6148,6 +6144,22 @@
 ],
 "titulo": "Atendimento ao Público",
 "ultimo": "2026-11-24"
+},
+"curso-atendimento-hospitaleiro-c-6a9029a9.html": {
+"cidades": [
+"Guarapari"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-6a9029a9",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Atendimento Hospitaleiro",
+"ultimo": "2026-12-15"
 },
 "curso-atendimento-humanizado-em-servicos-de-saude-c-9b67db35.html": {
 "cidades": [
@@ -8990,7 +9002,6 @@
 },
 "curso-bovinos-corte-vaqueiro-c-01fe573f.html": {
 "cidades": [
-"Jaíba",
 "Januária"
 ],
 "desde": "2026-11-30",
@@ -9562,6 +9573,22 @@
 ],
 "titulo": "Café Conilon - Poda Manual",
 "ultimo": "2026-11-29"
+},
+"curso-cafe-da-manha-de-hotel-preparo-e-atendimento-c-5e66925b.html": {
+"cidades": [
+"Guarapari"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-5e66925b",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Café da Manhã de Hotel: Preparo e Atendimento",
+"ultimo": "2026-12-15"
 },
 "curso-cafe-doencas-c-1c641b0e.html": {
 "cidades": [
@@ -10388,7 +10415,7 @@
 "emprego"
 ],
 "titulo": "Cerimonialista",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-cerqueiro-arame-liso-c-52423910.html": {
 "cidades": [
@@ -10826,7 +10853,7 @@
 },
 "curso-coleta-de-sangue-em-hemoterapia-doador-e-paciente-c-3baf8a24.html": {
 "cidades": [
-"São Paulo"
+"Araçatuba"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -13792,7 +13819,7 @@
 "emprego"
 ],
 "titulo": "Corte Feminino e Escova",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-corte-masculino-c-27142d4a.html": {
 "cidades": [
@@ -14627,8 +14654,7 @@
 },
 "curso-criacao-de-moda-com-inteligencia-artificial-c-c5056a2f.html": {
 "cidades": [
-"Mogi Guaçu",
-"São Paulo"
+"Mogi Guaçu"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -17008,7 +17034,6 @@
 },
 "curso-defensivo-agricola-manual-c-70f51459.html": {
 "cidades": [
-"Nova Resende",
 "Carneirinho",
 "Belo Oriente",
 "Três Pontas",
@@ -18353,18 +18378,7 @@
 },
 "curso-design-de-sobrancelhas-c-38e57c21.html": {
 "cidades": [
-"Mogi Guaçu",
-"Guaratinguetá",
-"São Paulo",
-"Registro",
-"Osasco",
-"Ourinhos",
-"São José dos Campos",
-"São Bernardo do Campo",
-"Araçatuba",
-"Botucatu",
-"Bauru",
-"Catanduva"
+"Mogi Guaçu"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -19591,7 +19605,6 @@
 },
 "curso-drone-de-asa-rotativa-mapeamento-automatizado-c-e5d26817.html": {
 "cidades": [
-"Araporã",
 "Guaranésia",
 "Cambuquira",
 "Leopoldina",
@@ -21056,7 +21069,6 @@
 },
 "curso-eletricista-rural-c-976ec637.html": {
 "cidades": [
-"Guaxupé",
 "Miradouro",
 "Oliveira"
 ],
@@ -21254,7 +21266,6 @@
 },
 "curso-emissao-de-nota-fiscal-eletronica-c-e997a011.html": {
 "cidades": [
-"Ipiranga",
 "Uraí"
 ],
 "desde": "2026-11-30",
@@ -22675,7 +22686,7 @@
 "emprego"
 ],
 "titulo": "Espanhol Aplicado a Serviços Turísticos",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-espanhol-avancado-niveis-1-e-2-c-8fd44373.html": {
 "cidades": [
@@ -22974,12 +22985,7 @@
 },
 "curso-especializacao-tecnica-em-atendimento-podologico-ao-paciente-c-a611c80b.html": {
 "cidades": [
-"Limeira",
-"Araraquara",
-"São Paulo",
-"Piracicaba",
-"São Carlos",
-"Santo André"
+"Limeira"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -27254,7 +27260,7 @@
 "emprego"
 ],
 "titulo": "Garçom",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-garcom-c-c78f7582.html": {
 "cidades": [],
@@ -28151,6 +28157,22 @@
 ],
 "titulo": "Gestão de Pessoas em Unidades de Alimentação e Nutrição (UAN)",
 "ultimo": "2026-12-01"
+},
+"curso-gestao-de-pousadas-e-pequenos-meios-de-hospedagem-c-9608a1f7.html": {
+"cidades": [
+"Guarapari"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-9608a1f7",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Gestão de Pousadas e Pequenos Meios de Hospedagem",
+"ultimo": "2026-12-15"
 },
 "curso-gestao-de-processos-senai-df-gratuidade-regimental-edital-01-c-41ea49a7.html": {
 "cidades": [
@@ -29487,7 +29509,7 @@
 "tecnologia"
 ],
 "titulo": "IA Teens: Criatividade e Segurança Digital",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ideacao-de-uma-startup-principais-aspectos-legais-c-495a1896.html": {
 "cidades": [],
@@ -30309,7 +30331,7 @@
 "digital"
 ],
 "titulo": "Informática Básica",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-informatica-basica-c-cf322a50.html": {
 "cidades": [
@@ -30384,7 +30406,6 @@
 },
 "curso-informatica-basica-excel-intermediario-c-ca6d68e6.html": {
 "cidades": [
-"Guaxupé",
 "Campo Florido"
 ],
 "desde": "2026-11-30",
@@ -30937,7 +30958,7 @@
 "emprego"
 ],
 "titulo": "Inglês Básico",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-ingles-basico-c-35b9efb3.html": {
 "cidades": [
@@ -31321,7 +31342,7 @@
 "emprego"
 ],
 "titulo": "Inglês - Teens",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-iniciando-um-pequeno-grande-negocio-c-22ec2d47.html": {
 "cidades": [],
@@ -34155,7 +34176,6 @@
 },
 "curso-letramento-digital-c-5e81f1d0.html": {
 "cidades": [
-"Princesa Isabel",
 "Carrapateira"
 ],
 "desde": "2026-11-30",
@@ -36566,17 +36586,7 @@
 },
 "curso-maquiagem-social-c-16e37467.html": {
 "cidades": [
-"Mogi Guaçu",
-"São Paulo",
-"Guarulhos",
-"Osasco",
-"Taboão da Serra",
-"São Bernardo do Campo",
-"Registro",
-"Pindamonhangaba",
-"Santo André",
-"Marília",
-"São Carlos"
+"Mogi Guaçu"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -38402,7 +38412,6 @@
 },
 "curso-mel-na-gastronomia-c-fdaa7b1e.html": {
 "cidades": [
-"Lunardelli",
 "Tuneiras do Oeste"
 ],
 "desde": "2026-11-30",
@@ -39084,7 +39093,7 @@
 "tecnologia"
 ],
 "titulo": "Minecraft Teens",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-minhocultura-c-6568f64e.html": {
 "cidades": [
@@ -39809,7 +39818,7 @@
 "tecnologia"
 ],
 "titulo": "Montador e Reparador de Computador",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-montador-e-reparador-de-computador-c-e56dd1c6.html": {
 "cidades": [
@@ -41591,7 +41600,6 @@
 },
 "curso-operacao-de-carregadora-de-rodas-c-37585fdb.html": {
 "cidades": [
-"Limeira do Oeste",
 "Jequitaí",
 "Indianópolis",
 "Itapagipe",
@@ -41955,7 +41963,6 @@
 },
 "curso-operacao-do-trator-com-implementos-24-horas-c-c6610929.html": {
 "cidades": [
-"Camacho",
 "Montezuma",
 "Perdizes",
 "Presidente Olegário"
@@ -42215,7 +42222,6 @@
 },
 "curso-operador-de-aeronaves-nao-tripuladas-drone-asa-rotativa-oper-c-8cd8c2ad.html": {
 "cidades": [
-"Taparuba",
 "Manga",
 "Leandro Ferreira",
 "Patis",
@@ -42234,7 +42240,8 @@
 "Cláudio",
 "São Thomé das Letras",
 "Jaíba",
-"Paula Cândido"
+"Paula Cândido",
+"Barra Longa"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -43359,7 +43366,7 @@
 "emprego"
 ],
 "titulo": "Organizador de Eventos",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-organizador-de-eventos-c-f87fc497.html": {
 "cidades": [
@@ -44192,7 +44199,7 @@
 "tecnologia"
 ],
 "titulo": "Pequenos Criadores com Inteligência Artificial",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-pequenos-negocios-com-ia-empreendendo-com-inteligencia-artif-c-b3e50e88.html": {
 "cidades": [],
@@ -46895,7 +46902,6 @@
 },
 "curso-prevencao-e-combate-aos-incendios-no-meio-rural-brigada-ambi-c-a512c094.html": {
 "cidades": [
-"Rondon",
 "Maringá"
 ],
 "desde": "2026-11-30",
@@ -47206,10 +47212,7 @@
 },
 "curso-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-n-c-c1a06901.html": {
 "cidades": [
-"São Paulo",
-"Presidente Prudente",
-"Bauru",
-"Santos"
+"São Paulo"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -48701,7 +48704,6 @@
 },
 "curso-producao-de-queijos-doces-e-bebidas-lacteas-c-97ed87cf.html": {
 "cidades": [
-"Chopinzinho",
 "Barbosa Ferraz"
 ],
 "desde": "2026-11-30",
@@ -51949,8 +51951,6 @@
 },
 "curso-rocadeira-operacao-e-manutencao-nr-31-12-c-1db47a7a.html": {
 "cidades": [
-"São João do Triunfo",
-"Campina do Simão",
 "Palmas"
 ],
 "desde": "2026-11-30",
@@ -52403,7 +52403,6 @@
 },
 "curso-saude-emocional-e-autocuidado-c-45220ab1.html": {
 "cidades": [
-"Guaxupé",
 "Itaobim"
 ],
 "desde": "2026-11-30",
@@ -52631,7 +52630,6 @@
 },
 "curso-seguranca-digital-e-privacidade-c-81916050.html": {
 "cidades": [
-"Princesa Isabel",
 "Carrapateira"
 ],
 "desde": "2026-11-30",
@@ -52998,7 +52996,6 @@
 },
 "curso-seguranca-trabalho-em-altura-c-ba544cd7.html": {
 "cidades": [
-"Santo Antônio do Amparo",
 "Águas Formosas",
 "Três Marias",
 "Ingaí",
@@ -53964,12 +53961,7 @@
 },
 "curso-sketchup-pro-na-pratica-modelagem-3d-para-iniciantes-c-a60ec7be.html": {
 "cidades": [
-"Araçatuba",
-"Araraquara",
-"Santos",
-"São Paulo",
-"Santo André",
-"São José do Rio Preto"
+"Araçatuba"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -55662,7 +55654,7 @@
 "negocio"
 ],
 "titulo": "Técnicas de recepção e secretariado",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-recepcao-em-meios-de-hospedagem-c-778994c3.html": {
 "cidades": [
@@ -55679,6 +55671,22 @@
 ],
 "titulo": "Técnicas de Recepção em Meios de Hospedagem",
 "ultimo": "2026-12-14"
+},
+"curso-tecnicas-de-recepcao-em-meios-de-hospedagem-c-b2a20caa.html": {
+"cidades": [
+"Guarapari"
+],
+"desde": "2026-12-15",
+"entidade": "Senac Espírito Santo (Programa Senac de Gratuidade)",
+"id": "C-b2a20caa",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnicas de Recepção em Meios de Hospedagem",
+"ultimo": "2026-12-15"
 },
 "curso-tecnicas-de-redacao-com-inteligencia-artificial-c-3c95ee3e.html": {
 "cidades": [
@@ -64329,7 +64337,7 @@
 "tecnologia"
 ],
 "titulo": "Tecnologias Teens",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-teletrabalho-e-educacao-a-distancia-c-0161409e.html": {
 "cidades": [],
@@ -65048,7 +65056,6 @@
 },
 "curso-trabalho-em-espaco-confinado-nr-33-trabalhador-e-vigia-c-43941529.html": {
 "cidades": [
-"Tibagi",
 "Luiziana",
 "Guarapuava",
 "Jaguariaíva"
@@ -65617,7 +65624,7 @@
 "emprego"
 ],
 "titulo": "Turismo Pedagógico",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-15"
 },
 "curso-turismo-religioso-c-754a4cd8.html": {
 "cidades": [

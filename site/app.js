@@ -2771,6 +2771,9 @@
     function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
     var entradaMais = null; // celular: números, data, «Ver todos» e prazos, depois dos filtros (16/12/2026)
     function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (entradaMais) entradaMais.hidden = true; if (caixaFiltros) caixaFiltros.classList.remove("na-entrada"); if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
+    // a caixa vem visível no HTML (16/12/2026); com uma escolha no endereço, fica escondida (o cursos.html já a esconde
+    // antes do primeiro desenho com a marca «cursos-com-escolha»)
+    if (!semEscolha && entrada) entrada.hidden = true;
     if (semEscolha && entrada) {
       entrada.hidden = false;
       mostrarFraseTopo(false);
@@ -2907,6 +2910,13 @@
       });
       el("entrada-tudo").addEventListener("click", function () { medir("entrada_busca", { escolha: "tudo" }); sairDaEntrada(); carregarCursos(); });
       var formFrase = el("entrada-frase");
+      // ?frase=0: a entrada antiga (passos numerados, sem a caixa da frase); o HTML vem já com a da frase (16/12/2026)
+      if (formFrase && !FRASE_ATIVA) {
+        formFrase.hidden = true;
+        if (el("entrada-guia")) el("entrada-guia").hidden = true;
+        var passosAntigos = entrada.querySelector(".entrada-passos");
+        if (passosAntigos) passosAntigos.hidden = false;
+      }
       if (formFrase && FRASE_ATIVA) {
         formFrase.hidden = false;
         // com a frase, a entrada fica: frase que orienta, caixa da frase, números do dia, «Ver todos» e os prazos;

@@ -552,3 +552,19 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 @media (max-width: 63.99rem) {
   .filtros-caixa.na-entrada > summary { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; border: 0; margin: 0; }
 }
+
+/* A caixa da busca vem pronta no HTML, antes dos filtros (16/12/2026; ver cursos.html). Com uma escolha no endereço não
+   aparece. No computador, a grade põe-na na coluna da direita, por cima dos resultados; a linha de cima é «auto» e a de
+   baixo «1fr», para a coluna dos filtros (que ocupa as duas) não abrir espaço por cima da lista quando a caixa some. */
+html.cursos-com-escolha #cursos-entrada { display: none; }
+@media (min-width: 64rem) {
+  .cursos-grade { grid-template-rows: auto 1fr; }
+  .cursos-grade > .entrada-busca { grid-column: 2; grid-row: 1; }
+  .cursos-grade > .cursos-lado { grid-column: 1; grid-row: 1 / span 2; }
+  .cursos-grade > .cursos-resultados { grid-column: 2; grid-row: 2; }
+}
+/* celular: até o app.js levar os números, a data e «Ver todos» para depois dos filtros, eles não aparecem */
+@media (max-width: 63.99rem) {
+  html.cursos-esperando #cursos-entrada .entrada-numeros, html.cursos-esperando #cursos-entrada .entrada-data,
+  html.cursos-esperando #cursos-entrada .entrada-tudo { display: none; }
+}

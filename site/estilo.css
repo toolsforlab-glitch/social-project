@@ -514,3 +514,28 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 .acessos-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 .4rem; }
 .acessos-links .filtro-chip { display: inline-block; padding: .3rem .75rem; border: 1px solid var(--pedra); border-radius: 999px; text-decoration: none; background: #fff; }
 .acessos-links .filtro-chip:hover { border-color: var(--anil); }
+
+/* Celular (16/12/2026, pedido do responsável: «muito blá-blá até chegar à busca»): o menu vira um botão,
+   a introdução fica numa linha, o título e a frase repetidos do quadro da busca saem e a data desce para baixo da busca. */
+.menu-botao { display: none; }
+.so-estreito { display: none; }
+@media (max-width: 39.99rem) {
+  .so-amplo { display: none; }
+  .so-estreito { display: inline; }
+  p.so-estreito { display: block; }
+  .topo .dentro { padding-top: .6rem; padding-bottom: .6rem; }
+  .menu-botao { display: inline-flex; align-items: center; gap: .35rem; font: inherit; font-weight: 700; color: var(--anil); background: #fff;
+    border: 2px solid var(--anil); border-radius: var(--raio); padding: .45rem .9rem; min-height: 2.75rem; cursor: pointer; }
+  .menu-botao::after { content: "▾"; }
+  .menu-botao[aria-expanded="true"]::after { content: "▴"; }
+  .menu { display: none; flex-basis: 100%; flex-direction: column; gap: 0; }
+  .menu.aberto { display: flex; }
+  .menu a { padding: .65rem 0; border-top: 1px solid var(--pedra); border-bottom: 0; align-self: stretch; }
+  .menu a[aria-current="page"] { border-bottom: 0; }
+  main.dentro { padding-top: 1.1rem; }
+  #entrada-titulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .entrada-guia { display: none !important; }
+  .entrada-busca { padding: .75rem .8rem; }
+  .entrada-frase { padding: .85rem .9rem; }
+  .entrada-data { margin: 0 0 1rem; font-size: .92rem; }
+}

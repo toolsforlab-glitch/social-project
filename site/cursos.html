@@ -1,5 +1,6 @@
 <h1>Cursos e oficinas gratuitos</h1>
-<p>Cursos, oficinas, workshops e minicursos sem custo, on-line ou presenciais.<br>Última atualização: {{ATUALIZADO}}.</p>
+<!-- celular (16/12/2026, pedido do responsável: muito texto antes da busca): uma linha só; a data desce para baixo da busca -->
+<p><span class="so-amplo">Cursos, oficinas, workshops e minicursos sem custo, on-line ou presenciais.<br>Última atualização: {{ATUALIZADO}}.</span><span class="so-estreito">On-line ou presenciais, em todo o Brasil.</span></p>
 {{PARCEIROS}}
 
 <div class="cursos-grade">
@@ -74,12 +75,13 @@
   <form class="entrada-frase" id="entrada-frase" hidden>
     <label for="entrada-frase-texto">O que você procura?</label>
     <div class="entrada-frase-linha">
-      <input type="search" id="entrada-frase-texto" maxlength="120" placeholder="Ex.: curso de informática de noite em Salvador">
+      <input type="search" id="entrada-frase-texto" maxlength="120" placeholder="Ex.: informática à noite">
       <button type="submit" class="botao">Buscar</button>
     </div>
-    <p class="discreto">Diga do seu jeito: o que quer aprender, a cidade, o horário, a sua idade. Por exemplo: «costura perto de Porto Alegre» ou «tenho 16 anos e moro em Fortaleza».</p>
+    <p class="discreto">Diga do seu jeito: o que quer aprender, a cidade, o horário, a sua idade. Por exemplo: «costura perto de Porto Alegre» ou «tenho 16 anos e moro em Fortaleza».<span class="so-estreito"> Ou escolha nos filtros, mais abaixo, em «Mudar a busca».</span></p>
   </form>
   <p class="entrada-lugar" id="entrada-lugar" hidden></p>
+  <p class="discreto entrada-data so-estreito">Última atualização: {{ATUALIZADO}}.</p>
   <ol class="entrada-passos">
     <li><strong>Diga onde você está.</strong>
       <label class="invisivel" for="entrada-onde">Estado</label>
@@ -102,7 +104,7 @@
 <form class="entrada-frase frase-topo" id="frase-topo" hidden>
   <label for="frase-topo-texto">O que você procura?</label>
   <div class="entrada-frase-linha">
-    <input type="search" id="frase-topo-texto" maxlength="120" placeholder="Ex.: curso de informática de noite em Salvador">
+    <input type="search" id="frase-topo-texto" maxlength="120" placeholder="Ex.: informática à noite">
     <button type="submit" class="botao">Buscar</button>
   </div>
 </form>

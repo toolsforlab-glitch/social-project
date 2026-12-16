@@ -338,6 +338,20 @@
     return { atualizado: d.atualizado, cursos: d.cursos };
   }
   function el(id) { return document.getElementById(id); }
+
+  // celular: o botão «Menu» abre e fecha os links do topo (16/12/2026)
+  (function () {
+    var botao = el("menu-botao"), menu = el("menu-principal");
+    if (!botao || !menu) return;
+    botao.addEventListener("click", function () {
+      var abrir = botao.getAttribute("aria-expanded") !== "true";
+      botao.setAttribute("aria-expanded", abrir ? "true" : "false");
+      menu.classList.toggle("aberto", abrir);
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && menu.classList.contains("aberto")) { menu.classList.remove("aberto"); botao.setAttribute("aria-expanded", "false"); botao.focus(); }
+    });
+  })();
   // O dia muda à meia-noite de Brasília, não à meia-noite do relógio de quem abre o site (pedido do responsável, 28/11/2026)
   // 4/12/2026: o formatador e o resultado ficam guardados um minuto. Criar um Intl.DateTimeFormat a cada chamada
   // (milhares por página da lista, uma por curso e por turma) ocupava ~90% do tempo de desenhar a lista.

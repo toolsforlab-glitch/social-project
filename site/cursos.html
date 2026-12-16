@@ -3,6 +3,9 @@
 <p><span class="so-amplo">Cursos, oficinas, workshops e minicursos sem custo, on-line ou presenciais.<br>Última atualização: {{ATUALIZADO}}.</span><span class="so-estreito">On-line ou presenciais, em todo o Brasil.</span></p>
 {{PARCEIROS}}
 
+<!-- celular (16/12/2026): os filtros esperam a caixa da busca subir para cima deles, senão a tela pula (CLS 0,496 no PageSpeed).
+     O app.js tira a espera; se ele falhar, a espera acaba sozinha em 8 segundos. -->
+<script>document.documentElement.classList.add("cursos-esperando");setTimeout(function(){document.documentElement.classList.remove("cursos-esperando")},8000);</script>
 <div class="cursos-grade">
 <aside class="cursos-lado" aria-label="Filtros">
 <details class="filtros-caixa" id="cursos-filtros-caixa" open>

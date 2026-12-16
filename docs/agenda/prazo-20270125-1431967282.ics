@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1431967282@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Serviços de beleza: depilação
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e117272e-4f5c-4416-8809-6388f60bd0dc?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-b3e33b7c-6302-4da6-b47e-b5b74e0a2d27
+URL:https://cotec.go.gov.br/curso/e117272e-4f5c-4416-8809-6388f60bd0dc?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-b3e33b7c-6302-4da6-b47e-b5b74e0a2d27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: depilação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

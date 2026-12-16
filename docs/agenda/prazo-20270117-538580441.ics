@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-538580441@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Costura de roupas infantis
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/40cffa5f-4a33-4118-98c2-ab0a76199992?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-356ebaac-a410-4b25-907c-67c9948957ab
+URL:https://cotec.go.gov.br/curso/40cffa5f-4a33-4118-98c2-ab0a76199992?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-356ebaac-a410-4b25-907c-67c9948957ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura de roupas infantis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1693249748@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Oratória
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Uruaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-ac5730bc-863b-4b03-bbe3-2c25bedbb664
+URL:https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-ac5730bc-863b-4b03-bbe3-2c25bedbb664
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270216-1809832558@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Último dia de inscrição: Serviços de beleza: depilação
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Caldas Novas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e117272e-4f5c-4416-8809-6388f60bd0dc?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-7e3fa7d2-af37-446e-af0f-85b769441bb7
+URL:https://cotec.go.gov.br/curso/e117272e-4f5c-4416-8809-6388f60bd0dc?cidade=edcc4ddc-6948-4695-88eb-9ca3af5c8807#turma-7e3fa7d2-af37-446e-af0f-85b769441bb7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: depilação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

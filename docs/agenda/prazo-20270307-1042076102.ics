@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-1042076102@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Confeitaria com amor
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Doverlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0f5ee346-4ee9-40ab-8307-742be8bdd200?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-41782182-a8fb-4e5b-b96e-55273621f774
+URL:https://cotec.go.gov.br/curso/0f5ee346-4ee9-40ab-8307-742be8bdd200?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-41782182-a8fb-4e5b-b96e-55273621f774
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria com amor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

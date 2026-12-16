@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-174115220@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Porangatu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=39cdea7d-04a6-49f4-9654-b628aa723c87#turma-3352030c-2d2b-49ec-a39f-80b8b34edd94
+URL:https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=39cdea7d-04a6-49f4-9654-b628aa723c87#turma-3352030c-2d2b-49ec-a39f-80b8b34edd94
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

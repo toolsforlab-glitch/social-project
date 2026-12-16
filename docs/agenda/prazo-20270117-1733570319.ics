@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1733570319@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Culinária: marmita fitness
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Doverlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/ee81c4ca-816d-4670-9a1e-e5c0ecfd014a?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-8eb49cfc-3c9b-45f3-bf78-33670a3c1cd3
+URL:https://cotec.go.gov.br/curso/ee81c4ca-816d-4670-9a1e-e5c0ecfd014a?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-8eb49cfc-3c9b-45f3-bf78-33670a3c1cd3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: marmita fitness
+END:VALARM
+END:VEVENT
+END:VCALENDAR

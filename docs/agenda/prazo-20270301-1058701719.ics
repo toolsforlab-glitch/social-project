@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270301-1058701719@cursos-gratuitos
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Águas Lindas de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=f79eed3e-d6e2-4c1b-be39-847aadcc33ae#turma-56433d78-7064-4d02-82ba-58a3464b9554
+URL:https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=f79eed3e-d6e2-4c1b-be39-847aadcc33ae#turma-56433d78-7064-4d02-82ba-58a3464b9554
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-635668731@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Costura criativa: confecção de brindes têxteis
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Formosa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/15759a6d-d11f-4182-bd4d-934b47ec2c49?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-392dfe4a-0ca2-4430-87f4-ca3ef73e120f
+URL:https://cotec.go.gov.br/curso/15759a6d-d11f-4182-bd4d-934b47ec2c49?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-392dfe4a-0ca2-4430-87f4-ca3ef73e120f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: confecção de brindes têxteis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

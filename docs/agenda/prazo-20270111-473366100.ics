@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-473366100@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Minaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-16df2f00-26d2-4c7d-a862-59c6e12cb21b
+URL:https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-16df2f00-26d2-4c7d-a862-59c6e12cb21b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+END:VALARM
+END:VEVENT
+END:VCALENDAR

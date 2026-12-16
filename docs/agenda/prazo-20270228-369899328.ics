@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-369899328@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Prática supervisionada da operação de empilhadeira
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c7af36ed-1f32-4964-a7eb-ad32a0a5f8e1?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-572600ba-951d-4721-b57a-c047ff8d1c5e
+URL:https://cotec.go.gov.br/curso/c7af36ed-1f32-4964-a7eb-ad32a0a5f8e1?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-572600ba-951d-4721-b57a-c047ff8d1c5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Prática supervisionada da operação de empilhadeira
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-845683785@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Técnicas de recepção e atendimento ao cliente
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Uruaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c0100c42-7fcd-4a1e-a549-ed1cdc6014cb?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-2ae9dfe8-96df-4eed-9853-59a856e6436a
+URL:https://cotec.go.gov.br/curso/c0100c42-7fcd-4a1e-a549-ed1cdc6014cb?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-2ae9dfe8-96df-4eed-9853-59a856e6436a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de recepção e atendimento ao cliente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

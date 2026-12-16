@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-804027651@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Produção de conteúdos digitais
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/5e25ef1b-4eb0-473c-b2b2-7ed6ad485dd3?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-9acce476-c0fb-4799-8db2-f4a7e155bce9
+URL:https://cotec.go.gov.br/curso/5e25ef1b-4eb0-473c-b2b2-7ed6ad485dd3?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-9acce476-c0fb-4799-8db2-f4a7e155bce9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Produção de conteúdos digitais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

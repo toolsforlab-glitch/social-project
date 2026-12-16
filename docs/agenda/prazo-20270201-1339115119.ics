@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-1339115119@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-ff1d75ff-a528-4356-89fb-4059c345c282
+URL:https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-ff1d75ff-a528-4356-89fb-4059c345c282
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270127-1668929148@cursos-gratuitos
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Último dia de inscrição: Culinária: cozinha goiana
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Águas Lindas de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c97199ea-40d8-48a5-bfd8-bdf581a72a55?cidade=f79eed3e-d6e2-4c1b-be39-847aadcc33ae#turma-609ceffd-5615-438e-bbdd-39d83126a885
+URL:https://cotec.go.gov.br/curso/c97199ea-40d8-48a5-bfd8-bdf581a72a55?cidade=f79eed3e-d6e2-4c1b-be39-847aadcc33ae#turma-609ceffd-5615-438e-bbdd-39d83126a885
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: cozinha goiana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

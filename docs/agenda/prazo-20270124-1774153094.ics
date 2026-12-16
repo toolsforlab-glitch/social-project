@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1774153094@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Marketing e mídias para pequenos negócios
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Minaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fa82aecc-9095-4961-a129-584ace055c1d?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-b1a5b01d-01e0-4c21-9545-e7526da4bcb8
+URL:https://cotec.go.gov.br/curso/fa82aecc-9095-4961-a129-584ace055c1d?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-b1a5b01d-01e0-4c21-9545-e7526da4bcb8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing e mídias para pequenos negócios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

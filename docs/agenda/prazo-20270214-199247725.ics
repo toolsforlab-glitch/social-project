@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-199247725@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Minaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-8025a86f-3f8c-4c3a-b13a-927ff26e6dd9
+URL:https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-8025a86f-3f8c-4c3a-b13a-927ff26e6dd9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

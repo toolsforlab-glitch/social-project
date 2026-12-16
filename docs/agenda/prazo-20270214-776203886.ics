@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-776203886@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Noções de auxiliar pedagógico
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Formosa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e1c91fb7-7394-464c-81c5-1086c4df0512?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-90191937-6108-484a-8eef-88902d7cc9da
+URL:https://cotec.go.gov.br/curso/e1c91fb7-7394-464c-81c5-1086c4df0512?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-90191937-6108-484a-8eef-88902d7cc9da
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Noções de auxiliar pedagógico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

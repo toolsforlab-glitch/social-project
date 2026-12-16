@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1481278021@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-08ec9847-df3e-4afc-b049-da31554eb822
+URL:https://cotec.go.gov.br/curso/85937a23-99d0-417c-be3c-e2d5d34671e4?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-08ec9847-df3e-4afc-b049-da31554eb822
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista: noções básicas e aplicações intermediárias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

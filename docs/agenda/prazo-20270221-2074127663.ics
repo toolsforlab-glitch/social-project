@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-2074127663@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Serviços de beleza: extensão de cílios
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Pires do Rio. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=e488e7c7-0566-449d-a0b3-21f8040021d2#turma-85dbe98a-c192-4471-bb9e-d5a2e19895b1
+URL:https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=e488e7c7-0566-449d-a0b3-21f8040021d2#turma-85dbe98a-c192-4471-bb9e-d5a2e19895b1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: extensão de cílios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

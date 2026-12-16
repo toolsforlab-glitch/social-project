@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270215-316586748@cursos-gratuitos
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Último dia de inscrição: Oratória
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-dffda7f3-7e56-4410-82b9-b310f6ab9570
+URL:https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-dffda7f3-7e56-4410-82b9-b310f6ab9570
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória
+END:VALARM
+END:VEVENT
+END:VCALENDAR

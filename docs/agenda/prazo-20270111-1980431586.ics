@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1980431586@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Aplicações básicas de inteligência artificial
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/50dda981-5a2f-4321-bbd4-1ed8dec66b8f?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-c1d6e0bc-96dd-4ad4-a5e1-cd232540e936
+URL:https://cotec.go.gov.br/curso/50dda981-5a2f-4321-bbd4-1ed8dec66b8f?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-c1d6e0bc-96dd-4ad4-a5e1-cd232540e936
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aplicações básicas de inteligência artificial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

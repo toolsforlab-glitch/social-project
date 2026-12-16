@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-665216003@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Serviços de beleza: extensão de cílios
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, São Miguel do Araguaia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=2b5fa9cc-f591-498d-a829-c6f7f1705fca#turma-432afdd8-7aca-460e-8aeb-95bd8887a937
+URL:https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=2b5fa9cc-f591-498d-a829-c6f7f1705fca#turma-432afdd8-7aca-460e-8aeb-95bd8887a937
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: extensão de cílios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

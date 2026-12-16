@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-96778700@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Auxiliar pedagógico
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Uruaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-0e42644f-a901-4e48-8c46-fee653948cb9
+URL:https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-0e42644f-a901-4e48-8c46-fee653948cb9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar pedagógico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

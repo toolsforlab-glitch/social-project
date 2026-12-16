@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-489455001@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Saboaria e velas aromáticas
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/86a3d746-e3c2-43e4-9df4-0ce7bf1713ec?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-8d543c69-9dbe-443e-b3dc-3876d894dc72
+URL:https://cotec.go.gov.br/curso/86a3d746-e3c2-43e4-9df4-0ce7bf1713ec?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-8d543c69-9dbe-443e-b3dc-3876d894dc72
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Saboaria e velas aromáticas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

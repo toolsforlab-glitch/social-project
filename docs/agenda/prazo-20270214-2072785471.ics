@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-2072785471@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Marketing digital
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Doverlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fe6bd796-7fd1-4bdc-aa76-b5c863489d27?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-afb658df-4b04-4c30-9f98-04c526565e66
+URL:https://cotec.go.gov.br/curso/fe6bd796-7fd1-4bdc-aa76-b5c863489d27?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-afb658df-4b04-4c30-9f98-04c526565e66
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Marketing digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

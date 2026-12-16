@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1416687204@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Auxiliar administrativo
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Minaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-185bd349-71a2-41e5-8081-31ce57ba999a
+URL:https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=74a68e58-e312-4f9b-b993-d96bb755d219#turma-185bd349-71a2-41e5-8081-31ce57ba999a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

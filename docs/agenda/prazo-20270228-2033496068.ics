@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-2033496068@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Massagem e drenagem básica
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Doverlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/dd3dbede-cc37-438f-95c2-50850ad73653?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-867491a7-5238-416b-b83c-ed3876b97c1d
+URL:https://cotec.go.gov.br/curso/dd3dbede-cc37-438f-95c2-50850ad73653?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-867491a7-5238-416b-b83c-ed3876b97c1d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Massagem e drenagem básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

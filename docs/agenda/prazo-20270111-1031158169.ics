@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1031158169@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Eletricista: instalador predial de baixa tensão
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fc372c17-5322-4172-9726-c65f03bdec3d?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-3677a685-7bb1-47f8-a7da-01c249e79a9f
+URL:https://cotec.go.gov.br/curso/fc372c17-5322-4172-9726-c65f03bdec3d?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-3677a685-7bb1-47f8-a7da-01c249e79a9f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista: instalador predial de baixa tensão
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-665410680@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Serviços de beleza: manicure e pedicure
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-5d65e43d-62f1-42de-a29e-71af347ae41f
+URL:https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-5d65e43d-62f1-42de-a29e-71af347ae41f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

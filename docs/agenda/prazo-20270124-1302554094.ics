@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1302554094@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Serviços de beleza: limpeza de pele
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Doverlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-7dd5b1df-97df-4454-9926-b553b04d8249
+URL:https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=34516cd9-d160-4bd6-b609-83357edda45e#turma-7dd5b1df-97df-4454-9926-b553b04d8249
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: limpeza de pele
+END:VALARM
+END:VEVENT
+END:VCALENDAR

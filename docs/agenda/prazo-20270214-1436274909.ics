@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1436274909@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Assistente em manejo de adubação e forragicultura
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/96b6754b-846c-40f7-859e-f5292f4792c5?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-877412c0-dfe3-4576-9960-8bbcff83fe9a
+URL:https://cotec.go.gov.br/curso/96b6754b-846c-40f7-859e-f5292f4792c5?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-877412c0-dfe3-4576-9960-8bbcff83fe9a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente em manejo de adubação e forragicultura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

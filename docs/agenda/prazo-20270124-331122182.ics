@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-331122182@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Culinária: tortas salgadas
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Palestina de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a1192cc2-2c84-48fa-9508-b37039ee178c?cidade=4c1c1694-b5cf-4fba-b71d-da4f528f4233#turma-3ecce398-f27b-402e-8481-c766cdbbdb3e
+URL:https://cotec.go.gov.br/curso/a1192cc2-2c84-48fa-9508-b37039ee178c?cidade=4c1c1694-b5cf-4fba-b71d-da4f528f4233#turma-3ecce398-f27b-402e-8481-c766cdbbdb3e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: tortas salgadas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

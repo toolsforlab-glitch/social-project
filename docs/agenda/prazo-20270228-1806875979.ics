@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1806875979@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Serviços de beleza: limpeza de pele
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Mineiros. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-a7852b01-5e4d-43fd-8855-530c0fd9d0f9
+URL:https://cotec.go.gov.br/curso/c010d7de-c738-454d-802e-1e80a11376f9?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-a7852b01-5e4d-43fd-8855-530c0fd9d0f9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: limpeza de pele
+END:VALARM
+END:VEVENT
+END:VCALENDAR

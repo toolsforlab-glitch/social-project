@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1009344587@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Maquiagem profissional: pele madura
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Lagoa Santa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89355471-adcf-4296-b79b-711671ff5a05?cidade=e05dd9f4-d69f-4db4-925e-1b5c192b040e#turma-da4b64c2-d62f-4e6d-8949-dc42b2179b6e
+URL:https://cotec.go.gov.br/curso/89355471-adcf-4296-b79b-711671ff5a05?cidade=e05dd9f4-d69f-4db4-925e-1b5c192b040e#turma-da4b64c2-d62f-4e6d-8949-dc42b2179b6e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiagem profissional: pele madura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

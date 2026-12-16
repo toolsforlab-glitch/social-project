@@ -2769,7 +2769,8 @@
     // os filtros só aparecem agora, já abaixo da caixa da busca (ver «cursos-esperando» em cursos.html, 16/12/2026)
     document.documentElement.classList.remove("cursos-esperando");
     function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
-    function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
+    var entradaMais = null; // celular: números, data, «Ver todos» e prazos, depois dos filtros (16/12/2026)
+    function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (entradaMais) entradaMais.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {
       entrada.hidden = false;
       mostrarFraseTopo(false);
@@ -2901,6 +2902,21 @@
         if (passos) passos.hidden = true;
         var numerosEntrada = el("entrada-numeros");
         if (numerosEntrada) { numerosEntrada.classList.add("entrada-numeros-baixo"); var depoisDe = el("entrada-lugar") || formFrase; depoisDe.parentNode.insertBefore(numerosEntrada, depoisDe.nextSibling); }
+        // celular (16/12/2026, pedido do responsável): no quadro ficam só a frase e o atalho do lugar; os filtros («Mudar a
+        // busca») vêm logo a seguir, e os números do dia, a data, «Ver todos os cursos do país» e os prazos descem para
+        // depois deles. Tudo antes de a página ser desenhada (os filtros ainda esperam, ver «cursos-esperando»).
+        if (window.matchMedia && !window.matchMedia("(min-width: 64rem)").matches) {
+          var ladoMais = document.querySelector(".cursos-lado");
+          if (ladoMais) {
+            entradaMais = document.createElement("section");
+            entradaMais.className = "entrada-busca entrada-mais";
+            entradaMais.id = "entrada-mais";
+            entradaMais.setAttribute("aria-label", "Números do dia e inscrições que terminam em breve");
+            [numerosEntrada, entrada.querySelector(".entrada-data"), el("entrada-tudo") && el("entrada-tudo").parentNode, el("entrada-buscas"), el("entrada-terminam")]
+              .forEach(function (n) { if (n) entradaMais.appendChild(n); });
+            ladoMais.parentNode.insertBefore(entradaMais, ladoMais.nextSibling);
+          }
+        }
         formFrase.addEventListener("submit", function (ev) {
           ev.preventDefault();
           medir("entrada_busca", { escolha: "frase" });

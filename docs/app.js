@@ -2770,7 +2770,7 @@
     document.documentElement.classList.remove("cursos-esperando");
     function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
     var entradaMais = null; // celular: números, data, «Ver todos» e prazos, depois dos filtros (16/12/2026)
-    function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (entradaMais) entradaMais.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
+    function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (entradaMais) entradaMais.hidden = true; if (caixaFiltros) caixaFiltros.classList.remove("na-entrada"); if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {
       entrada.hidden = false;
       mostrarFraseTopo(false);
@@ -2778,6 +2778,9 @@
       if (caixaPerfil) caixaPerfil.hidden = true;
       // no celular, a caixa de filtros já vem aberta na entrada (pedido do responsável, 1/12/2026: evita um clique)
       if (caixaFiltros) { caixaFiltros.open = true; caixaFiltros.classList.remove("flutuante"); document.body.classList.remove("tem-orelha"); }
+      // celular (16/12/2026, pedido do responsável): na entrada o botão «Mudar a busca» não faz falta (os filtros já vêm
+      // abertos) e fica só para leitores de tela; volta, flutuante, depois da primeira busca (sairDaEntrada)
+      if (caixaFiltros) caixaFiltros.classList.add("na-entrada");
       var selEntrada = el("entrada-onde");
       var estadosEntrada = (site.locais || []).filter(function (l) { return /^BR-/.test(l.id); })
         .map(function (l) { return { id: l.id, nome: String(l.rotulo || l.id).replace(/^Brasil\s*[–-]\s*/, "") }; })

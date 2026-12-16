@@ -81,8 +81,9 @@
       <input type="search" id="entrada-frase-texto" maxlength="120" placeholder="Ex.: informática à noite">
       <button type="submit" class="botao">Buscar</button>
     </div>
-    <!-- celular (16/12/2026, pedido do responsável): texto curto, para «Mudar a busca» caber na primeira tela -->
-    <p class="discreto"><span class="so-amplo">Diga do seu jeito: o que quer aprender, a cidade, o horário, a sua idade. Por exemplo: «costura perto de Porto Alegre» ou «tenho 16 anos e moro em Fortaleza».</span><span class="so-estreito">Diga do seu jeito. Ex.: «costura perto de Porto Alegre».</span></p>
+    <!-- celular (16/12/2026, pedido do responsável): texto curto, para «Mudar a busca» caber na primeira tela.
+         O exemplo (frase-exemplo) muda para a capital do estado da pessoa: exemplos em resumo-busca.json (exemplos_frase em construir_site.py) -->
+    <p class="discreto"><span class="so-amplo">Diga do seu jeito: o que quer aprender, a cidade, o horário, a sua idade. Por exemplo: «<span class="frase-exemplo">informática perto de São Paulo</span>» ou «tenho 16 anos e moro em Fortaleza».</span><span class="so-estreito">Diga do seu jeito. Ex.: «<span class="frase-exemplo">informática perto de São Paulo</span>».</span></p>
   </form>
   <p class="entrada-lugar" id="entrada-lugar" hidden></p>
   <p class="discreto entrada-data so-estreito">Última atualização: {{ATUALIZADO}}.</p>

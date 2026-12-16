@@ -446,8 +446,50 @@ def gravar_resumo_busca(cursos, atualizado):
         dia = (d0 + datetime.timedelta(days=k)).isoformat()
         r = resumo_em(dia)
         out["dias"][dia] = r
+    out["exemplos"] = exemplos_frase(cursos, hoje)
     with open(caminho("docs", "dados", "resumo-busca.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
+# Exemplo da busca por frase pelo estado da pessoa (16/12/2026, pedido do responsável): «Ex.: «informática perto de
+# Porto Alegre»». Frase sempre do mesmo molde, só com palavras desta lista e a capital da tabela (sem texto tirado
+# dos cursos, para nunca sair uma frase mal montada), e só se houver hoje um curso presencial aberto na capital com a
+# palavra no título (a busca acha-o). Sem nenhum, o estado fica sem exemplo e a página mostra o exemplo geral.
+CAPITAIS_FRASE = {"BR-AC": "Rio Branco", "BR-AL": "Maceió", "BR-AP": "Macapá", "BR-AM": "Manaus", "BR-BA": "Salvador",
+                  "BR-CE": "Fortaleza", "BR-DF": "Brasília", "BR-ES": "Vitória", "BR-GO": "Goiânia", "BR-MA": "São Luís",
+                  "BR-MT": "Cuiabá", "BR-MS": "Campo Grande", "BR-MG": "Belo Horizonte", "BR-PA": "Belém",
+                  "BR-PB": "João Pessoa", "BR-PR": "Curitiba", "BR-PE": "Recife", "BR-PI": "Teresina",
+                  "BR-RJ": "Rio de Janeiro", "BR-RN": "Natal", "BR-RS": "Porto Alegre", "BR-RO": "Porto Velho",
+                  "BR-RR": "Boa Vista", "BR-SC": "Florianópolis", "BR-SP": "São Paulo", "BR-SE": "Aracaju", "BR-TO": "Palmas"}
+PALAVRAS_FRASE = ["informática", "costura", "cozinha", "confeitaria", "eletricista", "inglês", "excel", "maquiagem",
+                  "panificação", "padeiro", "garçom", "administração", "logística", "barbeiro", "manicure", "soldador"]
+
+
+def exemplos_frase(cursos, hoje):
+    import unicodedata
+
+    def norm(t):
+        t = unicodedata.normalize("NFD", str(t or "").lower())
+        return " " + re.sub(r"[^a-z0-9]+", " ", "".join(ch for ch in t if unicodedata.category(ch) != "Mn")) + " "
+
+    vis = [c for c in cursos if not c.get("so_futuro") and c.get("modalidade") != "online"]
+    out = {}
+    for uf, cap in CAPITAIS_FRASE.items():
+        na_capital = [c for c in vis if c.get("local") == uf and (uf == "BR-DF" or norm(cap).strip() in
+                      [norm(x).strip() for x in paginas_lugar.cidades_do_curso(c, hoje)])
+                      and str(c.get("inscricoes_ate") or "9999") >= hoje]
+        titulos = [norm(c.get("titulo")) for c in na_capital]
+        for palavra in PALAVRAS_FRASE:
+            frase = palavra + (" perto do " if cap == "Rio de Janeiro" else " perto de ") + cap
+            if len("Diga do seu jeito. Ex.: «" + frase + "».") > 62:
+                continue
+            if any(norm(palavra) in t for t in titulos):
+                out[uf] = frase
+                break
+    # para quem não tem estado conhecido: o de São Paulo (o mesmo que está escrito em cursos.html), ou o primeiro que houver
+    if out:
+        out["geral"] = out.get("BR-SP") or next(iter(out.values()))
+    return out
 
 
 def _resumo_busca(cursos, h):

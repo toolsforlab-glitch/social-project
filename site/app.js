@@ -2789,7 +2789,17 @@
       // (último lugar buscado neste aparelho ou estado aproximado pelo endereço de internet), os do estado primeiro e depois
       // os on-line; sem estado, só os on-line. Até 5; o bloco some se não houver nenhum.
       var ufPessoa = "", listaTerminam = null;
+      // exemplo da frase pela capital do estado da pessoa (16/12/2026, pedido do responsável); frases prontas e conferidas
+      // na montagem do site (exemplos_frase em construir_site.py), aqui só se escolhe qual mostrar
+      var exemplosFrase = null;
+      var mostrarExemplo = function () {
+        if (!exemplosFrase) return;
+        var ex = (ufPessoa && exemplosFrase[ufPessoa]) || exemplosFrase.geral;
+        if (typeof ex !== "string" || !ex) return;
+        Array.prototype.forEach.call(document.querySelectorAll(".frase-exemplo"), function (s) { if (s.textContent !== ex) s.textContent = ex; });
+      };
       var desenharTerminam = function () {
+        mostrarExemplo();
         var caixaT = el("entrada-terminam");
         if (!caixaT || listaTerminam === null) return;
         var doEstado = ufPessoa ? listaTerminam.filter(function (t) { return t[3] === ufPessoa; }) : [];
@@ -2826,6 +2836,7 @@
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";
         }
         // «Inscrições que terminam em breve» (antes na página inicial antiga; 1/12/2026): [título, lugar, prazo, onde, âncora]
+        exemplosFrase = (r && r.exemplos) || null;
         listaTerminam = ((r && r.terminam) || []).filter(function (t) { var n = diasAte(t[2]); return n !== null && n >= 0; });
         desenharTerminam();
       };

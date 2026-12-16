@@ -2766,6 +2766,8 @@
       var ladoFiltros = document.querySelector(".cursos-lado");
       if (ladoFiltros) [entrada, fraseTopo].forEach(function (e) { if (e) ladoFiltros.parentNode.insertBefore(e, ladoFiltros); });
     }
+    // os filtros só aparecem agora, já abaixo da caixa da busca (ver «cursos-esperando» em cursos.html, 16/12/2026)
+    document.documentElement.classList.remove("cursos-esperando");
     function mostrarFraseTopo(sim) { if (fraseTopo && FRASE_ATIVA) fraseTopo.hidden = !sim; }
     function sairDaEntrada() { mostrarFraseTopo(true); if (entrada) entrada.hidden = true; if (caixaPerfil) caixaPerfil.hidden = false; rotuloOnde(TODO_BRASIL); flutuarFiltros(); }
     if (semEscolha && entrada) {

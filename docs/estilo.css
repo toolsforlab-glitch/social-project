@@ -539,3 +539,10 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
   .entrada-frase { padding: .85rem .9rem; }
   .entrada-data { margin: 0 0 1rem; font-size: .92rem; }
 }
+
+/* Celular (16/12/2026): até o app.js pôr a caixa da busca acima dos filtros, os filtros ficam escondidos e o espaço
+   fica guardado, para a tela não pular (CLS). */
+@media (max-width: 63.99rem) {
+  html.cursos-esperando .cursos-lado { display: none; }
+  html.cursos-esperando .cursos-grade { min-height: 100vh; }
+}

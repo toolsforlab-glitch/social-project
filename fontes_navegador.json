@@ -165,7 +165,7 @@
    "regiao": "",
    "cidade": "",
    "entidade": "Senac EAD (Programa Senac de Gratuidade)",
-   "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12). 2026-12-12: os 9 cursos com o selo «Inscrições abertas» continuam com períodos já passados (julho e 19 a 28/10/2026) ou sem período na página; nada criado."
+   "nota": "Página nacional com cursos livres e técnicos a distância do PSG; seleção por estado e por ordem de inscrição («classificação obtida pela ordem de inscrição no curso pelo candidato»). O selo «Inscrições abertas» da lista não é fiável: a 27/11/2026 os 6 cursos livres com esse selo tinham o período de inscrição já passado (19 a 28/10/2026 ou julho). Abrir cada curso (a página só mostra o texto depois do JavaScript) e ler «Período de inscrição», «Início do curso» e «As vagas para esse curso estão destinadas somente para…» (estados). Criar o curso só com período em curso; pôr os estados nos requisitos. Os técnicos EAD 2027 fecharam a 16/11/2026 (resultado a 01/12). 2026-12-12: os 9 cursos com o selo «Inscrições abertas» continuam com períodos já passados (julho e 19 a 28/10/2026) ou sem período na página; nada criado. 2026-12-16: os mesmos 9 cursos com «Inscrições abertas», sem períodos novos."
   },
   {
    "nome": "Senac São Paulo – bolsas integrais do Programa Senac de Gratuidade",
@@ -580,7 +580,7 @@
    "entidade": "Senac Distrito Federal (Programa Senac de Gratuidade)",
    "tipo": "lista",
    "url": "https://www.df.senac.br/programa-de-bolsas/",
-   "nota": "Desde 5/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_df.js no Chrome → estado/navegador/senac_df.txt → senac_df_navegador.py, que cria e atualiza as turmas e os cursos). O site recusa o GitHub («AFD - WAF Block»). Não tratar aqui."
+   "nota": "Desde 5/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_df.js no Chrome → estado/navegador/senac_df.txt → senac_df_navegador.py, que cria e atualiza as turmas e os cursos). O site recusa o GitHub («AFD - WAF Block»). Não tratar aqui. 2026-12-16: o PDF V.6 mudou a frase do prazo e o leitor não a reconhece; ver a agenda antes de gravar."
   },
   {
    "nome": "Prefeitura de São Luís – notícias",
@@ -690,7 +690,7 @@
    "regiao": "Pará",
    "cidade": "Belém",
    "entidade": "Instituto Federal do Pará (IFPA)",
-   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita."
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-16: a página inicial só mostra os menus; a lista «Inscrições abertas» não abriu por /inscricoes-abertas."
   },
   {
    "nome": "Prefeitura de Mossoró (cursos gratuitos de qualificação)",
@@ -741,6 +741,16 @@
    "cidade": "",
    "entidade": "SENAI Acre",
    "nota": "Catalogada a 13/12/2026. Cada curso tem página própria com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO, HORÁRIO, «VALOR: GRATUIDADE» e PRÉ-REQUISITOS; inscrição presencial na unidade (Rio Branco: Escola SENAI, Av. Epaminondas Jácome, 1.260; SENAI Hub; Cruzeiro do Sul: Unidade Integrada no Juruá). As outras listas: /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. A 13/12/2026 todos os cursos listados já tinham começado (novembro); a Aprendizagem Industrial 2027 fica de fora (as empresas escolhem os aprendizes). Quando houver cursos novos, vale um leitor por código (as páginas abrem sem JavaScript)."
+  },
+  {
+   "nome": "Fundação Florestan Fernandes – Prefeitura de Diadema (cursos profissionalizantes gratuitos)",
+   "url": "https://florestan.org.br/",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Diadema",
+   "entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+   "nota": "Acrescentada a 16/12/2026 (cobertura T27: Diadema tinha 0 cursos presenciais). Autarquia municipal; dois ciclos por ano (inscrições em janeiro e em junho/julho), só para moradores de Diadema, vaga por ordem de chegada na matrícula presencial. Cada curso tem página própria em /curso/<nome>/ (lista em /wp-json/wp/v2/curso?per_page=100) com carga horária, idade e escolaridade; gratuidade e certificado em /perguntas-frequentes/. Ver o edital de cada ciclo e as notícias da Prefeitura de Diadema. O Programa Jovem Aprendiz fica fora (E13). 37 cursos criados a 16/12/2026. Não foi testado se o GitHub abre o site: se abrir, vale um leitor automático."
   }
  ]
 }

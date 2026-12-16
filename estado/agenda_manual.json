@@ -454,6 +454,30 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site."
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Senac DF: não gravar a leitura do PDF novo (V.6) até o leitor ser corrigido",
+   "tarefa": "O PDF de 15/12/2026 (OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-V.6.pdf) escreve «Inscrições das Bolsas 17 de novembro de 2026 a 10 de janeiro de 2027» e a função cronograma() de scripts/senac_df_navegador.py não aceita o ano no meio: sem prazo, põe todas as turmas como encerradas e os 70 resultados do Senac DF saem do site (aconteceu a 16/12, durante cerca de 10 minutos). Até a expressão ser corrigida (aceitar «(?: de \\d{4})?» depois do mês de início; «Início da convocação para vagas remanescentes» em vez de «Abertura de Vagas Remanescentes»), fazer a leitura no Chrome mas NÃO substituir estado/navegador/senac_df.txt nem disparar senac_df_navegador.py. A leitura de 15/12 serve até 45 dias (MAX_DIAS). Depois da correção, gravar a leitura nova e conferir no registo «inscrições 17/11/2026 a 10/01/2027».",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-16: a leitura de 15/12 foi reposta e os resultados voltaram ao site. Corrigir o script está fora do que a tarefa diária pode alterar: precisa do sim do responsável."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Diadema: edital do 1.º ciclo de 2027 da Fundação Florestan Fernandes (37 cursos)",
+   "tarefa": "Abrir https://florestan.org.br/ no Chrome e ler o edital do 1.º ciclo de 2027 (inscrições de 4 a 24/01, matrícula presencial de 27/01 a 02/02 por ordem de chegada, aulas a 16/02). Completar os 37 cursos criados a 16/12/2026 (Entidade «Fundação Florestan Fernandes (Prefeitura de Diadema)») com dias, horário, turno, vagas, dia da matrícula e documentos pedidos; corrigir o que o edital mudar e ver se o certificado é gratuito.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-16: cursos criados com a notícia da Prefeitura de Diadema (15/12/2026) e as páginas do site da Fundação."
+  },
+  {
+   "data": "2027-03-12",
+   "titulo": "Diadema: novas turmas da Fundação Florestan Fernandes (inscrições de 12/03 a 04/04/2027)",
+   "tarefa": "A notícia da Prefeitura de Diadema de 15/12/2026 diz que, depois do primeiro grupo, abrem de 12/3 a 4/4 as inscrições para novas turmas de Tranças, Extensão de Cílios, Auxiliar Administrativo, Agente de Portaria e Informática Básica. Conferir em https://florestan.org.br/ e atualizar as linhas desses cursos (datas, situação).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
   }
  ]
 }

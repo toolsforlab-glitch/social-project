@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1477732520@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Assistência de Enfermagem com Paciente Ostomizado
+DESCRIPTION:Senac Curitiba - Centro\, Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700179
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700179
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistência de Enfermagem com Paciente Ostomizado
+END:VALARM
+END:VEVENT
+END:VCALENDAR

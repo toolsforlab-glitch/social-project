@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-1174516083@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Informática Básica - Windows e Pacote Office
+DESCRIPTION:Senac Curitiba - Centro\, Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700170
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700170
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática Básica - Windows e Pacote Office
+END:VALARM
+END:VEVENT
+END:VCALENDAR

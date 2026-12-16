@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270305-1195312738@cursos-gratuitos
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Último dia de inscrição: Celebrante de Casamento
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-celebrante-de-casamento#turma-9900393002
+URL:https://www.sp.senac.br/cursos-livres/curso-de-celebrante-de-casamento#turma-9900393002
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Celebrante de Casamento
+END:VALARM
+END:VEVENT
+END:VCALENDAR

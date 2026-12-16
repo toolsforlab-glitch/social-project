@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270305-454418970@cursos-gratuitos
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Último dia de inscrição: Cálculo e Análise de Contas em Serviços de Saúde
+DESCRIPTION:Senac Tiradentes\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-calculo-e-analise-de-contas-em-servicos-de-saude#turma-9900393168
+URL:https://www.sp.senac.br/cursos-livres/curso-de-calculo-e-analise-de-contas-em-servicos-de-saude#turma-9900393168
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cálculo e Análise de Contas em Serviços de Saúde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

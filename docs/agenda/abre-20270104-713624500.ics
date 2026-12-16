@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-713624500@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Alongamento de Unhas
+DESCRIPTION:Diadema. A inscrição abre hoje. Confirme na página oficial: https://florestan.org.br/curso/alongamento-e-design-de-unhas/
+URL:https://florestan.org.br/curso/alongamento-e-design-de-unhas/
+END:VEVENT
+END:VCALENDAR

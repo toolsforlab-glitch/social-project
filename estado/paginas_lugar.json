@@ -507,6 +507,7 @@
   "BR-SP|Castilho": "2026-11-29",
   "BR-SP|Cedral": "2026-11-29",
   "BR-SP|Cruzeiro": "2026-11-29",
+  "BR-SP|Diadema": "2026-12-16",
   "BR-SP|Divinolandia": "2026-11-29",
   "BR-SP|Dourado": "2026-11-29",
   "BR-SP|Dracena": "2026-11-29",
@@ -697,6 +698,7 @@
   "tecnologia|BR-ES": "2026-12-05",
   "tecnologia|BR-PA": "2026-12-12",
   "tecnologia|BR-PR": "2026-12-12",
-  "tecnologia|BR-SE": "2026-12-16"
+  "tecnologia|BR-SE": "2026-12-16",
+  "tecnologia|BR-SP": "2026-12-16"
  }
 }

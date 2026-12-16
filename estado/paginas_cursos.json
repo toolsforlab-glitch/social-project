@@ -1419,6 +1419,22 @@
 "titulo": "Agente de Limpeza e Conservação",
 "ultimo": "2026-12-16"
 },
+"curso-agente-de-portaria-portaria-inteligente-condominios-e-empres-c-419d4a13.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-419d4a13",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Agente de Portaria: Portaria Inteligente; Condomínios e Empresas",
+"ultimo": "2026-12-16"
+},
 "curso-agente-de-producao-e-consumo-sustentaveis-c-fa8a7606.html": {
 "cidades": [
 "Santarém"
@@ -2122,6 +2138,22 @@
 ],
 "titulo": "Alongamento de Unhas",
 "ultimo": "2026-12-01"
+},
+"curso-alongamento-de-unhas-c-d243788c.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-d243788c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Alongamento de Unhas",
+"ultimo": "2026-12-16"
 },
 "curso-alternativas-alimentares-na-avicultura-caipira-c-82014468.html": {
 "cidades": [],
@@ -4859,6 +4891,22 @@
 "titulo": "Assistente Administrativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-16"
 },
+"curso-assistente-contabil-c-964e8a73.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-964e8a73",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Contábil",
+"ultimo": "2026-12-16"
+},
 "curso-assistente-de-arte-c-4a1968d5.html": {
 "cidades": [
 "Americana"
@@ -7197,6 +7245,22 @@
 "titulo": "Auxiliar Administrativo",
 "ultimo": "2026-12-16"
 },
+"curso-auxiliar-administrativo-c-a9bdb815.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-a9bdb815",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar Administrativo",
+"ultimo": "2026-12-16"
+},
 "curso-auxiliar-da-qualidade-em-laboratorios-c-ec4ec657.html": {
 "cidades": [
 "Sertãozinho",
@@ -7455,6 +7519,22 @@
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
 "ultimo": "2026-12-16"
 },
+"curso-auxiliar-de-logistica-estoque-expedicao-e-sistemas-c-0a95826f.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-0a95826f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Logística: Estoque, Expedição e Sistemas",
+"ultimo": "2026-12-16"
+},
 "curso-auxiliar-de-manutencao-eletronica-senai-df-gratuidade-regime-c-6984738f.html": {
 "cidades": [
 "Taguatinga"
@@ -7540,6 +7620,22 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Produção",
+"ultimo": "2026-12-16"
+},
+"curso-auxiliar-de-recursos-humanos-c-94290c7d.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-94290c7d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Recursos Humanos",
 "ultimo": "2026-12-16"
 },
 "curso-auxiliar-de-servicos-contabeis-c-aeb0a4db.html": {
@@ -7949,6 +8045,22 @@
 "temas": [
 "profissao",
 "emprego"
+],
+"titulo": "Barbeiro",
+"ultimo": "2026-12-16"
+},
+"curso-barbeiro-c-37d5a1d9.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-37d5a1d9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
 ],
 "titulo": "Barbeiro",
 "ultimo": "2026-12-16"
@@ -10160,6 +10272,38 @@
 ],
 "titulo": "Cabeleireiro",
 "ultimo": "2026-12-15"
+},
+"curso-cabeleireiro-tecnicas-de-alinhamento-capilar-botox-e-colorac-c-e47cfd8e.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-e47cfd8e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cabeleireiro: Técnicas de Alinhamento Capilar, Botox e Coloração",
+"ultimo": "2026-12-16"
+},
+"curso-cabeleireiro-tecnicas-de-corte-e-escovacao-c-eb4da70e.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-eb4da70e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cabeleireiro: Técnicas de Corte e Escovação",
+"ultimo": "2026-12-16"
 },
 "curso-cacau-plantio-manejo-e-colheita-c-47d2c791.html": {
 "cidades": [
@@ -14481,6 +14625,22 @@
 "titulo": "Controle de Qualidade em Reagentes Imuno-hematológicos",
 "ultimo": "2026-12-16"
 },
+"curso-controle-de-qualidade-na-producao-industrial-c-526b89b2.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-526b89b2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Controle de Qualidade na Produção Industrial",
+"ultimo": "2026-12-16"
+},
 "curso-controle-de-qualidade-no-transporte-do-leite-c-36ba4747.html": {
 "cidades": [
 "Ipumirim"
@@ -15734,6 +15894,22 @@
 "titulo": "Criação de Conteúdo para Mídias Digitais",
 "ultimo": "2026-12-01"
 },
+"curso-criacao-de-games-2d-do-zero-ao-jogo-c-4dd3b9e2.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-4dd3b9e2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"digital"
+],
+"titulo": "Criação de Games 2D – do zero ao jogo",
+"ultimo": "2026-12-16"
+},
 "curso-criacao-de-identidade-visual-e-manual-de-marca-40h-c-75357af5.html": {
 "cidades": [
 "Rio Branco"
@@ -16305,6 +16481,22 @@
 "emprego"
 ],
 "titulo": "Cuidador de Idosos",
+"ultimo": "2026-12-16"
+},
+"curso-cuidador-de-idosos-e-pcd-c-82eddfef.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-82eddfef",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Cuidador de Idosos e PCD",
 "ultimo": "2026-12-16"
 },
 "curso-cuidador-infantil-c-4784c56a.html": {
@@ -18549,6 +18741,22 @@
 "titulo": "Democracia e Lutas Antirracistas",
 "ultimo": "2026-12-16"
 },
+"curso-depilacao-cera-banho-de-lua-e-depilacao-artistica-c-5271a06d.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-5271a06d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Depilação: Cera, Banho de Lua e Depilação Artística",
+"ultimo": "2026-12-16"
+},
 "curso-depilacao-facial-com-linha-c-daa1bbb3.html": {
 "cidades": [
 "São Paulo",
@@ -19849,6 +20057,22 @@
 "titulo": "Design Gráfico com Canva - do Básico ao Avançado",
 "ultimo": "2026-12-09"
 },
+"curso-design-grafico-criacao-de-marcas-c-b3edf30f.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-b3edf30f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Design Gráfico: Criação de Marcas",
+"ultimo": "2026-12-16"
+},
 "curso-design-grafico-criativo-senai-df-gratuidade-regimental-edita-c-d17747e4.html": {
 "cidades": [
 "Brasília",
@@ -20085,6 +20309,22 @@
 "emprego"
 ],
 "titulo": "Designer de Interface Web",
+"ultimo": "2026-12-16"
+},
+"curso-designer-de-sobrancelhas-brow-lamination-henna-mapeamento-e-c-56c7c646.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-56c7c646",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Designer de Sobrancelhas: Brow Lamination, Henna, Mapeamento e Correção",
 "ultimo": "2026-12-16"
 },
 "curso-designer-grafico-de-embalagens-c-12349ce7.html": {
@@ -20684,6 +20924,22 @@
 "titulo": "Do Plano à Entrega | Organize Projetos com Microsoft 365",
 "ultimo": "2026-11-24"
 },
+"curso-doce-arte-trufas-chocolates-e-confeitaria-c-5c48ff94.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-5c48ff94",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Doce Arte: Trufas, Chocolates e Confeitaria",
+"ultimo": "2026-12-16"
+},
 "curso-doceiro-c-1a69271d.html": {
 "cidades": [
 "União da Vitória"
@@ -20715,6 +20971,22 @@
 ],
 "titulo": "Doceiro",
 "ultimo": "2026-12-01"
+},
+"curso-doces-e-salgados-de-festa-c-3c845cc4.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-3c845cc4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Doces e Salgados de Festa",
+"ultimo": "2026-12-16"
 },
 "curso-doces-e-sobremesas-natalinas-manha-07-12-2026-a-18-12-2026-c-c-066c967f.html": {
 "cidades": [
@@ -22120,6 +22392,22 @@
 ],
 "titulo": "Elétrica para Aviários",
 "ultimo": "2026-12-06"
+},
+"curso-eletrica-residencial-c-514834d3.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-514834d3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Elétrica Residencial",
+"ultimo": "2026-12-16"
 },
 "curso-eletricidade-basica-c-2caecb48.html": {
 "cidades": [
@@ -23962,6 +24250,21 @@
 "titulo": "Escavadeira Hidráulica | NR 31.12",
 "ultimo": "2026-12-06"
 },
+"curso-escola-digital-para-a-melhor-idade-c-a2e66582.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-a2e66582",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Escola Digital para a Melhor Idade",
+"ultimo": "2026-12-16"
+},
 "curso-escolas-on-violencias-off-educacao-para-seguranca-online-de-c-7fd04e86.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -24950,6 +25253,38 @@
 "titulo": "Esterilização e Medidas de Biossegurança",
 "ultimo": "2026-12-01"
 },
+"curso-estetica-corporal-reducao-de-medidas-firmeza-e-relaxamento-c-2cc0553e.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-2cc0553e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Estética Corporal: Redução de Medidas, Firmeza e Relaxamento",
+"ultimo": "2026-12-16"
+},
+"curso-estetica-facial-c-3bc3b31b.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-3bc3b31b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Estética Facial",
+"ultimo": "2026-12-16"
+},
 "curso-estetica-intima-feminina-c-4841cd94.html": {
 "cidades": [
 "Americana",
@@ -25926,6 +26261,22 @@
 "emprego"
 ],
 "titulo": "Exportação: rotinas e procedimentos",
+"ultimo": "2026-12-16"
+},
+"curso-extensao-de-cilios-c-0d83116b.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-0d83116b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Extensão de Cílios",
 "ultimo": "2026-12-16"
 },
 "curso-extraordinarias-em-tech-a-importancia-das-mulheres-na-tecnol-c-c7258b3b.html": {
@@ -32327,6 +32678,21 @@
 "titulo": "Informática Básica no Sesc Ler Goiana – bolsas do PCG 2027",
 "ultimo": "2026-12-09"
 },
+"curso-informatica-basica-pacote-office-c-fb9853fe.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-fb9853fe",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática Básica: Pacote Office",
+"ultimo": "2026-12-16"
+},
 "curso-informatica-basica-power-point-c-e0cacc41.html": {
 "cidades": [
 "Igaratinga"
@@ -35088,6 +35454,22 @@
 "titulo": "Introdução ao ChatGPT e Aplicações de IA Generativa",
 "ultimo": "2026-12-16"
 },
+"curso-introducao-ao-corte-e-a-costura-c-bf999423.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-bf999423",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Introdução ao Corte e à Costura",
+"ultimo": "2026-12-16"
+},
 "curso-introducao-ao-excel-c-22651031.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -37736,6 +38118,22 @@
 "titulo": "Manicure e Pedicure",
 "ultimo": "2026-12-16"
 },
+"curso-manicure-pedicure-e-spa-dos-pes-c-bb38e581.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-bb38e581",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Manicure, Pedicure e Spa dos Pés",
+"ultimo": "2026-12-16"
+},
 "curso-manicure-pedicure-programa-trajetorias-2027-senac-rs-porto-a-c-d736b83c.html": {
 "cidades": [
 "Porto Alegre"
@@ -38535,6 +38933,22 @@
 "titulo": "Maquiagem Avançada",
 "ultimo": "2026-12-16"
 },
+"curso-maquiagem-c-73dfca6e.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-73dfca6e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Maquiagem",
+"ultimo": "2026-12-16"
+},
 "curso-maquiagem-drag-c-2060a6f6.html": {
 "cidades": [
 "São Paulo"
@@ -38928,6 +39342,22 @@
 "emprego"
 ],
 "titulo": "Marketing digital",
+"ultimo": "2026-12-16"
+},
+"curso-marketing-digital-com-ia-c-45dee760.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-45dee760",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"negocio"
+],
+"titulo": "Marketing Digital com IA",
 "ultimo": "2026-12-16"
 },
 "curso-marketing-digital-com-inteligencia-artificial-c-8ae0d83e.html": {
@@ -39920,6 +40350,22 @@
 ],
 "titulo": "Mecânica Agrícola | Oficina Volante",
 "ultimo": "2026-12-09"
+},
+"curso-mecanica-basica-de-autos-c-ad41fd83.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-ad41fd83",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânica Básica de Autos",
+"ultimo": "2026-12-16"
 },
 "curso-mecanica-basica-de-motos-c-6272bc98.html": {
 "cidades": [],
@@ -41536,6 +41982,22 @@
 ],
 "titulo": "Modelagem e Confecção de Bolsas em Tecido",
 "ultimo": "2026-12-01"
+},
+"curso-modelagem-e-costura-da-ideia-a-roupa-c-7d3bcf32.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-7d3bcf32",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Modelagem e Costura: Da Ideia à Roupa",
+"ultimo": "2026-12-16"
 },
 "curso-modelagem-e-costura-para-iniciantes-c-db7a4922.html": {
 "cidades": [
@@ -46120,6 +46582,22 @@
 "titulo": "Paisagismo: técnicas e projetos",
 "ultimo": "2026-12-01"
 },
+"curso-panificacao-basica-producao-de-paes-e-rotinas-de-padaria-c-6944925d.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-6944925d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Panificação Básica: Produção de Pães e Rotinas de Padaria",
+"ultimo": "2026-12-16"
+},
 "curso-panificacao-caseira-c-e73b0a46.html": {
 "cidades": [
 "Muliterno",
@@ -48975,6 +49453,21 @@
 "titulo": "Preparação para o Mundo do Trabalho",
 "ultimo": "2026-12-01"
 },
+"curso-preparacao-para-o-primeiro-emprego-c-930aca4e.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-930aca4e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"emprego"
+],
+"titulo": "Preparação para o Primeiro Emprego",
+"ultimo": "2026-12-16"
+},
 "curso-preparando-alimentos-seguros-c-614eb1be.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -50832,6 +51325,22 @@
 "titulo": "Produção de Alimentos em Sistemas Orgânicos",
 "ultimo": "2026-12-16"
 },
+"curso-producao-de-audio-e-video-c-58aa9a17.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-58aa9a17",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Produção de Áudio e Vídeo",
+"ultimo": "2026-12-16"
+},
 "curso-producao-de-audio-para-locucao-c-5522efd8.html": {
 "cidades": [
 "São Paulo",
@@ -51728,6 +52237,22 @@
 ],
 "titulo": "Produtos Fitoterápicos para Cães e Gatos",
 "ultimo": "2026-12-01"
+},
+"curso-profissional-de-apoio-escolar-if-baiano-ribeira-do-pombal-c-2e060b78.html": {
+"cidades": [
+"Ribeira do Pombal"
+],
+"desde": "2026-12-16",
+"entidade": "IF Baiano – Campus Ribeira do Pombal (Pronatec)",
+"id": "C-2e060b78",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Profissional de Apoio Escolar – IF Baiano Ribeira do Pombal",
+"ultimo": "2026-12-16"
 },
 "curso-profissional-de-inteligencia-artificial-c-0b809763.html": {
 "cidades": [],
@@ -54137,6 +54662,22 @@
 ],
 "titulo": "Reflexologia das Mãos e Pés",
 "ultimo": "2026-12-09"
+},
+"curso-reflexologia-podal-terapia-atraves-dos-pes-c-c415963b.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-c415963b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Reflexologia Podal: Terapia através dos Pés",
+"ultimo": "2026-12-16"
 },
 "curso-reforma-tributaria-c-6b953f32.html": {
 "cidades": [],
@@ -56554,6 +57095,22 @@
 "titulo": "Shiatsu",
 "ultimo": "2026-12-01"
 },
+"curso-shiatsu-e-quick-massage-c-62bc3f65.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-62bc3f65",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Shiatsu e Quick Massage",
+"ultimo": "2026-12-16"
+},
 "curso-simples-nacional-c-a4c47995.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -57901,6 +58458,22 @@
 "titulo": "Técnicas de Acabamentos em Tecidos Finos",
 "ultimo": "2026-12-01"
 },
+"curso-tecnicas-de-ajustes-e-reformas-de-roupas-c-67a633a7.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-67a633a7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Técnicas de Ajustes e Reformas de Roupas",
+"ultimo": "2026-12-16"
+},
 "curso-tecnicas-de-analises-fisico-quimicas-c-bd6cc160.html": {
 "cidades": [
 "São Paulo"
@@ -58813,6 +59386,22 @@
 ],
 "titulo": "Técnicas de Vendas",
 "ultimo": "2026-12-05"
+},
+"curso-tecnicas-de-vendas-digitais-c-5216c363.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-5216c363",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio",
+"profissao"
+],
+"titulo": "Técnicas de Vendas Digitais",
+"ultimo": "2026-12-16"
 },
 "curso-tecnicas-de-vendas-e-atendimento-ao-cliente-c-dc4c133b.html": {
 "cidades": [
@@ -68287,6 +68876,22 @@
 ],
 "titulo": "Tranças Afro: técnicas e estilos",
 "ultimo": "2026-12-01"
+},
+"curso-trancas-c-55047f96.html": {
+"cidades": [
+"Diadema"
+],
+"desde": "2026-12-16",
+"entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+"id": "C-55047f96",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Tranças",
+"ultimo": "2026-12-16"
 },
 "curso-trancas-c-98971c07.html": {
 "cidades": [],

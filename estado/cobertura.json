@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 53
+   "cursos_presenciais": 59
   },
   {
    "posicao": 2,
@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 1
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 37
+   "cursos_presenciais": 45
   },
   {
    "posicao": 9,
@@ -70,7 +70,7 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 11
   },
   {
    "posicao": 11,
@@ -98,7 +98,7 @@
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 4
   },
   {
    "posicao": 15,
@@ -119,7 +119,7 @@
    "cidade": "Campo Grande",
    "uf": "MS",
    "populacao": 898100,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 18,
@@ -238,7 +238,7 @@
    "cidade": "Joinville",
    "uf": "SC",
    "populacao": 616317,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 11
   },
   {
    "posicao": 35,
@@ -252,7 +252,7 @@
    "cidade": "Aracaju",
    "uf": "SE",
    "populacao": 602757,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 43
   },
   {
    "posicao": 37,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 8
   },
   {
    "posicao": 40,
@@ -350,14 +350,14 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 51,
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 52,
@@ -434,14 +434,14 @@
    "cidade": "Anápolis",
    "uf": "GO",
    "populacao": 398869,
-   "cursos_presenciais": 15
+   "cursos_presenciais": 16
   },
   {
    "posicao": 63,
    "cidade": "Diadema",
    "uf": "SP",
    "populacao": 393237,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 37
   },
   {
    "posicao": 64,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 67,
@@ -497,14 +497,14 @@
    "cidade": "Blumenau",
    "uf": "SC",
    "populacao": 361261,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 3
   },
   {
    "posicao": 72,
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 13
   },
   {
    "posicao": 73,
@@ -637,14 +637,14 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 26
+   "cursos_presenciais": 32
   },
   {
    "posicao": 92,
    "cidade": "Camaçari",
    "uf": "BA",
    "populacao": 300372,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 0
   },
   {
    "posicao": 93,

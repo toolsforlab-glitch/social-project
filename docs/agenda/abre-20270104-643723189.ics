@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-643723189@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Doces e Salgados de Festa
+DESCRIPTION:Diadema. A inscrição abre hoje. Confirme na página oficial: https://florestan.org.br/curso/doces-e-salgados-de-festa/
+URL:https://florestan.org.br/curso/doces-e-salgados-de-festa/
+END:VEVENT
+END:VCALENDAR

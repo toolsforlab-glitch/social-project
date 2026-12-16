@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1432640238@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Agente de Portaria: Portaria Inteligente\; Condomínios e Empresas
+DESCRIPTION:Diadema. Inscreva-se até hoje. Confirme na página oficial: https://florestan.org.br/curso/portaria-e-zeladoria/
+URL:https://florestan.org.br/curso/portaria-e-zeladoria/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Agente de Portaria: Portaria Inteligente\; Condomínios e Empresas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

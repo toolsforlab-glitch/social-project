@@ -1520,14 +1520,19 @@
     // até a pessoa mexer num filtro; «nao» traz as partes da frase que não viraram filtro (9/12/2026)
     var deFrase = params.get("entendemos") === "1", deFraseNao = (params.get("nao") || "").slice(0, 80);
     var cidadeDaFrase = deFrase ? (params.get("cidade") || "") : "", municipiosCoords = null;
+    if (!FRASE_ATIVA) {  // sem a busca por frase (?frase=0), a caixa de palavra volta à coluna dos filtros
+      var campoSoTexto = texto.closest(".campo");
+      if (campoSoTexto) campoSoTexto.hidden = false;
+    }
     if (FRASE_ATIVA) {
       var rotTexto = document.querySelector('label[for="cursos-texto"]');
       if (rotTexto) rotTexto.textContent = "Buscar por palavra ou frase";
       texto.placeholder = "Ex.: costura perto de Recife";
       // a caixa «O que você procura?», no topo dos resultados, faz as duas coisas; esta sai da coluna dos filtros
       // (pedido do responsável, 13/12/2026) mas fica escondida: guarda a palavra dos links «?texto=»
-      var campoTexto = texto.closest(".campo");
-      if (campoTexto) campoTexto.style.display = "none";
+      // 16/12/2026: escondida já no HTML («hidden»), não por JavaScript depois de carregar: esconder depois
+      // empurrava a coluna dos filtros e dava 0,34 de mudança de layout (CLS) no PageSpeed do celular
+
       // Enter numa frase com lugar, horário, idade…: vira filtros; uma ou duas palavras soltas continuam como hoje
       texto.addEventListener("keydown", function (ev) {
         if (ev.key !== "Enter") return;

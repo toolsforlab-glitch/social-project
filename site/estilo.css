@@ -546,3 +546,9 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
   html.cursos-esperando .cursos-lado { display: none; }
   html.cursos-esperando .cursos-grade { min-height: 100vh; }
 }
+
+/* Celular (16/12/2026): na entrada, o botão «Mudar a busca» some da tela (os filtros já vêm abertos) e fica para leitores
+   de tela; o app.js tira a marca «na-entrada» depois da primeira busca. */
+@media (max-width: 63.99rem) {
+  .filtros-caixa.na-entrada > summary { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; border: 0; margin: 0; }
+}

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1386780403@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Corte e costura
+DESCRIPTION:Cotec Governador Otávio Lage\, Niquelândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-71329c77-b13e-4722-a757-8ef445c028d1
+URL:https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-71329c77-b13e-4722-a757-8ef445c028d1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e costura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-943745204@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Culinária: massas e molhos
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Itapirapuã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=cac22b1a-7d11-4555-8fc9-4095b4f75e3b#turma-1ee23b77-2ada-49b5-962c-53d165e0e4ba
+URL:https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=cac22b1a-7d11-4555-8fc9-4095b4f75e3b#turma-1ee23b77-2ada-49b5-962c-53d165e0e4ba
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: massas e molhos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

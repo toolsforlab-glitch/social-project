@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-320211501@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Controle de qualidade
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Uruaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/5ffa1ece-c4aa-4a06-b8ec-ea69c81bfd95?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-e13c41bf-00c0-4fd3-81a0-2f5c767513ca
+URL:https://cotec.go.gov.br/curso/5ffa1ece-c4aa-4a06-b8ec-ea69c81bfd95?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-e13c41bf-00c0-4fd3-81a0-2f5c767513ca
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Controle de qualidade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

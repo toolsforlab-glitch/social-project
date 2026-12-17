@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1645729165@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Culinária: noções básicas de salgadeiro
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-004fb502-8fe9-4e86-ae7f-defc75816ee4
+URL:https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-004fb502-8fe9-4e86-ae7f-defc75816ee4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: noções básicas de salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

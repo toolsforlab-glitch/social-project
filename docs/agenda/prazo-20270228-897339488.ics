@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-897339488@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Culinária: entradas e petiscos
+DESCRIPTION:Cotec Governador Otávio Lage\, Padre Bernardo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-98985ab9-4714-430e-9a8a-8e2ad035f6d3
+URL:https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-98985ab9-4714-430e-9a8a-8e2ad035f6d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: entradas e petiscos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

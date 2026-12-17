@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270316-1868277035@cursos-gratuitos
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Último dia de inscrição: Recepcionista
+DESCRIPTION:Irecê\, Irecê. Inscreva-se até hoje. Confirme na página oficial: https://www.ba.senac.br/page/psg-consulta-de-vagas#turma-241303
+URL:https://www.ba.senac.br/page/psg-consulta-de-vagas#turma-241303
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Recepcionista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

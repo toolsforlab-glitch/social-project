@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270224-977640062@cursos-gratuitos
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-2a2120fd-12c0-4296-9c73-5377036d7784
+URL:https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-2a2120fd-12c0-4296-9c73-5377036d7784
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-802086357@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Governador Otávio Lage\, Niquelândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-0b4287de-0a5e-4479-9aa3-0e6c17db7992
+URL:https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-0b4287de-0a5e-4479-9aa3-0e6c17db7992
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

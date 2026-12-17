@@ -219,7 +219,8 @@
   "Utramig – Fundação de Educação para o Trabalho de MG": {},
   "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações": {
    "https://www.faetec.rj.gov.br/faetec-abre-inscricoes-para-cursos-do-favo-de-mel-com-86-vagas-para-pessoas-com-deficiencia/": "2026-11-29",
-   "https://www.faetec.rj.gov.br/faetec-inaugura-escola-em-realengo-com-dez-cursos-gratuitos-e-340-vagas-por-semestre/": "2026-12-16"
+   "https://www.faetec.rj.gov.br/faetec-inaugura-escola-em-realengo-com-dez-cursos-gratuitos-e-340-vagas-por-semestre/": "2026-12-16",
+   "https://www.faetec.rj.gov.br/faetec-forma-cerca-de-400-alunos-em-cursos-de-qualificacao-profissional-em-quintino/": "2026-12-17"
   },
   "Prefeitura de Niterói": {
    "https://niteroi.rj.gov.br/prefeitura-de-niteroi-abre-400-vagas-gratuitas-em-cursos-de-qualificacao-para-o-turismo/": "2026-11-29",
@@ -454,7 +455,8 @@
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49233-iffar-divulga-classificados-em-2ª-chamada-nos-cursos-técnicos-subsequentes": "2026-12-09",
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49229-jornada-formativa-do-iffar-reúne-educadores-de-todo-o-país-e-encerra-ciclo-de-dois-anos-de-formação-na-eja": "2026-12-10",
    "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49256-iffar-vai-emitir-diplomas-digitais-para-cursos-técnicos": "2026-12-11",
-   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49248-cursos-eja-ept-do-iffar-terão-duração-de-dois-anos-a-partir-de-2027": "2026-12-11"
+   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49248-cursos-eja-ept-do-iffar-terão-duração-de-dois-anos-a-partir-de-2027": "2026-12-11",
+   "http://www.iffarroupilha.edu.br/ultimas-noticias/item/49330-iffar-forma-108-estudantes-em-curso-técnico-para-jovens-e-adultos": "2026-12-17"
   },
   "Prefeitura de Porto Alegre – notícias": {},
   "Prefeitura de Pelotas – notícias": {},
@@ -640,39 +642,57 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
-  "Prefeitura de Porto Velho": {
-   "desde": "2026-12-10",
-   "ultima": "2026-12-16",
-   "erro": "URLError",
-   "link": "https://www.portovelho.ro.gov.br/noticias"
-  },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-15",
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
+  },
+  "Instituto Federal de Minas Gerais (IFMG) – notícias": {
+   "desde": "2026-12-17",
+   "ultima": "2026-12-17",
+   "erro": "URLError",
+   "link": "https://www.ifmg.edu.br/portal/noticias"
+  },
+  "Centro Paula Souza (Etecs e Fatecs)": {
+   "desde": "2026-12-17",
+   "ultima": "2026-12-17",
+   "erro": "TimeoutError",
+   "link": "https://www.cps.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
+   "desde": "2026-12-17",
+   "ultima": "2026-12-17",
+   "erro": "RemoteDisconnected",
+   "link": "https://fgtas.rs.gov.br/noticias"
+  },
+  "Prefeitura Municipal de Canoas": {
+   "desde": "2026-12-17",
+   "ultima": "2026-12-17",
+   "erro": "URLError",
+   "link": "https://www.canoas.rs.gov.br/"
   }
  }
 }

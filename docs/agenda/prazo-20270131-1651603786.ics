@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1651603786@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Planaltina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-9867cadf-52ed-4f95-8f04-c86e3436f8be
+URL:https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-9867cadf-52ed-4f95-8f04-c86e3436f8be
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
+END:VALARM
+END:VEVENT
+END:VCALENDAR

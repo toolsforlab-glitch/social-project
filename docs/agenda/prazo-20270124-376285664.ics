@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-376285664@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+DESCRIPTION:Cotec Governador Otávio Lage\, Padre Bernardo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-effe82d8-3605-42d2-950a-093abbf4f96c
+URL:https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-effe82d8-3605-42d2-950a-093abbf4f96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

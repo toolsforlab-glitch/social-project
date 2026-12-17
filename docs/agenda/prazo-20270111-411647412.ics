@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-411647412@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Confecção de lingerie e moda praia
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/09a5c37e-ef2f-4b07-88ff-cbde1785f542?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-ae4a4ea8-5727-4a18-af60-8df98ceeb821
+URL:https://cotec.go.gov.br/curso/09a5c37e-ef2f-4b07-88ff-cbde1785f542?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-ae4a4ea8-5727-4a18-af60-8df98ceeb821
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confecção de lingerie e moda praia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

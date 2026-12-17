@@ -1,4 +1,10 @@
 {
- "tratados": {},
- "lista_vazia_desde": "2026-12-12"
+ "tratados": {
+  "senai-al-edital-21-2026|EDITAL-BRK-E-SENAI-1.pdf|": {
+   "data": "2026-12-17",
+   "inscricao_ate": "2026-12-30",
+   "cursos": 0,
+   "tentativas": 1
+  }
+ }
 }

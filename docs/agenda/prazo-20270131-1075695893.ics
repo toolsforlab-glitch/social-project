@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1075695893@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Costura criativa: confecção de brindes têxteis
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Planaltina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/15759a6d-d11f-4182-bd4d-934b47ec2c49?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-423580ee-e73f-4c09-a672-2492fd639427
+URL:https://cotec.go.gov.br/curso/15759a6d-d11f-4182-bd4d-934b47ec2c49?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-423580ee-e73f-4c09-a672-2492fd639427
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: confecção de brindes têxteis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

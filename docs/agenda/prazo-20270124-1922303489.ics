@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1922303489@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-582ae4de-dd00-4c5c-9e3e-1338b5456f0b
+URL:https://cotec.go.gov.br/curso/2a3ae29c-2764-4837-ae46-3637376fdc7c?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-582ae4de-dd00-4c5c-9e3e-1338b5456f0b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

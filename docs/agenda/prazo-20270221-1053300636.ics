@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1053300636@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Auxiliar de escritório
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/8d9ccbf5-6ffe-48fc-85ba-b85f5e5d2e9b?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-ca9626d2-9c6a-49b9-a786-96fd717d96ed
+URL:https://cotec.go.gov.br/curso/8d9ccbf5-6ffe-48fc-85ba-b85f5e5d2e9b?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-ca9626d2-9c6a-49b9-a786-96fd717d96ed
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de escritório
+END:VALARM
+END:VEVENT
+END:VCALENDAR

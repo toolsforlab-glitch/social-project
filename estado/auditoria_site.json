@@ -1,8 +1,13 @@
 {
- "data": "2026-12-16",
- "paginas": 5130,
- "cursos_abertos": 2815,
- "graves": {},
+ "data": "2026-12-17",
+ "paginas": 5153,
+ "cursos_abertos": 2769,
+ "graves": {
+  "cidade de curso sem localização": [
+   "GO «Campos Lindos» em C-4cd72d42 Informática básica",
+   "GO «Campos Lindos» em C-e65ee223 Informática intermediária i"
+  ]
+ },
  "avisos": {
   "títulos repetidos": [
    "8 títulos em 16 páginas"

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-167090653@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Informática intermediária i
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Campos Lindos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/ad0a4f70-616d-4a13-99a7-adc953dda0f4?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-0b3fe66e-eac3-43e2-b64b-8ba0fe48dd70
+URL:https://cotec.go.gov.br/curso/ad0a4f70-616d-4a13-99a7-adc953dda0f4?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-0b3fe66e-eac3-43e2-b64b-8ba0fe48dd70
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1696763891@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Culinária: cozinha goiana
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Planaltina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c97199ea-40d8-48a5-bfd8-bdf581a72a55?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-7b3e0208-fc09-443f-8e2d-45fc4fff3511
+URL:https://cotec.go.gov.br/curso/c97199ea-40d8-48a5-bfd8-bdf581a72a55?cidade=4ef76e9d-a675-47f3-ad95-312e1742dc61#turma-7b3e0208-fc09-443f-8e2d-45fc4fff3511
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: cozinha goiana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

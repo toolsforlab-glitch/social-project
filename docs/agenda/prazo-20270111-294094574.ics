@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-294094574@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Garçom
+DESCRIPTION:Casa do Comércio 5º andar\, Salvador. Inscreva-se até hoje. Confirme na página oficial: https://www.ba.senac.br/page/psg-consulta-de-vagas#turma-241508
+URL:https://www.ba.senac.br/page/psg-consulta-de-vagas#turma-241508
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Garçom
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270411-600095386@cursos-gratuitos
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Último dia de inscrição: Oratória e comunicação
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-653ab6d1-c2ad-4b6c-a798-e0f2468f285b
+URL:https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-653ab6d1-c2ad-4b6c-a798-e0f2468f285b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória e comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

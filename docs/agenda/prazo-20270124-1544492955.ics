@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1544492955@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Atendimento de emergência e primeiros socorros
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/be8eb6db-7acd-493d-aa3c-a2918aaa1170?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-e354bbfd-7dc2-4e92-969d-99bf5539a915
+URL:https://cotec.go.gov.br/curso/be8eb6db-7acd-493d-aa3c-a2918aaa1170?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-e354bbfd-7dc2-4e92-969d-99bf5539a915
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Atendimento de emergência e primeiros socorros
+END:VALARM
+END:VEVENT
+END:VCALENDAR

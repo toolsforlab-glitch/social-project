@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-927809851@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Fevereiro 2027 - Moinho Anaconda
+DESCRIPTION:Curitiba. Inscreva-se até hoje. Confirme na página oficial: https://guia.curitiba.pr.gov.br/evento/fevereiro-2027-moinho-anaconda/12195
+URL:https://guia.curitiba.pr.gov.br/evento/fevereiro-2027-moinho-anaconda/12195
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Fevereiro 2027 - Moinho Anaconda
+END:VALARM
+END:VEVENT
+END:VCALENDAR

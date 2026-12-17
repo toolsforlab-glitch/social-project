@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-1794223754@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Parametrização de Controladores para Grupos Geradores
+DESCRIPTION:SENAI São Paulo – Pirituba\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/parametrizacao-de-controladores-para-grupos-geradores/111056#escola-163-2027-01-19-ab7cae
+URL:https://www.sp.senai.br/curso/parametrizacao-de-controladores-para-grupos-geradores/111056#escola-163-2027-01-19-ab7cae
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Parametrização de Controladores para Grupos Geradores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

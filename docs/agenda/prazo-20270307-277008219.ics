@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-277008219@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Reiki - nível 3
+DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-reiki-nivel-3#turma-9900394586
+URL:https://www.sp.senac.br/cursos-livres/curso-de-reiki-nivel-3#turma-9900394586
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reiki - nível 3
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-1351209058@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Farmácia e Beleza: cosméticos\, suplementos e produtos para saúde
+DESCRIPTION:Senac Franca\, Franca. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-farmacia-e-beleza-cosmeticos-suplementos-e-produtos-para-saude-presencial-ead#turma-9900397687
+URL:https://www.sp.senac.br/cursos-livres/curso-de-farmacia-e-beleza-cosmeticos-suplementos-e-produtos-para-saude-presencial-ead#turma-9900397687
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Farmácia e Beleza: cosméticos\, suplementos e produtos para saúde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

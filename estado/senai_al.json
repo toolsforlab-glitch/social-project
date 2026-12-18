@@ -1,8 +1,14 @@
 {
  "tratados": {
   "senai-al-edital-21-2026|EDITAL-BRK-E-SENAI-1.pdf|": {
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "inscricao_ate": "2026-12-30",
+   "cursos": 0,
+   "tentativas": 2
+  },
+  "senai-al-edital-22-2026|EDITAL-22.2026-VERSAO-FINAL.pdf|": {
+   "data": "2026-12-18",
+   "inscricao_ate": "2027-01-07",
    "cursos": 0,
    "tentativas": 1
   }

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270113-855740927@cursos-gratuitos
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último dia de inscrição: Aprenda a vender melhor no e-commerce
+DESCRIPTION:São Vicente. Inscreva-se até hoje. Confirme na página oficial: https://www.saovicente.sp.gov.br/informacao/sao-vicente-abre-inscricoes-para-curso-gratuito-sobre-vendas-no-e-commerce
+URL:https://www.saovicente.sp.gov.br/informacao/sao-vicente-abre-inscricoes-para-curso-gratuito-sobre-vendas-no-e-commerce
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aprenda a vender melhor no e-commerce
+END:VALARM
+END:VEVENT
+END:VCALENDAR

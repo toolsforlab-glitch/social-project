@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1176223093@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Informática básica (aprendizagem)
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Goiatuba. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fff7bc00-c98d-4912-b53f-72bf125e3251?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-d6f121ae-8004-4d57-8455-63be9dc9db00
+URL:https://cotec.go.gov.br/curso/fff7bc00-c98d-4912-b53f-72bf125e3251?cidade=22f7c001-0b42-4e11-a7e2-beb5a1f54e25#turma-d6f121ae-8004-4d57-8455-63be9dc9db00
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica (aprendizagem)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1310555111@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Informática básica (aprendizagem)
+DESCRIPTION:Cotec Jerônimo Carlos do Prado\, Morrinhos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/fff7bc00-c98d-4912-b53f-72bf125e3251?cidade=8e6d7822-985f-4f10-a599-32acea8f70aa#turma-f7ef4c30-60e1-427c-8e6c-d0d1cbadb957
+URL:https://cotec.go.gov.br/curso/fff7bc00-c98d-4912-b53f-72bf125e3251?cidade=8e6d7822-985f-4f10-a599-32acea8f70aa#turma-f7ef4c30-60e1-427c-8e6c-d0d1cbadb957
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica (aprendizagem)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

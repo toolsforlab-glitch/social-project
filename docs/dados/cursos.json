@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T17:55",
+ "atualizado": "2026-12-18T18:33",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -619598,6 +619598,166 @@
    "turmas_abertas": null,
    "turmas_contadas_em": "",
    "turmas_unidade": ""
+  }
+ ],
+ "estudo_livre": [
+  {
+   "id": "C-18cf7700",
+   "titulo": "Biologia do Ensino Médio",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/science/biologia-ensino-medio",
+   "descricao": "Nesse curso de Biologia do Ensino Médio estão todos os assuntos que devem ser trabalhados nesse segmento, segundo a BNCC.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-b6f2e546",
+   "titulo": "Física do Ensino Médio",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/science/fisica-ensino-medio",
+   "descricao": "Física do ensino médio, a começar pelas bases da física, as unidades de medida e os movimentos.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-02ac17c8",
+   "titulo": "Matemática do Ensino Médio: Estatística",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/em-mat-estatistica",
+   "descricao": "Estatística do ensino médio: como fazer uma pesquisa, amostragem, gráficos e tabelas e análise de dados.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-0b934b2c",
+   "titulo": "Matemática do Ensino Médio: Geometria",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/em-mat-geometria",
+   "descricao": "Neste curso exploraremos conceitos relativos à Geometria das Transformações que auxiliarão situações envolvendo congruência e semelhança. Também exploraremos alguns resultados envolvendo trigonometria, cálculo de áreas e volumes envolvendo alguns sólidos geométricos.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-3d55736e",
+   "titulo": "Matemática do Ensino Médio: Álgebra 1",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/em-mat-algebra",
+   "descricao": "Este curso tem como foco a compreensão e o uso do conceito de função pelos estudantes de tal maneira que possam investigar como a estrutura de função pode auxilia-los na análise de taxas em diferentes contextos e como ocorre a variação entre duas grandezas relacionadas entre si.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-aacf2763",
+   "titulo": "Matemática: Aritmética",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/arithmetic",
+   "descricao": "Este curso de aritmética é uma revisão sobre valor posicional e as operações (soma, subtração, divisão, multiplicação e potenciação) para números naturais, frações, números decimais e números inteiros.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-622eb2e7",
+   "titulo": "Matemática: Geometria básica e medidas",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/basic-geo",
+   "descricao": "O curso de geometria básica e medidas é uma revisão sobre comprimento, área, perímetro, volume, medidas de ângulos e transformações de figuras bidimensionais e tridimensionais.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-ea9c1b47",
+   "titulo": "Matemática: Prepare-se para o Ensino Médio",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/pt-mat-prep-em-todo-conteudo",
+   "descricao": "Revisão de matemática para quem vai começar o ensino médio: números irracionais, notação científica, porcentagem, funções e proporção.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-862d0640",
+   "titulo": "Matemática: Álgebra básica",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/math/algebra-basics",
+   "descricao": "Aprenda os conceitos básicos de álgebra—tendo como foco relações matemáticas comuns, tais como relações lineares.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-7fafc9cd",
+   "titulo": "Português: Prepare-se para o Ensino Médio",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/humanities/prepare-se-para-o-ensino-medio-portugues",
+   "descricao": "Textos normativos, argumentação, textos jornalísticos e publicidade, com ortografia e funcionamento da língua.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias",
+    "portugues"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-412737b8",
+   "titulo": "Português: Prepare-se para os anos finais do Ensino Fundamental",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/humanities/prepare-se-para-anos-finais-do-ensino-fundamental-portugues",
+   "descricao": "Leitura e escrita de textos do dia a dia, da mídia e da literatura, com ortografia e funcionamento da língua.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias",
+    "portugues"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-807524e2",
+   "titulo": "Programação de computadores: JavaScript e a web",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/computing/computer-programming",
+   "descricao": "Neste curso, você explorará as maravilhas que você pode criar com a programação. Aprenda a programar desenhos, animações e jogos usando JavaScript e a biblioteca Processing, e explore as tecnologias por trás da web conforme você projeta páginas com HTML e CSS.",
+   "descricao_origem": "pagina",
+   "necessidades": [
+    "tecnologia"
+   ],
+   "aviso": ""
+  },
+  {
+   "id": "C-a0a084fc",
+   "titulo": "Química do Ensino Médio",
+   "entidade": "Khan Academy",
+   "url": "https://pt.khanacademy.org/science/quimica-ensino-medio",
+   "descricao": "Química do ensino médio: a origem dos elementos, os modelos atômicos, os átomos e a tabela periódica, entre outros assuntos.",
+   "descricao_origem": "resumo",
+   "necessidades": [
+    "materias"
+   ],
+   "aviso": ""
   }
  ]
 }

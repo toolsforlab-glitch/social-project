@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-1286959777@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Construtor de Alvenaria
+DESCRIPTION:SENAI Mogi das Cruzes – Centro\, Mogi das Cruzes. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/construtor-de-alvenaria/108935#escola-117-2027-01-30-f1de54
+URL:https://www.sp.senai.br/curso/construtor-de-alvenaria/108935#escola-117-2027-01-30-f1de54
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Construtor de Alvenaria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270106-1376592261@cursos-gratuitos
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Abre a inscrição: Técnicas de costura e acabamentos de peças do vestuário
+DESCRIPTION:Maceió. A inscrição abre hoje. Confirme na página oficial: https://al.senai.br/wp-content/uploads/2026/12/EDITAL-22.2026-VERSAO-FINAL.pdf
+URL:https://al.senai.br/wp-content/uploads/2026/12/EDITAL-22.2026-VERSAO-FINAL.pdf
+END:VEVENT
+END:VCALENDAR

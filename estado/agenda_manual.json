@@ -501,6 +501,13 @@
    "tarefa": "C-f5d81058 abre a 20/01/2027 (matrícula direto na escola) e não tem data de fim. Ver no site da Sedu se ainda há vagas depois do início das aulas (02/02/2027); se não houver frase que o diga, passar a Expirado.",
    "precisa_do_responsavel": false,
    "feito": ""
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "SEEDF (DF): separar por curso o edital técnico e de qualificação do 1.º semestre de 2027",
+   "tarefa": "C-eba6f1e5 é um cartão geral provisório (M8, exceção b). Ler no Chrome o edital e a retificação (https://www.agenciabrasilia.df.gov.br/documents/d/guest/17-12-edital-seedf-pdf e https://www.agenciabrasilia.df.gov.br/documents/d/guest/edital-ept-17dez-retificado-pdf) e criar um curso por linha, com a escola, o turno, as vagas, a idade e a escolaridade; inscrições de 11 a 17/01/2027, sorteio a 19/01. Ficam fora os cursos da Escola de Música com prova (E3). Depois passar C-eba6f1e5 a Oculto. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   }
  ]
 }

@@ -1,0 +1,19 @@
+name: Temporário – gravar linhas
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        default: ""
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python3 scripts/tmp_teste/gravar_linhas.py lumina_rows.json ${{ github.event.inputs.args }}
+        env:
+          GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+          FOLHA_ID: ${{ secrets.FOLHA_ID }}

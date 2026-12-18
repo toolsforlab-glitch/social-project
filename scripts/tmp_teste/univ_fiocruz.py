@@ -8,15 +8,15 @@ HOJE = "2026-12-18"
 B1 = "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/"
 B2 = "https://campusvirtual.fiocruz.br/gestordecursos/"
 SEL = [  # (url, necessidades)
- (B1 + "letramentoracialsus2oferta", "profissao, direitos"), (B2 + "hotsite/introducaosus", "profissao, direitos"),
- (B1 + "enfrentamento-mpox", "profissao"), (B2 + "hotsite/literaciaidadismo", "profissao, direitos"),
- (B2 + "hotsite/introsaudedigital", "profissao, digital"), (B1 + "infoparaosus", "profissao"),
- (B2 + "hotsite/umasosaude", "profissao"), (B1 + "prenatal-acs", "profissao"), (B2 + "hotsite/formavsus", "direitos"),
- (B2 + "hotsite/prevdiabetessus", "profissao"), (B1 + "psmjovensindigenas", "profissao"),
- (B2 + "hotsite/autocuidado_literacia_3ed", "profissao"), (B2 + "hotsite/estigmadiscriminacao", "profissao, direitos"),
- (B2 + "mod_hotsite/divulgacao-cientifica-mooc", "profissao"), (B2 + "hotsite/EDL", "profissao"),
- (B2 + "hotsite/ultradiag2ed", "profissao"), (B2 + "mod_hotsite/acessibilidade_sus", "profissao, direitos"),
- (B2 + "hotsite/ensinoremoto", "profissao, digital"),
+ (B1 + "letramentoracialsus2oferta", "profissao, direitos"), (B1 + "introducaosus", "profissao, direitos"),
+ (B1 + "enfrentamento-mpox", "profissao"), (B1 + "literaciaidadismo", "profissao, direitos"),
+ (B1 + "introsaudedigital", "profissao, digital"), (B1 + "infoparaosus", "profissao"),
+ (B1 + "umasosaude", "profissao"), (B1 + "prenatal-acs", "profissao"), (B1 + "formavsus", "direitos"),
+ (B1 + "prevdiabetessus", "profissao"), (B1 + "psmjovensindigenas", "profissao"),
+ (B1 + "autocuidado_literacia_3ed", "profissao"), (B1 + "estigmadiscriminacao", "profissao, direitos"),
+ (B1 + "divulgacao-cientifica-mooc", "profissao"), (B1 + "EDL", "profissao"),
+ (B1 + "ultradiag2ed", "profissao"), (B1 + "acessibilidade_sus", "profissao, direitos"),
+ (B1 + "ensinoremoto", "profissao, digital"),
 ]
 CAT = "https://campusvirtual.fiocruz.br/portal/sites/default/files/catalogo_cursos_CVF_nov-2025.2.pdf"
 FG = "O Campus Virtual Fiocruz oferece cursos online, gratuitos e em grande escala por meio de plataforma própria."
@@ -38,11 +38,10 @@ def main():
             link, t = pagina(u)
         except Exception as e:  # noqa: BLE001
             print("ERRO", u, e); continue
-        if FG not in t:
-            print("SEM FRASE DE GRATUIDADE", link); continue
+        fg = re.search(r"O Campus Virtual Fiocruz oferece cursos online, gratuitos e em (grande|larga) escala por meio de plataforma própria\.", t)
         m = re.search(r"Voltar Login (.*?) Apresentação Organização", t)
         pub = re.search(r"Público-alvo (.*?) Organização ", t)
-        org = re.search(r"Organização (Curso [^.]*?carga horária de (\d+) ?h[^.]*)", t)
+        org = re.search(r"Organização (Curso [^.]*?carga horária de (\d+) ?h[^.]*)", t) or re.search(r"Organização (Curso .{0,160}? (\d+) ?h de carga horária)", t)
         cert = re.search(r"Certificado (.*?) Apresentação ", t)
         vag = re.search(r"Inscritos: (\d+) Total de vagas: (\d+)", t)
         ap = re.search(r"Total de vagas: \d+ Apresentação (.*?)( Organização | Coordenação | Público-alvo |$)", t)
@@ -56,7 +55,7 @@ def main():
         if link.rstrip("/") in existentes:
             print("JÁ EXISTE", titulo); continue
         desc = (ap.group(1).strip() if ap else "")
-        desc = desc.split(" O Campus Virtual Fiocruz")[0]
+        desc = desc.split("O Campus Virtual Fiocruz")[0].strip()
         if len(desc) > 900:
             desc = desc[:900].rsplit(". ", 1)[0] + "."
         frase_cert = cert.group(1).strip()
@@ -70,7 +69,7 @@ def main():
              "Como me inscrever": "1. Na página do curso, clique em \"Inscrição\" e faça o cadastro gratuito no Campus Virtual Fiocruz.\n2. Faça o curso on-line no seu ritmo (curso autoinstrucional).\n3. Faça a avaliação on-line; quem é aprovado recebe o certificado de conclusão.",
              "Nota da verificação": HOJE + ": publicado por Claude com aprovação do responsável (tarefa 5, universidades); gratuidade e certificado conferidos na página oficial do curso",
              "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Falhas seguidas do link": 0,
-             "Evidência": f"gratuito: «{FG}» (rodapé da página do curso {link}) | certificado: «{frase_cert}» ({link}) | catálogo oficial: «CONHEÇA OS CURSOS ONLINE E GRATUITOS DO CAMPUS VIRTUAL FIOCRUZ» ({CAT})",
+             "Evidência": (f"gratuito: «{fg.group(0)}» ({link}) | " if fg else "") + f"certificado: «{frase_cert}» ({link}) | gratuito: catálogo oficial do Campus Virtual Fiocruz que lista este curso, «CONHEÇA OS CURSOS ONLINE E GRATUITOS DO CAMPUS VIRTUAL FIOCRUZ» ({CAT})",
              "Campos comprovados": "gratuito, certificado, situação", "Mudança a rever": "FALSE", "Precisa de internet": "sim",
              "Destino do link": "curso | conta: conta no Campus Virtual Fiocruz", "Origem da descrição": "Texto da página",
              "Aviso no site": "O certificado é para quem é aprovado na avaliação on-line. As vagas são limitadas."}

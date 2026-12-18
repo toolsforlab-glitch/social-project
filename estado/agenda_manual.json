@@ -508,6 +508,46 @@
    "tarefa": "C-eba6f1e5 é um cartão geral provisório (M8, exceção b). Ler no Chrome o edital e a retificação (https://www.agenciabrasilia.df.gov.br/documents/d/guest/17-12-edital-seedf-pdf e https://www.agenciabrasilia.df.gov.br/documents/d/guest/edital-ept-17dez-retificado-pdf) e criar um curso por linha, com a escola, o turno, as vagas, a idade e a escolaridade; inscrições de 11 a 17/01/2027, sorteio a 19/01. Ficam fora os cursos da Escola de Música com prova (E3). Depois passar C-eba6f1e5 a Oculto. Data-limite: 10/01/2027.",
    "precisa_do_responsavel": false,
    "feito": ""
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
+   "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Taubaté: reler as turmas das Escolas do Trabalho (57 cursos)",
+   "tarefa": "Abrir no Chrome https://emt.sigadep.com.br/proximas-turmas (a lista é viva: turmas, vagas que restam e «Matrículas abertas»). Para cada curso da Entidade «Escolas do Trabalho da Prefeitura de Taubaté»: sem nenhuma turma com «Matrículas abertas», passar a Expirado; se mudaram as turmas, corrigir a descrição, o início e a duração; cursos novos, criar. A página não dá prazo de inscrição, por isso os cursos não saem sozinhos. Repetir todas as semanas até 16/02/2027 (última turma a começar) ou até haver leitor automático (pendência aberta a 18/12/2026).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Montes Claros (MG): curso de Libras da UFMG e Acredita no Primeiro Passo do IFNMG",
+   "tarefa": "(1) UFMG Campus Montes Claros (ICA, PRO-ICA): curso gratuito de Libras para a comunidade em 2027, pré-inscrição aberta, visto só em jornal (https://webterra.com.br/2026/12/09/ufmg-montes-claros-abre-inscricoes-para-curso-gratuito-de-libras-com-inicio-em-2027/); procurar a notícia oficial em https://www.ufmg.br/montesclaros/noticias/. (2) IFNMG: ver em https://portal.ifnmg.edu.br/programas-e-projetos-ceadi/programa-acredita-no-primeiro-passo e em https://fadetec.org.br/editais-2026/ se abriram editais de alunos para Cuidador de Idosos, Cuidador Infantil e Eletricista Fotovoltaico («A definir» a 18/12/2026) ou turmas novas de Pedreiro e Ar-Condicionado.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "EJA municipal 2027 em cidades com poucos cursos (T27)",
+   "tarefa": "Ver nos sites das prefeituras se abriu a matrícula de novos alunos da EJA 2027: Franca (SP; em 2026 foi até 09/02), Cotia (SP; a notícia de 28/07/2026 só valia para o 2.º semestre), Praia Grande (SP; a de julho fechou a 17/07/2026), Vitória da Conquista (BA; novos alunos da rede de 20 a 22/01/2027, confirmar se inclui a EJA), Corumbá (MS; a rematrícula fechou a 18/12/2026 e as vagas que sobram vão para novos estudantes), Várzea Grande (MT) e Olinda (PE).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-17",
+   "titulo": "Paulista (PE): EJA, segunda janela da pré-matrícula",
+   "tarefa": "A pré-matrícula de novos alunos reabre de 17 a 30/01/2027, só para vagas remanescentes, em matricula.paulista.pe.gov.br (notícia oficial em C-17de6bba). Confirmar e reabrir o curso com o prazo 30/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
   }
  ]
 }

@@ -761,6 +761,16 @@
    "cidade": "Campo Largo",
    "entidade": "Prefeitura de Campo Largo",
    "nota": "Acrescentada a 2026-12-18. A lista é montada por JavaScript (botões de página .page-button). Divulga turmas do Senac PR com palavra-chave pública (ex.: CAMPOLARGO2027), que o leitor do Senac PR trata como fechadas: criar à mão com a palavra-chave em «Como me inscrever». Não foi testado se o GitHub abre o site."
+  },
+  {
+   "nome": "Escolas do Trabalho de Taubaté (turmas com matrícula aberta)",
+   "url": "https://emt.sigadep.com.br/proximas-turmas",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "Taubaté",
+   "entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+   "nota": "Acrescentada a 2026-12-18 (cobertura T27: Taubaté tinha 0 cursos presenciais). Página oficial, indicada pela Prefeitura (notícia de 27/11/2026). Cada turma é um <article> com data-aberta, data-vagas e data-turno; unidades com endereço e telefone. Matrícula presencial na unidade, com título de eleitor e comprovante de endereço de Taubaté. A página não dá prazo nem diz como as vagas são preenchidas. 57 cursos (116 turmas abertas, 551 vagas) criados a 18/12/2026; releitura semanal na agenda. Não foi testado se o GitHub abre o site: se abrir, vale um leitor automático."
   }
  ]
 }

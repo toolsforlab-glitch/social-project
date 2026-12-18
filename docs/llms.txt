@@ -20,6 +20,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Para quem encaminha pessoas](https://estudardegraca.com.br/encaminhar.html): listas e fichas para imprimir, por cidade
 - [Os números do site](https://estudardegraca.com.br/numeros.html)
 - [Sobre](https://estudardegraca.com.br/sobre.html): como os cursos são escolhidos e conferidos
+- [Acessibilidade](https://estudardegraca.com.br/acessibilidade.html): o que o site faz para ser fácil de usar e como avisar sobre uma barreira
 - [Como apoiar o site](https://estudardegraca.com.br/apoiar.html): contribuir com qualquer valor pelo Pix
 
 ## Cursos presenciais por estado

@@ -6686,6 +6686,20 @@
 "titulo": "Associativismo e cooperativismo: a união faz a força",
 "ultimo": "2026-12-18"
 },
+"curso-associativismo-e-cooperativismo-agropecuario-c-4450f1b8.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-4450f1b8",
+"local": "online",
+"regiao": "",
+"temas": [
+"negocio",
+"profissao"
+],
+"titulo": "Associativismo e Cooperativismo Agropecuário",
+"ultimo": "2026-12-18"
+},
 "curso-assuntos-gerais-na-piscicultura-c-e6118052.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -13957,6 +13971,19 @@
 "titulo": "Comportamento Empreendedor",
 "ultimo": "2026-12-18"
 },
+"curso-comportamento-organizacional-c-147226ef.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-147226ef",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Comportamento Organizacional",
+"ultimo": "2026-12-18"
+},
 "curso-compost-barn-c-28d3cd76.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -15653,6 +15680,19 @@
 ],
 "titulo": "Controle Agroecológico de Pragas e Doenças",
 "ultimo": "2026-12-02"
+},
+"curso-controle-alternativo-de-pragas-e-doencas-c-895b07d4.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-895b07d4",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Controle Alternativo de Pragas e Doenças",
+"ultimo": "2026-12-18"
 },
 "curso-controle-da-movimentacao-financeira-c-9ed79eed.html": {
 "cidades": [],
@@ -27908,6 +27948,19 @@
 "titulo": "Ética na Era da IA",
 "ultimo": "2026-12-18"
 },
+"curso-etica-profissional-c-c758df5a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-c758df5a",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Ética Profissional",
+"ultimo": "2026-12-18"
+},
 "curso-etica-responsabilidade-e-inovacao-c-a0be17d6.html": {
 "cidades": [
 "Mamborê"
@@ -32266,6 +32319,19 @@
 "titulo": "Gerenciamento de Projetos Ágeis",
 "ultimo": "2026-12-18"
 },
+"curso-gerenciamento-de-residuos-reciclaveis-e-organicos-c-a4791462.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-a4791462",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Gerenciamento de Resíduos Recicláveis e Orgânicos",
+"ultimo": "2026-12-18"
+},
 "curso-gerenciamento-de-riscos-ocupacionais-c-788586a5.html": {
 "cidades": [
 "Barretos",
@@ -32364,6 +32430,19 @@
 ],
 "titulo": "Gestão Agroindustrial",
 "ultimo": "2026-11-24"
+},
+"curso-gestao-com-pessoas-c-60286208.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-60286208",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Gestão com Pessoas",
+"ultimo": "2026-12-18"
 },
 "curso-gestao-comercial-negociacao-e-comercializacao-24h-c-1dc935f8.html": {
 "cidades": [
@@ -33208,6 +33287,19 @@
 "titulo": "Gestão do tempo",
 "ultimo": "2026-11-28"
 },
+"curso-gestao-documental-c-0b9d187c.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-0b9d187c",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Documental",
+"ultimo": "2026-12-18"
+},
 "curso-gestao-e-praticas-logistica-no-e-commerce-c-f595700b.html": {
 "cidades": [
 "Belém"
@@ -33878,6 +33970,19 @@
 ],
 "titulo": "Hidroponia - Cultivo no sistema nft (nutrient film technique)",
 "ultimo": "2026-12-09"
+},
+"curso-higiene-e-armazenamento-de-alimentos-em-sua-cozinha-c-c719e1bc.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-c719e1bc",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Higiene e Armazenamento de Alimentos em sua Cozinha",
+"ultimo": "2026-12-18"
 },
 "curso-higiene-e-manipulacao-de-alimentos-c-d2b73f3c.html": {
 "cidades": [
@@ -36499,6 +36604,33 @@
 ],
 "titulo": "Inglês e Espanhol para Camareiras, Garçons e Recepcionistas",
 "ultimo": "2026-12-05"
+},
+"curso-ingles-instrumental-estrategias-de-leitura-c-8b98afcd.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-8b98afcd",
+"local": "online",
+"regiao": "",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês Instrumental - Estratégias de Leitura",
+"ultimo": "2026-12-18"
+},
+"curso-ingles-instrumental-hospedagem-c-1894c0f6.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-1894c0f6",
+"local": "online",
+"regiao": "",
+"temas": [
+"linguas",
+"profissao"
+],
+"titulo": "Inglês Instrumental - Hospedagem",
+"ultimo": "2026-12-18"
 },
 "curso-ingles-intermediario-niveis-1-2-e-3-c-cf8a52c8.html": {
 "cidades": [
@@ -40199,6 +40331,19 @@
 "titulo": "Libras Básico – Programa Trajetórias 2027 (Senac-RS), Porto Alegre",
 "ultimo": "2026-12-12"
 },
+"curso-libras-c-711dafec.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-711dafec",
+"local": "online",
+"regiao": "",
+"temas": [
+"linguas"
+],
+"titulo": "Libras",
+"ultimo": "2026-12-18"
+},
 "curso-libras-intermediario-c-3c8678f9.html": {
 "cidades": [
 "Ipameri"
@@ -41132,6 +41277,19 @@
 "titulo": "Logística para comércio eletrônico",
 "ultimo": "2026-12-18"
 },
+"curso-logistica-reversa-c-4a08234e.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-4a08234e",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Logística Reversa",
+"ultimo": "2026-12-18"
+},
 "curso-logistica-sustentavel-c-558e2969.html": {
 "cidades": [
 "Juruti"
@@ -41496,6 +41654,19 @@
 "emprego"
 ],
 "titulo": "Manejo Integrado do Milho",
+"ultimo": "2026-12-18"
+},
+"curso-manejo-na-producao-de-peixes-e-mariscos-c-01c52333.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-01c52333",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Manejo na Produção de Peixes e Mariscos",
 "ultimo": "2026-12-18"
 },
 "curso-manejo-produtivo-na-apicultura-c-9550cb96.html": {
@@ -47255,6 +47426,20 @@
 "negocio",
 "profissao",
 "emprego"
+],
+"titulo": "Negociação",
+"ultimo": "2026-12-18"
+},
+"curso-negociacao-c-b3d57f12.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UEMA (Plataforma Eskada, UemaNet)",
+"id": "C-b3d57f12",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar",
+"negocio"
 ],
 "titulo": "Negociação",
 "ultimo": "2026-12-18"

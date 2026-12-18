@@ -108,19 +108,20 @@
    "feito": "2026-12-13: escola.rs.gov.br/matriculas, lida no Chrome, confirma «Abertura da 2ª chamada: as inscrições para ingresso, reingresso e transferência estarão disponíveis a partir do dia 13/12 às 8h.»; o prazo de 06/01/2027 não aparece nessa página (a página da EJA ainda mostra só a 1.ª fase) e mantém-se o da notícia oficial; C-1ad03f17 sem mudanças (passa a Aberto sozinho, M5)."
   },
   {
-   "data": "2026-12-18",
+   "data": "2026-12-22",
    "titulo": "SENAI AM: Chamada Pública 2027",
    "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12."
+   "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12. 2026-12-18: ainda não saiu (a página só tem a Chamada 03/2026, conferido no Chrome); remarcado para 22/12."
   },
   {
-   "data": "2026-12-18",
+   "data": "2026-12-21",
    "titulo": "SENAI ES: gratuidade regimental 2027/1",
    "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12."
   },
   {
    "data": "2026-12-21",
@@ -176,7 +177,8 @@
    "titulo": "EJA do ES e de MG 2027",
    "tarefa": "Ver no site da Sedu ES se abriu a matrícula de novos alunos da EJA 2027 (em 2025 foi a partir de 13/01, presencial na escola) e preparar o resultado da EJA de MG (vagas remanescentes de 21/01 a 03/02/2027, frase oficial da SEE-MG).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-18: a EJA Profissional do ES (C-f5d81058) já está no site como «Por abrir» em 20/01/2027; falta a EJA comum do ES."
   },
   {
    "data": "2027-01-12",
@@ -448,12 +450,12 @@
    "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
   },
   {
-   "data": "2026-12-17",
+   "data": "2026-12-20",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue)."
   },
   {
    "data": "2026-12-17",
@@ -461,7 +463,7 @@
    "tarefa": "O PDF de 15/12/2026 (OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-V.6.pdf) escreve «Inscrições das Bolsas 17 de novembro de 2026 a 10 de janeiro de 2027» e a função cronograma() de scripts/senac_df_navegador.py não aceita o ano no meio: sem prazo, põe todas as turmas como encerradas e os 70 resultados do Senac DF saem do site (aconteceu a 16/12, durante cerca de 10 minutos). Até a expressão ser corrigida (aceitar «(?: de \\d{4})?» depois do mês de início; «Início da convocação para vagas remanescentes» em vez de «Abertura de Vagas Remanescentes»), fazer a leitura no Chrome mas NÃO substituir estado/navegador/senac_df.txt nem disparar senac_df_navegador.py. A leitura de 15/12 serve até 45 dias (MAX_DIAS). Depois da correção, gravar a leitura nova e conferir no registo «inscrições 17/11/2026 a 10/01/2027».",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-16: a leitura de 15/12 foi reposta e os resultados voltaram ao site. Corrigir o script está fora do que a tarefa diária pode alterar: precisa do sim do responsável."
+   "notas": "2026-12-16: a leitura de 15/12 foi reposta e os resultados voltaram ao site. Corrigir o script está fora do que a tarefa diária pode alterar: precisa do sim do responsável. 2026-12-18: saiu o PDF V.7, com a mesma frase do prazo; lido no Chrome e não gravado. À espera do sim do responsável para corrigir o script."
   },
   {
    "data": "2027-01-04",
@@ -478,6 +480,27 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": ""
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Maceió: cursos da Semtes com o Senac, prazo prorrogado com datas que não batem (T14)",
+   "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
+   "precisa_do_responsavel": true,
+   "feito": ""
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Pronasci Juventude São Paulo (IFSP): decidir se entra (entrevista com pontos)",
+   "tarefa": "C-22c63c8a está em Rever: 1.000 vagas gratuitas com bolsa de R$ 500 para jovens de 15 a 24 anos em 9 cidades de SP, inscrições até 10/01/2027. A seleção é por entrevista de acolhimento: 80 pontos sociais e 20 de «interesse e motivação», sem eliminação por conhecimento. O responsável decide se isso cabe na I5 (critérios sociais) ou fica fora pela E3. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": true,
+   "feito": ""
+  },
+  {
+   "data": "2027-02-03",
+   "titulo": "EJA Profissional do ES: conferir se as escolas ainda aceitam matrículas",
+   "tarefa": "C-f5d81058 abre a 20/01/2027 (matrícula direto na escola) e não tem data de fim. Ver no site da Sedu se ainda há vagas depois do início das aulas (02/02/2027); se não houver frase que o diga, passar a Expirado.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   }
  ]
 }

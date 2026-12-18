@@ -99,7 +99,7 @@
    "regiao": "Tocantins",
    "cidade": "",
    "entidade": "Governo do Tocantins",
-   "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias. 30/11/2026: www.to.gov.br/noticias e www.to.gov.br continuam a dar página de erro no Chrome com a VPN."
+   "nota": "26/11/2026: não carregou nem com a VPN do Brasil; conferir o endereço das notícias. 30/11/2026: www.to.gov.br/noticias e www.to.gov.br continuam a dar página de erro no Chrome com a VPN. 2026-12-18: abriu no Chrome com IP do Brasil (lista de notícias com data)."
   },
   {
    "nome": "SESI Acre – Nova EJA Profissionalizante",
@@ -450,7 +450,7 @@
    "regiao": "São Paulo",
    "cidade": "Itaquaquecetuba",
    "entidade": "Prefeitura de Itaquaquecetuba",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-18: /noticias abre no Chrome. Criada a EJA do 1.º semestre de 2027 (C-a3aae41f)."
   },
   {
    "nome": "Prefeitura do Guarujá (cursos gratuitos de qualificação)",
@@ -460,7 +460,7 @@
    "regiao": "São Paulo",
    "cidade": "Guarujá",
    "entidade": "Prefeitura do Guarujá",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-18: abre no Chrome. Pronasci Juventude (IFSP) em C-22c63c8a (Rever)."
   },
   {
    "nome": "Prefeitura de Limeira (cursos gratuitos de qualificação)",
@@ -690,7 +690,7 @@
    "regiao": "Pará",
    "cidade": "Belém",
    "entidade": "Instituto Federal do Pará (IFPA)",
-   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-16: a página inicial só mostra os menus; a lista «Inscrições abertas» não abriu por /inscricoes-abertas."
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-16: a página inicial só mostra os menus; a lista «Inscrições abertas» não abriu por /inscricoes-abertas. 2026-12-18: a lista «Inscrições abertas» está no menu da esquerda de qualquer página; os processos FIC ficam em «Outros programas». Português para Refugiados (Belém, 08 a 10/12) e Mulheres Mil (Abaetetuba, até 04/12) já fecharam."
   },
   {
    "nome": "Prefeitura de Mossoró (cursos gratuitos de qualificação)",
@@ -751,6 +751,16 @@
    "cidade": "Diadema",
    "entidade": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
    "nota": "Acrescentada a 16/12/2026 (cobertura T27: Diadema tinha 0 cursos presenciais). Autarquia municipal; dois ciclos por ano (inscrições em janeiro e em junho/julho), só para moradores de Diadema, vaga por ordem de chegada na matrícula presencial. Cada curso tem página própria em /curso/<nome>/ (lista em /wp-json/wp/v2/curso?per_page=100) com carga horária, idade e escolaridade; gratuidade e certificado em /perguntas-frequentes/. Ver o edital de cada ciclo e as notícias da Prefeitura de Diadema. O Programa Jovem Aprendiz fica fora (E13). 37 cursos criados a 16/12/2026. Não foi testado se o GitHub abre o site: se abrir, vale um leitor automático."
+  },
+  {
+   "nome": "Prefeitura de Campo Largo (notícias, cursos com o Senac e o Qualifica Paraná)",
+   "url": "https://www.campolargo.pr.gov.br/cidadao/noticia",
+   "tipo": "noticias",
+   "local": "BR-PR",
+   "regiao": "Paraná",
+   "cidade": "Campo Largo",
+   "entidade": "Prefeitura de Campo Largo",
+   "nota": "Acrescentada a 2026-12-18. A lista é montada por JavaScript (botões de página .page-button). Divulga turmas do Senac PR com palavra-chave pública (ex.: CAMPOLARGO2027), que o leitor do Senac PR trata como fechadas: criar à mão com a palavra-chave em «Como me inscrever». Não foi testado se o GitHub abre o site."
   }
  ]
 }

@@ -47,6 +47,10 @@ def main():
         if "pt_br" in titulo:
             titulo = titulo.rsplit("pt_br", 1)[1]
         titulo = re.sub(r"^[\s\)\u200e\u200f]+", "", titulo).strip()
+        titulo = re.sub(r"^Acessar PoCA - UFSCar Página inicial\s*", "", titulo)
+        titulo = re.sub(r"^\d+\s+", "", titulo).strip()
+        if titulo == "Introdução ao Programa":
+            titulo = "Introdução ao Programa R"
         if horas < 4:
             print("CURTO", i, titulo); continue
         if link in existentes:

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-18",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 59
+   "cursos_presenciais": 69
   },
   {
    "posicao": 2,
@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 96
+   "cursos_presenciais": 97
   },
   {
    "posicao": 4,
@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 45
+   "cursos_presenciais": 47
   },
   {
    "posicao": 9,
@@ -70,7 +70,7 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 17
   },
   {
    "posicao": 11,
@@ -189,7 +189,7 @@
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 28,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 6
   },
   {
    "posicao": 40,
@@ -287,7 +287,7 @@
    "cidade": "Serra",
    "uf": "ES",
    "populacao": 520653,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 42,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 4
   },
   {
    "posicao": 46,
@@ -329,7 +329,7 @@
    "cidade": "Vila Velha",
    "uf": "ES",
    "populacao": 467722,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 48,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 10
   },
   {
    "posicao": 51,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 6
   },
   {
    "posicao": 57,
@@ -434,7 +434,7 @@
    "cidade": "Anápolis",
    "uf": "GO",
    "populacao": 398869,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 20
   },
   {
    "posicao": 63,
@@ -483,7 +483,7 @@
    "cidade": "Itaquaquecetuba",
    "uf": "SP",
    "populacao": 369275,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 70,
@@ -497,7 +497,7 @@
    "cidade": "Blumenau",
    "uf": "SC",
    "populacao": 361261,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 72,
@@ -518,7 +518,7 @@
    "cidade": "Cariacica",
    "uf": "ES",
    "populacao": 353491,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 75,
@@ -567,7 +567,7 @@
    "cidade": "Uberaba",
    "uf": "MG",
    "populacao": 337836,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 82,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 12
   },
   {
    "posicao": 88,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 32
+   "cursos_presenciais": 35
   },
   {
    "posicao": 92,

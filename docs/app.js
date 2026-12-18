@@ -2233,14 +2233,20 @@
         " porque falta um requisito, pelas suas respostas em «Este curso é para mim?»." : "";
       notaPerfil.hidden = !escondidosPerfil;
       var presenciais = res.filter(function (c) { return c.modalidade !== "online"; }).length;
+      // quantos quadros a lista mostra: cursos da mesma inscrição vão juntos num só (M8); a paginação conta quadros
+      // («resultados») e o título conta cursos, por isso o título diz os dois quando são diferentes (18/12/2026, pedido do
+      // responsável: «90 cursos presenciais» e «Mostrando 1–10 de 67 resultados» pareciam não bater)
+      var nQuadros = agrupar(res).length;
+      var emQuadros = nQuadros !== res.length ? " em " + (nQuadros === 1 ? "1 resultado" : mil(nQuadros) + " resultados") : "";
       var resumo = res.length === 1 ? "1 curso" : mil(res.length) + " cursos";
       if (o && o !== "online" && res.length) resumo += res.length === 1 ? " presencial" : " presenciais";
+      resumo += emQuadros;
       // cartões gerais reúnem muitas turmas: a contagem diz também o total de turmas abertas (pedido do responsável, 28/11/2026)
       if (res.some(function (c) { return c.turmas_abertas; })) {
         var nOpcoes = res.reduce(function (s, c) { return s + ofertasAbertas(c); }, 0);
         // o número que se lê primeiro é o das turmas; os resultados vêm a seguir (pedido do responsável, 28/11/2026; «cartões» passou a «resultados», porque «cartão» lembra cartão de banco)
         resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
-          (o && o !== "online" ? " presenciais" : "") + " (em " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") + ")";
+          (o && o !== "online" ? " presenciais" : "") + " (em " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") + ")";
       }
       var nBreve = res.filter(soAbreEmBreve).length;
       if (nBreve && !nVizinhos) {
@@ -2253,8 +2259,12 @@
           (nVizinhos === 1 ? "1 em outra cidade" : mil(nVizinhos) + " em outras cidades") + " até 50 km";
       }
       contagem.textContent = res.length ? resumo : "";
+      var notaGrupos = el("cursos-nota-grupos");
+      if (!notaGrupos) { notaGrupos = document.createElement("p"); notaGrupos.id = "cursos-nota-grupos"; notaGrupos.className = "discreto"; contagem.insertAdjacentElement("afterend", notaGrupos); }
+      notaGrupos.textContent = "Alguns resultados reúnem vários cursos com a mesma inscrição.";
+      notaGrupos.hidden = !(res.length && nQuadros !== res.length);
       var botaoVer = el("cursos-ver-lista");
-      if (botaoVer) botaoVer.textContent = res.length ? "Ver " + (res.length === 1 ? "1 resultado" : res.length.toLocaleString("pt-BR") + " resultados") : "Fechar (nenhum curso com essas opções)";
+      if (botaoVer) botaoVer.textContent = res.length ? "Ver " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") : "Fechar (nenhum curso com essas opções)";
       medirBusca(texto.value, res.length);
       // filtros ativos, visíveis no topo da lista (na coluna da esquerda podem ficar fora da vista), cada um com ✕
       var ativos = [];

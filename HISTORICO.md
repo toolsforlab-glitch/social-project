@@ -1032,3 +1032,7 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Ficaram fora: AWS Cloud Practitioner (só em inglês), Certificados Profissionais do Google (mensalidade da Coursera), provas da Microsoft (pagas), Salesforce Trailhead (conteúdo do próprio sistema, parte em inglês), Santander Open Academy (processos de seleção).
 - Nova regra F9 em REGRAS.md.
 - Ajuste no mesmo dia: os 4 cursos da Cisco apareciam com «Gratuidade por confirmar» (a página só dizia «FREE», em inglês); a prova passou a ser a descrição oficial da página em português («Curso online gratuito…»). Os 2 cursos da Databricks ficaram «Oculto», por decisão do responsável, até haver frase oficial de gratuidade. Ficam 15 cursos novos no site.
+
+## 18/12/2026 — PUCRS Online e Uninter (tarefa 4 da sexta)
+- PUCRS Online «Formação Gratuita»: 45 aulas gravadas de 10 horas-aula; entraram 24, só as ligadas ao trabalho (decisão do responsável). Ficaram fora as culturais e acadêmicas, as jurídicas muito específicas e as de investimentos e bolsa. Prova de gratuidade: o título oficial de cada página («Formação Gratuita em …»); certificado: notícia oficial da PUCRS (portal.pucrs.br/?p=155084). Aviso no cartão: a página fala em «oferta por tempo limitado», sem data. Origem `pucrs_online`.
+- Uninter, cursos livres gratuitos: os 7 cursos do formulário de inscrição da página (as fichas antigas que estão no código da página ficaram fora). Sem página própria por curso: destino «lista». Origem `uninter`.

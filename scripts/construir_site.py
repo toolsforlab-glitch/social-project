@@ -38,6 +38,8 @@ PAGINAS = {
     "sobre.html": ("sobre", "Sobre | {nome}"),
     # página própria para o apoio (8/12/2026, pedido do responsável): era a seção «Como apoiar o site» do Sobre
     "apoiar.html": ("apoiar", "Como apoiar o site | {nome}"),
+    # declaração de acessibilidade (tarefa 6 de 18/12/2026, pedido do responsável)
+    "acessibilidade.html": ("acessibilidade", "Acessibilidade | {nome}"),
 }
 
 # Dados sobre quem pode entrar e as barreiras; só saem para o site se estiverem comprovados
@@ -365,6 +367,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 - [Para quem encaminha pessoas]({base}encaminhar.html): listas e fichas para imprimir, por cidade
 - [Os números do site]({base}numeros.html)
 - [Sobre]({base}sobre.html): como os cursos são escolhidos e conferidos
+- [Acessibilidade]({base}acessibilidade.html): o que o site faz para ser fácil de usar e como avisar sobre uma barreira
 - [Como apoiar o site]({base}apoiar.html): contribuir com qualquer valor pelo Pix
 
 {secoes_extra}Contato: contato@estudardegraca.com.br

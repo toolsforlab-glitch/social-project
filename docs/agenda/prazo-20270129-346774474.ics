@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-346774474@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Curso de Formação Inicial e Continuada de Karatê
+DESCRIPTION:Vilhena. Inscreva-se até hoje. Confirme na página oficial: https://selecao.ifro.edu.br/extensao-vilhena/2106-edital-n-50-2026-edital-de-selecao-de-cursistas-para-curso-de-fic-de-karate
+URL:https://selecao.ifro.edu.br/extensao-vilhena/2106-edital-n-50-2026-edital-de-selecao-de-cursistas-para-curso-de-fic-de-karate
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Curso de Formação Inicial e Continuada de Karatê
+END:VALARM
+END:VEVENT
+END:VCALENDAR

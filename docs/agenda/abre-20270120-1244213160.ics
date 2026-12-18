@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270120-1244213160@cursos-gratuitos
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Abre a inscrição: EJA Profissional 2027 – Ensino Médio integrado à qualificação profissional (Rede Estadual do Espírito Santo)
+DESCRIPTION:Alegre\, Anchieta\, Apiacá\, Boa Esperança\, Bom Jesus do Norte\, Cachoeiro de Itapemirim\, Cariacica\, Colatina\, Conceição do Castelo\, Ecoporanga\, Guarapari\, Ibatiba\, Itapemirim\, Iúna\, Linhares\, Muqui\, Pinheiros\, Presidente Kennedy\, Rio Bananal\, São Gabriel da Palha\, São José do Calçado\, São Mateus\, Serra\, Vargem Alta\, Vila Velha\, Vitória. A inscrição abre hoje. Confirme na página oficial: https://sedu.es.gov.br/sedu-amplia-oferta-da-eja-profissional-e-disponibiliza-mais-de-4-mil-vagas-para-2027
+URL:https://sedu.es.gov.br/sedu-amplia-oferta-da-eja-profissional-e-disponibiliza-mais-de-4-mil-vagas-para-2027
+END:VEVENT
+END:VCALENDAR

@@ -9004,6 +9004,21 @@
 "titulo": "Básico de GPS - Sistema de Posicionamento Global",
 "ultimo": "2026-12-06"
 },
+"curso-basico-de-lingua-alema-ii-nivel-a1-2-c-00083c9b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-18",
+"entidade": "USP (Faculdade de Filosofia, Letras e Ciências Humanas – Centro de Línguas)",
+"id": "C-00083c9b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Básico de Língua Alemã II (nível A1.2)",
+"ultimo": "2026-12-18"
+},
 "curso-basico-de-pequenos-frutos-amora-preta-framboesa-mirtilo-e-mo-c-e5966b1e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38482,6 +38497,21 @@
 "titulo": "Introdução à Inteligência Artificial: Conceitos Básicos",
 "ultimo": "2026-11-24"
 },
+"curso-introducao-a-inteligencia-artificial-e-programacao-em-python-c-9e016a93.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-18",
+"entidade": "USP (Instituto de Matemática, Estatística e Ciência da Computação – Programa de Verão)",
+"id": "C-9e016a93",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução à Inteligência Artificial e Programação em Python para Meninas",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-inteligencia-artificial-no-agro-c-9d415a5c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -45010,6 +45040,19 @@
 ],
 "titulo": "Memória e Patrimônio: Conceitos e Reflexões",
 "ultimo": "2026-11-26"
+},
+"curso-meninas-programadoras-introducao-a-programacao-100-online-c-3aaabd2d.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "USP (Instituto de Ciências Matemáticas e de Computação)",
+"id": "C-3aaabd2d",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Meninas Programadoras: Introdução à Programação (100% online)",
+"ultimo": "2026-12-18"
 },
 "curso-mensuracao-de-resultados-c-643ddbc2.html": {
 "cidades": [],

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-70302311@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Meninas Programadoras: Introdução à Programação (100% online)
+DESCRIPTION:On-line. A inscrição abre hoje. Confirme na página oficial: https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=550400654&cod_edicao=26001&numseqofeedi=1
+URL:https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=550400654&cod_edicao=26001&numseqofeedi=1
+END:VEVENT
+END:VCALENDAR

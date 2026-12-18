@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261231-337889918@cursos-gratuitos
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Último dia de inscrição: Introdução à Inteligência Artificial e Programação em Python para Meninas
+DESCRIPTION:São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=450400320&cod_edicao=26001&numseqofeedi=1
+URL:https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=450400320&cod_edicao=26001&numseqofeedi=1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Introdução à Inteligência Artificial e Programação em Python para Meninas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

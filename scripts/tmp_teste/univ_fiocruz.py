@@ -11,13 +11,27 @@ SEL = [  # (url, necessidades)
  (B1 + "letramentoracialsus2oferta", "profissao, direitos"), (B1 + "introducaosus", "profissao, direitos"),
  (B1 + "enfrentamento-mpox", "profissao"), (B1 + "literaciaidadismo", "profissao, direitos"),
  (B1 + "introsaudedigital", "profissao, digital"), (B1 + "infoparaosus", "profissao"),
- (B1 + "umasosaude", "profissao"), (B1 + "prenatal-acs", "profissao"), (B1 + "formavsus", "direitos"),
+ (B1 + "umasosaude", "profissao"), (B1 + "formavsus", "direitos"),
  (B1 + "prevdiabetessus", "profissao"), (B1 + "psmjovensindigenas", "profissao"),
  (B1 + "autocuidado_literacia_3ed", "profissao"), (B1 + "estigmadiscriminacao", "profissao, direitos"),
  (B1 + "divulgacao-cientifica-mooc", "profissao"), (B1 + "EDL", "profissao"),
  (B1 + "ultradiag2ed", "profissao"), (B1 + "acessibilidade_sus", "profissao, direitos"),
  (B1 + "ensinoremoto", "profissao, digital"),
 ]
+TIT = {
+ "letramentoracialsus2oferta": "Letramento racial para trabalhadores do SUS",
+ "introducaosus": "Introdução ao Sistema Único de Saúde - SUS",
+ "enfrentamento-mpox": "Mpox: Vigilância, Informação e Educação em Saúde",
+ "literaciaidadismo": "Literacia em idadismo estrutural e discriminação por idade",
+ "introsaudedigital": "Introdução à Saúde Digital",
+ "infoparaosus": "Informação para o SUS: políticas e sistemas",
+ "umasosaude": "Introdução à Uma Só Saúde",
+ "formavsus": "Formação em Monitoramento e Avaliação para o Controle Social no SUS",
+ "prevdiabetessus": "Diabetes Mellitus no SUS: promoção, prevenção e fortalecimento do autocuidado",
+ "psmjovensindigenas": "Promoção da Saúde Mental de Jovens Indígenas",
+ "autocuidado_literacia_3ed": "Autocuidado em saúde e a literacia para a promoção da saúde e a prevenção de doenças crônicas na Atenção Primária à Saúde (APS)",
+ "estigmadiscriminacao": "Enfrentamento ao estigma e discriminação de populações em situação de vulnerabilidade nos serviços de saúde",
+}
 CAT = "https://campusvirtual.fiocruz.br/portal/sites/default/files/catalogo_cursos_CVF_nov-2025.2.pdf"
 FG = "O Campus Virtual Fiocruz oferece cursos online, gratuitos e em grande escala por meio de plataforma própria."
 S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0 (EstudarDeGraca)"
@@ -47,7 +61,11 @@ def main():
         ap = re.search(r"Total de vagas: \d+ Apresentação (.*?)( Organização | Coordenação | Público-alvo |$)", t)
         if not (m and pub and org and cert):
             print("SEM PADRÃO", link, t[:300]); continue
-        titulo, horas = m.group(1).strip(), int(org.group(2))
+        horas = int(org.group(2))
+        slug = link.rstrip("/").rsplit("/", 1)[1]
+        titulo = TIT.get(slug)
+        if not titulo or not m or not m.group(1).lower().startswith(titulo[:25].lower()):
+            print("TÍTULO NÃO CONFERE", slug, (m.group(1)[:80] if m else "")); continue
         if "autoinstrucional" not in org.group(1):
             print("NÃO AUTOINSTRUCIONAL", titulo); continue
         if vag and int(vag.group(1)) >= int(vag.group(2)):

@@ -39,7 +39,7 @@ def main():
         cab, horas, pub, desc = m.group(1), int(m.group(2)), m.group(3).strip(), m.group(6).strip()
         titulo = re.sub(r"^(Qualificação Profissional|Qualificação|Atualização|Aperfeiçoamento)\s+", "", cab).strip()
         instit = ""
-        for nome in ("Fundação Oswaldo Cruz", "Universidade Federal"):
+        for nome in ("Fundação Oswaldo Cruz", "FIOCRUZ Pernambuco", "Universidade Federal"):
             if nome in titulo:
                 titulo, instit = titulo.split(nome, 1)[0].strip(), (nome + titulo.split(nome, 1)[1]).strip()
         ate = f"{mat.group(3)}-{mat.group(2)}-{mat.group(1)}"

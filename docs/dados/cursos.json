@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T12:02",
+ "atualizado": "2026-12-18T12:13",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -598748,7 +598748,7 @@
    "cidade": "",
    "descricao": "Este curso introdutório leva você ao mundo da segurança cibernética. Você aprenderá noções básicas de segurança cibernética para proteger sua vida digital pessoal e obter informações sobre os maiores desafios de segurança que empresas, governos e instituições educacionais enfrentam hoje.",
    "descricao_origem": "pagina",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
     "digital"
@@ -598814,7 +598814,7 @@
    "cidade": "",
    "descricao": "Este curso aborda a base de redes e dispositivos de rede, mídia e protocolos. Você observará os dados fluindo através de uma rede e configurará os dispositivos para se conectarem às redes. Por fim, você aprenderá a usar diferentes protocolos e aplicações de rede para realizar tarefas de rede.",
    "descricao_origem": "pagina",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
     "profissao"
@@ -598880,7 +598880,7 @@
    "cidade": "",
    "descricao": "Fundamentos do Hardware do Computador explora os fundamentos de computadores e dispositivos móveis, os componentes que os compõem, como eles funcionam e ferramentas e técnicas básicas de solução de problemas. Este curso é um excelente ponto de partida para qualquer carreira em TI.",
    "descricao_origem": "pagina",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
     "profissao"
@@ -598946,7 +598946,7 @@
    "cidade": "",
    "descricao": "Aprenda conceitos fundamentais de programação de computadores e comece a desenvolver habilidades de codificação com a linguagem de programação Python. O Python é uma ótima primeira linguagem de programação para aprender e não requer conhecimento prévio de programação.",
    "descricao_origem": "pagina",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
     "profissao"

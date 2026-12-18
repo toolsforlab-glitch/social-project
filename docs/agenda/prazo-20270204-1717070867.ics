@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270204-1717070867@cursos-gratuitos
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Último dia de inscrição: Inglês - Ciclo Básico 1 – IFSC Lages
+DESCRIPTION:Lages. Inscreva-se até hoje. Confirme na página oficial: https://www.ifsc.edu.br/documents/d/ingresso/_edital-31_deing_2027_1-idiomas-ordem-de-inscricao-1-
+URL:https://www.ifsc.edu.br/documents/d/ingresso/_edital-31_deing_2027_1-idiomas-ordem-de-inscricao-1-
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Inglês - Ciclo Básico 1 – IFSC Lages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

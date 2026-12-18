@@ -1358,6 +1358,22 @@
 "titulo": "Agente Comunitário de Saúde",
 "ultimo": "2026-12-18"
 },
+"curso-agente-comunitario-de-transformacao-socioambiental-ifsc-gasp-c-7abdd463.html": {
+"cidades": [
+"Gaspar"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-7abdd463",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"direitos"
+],
+"titulo": "Agente Comunitário de Transformação Socioambiental – IFSC Gaspar",
+"ultimo": "2026-12-18"
+},
 "curso-agente-de-aeroporto-c-51ae45c6.html": {
 "cidades": [
 "São Paulo"
@@ -24473,6 +24489,21 @@
 "titulo": "Empreendedorismo Digital",
 "ultimo": "2026-12-01"
 },
+"curso-empreendedorismo-e-gestao-de-pequenos-negocios-ifsc-urupema-c-1a19db1e.html": {
+"cidades": [
+"Urupema"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-1a19db1e",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"negocio"
+],
+"titulo": "Empreendedorismo e Gestão de Pequenos Negócios – IFSC Urupema",
+"ultimo": "2026-12-18"
+},
 "curso-empreendedorismo-e-inovacao-c-3d5cba1d.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -25679,6 +25710,21 @@
 "titulo": "Espanhol 1",
 "ultimo": "2026-11-24"
 },
+"curso-espanhol-1-ifsc-florianopolis-continente-c-3a682a45.html": {
+"cidades": [
+"Florianópolis"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-3a682a45",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Espanhol 1 – IFSC Florianópolis-Continente",
+"ultimo": "2026-12-18"
+},
 "curso-espanhol-10-c-2a991a6a.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -25985,6 +26031,36 @@
 ],
 "titulo": "Espanhol Básico I (semipresencial) – IFMS em Sidrolândia",
 "ultimo": "2026-12-13"
+},
+"curso-espanhol-basico-ifsc-sao-miguel-do-oeste-c-abf46930.html": {
+"cidades": [
+"São Miguel do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-abf46930",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Espanhol Básico – IFSC São Miguel do Oeste",
+"ultimo": "2026-12-18"
+},
+"curso-espanhol-basico-lingua-e-cultura-modulo-1-ifsc-canoinhas-c-f4105abe.html": {
+"cidades": [
+"Canoinhas"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-f4105abe",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Espanhol Básico: Língua e Cultura - Módulo 1 – IFSC Canoinhas",
+"ultimo": "2026-12-18"
 },
 "curso-espanhol-basico-niveis-1-e-2-c-a85201ba.html": {
 "cidades": [
@@ -34235,6 +34311,22 @@
 "titulo": "Informática Básica - Gestão Rural",
 "ultimo": "2026-12-18"
 },
+"curso-informatica-basica-ifsc-criciuma-c-341b0bec.html": {
+"cidades": [
+"Balneário Rincão"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-341b0bec",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Informática Básica – IFSC Criciúma",
+"ultimo": "2026-12-18"
+},
 "curso-informatica-basica-no-sesc-ler-goiana-bolsas-do-pcg-2027-c-a2626942.html": {
 "cidades": [
 "Goiana"
@@ -34593,6 +34685,36 @@
 "titulo": "Inglês 1",
 "ultimo": "2026-11-24"
 },
+"curso-ingles-1-ifsc-florianopolis-continente-c-6a65d3d6.html": {
+"cidades": [
+"Florianópolis"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-6a65d3d6",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês 1 – IFSC Florianópolis-Continente",
+"ultimo": "2026-12-18"
+},
+"curso-ingles-1-ifsc-gaspar-c-74b7ea43.html": {
+"cidades": [
+"Gaspar"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-74b7ea43",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês 1 – IFSC Gaspar",
+"ultimo": "2026-12-18"
+},
 "curso-ingles-10-c-a093d407.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -34879,6 +35001,21 @@
 "titulo": "Inglês Básico",
 "ultimo": "2026-11-28"
 },
+"curso-ingles-basico-ciclo-basico-2-ifsc-garopaba-c-e4c2ef6a.html": {
+"cidades": [
+"Garopaba"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-e4c2ef6a",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês Básico - Ciclo Básico 2 – IFSC Garopaba",
+"ultimo": "2026-12-18"
+},
 "curso-ingles-basico-i-semipresencial-ifms-em-amambai-c-7e28bcf8.html": {
 "cidades": [
 "Amambai"
@@ -35090,6 +35227,36 @@
 "titulo": "Inglês Básico no Sesc Piedade (Jaboatão dos Guararapes) – bolsas do PCG 2027",
 "ultimo": "2026-12-09"
 },
+"curso-ingles-ciclo-basico-1-ifsc-lages-c-e65f2d06.html": {
+"cidades": [
+"Lages"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-e65f2d06",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês - Ciclo Básico 1 – IFSC Lages",
+"ultimo": "2026-12-18"
+},
+"curso-ingles-ciclo-basico-1-ifsc-sao-carlos-c-1d0e37a5.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-1d0e37a5",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês – Ciclo Básico 1 – IFSC São Carlos",
+"ultimo": "2026-12-18"
+},
 "curso-ingles-e-espanhol-para-camareiras-garcons-e-recepcionistas-c-111d3e0b.html": {
 "cidades": [
 "São Paulo"
@@ -35136,6 +35303,21 @@
 ],
 "titulo": "Inglês Intermediário - níveis 1, 2 e 3",
 "ultimo": "2026-12-01"
+},
+"curso-ingles-nivel-1-ifsc-urupema-c-8fcdd153.html": {
+"cidades": [
+"Urupema"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-8fcdd153",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês Nível 1 – IFSC Urupema",
+"ultimo": "2026-12-18"
 },
 "curso-ingles-nivel-basico-c-72f9fa63.html": {
 "cidades": [],
@@ -35722,6 +35904,22 @@
 "titulo": "Instalação e Manutenção de Split (Ar-condicionado) MDS-Sul",
 "ultimo": "2026-11-28"
 },
+"curso-instalacao-eletrica-predial-ifsc-criciuma-c-15f25ca8.html": {
+"cidades": [
+"Balneário Rincão"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-15f25ca8",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalação Elétrica Predial – IFSC Criciúma",
+"ultimo": "2026-12-18"
+},
 "curso-instalacoes-eletricas-prediais-de-baixa-tensao-c-c29e9648.html": {
 "cidades": [
 "Alexânia",
@@ -35872,6 +36070,22 @@
 "emprego"
 ],
 "titulo": "Instalador de sistemas fotovoltaicos / Célula Fotovoltaica - Instalação Off Grid",
+"ultimo": "2026-12-18"
+},
+"curso-instalador-de-sistemas-fotovoltaicos-ifsc-ararangua-c-32160efb.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-32160efb",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Instalador de Sistemas Fotovoltaicos – IFSC Araranguá",
 "ultimo": "2026-12-18"
 },
 "curso-instalador-de-sistemas-fotovoltaicos-predial-c-3e6755ab.html": {
@@ -37939,6 +38153,21 @@
 ],
 "titulo": "Jogos de equipe",
 "ultimo": "2026-12-10"
+},
+"curso-jogos-de-tabuleiros-ifsc-sao-carlos-c-b66686e7.html": {
+"cidades": [
+"São Carlos"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-b66686e7",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"mudar"
+],
+"titulo": "Jogos de Tabuleiros – IFSC São Carlos",
+"ultimo": "2026-12-18"
 },
 "curso-jornada-da-mulher-trabalhadora-alongamento-de-unhas-extensao-c-f928d51a.html": {
 "cidades": [
@@ -42484,6 +42713,22 @@
 "titulo": "Mecânico de freios, suspensão e direção",
 "ultimo": "2026-12-18"
 },
+"curso-mecanico-de-freios-suspensao-e-direcao-de-veiculos-leves-ifs-c-88fbbc8b.html": {
+"cidades": [
+"Florianópolis"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-88fbbc8b",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mecânico de Freios, Suspensão e Direção de Veículos Leves – IFSC Florianópolis-Centro",
+"ultimo": "2026-12-18"
+},
 "curso-mecanico-de-freios-suspensao-e-direcao-veiculos-leves-c-50c3c154.html": {
 "cidades": [
 "Bragança"
@@ -43139,6 +43384,22 @@
 ],
 "titulo": "Mestre de Cerimônias: técnicas de apresentação de eventos",
 "ultimo": "2026-12-01"
+},
+"curso-mestre-de-obras-ifsc-criciuma-c-8b8c836d.html": {
+"cidades": [
+"Balneário Rincão"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-8b8c836d",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Mestre de Obras – IFSC Criciúma",
+"ultimo": "2026-12-18"
 },
 "curso-mestre-padeiro-c-3903135a.html": {
 "cidades": [
@@ -43841,6 +44102,22 @@
 "titulo": "Moda Infantil",
 "ultimo": "2026-12-01"
 },
+"curso-modelagem-basica-ifsc-gaspar-c-a0e14fd1.html": {
+"cidades": [
+"Gaspar"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-a0e14fd1",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Modelagem Básica – IFSC Gaspar",
+"ultimo": "2026-12-18"
+},
 "curso-modelagem-bim-para-instalacoes-eletricas-c-7daf0a5a.html": {
 "cidades": [
 "São José dos Campos"
@@ -44505,6 +44782,23 @@
 "id": "C-0cd3c066",
 "local": "BR-ES",
 "regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Montador e Reparador de Computador",
+"ultimo": "2026-12-18"
+},
+"curso-montador-e-reparador-de-computador-c-dd53a8ba.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-18",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-dd53a8ba",
+"local": "BR-CE",
+"regiao": "Ceará",
 "temas": [
 "profissao",
 "emprego",
@@ -48090,6 +48384,22 @@
 "titulo": "Organização de Eventos de Funeral",
 "ultimo": "2026-12-16"
 },
+"curso-organizacao-de-eventos-ifsc-urupema-c-1536d533.html": {
+"cidades": [
+"Urupema"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-1536d533",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Organização de Eventos – IFSC Urupema",
+"ultimo": "2026-12-18"
+},
 "curso-organizacao-de-shows-c-a1209d85.html": {
 "cidades": [
 "Jundiaí"
@@ -50689,6 +50999,66 @@
 "emprego"
 ],
 "titulo": "Português - Interpretação de Texto e Emprego de Regras Gramaticais",
+"ultimo": "2026-12-18"
+},
+"curso-portugues-lingua-de-acolhimento-portugues-1-ifsc-jaragua-do-c-6f19bc53.html": {
+"cidades": [
+"Jaraguá do Sul"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-6f19bc53",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"portugues"
+],
+"titulo": "Português Língua de Acolhimento - Português 1 – IFSC Jaraguá do Sul-Rau",
+"ultimo": "2026-12-18"
+},
+"curso-portugues-lingua-de-acolhimento-portugues-i-ifsc-sao-lourenc-c-f64d008b.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-f64d008b",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"portugues"
+],
+"titulo": "Português Língua de Acolhimento - Português I – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
+},
+"curso-portugues-lingua-de-acolhimento-portugues-iii-ifsc-sao-loure-c-563230e0.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-563230e0",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"portugues"
+],
+"titulo": "Português Língua de Acolhimento - Português III – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
+},
+"curso-portugues-para-fins-academicos-ifsc-urupema-c-816a0c30.html": {
+"cidades": [
+"Urupema"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-816a0c30",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"portugues"
+],
+"titulo": "Português para fins acadêmicos – IFSC Urupema",
 "ultimo": "2026-12-18"
 },
 "curso-pos-colheita-de-graos-c-4f167ed5.html": {
@@ -58198,6 +58568,22 @@
 "titulo": "Segurança em Máquinas e Equipamentos NR12 - Fundamentos Básicos",
 "ultimo": "2026-12-18"
 },
+"curso-seguranca-em-servicos-de-eletricidade-nr-10-ifsc-ararangua-c-8da43bb6.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-8da43bb6",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Segurança em Serviços de Eletricidade (NR-10) – IFSC Araranguá",
+"ultimo": "2026-12-18"
+},
 "curso-seguranca-espaco-confinado-supervisor-c-00be72f0.html": {
 "cidades": [
 "Perdizes",
@@ -62802,6 +63188,38 @@
 "titulo": "Técnico em Administração (subsequente) – IFC São Francisco do Sul 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-administracao-subsequente-para-quem-ja-terminou-o-c-0bc92d3f.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-0bc92d3f",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Administração (subsequente, para quem já terminou o ensino médio) – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-administracao-subsequente-para-quem-ja-terminou-o-c-d149a1d6.html": {
+"cidades": [
+"Lages"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-d149a1d6",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Administração (subsequente, para quem já terminou o ensino médio) – IFSC Lages",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-administracao-tailandia-psa-sectet-2027-01-c-b8667469.html": {
 "cidades": [
 "Tailândia"
@@ -63598,6 +64016,22 @@
 "titulo": "Técnico em Automação Industrial (subsequente) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-automacao-industrial-subsequente-para-quem-ja-ter-c-ff741607.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-ff741607",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Automação Industrial (subsequente, para quem já terminou o ensino médio) – IFSC Araranguá",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-biblioteconomia-belem-psa-sectet-2027-01-c-1ed83c15.html": {
 "cidades": [
 "Belém"
@@ -63775,6 +64209,22 @@
 "profissao"
 ],
 "titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFSP Campus Birigui",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-comercio-subsequente-para-quem-ja-terminou-o-ensi-c-f7319a50.html": {
+"cidades": [
+"Caçador"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-f7319a50",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Comércio (subsequente, para quem já terminou o ensino médio) – IFSC Caçador",
 "ultimo": "2026-12-18"
 },
 "curso-tecnico-em-computacao-grafica-belem-psa-sectet-2027-01-c-5a3f18ba.html": {
@@ -64065,6 +64515,22 @@
 "titulo": "Técnico em Desenvolvimento de Sistemas (subsequente) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-desenvolvimento-de-sistemas-subsequente-para-quem-c-d1151b1f.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-d1151b1f",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Desenvolvimento de Sistemas (subsequente, para quem já terminou o ensino médio) – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-desenvolvimento-de-sistemas-xinguara-psa-sectet-2-c-d90578f2.html": {
 "cidades": [
 "Xinguara"
@@ -64330,6 +64796,38 @@
 "titulo": "Técnico em Edificações (subsequente) – IFC Fraiburgo 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-edificacoes-subsequente-para-quem-ja-terminou-o-e-c-399ab740.html": {
+"cidades": [
+"Criciúma"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-399ab740",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Edificações (subsequente, para quem já terminou o ensino médio) – IFSC Criciúma",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-eletroeletronica-subsequente-para-quem-ja-termino-c-767c9aa7.html": {
+"cidades": [
+"Chapecó"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-767c9aa7",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Eletroeletrônica (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-eletromecanica-c-f35120dc.html": {
 "cidades": [
 "Imperatriz"
@@ -64475,6 +64973,38 @@
 ],
 "titulo": "Técnico em Eletrotécnica (subsequente) – IFC Videira 2027/1",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-eletrotecnica-subsequente-para-quem-ja-terminou-o-c-205f96b2.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-205f96b2",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Eletrotécnica (subsequente, para quem já terminou o ensino médio) – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-eletrotecnica-subsequente-para-quem-ja-terminou-o-c-fb3e5448.html": {
+"cidades": [
+"Criciúma"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-fb3e5448",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Eletrotécnica (subsequente, para quem já terminou o ensino médio) – IFSC Criciúma",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-enfermagem-abaetetuba-psa-sectet-2027-01-c-e6cba205.html": {
 "cidades": [
@@ -66930,6 +67460,22 @@
 "titulo": "Técnico em Mecânica (concomitante, para quem está no ensino médio) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-mecanica-concomitante-para-quem-esta-no-ensino-me-c-f76b750a.html": {
+"cidades": [
+"Joinville"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-f76b750a",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Mecânica (concomitante, para quem está no ensino médio) – IFSC Joinville",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-mecanica-integrado-ao-ensino-medio-eja-ifsp-campu-c-8a085759.html": {
 "cidades": [
 "Sertãozinho"
@@ -66975,6 +67521,54 @@
 ],
 "titulo": "Técnico em Mecânica (subsequente) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-355a67af.html": {
+"cidades": [
+"Lages"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-355a67af",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Mecânica (subsequente, para quem já terminou o ensino médio) – IFSC Lages",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-37bd4e69.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-37bd4e69",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Mecânica (subsequente, para quem já terminou o ensino médio) – IFSC Araranguá",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-448e6dae.html": {
+"cidades": [
+"Chapecó"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-448e6dae",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Mecânica (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-meio-ambiente-ananindeua-psa-sectet-2027-01-c-da8d02df.html": {
 "cidades": [
@@ -67977,6 +68571,22 @@
 "titulo": "Técnico em Química – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-quimica-subsequente-para-quem-ja-terminou-o-ensin-c-f6b0cf0e.html": {
+"cidades": [
+"Lages"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-f6b0cf0e",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Química (subsequente, para quem já terminou o ensino médio) – IFSC Lages",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-radiologia-c-50e3aac1.html": {
 "cidades": [
 "Brasília"
@@ -68183,6 +68793,22 @@
 ],
 "titulo": "Técnico em Recursos Humanos – Santana do Araguaia (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-recursos-humanos-subsequente-para-quem-ja-termino-c-35d65f64.html": {
+"cidades": [
+"São Lourenço do Oeste"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-35d65f64",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Recursos Humanos (subsequente, para quem já terminou o ensino médio) – IFSC São Lourenço do Oeste",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-redes-de-computadores-belem-psa-sectet-2027-01-c-82474bdb.html": {
 "cidades": [
@@ -68941,6 +69567,22 @@
 "titulo": "Técnico em Segurança do Trabalho (subsequente) – IFC Videira 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-seguranca-do-trabalho-subsequente-para-quem-ja-te-c-fcf29f88.html": {
+"cidades": [
+"Chapecó"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-fcf29f88",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Segurança do Trabalho (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-seguranca-do-trabalho-tailandia-psa-sectet-2027-0-c-39a03ac8.html": {
 "cidades": [
 "Tailândia"
@@ -69162,6 +69804,22 @@
 "emprego"
 ],
 "titulo": "Técnico em Vendas",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-vestuario-subsequente-para-quem-ja-terminou-o-ens-c-62553f0f.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-62553f0f",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Vestuário (subsequente, para quem já terminou o ensino médio) – IFSC Araranguá",
 "ultimo": "2026-12-18"
 },
 "curso-tecnico-em-veterinaria-belem-psa-sectet-2027-01-c-69a52165.html": {
@@ -70788,6 +71446,22 @@
 ],
 "titulo": "Torneio de pesca",
 "ultimo": "2026-12-04"
+},
+"curso-torneiro-mecanico-ifsc-ararangua-c-dc27d816.html": {
+"cidades": [
+"Araranguá"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Santa Catarina (IFSC)",
+"id": "C-dc27d816",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Torneiro Mecânico – IFSC Araranguá",
+"ultimo": "2026-12-18"
 },
 "curso-torneiro-mecanico-senai-df-gratuidade-regimental-edital-01-2-c-b33e304e.html": {
 "cidades": [

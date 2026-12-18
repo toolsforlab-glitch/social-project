@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270219-2028555224@cursos-gratuitos
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Último dia de inscrição: Montador e Reparador de Computador
+DESCRIPTION:Senac Iguatu\, Iguatu. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-10-20-montador-e-reparador-de-computador/
+URL:https://psg.ce.senac.br/oportunidade/2027-10-20-montador-e-reparador-de-computador/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Montador e Reparador de Computador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

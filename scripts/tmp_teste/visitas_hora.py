@@ -10,7 +10,7 @@ def q(sql):
 print("== visitas por hora (Brasília), últimos 6 dias ==")
 for l in q("SELECT formatDateTime(toStartOfHour(timestamp - INTERVAL '3' HOUR), '%Y-%m-%d %H') AS h, blob1 AS a, "
            "SUM(_sample_interval) AS n FROM estudar_acessos WHERE timestamp >= NOW() - INTERVAL '6' DAY "
-           "AND blob1 IN ('visita','visto','inscricao') GROUP BY h, a ORDER BY h"):
+           "AND blob1 IN ('visita','acesso','inscricao') GROUP BY h, a ORDER BY h"):
     print(l)
 print("== visitas por 10 min, últimas 30 h ==")
 for l in q("SELECT formatDateTime(toStartOfInterval(timestamp - INTERVAL '3' HOUR, INTERVAL '10' MINUTE), '%Y-%m-%d %H:%M') AS m, "

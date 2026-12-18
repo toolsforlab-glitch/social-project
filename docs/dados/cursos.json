@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T20:04",
+ "atualizado": "2026-12-18T20:14",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -619851,12 +619851,7 @@
    "internet": "",
    "ajuda": "",
    "documentos": "",
-   "etiquetas": [
-    {
-     "texto": "Para pessoas LGBTQIA+",
-     "frase": "Estar cursando ou ter concluído o Ensino Médio ou EJA e identificar-se com o gênero feminino ou não binário."
-    }
-   ],
+   "etiquetas": [],
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
@@ -619921,12 +619916,7 @@
    "internet": "",
    "ajuda": "",
    "documentos": "",
-   "etiquetas": [
-    {
-     "texto": "Para pessoas LGBTQIA+",
-     "frase": "Estudantes do Ensino Médio que se identificam com o gênero feminino ou não binário"
-    }
-   ],
+   "etiquetas": [],
    "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],

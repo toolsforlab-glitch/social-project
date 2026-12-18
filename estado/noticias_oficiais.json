@@ -5,19 +5,22 @@
    "https://natal.rn.gov.br/news/post2/46225": "2026-12-01"
   },
   "Prefeitura de Maceió": {
-   "https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-oferta-50-vagas-em-cursos-gratuitos-de-qualificacao-profissional-para-2027": "2026-11-23"
+   "https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-oferta-50-vagas-em-cursos-gratuitos-de-qualificacao-profissional-para-2027": "2026-11-23",
+   "https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro": "2026-12-18"
   },
   "Prefeitura de Fortaleza": {
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-oferta-7-3-mil-vagas-em-32-cursos-gratuitos-de-capacitacao-profissional": "2026-11-23",
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-lanca-milhares-de-vagas-em-dezenas-de-cursos-gratuitos-de-capacitacao-profissional": "2026-11-23",
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-709-oportunidades-de-trabalho-mutirao-na-praia-do-futuro-atendimento-na-expolog-e-cursos-de-qualificacao-pelo-sine": "2026-11-26",
-   "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-409-vagas-no-sine-municipal-realiza-mega-feirao-de-empregos-e-oferta-cursos-de-qualificacao": "2026-12-10"
+   "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-409-vagas-no-sine-municipal-realiza-mega-feirao-de-empregos-e-oferta-cursos-de-qualificacao": "2026-12-10",
+   "https://www.fortaleza.ce.gov.br/noticias/fortaleza-abre-mais-de-2-mil-oportunidades-de-trabalho-com-selecoes-presenciais-e-cursos-gratuitos-no-sine-municipal": "2026-12-18"
   },
   "Prefeitura de Fortaleza – Fortaleza Inclusiva": {
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-oferta-7-3-mil-vagas-em-32-cursos-gratuitos-de-capacitacao-profissional": "2026-11-23",
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-lanca-milhares-de-vagas-em-dezenas-de-cursos-gratuitos-de-capacitacao-profissional": "2026-11-23",
    "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-709-oportunidades-de-trabalho-mutirao-na-praia-do-futuro-atendimento-na-expolog-e-cursos-de-qualificacao-pelo-sine": "2026-11-26",
-   "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-409-vagas-no-sine-municipal-realiza-mega-feirao-de-empregos-e-oferta-cursos-de-qualificacao": "2026-12-10"
+   "https://www.fortaleza.ce.gov.br/noticias/prefeitura-disponibiliza-2-409-vagas-no-sine-municipal-realiza-mega-feirao-de-empregos-e-oferta-cursos-de-qualificacao": "2026-12-10",
+   "https://www.fortaleza.ce.gov.br/noticias/fortaleza-abre-mais-de-2-mil-oportunidades-de-trabalho-com-selecoes-presenciais-e-cursos-gratuitos-no-sine-municipal": "2026-12-18"
   },
   "Governo do Piauí": {
    "https://www.pi.gov.br/mais-de-380-pessoas-concluem-curso-gratuito-de-alimentacao-saudavel-no-piaui/": "2026-11-23",
@@ -196,7 +199,8 @@
    "https://www.agenciabrasilia.df.gov.br/w/curso-gratuito-de-alongamento-de-unhas-abre-novas-oportunidades-para-maes-atipicas-no-df": "2026-12-05",
    "https://www.agenciabrasilia.df.gov.br/w/casa-da-m%C3%A3e-at%C3%ADpica-inscreve-para-cursos-gratuitos-de-trancistas-e-depiladores": "2026-12-05",
    "https://www.agenciabrasilia.df.gov.br/w/jornada-da-mulher-trabalhadora-oferece-cursos-de-qualificacao-profissional-no-itapoa-e-em-sobradinho-ii": "2026-12-05",
-   "https://www.agenciabrasilia.df.gov.br/w/em-forum-celina-leao-defende-integracao-entre-qualificacao-profissional-e-mercado-de-trabalho": "2026-12-10"
+   "https://www.agenciabrasilia.df.gov.br/w/em-forum-celina-leao-defende-integracao-entre-qualificacao-profissional-e-mercado-de-trabalho": "2026-12-10",
+   "https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2": "2026-12-18"
   },
   "Instituto Federal de Minas Gerais (IFMG) – notícias": {
    "https://www.ifmg.edu.br/portal/extensao/formacao-inicial-e-continuada-fic": "2026-11-29",
@@ -642,57 +646,171 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-15",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "Instituto Federal de Minas Gerais (IFMG) – notícias": {
    "desde": "2026-12-17",
-   "ultima": "2026-12-17",
-   "erro": "URLError",
+   "ultima": "2026-12-18",
+   "erro": "HTTPError",
    "link": "https://www.ifmg.edu.br/portal/noticias"
   },
-  "Centro Paula Souza (Etecs e Fatecs)": {
-   "desde": "2026-12-17",
-   "ultima": "2026-12-17",
-   "erro": "TimeoutError",
-   "link": "https://www.cps.sp.gov.br/wp-json/wp/v2/posts"
-  },
-  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
-   "desde": "2026-12-17",
-   "ultima": "2026-12-17",
-   "erro": "RemoteDisconnected",
-   "link": "https://fgtas.rs.gov.br/noticias"
-  },
-  "Prefeitura Municipal de Canoas": {
-   "desde": "2026-12-17",
-   "ultima": "2026-12-17",
+  "Governo de Rondônia – IDEP": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
    "erro": "URLError",
-   "link": "https://www.canoas.rs.gov.br/"
+   "link": "https://rondonia.ro.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Porto Velho": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.portovelho.ro.gov.br/noticias"
+  },
+  "Governo de Goiás (portal goias.gov.br)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
+  },
+  "Utramig – Fundação de Educação para o Trabalho de MG": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "JSONDecodeError",
+   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Nova Iguaçu": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "JSONDecodeError",
+   "link": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Cotia": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.cotia.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de São Vicente – notícias": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.saovicente.sp.gov.br/noticias"
+  },
+  "Secretaria de Educação de Pernambuco (SEE-PE) – inclui Escolas Técnicas Estaduais (ETEs) e EJA": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://portal.educacao.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Secretaria da Educação da Bahia (SEC-BA) – educação profissional, Pronatec e EJA": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.ba.gov.br/educacao/noticias?title=cursos"
+  },
+  "Prefeitura Municipal de Macapá – Agência de Notícias": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "JSONDecodeError",
+   "link": "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts"
+  },
+  "Instituto Federal de Santa Catarina (IFSC) – Editais com inscrições abertas": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas"
+  },
+  "Instituto Federal do Rio Grande do Sul (IFRS) – portal da Reitoria": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "HTTPError",
+   "link": "https://ifrs.edu.br/wp-json/wp/v2/posts"
+  },
+  "IFRS Campus Restinga (Porto Alegre)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "HTTPError",
+   "link": "https://ifrs.edu.br/restinga/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Aracaju – Fundat (qualificação profissional)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.aracaju.se.gov.br/api/v1/news/entity/FUNDAT"
+  },
+  "Instituto Federal de Sergipe (IFS) – últimas notícias": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.ifs.edu.br/ultimas-noticias?format=feed&type=rss"
+  },
+  "Ieptec/Dom Moacyr – Instituto Estadual de Educação Profissional e Tecnológica do Acre": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://ieptec.ac.gov.br/wp-json/wp/v2/posts"
+  },
+  "Sesc Rio Grande do Norte – notícias (PCG)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "JSONDecodeError",
+   "link": "https://sescrn.com.br/wp-json/wp/v2/posts"
+  },
+  "Sesc Alagoas – notícias e editais (PCG)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "HTTPError",
+   "link": "https://www.sescalagoas.com.br/"
+  },
+  "Instituto Federal de Brasília (IFB) – Estude no IFB, notícias": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "HTTPError",
+   "link": "https://www.ifb.edu.br/estude-no-ifb/noticias"
+  },
+  "Prefeitura de Olinda – notícias": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://olinda.pe.gov.br/noticias"
+  },
+  "Prefeitura de Camaragibe – notícias (RSS)": {
+   "desde": "2026-12-18",
+   "ultima": "2026-12-18",
+   "erro": "URLError",
+   "link": "https://www.camaragibe.pe.gov.br/feed/"
   }
  }
 }

@@ -44,7 +44,9 @@ def main():
         if not m:
             print("SEM PADRÃO", i, t[:200]); continue
         titulo, desc, horas = m.group(1).strip(), m.group(2).strip(), int(m.group(3))
-        titulo = re.sub(r"^.*?(Português \(Brasil\)|pt_br)\s*", "", titulo).strip() if len(titulo) > 200 else titulo
+        if "pt_br" in titulo:
+            titulo = titulo.rsplit("pt_br", 1)[1]
+        titulo = re.sub(r"^[\s\)\u200e\u200f]+", "", titulo).strip()
         if horas < 4:
             print("CURTO", i, titulo); continue
         if link in existentes:
@@ -63,7 +65,7 @@ def main():
              "Campos comprovados": "gratuito, certificado, situação", "Revisto por pessoa": "", "Mudança a rever": "FALSE",
              "Precisa de internet": "sim", "Destino do link": "curso | conta: conta no PoCA da UFSCar", "Origem da descrição": "Texto da página",
              "Aviso no site": "O certificado depende de cumprir os requisitos mínimos de cada curso. Alguns cursos são voltados a professores e educadores."}
-        novos.append(r); print("OK", i, horas, titulo[:70])
+        novos.append(r); print("OK", i, horas, "|", titulo, "|", desc[:90])
     print("total", len(novos))
     if "--gravar" in sys.argv and novos:
         b.acrescentar("Cursos", novos); print("GRAVADO", len(novos))

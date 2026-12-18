@@ -3409,9 +3409,25 @@
       if (a && a.classList.contains("whatsapp-eu")) { medirLink(ev, a, "indicar_cursos", { botao: "whatsapp_curso", curso: nomeCurso }); return; }
       if (a && a.closest(".aviso") && /envie o curso/i.test(a.textContent)) { medirLink(ev, a, "abrir_formulario_parceiros", {}); return; }
       if (a && a.closest(".guia")) { var g = a.closest(".guia"); medirLink(ev, a, "abrir_fonte_guia", { guia: g.id }); return; }
+      // cada caminho até o destino com o seu evento (pedido do responsável, 18/12/2026; todos viram eventos principais):
+      // abrir_inscricao (botões do curso e das turmas), abrir_edital (qualquer link para o edital), abrir_pagina_oficial
+      // (link simples para a lista ou as outras turmas), abrir_estudo_livre (grupo «Para estudar por conta própria»),
+      // contato_unidade (telefone, WhatsApp e mapa em «Onde se inscrever»)
+      var destA = ""; if (a) { try { destA = new URL(a.href, location.href).hostname; } catch (e) {} }
+      if (a && (a.classList.contains("tel") || a.classList.contains("mapa")) && curso) {
+        medirLink(ev, a, "contato_unidade", { curso: nomeCurso, tipo: a.classList.contains("mapa") ? "mapa" : /wa\.me/.test(a.href) ? "whatsapp" : "telefone" }); return;
+      }
+      if (a && a.closest(".estudo")) {
+        medirLink(ev, a, "abrir_estudo_livre", { curso: a.textContent.trim().slice(0, 100), destino: destA }); return;
+      }
+      if (a && curso && /edital/i.test(a.textContent) && (a.classList.contains("botao") || a.closest(".link-oficial"))) {
+        medirLink(ev, a, "abrir_edital", { curso: nomeCurso, destino: destA }); return;
+      }
+      if (a && a.closest(".link-oficial") && curso) {
+        medirLink(ev, a, "abrir_pagina_oficial", { curso: nomeCurso, destino: destA }); return;
+      }
       if (a && a.classList.contains("botao") && curso) {
-        var dest = ""; try { dest = new URL(a.href, location.href).hostname; } catch (e) {}
-        medirLink(ev, a, "abrir_inscricao", { curso: nomeCurso, destino: dest }); return;
+        medirLink(ev, a, "abrir_inscricao", { curso: nomeCurso, destino: destA }); return;
       }
       // os botões da página «Para quem encaminha» (imprimir, WhatsApp, link, ficha) são medidos em encaminhar(),
       // no evento «encaminhar_botao», com o município e o estado

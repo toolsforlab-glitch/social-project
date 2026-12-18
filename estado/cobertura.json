@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 69
+   "cursos_presenciais": 77
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 47
+   "cursos_presenciais": 49
   },
   {
    "posicao": 9,
@@ -112,7 +112,7 @@
    "cidade": "Maceió",
    "uf": "AL",
    "populacao": 957916,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 9
   },
   {
    "posicao": 17,
@@ -350,14 +350,14 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 13
   },
   {
    "posicao": 51,
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 52,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 57,

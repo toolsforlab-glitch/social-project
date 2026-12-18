@@ -13629,6 +13629,20 @@
 "titulo": "Conceitos básicos de IA do Microsoft Azure: O que é IA generativa",
 "ultimo": "2026-11-24"
 },
+"curso-conceitos-basicos-de-redes-c-c6a168f0.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Cisco Networking Academy (Cisco)",
+"id": "C-c6a168f0",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Conceitos Básicos de Redes",
+"ultimo": "2026-12-18"
+},
 "curso-conceitos-e-caracteristicas-dos-projetos-c-f81fa7da.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -18944,6 +18958,20 @@
 "emprego"
 ],
 "titulo": "Dashboards com Google Looker Studio",
+"ultimo": "2026-12-18"
+},
+"curso-databricks-fundamentals-com-teste-para-o-selo-c-4df7df74.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Databricks Academy (Databricks)",
+"id": "C-4df7df74",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Databricks Fundamentals (com teste para o selo)",
 "ultimo": "2026-12-18"
 },
 "curso-decoracao-de-bolos-acabamento-com-chantininho-e-pasta-americ-c-f4fd164d.html": {
@@ -29371,6 +29399,20 @@
 "titulo": "Fundamentos da Análise de Dados – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-18"
 },
+"curso-fundamentos-da-computacao-em-nuvem-c-16691f39.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-16691f39",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos da computação em nuvem",
+"ultimo": "2026-12-18"
+},
 "curso-fundamentos-da-experiencia-do-cliente-c-b3ccb329.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -29451,6 +29493,20 @@
 "titulo": "Fundamentos da Medicina Tradicional Chinesa",
 "ultimo": "2026-12-01"
 },
+"curso-fundamentos-da-tecnologia-da-informacao-c-70ae2604.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-70ae2604",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos da tecnologia da informação",
+"ultimo": "2026-12-18"
+},
 "curso-fundamentos-da-toxicologia-analitica-c-226d6a0f.html": {
 "cidades": [
 "São Paulo"
@@ -29493,6 +29549,20 @@
 "titulo": "Fundamentos das Relações Internacionais",
 "ultimo": "2026-11-24"
 },
+"curso-fundamentos-de-ciberseguranca-c-ccb8890a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-ccb8890a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos de cibersegurança",
+"ultimo": "2026-12-18"
+},
 "curso-fundamentos-de-cloud-senai-df-gratuidade-regimental-edital-0-c-116f7ec0.html": {
 "cidades": [
 "Sobradinho"
@@ -29525,6 +29595,20 @@
 ],
 "titulo": "Fundamentos de Computação e Informática",
 "ultimo": "2026-11-25"
+},
+"curso-fundamentos-de-dados-c-ec6a4c5c.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-ec6a4c5c",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos de dados",
+"ultimo": "2026-12-18"
 },
 "curso-fundamentos-de-inteligencia-artificial-e-analise-de-dados-c-a5171c30.html": {
 "cidades": [
@@ -29710,6 +29794,35 @@
 "titulo": "Fundamentos do Compliance Trabalhista",
 "ultimo": "2026-11-24"
 },
+"curso-fundamentos-do-engajamento-do-cliente-c-f646b51d.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-f646b51d",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"emprego",
+"tecnologia"
+],
+"titulo": "Fundamentos do Engajamento do Cliente",
+"ultimo": "2026-12-18"
+},
+"curso-fundamentos-do-hardware-do-computador-c-0e777c35.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Cisco Networking Academy (Cisco)",
+"id": "C-0e777c35",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos do Hardware do Computador",
+"ultimo": "2026-12-18"
+},
 "curso-fundamentos-do-marketing-de-servicos-c-d9edf374.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -29735,6 +29848,20 @@
 ],
 "titulo": "Fundamentos do Neurobusiness",
 "ultimo": "2026-11-26"
+},
+"curso-fundamentos-do-python-1-c-73886e1d.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Cisco Networking Academy (Cisco)",
+"id": "C-73886e1d",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fundamentos do Python 1",
+"ultimo": "2026-12-18"
 },
 "curso-fundamentos-do-python-1-c-de878b7e.html": {
 "cidades": [
@@ -31397,6 +31524,20 @@
 "titulo": "Gestão Rural | Noções Básicas de Administração da Propriedade",
 "ultimo": "2026-12-08"
 },
+"curso-get-started-with-sql-analytics-and-bi-on-databricks-c-9414ba3c.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Databricks Academy (Databricks)",
+"id": "C-9414ba3c",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Get Started with SQL Analytics and BI on Databricks",
+"ultimo": "2026-12-18"
+},
 "curso-gincana-recreativa-e-esportiva-c-e9ab84ba.html": {
 "cidades": [
 "Paranapanema"
@@ -31638,6 +31779,20 @@
 ],
 "titulo": "Habilidades Digitais Sustentáveis",
 "ultimo": "2026-11-24"
+},
+"curso-habilidades-profissionais-para-toda-a-vida-c-ac425e36.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-ac425e36",
+"local": "online",
+"regiao": "",
+"temas": [
+"emprego",
+"mudar"
+],
+"titulo": "Habilidades profissionais para toda a vida",
+"ultimo": "2026-12-18"
 },
 "curso-habilitacao-de-aplicadores-de-defensivos-agricolas-c-d313a33e.html": {
 "cidades": [],
@@ -35872,6 +36027,20 @@
 "titulo": "Introdução à Audiodescrição",
 "ultimo": "2026-12-18"
 },
+"curso-introducao-a-ciberseguranca-c-d3a97b2a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Cisco Networking Academy (Cisco)",
+"id": "C-d3a97b2a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"digital"
+],
+"titulo": "Introdução à Cibersegurança",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-ciencia-de-dados-c-dcac8ee9.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -36002,6 +36171,20 @@
 "emprego"
 ],
 "titulo": "Introdução à Gestão de Projetos",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-ia-generativa-c-aef5ce3f.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-aef5ce3f",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Introdução à IA Generativa",
 "ultimo": "2026-12-18"
 },
 "curso-introducao-a-inteligencia-artificial-conceitos-basicos-c-740fced6.html": {
@@ -37222,6 +37405,20 @@
 "titulo": "Leitura e Interpretação de Projetos Mecânicos",
 "ultimo": "2026-12-18"
 },
+"curso-letramento-digital-c-1cfd622b.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-1cfd622b",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Letramento digital",
+"ultimo": "2026-12-18"
+},
 "curso-letramento-digital-c-5e81f1d0.html": {
 "cidades": [
 "Caldas Brandão"
@@ -37252,6 +37449,20 @@
 ],
 "titulo": "Letramento Digital com IA",
 "ultimo": "2026-11-24"
+},
+"curso-letramento-em-ia-c-5bff2f41.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-5bff2f41",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Letramento em IA",
+"ultimo": "2026-12-18"
 },
 "curso-letramento-racial-para-educadores-c-232cf7d0.html": {
 "cidades": [
@@ -41920,6 +42131,20 @@
 "titulo": "Memória e Patrimônio: Conceitos e Reflexões",
 "ultimo": "2026-11-26"
 },
+"curso-mentalidade-digital-c-63a17699.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "IBM SkillsBuild (IBM)",
+"id": "C-63a17699",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Mentalidade digital",
+"ultimo": "2026-12-18"
+},
 "curso-mercado-de-capitais-conceitos-basicos-c-6c007cd3.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -44813,6 +45038,20 @@
 ],
 "titulo": "Oceanografia e Meteorologia Pesqueira",
 "ultimo": "2026-11-24"
+},
+"curso-oci-ai-foundations-fundamentos-de-inteligencia-artificial-c-7843b228.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "Oracle University (Oracle)",
+"id": "C-7843b228",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "OCI AI Foundations: fundamentos de inteligência artificial",
+"ultimo": "2026-12-18"
 },
 "curso-ofensas-e-odio-na-internet-c-ef93b950.html": {
 "cidades": [],

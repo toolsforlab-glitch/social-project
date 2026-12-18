@@ -576,3 +576,11 @@ html.cursos-com-escolha #cursos-entrada { display: none; }
 /* selo WCAG 2.2 AA no rodapé (18/12/2026): a imagem alinhada ao texto do link da declaração */
 .selo-wcag { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
 .selo-wcag img { display: block; }
+
+/* «Para estudar por conta própria» (regra F11, 18/12/2026): grupo à parte, no fim da lista, mais discreto que os cursos */
+.estudo-livre { margin-top: 2rem; padding-top: 1rem; border-top: 2px solid var(--pedra); }
+.estudo-livre h2 { margin-bottom: .25rem; }
+.lista-estudo { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .75rem; }
+.lista-estudo .estudo { background: #fff; border: 1px solid var(--pedra); border-radius: var(--raio); padding: .75rem 1rem; }
+.lista-estudo h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
+.lista-estudo .descricao { margin: .35rem 0 0; }

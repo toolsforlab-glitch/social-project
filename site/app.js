@@ -335,7 +335,7 @@
       repor(c, d.padrao_curso);
       (c.turmas || []).forEach(function (t) { repor(t, d.padrao_turma); });
     });
-    return { atualizado: d.atualizado, cursos: d.cursos };
+    return { atualizado: d.atualizado, cursos: d.cursos, estudo_livre: d.estudo_livre || [] };
   }
   function el(id) { return document.getElementById(id); }
 
@@ -1558,6 +1558,9 @@
     var lista = el("cursos-lista");
     var contagem = el("cursos-contagem");
     var todos = [], todosComFuturos = [];
+    // «Para estudar por conta própria» (regra F11, 18/12/2026): grupo à parte, fora das contagens; aparece no fim da lista
+    // quando o tema ou a palavra buscada combinam com alguma aula
+    var estudoLivre = [], estudoTodos = false;
     // paginação: 10 cursos por página, para a lista não ficar pesada (pedido do responsável, 25/11/2026)
     var hashInicial = location.hash;  // o filtrar() reescreve o endereço sem o #curso-…: guardar o destino antes
     var POR_PAGINA = 10, pagina = Math.max(1, parseInt(params.get("pagina"), 10) || 1), manterPagina = true, ultimoRes = [];
@@ -2105,6 +2108,31 @@
       }).catch(function () { caixa.hidden = true; });
     }
     // linha discreta com o link para «Informações úteis na sua cidade» quando há uma cidade escolhida (30/11/2026)
+    function mostrarEstudoLivre(busca) {
+      var caixa = el("estudo-livre"), ul = el("estudo-livre-lista"), mais = el("estudo-livre-mais");
+      if (!caixa || !ul) return;
+      var t = semAcentos((busca.texto || "").trim());
+      var sel = (busca.quero.length || t) && !busca.certificado ? estudoLivre.filter(function (c) {
+        if (busca.quero.length && !(c.necessidades || []).some(function (n) { return busca.quero.indexOf(n) >= 0; })) return false;
+        return !t || bateBusca(semAcentos([c.titulo, c.descricao, c.entidade].join(" ")), t);
+      }) : [];
+      caixa.hidden = !sel.length;
+      if (!sel.length) { ul.innerHTML = ""; if (mais) mais.hidden = true; return; }
+      var LIMITE = 6, mostrar = estudoTodos ? sel : sel.slice(0, LIMITE);
+      ul.innerHTML = mostrar.map(function (c) {
+        var d = (c.descricao || "").replace(/\s+/g, " ");
+        if (d.length > 220) d = d.slice(0, 220).replace(/\s+\S*$/, "") + "…";
+        return '<li class="estudo"><h3><a href="' + esc(c.url) + '" data-curso="' + esc(c.id) + '">' + esc(c.titulo) + "</a></h3>" +
+          '<p class="meta">' + esc(c.entidade) + " · aulas on-line, sem inscrição e sem certificado</p>" +
+          (d ? '<p class="descricao">' + (c.descricao_origem === "Resumo" ? "<em>Em resumo:</em> " : "") + esc(d) + "</p>" : "") +
+          (c.aviso ? '<p class="discreto">' + esc(c.aviso) + "</p>" : "") + "</li>";
+      }).join("");
+      if (mais) {
+        mais.hidden = sel.length <= LIMITE;
+        mais.textContent = estudoTodos ? "Mostrar menos" : "Ver todas (" + sel.length + ")";
+        mais.onclick = function () { estudoTodos = !estudoTodos; mostrarEstudoLivre(busca); };
+      }
+    }
     function mostrarInfoCidade(busca) {
       var p = el("cursos-info");
       if (!p) {
@@ -2386,6 +2414,7 @@
 
       mostrarPerto(res, buscaAtual);
       mostrarInfoCidade(buscaAtual);
+      mostrarEstudoLivre(buscaAtual);
 
       // «ler mais» só nas descrições que não cabem nas 2 linhas
       lista.querySelectorAll(".descricao.curta").forEach(function (p) {
@@ -2972,6 +3001,7 @@
       marcarAtualizacao(r[0].atualizado);
       todos = semFuturos(r[0].cursos);
       todosComFuturos = r[0].cursos || [];
+      estudoLivre = r[0].estudo_livre || [];
       // link com uma marca que nenhum curso tem mais (ex.: todas as gratuidades já confirmadas): mostrar todos e dizer porquê
       if (marcaEscolhida && !todos.some(function (c) { return marcasDe(c).indexOf(marcaEscolhida) >= 0; })) {
         marcaSumiu = textoMarca(marcaEscolhida); marcaEscolhida = "";

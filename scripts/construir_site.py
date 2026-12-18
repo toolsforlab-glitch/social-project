@@ -555,7 +555,7 @@ def _resumo_busca(cursos, h):
            "por_estado": por_estado, "terminam": terminam_em_breve(vis, h=h)}
 
 
-def gravar_versao_web(cursos, atualizado):
+def gravar_versao_web(cursos, atualizado, estudo_livre=()):
     """Versão leve de cursos.json para o navegador (30/11/2026; a busca demorava a carregar em celulares).
     O cursos.json completo continua para as rotinas. Aqui: sem espaços, sem os campos vazios mais comuns (o app.js
     repõe-nos a partir de «padrao»), e os «destino» repetidos em milhares de turmas guardados uma vez só («destinos»;
@@ -610,7 +610,7 @@ def gravar_versao_web(cursos, atualizado):
     p = caminho("docs", "dados", "cursos-web.json")
     with open(p, "w", encoding="utf-8") as f:
         json.dump({"atualizado": atualizado, "padrao_curso": padrao_curso, "padrao_turma": padrao_turma,
-                   "destinos": destinos, "cursos": web}, f, ensure_ascii=False, separators=(",", ":"))
+                   "destinos": destinos, "cursos": web, "estudo_livre": list(estudo_livre)}, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def gravar_dados_cidades():
@@ -809,6 +809,7 @@ def exportar_dados(base, cfg, atualizado=None):
     turmas_por_curso, turmas_recentes = exportar_turmas(base, unidades, municipios)
 
     cursos = []
+    estudo_livre = []
     curtos_sem_horas = []
     # cursos tirados do site por uma regra (Estado «Oculto»): a página antiga não diz «inscrições encerradas»
     # (paginas_cursos.gerar; 15/12/2026, técnicos do SENAI MA com seleção por histórico continuavam com inscrições abertas)
@@ -819,6 +820,17 @@ def exportar_dados(base, cfg, atualizado=None):
         if (visivel(r.get("Estado"), cfg) and (r.get("Situação das inscrições") or "").strip() != "Encerrado"
                 and not formato_curto_valido(r)):
             curtos_sem_horas.append(r)  # regra I11: formato curto sem 4 horas provadas não vai para o site
+        # «Para estudar por conta própria» (tarefa 13 de 18/12/2026, regra F11): aulas em vídeo e exercícios sem inscrição
+        # nem certificado (Khan Academy e, depois, playlists do YouTube). Ficam num grupo à parte: não entram na lista
+        # principal, nas contagens nem nas páginas de cidade e tema; só com a gratuidade provada
+        if sim(r.get("Para estudar por conta própria")):
+            if curso_no_site(r, cfg) and r.get("Link") and gratuidade_comprovada(r):
+                estudo_livre.append({"id": r.get("ID", ""), "titulo": titulo_legivel(r.get("Título", "")),
+                                     "entidade": r.get("Entidade", ""), "url": r["Link"],
+                                     "descricao": r.get("Descrição", ""), "descricao_origem": origem_descricao(r),
+                                     "necessidades": lista(r.get("Necessidades")),
+                                     "aviso": (r.get("Aviso no site") or "").strip()})
+            continue
         if not curso_no_site(r, cfg) or r.get("Local") not in locais or not r.get("Link"):
             continue
         if r.get("Local") == "online" and pais_piloto and r.get("País") not in (pais_piloto, "Internacional"):
@@ -949,8 +961,9 @@ def exportar_dados(base, cfg, atualizado=None):
             print("aviso: pendência de formato curto não registada:", e)
     # horário de Brasília (1/12/2026); vem de main() para ser o mesmo da frase «Última atualização» da busca (14/12/2026)
     atualizado = atualizado or datetime.datetime.now(BRASILIA).strftime("%Y-%m-%dT%H:%M")
-    gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos})
-    gravar_versao_web(cursos, atualizado)
+    estudo_livre.sort(key=lambda c: c["titulo"].lower())
+    gravar_json("docs/dados/cursos.json", {"atualizado": atualizado, "cursos": cursos, "estudo_livre": estudo_livre})
+    gravar_versao_web(cursos, atualizado, estudo_livre)
     gravar_coords_cidades(cursos)
     gravar_agenda(cursos)
     gravar_dados_cidades()

@@ -309,6 +309,8 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
     for f, info in registo.items():
         from paginas_lugar import em  # «no Ceará», «na Bahia»
         info = dict(info, em_estado=em(estados[info["local"]]) if info.get("local") in estados else "")
+        if not re.sub(r"[\W_]+", "", info.get("titulo") or ""):  # título vazio ou só «-» na planilha: a página precisa de um nome (acessibilidade, 18/12/2026)
+            info["titulo"] = "Curso sem nome"
         if f in abertos:
             c, cid = abertos[f]
             corpo = pagina_aberta(c, hoje, cid, nav(info) + paginas_guias.nota_curso(c), parecidos(info, f))

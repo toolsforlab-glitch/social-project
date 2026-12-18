@@ -1042,3 +1042,9 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Fora: Unicamp na Coursera (certificado pago) e no portal MOOC GGTE (emite comprovante, não certificado).
 - Pendências abertas: USP (Apolo), UEMA (Eskada, site não abre daqui) e 6 cursos da Fiocruz com página em outro formato.
 - Importação feita por scripts temporários num workflow temporário, apagados no fim (T8).
+
+## 18/12/2026 — Acessibilidade (tarefa 6 da sexta)
+- Conferência WCAG 2.2 AA dos modelos de página (axe e AccessMonitor em computador e celular, teclado, foco, contraste não textual, 320 px, espaçamento do texto).
+- Corrigido: borda das caixas de texto e de escolha com contraste de 4:1 (era 1,2:1); títulos dos cursos nas páginas de lugar e tema sem saltar nível (h2 só para leitor de tela); folga no rodapé da tela no celular para o foco não ficar atrás do botão fixo; páginas de curso sem título ganham «Curso sem nome».
+- Nova página acessibilidade.html com a declaração de conformidade e o selo WCAG 2.2 AA do W3C (cópia local da imagem, sem pedido a outro site); selo e link no rodapé de todas as páginas.
+- O Selo de Acessibilidade Digital da Prefeitura de São Paulo ficou de fora por decisão do responsável (pede documentos).

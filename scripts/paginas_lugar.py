@@ -302,9 +302,11 @@ def secao_em_breve(cursos, onde):
 FICHEIRO_CURSO = {}  # id do curso → página própria do curso (paginas_cursos.py), preenchido em gerar()
 
 
-def lista_html(cursos, hoje, onde, chave_cidades):
+def lista_html(cursos, hoje, onde, chave_cidades, cabecalho=False):
     cursos = sorted(cursos, key=lambda c: (prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))
-    return '<ul class="lista lista-estatica">\n' + "\n".join(
+    # cabecalho: título só para leitor de tela quando a lista vem logo depois do h1, para os títulos dos cursos (h3)
+    # não saltarem um nível (conferência de acessibilidade, 18/12/2026)
+    return ('<h2 class="so-leitor">Cursos com inscrições abertas</h2>\n' if cabecalho else "") + '<ul class="lista lista-estatica">\n' + "\n".join(
         item_html(c, hoje, onde, chave_cidades.get(id(c), [])) for c in cursos) + "\n</ul>"
 
 
@@ -541,7 +543,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista, hoje)} com "
                         f"inscrições abertas {html.escape(em(nome_uf))}.{frase_instituicoes(lista)}{ligacoes} "
                         f"Há também {link_online}, que podem ser feitos de qualquer lugar.</p>\n"
-                        + lista_html(lista, hoje, uf, chave_cidades) + "\n" + rodape)
+                        + lista_html(lista, hoje, uf, chave_cidades, cabecalho=True) + "\n" + rodape)
             titulo = f"Cursos e oficinas gratuitos {em(nome_uf)} | {nome_site}"
         else:
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=html.escape(em(nome_uf)))
@@ -563,7 +565,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         if lista:
             conteudo = (cab + f"<p>{contagem_presencial(hoje_br, lista)} com "
                         f"inscrições abertas em {e_cid}.{frase_instituicoes(lista)} {veja}</p>\n"
-                        + lista_html(lista, hoje, uf, chave_cidades) + "\n" + perto + rodape)
+                        + lista_html(lista, hoje, uf, chave_cidades, cabecalho=True) + "\n" + perto + rodape)
             titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"
         else:
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=f"em {e_cid}") + f"\n<p>{veja}</p>\n"
@@ -589,7 +591,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         if online:
             conteudo = (cab + f"<p>{contagem(hoje_br, len(online), 'on-line gratuitas')} com "
                         f"inscrições abertas, que podem ser feitos de qualquer lugar do Brasil."
-                        f"{frase_instituicoes(online)}</p>\n" + navegar + lista_html(parte, hoje, "online", chave_cidades)
+                        f"{frase_instituicoes(online)}</p>\n" + navegar + lista_html(parte, hoje, "online", chave_cidades, cabecalho=True)
                         + "\n" + navegar + rodape)
         else:
             conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
@@ -647,7 +649,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         if v:
             conteudo = (cab + f"<p>{contagem_presencial(hoje_br, v, hoje)} com inscrições abertas neste tema "
                         f"{html.escape(em(nome_uf))}.{frase_instituicoes(v)} {veja}</p>\n"
-                        + lista_html(v, hoje, uf, chave_cidades) + "\n" + rodape)
+                        + lista_html(v, hoje, uf, chave_cidades, cabecalho=True) + "\n" + rodape)
         else:
             conteudo = cab + SEM_CURSOS.format(o_que="presenciais deste tema", onde=html.escape(em(nome_uf))) + f"\n<p>{veja}</p>\n" + rodape
         conteudo = conteudo.replace(rodape, paginas_guias.nota_tema(tid) + rodape)

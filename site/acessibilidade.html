@@ -1,30 +1,44 @@
 <h1>Acessibilidade</h1>
-<p>{{NOME}} quer ser fácil de usar para todas as pessoas, inclusive quem usa leitor de tela, navega só pelo teclado, tem baixa visão ou usa o celular com internet fraca. Esta página conta o que o site já faz, o que ainda falta e como avisar sobre um problema.</p>
+<p>{{NOME}} quer ser fácil de usar para todas as pessoas, inclusive quem usa leitor de tela, navega só pelo teclado, tem baixa visão ou usa o celular com internet fraca. Esta página conta o que o site já faz, como foi conferido e como avisar sobre um problema.</p>
 
-<h2 id="meta">O objetivo</h2>
-<p>O objetivo é seguir as Diretrizes de Acessibilidade para Conteúdo Web (WCAG 2.1), nível AA, e a norma brasileira ABNT NBR 17225, que trata de acessibilidade em conteúdos e aplicações web.</p>
+<h2 id="declaracao">Declaração de conformidade</h2>
+<p>Em 18 de dezembro de 2026, o site {{NOME}} (https://estudardegraca.com.br) cumpre as <a href="https://www.w3.org/TR/WCAG22/">Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2</a>, do W3C, no nível AA.</p>
+<ul>
+<li><strong>Páginas cobertas:</strong> todas as páginas do endereço estudardegraca.com.br: a busca, as páginas de cada curso, as páginas por tema, estado e cidade, os guias e as demais páginas do menu e do rodapé.</li>
+<li><strong>Tecnologias de que o site depende:</strong> HTML, CSS, JavaScript e WAI-ARIA.</li>
+<li><strong>Fora da declaração:</strong> as páginas de inscrição, os editais e os PDFs das instituições que oferecem os cursos, para onde o site só leva por link.</li>
+</ul>
+<p><a href="https://www.w3.org/WAI/WCAG2AA-Conformance" title="Explanation of WCAG 2 Level AA conformance"><img height="31" width="88" src="wcag2.2AA-blue.svg" lang="en" alt="Level AA conformance, W3C Web Content Accessibility Guidelines 2.2"></a></p>
+<p class="discreto">O selo acima é uma declaração do próprio site, como o W3C prevê. O W3C não avalia nem certifica os sites que o usam.</p>
 
-<h2 id="o-que-ja-faz">O que o site já faz</h2>
+<h2 id="avaliacao">Como o site foi conferido</h2>
+<p>Os modelos de todas as páginas foram conferidos critério a critério:</p>
+<ul>
+<li>com os validadores automáticos axe e AccessMonitor, em tela de computador e de celular;</li>
+<li>navegando só pelo teclado, para ver se todas as funções respondem e se o item com foco fica sempre visível;</li>
+<li>medindo o contraste dos textos, das bordas das caixas e da marca de foco;</li>
+<li>com a tela reduzida a 320 pixels de largura, o que equivale a ampliar a página em 400%, e com o espaçamento do texto aumentado;</li>
+<li>conferindo os nomes que o leitor de tela anuncia nos botões, nas caixas e nos avisos.</li>
+</ul>
+<p>Os problemas encontrados foram corrigidos antes desta declaração. A conferência é refeita quando o site muda de forma importante.</p>
+
+<h2 id="o-que-ja-faz">O que o site faz</h2>
 <ul>
 <li>O primeiro link de cada página leva direto ao conteúdo, para quem navega pelo teclado ou com leitor de tela.</li>
 <li>Todas as funções funcionam pelo teclado, e o item selecionado fica marcado na tela.</li>
 <li>A letra usada é a Atkinson Hyperlegible, feita para facilitar a leitura de quem tem baixa visão.</li>
 <li>Os textos são escritos em linguagem simples, e o idioma das páginas está marcado como português do Brasil.</li>
 <li>Quando a lista de cursos muda depois de um filtro, o leitor de tela é avisado de quantos cursos aparecem.</li>
+<li>As palavras difíceis têm uma explicação curta, que abre com o toque, com o teclado ou passando o mouse, e fecha com a tecla Esc.</li>
 <li>O site respeita a opção do aparelho de reduzir animações.</li>
 <li>As páginas são leves, para abrir em celulares simples e com pouca internet.</li>
 </ul>
 
-<h2 id="avaliacao">Como o site foi avaliado</h2>
-<p>Em 18 de dezembro de 2026, as páginas foram testadas no AccessMonitor, o validador automático de acessibilidade do governo de Portugal. A página inicial e a página Sobre tiveram nota 9,9 de 10.</p>
-<p>Validadores automáticos encontram só parte dos problemas. O site ainda não passou por uma avaliação manual completa nem por testes com pessoas com deficiência.</p>
-
-<h2 id="limitacoes">O que ainda falta ou não depende do site</h2>
+<h2 id="limitacoes">O que não depende do site</h2>
 <ul>
-<li>Os filtros da lista de cursos atualizam os resultados na hora, sem botão de enviar. Isso é feito de propósito, mas alguns validadores apontam como falha.</li>
-<li>A lista de cursos precisa de JavaScript ligado no navegador. Sem ele, a página de cada curso e as páginas por tema, estado e cidade continuam abrindo.</li>
+<li>A lista de cursos da busca precisa de JavaScript ligado no navegador. Sem ele, a página de cada curso e as páginas por tema, estado e cidade continuam abrindo.</li>
 <li>O conteúdo não tem tradução em Libras.</li>
-<li>As páginas de inscrição, os editais e os PDFs são das instituições que oferecem os cursos. O site não controla a acessibilidade deles. Se uma dessas páginas não funcionar para você, escreva para o site, que tenta achar outro caminho ou avisar a instituição.</li>
+<li>As páginas de inscrição, os editais e os PDFs são das instituições que oferecem os cursos, e o site não controla a acessibilidade deles. Se uma dessas páginas não funcionar para você, escreva para o site, que tenta achar outro caminho ou avisar a instituição.</li>
 </ul>
 
 <h2 id="contato">Encontrou uma barreira?</h2>

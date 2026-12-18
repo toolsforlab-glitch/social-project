@@ -6,7 +6,7 @@ from base import Base
 linhas = json.load(open(os.path.join(os.path.dirname(__file__), sys.argv[1]), encoding="utf-8"))
 b = Base()
 tab = b.tabela("Cursos")
-cab = list(tab[0].keys())
+cab = [k for k in tab[0].keys() if k != "_linha"]
 assert len(cab) == 57, len(cab)
 links = {r.get("Link", "") for r in tab}
 ids = {r.get("ID", "") for r in tab}

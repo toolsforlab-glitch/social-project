@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270127-559029384@cursos-gratuitos
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Último dia de inscrição: Instalador Hidráulico
+DESCRIPTION:Centro de Educação Profissional e Tecnológica de Imperatriz\, Imperatriz. Inscreva-se até hoje. Confirme na página oficial: https://www.fiema.org.br/edital/4822/preenchimento-de-vagas-nos-cursos-de-qualificacao-profissional-no-formato-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-de-imperatriz-ma#instalador-hidraulico
+URL:https://www.fiema.org.br/edital/4822/preenchimento-de-vagas-nos-cursos-de-qualificacao-profissional-no-formato-presencial-no-programa-senai-de-gratuidade-regimental-centro-de-educacao-profissional-e-tecnologica-de-imperatriz-ma#instalador-hidraulico
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instalador Hidráulico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

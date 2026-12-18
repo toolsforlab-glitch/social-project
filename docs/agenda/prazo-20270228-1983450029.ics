@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1983450029@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-b851ab3d-53ff-4297-ad79-e9368af003df
+URL:https://cotec.go.gov.br/curso/7905c4df-7ab2-4702-a66c-ffc04cc5cd35?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-b851ab3d-53ff-4297-ad79-e9368af003df
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doçuras de páscoa: panificação e confeitaria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

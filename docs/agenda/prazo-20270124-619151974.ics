@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-619151974@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Culinária: massas e molhos
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Mozarlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=e3cb8e1a-2190-4bd6-ab16-fdb33256096c#turma-d1adce04-9777-4bab-a03b-9813a8720c91
+URL:https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=e3cb8e1a-2190-4bd6-ab16-fdb33256096c#turma-d1adce04-9777-4bab-a03b-9813a8720c91
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: massas e molhos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

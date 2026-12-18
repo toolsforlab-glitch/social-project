@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1772444429@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Oratória
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-58ac91bf-ced1-4802-aba7-6f249f779acf
+URL:https://cotec.go.gov.br/curso/d989646b-f260-4e29-86a8-0ea1b09c1cc4?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-58ac91bf-ced1-4802-aba7-6f249f779acf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória
+END:VALARM
+END:VEVENT
+END:VCALENDAR

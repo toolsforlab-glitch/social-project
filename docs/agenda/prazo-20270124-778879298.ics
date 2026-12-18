@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-778879298@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Serviços de beleza: extensão de cílios
+DESCRIPTION:Cotec Carmem Dutra Araújo\, Formosa. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-6a6062af-6c6d-4985-82d2-98e8533daf19
+URL:https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=129a84e2-5405-4248-9565-07b36a755e28#turma-6a6062af-6c6d-4985-82d2-98e8533daf19
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: extensão de cílios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

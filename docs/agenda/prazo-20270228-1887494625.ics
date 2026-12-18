@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1887494625@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Corte e costura
+DESCRIPTION:Cotec Governador Otávio Lage\, Padre Bernardo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-f3f07856-f04c-4f82-a35e-86dba29b2a71
+URL:https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-f3f07856-f04c-4f82-a35e-86dba29b2a71
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e costura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

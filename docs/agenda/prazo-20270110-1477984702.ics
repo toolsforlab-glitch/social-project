@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1477984702@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Auxiliar administrativo
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Mineiros. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-e271e9ff-a07d-4be7-8f8c-eb04883c4644
+URL:https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-e271e9ff-a07d-4be7-8f8c-eb04883c4644
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

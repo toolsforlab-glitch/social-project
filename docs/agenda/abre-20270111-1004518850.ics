@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270111-1004518850@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abre a inscrição: Cursos técnicos e de qualificação profissional gratuitos da rede pública do DF – 1º semestre de 2027
+DESCRIPTION:Brasília. A inscrição abre hoje. Confirme na página oficial: https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2
+URL:https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2
+END:VEVENT
+END:VCALENDAR

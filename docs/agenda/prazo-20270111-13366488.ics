@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-13366488@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Salgadeiro
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-4c362c8a-cc46-4e32-a565-11c21812e480
+URL:https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-4c362c8a-cc46-4e32-a565-11c21812e480
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

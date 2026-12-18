@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1572411130@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Serviços de beleza: estética facial e corporal
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/636805c3-8338-4ea4-a29a-33092d434806?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ae20ec69-9106-429a-ab22-7d6d14e8fa7c
+URL:https://cotec.go.gov.br/curso/636805c3-8338-4ea4-a29a-33092d434806?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ae20ec69-9106-429a-ab22-7d6d14e8fa7c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: estética facial e corporal
+END:VALARM
+END:VEVENT
+END:VCALENDAR

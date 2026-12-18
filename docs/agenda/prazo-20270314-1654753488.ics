@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270314-1654753488@cursos-gratuitos
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Último dia de inscrição: Costura criativa: festas juninas
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/3f6f16f6-292f-48e2-942e-a65c61eb6866?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-2fd2250b-c92b-4043-a400-6ca83fe20240
+URL:https://cotec.go.gov.br/curso/3f6f16f6-292f-48e2-942e-a65c61eb6866?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-2fd2250b-c92b-4043-a400-6ca83fe20240
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costura criativa: festas juninas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

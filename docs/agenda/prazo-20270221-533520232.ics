@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-533520232@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Salgadeiro
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-b0d794ac-5aaf-4402-9d76-e271fb75dc75
+URL:https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-b0d794ac-5aaf-4402-9d76-e271fb75dc75
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

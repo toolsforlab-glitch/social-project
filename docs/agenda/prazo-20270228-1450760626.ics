@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1450760626@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Corte e costura
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-5cd9855d-7a70-4584-b9b3-82b51b757a5f
+URL:https://cotec.go.gov.br/curso/0956dfcf-c7fc-4d52-b0be-91be234349f1?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-5cd9855d-7a70-4584-b9b3-82b51b757a5f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e costura
+END:VALARM
+END:VEVENT
+END:VCALENDAR

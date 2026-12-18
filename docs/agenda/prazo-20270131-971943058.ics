@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-971943058@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Confeitaria especializada em bolos e tortas
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4f9aed07-21df-4746-81bb-e41145997285?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-25daefdd-34fa-4380-90c2-4329344bc6ec
+URL:https://cotec.go.gov.br/curso/4f9aed07-21df-4746-81bb-e41145997285?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-25daefdd-34fa-4380-90c2-4329344bc6ec
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria especializada em bolos e tortas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

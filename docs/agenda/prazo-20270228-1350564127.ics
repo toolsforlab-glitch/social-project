@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1350564127@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Auxiliar pedagógico
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-e4736794-aeca-42e0-ae23-cd845741340e
+URL:https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-e4736794-aeca-42e0-ae23-cd845741340e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar pedagógico
+END:VALARM
+END:VEVENT
+END:VCALENDAR

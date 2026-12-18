@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-629115067@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Customização e reaproveitamento de roupas
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/07c01e4f-bfe0-4210-abc0-efbffb1577c2?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-cc80bdab-4c05-4931-afe6-500edd7462ad
+URL:https://cotec.go.gov.br/curso/07c01e4f-bfe0-4210-abc0-efbffb1577c2?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-cc80bdab-4c05-4931-afe6-500edd7462ad
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Customização e reaproveitamento de roupas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

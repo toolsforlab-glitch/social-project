@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270411-1160689483@cursos-gratuitos
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Último dia de inscrição: Culinária: entradas e petiscos
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Rialma. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-4b989a52-1330-475f-a6f0-b0c236ebb09e
+URL:https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-4b989a52-1330-475f-a6f0-b0c236ebb09e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: entradas e petiscos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

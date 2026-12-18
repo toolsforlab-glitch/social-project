@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1747723245@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Petiscos e porções
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Cachoeira Alta. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e20048f0-0f46-4772-a42e-876730e4799e?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-b7c69d2f-3c70-4b57-950b-99863b236852
+URL:https://cotec.go.gov.br/curso/e20048f0-0f46-4772-a42e-876730e4799e?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-b7c69d2f-3c70-4b57-950b-99863b236852
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Petiscos e porções
+END:VALARM
+END:VEVENT
+END:VCALENDAR

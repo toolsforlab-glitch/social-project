@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-587178760@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Cachoeira Alta. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-cdaf7516-8966-4ebc-ab6c-2c1b137ed57d
+URL:https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-cdaf7516-8966-4ebc-ab6c-2c1b137ed57d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

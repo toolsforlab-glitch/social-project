@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-2079188757@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-9444494f-e2ce-430e-8d61-7e80cf222805
+URL:https://cotec.go.gov.br/curso/c334c41e-2743-4c19-8c6f-b93e96a86679?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-9444494f-e2ce-430e-8d61-7e80cf222805
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: alongamento de unhas e design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

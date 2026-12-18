@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-2124915570@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Técnicas de massagem
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Mineiros. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/7e53a3b8-f0d0-43e0-83b6-e9713b9bb806?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-3ef42aa7-1b0a-4053-87fe-7657b709f38f
+URL:https://cotec.go.gov.br/curso/7e53a3b8-f0d0-43e0-83b6-e9713b9bb806?cidade=ef2e29c1-45ec-43a1-8774-57b50631b673#turma-3ef42aa7-1b0a-4053-87fe-7657b709f38f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas de massagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

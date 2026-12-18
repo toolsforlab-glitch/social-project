@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1445469419@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Modelagem
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/13db0ad8-456f-46bc-bea1-907167e7e71f?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-02e89f4f-2825-41ee-b1a7-51e3d0de57d6
+URL:https://cotec.go.gov.br/curso/13db0ad8-456f-46bc-bea1-907167e7e71f?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-02e89f4f-2825-41ee-b1a7-51e3d0de57d6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem
+END:VALARM
+END:VEVENT
+END:VCALENDAR

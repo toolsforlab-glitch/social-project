@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270425-111824527@cursos-gratuitos
+DTSTAMP:20270425T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Último dia de inscrição: Culinária com amor: pratos afetivos
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Mozarlândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/b5df1346-c777-4eb7-9e25-7d54eef5568e?cidade=e3cb8e1a-2190-4bd6-ab16-fdb33256096c#turma-5051844d-118d-438c-9c03-173bd8a029ef
+URL:https://cotec.go.gov.br/curso/b5df1346-c777-4eb7-9e25-7d54eef5568e?cidade=e3cb8e1a-2190-4bd6-ab16-fdb33256096c#turma-5051844d-118d-438c-9c03-173bd8a029ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária com amor: pratos afetivos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

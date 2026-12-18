@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1085117151@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Confeitaria: decoração artística de bolos
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a51497ef-bab2-4d80-b765-59ff974c9972?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-0526f2fd-56b3-4c1f-a46a-634f5ab681af
+URL:https://cotec.go.gov.br/curso/a51497ef-bab2-4d80-b765-59ff974c9972?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-0526f2fd-56b3-4c1f-a46a-634f5ab681af
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria: decoração artística de bolos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

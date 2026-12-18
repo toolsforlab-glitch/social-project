@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-146522885@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Doçuras de páscoa: bombons\, sobremesas e ovos de chocolate
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/56a16eca-c08b-4b8a-a533-62f11be1ac7e?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-ccd9256b-ebcb-4d1d-8c87-6f20cb26c5a0
+URL:https://cotec.go.gov.br/curso/56a16eca-c08b-4b8a-a533-62f11be1ac7e?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-ccd9256b-ebcb-4d1d-8c87-6f20cb26c5a0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Doçuras de páscoa: bombons\, sobremesas e ovos de chocolate
+END:VALARM
+END:VEVENT
+END:VCALENDAR

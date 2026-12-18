@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-592236356@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Culinária: macarrão expresso
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Cachoeira Alta. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/516dd730-b9fa-4b6f-b492-418aa8d62a98?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-51b0b924-5504-4a11-9db7-a77c1464422e
+URL:https://cotec.go.gov.br/curso/516dd730-b9fa-4b6f-b492-418aa8d62a98?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-51b0b924-5504-4a11-9db7-a77c1464422e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: macarrão expresso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

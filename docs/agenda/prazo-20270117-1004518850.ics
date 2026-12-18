@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1004518850@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Cursos técnicos e de qualificação profissional gratuitos da rede pública do DF – 1º semestre de 2027
+DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2
+URL:https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cursos técnicos e de qualificação profissional gratuitos da rede pública do DF – 1º semestre de 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

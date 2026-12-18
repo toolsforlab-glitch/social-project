@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270531-718415560@cursos-gratuitos
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Último dia de inscrição: Comidas típicas doces para festas juninas
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Rialma. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/6f02972f-5b98-4e3f-a8c2-436f8a7582fe?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-86418d02-86a3-45a5-b291-c2fa60dc9607
+URL:https://cotec.go.gov.br/curso/6f02972f-5b98-4e3f-a8c2-436f8a7582fe?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-86418d02-86a3-45a5-b291-c2fa60dc9607
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Comidas típicas doces para festas juninas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

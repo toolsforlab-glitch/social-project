@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1668940911@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Classificador de grãos
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/1b4949d4-5282-4dc9-8b50-f537e72d70b2?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-d5598e7f-9813-41e2-93a2-33e8b4081ed0
+URL:https://cotec.go.gov.br/curso/1b4949d4-5282-4dc9-8b50-f537e72d70b2?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-d5598e7f-9813-41e2-93a2-33e8b4081ed0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Classificador de grãos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

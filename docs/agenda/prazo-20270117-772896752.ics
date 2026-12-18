@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-772896752@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: maquiagem profissional
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Uruaçu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-ffe1e615-01e2-45cd-b941-60e7c6b5d611
+URL:https://cotec.go.gov.br/curso/c7405426-3843-4d3d-a57e-d55666f96af0?cidade=f85ded40-58e7-477d-a95b-be9109ff25b9#turma-ffe1e615-01e2-45cd-b941-60e7c6b5d611
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: maquiagem profissional
+END:VALARM
+END:VEVENT
+END:VCALENDAR

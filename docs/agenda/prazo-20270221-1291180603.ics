@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1291180603@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Educação inclusiva
+DESCRIPTION:Cotec Governador Otávio Lage\, Goianésia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/02da57eb-f5d1-4828-9a86-07ec9552dc8f?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ee5c7040-8b66-41f5-9aa8-db4a53da00e2
+URL:https://cotec.go.gov.br/curso/02da57eb-f5d1-4828-9a86-07ec9552dc8f?cidade=68f9b61a-6984-4dc9-96d6-de980e43d01c#turma-ee5c7040-8b66-41f5-9aa8-db4a53da00e2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Educação inclusiva
+END:VALARM
+END:VEVENT
+END:VCALENDAR

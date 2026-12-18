@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1159323372@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Nail designer e técnicas de manicure e pedicure
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4be4e2d6-5cfb-4a81-bceb-9a4829821dd5?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-23c7ec58-194b-49e5-b49e-323ba58cfff6
+URL:https://cotec.go.gov.br/curso/4be4e2d6-5cfb-4a81-bceb-9a4829821dd5?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-23c7ec58-194b-49e5-b49e-323ba58cfff6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Nail designer e técnicas de manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

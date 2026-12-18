@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1156308773@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Culinária: entradas e petiscos
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-bf00955c-ce4a-4d8c-89b2-20be97f84fa1
+URL:https://cotec.go.gov.br/curso/76438c35-2cfb-4624-be24-e069b89a100b?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-bf00955c-ce4a-4d8c-89b2-20be97f84fa1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: entradas e petiscos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

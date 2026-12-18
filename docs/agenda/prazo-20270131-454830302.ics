@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-454830302@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Serviços de beleza: colorimetria capilar
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Porteirão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=13383cf5-d964-428f-8253-6d430f7d95d2#turma-72908525-b760-47f7-8244-fee952a511e1
+URL:https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=13383cf5-d964-428f-8253-6d430f7d95d2#turma-72908525-b760-47f7-8244-fee952a511e1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: colorimetria capilar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

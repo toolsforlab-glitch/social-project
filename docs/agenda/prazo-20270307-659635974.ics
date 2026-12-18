@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-659635974@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Informática intermediária ii
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Porteirão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=13383cf5-d964-428f-8253-6d430f7d95d2#turma-14f32960-78cc-4508-96f9-53a268702938
+URL:https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=13383cf5-d964-428f-8253-6d430f7d95d2#turma-14f32960-78cc-4508-96f9-53a268702938
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária ii
+END:VALARM
+END:VEVENT
+END:VCALENDAR

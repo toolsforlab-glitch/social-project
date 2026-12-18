@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1577827957@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Serviços de beleza: colorimetria capilar
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-0fd47cf6-35fd-4324-9e97-490fd3a1e9de
+URL:https://cotec.go.gov.br/curso/bcad0038-eea1-43fc-81ff-3794d6036a84?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-0fd47cf6-35fd-4324-9e97-490fd3a1e9de
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: colorimetria capilar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

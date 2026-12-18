@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-1343979984@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Serviços de beleza: técnicas de corte de cabelo
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/dea9c8a4-58d9-4b34-8875-c76930608742?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-e872cfa2-83da-4f91-9ff5-7c5bace67764
+URL:https://cotec.go.gov.br/curso/dea9c8a4-58d9-4b34-8875-c76930608742?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-e872cfa2-83da-4f91-9ff5-7c5bace67764
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: técnicas de corte de cabelo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

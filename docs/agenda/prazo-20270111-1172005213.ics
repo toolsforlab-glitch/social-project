@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1172005213@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Confeitaria: massas\, recheios e montagem de bolos e tortas
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/04d4d91c-3cef-452d-9032-438627d6f074?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9d2a24be-22f1-4a68-9017-305396cc264a
+URL:https://cotec.go.gov.br/curso/04d4d91c-3cef-452d-9032-438627d6f074?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9d2a24be-22f1-4a68-9017-305396cc264a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria: massas\, recheios e montagem de bolos e tortas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

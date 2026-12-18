@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-121762654@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Petiscos e porções
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e20048f0-0f46-4772-a42e-876730e4799e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-106a7871-b7d1-47aa-b96a-57191b0a727c
+URL:https://cotec.go.gov.br/curso/e20048f0-0f46-4772-a42e-876730e4799e?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-106a7871-b7d1-47aa-b96a-57191b0a727c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Petiscos e porções
+END:VALARM
+END:VEVENT
+END:VCALENDAR

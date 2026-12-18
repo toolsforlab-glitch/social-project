@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-385980376@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Operador de computador
+DESCRIPTION:Cotec Aguinaldo de Campos Netto\, Catalão. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/760e4dc8-b840-402e-b4e4-f83a0998aaf2?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-d01f4f40-8d06-4a66-ab5e-2db63bab32e0
+URL:https://cotec.go.gov.br/curso/760e4dc8-b840-402e-b4e4-f83a0998aaf2?cidade=209a3848-ee1c-48ec-a366-60c03543a6ca#turma-d01f4f40-8d06-4a66-ab5e-2db63bab32e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Operador de computador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

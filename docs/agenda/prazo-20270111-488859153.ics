@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-488859153@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Assistente de logística
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/9d1e2983-a7ed-4491-a011-6c9363d9c41f?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9b3d1b0d-c6b5-4527-8a6d-f5d59938e9cb
+URL:https://cotec.go.gov.br/curso/9d1e2983-a7ed-4491-a011-6c9363d9c41f?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9b3d1b0d-c6b5-4527-8a6d-f5d59938e9cb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de logística
+END:VALARM
+END:VEVENT
+END:VCALENDAR

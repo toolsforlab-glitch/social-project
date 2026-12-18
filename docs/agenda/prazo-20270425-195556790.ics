@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270425-195556790@cursos-gratuitos
+DTSTAMP:20270425T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Último dia de inscrição: Serviços de beleza: manicure e pedicure
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Ceres. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-8782ed88-6e64-45c2-a1bc-d832c93c8697
+URL:https://cotec.go.gov.br/curso/89fee531-2abc-4467-a32b-e9406ae2befc?cidade=5e2ae317-ed3d-4cae-b368-b7ff45a65934#turma-8782ed88-6e64-45c2-a1bc-d832c93c8697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

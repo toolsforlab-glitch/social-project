@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1245909903@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Salgadeiro
+DESCRIPTION:Cotec Célio Domingos Mazzonetto\, Rialma. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-43b3bdfb-44bd-4cd2-b2f1-83454ec00100
+URL:https://cotec.go.gov.br/curso/cfd7ac38-5b41-4e8a-8144-9841c0146107?cidade=ff36d905-f7f1-4414-9643-834771939ee1#turma-43b3bdfb-44bd-4cd2-b2f1-83454ec00100
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Salgadeiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

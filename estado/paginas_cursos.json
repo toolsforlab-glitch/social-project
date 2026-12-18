@@ -1968,6 +1968,19 @@
 "titulo": "Além do Ganha-Ganha: negociações em situações desafiadoras",
 "ultimo": "2026-12-03"
 },
+"curso-alfabetizacao-digital-funcional-c-7cac2ecc.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-7cac2ecc",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital"
+],
+"titulo": "Alfabetização Digital Funcional",
+"ultimo": "2026-12-18"
+},
 "curso-alfaiataria-contemporanea-colete-e-blazer-c-0bc1196f.html": {
 "cidades": [
 "São Paulo"
@@ -7532,6 +7545,20 @@
 "titulo": "Autodesk Inventor - Básico",
 "ultimo": "2026-12-18"
 },
+"curso-autodesk-inventor-design-parametrico-c-18badc9e.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-18badc9e",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Autodesk Inventor: Design Paramétrico",
+"ultimo": "2026-12-18"
+},
 "curso-autodesk-revit-plataforma-bim-na-construcao-civil-ifsc-crici-c-696f66a7.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -11642,6 +11669,19 @@
 "titulo": "Canva Prático",
 "ultimo": "2026-12-18"
 },
+"curso-capacitacao-de-agentes-do-setor-cultural-e-criativo-em-edito-c-a26e5ec5.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-a26e5ec5",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Capacitação de Agentes do Setor Cultural e Criativo em Editorial",
+"ultimo": "2026-12-18"
+},
 "curso-capatazia-na-bovinocultura-manejo-sanitario-c-245e75ff.html": {
 "cidades": [
 "Lebon Régis",
@@ -11799,6 +11839,19 @@
 "emprego"
 ],
 "titulo": "Cardápio Português",
+"ultimo": "2026-12-18"
+},
+"curso-cardapios-sustentaveis-na-alimentacao-escolar-c-d77826ce.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-d77826ce",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Cardápios Sustentáveis na Alimentação Escolar",
 "ultimo": "2026-12-18"
 },
 "curso-carpinteiro-construcao-de-moveis-rusticos-com-aproveitamento-c-bbe267fc.html": {
@@ -13509,6 +13562,20 @@
 "direitos"
 ],
 "titulo": "Como prevenir o assédio e a violência contra a mulher",
+"ultimo": "2026-12-18"
+},
+"curso-como-produzir-videos-com-celulares-e-tablets-c-45f61c58.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-45f61c58",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"profissao"
+],
+"titulo": "Como produzir vídeos com celulares e tablets",
 "ultimo": "2026-12-18"
 },
 "curso-como-reconhecer-caracteristicas-empreendedoras-c-4d1cec0e.html": {
@@ -23816,6 +23883,19 @@
 "titulo": "Educação financeira empresarial",
 "ultimo": "2026-12-18"
 },
+"curso-educacao-financeira-no-seculo-xxi-para-a-liberdade-financeir-c-beb0aff3.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-beb0aff3",
+"local": "online",
+"regiao": "",
+"temas": [
+"dinheiro"
+],
+"titulo": "Educação Financeira no século XXI para a liberdade financeira",
+"ultimo": "2026-12-18"
+},
 "curso-educacao-financeira-para-o-produtor-rural-c-3832afbd.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -26970,6 +27050,19 @@
 ],
 "titulo": "Espanhol para iniciantes (A1), às segundas-feiras",
 "ultimo": "2026-11-25"
+},
+"curso-espanhol-para-leitura-c-7d5abd3c.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-7d5abd3c",
+"local": "online",
+"regiao": "",
+"temas": [
+"linguas"
+],
+"titulo": "Espanhol para Leitura",
+"ultimo": "2026-12-18"
 },
 "curso-espanhol-para-turismo-e-hospitalidade-i-c-9b94daf4.html": {
 "cidades": [],
@@ -38148,6 +38241,19 @@
 "titulo": "Introdução à Análise de Imagens Históricas",
 "ultimo": "2026-12-15"
 },
+"curso-introducao-a-arduino-o-basico-para-comecar-c-81d008e9.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-81d008e9",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Arduino, o básico para começar",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-audiodescricao-c-5f569122.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38521,6 +38627,33 @@
 "titulo": "Introdução à Programação",
 "ultimo": "2026-11-24"
 },
+"curso-introducao-a-programacao-em-r-c-65831f19.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-65831f19",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução à Programação em R",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-revisao-textual-em-lingua-portuguesa-c-68af984e.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-68af984e",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao",
+"portugues"
+],
+"titulo": "Introdução à Revisão Textual em Língua Portuguesa",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-saude-digital-c-c9dea497.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -38663,6 +38796,19 @@
 ],
 "titulo": "Introdução ao Git e GitHub",
 "ultimo": "2026-11-24"
+},
+"curso-introducao-ao-linux-c-a8aa20a5.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-a8aa20a5",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução ao Linux",
+"ultimo": "2026-12-18"
 },
 "curso-introducao-ao-marketing-digital-conectando-produtores-e-clie-c-128d0f66.html": {
 "cidades": [
@@ -45681,6 +45827,20 @@
 "titulo": "Moda Infantil",
 "ultimo": "2026-12-01"
 },
+"curso-modelagem-3d-com-rhinoceros-c-765bd7b7.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-765bd7b7",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Modelagem 3D com Rhinoceros",
+"ultimo": "2026-12-18"
+},
 "curso-modelagem-basica-ifsc-gaspar-c-a0e14fd1.html": {
 "cidades": [
 "Gaspar"
@@ -45759,6 +45919,20 @@
 ],
 "titulo": "Modelagem de Vestuário PET",
 "ultimo": "2026-12-01"
+},
+"curso-modelagem-digital-3d-c-ab7e4c57.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-ab7e4c57",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Modelagem Digital 3D",
+"ultimo": "2026-12-18"
 },
 "curso-modelagem-e-confeccao-de-bolsas-em-tecido-c-e7d5b872.html": {
 "cidades": [
@@ -55512,6 +55686,19 @@
 ],
 "titulo": "Produção Cinematográfica Digital: câmera, luz e som",
 "ultimo": "2026-12-01"
+},
+"curso-producao-cultural-c-f3bee76f.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-f3bee76f",
+"local": "online",
+"regiao": "",
+"temas": [
+"profissao"
+],
+"titulo": "Produção Cultural",
+"ultimo": "2026-12-18"
 },
 "curso-producao-de-alcool-de-milho-c-982b1635.html": {
 "cidades": [
@@ -74304,6 +74491,19 @@
 "titulo": "Tratamento de bambu por substituição de seiva",
 "ultimo": "2026-12-04"
 },
+"curso-tratamento-de-dados-com-r-c-1abb8932.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-1abb8932",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Tratamento de Dados com R",
+"ultimo": "2026-12-18"
+},
 "curso-tratamento-de-dejetos-animais-c-f998a086.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -74540,6 +74740,48 @@
 ],
 "titulo": "Trilha para quem acabou de ficar desempregado",
 "ultimo": "2026-12-16"
+},
+"curso-tudo-que-voce-precisa-saber-blender-c-66ab7ef6.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-66ab7ef6",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Tudo que você precisa saber: Blender",
+"ultimo": "2026-12-18"
+},
+"curso-tudo-que-voce-precisa-saber-illustrator-c-1b260638.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-1b260638",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Tudo que você precisa saber: Illustrator",
+"ultimo": "2026-12-18"
+},
+"curso-tudo-que-voce-precisa-saber-indesign-c-8efa1009.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "UFRGS (Lúmina – cursos abertos)",
+"id": "C-8efa1009",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Tudo que você precisa saber: InDesign",
+"ultimo": "2026-12-18"
 },
 "curso-turismo-de-base-comunitaria-singularidades-e-novos-caminhos-c-96606e89.html": {
 "cidades": [

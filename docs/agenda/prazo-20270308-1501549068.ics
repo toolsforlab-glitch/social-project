@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270308-1501549068@cursos-gratuitos
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Último dia de inscrição: Modelagem e Henna para Sobrancelhas
+DESCRIPTION:Senac Campo Mourão\, Campo Mourão. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=11&tc=202700042
+URL:https://www.pr.senac.br/cursos/?uep=11&tc=202700042
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem e Henna para Sobrancelhas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

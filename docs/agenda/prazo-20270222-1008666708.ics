@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-1008666708@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Práticas de Trabalho da Manicure e Pedicure
+DESCRIPTION:Senac Ivaiporã\, Ivaiporã. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=22&tc=202700021
+URL:https://www.pr.senac.br/cursos/?uep=22&tc=202700021
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Práticas de Trabalho da Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

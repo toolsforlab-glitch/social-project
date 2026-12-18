@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270511-912032144@cursos-gratuitos
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Último dia de inscrição: Preparo de Pizzas
+DESCRIPTION:Senac Bela Vista do Paraíso\, Bela Vista do Paraíso. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=52&tc=202700009
+URL:https://www.pr.senac.br/cursos/?uep=52&tc=202700009
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Preparo de Pizzas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

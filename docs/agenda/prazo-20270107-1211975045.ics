@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270107-1211975045@cursos-gratuitos
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus Capivari
+DESCRIPTION:Capivari. Inscreva-se até hoje. Confirme na página oficial: https://processoseletivo.ifsp.edu.br/TEC-EJA-2027/
+URL:https://processoseletivo.ifsp.edu.br/TEC-EJA-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus Capivari
+END:VALARM
+END:VEVENT
+END:VCALENDAR

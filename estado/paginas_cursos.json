@@ -2215,6 +2215,22 @@
 "titulo": "Ambiência na Avicultura | Painéis Controladores",
 "ultimo": "2026-12-15"
 },
+"curso-amigurumi-c-25da552e.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-25da552e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Amigurumi",
+"ultimo": "2026-12-18"
+},
 "curso-analise-de-balancos-c-82702303.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -4342,6 +4358,22 @@
 "titulo": "Artesanato - Porongo",
 "ultimo": "2026-12-18"
 },
+"curso-artesanato-tematico-c-61743420.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-61743420",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Artesanato Temático",
+"ultimo": "2026-12-18"
+},
 "curso-artesanato-tingimento-e-pintura-em-tecido-c-8edf0b74.html": {
 "cidades": [
 "Humaitá",
@@ -4827,7 +4859,7 @@
 },
 "curso-assistente-administrativo-c-7c972577.html": {
 "cidades": [
-"Fortaleza"
+"Iguatu"
 ],
 "desde": "2026-12-04",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
@@ -4835,11 +4867,12 @@
 "local": "BR-CE",
 "regiao": "Ceará",
 "temas": [
+"profissao",
 "emprego",
-"profissao"
+"negocio"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-11-14"
+"ultimo": "2026-12-18"
 },
 "curso-assistente-administrativo-c-9345fcc3.html": {
 "cidades": [
@@ -6187,7 +6220,8 @@
 },
 "curso-assistente-de-tecnologias-da-informacao-c-74894571.html": {
 "cidades": [
-"Sobral"
+"Sobral",
+"Iguatu"
 ],
 "desde": "2026-12-08",
 "entidade": "Senac Ceará (Programa Senac de Gratuidade)",
@@ -6417,6 +6451,22 @@
 ],
 "titulo": "Assistente Fiscal",
 "ultimo": "2026-12-04"
+},
+"curso-assistente-recursos-humanos-c-c856235b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-c856235b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente Recursos Humanos",
+"ultimo": "2026-12-18"
 },
 "curso-associativismo-cooperativismo-e-sindicalismo-no-agronegocio-c-0659fa06.html": {
 "cidades": [],
@@ -7134,6 +7184,22 @@
 "titulo": "AutoCAD 2D",
 "ultimo": "2026-12-18"
 },
+"curso-autocad-basico-c-5283ea63.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-5283ea63",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Autocad - Básico",
+"ultimo": "2026-12-18"
+},
 "curso-autocad-basico-para-eletricista-c-381c6cd4.html": {
 "cidades": [
 "Petrolina"
@@ -7248,6 +7314,22 @@
 "titulo": "Autodesenvolvimento para a Autonomia e a Aprendizagem Contínua",
 "ultimo": "2026-12-01"
 },
+"curso-autodesk-inventor-basico-c-892dcd27.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-892dcd27",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Autodesk Inventor - Básico",
+"ultimo": "2026-12-18"
+},
 "curso-autolideranca-protagonismo-profissional-c-0645b92d.html": {
 "cidades": [
 "São Paulo",
@@ -7285,6 +7367,22 @@
 ],
 "titulo": "Autoliderança: Protagonismo Profissional",
 "ultimo": "2026-11-30"
+},
+"curso-automacao-com-arduino-c-174fb2ba.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-174fb2ba",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Automação com Arduino",
+"ultimo": "2026-12-18"
 },
 "curso-automacao-industrial-introducao-a-pneumatica-c-744a1db0.html": {
 "cidades": [],
@@ -7386,6 +7484,22 @@
 "titulo": "Auxiliar Administrativo",
 "ultimo": "2026-12-16"
 },
+"curso-auxiliar-administrativo-c-ac1233f5.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-ac1233f5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar Administrativo",
+"ultimo": "2026-12-18"
+},
 "curso-auxiliar-da-qualidade-em-laboratorios-c-ec4ec657.html": {
 "cidades": [
 "Sertãozinho",
@@ -7401,6 +7515,22 @@
 "emprego"
 ],
 "titulo": "Auxiliar da Qualidade em Laboratórios",
+"ultimo": "2026-12-18"
+},
+"curso-auxiliar-de-almoxarifado-c-0310d6fc.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-0310d6fc",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Almoxarifado",
 "ultimo": "2026-12-18"
 },
 "curso-auxiliar-de-analises-clinicas-c-e41d1c57.html": {
@@ -7657,6 +7787,22 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
+"ultimo": "2026-12-18"
+},
+"curso-auxiliar-de-logistica-c-c73e9bd8.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-c73e9bd8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Logística",
 "ultimo": "2026-12-18"
 },
 "curso-auxiliar-de-logistica-estoque-expedicao-e-sistemas-c-0a95826f.html": {
@@ -8175,6 +8321,22 @@
 "titulo": "Bandagem Funcional Elástica No Esporte",
 "ultimo": "2026-12-18"
 },
+"curso-barbearia-c-f4d3b0ee.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-f4d3b0ee",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Barbearia",
+"ultimo": "2026-12-18"
+},
 "curso-barbeiro-c-05bce087.html": {
 "cidades": [
 "Brasília"
@@ -8538,6 +8700,22 @@
 "emprego"
 ],
 "titulo": "Bartender",
+"ultimo": "2026-12-18"
+},
+"curso-bases-da-cozinha-c-4d583356.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-18",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-4d583356",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Bases da cozinha",
 "ultimo": "2026-12-18"
 },
 "curso-bases-da-cozinha-c-68ace93d.html": {
@@ -9524,6 +9702,22 @@
 "titulo": "Bordado com Patchcolagem",
 "ultimo": "2026-12-18"
 },
+"curso-bordado-livre-c-6918ff03.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-6918ff03",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Bordado Livre",
+"ultimo": "2026-12-18"
+},
 "curso-bordados-bainhas-e-tecido-xadrez-c-7170d182.html": {
 "cidades": [
 "Lagoa Grande"
@@ -10462,6 +10656,38 @@
 "titulo": "Cabeleireiro",
 "ultimo": "2026-12-15"
 },
+"curso-cabeleireiro-iniciante-c-b68d6c23.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-b68d6c23",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cabeleireiro Iniciante",
+"ultimo": "2026-12-18"
+},
+"curso-cabeleireiro-modulo-2-e-3-colorimetria-e-aperfeicoamento-c-7c9cc895.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-7c9cc895",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cabeleireiro (Módulo 2 e 3): Colorimetria e Aperfeiçoamento",
+"ultimo": "2026-12-18"
+},
 "curso-cabeleireiro-tecnicas-de-alinhamento-capilar-botox-e-colorac-c-e47cfd8e.html": {
 "cidades": [
 "Diadema"
@@ -11027,6 +11253,22 @@
 "titulo": "Caminho da Capacitação (Fundo Social de São Paulo): cursos gratuitos em carretas na Grande São Paulo, 34.º ciclo a partir de 7/12",
 "ultimo": "2026-11-27"
 },
+"curso-camisaria-c-5cf09dec.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-5cf09dec",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Camisaria",
+"ultimo": "2026-12-18"
+},
 "curso-camisaria-senai-df-gratuidade-regimental-edital-01-2027-c-2379a604.html": {
 "cidades": [
 "Gama"
@@ -11056,6 +11298,22 @@
 "titulo": "Campanhas Políticas em Ambientes Digitais",
 "ultimo": "2026-11-25"
 },
+"curso-canva-c-06436df7.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-06436df7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Canva",
+"ultimo": "2026-12-18"
+},
 "curso-canva-e-capcut-norte-mds-c-2d1a2f62.html": {
 "cidades": [
 "Teresina"
@@ -11070,6 +11328,22 @@
 ],
 "titulo": "CANVA E CAPCUT NORTE MDS",
 "ultimo": "2026-11-28"
+},
+"curso-canva-pratico-c-c17a97b1.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-c17a97b1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Canva Prático",
+"ultimo": "2026-12-18"
 },
 "curso-capatazia-na-bovinocultura-manejo-sanitario-c-245e75ff.html": {
 "cidades": [
@@ -12221,6 +12495,22 @@
 "emprego"
 ],
 "titulo": "Colheitadeiras Automotrizes - Operação e Manutenção",
+"ultimo": "2026-12-18"
+},
+"curso-colorimetria-avancada-c-4a0904ed.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-4a0904ed",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Colorimetria Avançada",
 "ultimo": "2026-12-18"
 },
 "curso-colorimetria-para-maquiadores-c-0590fd1d.html": {
@@ -13848,6 +14138,38 @@
 "titulo": "Confecção com Lã Crua",
 "ultimo": "2026-12-06"
 },
+"curso-confeccao-de-barrados-de-pano-de-prato-c-830374d4.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-830374d4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Confecção de Barrados de Pano de Prato",
+"ultimo": "2026-12-18"
+},
+"curso-confeccao-de-camisas-c-bff19611.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-bff19611",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Confecção de Camisas",
+"ultimo": "2026-12-18"
+},
 "curso-confeccao-de-lingerie-e-moda-praia-c-7a0c728b.html": {
 "cidades": [
 "Aruanã",
@@ -13879,6 +14201,22 @@
 "emprego"
 ],
 "titulo": "/ Confecção de Peças do Vestuário Infantil",
+"ultimo": "2026-12-18"
+},
+"curso-confeccao-de-vestidos-modelagem-infantil-c-ffb34ed4.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-ffb34ed4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Confecção de Vestidos: Modelagem Infantil",
 "ultimo": "2026-12-18"
 },
 "curso-confeccao-do-vestuario-feminino-c-61fe0933.html": {
@@ -15433,6 +15771,38 @@
 "titulo": "Cortes de Cabelos Crespos e Cacheados",
 "ultimo": "2026-12-01"
 },
+"curso-cortes-femininos-c-a932e97c.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-a932e97c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cortes Femininos",
+"ultimo": "2026-12-18"
+},
+"curso-cortes-femininos-e-masculinos-c-e9a3e339.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-e9a3e339",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Cortes Femininos E Masculinos",
+"ultimo": "2026-12-18"
+},
 "curso-cosmetica-natural-a-base-de-mel-e-derivados-c-bcbb42a9.html": {
 "cidades": [
 "Riacho dos Machados",
@@ -15581,6 +15951,38 @@
 "emprego"
 ],
 "titulo": "Costura – Acabamentos Finos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-18"
+},
+"curso-costura-criativa-avancada-c-f6d380f4.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-f6d380f4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Costura Criativa Avançada",
+"ultimo": "2026-12-18"
+},
+"curso-costura-criativa-c-3d75363b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-3d75363b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Costura Criativa",
 "ultimo": "2026-12-18"
 },
 "curso-costura-criativa-confeccao-de-brindes-texteis-c-82df74bb.html": {
@@ -19046,6 +19448,22 @@
 "titulo": "Decoração de Interiores Residenciais",
 "ultimo": "2026-12-01"
 },
+"curso-decoupage-c-deee70c5.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-deee70c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Decoupage",
+"ultimo": "2026-12-18"
+},
 "curso-deep-learning-e-inteligencia-artificial-generativa-aplicada-c-a8e19ad4.html": {
 "cidades": [
 "São Paulo"
@@ -19278,6 +19696,22 @@
 "titulo": "Democracia e Lutas Antirracistas",
 "ultimo": "2026-12-18"
 },
+"curso-depilacao-c-bd44e242.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-bd44e242",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Depilação",
+"ultimo": "2026-12-18"
+},
 "curso-depilacao-cera-banho-de-lua-e-depilacao-artistica-c-5271a06d.html": {
 "cidades": [
 "Diadema"
@@ -19334,7 +19768,8 @@
 },
 "curso-depilador-c-0fe8cad4.html": {
 "cidades": [
-"Juazeiro do Norte"
+"Juazeiro do Norte",
+"Iguatu"
 ],
 "desde": "2026-12-15",
 "entidade": "Senac Ceará",
@@ -20478,6 +20913,22 @@
 "titulo": "Design de Sobrancelhas",
 "ultimo": "2026-12-18"
 },
+"curso-design-de-sobrancelhas-c-20f6133f.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-20f6133f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Design de Sobrancelhas",
+"ultimo": "2026-12-18"
+},
 "curso-design-de-sobrancelhas-c-27f742dd.html": {
 "cidades": [
 "Brasília"
@@ -21083,6 +21534,22 @@
 "emprego"
 ],
 "titulo": "Digitação",
+"ultimo": "2026-12-18"
+},
+"curso-digitacao-e-word-c-83ec4914.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-83ec4914",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Digitação e Word",
 "ultimo": "2026-12-18"
 },
 "curso-digital-skills-inteligencia-artificial-e-chatgpt-c-fdcc1eac.html": {
@@ -22828,6 +23295,21 @@
 "titulo": "Eficiência Energética",
 "ultimo": "2026-11-24"
 },
+"curso-eja-da-rede-municipal-de-maua-ensino-fundamental-c-1447adf4.html": {
+"cidades": [
+"Mauá"
+],
+"desde": "2026-12-18",
+"entidade": "Prefeitura de Mauá – Secretaria de Educação",
+"id": "C-1447adf4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola"
+],
+"titulo": "EJA da rede municipal de Mauá (ensino fundamental)",
+"ultimo": "2026-12-18"
+},
 "curso-eja-ensino-fundamental-anos-iniciais-e-finais-no-sesc-pernam-c-949ff4c3.html": {
 "cidades": [
 "Araripina",
@@ -23418,6 +23900,22 @@
 "titulo": "Eletricista - Instalações elétricas (baixa tensão)",
 "ultimo": "2026-12-07"
 },
+"curso-eletricista-instalador-predial-c-74f8665c.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-74f8665c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Instalador Predial",
+"ultimo": "2026-12-18"
+},
 "curso-eletricista-instalador-predial-de-baixa-tensao-c-e3eecb52.html": {
 "cidades": [
 "Aruanã"
@@ -23661,6 +24159,22 @@
 "titulo": "Eletromecânico em Motocicletas",
 "ultimo": "2026-12-12"
 },
+"curso-eletronica-basica-c-acf11e1b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-acf11e1b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletrônica Básica",
+"ultimo": "2026-12-18"
+},
 "curso-eletronica-embarcada-automotiva-c-9c28108d.html": {
 "cidades": [
 "São Carlos"
@@ -23858,6 +24372,21 @@
 ],
 "titulo": "Empreendedorismo",
 "ultimo": "2026-11-24"
+},
+"curso-empreendedorismo-c-b347324b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-b347324b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Empreendedorismo",
+"ultimo": "2026-12-18"
 },
 "curso-empreendedorismo-c-e7c9a1f7.html": {
 "cidades": [
@@ -24969,6 +25498,22 @@
 "emprego"
 ],
 "titulo": "Escova - Modelagem dos Cabelos",
+"ultimo": "2026-12-18"
+},
+"curso-escovista-c-886a218c.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-886a218c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Escovista",
 "ultimo": "2026-12-18"
 },
 "curso-escreva-melhor-oficina-de-lingua-portuguesa-c-a2f08d54.html": {
@@ -26510,6 +27055,22 @@
 "titulo": "Excel Avançado: Técnicas para Análise de Dados",
 "ultimo": "2026-11-28"
 },
+"curso-excel-basico-ao-avancado-c-f1544981.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-f1544981",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Excel Básico Ao Avançado",
+"ultimo": "2026-12-18"
+},
 "curso-excel-basico-c-164a6235.html": {
 "cidades": [
 "Ourinhos"
@@ -26521,6 +27082,22 @@
 "regiao": "São Paulo",
 "temas": [
 "profissao",
+"emprego"
+],
+"titulo": "Excel Básico",
+"ultimo": "2026-12-18"
+},
+"curso-excel-basico-c-a6eb6489.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-a6eb6489",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
 "emprego"
 ],
 "titulo": "Excel Básico",
@@ -26777,6 +27354,22 @@
 ],
 "titulo": "Excel para Iniciantes",
 "ultimo": "2026-12-01"
+},
+"curso-excel-pratico-c-6a9dd05b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-6a9dd05b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Excel Prático",
+"ultimo": "2026-12-18"
 },
 "curso-excel-primeiros-passos-nas-planilhas-eletronicas-c-c9016142.html": {
 "cidades": [
@@ -27399,6 +27992,22 @@
 ],
 "titulo": "Felicidade",
 "ultimo": "2026-11-28"
+},
+"curso-feltro-c-33609dec.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-33609dec",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Feltro",
+"ultimo": "2026-12-18"
 },
 "curso-feng-shui-c-965dfc66.html": {
 "cidades": [
@@ -30128,6 +30737,22 @@
 "titulo": "Garçom",
 "ultimo": "2026-12-18"
 },
+"curso-garcom-c-642f9834.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-642f9834",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Garçom",
+"ultimo": "2026-12-18"
+},
 "curso-garcom-c-802857fa.html": {
 "cidades": [
 "Águas de São Pedro"
@@ -30205,6 +30830,22 @@
 "emprego"
 ],
 "titulo": "Garçom",
+"ultimo": "2026-12-18"
+},
+"curso-garcom-e-femme-garcom-c-2d10c678.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-2d10c678",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Garçom e Femme Garçom",
 "ultimo": "2026-12-18"
 },
 "curso-garde-manger-preparo-de-receitas-frias-c-4b7d7102.html": {
@@ -31975,6 +32616,22 @@
 "titulo": "Hidroponia - Cultivo no sistema nft (nutrient film technique)",
 "ultimo": "2026-12-09"
 },
+"curso-higiene-e-manipulacao-de-alimentos-c-d2b73f3c.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-d2b73f3c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Higiene e Manipulação de Alimentos",
+"ultimo": "2026-12-18"
+},
 "curso-higiene-e-saude-dos-manipuladores-de-alimentos-c-f529456d.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -33456,6 +34113,22 @@
 "titulo": "Informática Básica",
 "ultimo": "2026-12-18"
 },
+"curso-informatica-basica-c-ab290372.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-ab290372",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Informática Básica",
+"ultimo": "2026-12-18"
+},
 "curso-informatica-basica-c-cf322a50.html": {
 "cidades": [
 "Marabá"
@@ -33825,6 +34498,21 @@
 "titulo": "Informática intermediária ii",
 "ultimo": "2026-12-18"
 },
+"curso-informatica-melhor-idade-c-481c3d6c.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-481c3d6c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática Melhor Idade",
+"ultimo": "2026-12-18"
+},
 "curso-informatica-para-o-mercado-de-trabalho-c-fe52bcb6.html": {
 "cidades": [
 "Curitiba"
@@ -34161,6 +34849,21 @@
 "emprego"
 ],
 "titulo": "Inglês básico",
+"ultimo": "2026-12-18"
+},
+"curso-ingles-basico-c-79894361.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-79894361",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Inglês - Básico",
 "ultimo": "2026-12-18"
 },
 "curso-ingles-basico-c-c7e54a23.html": {
@@ -34525,6 +35228,21 @@
 "titulo": "Inglês - Teens",
 "ultimo": "2026-12-18"
 },
+"curso-iniciacao-a-tecnologia-c-48f83f46.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-48f83f46",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Iniciação A Tecnologia",
+"ultimo": "2026-12-18"
+},
 "curso-iniciando-um-pequeno-grande-negocio-c-22ec2d47.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -34782,6 +35500,22 @@
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
 "id": "C-78950767",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inspetor de Qualidade",
+"ultimo": "2026-12-18"
+},
+"curso-inspetor-de-qualidade-c-92a2e1e1.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-92a2e1e1",
 "local": "BR-SP",
 "regiao": "São Paulo",
 "temas": [
@@ -37433,6 +38167,22 @@
 "titulo": "Legislação Trabalhista",
 "ultimo": "2026-12-12"
 },
+"curso-leitura-e-interpretacao-de-desenho-tecnico-c-f7c87bbe.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-f7c87bbe",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Leitura e Interpretação de Desenho Técnico",
+"ultimo": "2026-12-18"
+},
 "curso-leitura-e-interpretacao-de-desenho-tecnico-e-metrologia-indu-c-abf9161f.html": {
 "cidades": [
 "São Bento do Sul"
@@ -38583,6 +39333,22 @@
 "titulo": "Macarons",
 "ultimo": "2026-12-06"
 },
+"curso-macrame-iniciante-c-173da8c5.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-173da8c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Macramê Iniciante",
+"ultimo": "2026-12-18"
+},
 "curso-macroeconomia-c-c3159bfd.html": {
 "cidades": [],
 "desde": "2026-12-03",
@@ -39010,6 +39776,22 @@
 "titulo": "Manicure e Pedicure",
 "ultimo": "2026-12-16"
 },
+"curso-manicure-e-pedicure-c-6afd6c80.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-6afd6c80",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Manicure E Pedicure",
+"ultimo": "2026-12-18"
+},
 "curso-manicure-e-pedicure-c-7b083888.html": {
 "cidades": [
 "Barcarena"
@@ -39366,6 +40148,22 @@
 ],
 "titulo": "Manutenção de Microcomputadores",
 "ultimo": "2026-12-01"
+},
+"curso-manutencao-de-micros-c-887490db.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-887490db",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Manutenção de Micros",
+"ultimo": "2026-12-18"
 },
 "curso-manutencao-de-motores-nauticos-c-02cc9a92.html": {
 "cidades": [
@@ -39966,6 +40764,22 @@
 "titulo": "Maquiagem Avançada",
 "ultimo": "2026-12-18"
 },
+"curso-maquiagem-c-51596b2a.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-51596b2a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Maquiagem",
+"ultimo": "2026-12-18"
+},
 "curso-maquiagem-c-73dfca6e.html": {
 "cidades": [
 "Diadema"
@@ -39997,6 +40811,22 @@
 ],
 "titulo": "Maquiagem Drag",
 "ultimo": "2026-12-01"
+},
+"curso-maquiagem-e-cabelo-para-eventos-c-e2fb79a3.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-e2fb79a3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Maquiagem E Cabelo Para Eventos",
+"ultimo": "2026-12-18"
 },
 "curso-maquiagem-para-beleza-negra-c-88543e2d.html": {
 "cidades": [
@@ -41237,6 +42067,21 @@
 "titulo": "Matrícula 2027 na EJA da rede municipal de São Luís",
 "ultimo": "2026-11-28"
 },
+"curso-matricula-2027-na-eja-da-rede-municipal-de-taubate-1o-ao-5o-c-a8c4668b.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Prefeitura de Taubaté – Secretaria de Educação",
+"id": "C-a8c4668b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola"
+],
+"titulo": "Matrícula 2027 na EJA da rede municipal de Taubaté (1º ao 5º ano)",
+"ultimo": "2026-12-18"
+},
 "curso-matricula-na-eja-da-rede-estadual-de-alagoas-c-5ace06ed.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -42451,6 +43296,22 @@
 "emprego"
 ],
 "titulo": "Metrologia Industrial Aplicada à Projetos Mecânicos",
+"ultimo": "2026-12-18"
+},
+"curso-metrologia-industrial-c-1eac929f.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-1eac929f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Metrologia Industrial",
 "ultimo": "2026-12-18"
 },
 "curso-microbiologia-c-e18af8ac.html": {
@@ -47950,6 +48811,22 @@
 "titulo": "Patch Aplique",
 "ultimo": "2026-12-03"
 },
+"curso-patch-aplique-c-e1edea04.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-e1edea04",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Patch Aplique",
+"ultimo": "2026-12-18"
+},
 "curso-patchwork-e-montagem-de-enxoval-piloto-c-21760d30.html": {
 "cidades": [
 "Veríssimo"
@@ -48630,6 +49507,22 @@
 "titulo": "Pintura Digital com Photoshop",
 "ultimo": "2026-12-18"
 },
+"curso-pintura-em-tecido-c-978bdf44.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-978bdf44",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Pintura Em Tecido",
+"ultimo": "2026-12-18"
+},
 "curso-piscicultura-cultivo-em-tanque-escavado-c-fd33853f.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -48823,6 +49716,22 @@
 ],
 "titulo": "Pizzaiolo",
 "ultimo": "2026-12-16"
+},
+"curso-pizzaiolo-c-f72d43ba.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-18",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-f72d43ba",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pizzaiolo",
+"ultimo": "2026-12-18"
 },
 "curso-pizzas-artesanais-c-951f9309.html": {
 "cidades": [
@@ -50428,6 +51337,21 @@
 ],
 "titulo": "Pré-matrícula 2027 na EJA da rede municipal de Nova Iguaçu",
 "ultimo": "2026-12-08"
+},
+"curso-pre-matricula-2027-na-eja-da-rede-municipal-do-paulista-c-17de6bba.html": {
+"cidades": [
+"Paulista"
+],
+"desde": "2026-12-18",
+"entidade": "Prefeitura do Paulista – Secretaria de Educação e Esportes",
+"id": "C-17de6bba",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "Pré-matrícula 2027 na EJA da rede municipal do Paulista",
+"ultimo": "2026-12-18"
 },
 "curso-precificacao-na-pratica-c-2416cd61.html": {
 "cidades": [],
@@ -54356,6 +55280,22 @@
 "titulo": "Projetos Elétricos com AutoCAD – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-18"
 },
+"curso-projetos-eletricos-residencial-c-5194086d.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-5194086d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Projetos Elétricos Residencial",
+"ultimo": "2026-12-18"
+},
 "curso-projetos-praticos-de-ia-no-agro-c-2220e188.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -56614,6 +57554,7 @@
 },
 "curso-salgadeiro-c-c72586a0.html": {
 "cidades": [
+"Iguatu",
 "Fortaleza"
 ],
 "desde": "2026-12-11",
@@ -59173,6 +60114,22 @@
 "titulo": "Sommelier: vinhos",
 "ultimo": "2026-12-16"
 },
+"curso-spa-dos-pes-c-34532e9f.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-34532e9f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Spa Dos Pés",
+"ultimo": "2026-12-18"
+},
 "curso-spa-e-plastica-dos-pes-c-29c6bfed.html": {
 "cidades": [
 "Arapongas",
@@ -60177,6 +61134,22 @@
 ],
 "titulo": "Técnicas de Massagem Epicraniana para Lavatório",
 "ultimo": "2026-12-08"
+},
+"curso-tecnicas-de-mechas-c-b47e0fb3.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-b47e0fb3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Técnicas de Mechas",
+"ultimo": "2026-12-18"
 },
 "curso-tecnicas-de-negociacao-c-1f0a2cfd.html": {
 "cidades": [],
@@ -61615,6 +62588,54 @@
 "titulo": "Técnico em Administração integrado ao ensino médio (EJA EPT) – IFMS Campus Paranaíba",
 "ultimo": "2026-11-27"
 },
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-ifsp-c-1de7b354.html": {
+"cidades": [
+"Capivari"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-1de7b354",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus Capivari",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-ifsp-c-3cbb6e21.html": {
+"cidades": [
+"Suzano"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-3cbb6e21",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus Suzano",
+"ultimo": "2026-12-18"
+},
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-ifsp-c-5a1b993c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-5a1b993c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus São Paulo",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-2c89d5e5.html": {
 "cidades": [
 "Macapá"
@@ -61997,6 +63018,22 @@
 ],
 "titulo": "Técnico em Agroecologia – Marituba (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-agroindustria-integrado-ao-ensino-medio-eja-ept-i-c-4ecfadf9.html": {
+"cidades": [
+"Sorriso"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de Mato Grosso (IFMT)",
+"id": "C-4ecfadf9",
+"local": "BR-MT",
+"regiao": "Mato Grosso",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Agroindústria integrado ao ensino médio (EJA EPT) – IFMT Campus Sorriso",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-agroindustria-marituba-psa-sectet-2027-01-c-3dfd62cb.html": {
 "cidades": [
@@ -62723,6 +63760,22 @@
 ],
 "titulo": "Técnico em Comércio Exterior",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-ifsp-campu-c-16c581e2.html": {
+"cidades": [
+"Birigui"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-16c581e2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFSP Campus Birigui",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-computacao-grafica-belem-psa-sectet-2027-01-c-5a3f18ba.html": {
 "cidades": [
@@ -64470,6 +65523,22 @@
 "titulo": "Técnico em Hospedagem – Curuçá (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-hospedagem-integrado-ao-ensino-medio-eja-ifsp-cam-c-ada2ae12.html": {
+"cidades": [
+"Barretos"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-ada2ae12",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Hospedagem integrado ao ensino médio (EJA) – IFSP Campus Barretos",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-hospedagem-subsequente-para-quem-ja-terminou-o-en-c-e0eddd76.html": {
 "cidades": [
 "Cuiabá"
@@ -64932,6 +66001,22 @@
 ],
 "titulo": "Técnico em Informática para Internet",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-informatica-para-internet-integrado-ao-ensino-med-c-20545d4d.html": {
+"cidades": [
+"Cubatão"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-20545d4d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Informática para Internet integrado ao ensino médio (EJA) – IFSP Campus Cubatão",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-informatica-para-internet-monte-alegre-psa-sectet-c-f189f81f.html": {
 "cidades": [
@@ -65408,6 +66493,22 @@
 "titulo": "Técnico em Logística – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-logistica-integrado-ao-ensino-medio-eja-ifsp-camp-c-1e554000.html": {
+"cidades": [
+"Jacareí"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-1e554000",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Logística integrado ao ensino médio (EJA) – IFSP Campus Jacareí",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-logistica-integrado-ao-ensino-medio-eja-proeja-c-6f4752ce.html": {
 "cidades": [
 "Laranjal do Jari"
@@ -65828,6 +66929,22 @@
 ],
 "titulo": "Técnico em Mecânica (concomitante, para quem está no ensino médio) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-mecanica-integrado-ao-ensino-medio-eja-ifsp-campu-c-8a085759.html": {
+"cidades": [
+"Sertãozinho"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-8a085759",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Mecânica integrado ao ensino médio (EJA) – IFSP Campus Sertãozinho",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-mecanica-subsequente-ifc-blumenau-2027-1-c-2e891508.html": {
 "cidades": [
@@ -66796,6 +67913,22 @@
 "titulo": "Técnico em Publicidade",
 "ultimo": "2026-12-16"
 },
+"curso-tecnico-em-qualidade-integrado-ao-ensino-medio-eja-ifsp-camp-c-b74552f7.html": {
+"cidades": [
+"Araraquara"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-b74552f7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Qualidade integrado ao ensino médio (EJA) – IFSP Campus Araraquara",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-qualidade-subsequente-para-quem-ja-terminou-o-ens-c-6aa72d93.html": {
 "cidades": [
 "Lucas do Rio Verde"
@@ -67632,6 +68765,22 @@
 "titulo": "Técnico em Segurança do Trabalho (concomitante, para quem está no ensino médio) – IFC Luzerna 2027/1",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-seguranca-do-trabalho-integrado-ao-ensino-medio-e-c-a6beaa4b.html": {
+"cidades": [
+"Matão"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-a6beaa4b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Segurança do Trabalho integrado ao ensino médio (EJA) – IFSP Campus Matão",
+"ultimo": "2026-12-18"
+},
 "curso-tecnico-em-seguranca-do-trabalho-itaituba-psa-sectet-2027-01-c-07b4b695.html": {
 "cidades": [
 "Itaituba"
@@ -67966,6 +69115,22 @@
 ],
 "titulo": "Técnico em Teatro",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-telecomunicacoes-integrado-ao-ensino-medio-eja-if-c-1d3332b2.html": {
+"cidades": [
+"Campinas"
+],
+"desde": "2026-12-18",
+"entidade": "Instituto Federal de São Paulo (IFSP)",
+"id": "C-1d3332b2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Telecomunicações integrado ao ensino médio (EJA) – IFSP Campus Campinas",
+"ultimo": "2026-12-18"
 },
 "curso-tecnico-em-transacoes-imobiliarias-belem-psa-sectet-2027-01-c-7d3518ba.html": {
 "cidades": [
@@ -70179,6 +71344,22 @@
 "titulo": "Tranças Afro: técnicas e estilos",
 "ultimo": "2026-12-01"
 },
+"curso-trancas-c-21f72a83.html": {
+"cidades": [
+"Taubaté"
+],
+"desde": "2026-12-18",
+"entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
+"id": "C-21f72a83",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Tranças",
+"ultimo": "2026-12-18"
+},
 "curso-trancas-c-55047f96.html": {
 "cidades": [
 "Diadema"
@@ -71341,6 +72522,23 @@
 ],
 "titulo": "Vendas online - Primeiros passos para o produtor rural",
 "ultimo": "2026-12-09"
+},
+"curso-vendedor-c-403bf45f.html": {
+"cidades": [
+"Iguatu"
+],
+"desde": "2026-12-18",
+"entidade": "Senac Ceará (Programa Senac de Gratuidade)",
+"id": "C-403bf45f",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "Vendedor",
+"ultimo": "2026-12-18"
 },
 "curso-vendedor-c-548fc924.html": {
 "cidades": [

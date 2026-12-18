@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261230-29165934@cursos-gratuitos
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Último dia de inscrição: Pré-matrícula 2027 na EJA da rede municipal do Paulista
+DESCRIPTION:Paulista. Inscreva-se até hoje. Confirme na página oficial: https://paulista.pe.gov.br/paulista-divulga-calendario-da-chamada-escolar-2027-e-estabelece-prazos-para-renovacao-e-novas-matriculas/
+URL:https://paulista.pe.gov.br/paulista-divulga-calendario-da-chamada-escolar-2027-e-estabelece-prazos-para-renovacao-e-novas-matriculas/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pré-matrícula 2027 na EJA da rede municipal do Paulista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

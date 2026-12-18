@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 77
+   "cursos_presenciais": 78
   },
   {
    "posicao": 2,
@@ -84,7 +84,7 @@
    "cidade": "Belém",
    "uf": "PA",
    "populacao": 1303403,
-   "cursos_presenciais": 49
+   "cursos_presenciais": 50
   },
   {
    "posicao": 13,
@@ -98,7 +98,7 @@
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 15,
@@ -112,7 +112,7 @@
    "cidade": "Maceió",
    "uf": "AL",
    "populacao": 957916,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 1
   },
   {
    "posicao": 17,
@@ -175,7 +175,7 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 26,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 40,
@@ -399,7 +399,7 @@
    "cidade": "Mauá",
    "uf": "SP",
    "populacao": 418261,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 58,
@@ -560,7 +560,7 @@
    "cidade": "Paulista",
    "uf": "PE",
    "populacao": 342167,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 81,
@@ -581,7 +581,7 @@
    "cidade": "São Vicente",
    "uf": "SP",
    "populacao": 329911,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 84,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 9
   },
   {
    "posicao": 88,
@@ -623,14 +623,14 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 58
   },
   {
    "posicao": 90,
    "cidade": "Suzano",
    "uf": "SP",
    "populacao": 307429,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 91,

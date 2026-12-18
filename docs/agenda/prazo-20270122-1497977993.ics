@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1497977993@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Assistente de Tecnologias da Informação
+DESCRIPTION:Senac Iguatu\, Iguatu. Inscreva-se até hoje. Confirme na página oficial: https://psg.ce.senac.br/oportunidade/2027-10-18-assistente-de-tecnologias-da-informacao/
+URL:https://psg.ce.senac.br/oportunidade/2027-10-18-assistente-de-tecnologias-da-informacao/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Tecnologias da Informação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1036,3 +1036,9 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 ## 18/12/2026 — PUCRS Online e Uninter (tarefa 4 da sexta)
 - PUCRS Online «Formação Gratuita»: 45 aulas gravadas de 10 horas-aula; entraram 24, só as ligadas ao trabalho (decisão do responsável). Ficaram fora as culturais e acadêmicas, as jurídicas muito específicas e as de investimentos e bolsa. Prova de gratuidade: o título oficial de cada página («Formação Gratuita em …»); certificado: notícia oficial da PUCRS (portal.pucrs.br/?p=155084). Aviso no cartão: a página fala em «oferta por tempo limitado», sem data. Origem `pucrs_online`.
 - Uninter, cursos livres gratuitos: os 7 cursos do formulário de inscrição da página (as fichas antigas que estão no código da página ficaram fora). Sem página própria por curso: destino «lista». Origem `uninter`.
+
+## 18/12/2026 — Universidades bem avaliadas (tarefa 5 da sexta)
+- 125 cursos on-line novos: UFSCar (Portal de Cursos Abertos, 86), UFES (Moocqueca, 17), Campus Virtual Fiocruz (11) e UNA-SUS (11, só para nível médio, técnicos e agentes de saúde). Origens `ufscar_poca`, `ufes_moocqueca`, `fiocruz_cvf`, `unasus`. Regra F10.
+- Fora: Unicamp na Coursera (certificado pago) e no portal MOOC GGTE (emite comprovante, não certificado).
+- Pendências abertas: USP (Apolo), UEMA (Eskada, site não abre daqui) e 6 cursos da Fiocruz com página em outro formato.
+- Importação feita por scripts temporários num workflow temporário, apagados no fim (T8).

@@ -1048,3 +1048,8 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Corrigido: borda das caixas de texto e de escolha com contraste de 4:1 (era 1,2:1); títulos dos cursos nas páginas de lugar e tema sem saltar nível (h2 só para leitor de tela); folga no rodapé da tela no celular para o foco não ficar atrás do botão fixo; páginas de curso sem título ganham «Curso sem nome».
 - Nova página acessibilidade.html com a declaração de conformidade e o selo WCAG 2.2 AA do W3C (cópia local da imagem, sem pedido a outro site); selo e link no rodapé de todas as páginas.
 - O Selo de Acessibilidade Digital da Prefeitura de São Paulo ficou de fora por decisão do responsável (pede documentos).
+
+## 18/12/2026 — Lúmina (UFRGS) e Prefeitura de Porto Alegre (tarefa 9 da sexta)
+- Lúmina: 18 cursos com certificado de extensão gratuito, ligados ao trabalho, à tecnologia e às línguas (Linux, Arduino, Blender, Illustrator, InDesign, Rhinoceros, programação em R, revisão de textos, espanhol, educação financeira, produção cultural e outros). Origem `ufrgs_lumina`. Provas nas perguntas frequentes oficiais. Ficaram fora os de saúde para profissionais, os acadêmicos, os culturais, os sem certificado e os com menos de 4 horas. Edições anuais: em janeiro trocar os links para as edições 2027 (pendência aberta).
+- Prefeitura de Porto Alegre: a página do tema «cursos gratuitos» é uma lista de notícias (a mais nova de fev/2026). Entrou no leitor diário de notícias oficiais, com o tema «Espaço de Oportunidades». O Programa Trajetórias 2027 (inscrições de 4 a 25/01/2027) já estava no site.
+- Importação por um workflow temporário, apagado no fim (T8).

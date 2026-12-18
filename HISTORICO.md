@@ -1061,3 +1061,9 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 
 ## 18/12/2026 — Cliques até o destino medidos com nomes próprios
 - Pedido do responsável: medir cada caminho até o destino com um nome diferente, todos como eventos principais (metas). `abrir_inscricao` (botões do curso e das turmas), `abrir_edital` (qualquer botão ou link do edital; antes o botão do edital contava como inscrição), `abrir_pagina_oficial` (link simples para a lista ou outras turmas), `abrir_estudo_livre` (grupo «Para estudar por conta própria»), `contato_unidade` (telefone, WhatsApp e mapa em «Onde se inscrever», com o tipo). Antes, só os botões contavam; os outros iam para o «click» automático do GA.
+
+## 18/12/2026 — Pendências da tarefa 5: Fiocruz e USP
+- Fiocruz: dos 6 cursos com página em outro formato, entraram 3 (larvicida contra o Aedes, diabetes no SUS, testes rápidos de HIV, sífilis e hepatites). Fora: acessibilidade (vagas esgotadas), ensino remoto e divulgação científica (acadêmicos).
+- USP (catálogo público do Apolo, 201 cursos gratuitos conferidos): entraram 3, origem `usp_apolo`, todos com «Curso Gratuito» na página do Apolo. Meninas Programadoras on-line (ICMC, inscrições de 4/1 a 1/2/2027), Introdução à IA e Python para Meninas (IME, presencial em São Paulo, inscrições até 31/12/2026, prioridade a escolas públicas) e Básico de Alemão II (FFLCH, presencial, inscrições em 15 e 16/2/2027, vagas por sorteio).
+- USP, fora: minicursos do MBA USP/Esalq (uma aula de 3 horas, regra I11), cursos executivos on-line sem carga horária que se possa conferir, IA em saúde e segurança do trabalho (carga horária não informada), cursos para servidores da USP, pós-graduação, cursos clínicos e acadêmicos.
+- Nos dois cursos para meninas, a frase «gênero feminino ou não binário» não vai como prova de público: o código a lia como «Para pessoas LGBTQIA+». O público fica nos requisitos, com as palavras da fonte.

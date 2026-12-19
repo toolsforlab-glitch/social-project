@@ -621,6 +621,13 @@
    "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO.",
    "precisa_do_responsavel": false,
    "feito": ""
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Canal do WhatsApp do site (retomar com a divulgação)",
+   "tarefa": "Decisão do responsável (19/12/2026): começar em janeiro, quando a audiência voltar. Formato escolhido: canal do WhatsApp (seguidores ilimitados, números não aparecem), não comunidade. Passos: (1) o responsável cria o canal no celular (Atualizações › + › Criar canal; nome «Estudar de Graça», descrição curta, logo) e manda o link; (2) toda semana preparar o post com cursos novos e prazos acabando, links com ?de=canal, mostrar o texto e só publicar pelo WhatsApp Web no Chrome depois do «pode» dele, post a post; (3) link «Siga nosso canal no WhatsApp» no site, com a dica do sino, mostrando antes onde fica.",
+   "precisa_do_responsavel": true,
+   "feito": ""
   }
  ]
 }

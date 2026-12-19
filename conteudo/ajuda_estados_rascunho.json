@@ -1,0 +1,210 @@
+{
+ "nota": "RASCUNHO para o responsável (19/12/2026), ponto 3 da conversa sobre ajuda para estudar: programas estaduais que ajudam quem estuda. Nada disto está no site. Cada linha precisa de conferência na página oficial antes de publicar; valores mudam todo ano.",
+ "tipos": {
+  "A": "auxílio automático para quem estuda na rede estadual (sem inscrição)",
+  "B": "ajuda ligada a um curso técnico ou de qualificação",
+  "C": "transporte",
+  "D": "permanência no ensino superior",
+  "E": "prêmio ou bolsa por desempenho (fica fora: escolhe por nota)"
+ },
+ "programas": [
+  {
+   "uf": "RS",
+   "nome": "Todo Jovem na Escola",
+   "tipo": "A",
+   "para_quem": "Ensino médio da rede estadual (regular até 21 anos, EJA até 29), CadÚnico com renda de até R$ 660 por pessoa, 75% de presença; entra automaticamente",
+   "valor": "R$ 150 por mês (R$ 225 no tempo integral e no técnico integrado), auxílio material escolar e poupança por aprovação",
+   "fonte": "https://estado.rs.gov.br/governo-do-estado-paga-mais-de-r-12-milhoes-em-bolsas-estudantis-do-todo-jovem-na-escola",
+   "fonte_tipo": "oficial",
+   "proposta": "sim"
+  },
+  {
+   "uf": "BA",
+   "nome": "Bolsa Presença",
+   "tipo": "A",
+   "para_quem": "Famílias no CadÚnico (pobreza ou extrema pobreza) com estudantes na rede estadual, com frequência regular",
+   "valor": "R$ 150 por mês por família, mais R$ 50 a partir do segundo estudante",
+   "fonte": "https://www.ba.gov.br/educacao/noticias/2024-11/945/mais-de-400-mil-estudantes-baianos-sao-beneficiados-com-programas-de-apoio",
+   "fonte_tipo": "oficial",
+   "proposta": "sim"
+  },
+  {
+   "uf": "GO",
+   "nome": "Bolsa Estudo",
+   "tipo": "A",
+   "para_quem": "Todos os alunos do 9.º ano e do ensino médio da rede estadual; recebe quem tem 75% de frequência e nota mínima",
+   "valor": "R$ 130 por mês (R$ 150 no tempo integral), 10 parcelas por ano; lei com validade até dez/2026",
+   "fonte": "https://goias.gov.br/educacao/programa-bolsa-estudo-sobre-o-programa-2/",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (exige nota mínima; conferir se continua em 2027)"
+  },
+  {
+   "uf": "AL",
+   "nome": "Cartão Escola 10",
+   "tipo": "A",
+   "para_quem": "Ensino médio e EJA Modular da rede estadual, com 90% de frequência",
+   "valor": "R$ 100 por mês (R$ 150 no tempo integral) e R$ 2.000 ao concluir",
+   "fonte": "https://escola10.educacao.al.gov.br/",
+   "fonte_tipo": "oficial (endereço citado em notícia; abrir para conferir)",
+   "proposta": "sim, depois de conferir a página"
+  },
+  {
+   "uf": "PE",
+   "nome": "Pix Tênis",
+   "tipo": "A",
+   "para_quem": "Todos os estudantes da rede estadual",
+   "valor": "R$ 150 uma vez por ano, só para comprar o tênis do fardamento",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=83834",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (valor pequeno e de uso restrito)"
+  },
+  {
+   "uf": "MG",
+   "nome": "Trilhas de Futuro",
+   "tipo": "B",
+   "para_quem": "Ensino médio (2.º e 3.º anos), EJA e quem já concluiu; cursos técnicos gratuitos",
+   "valor": "R$ 20 por dia de aula para alimentação e transporte, com frequência",
+   "fonte": "https://www.agenciaminas.mg.gov.br/noticia/trilhas-de-futuro-abre-inscricoes-para-7-edicao-com-cerca-de-50-mil-vagas-em-cursos-tecnicos",
+   "fonte_tipo": "oficial",
+   "proposta": "sim (os cursos já estão na agenda)"
+  },
+  {
+   "uf": "RJ",
+   "nome": "EDUTEC (técnico na rede estadual, Senai, Senac e Faetec)",
+   "tipo": "B",
+   "para_quem": "Alunos da rede estadual em cursos técnicos, e quem já concluiu o ensino médio, conforme critérios",
+   "valor": "R$ 400 por mês e prêmio de R$ 1.000 ao concluir (a partir de 2027)",
+   "fonte": "https://diariodorio.com/educacao/2026/12/09/rio-amplia-ensino-tecnico-para-367-escolas-estaduais-e-abre-mais-de-19-mil-vagas-em-2027.html",
+   "fonte_tipo": "notícia (falta página oficial)",
+   "proposta": "sim, depois de achar a página oficial"
+  },
+  {
+   "uf": "MS",
+   "nome": "MS Supera",
+   "tipo": "B",
+   "para_quem": "Baixa renda (CadÚnico), morador há mais de 2 anos, em curso técnico de nível médio (18 meses ou 800 h) ou graduação; inscrição anual em março",
+   "valor": "Um salário mínimo por mês",
+   "fonte": "https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/02/Publicacao-MS-Supera.pdf",
+   "fonte_tipo": "oficial",
+   "proposta": "sim"
+  },
+  {
+   "uf": "ES",
+   "nome": "Assistência estudantil do Senac ES",
+   "tipo": "B",
+   "para_quem": "Alunos dos cursos de qualificação do Programa Senac de Gratuidade, por edital",
+   "valor": "Auxílio estudantil (valor no edital)",
+   "fonte": "https://es.senac.br/assets/docs/perten-ser/Edital-Assistência-Estudantil0012026.pdf",
+   "fonte_tipo": "oficial",
+   "proposta": "sim (vale também como ajuda nos cursos do Senac ES)"
+  },
+  {
+   "uf": "MT",
+   "nome": "Bolsa Agro",
+   "tipo": "B",
+   "para_quem": "Alunos de cursos técnicos agrícolas em internato ou alternância, aprovados em seleção",
+   "valor": "Metade do piso do técnico agropecuário",
+   "fonte": "https://www.pontonacurva.com.br/legislativo/almt-aprova-criacao-da-bolsa-agro-para-alunos-da-rede-estadual/29665",
+   "fonte_tipo": "notícia (lei aprovada; conferir se está em vigor)",
+   "proposta": "decidir"
+  },
+  {
+   "uf": "MA",
+   "nome": "Cartão Transporte Universitário",
+   "tipo": "C",
+   "para_quem": "Estudantes do ensino médio, técnico e superior que se deslocam entre municípios; seleção por sorteio",
+   "valor": "R$ 400 (Grande São Luís) a R$ 800 (interior)",
+   "fonte": "https://oimparcial.com.br/noticias/2026/05/cartao-transporte-universitario-ultrapassa-40-mil-estudantes-atendidos-no-maranhao/",
+   "fonte_tipo": "notícia (site oficial: transporteuniversitario.juventude.ma.gov.br)",
+   "proposta": "sim, depois de conferir a página oficial"
+  },
+  {
+   "uf": "PE",
+   "nome": "PE no Campus",
+   "tipo": "D",
+   "para_quem": "Egressos de todo o ensino médio na rede estadual, baixa renda, aprovados em graduação presencial a 30 km ou mais de casa",
+   "valor": "R$ 1.240 por mês no 1.º ano e R$ 620 no 2.º",
+   "fonte": "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11728036-pe-no-campus-2026-governo-do-estado-lanca-edital-de-1-mil-bolsas-para-o-ensino-superior.html",
+   "fonte_tipo": "notícia",
+   "proposta": "decidir (ensino superior)"
+  },
+  {
+   "uf": "PB",
+   "nome": "Casa do Estudante – Bolsa Permanência",
+   "tipo": "D",
+   "para_quem": "Estudantes universitários (edital do Governo da Paraíba)",
+   "valor": "R$ 1.500 por mês",
+   "fonte": "https://auniao.pb.gov.br/noticias/caderno_politicas/estado-cria-novas-bolsas-estudantis",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (ensino superior)"
+  },
+  {
+   "uf": "ES",
+   "nome": "Nossa Bolsa",
+   "tipo": "D",
+   "para_quem": "Moradores do ES, ensino médio em escola pública, renda de até 2 salários mínimos por pessoa; seleção pelo Enem",
+   "valor": "Bolsa de 100% em faculdade particular do ES",
+   "fonte": "https://www.es.gov.br/inscricoes-para-o-nossa-bolsa-2027-estao-abertas",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (escolha pelo Enem, como o ProUni)"
+  },
+  {
+   "uf": "PR",
+   "nome": "Bolsa permanência das universidades estaduais",
+   "tipo": "D",
+   "para_quem": "Alunos de graduação das 7 universidades estaduais em vulnerabilidade",
+   "valor": "Bolsas e auxílios por edital de cada universidade",
+   "fonte": "https://www.parana.pr.gov.br/aen/Noticia/Estado-investe-R-182-milhoes-em-permanencia-universitaria-com-foco-em-empreendedorismo",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (ensino superior)"
+  },
+  {
+   "uf": "AM",
+   "nome": "Auxílio Permanência da UEA",
+   "tipo": "D",
+   "para_quem": "Alunos da Universidade do Estado do Amazonas em vulnerabilidade",
+   "valor": "Quatro faixas de valor, por edital",
+   "fonte": "https://selecao1.uea.edu.br/xfiles/data/xselecao/35427.pdf",
+   "fonte_tipo": "oficial",
+   "proposta": "decidir (ensino superior)"
+  },
+  {
+   "uf": "PA",
+   "nome": "Bora Estudar",
+   "tipo": "E",
+   "para_quem": "Melhores médias da turma ou 900+ na redação do Enem",
+   "valor": "R$ 10.000 para a casa da família",
+   "fonte": "https://www.oliberal.com/para/estudantes-da-rede-estadual-com-melhor-desempenho-escolar-podem-receber-auxilio-financeiro-confira-1.1051666",
+   "fonte_tipo": "notícia",
+   "proposta": "não (por desempenho)"
+  },
+  {
+   "uf": "MA",
+   "nome": "Bolsa Mérito e Prêmio Estudante Destaque Universitário",
+   "tipo": "E",
+   "para_quem": "Concluintes da rede pública com as maiores notas no Enem e vestibulares",
+   "valor": "R$ 1.000 por mês",
+   "fonte": "https://oimparcial.com.br/noticias/2025/11/programa-bolsa-merito-incentiva-estudantes-maranhenses-as-vesperas-do-enem/",
+   "fonte_tipo": "notícia",
+   "proposta": "não (por desempenho)"
+  }
+ ],
+ "sem_programa_proprio_achado": {
+  "ufs": [
+   "AC",
+   "AP",
+   "RO",
+   "RR",
+   "TO",
+   "CE",
+   "PI",
+   "RN",
+   "SE",
+   "SP",
+   "SC",
+   "DF",
+   "MT (ensino médio)"
+  ],
+  "nota": "Nestes estados só achei o Pé-de-Meia (federal), a assistência estudantil das universidades e institutos, intercâmbios por mérito e bolsas para professores. Uma busca por estado não prova que não exista; vale uma segunda passagem antes de publicar."
+ }
+}

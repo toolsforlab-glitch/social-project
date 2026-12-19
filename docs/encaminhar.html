@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="fontes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=737d9bb218">
+<link rel="stylesheet" href="estilo.css?v=9429fbed6b">
 <noscript><style>.menu-botao{display:none!important}@media (max-width:39.99rem){.menu{display:flex!important}}</style></noscript>
 </head>
 <body data-pagina="encaminhar" data-ga="G-XHCRWJMB6R">
@@ -62,7 +62,10 @@
     <input type="search" id="kit-palavra" maxlength="60" autocomplete="off" placeholder="Ex.: costura, informática">
   </div>
   <div class="campo campo-largo">
-    <label class="caixa"><input type="checkbox" id="kit-online" checked> Incluir cursos on-line (para quem tem internet)</label>
+    <label class="caixa"><input type="checkbox" id="kit-online"> Incluir cursos on-line (para quem tem internet)</label>
+  </div>
+  <div class="campo campo-largo">
+    <label class="caixa" for="kit-certificado"><input type="checkbox" id="kit-certificado"> Com certificado gratuito</label>
   </div>
 </form>
 
@@ -73,6 +76,8 @@
   <button type="button" class="botao secundario" id="kit-link">Copiar link desta lista</button>
   <p class="discreto" id="kit-copiado" aria-live="polite"></p>
 </div>
+
+<p class="so-ecra">A sua organização tem site, leitor de notícias ou canal? Receba os cursos novos sozinhos, por estado e por tema: <a href="feeds.html">cursos gratuitos no site ou canal da sua organização</a>.</p>
 
 <div id="kit-lista" class="kit-lista"></div>
 
@@ -92,7 +97,7 @@
     <p>A informação é reunida automaticamente a partir de fontes oficiais e de confiança, com ajuda de inteligência artificial. Antes de se inscrever, confira sempre os detalhes na página da instituição.</p>
   </div>
 </footer>
-<script src="app.js?v=737d9bb218"></script>
+<script src="app.js?v=9429fbed6b"></script>
 <script type="application/ld+json" data-pagina>{"@context":"https://schema.org","@type":"WebPage","url":"https://estudardegraca.com.br/encaminhar.html","inLanguage":"pt-BR","dateModified":"2026-12-19","isPartOf":{"@type":"WebSite","name":"Estudar de Graça","url":"https://estudardegraca.com.br/"}}</script>
 </body>
 </html>

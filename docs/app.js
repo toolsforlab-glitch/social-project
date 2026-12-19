@@ -3110,6 +3110,7 @@
   function encaminhar(site) {
     var params = new URLSearchParams(location.search);
     var estado = el("kit-estado"), cidade = el("kit-cidade"), comOnline = el("kit-online"), lista = el("kit-lista");
+    var soCertificado = el("kit-certificado");
     var acoes = el("kit-acoes"), copiado = el("kit-copiado"), palavra = el("kit-palavra"), avisoPaginas = el("kit-paginas");
     var todos = [], guias = {}, atualizado = "";
     var TURNO = { "Manhã": "de manhã", "Tarde": "à tarde", "Noite": "à noite" };
@@ -3133,6 +3134,8 @@
       return todos.filter(function (c) {
         if (c.situacao !== "Aberto" || c.em_revisao) return false;
         if (!bateBusca(semAcentos([c.titulo, c.descricao, c.entidade].join(" ")), termo)) return false;
+        // «Com certificado gratuito» (19/12/2026): a mesma regra do filtro da busca principal (passaBusca)
+        if (soCertificado.checked && c.certificado !== "gratuito") return false;
         if (c.modalidade === "online") return comOnline.checked;
         return cidadesDe(c).indexOf(cid) >= 0 || (valeNoEstado(cidadesBrutas(c)) && !!(ufDaCidade[cid] || {})[c.local]);
       }).sort(function (a, b) { return (a.modalidade === "online") - (b.modalidade === "online"); });
@@ -3201,12 +3204,15 @@
       var pl = palavraLida();
       lista.innerHTML = sel.length ?
         '<p class="kit-titulo">Cursos e oficinas gratuitos com inscrições abertas: ' + esc(cidade.value) + (comOnline.checked ? " e on-line" : "") +
+        (soCertificado.checked ? ", com certificado gratuito" : "") +
         (pl ? ", com a palavra «" + esc(pl) + "»" : "") +
         ". Lista de " + esc(atualizado) + ".</p><ul class=\"fichas\">" + sel.map(function (c) { return fichaHtml(c, todos.indexOf(c)); }).join("") + "</ul>" :
         (pl ? '<p class="vazio">Nenhum curso com a palavra «' + esc(pl) + '» para ' + esc(cidade.value) + '. Tente outra palavra ou deixe o campo vazio para ver todos.</p>' :
+        soCertificado.checked ? '<p class="vazio">Neste momento não há cursos confirmados com certificado gratuito para ' + esc(cidade.value) + '. Desmarque "Com certificado gratuito" ou marque "Incluir cursos on-line".</p>' :
         '<p class="vazio">Neste momento não há cursos confirmados para ' + esc(cidade.value) + '. Marque "Incluir cursos on-line" ou volte daqui a alguns dias.</p>');
       avisarPaginas(sel.length);
-      var q = new URLSearchParams(); if (estado.value) q.set("estado", estado.value); q.set("cidade", cidade.value); if (!comOnline.checked) q.set("online", "nao");
+      var q = new URLSearchParams(); if (estado.value) q.set("estado", estado.value); q.set("cidade", cidade.value); if (comOnline.checked) q.set("online", "sim");
+      if (soCertificado.checked) q.set("certificado", "gratuito");
       if (pl) q.set("texto", pl);
       history.replaceState(null, "", location.pathname + "?" + q.toString());
     }
@@ -3228,7 +3234,7 @@
     }
     function textoWhatsapp() {
       var sel = selecionados();
-      var l = ["📚 *Cursos e oficinas gratuitos em " + cidade.value + "*" + (palavraLida() ? " com a palavra «" + palavraLida() + "»" : "") + " (lista de " + atualizado + ")", ""];
+      var l = ["📚 *Cursos e oficinas gratuitos em " + cidade.value + "*" + (soCertificado.checked ? " com certificado gratuito" : "") + (palavraLida() ? " com a palavra «" + palavraLida() + "»" : "") + " (lista de " + atualizado + ")", ""];
       sel.forEach(function (c) {
         l.push("✅ *" + c.titulo + "*");
         var tc = turmasDaCidade(c);
@@ -3254,6 +3260,7 @@
         l.push("");
       });
       l.push("Veja todos e se pode se inscrever: " + base + "cursos.html?cidade=" + encodeURIComponent(cidade.value) +
+        (soCertificado.checked ? "&certificado=gratuito" : "") +
         (palavraLida() ? "&texto=" + encodeURIComponent(palavraLida()) : "") + "&de=zap");
       l.push("Confirme na unidade ou na página do curso antes de ir.");
       return l.join("\n");
@@ -3284,7 +3291,7 @@
     });
     function medirBotao(botao, extra) {
       var d = { botao: botao, municipio: cidade.value || "(nenhum)", estado: estadoDe(cidade.value) || "(nenhum)",
-                com_online: comOnline.checked ? "sim" : "nao" };
+                com_online: comOnline.checked ? "sim" : "nao", certificado: soCertificado.checked ? "gratuito" : "todos" };
       Object.keys(extra || {}).forEach(function (k) { d[k] = extra[k]; });
       medir("encaminhar_botao", d);
       // meta «Indicar cursos» no Analytics (pedido do responsável, 10/12/2026): os 4 botões desta página contam
@@ -3305,12 +3312,13 @@
     });
     cidade.addEventListener("change", mostrar);
     comOnline.addEventListener("change", mostrar);
+    soCertificado.addEventListener("change", function () { mostrar(); medirLista(soCertificado.checked ? "com_certificado" : "sem_certificado"); });
     // Medição da página (4/12/2026, prioridade do responsável): que municípios pedem listas, quantos cursos têm, onde não há nada
     function medirLista(motivo) {
       if (!cidade.value) return;
       var sel = selecionados(), pres = sel.filter(function (c) { return c.modalidade !== "online"; }).length;
       var d = { municipio: cidade.value, cidade: cidade.value, estado: estadoDe(cidade.value), com_online: comOnline.checked ? "sim" : "nao",
-                cursos: sel.length, presenciais: pres, motivo: motivo, palavra: palavraLida() || "(nenhuma)" };
+                certificado: soCertificado.checked ? "gratuito" : "todos", cursos: sel.length, presenciais: pres, motivo: motivo, palavra: palavraLida() || "(nenhuma)" };
       medir("montar_lista", d);
       if (!sel.length) medir("encaminhar_lista_vazia", d);
       else if (!pres) medir("encaminhar_sem_presencial", d);
@@ -3327,7 +3335,9 @@
       try { dest = new URL(a.href, location.href).hostname; } catch (e) {}
       medirBotao("abrir_link_ficha", { curso: hf ? hf.textContent.trim().slice(0, 100) : "", destino: dest });
     });
-    comOnline.checked = params.get("online") !== "nao";
+    // on-line desmarcado por padrão (pedido do responsável, 19/12/2026): só entra com «online=sim» no endereço
+    comOnline.checked = params.get("online") === "sim";
+    soCertificado.checked = params.get("certificado") === "gratuito";
     palavra.value = (params.get("texto") || "").slice(0, 60);
 
     Promise.all([carregar("dados/cursos-web.json"), carregar("dados/guias.json").catch(function () { return { guias: [] }; })]).then(function (r) {

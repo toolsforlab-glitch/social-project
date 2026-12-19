@@ -191,6 +191,7 @@ ALIASES_CIDADE = {
     ("CE", "Pecém"): "São Gonçalo do Amarante",    # Pecém é distrito de São Gonçalo do Amarante (campus Pecém do IFCE)
     ("RS", "Santana do Livramento"): "Sant'Ana do Livramento",  # grafia do IBGE (15/12/2026)
     ("TO", "Taquaralto"): "Palmas",                # Taquaralto é uma região de Palmas (unidade do Senac TO; 15/12/2026)
+    ("GO", "Campos Lindos"): "Cristalina",         # Campos Lindos é distrito de Cristalina (turmas do Cotec; 19/12/2026)
 }
 
 

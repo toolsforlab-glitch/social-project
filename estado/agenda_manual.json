@@ -593,6 +593,13 @@
    "tarefa": "A matrícula pública abriu a 28/12/2026 (Edital SEDUC-PI GSE nº 34/2026), sem data de fim. No Chrome (o site recusa o GitHub): ver em https://seduc.pi.gov.br/editais se saiu prazo final ou edital novo e reler a Lista de Oferta (https://seduc.pi.gov.br/ofertas/ano/2027, 12 ofertas por página, parâmetro page, cerca de 448 páginas; cada oferta traz escola, vagas, município, modalidade, curso, turno, módulo e «PROCESSO SELETIVO»). Contar as turmas do «MODULO I» com vagas em «ENSINO MEDIO TECNICO EJA» e «ENSINO SUBSEQUENTE» e corrigir cidades, vagas e turnos de C-cbd90929 (EJA geral), dos 18 técnicos com EJA e dos 10 subsequentes (Entidade «Secretaria de Estado da Educação do Piauí (Seduc PI)»). Curso sem vagas em nenhuma cidade passa a «Encerrado». Repetir a 11/02/2027, no início das aulas.",
    "precisa_do_responsavel": false,
    "feito": ""
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Retomar a divulgação (e-mails e influenciadores)",
+   "tarefa": "Decisão do responsável (19/12/2026): a divulgação por e-mail e a procura de influenciadores param no fim de ano e voltam a 5/1/2027. Nesse dia: ver na aba Divulgação quem não respondeu aos envios de 12/12 e decidir se vale um lembrete curto, em rascunho (T28); retomar a lista de influenciadores. A Semas de Campina Grande (e-mail devolvido) fica de fora, por decisão do responsável.",
+   "precisa_do_responsavel": true,
+   "feito": ""
   }
  ]
 }

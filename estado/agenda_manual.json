@@ -607,6 +607,13 @@
    "tarefa": "Decisão do responsável (19/12/2026): não escrever ao Senac RJ agora; tratar disto a 5/1/2027. Nesse dia: reabrir no Chrome o formulário oficial (https://relacionamento.rj.senac.br/forms/index.asp?id=17093) e o site do Senac RJ, e ver se já há texto oficial com a gratuidade, as datas e a forma de seleção (só jornais não bastam: E6/E7; com prova ou entrevista fica fora: E3). Se houver, criar os cursos (um por curso e cidade). Se não houver, preparar no mesmo dia um rascunho de e-mail ao Senac RJ para o responsável enviar (T9), porque as inscrições acabam a 15/01/2027. Pendência na linha «Pista (notícia): Prezunic e Senac RJ».",
    "precisa_do_responsavel": true,
    "feito": ""
+  },
+  {
+   "data": "2027-01-16",
+   "titulo": "Rever as buscas sem resultado depois das mudanças de 19/12",
+   "tarefa": "No GA, evento busca_sem_resultado (cartões Termo da busca e Estado) de 20/12/2026 a 16/01/2027, comparado com 21/11 a 19/12/2026 (97 sem resultado em 277 buscas). Separar como a 19/12: filtro de estado ou on-line, abreviação ou erro de digitação, curso que falta. Só propor um motor de busca para o português (raiz das palavras, tolerância a erros) se os erros de palavra continuarem altos, e testado antes com as buscas reais (M26). Decisão do responsável, 19/12/2026: nada muda sem a opinião dele primeiro.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   }
  ]
 }

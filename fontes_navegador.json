@@ -9,7 +9,7 @@
    "regiao": "Sergipe",
    "cidade": "",
    "entidade": "SENAI Sergipe",
-   "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju)."
+   "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju). 2026-12-19: 6 turmas; Informática Básica (Estância) reaberta com a turma 7371, inscrições até 08/01/2027."
   },
   {
    "nome": "FADEX – editais com inscrições abertas (Acredita no Primeiro Passo, PI e MA)",
@@ -19,7 +19,7 @@
    "regiao": "Piauí",
    "cidade": "",
    "entidade": "FADEX (Fundação de apoio da UFPI), com o Governo do Piauí (SETRE) e o IFMA",
-   "nota": "Recusa o GitHub (erro 405). Interessam os «Processos seletivos» de participantes do programa «Acredita no Primeiro Passo» (cursos presenciais para quem está no CadÚnico, no Piauí e no Maranhão). Cada edital tem página própria com datas e o botão «Baixar o edital»; o texto do PDF pode ler-se na página (descompactar os fluxos do PDF). Já tratados a 27/11/2026: Edital 29/2026 (Qualifica Piauí, fluxo contínuo, criado no site); Edital 30/2026 (Caxias/MA, PDF sem texto: auditoria do ChatGPT); Editais 31 a 38/2026 (litoral do Piauí, encerrados a 20/11)."
+   "nota": "Recusa o GitHub (erro 405). Interessam os «Processos seletivos» de participantes do programa «Acredita no Primeiro Passo» (cursos presenciais para quem está no CadÚnico, no Piauí e no Maranhão). Cada edital tem página própria com datas e o botão «Baixar o edital»; o texto do PDF pode ler-se na página (descompactar os fluxos do PDF). Já tratados a 27/11/2026: Edital 29/2026 (Qualifica Piauí, fluxo contínuo, criado no site); Edital 30/2026 (Caxias/MA, PDF sem texto: auditoria do ChatGPT); Editais 31 a 38/2026 (litoral do Piauí, encerrados a 20/11). 2026-12-19: PRENAE 150 e 151/2026 (técnicos integrados do IFMA) escolhem por prova objetiva (E3, fora). Os botões «Ver informações» mostram o resumo e o link do edital."
   },
   {
    "nome": "Seduc Piauí – editais (Mais Formação, Mais Renda; Mulheres Mil)",
@@ -29,7 +29,7 @@
    "regiao": "Piauí",
    "cidade": "",
    "entidade": "Secretaria da Educação do Piauí (Seduc PI)",
-   "nota": "30/11/2026: abriu no Chrome com a VPN do Brasil (só editais de provas)."
+   "nota": "30/11/2026: abriu no Chrome com a VPN do Brasil (só editais de provas). 2026-12-19: saiu o edital da matrícula 2027 (EJA e técnicos, matrícula a partir de 28/12/2026); a oferta por município está em https://seduc.pi.gov.br/ofertas/ano/2027; 29 cursos criados, releitura na agenda de 11/01/2027. O site não deixa carregar o leitor de PDF do repositório (colar o código na página)."
   },
   {
    "nome": "Cagece Capacita / Governo do Ceará (notícias)",
@@ -771,6 +771,16 @@
    "cidade": "Taubaté",
    "entidade": "Escolas do Trabalho da Prefeitura de Taubaté",
    "nota": "Acrescentada a 2026-12-18 (cobertura T27: Taubaté tinha 0 cursos presenciais). Página oficial, indicada pela Prefeitura (notícia de 27/11/2026). Cada turma é um <article> com data-aberta, data-vagas e data-turno; unidades com endereço e telefone. Matrícula presencial na unidade, com título de eleitor e comprovante de endereço de Taubaté. A página não dá prazo nem diz como as vagas são preenchidas. 57 cursos (116 turmas abertas, 551 vagas) criados a 18/12/2026; releitura semanal na agenda. Não foi testado se o GitHub abre o site: se abrir, vale um leitor automático."
+  },
+  {
+   "nome": "Sesc Alagoas – notícias e editais do PCG",
+   "url": "https://www.sescalagoas.com.br/imprensa/noticias",
+   "tipo": "noticias",
+   "local": "BR-AL",
+   "regiao": "Alagoas",
+   "cidade": "",
+   "entidade": "Sesc Alagoas",
+   "nota": "Acrescentada a 2026-12-19: recusa o GitHub desde 18/12 (HTTPError) e abre no Chrome. Cada notícia de edital tem o PDF em «Abrir link» (ler com scripts/navegador/ler_pdf.js). Criada a EJA do Sesc Ler 2027 (C-23fb1be1). Ignorar atividades para crianças (E15)."
   }
  ]
 }

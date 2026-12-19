@@ -323,6 +323,11 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 senar_play.py || echo 'Senar Play não lido'
 
+      - name: Trilhas on-line do TIC em Trilhas (lista pública oficial, prova por código)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 tic_trilhas.py || echo 'TIC em Trilhas não lido'
+
       - name: Cursos on-line do Sebrae (catálogo oficial, prova por código)
         if: ${{ always() }}
         timeout-minutes: 20

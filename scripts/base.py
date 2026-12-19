@@ -316,7 +316,8 @@ ENCERRADO = re.compile(r"inscri[çc][õo]es\s+(est[ãa]o\s+)?encerrad|esgotad|cu
 # Acessibilidade para pessoas com deficiência: uma etiqueta só existe quando a frase da fonte nomeia o recurso.
 # Um curso DE Libras ou SOBRE acessibilidade não conta (isso é o tema, não um recurso oferecido a quem estuda).
 ACESSIBILIDADE = [
-    ("Com intérprete de Libras", r"int[ée]rprete|tradutor[a-z]*\W+(?:\w+\W+){0,3}libras|libras\W+(?:\w+\W+){0,3}(?:int[ée]rprete|tradu)"),
+    ("Com intérprete de Libras", r"int[ée]rprete|tradutor[a-z]*\W+(?:\w+\W+){0,3}libras|libras\W+(?:\w+\W+){0,3}(?:int[ée]rprete|tradu)"
+                                  r"|tradu[çc][ãa]o\s+(?:\w+\s+){0,2}libras|v[íi]deos?\s+com\s+libras"),
     ("Local acessível", r"(?:local|espa[çc]o|ambiente|pr[ée]dio|sala|instala[çc][õo]es|unidade)s?\s+(?:\w+\s+){0,2}acess[íi]ve(?:l|is)"
                         r"|acessibilidade arquitet|\brampas?\b|elevador|cadeirantes?|mobilidade reduzida"),
     ("Material em braile", r"braile|braille"),

@@ -136,10 +136,10 @@ def frases(texto):
     return [re.sub(r"\s+", " ", f).strip() for f in re.split(r"(?<=[.;:])\s+|\n", corrido) if f.strip()]
 
 
-def achar(fs, padrao, maximo=300):
+def achar(fs, padrao, maximo=300, minimo=0):
     rx = re.compile(padrao, re.I)
     for f in fs:
-        if rx.search(f) and len(f) <= maximo:
+        if rx.search(f) and minimo <= len(f) <= maximo:
             return f
     for f in fs:  # frase longa: só o trecho à volta
         m = rx.search(f)
@@ -202,12 +202,16 @@ def provas(n):
     return {
         "url": url, "ocr": ocr, "texto": texto,
         "gratuito": frase_de_gratuidade(" ".join(fs).replace(". ", ".\n")) or achar(fs, r"gratuit[ao]mente|gratuitos?\b"),
-        "sorteio": achar(fs, r"sorteio"),
+        # uma frase que diga como se escolhe (não o título da secção «DA SELEÇÃO POR SORTEIO PÚBLICO»)
+        "sorteio": achar(fs, r"(?:sele[çc][ãa]o|preenchimento das vagas|vagas ser[ãa]o)[^.]{0,160}sorteio|sorteio[^.]{0,80}"
+                             r"(?:eletr[ôo]nico|p[úu]blico)[^.]{0,80}(?:ser[áa]|realizad)", minimo=40),
         "prova": exige_prova(" ".join(fs)),
         "idade": achar(fs, r"\b1[4-8]\s*\([a-zà-ú]+\)\s*anos|\b1[4-8] anos"),
         "renda": achar(fs, r"meio sal[áa]rio m[íi]nimo|renda (?:familiar )?(?:mensal )?per capita"),
-        "ajuda": ajuda.frase_da_ajuda(" ".join(fs)),
-        "data": achar(fs, re.escape(fim)) if fim else "",
+        # o valor da bolsa ou do auxílio, numa frase com «R$» (não o título «BOLSA-AUXÍLIO»)
+        "ajuda": achar(fs, r"(?:bolsa|aux[íi]lio)[^.;]{0,220}R\$\s*\d|R\$\s*\d[^.;]{0,160}(?:bolsa|aux[íi]lio)", minimo=40)
+                 or ajuda.frase_da_ajuda(" ".join(fs)),
+        "data": (achar(fs, re.escape(fim)) if fim else "") or achar(fs, r"far[áa] sua inscri[çc][ãa]o[^.]{0,200}(?:at[ée]|encerramento)"),
         "abertura": achar(fs, re.escape(ini)) if ini else "",
     }
 
@@ -368,9 +372,10 @@ def main():
                 continue
             if not p:
                 continue
-            print(f"  [diag] {n.get('editalNumber')} | {'OCR' if p['ocr'] else 'texto'} {len(p['texto'])} car.")
+            print(f"  [diag] {n.get('editalNumber')} | {'OCR' if p['ocr'] else 'texto'} {len(p['texto'])} car. | "
+                  f"{len(n.get('courses') or [])} cursos na lista | docs: {[d.get('title') for d in n.get('documents') or []][:4]}")
             for k in ("gratuito", "sorteio", "prova", "idade", "renda", "ajuda", "data", "abertura"):
-                print(f"         {k}: {(p.get(k) or '—')[:200]}")
+                print(f"         {k}: {(p.get(k) or '—')[:300]}")
             for c in (n.get("courses") or [])[:3]:
                 print(f"         curso: {c.get('name')} | {c.get('city')}-{uf_da_cidade(c.get('city'), n.get('editalNumber', ''), muni) or '?'} | {duracao(p['texto'], c.get('name'))[0] or 'sem horas'}")
     if os.path.exists(DIAGNOSTICO):

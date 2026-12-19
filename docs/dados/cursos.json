@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T20:38",
+ "atualizado": "2026-12-18T20:57",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -621059,18 +621059,6 @@
    "necessidades": [
     "materias",
     "portugues"
-   ],
-   "aviso": ""
-  },
-  {
-   "id": "C-807524e2",
-   "titulo": "Programação de computadores: JavaScript e a web",
-   "entidade": "Khan Academy",
-   "url": "https://pt.khanacademy.org/computing/computer-programming",
-   "descricao": "Neste curso, você explorará as maravilhas que você pode criar com a programação. Aprenda a programar desenhos, animações e jogos usando JavaScript e a biblioteca Processing, e explore as tecnologias por trás da web conforme você projeta páginas com HTML e CSS.",
-   "descricao_origem": "pagina",
-   "necessidades": [
-    "tecnologia"
    ],
    "aviso": ""
   },

@@ -293,10 +293,10 @@ def cartao(c, turmas, cidades, lugar):
     if c.get("duracao"):
         factos.append(("", c["duracao"]))
     factos_html = "".join(f'<li class="{cls}">{e(txt)}</li>' if cls else f"<li>{e(txt)}</li>" for cls, txt in factos if txt)
-    condicoes = [f"Sobre as vagas, a fonte diz: “{e(re.sub(r'[.\\s]+$', '', et.get('frase') or ''))}”"
+    condicoes = [f"Sobre as vagas, a fonte diz: “{e(re.sub(r'[.\s]+$', '', et.get('frase') or ''))}”"
                  for et in c.get("etiquetas") or [] if et.get("frase")]
     for f in dict.fromkeys(et.get("frase") for et in c.get("acessibilidade") or [] if et.get("frase")):
-        condicoes.append(f"Sobre acessibilidade, a fonte diz: “{e(re.sub(r'[.\\s]+$', '', f))}”")
+        condicoes.append(f"Sobre acessibilidade, a fonte diz: “{e(re.sub(r'[.\s]+$', '', f))}”")
     if c.get("ajuda") and c.get("ajuda_rotulo"):
         condicoes.append(f"Sobre a ajuda, a fonte diz: “{e(re.sub(r'[.;\s]+$', '', re.sub(r'\s*;;\s*', '; ', c['ajuda'])))}”")
     if c.get("gratuidade_comprovada") is False:

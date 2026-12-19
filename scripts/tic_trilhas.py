@@ -145,7 +145,7 @@ def linha_nova(t, hoje):
         "Campos comprovados": ", ".join(x for x in ["gratuito", "certificado", "situação", "requisitos" if pre else "",
                                                     "acessibilidade" if acess else ""] if x),
         "Página do curso": link, "Precisa de internet": "sim",
-        "Destino do link": "curso | conta: cadastro no TIC em Trilhas", "Aviso no site": aviso,
+        "Destino do link": "curso | conta: conta no TIC em Trilhas", "Aviso no site": aviso,
     }
 
 

@@ -83,7 +83,13 @@ def texto_pdf(dados):
             return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, check=True,
                                   timeout=120).stdout.decode("utf-8", "replace")
         except (OSError, subprocess.SubprocessError):
-            return ""
+            pass
+    try:  # sem o pdftotext: o pypdf (já instalado), sem manter as colunas
+        import io
+        from pypdf import PdfReader
+        return "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(dados)).pages)
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def texto_ocr(dados, max_paginas=14):

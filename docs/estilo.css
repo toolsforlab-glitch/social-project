@@ -263,7 +263,6 @@ select:disabled { background-color: #eef0f4; color: var(--tinta-suave); cursor: 
 .breve ul { margin: .5rem 0 0; padding-left: 1.1rem; }
 .breve li { margin: .25rem 0; }
 a.lembrar { display: table; margin-top: .6rem; font-size: 1rem; }  /* 1rem desde 9/12/2026: igual aos links da página oficial e do WhatsApp */  /* sempre na linha de baixo do botão (23/11/2026) */
-a.lembrar::before { content: "🗓 "; }
 /* no navegador interno do Instagram e afins, no lugar do link da agenda (8/12/2026) */
 .lembrar-aviso { font-size: 1rem; color: var(--tinta-suave); margin: .3rem 0 0; }
 
@@ -619,3 +618,70 @@ h1.titulo-feed .icone-rss { width: 1.6rem; height: 1.6rem; }
 @media (min-width: 48rem) { #feed-escolha { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 44rem; } }
 /* ícones nos botões (19/12/2026, regra de ícones e referências visuais) */
 .botao .icone-botao { vertical-align: -.25em; margin-right: .45rem; flex: none; }
+
+/* ===== Ícones (19/12/2026; gerado por gerar.py). Desenhos próprios, como máscara: herdam a cor do texto,
+   não são lidos pelos leitores de tela e somem sem estragar nada onde a máscara não funciona. ===== */
+:root {
+  --i-computador: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%223%22 y=%224%22 width=%2218%22 height=%2212%22 rx=%222%22/%3E%3Cpath d=%22M8 20h8M12 16v4%22/%3E%3C/svg%3E");
+  --i-codigo: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16%22/%3E%3C/svg%3E");
+  --i-livro: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14%22/%3E%3C/svg%3E");
+  --i-globo: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%229%22/%3E%3Cpath d=%22M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18%22/%3E%3C/svg%3E");
+  --i-ferramenta: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M14.5 6.5a4 4 0 0 0 5 5L12 19l-3 1 1-3 7.5-7.5zM14.5 6.5L17 4l3 3-2.5 2.5%22/%3E%3Cpath d=%22M4 4l6 6%22/%3E%3C/svg%3E");
+  --i-estrela: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z%22/%3E%3C/svg%3E");
+  --i-capelo: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M2 9l10-5 10 5-10 5z%22/%3E%3Cpath d=%22M6 11v5c3 2 9 2 12 0v-5M22 9v6%22/%3E%3C/svg%3E");
+  --i-lapis: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 20l1-4L16 5l3 3L8 19zM14 7l3 3%22/%3E%3C/svg%3E");
+  --i-maleta: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%223%22 y=%227%22 width=%2218%22 height=%2213%22 rx=%222%22/%3E%3Cpath d=%22M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18%22/%3E%3C/svg%3E");
+  --i-loja: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6%22/%3E%3C/svg%3E");
+  --i-moedas: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cellipse cx=%229%22 cy=%227%22 rx=%226%22 ry=%223%22/%3E%3Cpath d=%22M3 7v4c0 1.7 2.7 3 6 3s6-1.3 6-3V7%22/%3E%3Cpath d=%22M9 14v3c0 1.7 2.7 3 6 3s6-1.3 6-3v-4c0-1.6-2.4-2.9-5.5-3%22/%3E%3C/svg%3E");
+  --i-balanca: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 4v16M8 20h8M5 7h14M5 7l-3 6c0 2 6 2 6 0zM19 7l-3 6c0 2 6 2 6 0z%22/%3E%3C/svg%3E");
+  --i-pino: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z%22/%3E%3Ccircle cx=%2212%22 cy=%229.5%22 r=%222.5%22/%3E%3C/svg%3E");
+  --i-notebook: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%225%22 y=%225%22 width=%2214%22 height=%2210%22 rx=%221.5%22/%3E%3Cpath d=%22M2 19h20l-2-4H4z%22/%3E%3C/svg%3E");
+  --i-calendario: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%223%22 y=%225%22 width=%2218%22 height=%2216%22 rx=%222%22/%3E%3Cpath d=%22M3 10h18M8 3v4M16 3v4%22/%3E%3C/svg%3E");
+  --i-relogio: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%229%22/%3E%3Cpath d=%22M12 7v5l3 2%22/%3E%3C/svg%3E");
+  --i-medalha: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%229%22 r=%226%22/%3E%3Cpath d=%22M8.5 14L7 21l5-2.5 5 2.5-1.5-7%22/%3E%3C/svg%3E");
+  --i-lua: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z%22/%3E%3C/svg%3E");
+  --i-som: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 9v6h4l5 4V5L8 9z%22/%3E%3Cpath d=%22M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12%22/%3E%3C/svg%3E");
+  --i-marcador: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M6 3h12v18l-6-4-6 4z%22/%3E%3C/svg%3E");
+}
+[data-filtro="onde:online"]::before,
+[data-filtro^="onde:BR-"]::before,
+.online-uf::before,
+[data-filtro="marca:cert-gratuito"]::before,
+[data-filtro="facilita:ajuda"]::before,
+[data-filtro="facilita:noite"]::before,
+[data-filtro="facilita:fecha_breve"]::before,
+.urgente::before,
+li.publico:not(.filtravel)::before,
+span.prazo::before,
+a.lembrar::before,
+button.ouvir::before,
+#cursos-salvar-busca::before { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-right: .4em; vertical-align: -.2em; flex: none; background-color: currentColor; -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat; }
+.ic { display: inline-block; width: 1.15em; height: 1.15em; margin-right: .4em; vertical-align: -.2em; flex: none; background-color: currentColor; -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat; }
+.ic-digital { --ic: var(--i-computador); }
+.ic-tecnologia { --ic: var(--i-codigo); }
+.ic-portugues { --ic: var(--i-livro); }
+.ic-linguas { --ic: var(--i-globo); }
+.ic-profissao { --ic: var(--i-ferramenta); }
+.ic-mudar { --ic: var(--i-estrela); }
+.ic-escola { --ic: var(--i-capelo); }
+.ic-materias { --ic: var(--i-lapis); }
+.ic-emprego { --ic: var(--i-maleta); }
+.ic-negocio { --ic: var(--i-loja); }
+.ic-dinheiro { --ic: var(--i-moedas); }
+.ic-direitos { --ic: var(--i-balanca); }
+[data-filtro="onde:online"]::before { --ic: var(--i-notebook); }
+[data-filtro^="onde:BR-"]::before { --ic: var(--i-pino); }
+.filtro.online-uf::before { --ic: var(--i-notebook); }
+[data-filtro="marca:cert-gratuito"]::before { --ic: var(--i-medalha); }
+[data-filtro="facilita:ajuda"]::before { --ic: var(--i-moedas); }
+[data-filtro="facilita:noite"]::before { --ic: var(--i-lua); }
+[data-filtro="facilita:fecha_breve"]::before, .urgente::before { --ic: var(--i-relogio); }
+li.publico:not(.filtravel)::before { --ic: var(--i-relogio); }
+span.prazo::before { --ic: var(--i-calendario); }
+a.lembrar::before { --ic: var(--i-calendario); }
+button.ouvir::before { --ic: var(--i-som); }
+#cursos-salvar-busca::before { --ic: var(--i-marcador); }
+.opcao[aria-pressed="true"] .ic { display: none; }
+@media (forced-colors: active) { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before, #cursos-salvar-busca::before { forced-color-adjust: none; background-color: CanvasText; } }
+@media print { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before { display: none !important; } }
+/* ===== fim dos ícones ===== */

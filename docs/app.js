@@ -1200,7 +1200,7 @@
     ul.innerHTML = necessidades.map(function (n) {
       var on = escolhidas.indexOf(n.id) >= 0;
       return '<li><button type="button" class="opcao" data-id="' + esc(n.id) + '" aria-pressed="' + on + '">' +
-        esc(n.rotulo) + "</button></li>";
+        '<span class="ic ic-' + esc(n.id) + '" aria-hidden="true"></span>' + esc(n.rotulo) + "</button></li>";
     }).join("");
     ul.addEventListener("click", function (ev) {
       var b = ev.target.closest("button.opcao");
@@ -1825,7 +1825,8 @@
       if (c.duracao) factos.push(esc(c.duracao));
       var factosHtml = factos.map(function (f) {
         var mf = f.match(/^<span class="(\w+)" data-filtro="([^"]*)">(.*)<\/span>$/);
-        if (mf) return '<li class="' + mf[1] + ' filtravel"><button type="button" class="filtro" data-filtro="' + mf[2] +
+        // ícone de notebook (e não de alfinete) para o curso on-line de um estado (ícones, 19/12/2026)
+        if (mf) return '<li class="' + mf[1] + ' filtravel"><button type="button" class="filtro' + (/^On-line/.test(mf[3]) ? " online-uf" : "") + '" data-filtro="' + mf[2] +
           '" title="Mostrar só os cursos assim">' + mf[3] + "</button></li>";
         var m = f.match(/^<span class="(\w+)">(.*)<\/span>$/);
         return m ? '<li class="' + m[1] + '">' + m[2] + "</li>" : "<li>" + (f.indexOf("<") >= 0 ? f : esc(f)) + "</li>";

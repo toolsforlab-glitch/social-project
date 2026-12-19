@@ -828,16 +828,27 @@
   // plural da palavra buscada (7/12/2026): «manicures» acha «manicure», «auxiliares» acha «auxiliar», «vendas» acha
   // «venda». Só tira o «s» ou o «es» do fim e compara a palavra inteira, sem folga. O feminino é tratado à parte
   // (formaDaBusca), só quando a palavra escrita não existe em nenhum curso.
+  var prefixoLivre = false;
   function mesmaPalavra(p, termo) {
     if (p === termo || (p.indexOf(termo) === 0 && p.length - termo.length <= 3 && termo.length >= 3)) return true;
+    // palavra pela metade (19/12/2026, buscas sem resultado no GA: «admi», «auriculo», «contabi»): só quando a busca
+    // normal dá zero (camada 3b da M26, `prefixoLivre`), com 4 letras ou mais, o começo de qualquer palavra serve.
+    // Sempre ligada, trazia outro assunto («excel» → «excelência», «moda» → «modalidade», «arte» → «arterial»).
+    if (prefixoLivre && termo.length >= 4 && p.indexOf(termo) === 0) return true;
     if (termo.length < 5 || !/s$/.test(termo)) return false;
     var s1 = termo.slice(0, -1), s2 = /es$/.test(termo) ? termo.slice(0, -2) : "";
     return p === s1 || (s2.length >= 4 && p === s2);
   }
+  // abreviações comuns nas buscas (19/12/2026, buscas sem resultado no GA): valem a sigla escrita no curso ou as palavras
+  // por extenso. «info» e «admi» já acham pelo começo da palavra (mesmaPalavra).
+  var ABREVIACOES = { adm: "administracao", enf: "enfermagem", mkt: "marketing", rh: "recursos humanos",
+                      ti: "tecnologia informacao", seg: "seguranca" };
   function bateBusca(alvo, busca) {
     var palavras = juntarSiglas(alvo.toLowerCase()).split(/[^a-z0-9]+/).filter(Boolean);
+    function tem(termo) { return palavras.some(function (p) { return mesmaPalavra(p, termo); }); }
     return juntarSiglas(busca.toLowerCase()).split(/[^a-z0-9]+/).filter(Boolean).every(function (termo) {
-      return palavras.some(function (p) { return mesmaPalavra(p, termo); });
+      if (ABREVIACOES[termo]) return tem(termo) || ABREVIACOES[termo].split(" ").every(tem);  // só acrescenta, nunca tira
+      return tem(termo);
     });
   }
   function semAcentos(t) {
@@ -1149,7 +1160,9 @@
     if (f.cidade && !bateCidade(c, f.cidade)) return false;
     var t = semAcentos(f.texto.trim());
     // «em=titulo» (links da página de informações, 30/11/2026): as palavras só contam no título do curso
-    if (t && !bateBusca(semAcentos(f.soTitulo ? c.titulo : [c.titulo, c.descricao, c.entidade, c.cidade, c.regiao].join(" ")), t)) return false;
+    // a sigla do estado entra no texto do curso (19/12/2026: «fotografo rj» não achava nada): «rj» acha os cursos do RJ
+    if (t && !bateBusca(semAcentos(f.soTitulo ? c.titulo : [c.titulo, c.descricao, c.entidade, c.cidade, c.regiao,
+        /^BR-[A-Z]{2}$/.test(c.local || "") ? c.local.slice(3) : ""].join(" ")), t)) return false;
     return true;
   }
 
@@ -2179,6 +2192,12 @@
           var resForma = base.filter(function (c) { return passaBusca(c, comForma); });
           if (resForma.length) { buscaFeita = comForma; res = resForma; }
         }
+      }
+      // ainda nenhum curso: a palavra pode estar pela metade («admi», «auriculo»); com 4 letras ou mais, vale o começo
+      // de qualquer palavra (19/12/2026, camada 3b da M26)
+      if (!res.length && texto.value.trim() && !buscaAtual.soTitulo) {
+        prefixoLivre = true;
+        try { res = base.filter(function (c) { return passaBusca(c, buscaFeita); }); } finally { prefixoLivre = false; }
       }
       // com uma palavra buscada, os cursos que a têm no título vêm primeiro (7/12/2026)
       var termosLidos = buscaAtual.soTitulo ? "" : semAcentos(buscaFeita.texto);

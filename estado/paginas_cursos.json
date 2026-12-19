@@ -57,6 +57,19 @@
 "titulo": "4 Passos para o sucesso em vendas e atendimento",
 "ultimo": "2026-12-04"
 },
+"curso-5g-basico-c-ab545483.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-ab545483",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "5G - Básico",
+"ultimo": "2026-12-18"
+},
 "curso-5s-aplicado-a-logistica-c-059fc3a6.html": {
 "cidades": [
 "São Paulo",
@@ -1937,6 +1950,19 @@
 "titulo": "Ajustes e Reformas do Vestuário",
 "ultimo": "2026-12-18"
 },
+"curso-alavancagem-de-produtos-digitais-da-teoria-a-pratica-c-345c0de5.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-345c0de5",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Alavancagem de Produtos Digitais: da Teoria à Prática",
+"ultimo": "2026-12-18"
+},
 "curso-alcance-seu-cliente-melhorando-a-divulgacao-do-seu-negocio-c-d104312d.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -2078,6 +2104,19 @@
 ],
 "titulo": "Alinhamento entre Vendas e Marketing",
 "ultimo": "2026-11-24"
+},
+"curso-alinhamento-okrs-e-metricas-para-profissionais-de-tecnologia-c-a498e8aa.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a498e8aa",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Alinhamento, OKRs e Métricas para Profissionais de Tecnologia",
+"ultimo": "2026-12-18"
 },
 "curso-almoxarife-c-05f9e5e9.html": {
 "cidades": [
@@ -2380,6 +2419,19 @@
 "emprego"
 ],
 "titulo": "Análise de Coloração Pessoal",
+"ultimo": "2026-12-18"
+},
+"curso-analise-de-dados-com-python-c-043a801e.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-043a801e",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Análise de dados com Python",
 "ultimo": "2026-12-18"
 },
 "curso-analise-de-dados-no-power-bi-c-32267dcf.html": {
@@ -7587,6 +7639,20 @@
 "titulo": "Autodesk REVIT - Plataforma BIM na Construção Civil – IFSC Criciúma",
 "ultimo": "2026-12-18"
 },
+"curso-autogestao-habilidades-humanas-da-era-da-tecnologia-c-84113dda.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-84113dda",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Autogestão: Habilidades humanas da era da tecnologia",
+"ultimo": "2026-12-18"
+},
 "curso-autolideranca-protagonismo-profissional-c-0645b92d.html": {
 "cidades": [
 "São Paulo",
@@ -7685,6 +7751,19 @@
 "emprego"
 ],
 "titulo": "Automaquiagem para Pele Madura - Valorização da Beleza",
+"ultimo": "2026-12-18"
+},
+"curso-automatizando-processos-em-crms-com-low-code-c-815092f1.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-815092f1",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Automatizando Processos em CRMs com Low-Code",
 "ultimo": "2026-12-18"
 },
 "curso-auxiliar-administrativo-c-0672c743.html": {
@@ -12629,6 +12708,19 @@
 "titulo": "Classificador de grãos",
 "ultimo": "2026-12-18"
 },
+"curso-cloud-aplicada-c-842e5df0.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-842e5df0",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Cloud Aplicada",
+"ultimo": "2026-12-18"
+},
 "curso-coaching-pessoal-c-ac2bfb41.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -12759,6 +12851,19 @@
 ],
 "titulo": "Coleta de sementes de espécies florestais",
 "ultimo": "2026-12-06"
+},
+"curso-coleta-e-transformacao-de-dados-com-ia-c-d1f9ae43.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-d1f9ae43",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Coleta e Transformação de Dados com IA",
+"ultimo": "2026-12-18"
 },
 "curso-colhedora-automotriz-de-cafe-manutencao-c-ee18f3d7.html": {
 "cidades": [
@@ -15228,6 +15333,19 @@
 "titulo": "Conhecendo e valorizando o seu cliente",
 "ultimo": "2026-12-18"
 },
+"curso-conhecendo-recursos-avancados-para-low-code-c-642b8f28.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-642b8f28",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Conhecendo Recursos Avançados para Low-Code",
+"ultimo": "2026-12-18"
+},
 "curso-conservacao-de-forragens-silagem-pre-secado-e-feno-c-bac00d3b.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -15345,6 +15463,19 @@
 ],
 "titulo": "Construção de Times",
 "ultimo": "2026-12-06"
+},
+"curso-construindo-agentes-inteligentes-com-ia-c-212fc4b3.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-212fc4b3",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Construindo Agentes Inteligentes com IA",
+"ultimo": "2026-12-18"
 },
 "curso-construindo-competencias-para-insercao-no-mercado-de-trabalh-c-2b121735.html": {
 "cidades": [
@@ -15545,6 +15676,19 @@
 ],
 "titulo": "Contador de Histórias",
 "ultimo": "2026-12-06"
+},
+"curso-containers-na-pratica-c-147ce3a8.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-147ce3a8",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Containers na Prática",
+"ultimo": "2026-12-18"
 },
 "curso-contrata-mais-brasil-na-pratica-guia-para-o-mei-c-d1cdf480.html": {
 "cidades": [],
@@ -19970,6 +20114,19 @@
 "titulo": "Da ideia ao modelo de negócio",
 "ultimo": "2026-12-18"
 },
+"curso-da-ideia-ao-produto-digital-c-07433ce4.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-07433ce4",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Da Ideia ao Produto Digital",
+"ultimo": "2026-12-18"
+},
 "curso-dados-e-informacao-entendendo-e-formulando-perguntas-c-86d0e6df.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -21136,6 +21293,110 @@
 "titulo": "Desenvolvendo Apresentações Sensacionais",
 "ultimo": "2026-11-24"
 },
+"curso-desenvolvendo-em-banco-de-dados-c-d98fb410.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-d98fb410",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em Banco de Dados",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-em-node-js-c-b617dcd1.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-b617dcd1",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em Node.js",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-em-quantum-c-d89db122.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-d89db122",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em Quantum",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-em-react-js-c-178910de.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-178910de",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em React.js",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-em-reinforcement-learning-c-4acce316.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-4acce316",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em Reinforcement Learning",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-em-vue-js-c-472924bf.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-472924bf",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo em Vue.js",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-solucoes-low-code-com-dados-c-98b24d25.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-98b24d25",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo Soluções Low-Code com Dados",
+"ultimo": "2026-12-18"
+},
+"curso-desenvolvendo-sua-primeira-solucao-low-code-c-f5bea6c3.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-f5bea6c3",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvendo sua Primeira Solução Low-Code",
+"ultimo": "2026-12-18"
+},
 "curso-desenvolver-aplicacoes-web-c-e0d0784a.html": {
 "cidades": [
 "Belém"
@@ -21195,6 +21456,19 @@
 ],
 "titulo": "Desenvolvimento de Equipes",
 "ultimo": "2026-12-01"
+},
+"curso-desenvolvimento-de-jogos-2d-c-bc1ac1ff.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-bc1ac1ff",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvimento de jogos 2D",
+"ultimo": "2026-12-18"
 },
 "curso-desenvolvimento-de-jogos-digitais-em-unity-c-31d4457b.html": {
 "cidades": [
@@ -21855,6 +22129,19 @@
 "titulo": "Design para Mídias Digitais",
 "ultimo": "2026-12-01"
 },
+"curso-design-para-quem-nao-e-designer-c-a0ac1b79.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a0ac1b79",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Design para quem não é designer",
+"ultimo": "2026-12-18"
+},
 "curso-design-para-quem-nao-e-designer-c-c8b1e909.html": {
 "cidades": [
 "Santos"
@@ -21886,6 +22173,19 @@
 ],
 "titulo": "Design Sprint: desenvolvimento ágil de projetos",
 "ultimo": "2026-12-16"
+},
+"curso-design-systems-para-ios-c-1d5974e0.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-1d5974e0",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Design Systems para iOS",
+"ultimo": "2026-12-18"
 },
 "curso-design-thinking-c-9c659a51.html": {
 "cidades": [],
@@ -22056,6 +22356,19 @@
 ],
 "titulo": "Destinação de Resíduos na Indústria Química",
 "ultimo": "2026-12-06"
+},
+"curso-desvendando-o-front-end-em-low-code-c-aebd7ddc.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-aebd7ddc",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desvendando o Front-end em Low-Code",
+"ultimo": "2026-12-18"
 },
 "curso-detox-e-spa-para-os-pes-c-b18f8678.html": {
 "cidades": [
@@ -23002,6 +23315,58 @@
 "emprego"
 ],
 "titulo": "Doma Racional de Equídeos",
+"ultimo": "2026-12-18"
+},
+"curso-dominando-banco-de-dados-c-7848daa4.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-7848daa4",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Dominando Banco de Dados",
+"ultimo": "2026-12-18"
+},
+"curso-dominando-node-js-c-061790bc.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-061790bc",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Dominando Node.js",
+"ultimo": "2026-12-18"
+},
+"curso-dominando-react-js-c-9db3796b.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-9db3796b",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Dominando React.js",
+"ultimo": "2026-12-18"
+},
+"curso-dos-dados-as-decisoes-c-47c2d17b.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-47c2d17b",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Dos Dados às Decisões",
 "ultimo": "2026-12-18"
 },
 "curso-doula-c-72f75693.html": {
@@ -31415,6 +31780,19 @@
 "titulo": "Fundamentos de cibersegurança",
 "ultimo": "2026-12-18"
 },
+"curso-fundamentos-de-classificacao-de-imagens-c-a7dce5ac.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a7dce5ac",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Fundamentos de Classificação de Imagens",
+"ultimo": "2026-12-18"
+},
 "curso-fundamentos-de-cloud-senai-df-gratuidade-regimental-edital-0-c-116f7ec0.html": {
 "cidades": [
 "Sobradinho"
@@ -31460,6 +31838,19 @@
 "profissao"
 ],
 "titulo": "Fundamentos de dados",
+"ultimo": "2026-12-18"
+},
+"curso-fundamentos-de-desenvolvimento-web-c-42b914be.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-42b914be",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Fundamentos de Desenvolvimento Web",
 "ultimo": "2026-12-18"
 },
 "curso-fundamentos-de-inteligencia-artificial-e-analise-de-dados-c-a5171c30.html": {
@@ -31807,6 +32198,32 @@
 ],
 "titulo": "Fundamentos em Cibersegurança",
 "ultimo": "2026-12-06"
+},
+"curso-fundamentos-em-teste-de-software-c-a760262d.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a760262d",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Fundamentos em teste de software",
+"ultimo": "2026-12-18"
+},
+"curso-fundamentos-para-desenvolver-solucoes-crm-em-low-code-c-ffb25ede.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-ffb25ede",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Fundamentos para Desenvolver Soluções CRM em Low-Code",
+"ultimo": "2026-12-18"
 },
 "curso-funileiro-de-automoveis-c-56dc2073.html": {
 "cidades": [
@@ -32197,6 +32614,20 @@
 "titulo": "Geotecnologias Ambientais",
 "ultimo": "2026-12-01"
 },
+"curso-gerando-ideias-e-oportunidades-c-e956fa16.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-e956fa16",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"negocio"
+],
+"titulo": "Gerando Ideias e Oportunidades",
+"ultimo": "2026-12-18"
+},
 "curso-gerencia-de-loja-c-9663ab72.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -32458,6 +32889,19 @@
 "emprego"
 ],
 "titulo": "Gestão Comercial: Negociação e Comercialização - 24h",
+"ultimo": "2026-12-18"
+},
+"curso-gestao-da-inovacao-c-bd332f5f.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-bd332f5f",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Gestão da Inovação",
 "ultimo": "2026-12-18"
 },
 "curso-gestao-da-logistica-no-e-commerce-c-8f3f082c.html": {
@@ -33053,6 +33497,32 @@
 "negocio"
 ],
 "titulo": "Gestão de Processos – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-18"
+},
+"curso-gestao-de-produto-modo-pratico-ativado-c-b870830d.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-b870830d",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Gestão de produto: modo prático ativado",
+"ultimo": "2026-12-18"
+},
+"curso-gestao-de-produtos-digitais-e-portfolio-c-49881a77.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-49881a77",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Gestão de Produtos Digitais e Portfólio",
 "ultimo": "2026-12-18"
 },
 "curso-gestao-de-projetos-com-msproject-2016-c-8f9aec21.html": {
@@ -33778,6 +34248,19 @@
 "titulo": "Guia Especializado em Atrativo Turístico Cultural",
 "ultimo": "2026-12-01"
 },
+"curso-guia-pratico-de-scrum-c-0e1a14c3.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-0e1a14c3",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Guia prático de SCRUM",
+"ultimo": "2026-12-18"
+},
 "curso-guindauto-munck-c-6ff6738c.html": {
 "cidades": [
 "Pirajuba",
@@ -34387,6 +34870,19 @@
 ],
 "titulo": "IA como Ferramenta de Aprendizagem e Pesquisa",
 "ultimo": "2026-11-24"
+},
+"curso-ia-em-acao-rag-para-respostas-inteligentes-c-47f7be24.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-47f7be24",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "IA em Ação: RAG para Respostas Inteligentes",
+"ultimo": "2026-12-18"
 },
 "curso-ia-generativa-e-o-chatgpt-potencializando-o-trabalho-e-ganha-c-9d64a3b5.html": {
 "cidades": [],
@@ -37907,6 +38403,19 @@
 "titulo": "Inteligência Artificial: conceitos e práticas",
 "ultimo": "2026-12-06"
 },
+"curso-inteligencia-artificial-e-regulacao-c-5b281e89.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-5b281e89",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Inteligência Artificial e Regulação",
+"ultimo": "2026-12-18"
+},
 "curso-inteligencia-artificial-em-ambientes-educacionais-c-e1c9f134.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38414,6 +38923,19 @@
 "titulo": "Introdução à Análise de Imagens Históricas",
 "ultimo": "2026-12-15"
 },
+"curso-introducao-a-aprendizagem-nao-supervisionada-c-8b291042.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-8b291042",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução à Aprendizagem Não Supervisionada",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-arduino-o-basico-para-comecar-c-81d008e9.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -38439,6 +38961,32 @@
 "linguas"
 ],
 "titulo": "Introdução à Audiodescrição",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-banco-de-dados-c-52527e80.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-52527e80",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Banco de dados",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-blockchains-e-outras-dlts-c-a12dd719.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a12dd719",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Blockchains e outras DLTs",
 "ultimo": "2026-12-18"
 },
 "curso-introducao-a-ciberseguranca-c-d3a97b2a.html": {
@@ -38482,6 +39030,32 @@
 "profissao"
 ],
 "titulo": "Introdução à Ciência de Dados - Estatística Essencial",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-cloud-c-54889ee0.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-54889ee0",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Cloud",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-computacao-quantica-c-85a59daa.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-85a59daa",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Computação Quântica",
 "ultimo": "2026-12-18"
 },
 "curso-introducao-a-comunicacao-na-era-digital-c-fc2eb703.html": {
@@ -38615,6 +39189,19 @@
 "titulo": "Introdução à IA Generativa",
 "ultimo": "2026-12-18"
 },
+"curso-introducao-a-inteligencia-artificial-c-c8bcf0e6.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-c8bcf0e6",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução à Inteligência Artificial",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-inteligencia-artificial-conceitos-basicos-c-740fced6.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38730,6 +39317,32 @@
 "titulo": "Introdução à Linguagem Java",
 "ultimo": "2026-12-01"
 },
+"curso-introducao-a-llms-c-c926c594.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-c926c594",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a LLMs",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-machine-learning-c-1809bef6.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-1809bef6",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Machine Learning",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-matematica-financeira-regimes-de-capitalizacao-c-8ea0920f.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38744,6 +39357,19 @@
 "titulo": "Introdução à Matemática Financeira: Regimes de Capitalização",
 "ultimo": "2026-11-24"
 },
+"curso-introducao-a-metodologias-ageis-c-45a21892.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-45a21892",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Metodologias Ágeis",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-monitoria-ambiental-c-29b5df4f.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -38756,6 +39382,19 @@
 ],
 "titulo": "Introdução à Monitoria Ambiental",
 "ultimo": "2026-11-28"
+},
+"curso-introducao-a-node-js-c-921c32d3.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-921c32d3",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Node.js",
+"ultimo": "2026-12-18"
 },
 "curso-introducao-a-organizacao-das-nacoes-unidas-e-as-simulacoes-a-c-1e418415.html": {
 "cidades": [],
@@ -38828,6 +39467,19 @@
 "titulo": "Introdução à Programação em R",
 "ultimo": "2026-12-18"
 },
+"curso-introducao-a-react-js-c-a4d6844a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a4d6844a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a React.js",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-revisao-textual-em-lingua-portuguesa-c-68af984e.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -38870,6 +39522,19 @@
 "titulo": "Introdução à Sociedade Limitada",
 "ultimo": "2026-11-25"
 },
+"curso-introducao-a-tecnologias-emergentes-c-e53f6b1c.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-e53f6b1c",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Tecnologias Emergentes",
+"ultimo": "2026-12-18"
+},
 "curso-introducao-a-uma-so-saude-c-1598504e.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -38881,6 +39546,19 @@
 "profissao"
 ],
 "titulo": "Introdução à Uma Só Saúde",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-a-vue-c-a9858a51.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-a9858a51",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução a Vue",
 "ultimo": "2026-12-18"
 },
 "curso-introducao-ao-arduino-para-professores-de-musica-c-aa552170.html": {
@@ -38928,6 +39606,32 @@
 ],
 "titulo": "Introdução ao Corte e à Costura",
 "ultimo": "2026-12-16"
+},
+"curso-introducao-ao-desenvolvimento-mobile-ios-c-cb0961b7.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-cb0961b7",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução ao Desenvolvimento Mobile iOS",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-ao-design-de-interacao-ux-ui-c-70b14e4a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-70b14e4a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução ao Design de Interação (UX/UI)",
+"ultimo": "2026-12-18"
 },
 "curso-introducao-ao-estudo-da-parabola-atraves-da-funcao-quadratic-c-22298964.html": {
 "cidades": [],
@@ -39056,6 +39760,19 @@
 "direitos"
 ],
 "titulo": "Introdução ao Orçamento Público",
+"ultimo": "2026-12-18"
+},
+"curso-introducao-ao-processamento-de-linguagem-natural-c-aa577c49.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-aa577c49",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução ao Processamento de Linguagem Natural",
 "ultimo": "2026-12-18"
 },
 "curso-introducao-ao-processo-de-inovacao-c-32595ef3.html": {
@@ -39742,6 +40459,19 @@
 "titulo": "Jardins Verticais: princípios e aplicações",
 "ultimo": "2026-12-01"
 },
+"curso-java-para-web-c-ac284112.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-ac284112",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Java para web",
+"ultimo": "2026-12-18"
+},
 "curso-javascript-basico-c-77a31974.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -40224,6 +40954,19 @@
 "direitos"
 ],
 "titulo": "Letramento racial para trabalhadores do SUS",
+"ultimo": "2026-12-18"
+},
+"curso-levantamento-de-requisitos-em-metodologias-ageis-c-e33c1b1f.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-e33c1b1f",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Levantamento de Requisitos em Metodologias Ágeis",
 "ultimo": "2026-12-18"
 },
 "curso-lgpd-a-sua-empresa-esta-preparada-c-4845a937.html": {
@@ -40915,6 +41658,19 @@
 "titulo": "Língua Portuguesa sem Complicações",
 "ultimo": "2026-11-24"
 },
+"curso-linguagem-backend-agil-e-escalavel-c-ee9820c0.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-ee9820c0",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Linguagem Backend: Ágil e Escalável",
+"ultimo": "2026-12-18"
+},
 "curso-linguagem-de-programacao-python-basico-c-2c19f38e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -41211,6 +41967,19 @@
 "emprego"
 ],
 "titulo": "Lógica de Programação com Arduíno",
+"ultimo": "2026-12-18"
+},
+"curso-logica-de-programacao-para-web-c-3b3bbba7.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-3b3bbba7",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Lógica de Programação para Web",
 "ultimo": "2026-12-18"
 },
 "curso-logistica-de-transportes-c-b27b7ed8.html": {
@@ -46081,6 +46850,19 @@
 "titulo": "Modelagem 3D com Rhinoceros",
 "ultimo": "2026-12-18"
 },
+"curso-modelagem-3d-para-jogos-c-57aadbba.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-57aadbba",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Modelagem 3D para Jogos",
+"ultimo": "2026-12-18"
+},
 "curso-modelagem-basica-ifsc-gaspar-c-a0e14fd1.html": {
 "cidades": [
 "Gaspar"
@@ -46142,6 +46924,19 @@
 ],
 "titulo": "Modelagem de Negócios",
 "ultimo": "2026-11-28"
+},
+"curso-modelagem-de-processos-e-automacao-c-b50f838b.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-b50f838b",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Modelagem de Processos e Automação",
+"ultimo": "2026-12-18"
 },
 "curso-modelagem-de-vestuario-pet-c-46bcf676.html": {
 "cidades": [
@@ -46268,6 +47063,19 @@
 "emprego"
 ],
 "titulo": "Modelagem: masculina, infantil e feminina",
+"ultimo": "2026-12-18"
+},
+"curso-modelagem-para-impressao-de-prototipos-3d-c-63e5d7fd.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-63e5d7fd",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Modelagem para impressão de protótipos 3D",
 "ultimo": "2026-12-18"
 },
 "curso-modelagem-plus-size-c-365d393b.html": {
@@ -46460,6 +47268,20 @@
 ],
 "titulo": "Modelos de Negócio em Comunicação Digital",
 "ultimo": "2026-11-24"
+},
+"curso-modelos-de-negocio-na-pratica-do-canvas-ao-mvp-c-b318761a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-b318761a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"negocio"
+],
+"titulo": "Modelos de Negócio na Prática: do Canvas ao MVP",
+"ultimo": "2026-12-18"
 },
 "curso-modulo-1-estruturacao-do-processo-de-atracao-e-selecao-c-a654f5c1.html": {
 "cidades": [],
@@ -47414,6 +48236,20 @@
 ],
 "titulo": "Narração Criativa para Contadores de Histórias",
 "ultimo": "2026-12-16"
+},
+"curso-navegando-rumo-ao-sucesso-profissional-c-7dbb8978.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-7dbb8978",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Navegando Rumo ao Sucesso Profissional",
+"ultimo": "2026-12-18"
 },
 "curso-negociacao-c-a14b4ff7.html": {
 "cidades": [],
@@ -51476,6 +52312,19 @@
 "titulo": "Peixes Ornamentais",
 "ultimo": "2026-11-29"
 },
+"curso-pensamento-computacional-com-python-c-17787a80.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-17787a80",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Pensamento computacional com Python",
+"ultimo": "2026-12-18"
+},
 "curso-pensamento-critico-analise-critica-e-resolucao-de-problemas-c-110943b1.html": {
 "cidades": [
 "Jaraguá do Sul"
@@ -52064,6 +52913,20 @@
 ],
 "titulo": "Piscicultura: Sistemas de Cultivo",
 "ultimo": "2026-12-16"
+},
+"curso-pitch-perfeito-c-fa91b3a5.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-fa91b3a5",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Pitch Perfeito",
+"ultimo": "2026-12-18"
 },
 "curso-pizzaiolo-c-20c99b6f.html": {
 "cidades": [
@@ -53227,6 +54090,19 @@
 ],
 "titulo": "Postura e Imagem Profissional",
 "ultimo": "2026-11-24"
+},
+"curso-potencializando-experiencias-de-uso-em-crms-com-low-code-c-7fa074d8.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-7fa074d8",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Potencializando Experiências de Uso em CRMs com Low-Code",
+"ultimo": "2026-12-18"
 },
 "curso-potencialize-suas-vendas-entendendo-a-jornada-do-consumidor-c-54fd4aac.html": {
 "cidades": [],
@@ -54655,6 +55531,19 @@
 "titulo": "Primeiro Socorros",
 "ultimo": "2026-12-04"
 },
+"curso-primeiros-passos-em-visualizacao-e-inteligencia-de-dados-c-4120fd11.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-4120fd11",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Primeiros Passos em Visualização e Inteligência de Dados",
+"ultimo": "2026-12-18"
+},
 "curso-primeiros-passos-nas-atividades-equestres-c-35b00ab3.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -55716,6 +56605,19 @@
 "emprego"
 ],
 "titulo": "Processos de Soldagem Eletrodo Revestido, Mig Mag e Tig",
+"ultimo": "2026-12-18"
+},
+"curso-processos-de-teste-de-software-c-6f117cdf.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-6f117cdf",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Processos de teste de software",
 "ultimo": "2026-12-18"
 },
 "curso-producao-artesanal-de-alimentos-sem-gluten-lactose-e-acucare-c-74c73a5b.html": {
@@ -56833,6 +57735,19 @@
 "titulo": "Produtividade e Liderança – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2026-12-18"
 },
+"curso-produtividade-na-era-da-ia-generativa-c-41e8f357.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-41e8f357",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Produtividade na Era da IA Generativa",
+"ultimo": "2026-12-18"
+},
 "curso-produtividade-pessoal-com-ia-c-afcc59a8.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -57321,6 +58236,19 @@
 ],
 "titulo": "Programação de CLP em linguagem Ladder",
 "ultimo": "2026-12-15"
+},
+"curso-programacao-de-contratos-inteligentes-em-solidity-c-27baff0a.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-27baff0a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Programação de Contratos Inteligentes em Solidity",
+"ultimo": "2026-12-18"
 },
 "curso-programacao-em-c-c-a82c0ca9.html": {
 "cidades": [
@@ -58110,6 +59038,19 @@
 ],
 "titulo": "Proteção e combate a incêndio - Nr 23",
 "ultimo": "2026-12-07"
+},
+"curso-psicologia-aplicada-a-ux-c-c5ff3115.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-c5ff3115",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Psicologia Aplicada a UX",
+"ultimo": "2026-12-18"
 },
 "curso-publicidade-digital-para-o-comercio-varejista-c-212879db.html": {
 "cidades": [
@@ -60824,6 +61765,19 @@
 "titulo": "Scratch, suas extensões e computação física",
 "ultimo": "2026-12-18"
 },
+"curso-se-expressando-com-tipos-c-60e19f08.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-60e19f08",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Se expressando com tipos",
+"ultimo": "2026-12-18"
+},
 "curso-see-abre-processo-seletivo-com-mais-de-8-mil-vagas-para-curs-c-aad0b98e.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -60836,6 +61790,19 @@
 ],
 "titulo": "SEE abre processo seletivo com mais de 8 mil vagas para cursos técnicos EaD",
 "ultimo": "2026-11-30"
+},
+"curso-seguranca-cibernetica-do-ataque-a-defesa-c-f1bfaf76.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-f1bfaf76",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Segurança Cibernética: do ataque à defesa",
+"ultimo": "2026-12-18"
 },
 "curso-seguranca-cipatr-c-8a00ccc5.html": {
 "cidades": [
@@ -62992,6 +63959,20 @@
 "titulo": "Spa e Plástica dos Pés",
 "ultimo": "2026-12-18"
 },
+"curso-sprint-0-da-carreira-de-product-owners-po-c-40f2d8f7.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-40f2d8f7",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Sprint 0 da carreira de Product Owners (PO)",
+"ultimo": "2026-12-18"
+},
 "curso-sql-structured-query-language-c-1bce4408.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -63006,6 +63987,20 @@
 ],
 "titulo": "SQL - Structured Query Language",
 "ultimo": "2026-11-24"
+},
+"curso-storytelling-c-0abcbfab.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-0abcbfab",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Storytelling",
+"ultimo": "2026-12-18"
 },
 "curso-storytelling-com-dados-para-comunicacao-profissional-de-suce-c-9e818e71.html": {
 "cidades": [],
@@ -73782,6 +74777,19 @@
 "titulo": "Terrários",
 "ultimo": "2026-12-01"
 },
+"curso-teste-de-usabilidade-c-f6201df1.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-f6201df1",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Teste de Usabilidade",
+"ultimo": "2026-12-18"
+},
 "curso-teste-sorologico-em-banco-de-sangue-c-29b93959.html": {
 "cidades": [
 "São Paulo"
@@ -74666,6 +75674,19 @@
 ],
 "titulo": "Transformação Digital da Comunicação",
 "ultimo": "2026-11-25"
+},
+"curso-transformacao-digital-na-era-da-ia-c-0655c9e8.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-0655c9e8",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Transformação Digital na Era da IA",
+"ultimo": "2026-12-18"
 },
 "curso-transformacao-digital-unifeso-c-822486db.html": {
 "cidades": [],
@@ -75651,6 +76672,19 @@
 "titulo": "UX/UI Design - Experiência do Usuário e Interfaces",
 "ultimo": "2026-12-01"
 },
+"curso-ux-writing-c-8f7fafe6.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-8f7fafe6",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "UX Writing",
+"ultimo": "2026-12-18"
+},
 "curso-vagas-remanescentes-cursos-tecnicos-subsequentes-a-distancia-c-11ae08fa.html": {
 "cidades": [
 "Central",
@@ -75895,6 +76929,19 @@
 "titulo": "Viabilidade de negócios",
 "ultimo": "2026-12-18"
 },
+"curso-vibe-coding-seu-primeiro-app-guiado-por-ia-c-206b7492.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-206b7492",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Vibe Coding: seu primeiro app guiado por IA",
+"ultimo": "2026-12-18"
+},
 "curso-videomaker-c-1a42ca1c.html": {
 "cidades": [
 "Rio de Janeiro"
@@ -75964,6 +77011,19 @@
 "emprego"
 ],
 "titulo": "Visagismo",
+"ultimo": "2026-12-18"
+},
+"curso-visao-computacional-com-yolo-c-156c62d2.html": {
+"cidades": [],
+"desde": "2026-12-18",
+"entidade": "TIC em Trilhas (Programa MCTI Futuro, coordenação da Softex)",
+"id": "C-156c62d2",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Visão Computacional com Yolo",
 "ultimo": "2026-12-18"
 },
 "curso-visao-geral-da-gestao-de-transporte-e-distribuicao-na-logist-c-498e0568.html": {

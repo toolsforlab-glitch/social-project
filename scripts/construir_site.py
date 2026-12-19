@@ -1029,7 +1029,7 @@ def main():
                        .replace("{{LINK_APOIAR}}", ' · <a href="apoiar.html">Como apoiar o site</a>' if bloco_apoiar else "")
                        .replace("{{MENU_APOIAR}}", '\n      <a href="apoiar.html"{{ATUAL_APOIAR}} data-t="Como apoiar">Como apoiar</a>' if bloco_apoiar else "")
                        .replace("{{LINK_SUGESTOES}}", ' · <a href="sobre.html#sugestoes">Sugestões e erros</a>' if form else ""))
-        for p in ("cursos", "antes", "encaminhar", "noticias", "numeros", "sobre", "apoiar"):
+        for p in ("cursos", "antes", "ajuda", "encaminhar", "noticias", "numeros", "sobre", "apoiar"):
             pagina_html = pagina_html.replace("{{ATUAL_%s}}" % p.upper(),
                                               ' aria-current="page"' if p == pagina else "")
         return pagina_html

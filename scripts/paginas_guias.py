@@ -177,7 +177,9 @@ def gerar(montar, docs, guias_planilha, temas, nome_site, url_site=""):
         if guia:
             conteudo += seo.bloco(seo.artigo(guia, url_site, f, nome_site))
         with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
-            fh.write(montar(conteudo, e(titulo), descricao, f, pagina="antes"))
+            # o guia «Ajuda para estudar» tem link próprio no menu (pedido do responsável, 19/12/2026)
+            fh.write(montar(conteudo, e(titulo), descricao, f,
+                            pagina="ajuda" if guia and guia.get("id") == "ajuda-para-estudar" else "antes"))
         gravados.append(f)
 
     for g in programas:

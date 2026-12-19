@@ -1120,3 +1120,4 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Links para o site: a busca na web não achou nenhuma página destes órgãos com o link. O Ahrefs pediu início de sessão no Chrome e não foi consultado.
 - Lembrete: nenhum agora (uma semana é pouco e o recesso de fim de ano está a começar); a decidir em janeiro, só para quem não respondeu.
 - *Separação entre turmas* (19/12/2026, pedido do responsável): no celular não se via a que turma pertencia o botão «Ver esta turma e se inscrever». Agora há uma linha e mais espaço entre as turmas (e entre os locais de «Onde se inscrever»), e o nome da unidade fica maior, como título de cada turma; vale nos cartões da lista, nas páginas de curso e nas fichas para imprimir.
+- *Menu principal* (19/12/2026, pedido do responsável): o guia «Ajuda para estudar» ganhou link próprio no menu, logo depois de «Antes de se inscrever», e fica marcado como página atual quando aberto.

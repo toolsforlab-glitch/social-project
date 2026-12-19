@@ -54,9 +54,15 @@ def frases_do_site():
     textos = []
     for s in scripts:
         textos.append(sem_escapes(baixar(f"{SITE}/{s.lstrip('/')}", timeout=60).decode("utf-8", "replace")))
-    # os pedaços carregados depois: o «runtime» guarda o mapa número → código, ex.: {554:"02178cc072e700ac"}
+    # os pedaços carregados depois (ex.: 554.02178cc072e700ac.js): o «runtime» diz o código, num mapa
+    # {554:"…"} ou numa só regra e=>e+".…js"; os números vêm das chamadas .e(554) dos outros ficheiros
     runtime = next((t for s, t in zip(scripts, textos) if "runtime" in s), "")
-    for num, cod in re.findall(r'(\d+):"([0-9a-f]{16})"', runtime):
+    pedacos = set(re.findall(r'(\d+):"([0-9a-f]{16})"', runtime))
+    unico = re.search(r'\+"\.([0-9a-f]{16})\.js"', runtime)
+    if unico:
+        for num in set(re.findall(r"\.e\((\d+)\)", " ".join(textos))):
+            pedacos.add((num, unico.group(1)))
+    for num, cod in sorted(pedacos):
         try:
             textos.append(sem_escapes(baixar(f"{SITE}/{num}.{cod}.js", timeout=60).decode("utf-8", "replace")))
         except Exception:  # noqa: BLE001

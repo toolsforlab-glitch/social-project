@@ -108,7 +108,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (70)
+### Rotinas do GitHub (71)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -118,6 +118,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `arquivar.py` | Semana |  | Tira da base os cursos e as turmas que já terminaram, sem os apagar: passam para separadores de arquivo. |
 | `auditar_requisitos.js` | Site |  | Auditoria dos requisitos mostrados no site (regra do responsável, 25/11/2026): corre depois de gerar o site e |
 | `auditar_site.py` | Cursos do dia, Semana, Site |  | Auditoria automática do site publicado (8/12/2026, pedido do responsável depois da auditoria do ChatGPT). |
+| `autonomia_renda.py` | Cursos do dia |  | Cursos do Programa Autonomia e Renda Petrobras, sem Claude (19/12/2026). |
 | `bradesco.py` | Cursos do dia | sim | Cursos on-line da Escola Virtual da Fundação Bradesco (ev.org.br), lidos do catálogo oficial, com prova por código. |
 | `caged.py` | Caged |  | Ocupações com mais contratações perto de cada cidade, a partir do Novo Caged (30/11/2026, decisão do responsável). |
 | `caminhos_digitais.py` | Cursos do dia |  | Turmas presenciais do «Caminhos Digitais» (Governo da Paraíba, Secties/Fapesq), lidas da página oficial de inscrição, sem Claude. |
@@ -216,10 +217,10 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
-| `ajuda.py` | usado por ajuda_custo.py, construir_site.py |  | Ajuda de custo, transporte ou alimentação para quem faz o curso (6/12/2026, pedido do responsável: mostrar no cartão quando o curso dá alguma ajuda, sem prometer mais… |
+| `ajuda.py` | usado por ajuda_custo.py, autonomia_renda.py, construir_site.py |  | Ajuda de custo, transporte ou alimentação para quem faz o curso (6/12/2026, pedido do responsável: mostrar no cartão quando o curso dá alguma ajuda, sem prometer mais… |
 | `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, auditar_site.py… |  | Acesso à base de dados no Google Sheets. |
 | `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
-| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, base.py, bradesco.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
+| `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, autonomia_renda.py, base.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
 | `janela.py` | usado por auditar_site.py, cartao_curso.py, construir_site.py, paginas_cursos.py… |  | Quando um curso está aberto, por abrir ou encerrado: a mesma regra em todo o site (8/12/2026). |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
@@ -237,6 +238,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 81 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 46 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 49 |
 
 <!-- mapa:fim -->

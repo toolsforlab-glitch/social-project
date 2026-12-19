@@ -333,6 +333,14 @@ def main():
               f"{(n.get('endSubscriptionDate') or '')[:10]} | {'OCR' if p['ocr'] else 'texto'} | "
               f"gratuito={'sim' if p['gratuito'] else 'NÃO'} sorteio={'sim' if p['sorteio'] else 'NÃO'} "
               f"ajuda={'sim' if p['ajuda'] else 'não'} | {len(n.get('courses') or [])} cursos")
+        if not n.get("courses"):
+            # editais da Firjan SESI: os cursos só vêm nas tabelas do PDF, que o código não lê com segurança
+            print("    ! sem cursos na lista do programa: fica uma pendência para os criar à mão")
+            registar_pendencia(base, f"Autonomia e Renda: edital {sit.lower()} sem cursos na lista pública "
+                               f"({n.get('editalNumber', '')}, inscrições até {data_br(n.get('endSubscriptionDate') or '')}).",
+                               "Ler as tabelas de cursos do edital e criar os cursos à mão (um por cidade), com as "
+                               "frases do edital na Evidência.", p["url"], n.get("subscriptionLink") or SITE,
+                               origem="autonomia_renda.py")
         for c in n.get("courses") or []:
             k = id_linha(n, c)
             vivos_ids.add(k)

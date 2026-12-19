@@ -328,6 +328,11 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 tic_trilhas.py || echo 'TIC em Trilhas não lido'
 
+      - name: Programa Autonomia e Renda Petrobras (lista pública de editais e PDF do edital, prova por código)
+        if: ${{ always() }}
+        timeout-minutes: 15
+        run: cd scripts && python3 autonomia_renda.py || echo 'Autonomia e Renda não lido'
+
       - name: Cursos on-line do Sebrae (catálogo oficial, prova por código)
         if: ${{ always() }}
         timeout-minutes: 20

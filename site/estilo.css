@@ -603,3 +603,12 @@ html.cursos-com-escolha #cursos-entrada { display: none; }
 .lista-estudo .estudo { background: #fff; border: 1px solid var(--pedra); border-radius: var(--raio); padding: .75rem 1rem; }
 .lista-estudo h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
 .lista-estudo .descricao { margin: .35rem 0 0; }
+
+/* Página de feeds RSS para parceiros (19/12/2026) */
+.feed-resultado { margin: 1rem 0 1.5rem; }
+.feed-resultado label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.feed-resultado input { width: 100%; max-width: 44rem; font: inherit; padding: .5rem .6rem; border: 1px solid rgba(20, 45, 104, .45); border-radius: 6px; background: #fff; }
+.feed-resultado .kit-acoes { margin: .8rem 0 .3rem; }
+.feeds-todos { margin: 1.5rem 0; }
+.feeds-todos ul { columns: 2 14rem; padding-left: 1.2rem; }
+@media (min-width: 48rem) { #feed-escolha { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 44rem; } }

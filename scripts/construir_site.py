@@ -40,6 +40,8 @@ PAGINAS = {
     "apoiar.html": ("apoiar", "Como apoiar o site | {nome}"),
     # declaração de acessibilidade (tarefa 6 de 18/12/2026, pedido do responsável)
     "acessibilidade.html": ("acessibilidade", "Acessibilidade | {nome}"),
+    # feeds RSS para parceiros (19/12/2026, pedido do responsável); no menu, marca «Para quem encaminha»
+    "feeds.html": ("feeds", "Cursos gratuitos no site da sua organização: feeds RSS por estado e tema | {nome}"),
 }
 
 # Dados sobre quem pode entrar e as barreiras; só saem para o site se estiverem comprovados
@@ -1031,7 +1033,7 @@ def main():
                        .replace("{{LINK_SUGESTOES}}", ' · <a href="sobre.html#sugestoes">Sugestões e erros</a>' if form else ""))
         for p in ("cursos", "antes", "ajuda", "encaminhar", "noticias", "numeros", "sobre", "apoiar"):
             pagina_html = pagina_html.replace("{{ATUAL_%s}}" % p.upper(),
-                                              ' aria-current="page"' if p == pagina else "")
+                                              ' aria-current="page"' if p == pagina or (p, pagina) == ("encaminhar", "feeds") else "")
         return pagina_html
 
     # «Última atualização: 13 de dez. de 2026, às 21:47 (horário de Brasília)» na busca (pedido do responsável, 14/12/2026,
@@ -1090,6 +1092,15 @@ def main():
     with open(antes, "w", encoding="utf-8") as f:
         f.write(pagina_antes.replace("<!--GUIAS_ESTATICOS-->", paginas_guias.lista_estatica_antes(guias_planilha))
                 .replace("<!--GUIAS_DESTAQUE-->", paginas_guias.destaque_antes()))
+    # feeds RSS por lugar e tema (feeds.py, 19/12/2026) e a página que os apresenta
+    import feeds
+    feitos = feeds.gerar(cursos_site, cfg, docs)
+    pagina_feeds = os.path.join(docs, "feeds.html")
+    with open(pagina_feeds, encoding="utf-8") as f:
+        texto_feeds = f.read()
+    with open(pagina_feeds, "w", encoding="utf-8") as f:
+        f.write(texto_feeds.replace("<!--FEEDS-->", feeds.bloco_pagina(feitos, cfg)))
+    print(f"Feeds RSS: {len(feitos)}.")
     paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos, nome=cfg["nome"])
     gravar_robots_llms(docs, url_site, nome)
     print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")

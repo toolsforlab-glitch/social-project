@@ -3468,7 +3468,10 @@
       medir("abrir_detalhes", { tipo: tipo, curso: h ? h.textContent.trim().slice(0, 100) : "" });
     }, true);
     // Medição (4/12/2026): visitas que chegam por uma lista partilhada na página «Para quem encaminha»
-    var origemPartilha = (new URLSearchParams(location.search).get("de") || "").replace(/[^a-z]/g, "").slice(0, 10), chegadaMedida = false;
+    // marcas dos feeds RSS (19/12/2026): «rss_sp_tecnologia», com sublinhado e até 24 caracteres; as outras ficam como antes
+    var marcaBruta = new URLSearchParams(location.search).get("de") || "";
+    var origemPartilha = /^rss_/.test(marcaBruta) ? marcaBruta.replace(/[^a-z0-9_]/g, "").slice(0, 24)
+      : marcaBruta.replace(/[^a-z]/g, "").slice(0, 10), chegadaMedida = false;
     function medirChegada() {
       if (!origemPartilha || chegadaMedida || !window.__gaLigado) return;
       chegadaMedida = true;
@@ -3587,6 +3590,40 @@
     if (estados.some(function (x) { return x.id === uf0; })) { selE.value = uf0; escolherEstado(uf0, params.get("cidade") || ""); }
   }
 
+  // Página de feeds RSS (19/12/2026): escolhe lugar e tema, mostra o endereço; mede copiar_feed e abrir_feed com a
+  // mesma origem que vai nos links do feed («rss_sp_tecnologia»), na dimensão «Origem da partilha»
+  (function () {
+    var form = document.getElementById("feed-escolha");
+    if (!form) return;
+    var selL = document.getElementById("feed-lugar"), selT = document.getElementById("feed-tema");
+    var campo = document.getElementById("feed-endereco"), abrir = document.getElementById("feed-abrir");
+    var conta = document.getElementById("feed-conta"), aviso = document.getElementById("feed-copiado");
+    var contas = {};
+    try { contas = JSON.parse(document.getElementById("feed-contas").textContent); } catch (e) {}
+    function chave() { return selL.value + (selT.value ? "_" + selT.value : ""); }
+    function atualizar() {
+      var url = form.getAttribute("data-base") + chave() + ".xml", n = contas[chave()];
+      campo.value = url; abrir.href = url; aviso.textContent = "";
+      conta.textContent = n === undefined ? "" : n === 0
+        ? "Neste momento não há cursos abertos com essa escolha. O feed continua válido e mostra os cursos quando abrirem."
+        : n === 1 ? "1 curso aberto hoje com essa escolha."
+        : n + " cursos abertos hoje com essa escolha" + (n > 40 ? "; o feed mostra os 40 mais recentes." : ".");
+    }
+    selL.addEventListener("change", atualizar); selT.addEventListener("change", atualizar);
+    campo.addEventListener("focus", function () { campo.select(); });
+    document.getElementById("feed-copiar").addEventListener("click", function () {
+      var url = campo.value, feito = function () { aviso.textContent = "Endereço copiado. Cole-o no site, no leitor ou na ferramenta da sua organização."; };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(feito, function () { campo.select(); window.prompt("Copie o endereço:", url); });
+      else { campo.select(); window.prompt("Copie o endereço:", url); }
+      medir("copiar_feed", { origem: "rss_" + chave() });
+    });
+    abrir.addEventListener("click", function () { medir("abrir_feed", { origem: "rss_" + chave() }); });
+    document.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest(".feeds-todos a[href$='.xml']");
+      if (a) medir("abrir_feed", { origem: "rss_" + a.getAttribute("href").replace(/^.*\//, "").replace(/\.xml$/, "") });
+    });
+    atualizar();
+  })();
   // botão «Copiar a chave» (Pix, página Sobre)
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-copiar]");

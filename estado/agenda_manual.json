@@ -614,6 +614,13 @@
    "tarefa": "No GA, evento busca_sem_resultado (cartões Termo da busca e Estado) de 20/12/2026 a 16/01/2027, comparado com 21/11 a 19/12/2026 (97 sem resultado em 277 buscas). Separar como a 19/12: filtro de estado ou on-line, abreviação ou erro de digitação, curso que falta. Só propor um motor de busca para o português (raiz das palavras, tolerância a erros) se os erros de palavra continuarem altos, e testado antes com as buscas reais (M26). Decisão do responsável, 19/12/2026: nada muda sem a opinião dele primeiro.",
    "precisa_do_responsavel": false,
    "feito": ""
+  },
+  {
+   "data": "2026-12-20",
+   "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
+   "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   }
  ]
 }

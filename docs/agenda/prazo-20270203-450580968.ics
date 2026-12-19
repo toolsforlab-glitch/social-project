@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270203-450580968@cursos-gratuitos
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Último dia de inscrição: Barista
+DESCRIPTION:Senac Londrina - Cadeião\, Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=45&tc=202700004
+URL:https://www.pr.senac.br/cursos/?uep=45&tc=202700004
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

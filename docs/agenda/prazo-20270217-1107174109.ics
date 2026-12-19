@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270217-1107174109@cursos-gratuitos
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Último dia de inscrição: Manicure e Pedicure
+DESCRIPTION:Senac Curitiba - Centro\, Pinhais. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=1&tc=202700102
+URL:https://www.pr.senac.br/cursos/?uep=1&tc=202700102
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e Pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

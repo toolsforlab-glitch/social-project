@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1276742263@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Modelagem e Henna para Sobrancelhas
+DESCRIPTION:Senac Castro\, Castro. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=14&tc=202700015
+URL:https://www.pr.senac.br/cursos/?uep=14&tc=202700015
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem e Henna para Sobrancelhas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

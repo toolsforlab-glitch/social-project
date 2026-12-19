@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-352927478@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede estadual do Piauí
+DESCRIPTION:Todo o estado do Piauí. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

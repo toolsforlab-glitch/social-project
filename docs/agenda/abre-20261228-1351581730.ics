@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-1351581730@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Farmácia com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Água Branca\, Amarante\, Barras\, Buriti dos Lopes\, Campo Maior\, Canto do Buriti\, Cocal\, Floriano\, Guaribas\, Inhuma\, Luís Correia\, Oeiras\, Parnaíba\, Paulistana\, Picos\, Piripiri\, Regeneração\, São Raimundo Nonato\, Teresina. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

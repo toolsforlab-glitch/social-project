@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-968745667@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Enfermagem com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Barras\, Campo Maior\, Colônia do Gurguéia\, Esperantina\, Floriano\, Fronteiras\, Morro do Chapéu do Piauí\, Oeiras\, Parnaíba\, Paulistana\, Pedro II\, Piracuruca\, Piripiri\, São Raimundo Nonato\, Teresina\, Uruçuí. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

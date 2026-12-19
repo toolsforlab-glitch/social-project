@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-172779791@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Informática com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Alagoinha do Piauí\, Alvorada do Gurguéia\, Angical do Piauí\, Anísio de Abreu\, Antônio Almeida\, Aroazes\, Arraial\, Baixa Grande do Ribeiro\, Barra D'Alcântara\, Barro Duro\, Batalha\, Boa Hora\, Bom Jesus\, Cabeceiras do Piauí\, Campo Alegre do Fidalgo\, Campo Maior\, Caraúbas do Piauí\, Castelo do Piauí\, Caxingó\, Cocal de Telha\, Cocal dos Alves\, Curralinhos\, Demerval Lobão\, Eliseu Martins\, Floresta do Piauí\, Floriano\, Hugo Napoleão\, Isaías Coelho\, Jerumenha\, João Costa\, Lagoa Alegre\, Luzilândia\, Miguel Alves\, Nossa Senhora dos Remédios\, Nova Santa Rita\, Novo Santo Antônio\, Olho D'Água do Piauí\, Padre Marcos\, Paes Landim\, Palmeirais\, Paquetá\, Parnaíba\, Passagem Franca do Piauí\, Picos\, Santa Cruz do Piauí\, Santo Inácio do Piauí\, São Braz do Piauí\, São João da Varjota\, São Pedro do Piauí\, Sebastião Leal\, Tanque do Piauí\, Teresina\, União\, Vila Nova do Piauí. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

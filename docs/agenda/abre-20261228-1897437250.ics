@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-1897437250@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Enfermagem (para quem já tem o ensino médio) – rede estadual do Piauí 2027
+DESCRIPTION:Campo Maior\, José de Freitas\, Paulistana\, Pedro II\, São Raimundo Nonato\, Teresina\, Valença do Piauí. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

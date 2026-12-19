@@ -28155,22 +28155,6 @@
 "titulo": "Estilista de Moda",
 "ultimo": "2026-12-19"
 },
-"curso-estilista-de-moda-c-98327728.html": {
-"cidades": [
-"Araraquara"
-],
-"desde": "2026-12-19",
-"entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
-"id": "C-98327728",
-"local": "BR-SP",
-"regiao": "São Paulo",
-"temas": [
-"profissao",
-"emprego"
-],
-"titulo": "Estilista de Moda",
-"ultimo": "2026-12-19"
-},
 "curso-estilista-de-moda-c-d3b7a32e.html": {
 "cidades": [
 "Itabaiana",
@@ -45244,6 +45228,19 @@
 ],
 "titulo": "Matrícula 2027 na EJA da rede estadual do Paraná (ensino fundamental e médio)",
 "ultimo": "2026-11-28"
+},
+"curso-matricula-2027-na-eja-da-rede-estadual-do-piaui-c-cbd90929.html": {
+"cidades": [],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-cbd90929",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola"
+],
+"titulo": "Matrícula 2027 na EJA da rede estadual do Piauí",
+"ultimo": "2026-12-19"
 },
 "curso-matricula-2027-na-eja-da-rede-estadual-do-rio-de-janeiro-ens-c-7c164d46.html": {
 "cidades": [],
@@ -66814,6 +66811,41 @@
 "titulo": "Técnico em Administração – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-administracao-com-ensino-medio-eja-rede-estadual-c-aff6e012.html": {
+"cidades": [
+"Acauã",
+"Alegrete do Piauí",
+"Aroeiras do Itaim",
+"Avelino Lopes",
+"Barras",
+"Belém do Piauí",
+"Beneditinos",
+"Bertolínia",
+"Bom Jesus",
+"Brasileira",
+"Brejo do Piauí",
+"Cajazeiras do Piauí",
+"Caldeirão Grande do Piauí",
+"Campinas do Piauí",
+"Campo Grande do Piauí",
+"Canavieira",
+"Colônia do Piauí",
+"Corrente",
+"Cristalândia do Piauí",
+"Curimatá"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-aff6e012",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-ept-i-c-1735b440.html": {
 "cidades": [
 "Gama"
@@ -67207,6 +67239,41 @@
 "titulo": "Técnico em Agenciamento de Viagens",
 "ultimo": "2026-12-11"
 },
+"curso-tecnico-em-agente-comunitario-de-saude-com-ensino-medio-eja-c-38f6db47.html": {
+"cidades": [
+"Agricolândia",
+"Barras",
+"Batalha",
+"Bocaina",
+"Bonfim do Piauí",
+"Buriti dos Lopes",
+"Campo Largo do Piauí",
+"Caridade do Piauí",
+"Conceição do Canindé",
+"Coronel José Dias",
+"Curral Novo do Piauí",
+"Dom Expedito Lopes",
+"Domingos Mourão",
+"Esperantina",
+"Fartura do Piauí",
+"Gilbués",
+"Guadalupe",
+"Inhuma",
+"Itaueira",
+"Jacobina do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-38f6db47",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Agente Comunitário de Saúde com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-agente-comunitario-de-saude-monte-alegre-psa-sect-c-05b534e5.html": {
 "cidades": [
 "Monte Alegre"
@@ -67575,6 +67642,30 @@
 "titulo": "Técnico em Agropecuária – Oriximiná (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-agropecuaria-para-quem-ja-tem-o-ensino-medio-rede-c-ebddcb8e.html": {
+"cidades": [
+"Alvorada do Gurguéia",
+"Avelino Lopes",
+"Bom Jesus",
+"Buriti dos Lopes",
+"Currais",
+"Gilbués",
+"Monsenhor Gil",
+"Monsenhor Hipólito",
+"Piracuruca",
+"Simplício Mendes"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-ebddcb8e",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Agropecuária (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-agropecuaria-paragominas-psa-sectet-2027-01-c-8d8af30e.html": {
 "cidades": [
 "Paragominas"
@@ -67771,6 +67862,30 @@
 "emprego"
 ],
 "titulo": "Técnico em Análises Clínicas",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-analises-clinicas-com-ensino-medio-eja-rede-estad-c-71bc0cdc.html": {
+"cidades": [
+"Buriti dos Montes",
+"Oeiras",
+"Parnaíba",
+"Pedro II",
+"Picos",
+"Pimenteiras",
+"Piracuruca",
+"Simplício Mendes",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-71bc0cdc",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Análises Clínicas com ensino médio (EJA) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
 },
 "curso-tecnico-em-analises-clinicas-curuca-psa-sectet-2027-01-c-615c53ac.html": {
@@ -68098,6 +68213,24 @@
 "titulo": "Técnico em Ciências de Dados – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-comercio-com-ensino-medio-eja-rede-estadual-do-pi-c-44d7e3d0.html": {
+"cidades": [
+"Itainópolis",
+"Joca Marques",
+"Parnaíba"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-44d7e3d0",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-comercio-exterior-c-f71fcb2f.html": {
 "cidades": [
 "Guarulhos",
@@ -68230,6 +68363,82 @@
 "emprego"
 ],
 "titulo": "Técnico em Confeitaria",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-contabilidade-com-ensino-medio-eja-rede-estadual-c-64afffda.html": {
+"cidades": [
+"Inhuma",
+"Jaicós",
+"Pedro II",
+"Piracuruca",
+"Queimada Nova",
+"São Lourenço do Piauí",
+"Teresina",
+"União"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-64afffda",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Contabilidade com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-controle-ambiental-com-ensino-medio-eja-rede-esta-c-ee3215bf.html": {
+"cidades": [
+"Assunção do Piauí",
+"Barreiras do Piauí",
+"Bela Vista do Piauí",
+"Betânia do Piauí",
+"Bom Princípio do Piauí",
+"Boqueirão do Piauí",
+"Buriti dos Lopes",
+"Cajueiro da Praia",
+"Capitão Gervásio Oliveira",
+"Capitão de Campos",
+"Elesbão Veloso",
+"Juazeiro do Piauí",
+"Luís Correia",
+"Monte Alegre do Piauí",
+"Paulistana",
+"Riacho Frio",
+"São Gonçalo do Piauí",
+"São João da Serra",
+"São Miguel da Baixa Grande",
+"São Miguel do Tapuio"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-ee3215bf",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Controle Ambiental com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-controle-ambiental-para-quem-ja-tem-o-ensino-medi-c-cc8828ad.html": {
+"cidades": [
+"Piripiri",
+"Ribeiro Gonçalves",
+"São Raimundo Nonato",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-cc8828ad",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Controle Ambiental (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
 },
 "curso-tecnico-em-cuidador-de-idosos-barcarena-psa-sectet-2027-01-c-38f516b4.html": {
@@ -68419,6 +68628,36 @@
 ],
 "titulo": "Técnico em Desenvolvimento de Sistemas – Marituba (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-desenvolvimento-de-sistemas-para-quem-ja-tem-o-en-c-bea1e2ce.html": {
+"cidades": [
+"Altos",
+"Barras",
+"Bom Jesus",
+"Cajazeiras do Piauí",
+"Caldeirão Grande do Piauí",
+"Campo Maior",
+"Elesbão Veloso",
+"Floriano",
+"Marcos Parente",
+"Parnaíba",
+"Paulistana",
+"Pedro II",
+"Piracuruca",
+"São João do Piauí",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-bea1e2ce",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Desenvolvimento de Sistemas (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-desenvolvimento-de-sistemas-subsequente-ifc-luzer-c-f31c2b81.html": {
 "cidades": [
@@ -68667,6 +68906,21 @@
 "titulo": "Técnico em Edificações integrado ao ensino médio (EJA-EPT) – IFB Campus Samambaia",
 "ultimo": "2026-12-11"
 },
+"curso-tecnico-em-edificacoes-para-quem-ja-tem-o-ensino-medio-rede-c-87089004.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-87089004",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Edificações (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-edificacoes-paragominas-psa-sectet-2027-01-c-d470cdb6.html": {
 "cidades": [
 "Paragominas"
@@ -68862,6 +69116,22 @@
 ],
 "titulo": "Técnico em Eletrotécnica",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-eletrotecnica-para-quem-ja-tem-o-ensino-medio-red-c-fb8334bc.html": {
+"cidades": [
+"Paulistana",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-fb8334bc",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Eletrotécnica (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-eletrotecnica-santana-do-araguaia-psa-sectet-2027-c-16fda68d.html": {
 "cidades": [
@@ -69144,6 +69414,37 @@
 "titulo": "Técnico em Enfermagem – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-enfermagem-com-ensino-medio-eja-rede-estadual-do-c-3e4f1ac0.html": {
+"cidades": [
+"Barras",
+"Campo Maior",
+"Colônia do Gurguéia",
+"Esperantina",
+"Floriano",
+"Fronteiras",
+"Morro do Chapéu do Piauí",
+"Oeiras",
+"Parnaíba",
+"Paulistana",
+"Pedro II",
+"Piracuruca",
+"Piripiri",
+"São Raimundo Nonato",
+"Teresina",
+"Uruçuí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-3e4f1ac0",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Enfermagem com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-enfermagem-curuca-psa-sectet-2027-01-c-57403ac8.html": {
 "cidades": [
 "Curuçá"
@@ -69194,6 +69495,27 @@
 ],
 "titulo": "Técnico em Enfermagem – Monte Alegre (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-enfermagem-para-quem-ja-tem-o-ensino-medio-rede-e-c-bb73b33e.html": {
+"cidades": [
+"Campo Maior",
+"José de Freitas",
+"Paulistana",
+"Pedro II",
+"São Raimundo Nonato",
+"Teresina",
+"Valença do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-bb73b33e",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Enfermagem (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-enfermagem-redencao-psa-sectet-2027-01-c-00ac942c.html": {
 "cidades": [
@@ -69563,6 +69885,40 @@
 "titulo": "Técnico em Farmácia",
 "ultimo": "2026-12-19"
 },
+"curso-tecnico-em-farmacia-com-ensino-medio-eja-rede-estadual-do-pi-c-9f7d6a20.html": {
+"cidades": [
+"Água Branca",
+"Amarante",
+"Barras",
+"Buriti dos Lopes",
+"Campo Maior",
+"Canto do Buriti",
+"Cocal",
+"Floriano",
+"Guaribas",
+"Inhuma",
+"Luís Correia",
+"Oeiras",
+"Parnaíba",
+"Paulistana",
+"Picos",
+"Piripiri",
+"Regeneração",
+"São Raimundo Nonato",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-9f7d6a20",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Farmácia com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-farmacia-monte-alegre-psa-sectet-2027-01-c-cc9d5728.html": {
 "cidades": [
 "Monte Alegre"
@@ -69579,6 +69935,23 @@
 ],
 "titulo": "Técnico em Farmácia – Monte Alegre (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-farmacia-para-quem-ja-tem-o-ensino-medio-rede-est-c-189059cd.html": {
+"cidades": [
+"Cocal",
+"Paulistana",
+"Simplício Mendes"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-189059cd",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Farmácia (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-farmacia-salvaterra-psa-sectet-2027-01-c-2e94dd13.html": {
 "cidades": [
@@ -69857,6 +70230,24 @@
 ],
 "titulo": "Técnico em Guia de Turismo",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-guia-de-turismo-com-ensino-medio-eja-rede-estadua-c-44cb1d36.html": {
+"cidades": [
+"Caracol",
+"Ilha Grande",
+"Parnaíba"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-44cb1d36",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Guia de Turismo com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-guia-de-turismo-integrado-ao-ensino-medio-eja-pro-c-71cf4b81.html": {
 "cidades": [
@@ -70281,6 +70672,41 @@
 ],
 "titulo": "Técnico em Informática – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
+},
+"curso-tecnico-em-informatica-com-ensino-medio-eja-rede-estadual-do-c-9308c190.html": {
+"cidades": [
+"Alagoinha do Piauí",
+"Alvorada do Gurguéia",
+"Angical do Piauí",
+"Anísio de Abreu",
+"Antônio Almeida",
+"Aroazes",
+"Arraial",
+"Baixa Grande do Ribeiro",
+"Barra D'Alcântara",
+"Barro Duro",
+"Batalha",
+"Boa Hora",
+"Bom Jesus",
+"Cabeceiras do Piauí",
+"Campo Alegre do Fidalgo",
+"Campo Maior",
+"Caraúbas do Piauí",
+"Castelo do Piauí",
+"Caxingó",
+"Cocal de Telha"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-9308c190",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Informática com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-informatica-concomitante-para-quem-esta-no-ensino-c-8b89643c.html": {
 "cidades": [
@@ -70958,6 +71384,33 @@
 "titulo": "Técnico em Logística – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-logistica-com-ensino-medio-eja-rede-estadual-do-p-c-e52276c1.html": {
+"cidades": [
+"Campo Maior",
+"Cristino Castro",
+"Flores do Piauí",
+"Geminiano",
+"Lagoa do Barro do Piauí",
+"Picos",
+"Ribeiro Gonçalves",
+"Santa Cruz dos Milagres",
+"São Félix do Piauí",
+"São Francisco do Piauí",
+"Teresina",
+"Valença do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-e52276c1",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Logística com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-logistica-integrado-ao-ensino-medio-eja-ifsp-camp-c-1e554000.html": {
 "cidades": [
 "Jacareí"
@@ -71072,6 +71525,37 @@
 ],
 "titulo": "Técnico em Manutenção Aeronáutica em Célula (subsequente, para quem já terminou o ensino médio) – IFMT Campus Primavera do Leste",
 "ultimo": "2026-11-27"
+},
+"curso-tecnico-em-manutencao-automotiva-com-ensino-medio-eja-rede-e-c-5903779f.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-5903779f",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Manutenção Automotiva com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-manutencao-automotiva-para-quem-ja-tem-o-ensino-m-c-241e4085.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-241e4085",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Manutenção Automotiva (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-manutencao-e-suporte-em-informatica-c-76517524.html": {
 "cidades": [
@@ -71258,6 +71742,26 @@
 ],
 "titulo": "Técnico em Marketing",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-marketing-com-ensino-medio-eja-rede-estadual-do-p-c-094d7e76.html": {
+"cidades": [
+"Floriano",
+"Parnaíba",
+"Picos",
+"Regeneração",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-094d7e76",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Marketing com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-marketing-integrado-ao-ensino-medio-eja-ept-ifb-c-c-f99a9c09.html": {
 "cidades": [
@@ -72145,6 +72649,21 @@
 "titulo": "Técnico em Panificação",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-planejamento-e-controle-da-producao-para-quem-ja-c-814286c5.html": {
+"cidades": [
+"Castelo do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-814286c5",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Planejamento e Controle da Produção (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-podologia-belem-psa-sectet-2027-01-c-ef0e8ba1.html": {
 "cidades": [
 "Belém"
@@ -72250,6 +72769,22 @@
 ],
 "titulo": "Técnico em Portos – Barcarena (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-portos-com-ensino-medio-eja-rede-estadual-do-piau-c-83c4aa81.html": {
+"cidades": [
+"Luís Correia"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-83c4aa81",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Portos com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-prevencao-e-combate-a-incendio-c-bfb1dc76.html": {
 "cidades": [
@@ -72727,6 +73262,29 @@
 ],
 "titulo": "Técnico em Recursos Humanos – Capanema (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-recursos-humanos-com-ensino-medio-eja-rede-estadu-c-32b6df53.html": {
+"cidades": [
+"Amarante",
+"Cocal",
+"Milton Brandão",
+"Monsenhor Gil",
+"Parnaíba",
+"Picos",
+"Piripiri",
+"Teresina"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-32b6df53",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Recursos Humanos com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-recursos-humanos-santana-do-araguaia-psa-sectet-2-c-1d940bad.html": {
 "cidades": [
@@ -73328,6 +73886,32 @@
 "titulo": "Técnico em Segurança do Trabalho – Ceprocamp (Prefeitura de Campinas), 1.º semestre de 2027",
 "ultimo": "2026-11-28"
 },
+"curso-tecnico-em-seguranca-do-trabalho-com-ensino-medio-eja-rede-e-c-21265077.html": {
+"cidades": [
+"Barras",
+"Buriti dos Lopes",
+"Floriano",
+"Marcolândia",
+"Parnaíba",
+"Piracuruca",
+"Redenção do Gurguéia",
+"São Francisco de Assis do Piauí",
+"Teresina",
+"Uruçuí",
+"Valença do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-21265077",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Segurança do Trabalho com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-seguranca-do-trabalho-concomitante-para-quem-esta-c-a8376e3b.html": {
 "cidades": [
 "Luzerna"
@@ -73392,6 +73976,26 @@
 ],
 "titulo": "Técnico em Segurança do Trabalho – Marituba (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-seguranca-do-trabalho-para-quem-ja-tem-o-ensino-m-c-c235b408.html": {
+"cidades": [
+"Campo Maior",
+"Floriano",
+"Piracuruca",
+"Simplício Mendes",
+"Teresina",
+"Valença do Piauí"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-c235b408",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Segurança do Trabalho (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
 },
 "curso-tecnico-em-seguranca-do-trabalho-paragominas-psa-sectet-2027-c-5fdd91b0.html": {
 "cidades": [
@@ -73671,6 +74275,22 @@
 "titulo": "Técnico em Sistemas de Energia Renovável – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-sistemas-de-energia-renovavel-com-ensino-medio-ej-c-164f40a7.html": {
+"cidades": [
+"São Gonçalo do Gurguéia"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-164f40a7",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Sistemas de Energia Renovável com ensino médio (EJA) – rede estadual do Piauí 2027",
+"ultimo": "2026-12-19"
+},
 "curso-tecnico-em-sistemas-de-energia-renovavel-tailandia-psa-secte-c-18335fd6.html": {
 "cidades": [
 "Tailândia"
@@ -73756,6 +74376,24 @@
 "emprego"
 ],
 "titulo": "Técnico em Vendas",
+"ultimo": "2026-12-19"
+},
+"curso-tecnico-em-vendas-com-ensino-medio-eja-rede-estadual-do-piau-c-f3ae9680.html": {
+"cidades": [
+"Cristino Castro",
+"Itainópolis",
+"São Miguel do Fidalgo"
+],
+"desde": "2026-12-19",
+"entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
+"id": "C-f3ae9680",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Vendas com ensino médio (EJA) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
 },
 "curso-tecnico-em-vestuario-subsequente-para-quem-ja-terminou-o-ens-c-62553f0f.html": {

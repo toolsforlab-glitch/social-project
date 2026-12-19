@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-1791078385@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Administração com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Acauã\, Alegrete do Piauí\, Aroeiras do Itaim\, Avelino Lopes\, Barras\, Belém do Piauí\, Beneditinos\, Bertolínia\, Bom Jesus\, Brasileira\, Brejo do Piauí\, Cajazeiras do Piauí\, Caldeirão Grande do Piauí\, Campinas do Piauí\, Campo Grande do Piauí\, Canavieira\, Colônia do Piauí\, Corrente\, Cristalândia do Piauí\, Curimatá\, Dirceu Arcoverde\, Dom Inocêncio\, Esperantina\, Flores do Piauí\, Francinópolis\, Francisco Ayres\, Francisco Macedo\, Francisco Santos\, Fronteiras\, Inhuma\, Jardim do Mulato\, Jatobá do Piauí\, Joaquim Pires\, Júlio Borges\, Lagoa de São Francisco\, Lagoa do Piauí\, Lagoinha do Piauí\, Landri Sales\, Luís Correia\, Manoel Emídio\, Marcos Parente\, Massapê do Piauí\, Matias Olímpio\, Monsenhor Hipólito\, Monte Alegre do Piauí\, Morro Cabeça no Tempo\, Murici dos Portelas\, Nazaré do Piauí\, Nazária\, Nossa Senhora de Nazaré\, Novo Oriente do Piauí\, Oeiras\, Pajeú do Piauí\, Palmeirais\, Parnaguá\, Parnaíba\, Patos do Piauí\, Pau D'Arco do Piauí\, Pedro Laurentino\, Pio IX\, Porto\, Porto Alegre do Piauí\, Ribeira do Piauí\, Rio Grande do Piauí\, Santa Filomena\, Santa Luz\, Santa Rosa do Piauí\, Santana do Piauí\, Santo Antônio de Lisboa\, São João da Canabrava\, São João da Fronteira\, São José do Peixe\, São José do Piauí\, São Julião\, São Luis do Piauí\, São Miguel do Tapuio\, Sigefredo Pacheco\, Simplício Mendes\, Socorro do Piauí\, Tamboril do Piauí\, Teresina\, União\, Várzea Branca\, Vera Mendes. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

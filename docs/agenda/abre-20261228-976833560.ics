@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-976833560@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Agente Comunitário de Saúde com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Agricolândia\, Barras\, Batalha\, Bocaina\, Bonfim do Piauí\, Buriti dos Lopes\, Campo Largo do Piauí\, Caridade do Piauí\, Conceição do Canindé\, Coronel José Dias\, Curral Novo do Piauí\, Dom Expedito Lopes\, Domingos Mourão\, Esperantina\, Fartura do Piauí\, Gilbués\, Guadalupe\, Inhuma\, Itaueira\, Jacobina do Piauí\, Jaicós\, Joaquim Pires\, José de Freitas\, Jurema\, Lagoa do Sítio\, Luzilândia\, Madeiro\, Miguel Leão\, Oeiras\, Paulistana\, Pavussu\, Pedro II\, Picos\, Piracuruca\, Piripiri\, Prata do Piauí\, Santo Antônio dos Milagres\, São João do Arraial\, São João do Piauí\, São José do Divino\, São Raimundo Nonato\, Sussuapara\, Teresina\, União\, Várzea Grande\, Wall Ferraz. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

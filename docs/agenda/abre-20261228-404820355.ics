@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261228-404820355@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Abre a inscrição: Técnico em Controle Ambiental com ensino médio (EJA) – rede estadual do Piauí 2027
+DESCRIPTION:Assunção do Piauí\, Barreiras do Piauí\, Bela Vista do Piauí\, Betânia do Piauí\, Bom Princípio do Piauí\, Boqueirão do Piauí\, Buriti dos Lopes\, Cajueiro da Praia\, Capitão Gervásio Oliveira\, Capitão de Campos\, Elesbão Veloso\, Juazeiro do Piauí\, Luís Correia\, Monte Alegre do Piauí\, Paulistana\, Riacho Frio\, São Gonçalo do Piauí\, São João da Serra\, São Miguel da Baixa Grande\, São Miguel do Tapuio\, Sebastião Barros\, Simões. A inscrição abre hoje. Confirme na página oficial: https://seduc.pi.gov.br/ofertas/ano/2027
+URL:https://seduc.pi.gov.br/ofertas/ano/2027
+END:VEVENT
+END:VCALENDAR

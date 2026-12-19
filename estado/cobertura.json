@@ -133,7 +133,7 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 21
   },
   {
    "posicao": 20,
@@ -210,7 +210,7 @@
    "cidade": "São José dos Campos",
    "uf": "SP",
    "populacao": 697054,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 8
   },
   {
    "posicao": 31,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 17
   },
   {
    "posicao": 38,
@@ -280,7 +280,7 @@
    "cidade": "Aparecida de Goiânia",
    "uf": "GO",
    "populacao": 527796,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 8
   },
   {
    "posicao": 41,
@@ -350,7 +350,7 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 14
   },
   {
    "posicao": 51,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 6
   },
   {
    "posicao": 57,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 29
+   "cursos_presenciais": 35
   },
   {
    "posicao": 83,
@@ -602,14 +602,14 @@
    "cidade": "Pelotas",
    "uf": "RS",
    "populacao": 325685,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 87,
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 8
   },
   {
    "posicao": 88,

@@ -1111,3 +1111,12 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Regra T34 no leitor: sem prazo ou sem turmas, abre pendência e não altera nada na base.
 - Duas perdas do PDF novo, também corrigidas: 10 turmas do Pátio Brasil ficavam sem região (o endereço diz «Asa Sul»: Plano Piloto) e a turma da Candangolândia sumia porque a data vem partida («1 6 /02/2027»). Dias escritos «– TER – QUI E SEX» já não ficam no nome do curso.
 - Conferido: a leitura de 15/12 dá o mesmo resultado antes e depois; a V.7 dá 138 turmas, igual ao número de pares de datas do PDF.
+
+## 19/12/2026 — Divulgação de 12/12: balanço de uma semana (tarefa agendada)
+
+- Os 15 e-mails de 12/12 foram todos enviados nesse dia (os 7 de assistência social e trabalho de madrugada; os 8 restantes, SMTE Rio, SMASES Niterói, Semas Campina Grande e as 5 pró-reitorias de extensão, à noite). A data passou para a coluna «1.º envio» da aba Divulgação.
+- Respostas (caixa contato@ no Zoho, também o spam): só a Proext do IFCE, a 13/12, a dizer que vai disponibilizar o link aos estudantes. O e-mail da Semas de Campina Grande voltou: o servidor diz que o endereço não existe.
+- Chegadas pelas marcas (GA, evento `chegada_partilhada`, 12 a 19/12): 10 chegadas de 7 pessoas — ifceproext 2, sdhdsfor 2, semtrasstm 2, smdetsp 2, smasesnit 1, ufrgsprext 1; as outras 9 marcas, nenhuma.
+- Links para o site: a busca na web não achou nenhuma página destes órgãos com o link. O Ahrefs pediu início de sessão no Chrome e não foi consultado.
+- Lembrete: nenhum agora (uma semana é pouco e o recesso de fim de ano está a começar); a decidir em janeiro, só para quem não respondeu.
+

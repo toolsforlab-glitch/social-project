@@ -3028,7 +3028,14 @@
       (r[1].guias || []).forEach(function (g) { guiasPorId[g.id] = g; });
       var salvas = lerBuscas();
       salvas.forEach(function (b) {
-        if (buscaAoAbrir && chaveBusca(b.q) === buscaAoAbrir) { novosDesde = b.visto || ""; b.visto = hojeIso(); }
+        if (buscaAoAbrir && chaveBusca(b.q) === buscaAoAbrir) {
+          // Medição (19/12/2026, pedido do responsável): a pessoa voltou a uma busca salva? Quantos cursos novos achou e
+          // quantos dias depois da visita anterior. Sem dados pessoais: só números e o estado da busca.
+          var dias = b.visto ? Math.round((new Date(hojeIso()) - new Date(b.visto.slice(0, 10))) / 86400000) : -1;
+          medir("abrir_busca_salva", { cursos_novos: novosNaBusca(todos, b), dias_desde: dias,
+                                       estado: new URLSearchParams(b.q).get("onde") || "todos" });
+          novosDesde = b.visto || ""; b.visto = hojeIso();
+        }
       });
       if (novosDesde !== null) gravarBuscas(salvas);
       esconderSemCursos(el("cursos-opcoes"), "data-id", escolhidas, necessidadeTemCurso(todos));

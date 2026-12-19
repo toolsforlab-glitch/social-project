@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270328-178533159@cursos-gratuitos
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Último dia de inscrição: Informática avançada i
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0a10dda2-0974-48fc-8b2d-5a6cdfcea231?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9b7198cd-959e-468f-8e08-373ead0125af
+URL:https://cotec.go.gov.br/curso/0a10dda2-0974-48fc-8b2d-5a6cdfcea231?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-9b7198cd-959e-468f-8e08-373ead0125af
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática avançada i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

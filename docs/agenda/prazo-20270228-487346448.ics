@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-487346448@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Instalações elétricas industriais
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0bd8a616-9ec7-4643-985c-b4bcada0aa41?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-539128bd-35c7-498f-b7b4-5421bf6a09f1
+URL:https://cotec.go.gov.br/curso/0bd8a616-9ec7-4643-985c-b4bcada0aa41?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-539128bd-35c7-498f-b7b4-5421bf6a09f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Instalações elétricas industriais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

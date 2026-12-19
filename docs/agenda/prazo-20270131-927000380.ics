@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-927000380@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Informática intermediária i
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Santa Helena de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-3e4f3ae0-eaf2-4612-b429-06495327ffde
+URL:https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=f47dca03-691a-499a-81ca-6ae0f1c54bb7#turma-3e4f3ae0-eaf2-4612-b429-06495327ffde
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

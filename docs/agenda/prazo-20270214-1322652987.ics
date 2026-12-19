@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-1322652987@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Informática intermediária ii
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/382e853f-3020-4bba-8329-b05fd5877753?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-8e024a58-3a10-4296-8ba1-517bee6bdb23
+URL:https://cotec.go.gov.br/curso/382e853f-3020-4bba-8329-b05fd5877753?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-8e024a58-3a10-4296-8ba1-517bee6bdb23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária ii
+END:VALARM
+END:VEVENT
+END:VCALENDAR

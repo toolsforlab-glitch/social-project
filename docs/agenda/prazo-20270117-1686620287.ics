@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1686620287@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Serviços de beleza: extensão de cílios
+DESCRIPTION:Cotec Sebastião de Siqueira\, Aparecida de Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-a9926e04-0de6-4846-96c2-41d0a254d26f
+URL:https://cotec.go.gov.br/curso/d89df5e7-5a6a-4129-ab9d-a489c55a5960?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-a9926e04-0de6-4846-96c2-41d0a254d26f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: extensão de cílios
+END:VALARM
+END:VEVENT
+END:VCALENDAR

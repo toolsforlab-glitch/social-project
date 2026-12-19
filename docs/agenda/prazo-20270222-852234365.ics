@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270222-852234365@cursos-gratuitos
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Último dia de inscrição: Culinária: massas e molhos
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-f2206b06-0977-404e-91df-adf0ae675810
+URL:https://cotec.go.gov.br/curso/85cf557b-6598-40b4-afa2-9a0a5dbe7410?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-f2206b06-0977-404e-91df-adf0ae675810
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: massas e molhos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

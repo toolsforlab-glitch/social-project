@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-205161512@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Condutor de turismo para pesca
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Aruanã. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/5e801df2-35d2-4012-a177-4169792e84df?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-a6a9c030-0fff-4ba2-818d-4db04c2973b5
+URL:https://cotec.go.gov.br/curso/5e801df2-35d2-4012-a177-4169792e84df?cidade=64577cfb-b950-42f3-b40b-6c50d4456004#turma-a6a9c030-0fff-4ba2-818d-4db04c2973b5
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Condutor de turismo para pesca
+END:VALARM
+END:VEVENT
+END:VCALENDAR

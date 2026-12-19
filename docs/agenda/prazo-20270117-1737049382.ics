@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1737049382@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Informática intermediária i
+DESCRIPTION:Cotec Maria Sebastiana da Silva\, Porangatu. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=39cdea7d-04a6-49f4-9654-b628aa723c87#turma-e949f529-31a6-4460-b7ae-a16d5615430f
+URL:https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=39cdea7d-04a6-49f4-9654-b628aa723c87#turma-e949f529-31a6-4460-b7ae-a16d5615430f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-195293731@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Modelagem: masculina\, infantil e feminina
+DESCRIPTION:Cotec Sebastião de Siqueira\, Senador Canedo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/6400daf9-5006-41e6-a1e2-bf63746679c7?cidade=12e4e641-967f-4ade-aeb2-f8c490889fef#turma-3c5b0acb-2132-454f-a906-e4f868172446
+URL:https://cotec.go.gov.br/curso/6400daf9-5006-41e6-a1e2-bf63746679c7?cidade=12e4e641-967f-4ade-aeb2-f8c490889fef#turma-3c5b0acb-2132-454f-a906-e4f868172446
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Modelagem: masculina\, infantil e feminina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

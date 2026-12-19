@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1805686129@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Confeitaria especializada em bolos e tortas
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/4f9aed07-21df-4746-81bb-e41145997285?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-bf5508df-8950-4f93-b8d9-8cc6ca027a8e
+URL:https://cotec.go.gov.br/curso/4f9aed07-21df-4746-81bb-e41145997285?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-bf5508df-8950-4f93-b8d9-8cc6ca027a8e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria especializada em bolos e tortas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

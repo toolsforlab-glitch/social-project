@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-198810467@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Maquiador
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Campos Lindos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-9d11d664-a601-44f1-b065-2918898cfd6c
+URL:https://cotec.go.gov.br/curso/21f7a0d9-67f3-4823-8c21-602b045ead5e?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-9d11d664-a601-44f1-b065-2918898cfd6c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Maquiador
+END:VALARM
+END:VEVENT
+END:VCALENDAR

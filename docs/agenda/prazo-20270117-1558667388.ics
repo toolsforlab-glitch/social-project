@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-1558667388@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-a108eb91-ca94-4456-9694-baa3013d1365
+URL:https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-a108eb91-ca94-4456-9694-baa3013d1365
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

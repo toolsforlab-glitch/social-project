@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-1030541059@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Auxiliar de recursos humanos - EAD
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/d4e4ab23-2594-4fca-9366-8c058c73c090?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-afb68994-00df-44e2-bcc1-f547a9542b4e
+URL:https://cotec.go.gov.br/curso/d4e4ab23-2594-4fca-9366-8c058c73c090?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-afb68994-00df-44e2-bcc1-f547a9542b4e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de recursos humanos - EAD
+END:VALARM
+END:VEVENT
+END:VCALENDAR

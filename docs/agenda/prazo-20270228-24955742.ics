@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270228-24955742@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia de inscrição: Informática intermediária i
+DESCRIPTION:Cotec Governador Otávio Lage\, Niquelândia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-70ec0cdc-a9e8-4529-80b8-eddd94e03eed
+URL:https://cotec.go.gov.br/curso/10528bac-dcb6-464c-8e64-cdd5b49ba687?cidade=a9281479-26ad-41fa-9b70-7b5e9811a0a9#turma-70ec0cdc-a9e8-4529-80b8-eddd94e03eed
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática intermediária i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

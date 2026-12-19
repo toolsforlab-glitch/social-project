@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-705855907@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Libras intermediário
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Cristalina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a583550e-af5b-451c-8ed3-f34c44c042ac?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-0bd037b8-f87b-467a-a815-5401cd552f4f
+URL:https://cotec.go.gov.br/curso/a583550e-af5b-451c-8ed3-f34c44c042ac?cidade=7d4841bb-c1b9-496a-bdba-6873da23b35f#turma-0bd037b8-f87b-467a-a815-5401cd552f4f
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Libras intermediário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

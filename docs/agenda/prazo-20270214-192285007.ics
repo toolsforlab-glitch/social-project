@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270214-192285007@cursos-gratuitos
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Último dia de inscrição: Culinária: salgados fritos e assados
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/caf8bb6a-b186-45a8-bf99-a2d9a9053432?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-0ae41e14-c786-400c-a9d5-c33428947acb
+URL:https://cotec.go.gov.br/curso/caf8bb6a-b186-45a8-bf99-a2d9a9053432?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-0ae41e14-c786-400c-a9d5-c33428947acb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Culinária: salgados fritos e assados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

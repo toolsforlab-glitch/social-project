@@ -75,6 +75,11 @@ def juntar_digitos(s):
     return re.sub(r"(?<=\d) (?=\d)", "", s)
 
 
+def juntar_datas(s):
+    """O PDF também parte datas («1 6 /02/2027 15 /0 4 /2027»): volta a juntá-las, só dentro de cada data."""
+    return re.sub(r"\d ?\d ?/ ?\d ?\d ?/ ?\d ?\d ?\d ?\d", lambda m: m.group(0).replace(" ", ""), s)
+
+
 def emendar(s):
     """O PDF parte palavras: «M édio», «T écnico», «T er», «Ensin o». Junta uma maiúscula solta (que não é palavra) à
     palavra seguinte."""
@@ -90,10 +95,12 @@ def br(d):
 
 
 def separar_dias(nome):
-    """«Informática Windows e Office Fundamental – SEG QUA E SEX» → (nome, «SEG QUA E SEX»)."""
-    m = re.match(r"^(.*?)\s*[–-]\s*([A-ZÁ ,]+)$", nome)
-    if m and _DIAS.match(m.group(2).replace(" ", "")):
-        return m.group(1).strip(), re.sub(r"\s+", " ", m.group(2)).strip()
+    """«Informática Windows e Office Fundamental – SEG QUA E SEX» → (nome, «SEG QUA E SEX»); também «… – TER – QUI E SEX»."""
+    m = re.match(r"^(.*?)\s*[–-]\s*([A-ZÁ ,–-]+)$", nome)
+    if m:
+        dias = re.sub(r"\s*[–-]\s*", ", ", m.group(2).strip(" –-"))
+        if _DIAS.match(dias.replace(" ", "")):
+            return m.group(1).strip(), re.sub(r"\s+", " ", dias).strip()
     return nome.strip(), ""
 
 
@@ -115,20 +122,24 @@ def ler():
 
 
 def cronograma(linhas):
-    """Período de inscrição e vagas remanescentes do cronograma do PDF."""
+    """Período de inscrição e vagas remanescentes do cronograma do PDF.
+    19/12/2026: desde a V.6 (15/12/2026) o PDF escreve o ano também na data de início («17 de novembro de 2026 a 10 de
+    janeiro de 2027») e chama «Início da convocação para vagas remanescentes» ao que era «Abertura de Vagas
+    Remanescentes». As duas formas valem; os nomes comparam-se sem espaços, porque o PDF parte palavras («v agas»)."""
     out = {}
     for l in linhas[:60]:
         s = juntar_digitos(l)
-        m = re.search(r"Inscrições das Bolsas (\d{1,2}) de (\w+) a (\d{1,2}) de (\w+) de (\d{4})", s)
+        m = re.search(r"Inscrições das Bolsas (\d{1,2}) de (\w+)(?: de (\d{4}))? a (\d{1,2}) de (\w+) de (\d{4})", s)
         if m:
-            ano = int(m.group(5))
-            mi, mf = MESES.get(m.group(2).lower()), MESES.get(m.group(4).lower())
+            ano = int(m.group(6))
+            mi, mf = MESES.get(m.group(2).lower()), MESES.get(m.group(5).lower())
             if mi and mf:
-                ai = ano - 1 if mi > mf else ano
+                ai = int(m.group(3)) if m.group(3) else ano - 1 if mi > mf else ano
                 out["inicio"] = f"{ai}-{mi:02d}-{int(m.group(1)):02d}"
-                out["fim"] = f"{ano}-{mf:02d}-{int(m.group(3)):02d}"
-        m = re.search(r"Abertura de Vagas Remanescentes (\d{1,2}) de (\w+) de (\d{4})", s)
-        if m and MESES.get(m.group(2).lower()):
+                out["fim"] = f"{ano}-{mf:02d}-{int(m.group(4)):02d}"
+        m = re.search(r"(\d{1,2}) de (\w+) de (\d{4})", s)
+        if m and MESES.get(m.group(2).lower()) and re.match(
+                r"(?:aberturade|iniciodaconvocacaopara)vagasremanescentes", chave_nome(s[:m.start()])):
             out["remanescentes"] = f"{m.group(3)}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
     return out
 
@@ -140,6 +151,9 @@ def regiao_de(texto):
     for r, nome in REGIOES.items():
         if r in k:
             return nome
+    # 19/12/2026: endereços do Plano Piloto sem o título por perto («SCS Q.07 … Asa Sul»: a V.6 repete um bloco sem título)
+    if k.startswith("SCS") or "ASASUL" in k or "ASANORTE" in k:
+        return "Plano Piloto"
     return ""
 
 
@@ -197,7 +211,7 @@ def turmas_por_unidade(linhas):
     turmas = []
     for p in paginas:
         for b in p["blocos"]:
-            texto = " ".join(b["linhas"])
+            texto = juntar_datas(" ".join(b["linhas"]))
             for m in _TURMA.finditer(texto):
                 nome, dias = separar_dias(re.sub(r"\s+", " ", m.group("nome")))
                 turmas.append({"regiao": b["regiao"], "endereco": b["endereco"], "nome": nome, "dias": dias,
@@ -304,6 +318,14 @@ def main():
     if not crono.get("fim"):
         registar_pendencia(base, "Senac DF (bolsas do PSG): não achei o período de inscrição no cronograma do PDF.",
                            "O cronograma da oferta do trimestre.", pdf or PROGRAMA, origem="senac_df_navegador.py")
+    if not crono.get("fim") or not turmas:
+        # T34: sem prazo ou sem turmas, a leitura falhou; não se encerra nada (a 16/12/2026, sem prazo, as 70 saíram do site)
+        if not turmas:
+            registar_pendencia(base, "Senac DF (bolsas do PSG): a leitura do PDF não deu nenhuma turma.",
+                               "Se o PDF da oferta mudou de formato.", pdf or PROGRAMA, origem="senac_df_navegador.py")
+        base.guardar()
+        print("Senac DF: leitura sem prazo ou sem turmas; nada foi alterado na base (T34).")
+        return 0
     sem_regiao = sorted({t["endereco"][:60] for t in turmas if not t["regiao"] or t["regiao"] == "?"})
     if sem_regiao:
         print("  ! unidades sem região: " + "; ".join(sem_regiao))

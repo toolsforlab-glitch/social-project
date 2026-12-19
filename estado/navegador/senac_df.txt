@@ -1,4 +1,4 @@
-#LIDO|2026-12-15|https://www.df.senac.br|pdf=https://www.df.senac.br/wp-content/uploads/2026/11/OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-2.pdf
+#LIDO|2026-12-19|https://www.df.senac.br|pdf=https://www.df.senac.br/wp-content/uploads/2026/12/OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-V.7.pdf
 F|Programa de Bolsas
 F|O Programa de Bolsas do Senac-DF é uma iniciativa que existe para ajudar estudantes a terem acesso aos cursos da instituição. Com ele, é possível conseguir bolsas de até 100% de desconto em qualquer formação.
 F|Descontobolsas de até 100% em qualquer formaçãoBolsa integralrenda familiar de até 2 salários-mínimos por pessoaSeleçãopor ordem de inscrição, sem provas e sem taxasNovas ofertasa cada 3 meses, antes do início das turmas
@@ -43,6 +43,9 @@ F|Passe livre estudantilCursos com 200 horas ou mais dão direito à gratuidade 
 F|Cursos com 200 horas ou mais dão direito à gratuidade no transporte público (Lei Distrital nº 4.462/2010).
 F|Ofertas e editais As ofertas de cada trimestre e os editais do programa, dos mais recentes aos mais antigos.
 F|As ofertas de cada trimestre e os editais do programa, dos mais recentes aos mais antigos.
+F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 675 KB · publicado em 15/12/2026Abrir PDF
+F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 675 KB · publicado em 15/12/2026
+F|Oferta de Bolsas · 1º Trimestre · 2027
 F|Oferta de Bolsas · 3º Trimestre · 2026PDF · 513 KB · publicado em 15/05/2026Abrir PDF
 F|Oferta de Bolsas · 3º Trimestre · 2026PDF · 513 KB · publicado em 15/05/2026
 F|Oferta de Bolsas · 3º Trimestre · 2026
@@ -109,15 +112,12 @@ L|Ofertas das turmas que iniciam a partir de janeiro , fevereiro e março de 202
 L|Mais informações sobre as inscrições, acesse o site do Senac - DF :
 L|https://www.df.senac.br/programa - de - bolsas/
 L|CRONOGRAMA:
-L|Inscrições das Bolsas 17 de novembro a 1 0 de janeiro de 202 7
-L|Análise e Ajuste de Documentação 17 de novembro a 1 0 de janeiro de 202 7
-L|Encontro preparatório obrigatório (pré aula) 19 e 21 de janeiro de 2027
-L|Resultado das Bolsas no Sistema 27 de janeiro de 2026, às 12h
-L|Período de Matrículas 27 a 29 de janeiro de 2027
-L|Abertura de Vagas Remanescentes 01 de fevereiro de 2027
-L|Encontro preparatório obrigatório (pré aula)
-L|– Vagas Remanescentes
-L|18 e 23 de fevereiro de 2027
+L|Inscrições das Bolsas 17 de novembro de 2026 a 1 0 de janeiro de 202 7
+L|Análise e Ajuste de Documentação 17 de novembro de 2026 a 1 0 de janeiro de 202 7
+L|Encontro preparatório obrigatório (pré aula) 19 e 21 de janeiro de 2027 (horários a definir)
+L|Resultado das Bolsas no Sistema 2 5 de janeiro de 202 7 , às 12h
+L|Período de Matrículas 2 5 a 2 7 de janeiro de 2027
+L|Início da convocação para v agas r emanescentes 28 de janeiro de 2027
 L|BRAZLÂNDI A
 L|CEP Responsável: Jó Rufino e Carlos Aguiar - Taguatinga
 L|Endereço: Av. Veredinha S/N Área Especial nº 6 - Ao lado da Emater. CEP: 72720 - 660
@@ -178,7 +178,9 @@ L|Início
 L|Data de
 L|Término
 L|Horário
-L|Informática Windows e Office Fundamental 100 20 15/02/2027 07/05/2027 Noturno
+L|Informática Windows e Office Fundamental – TER –
+L|QUI E SEX
+L|100 20 1 6 /02/2027 15 /0 4 /2027 Matutino
 L|=== página 3 ===
 L|EDITAL DE BOLSAS SENAC – DF
 L|OFERTAS 1 º TRIMESTRE DE 202 7
@@ -251,7 +253,7 @@ L|Photoshop para Mídias Sociais 36 10 22/03/2027 05/04/2027 Matutino
 L|Produção de Podcast em Vídeo 64 10 02/03/2027 22/04/2027 Matutino
 L|Produção de Podcast em Vídeo 64 10 01/03/2027 22/03/2027 Vespertino
 L|Storytelling para Marcas e Produtos 42 3 09/03/2027 22/04/2027 Noturno
-L|Storytelling para Marcas e Produtos 42 10 08/02/2027 24/02/2027 Vespertino
+L|Storytelling para Marcas e Produtos 42 10 15 /02/2027 24/02/2027 Vespertino
 L|Storytelling para Marcas e Produtos 42 10 15/02/2027 01/03/2027 Matutino
 L|Técnico em Administração 800 10 01/03/2027 01/12/2028 Noturno
 L|Técnico em Design de Interiores 1200 12 01/03/2027 15/06/2028 Noturno
@@ -315,6 +317,18 @@ L|=== página 6 ===
 L|EDITAL DE BOLSAS SENAC – DF
 L|OFERTAS 1 º TRIMESTRE DE 202 7
 L|Página 6 de 26
+L|CEP Responsável: Unidade Miguel Setembrino.
+L|Endereço: SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.
+L|Telefone/Whatsapp: 61 3771 - 98 00
+L|E - mail: atendentestth@df.senac.br / atendentes.ms.saude@df.senac.br
+L|Nome do Curso C.H.
+L|Nº de
+L|Vagas
+L|Data de
+L|Início
+L|Data de
+L|Término
+L|Turno
 L|Técnico em Farmácia 1200 17 01/03/2027 15/05/2028 Matutino
 L|Técnico em Farmácia 1200 19 01/03/2027 20/02/2029 Noturno
 L|Técnico em Hemoterapia 1200 15 08/03/2027 25/10/2028 Noturno
@@ -388,7 +402,6 @@ L|Data de
 L|Término
 L|Turno
 L|Costureiro 212 15 15/02/2027 30/04/2027 Matutino
-L|Técnico em Administração 800 30 22/03/2027 19/05/2028 Vespertino
 L|CEP Responsável: Joaquim Loiola - Gama
 L|Endereço: QC 01 conjunto H Lote 01 - Santa Maria Central , CEP 72535 - 080
 L|Telefone/Whatsapp : 61 3771 - 9800
@@ -423,7 +436,7 @@ L|Término
 L|Horário
 L|Barbeiro 180 18 15/02/2027 19/04/2027 Matutino
 L|Costureiro 212 12 15/02/2027 30/04/2027 Matutino
-L|Informática Windo ws e Office F undamental –
+L|Informática Windows e Office Fundamental –
 L|TE R E QUI
 L|100 20 16/02/2027 11/05/2027 Vespertino
 L|PLANALTINA
@@ -1405,7 +1418,7 @@ L|Word, Excel e
 L|PowerPoint
 L|6 0 h
 L|Apesar das opções de programas de código aberto
-L|(Open Source), o pacote Office da Microsoft é a suíte
+L|(Open Source ), o pacote Office da Microsoft é a suíte
 L|mais utilizada em todo mundo. Com destaques para os
 L|programas Word, Excel e Power Point
 L|• Idade mínima: 1 4 anos;

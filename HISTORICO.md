@@ -1104,3 +1104,10 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Testado em 5 execuções sem gravar (19/12): a lista e os PDFs abrem dos servidores do GitHub; nos editais FAIFSul e Firjan acharam-se as frases de gratuidade («oferecerá, gratuitamente», «cursos gratuitos»), de sorteio, de idade, de renda e da bolsa. Os 2 editais abertos hoje (FAIFSul 175 e 173) já estavam no site, criados à mão: o leitor reconhece-os e não os repete.
 - *Cuidado com cobranças e golpes* (19/12/2026, pedido do responsável): a frase «A inscrição nestes programas é gratuita» foi trocada, porque o Enem tem taxa para quem não tem isenção. Agora diz só o que as fontes dizem: a inscrição no ProUni é gratuita e só na página oficial (Agência Gov/MEC) e a senha da conta gov.br não se dá a ninguém (gov.br). Saiu «promete vaga garantida», que não tinha fonte.
 - *Cuidado com cobranças e golpes* (19/12/2026, decisão do responsável): saiu a frase de que muitos sites de «bolsas de estudo» só dão desconto na mensalidade. Procurou-se uma fonte oficial (MEC, Procon, Senacon) e não se achou; só os próprios sites comerciais o dizem, e esses não servem de fonte.
+
+## 19/12/2026 — Leitor do Senac DF corrigido (PDF V.6 e V.7)
+
+- Autorizado pelo responsável a 19/12. Desde a V.6 (15/12) o cronograma escreve o ano também na data de início («17 de novembro de 2026 a 10 de janeiro de 2027»); o leitor não achava o prazo e, a 16/12, encerrou as turmas todas durante cerca de 10 minutos. `cronograma()` aceita as duas formas, e «Início da convocação para vagas remanescentes» além de «Abertura de Vagas Remanescentes».
+- Regra T34 no leitor: sem prazo ou sem turmas, abre pendência e não altera nada na base.
+- Duas perdas do PDF novo, também corrigidas: 10 turmas do Pátio Brasil ficavam sem região (o endereço diz «Asa Sul»: Plano Piloto) e a turma da Candangolândia sumia porque a data vem partida («1 6 /02/2027»). Dias escritos «– TER – QUI E SEX» já não ficam no nome do curso.
+- Conferido: a leitura de 15/12 dá o mesmo resultado antes e depois; a V.7 dá 138 turmas, igual ao número de pares de datas do PDF.

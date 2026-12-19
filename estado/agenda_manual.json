@@ -569,6 +569,22 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-19: criado na conversa (ronda de programas com ajuda de custo). Exemplo de 2026: https://www2.ifal.edu.br/o-ifal/extensao/editais/arquivos/2026/EDITALIFAL2026DISCENTESPRONATEC.pdf"
+  },
+  {
+   "data": "2027-02-15",
+   "titulo": "Guia «Ajuda para estudar»: Bolsa Estudo de Goiás em 2027?",
+   "tarefa": "A Lei nº 21.162/2021 de Goiás prevê o Bolsa Estudo só até dezembro de 2026. Ver em goias.gov.br/educacao se o programa continua em 2027 (lei ou decreto novo, valor e condições). Se continuar, acrescentar Goiás à seção «No seu estado» do guia (conteudo/guias_programas.json, id ajuda-para-estudar) com a fonte oficial; se não, nada a fazer.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-19: criado na conversa; Goiás ficou fora da seção por falta de prova para 2027."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Guia «Ajuda para estudar»: página oficial do EDUTEC (RJ)",
+   "tarefa": "O EDUTEC do Governo do RJ (R$ 400 por mês e R$ 1.000 ao concluir, para alunos de cursos técnicos do Senai, Senac e Faetec com a Seeduc) ficou fora do guia porque só havia notícias. Procurar a página oficial ou o decreto no Diário Oficial (Seeduc RJ). Achando, acrescentar o Rio de Janeiro à seção «No seu estado» com essa fonte; e ver se as páginas dos cursos técnicos do Senac RJ e da Faetec já dizem a ajuda (coluna «Ajuda de custo ou transporte»).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-19: criado na conversa; decisão do responsável de tirar o RJ até haver prova oficial."
   }
  ]
 }

@@ -360,15 +360,41 @@
     {
      "titulo": "Pé-de-Meia: dinheiro para quem faz o ensino médio na escola pública",
      "texto": [
-      "O Pé-de-Meia, do Ministério da Educação, paga um valor a estudantes do ensino médio público de famílias com baixa renda. Não é preciso se inscrever: o MEC usa os dados da escola e do CadÚnico, e a Caixa abre uma conta no nome do estudante."
+      "O Pé-de-Meia, do Ministério da Educação, paga um valor a estudantes do ensino médio público de famílias com baixa renda. Não é preciso se inscrever: o MEC usa os dados da escola e do CadÚnico, e a Caixa abre uma conta no nome do estudante.",
+      "Quem tem direito: estudantes de 14 a 24 anos no ensino médio regular, ou de 19 a 24 anos na EJA, de famílias inscritas no CadÚnico com renda de até meio salário mínimo por pessoa, e com CPF regular."
      ],
-     "itens": [
-      "Quem tem direito: estudantes de 14 a 24 anos no ensino médio regular, ou de 19 a 24 anos na EJA, de famílias inscritas no CadÚnico com renda de até meio salário mínimo por pessoa, e com CPF regular.",
-      "R$ 200 por ano pela matrícula.",
-      "R$ 200 por mês, em nove parcelas, para quem tem pelo menos 80% de presença nas aulas. Na EJA, R$ 225 por mês, em oito parcelas.",
-      "R$ 1.000 por ano concluído com aprovação. Esse valor fica guardado e só pode ser retirado depois de terminar o ensino médio.",
-      "R$ 200 para quem está no 3.º ano e faz o Enem.",
-      "Onde acompanhar: na página do Pé-de-Meia do MEC, no botão «Consulta Pé-de-Meia», com a conta gov.br. Quem tem menos de 18 anos precisa que um responsável dê o consentimento no aplicativo Caixa Tem para usar o dinheiro."
+     "tabela": {
+      "cabecalho": [
+       "Por quê",
+       "Quanto",
+       "Quando pode sacar"
+      ],
+      "linhas": [
+       [
+        "Matrícula no início do ano",
+        "R$ 200 por ano",
+        "Logo que o dinheiro cai"
+       ],
+       [
+        "Presença de pelo menos 80% nas aulas do mês",
+        "R$ 200 por mês, em 9 parcelas. Na EJA, R$ 225 por mês, em 8 parcelas",
+        "Logo que o dinheiro cai"
+       ],
+       [
+        "Aprovação no fim de cada ano",
+        "R$ 1.000 por ano",
+        "Só depois de terminar o ensino médio"
+       ],
+       [
+        "Fazer o Enem no 3.º ano",
+        "R$ 200, uma vez",
+        "Só depois de terminar o ensino médio"
+       ]
+      ]
+     },
+     "texto_depois": [
+      "Onde acompanhar: na página do Pé-de-Meia do MEC, no botão «Consulta Pé-de-Meia», com a conta gov.br. Quem tem menos de 18 anos precisa que um responsável dê o consentimento no aplicativo Caixa Tem para usar o dinheiro.",
+      "Fontes: [quem tem direito (MEC)](https://www.gov.br/mec/pt-br/centrais-de-conteudo/publicacoes/institucionais/documentos/flyer-pdm.pdf), [valores (Agência Gov/MEC)](https://agenciagov.ebc.com.br/noticias/202410/saiba-como-o-pe-de-meia-e-financiado) e [consulta pelo gov.br](https://www.gov.br/pt-br/servicos/consultar-elegibilidade-para-o-programa-pe-de-meia)."
      ]
     },
     {
@@ -379,6 +405,9 @@
      ],
      "itens": [
       "Cada universidade ou instituto abre o seu próprio edital, com os valores e os prazos. Procure o setor de assistência estudantil do campus logo depois da matrícula."
+     ],
+     "texto_depois": [
+      "Fonte: [Lei nº 14.914/2024, da Política Nacional de Assistência Estudantil](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14914.htm) (artigos 5.º, 6.º, 8.º e 10)."
      ]
     },
     {
@@ -389,6 +418,9 @@
       "Quem tem inscrição ativa no CadÚnico. Um cadastro desatualizado pode fazer o pedido ser negado.",
       "Quem participa do Pé-de-Meia.",
       "O pedido é feito na Página do Participante do Enem, com a conta gov.br, num prazo próprio (em 2026, foi em abril). Ter a isenção não é estar inscrito: a inscrição no Enem é feita depois, noutro prazo."
+     ],
+     "texto_depois": [
+      "Fonte: [Agência Brasil, com as regras do Inep para 2026](https://agenciabrasil.ebc.com.br/educacao/noticia/2026-04/prazo-para-isencao-de-taxa-do-enem-2026-termina-nesta-quinta-feira/)."
      ]
     },
     {
@@ -399,6 +431,9 @@
      ],
      "itens": [
       "A inscrição é gratuita e feita só na página oficial do ProUni (acessounico.mec.gov.br/prouni), com a conta gov.br. Para o 1.º semestre, costuma ser no fim de janeiro; as datas saem na página oficial."
+     ],
+     "texto_depois": [
+      "Fontes: [como funciona a seleção (Agência Gov/MEC)](https://agenciagov.ebc.com.br/noticias/202501/prouni-entenda-como-funciona-a-selecao) e [página oficial do ProUni](https://acessounico.mec.gov.br/prouni)."
      ]
     },
     {
@@ -410,6 +445,49 @@
       "Em cada ônibus, trem ou barco convencional entre estados, há duas vagas gratuitas e duas com 50% de desconto para quem tem a ID Jovem. Pode ajudar a chegar a um curso, a uma prova ou a uma matrícula noutro estado.",
       "Dá meia-entrada em cinemas, teatros, shows e eventos esportivos, e dispensa a taxa da carteira de estudante.",
       "Emite-se no aplicativo ID Jovem ou em idjovem.juventude.gov.br. O documento tem validade: depois, é preciso emitir de novo."
+     ],
+     "texto_depois": [
+      "Fonte: [gov.br, Obter a carteira de Identidade Jovem](https://www.gov.br/pt-br/servicos/obter-a-carteira-de-identidade-jovem)."
+     ]
+    },
+    {
+     "titulo": "No seu estado",
+     "texto": [
+      "Alguns estados têm programas próprios, que se somam aos federais. Aqui só entram os que não escolhem por nota. Se o seu estado não aparece, não achamos um programa estadual desse tipo; o Pé-de-Meia vale em todo o Brasil."
+     ],
+     "blocos": [
+      {
+       "titulo": "Alagoas: Cartão Escola 10",
+       "texto": "Para quem está no ensino médio ou na EJA Modular da rede estadual e tem pelo menos 90% de frequência. R$ 100 por mês (R$ 150 no tempo integral) e R$ 2.000 ao concluir o ensino médio. [Página do programa](https://escola10.educacao.al.gov.br/)."
+      },
+      {
+       "titulo": "Bahia: Bolsa Presença",
+       "texto": "Para famílias no CadÚnico, em pobreza ou extrema pobreza, com estudante na rede estadual que frequenta as aulas. R$ 150 por mês por família, mais R$ 50 a partir do segundo estudante. [Governo da Bahia](https://www.ba.gov.br/educacao/noticias/2024-11/945/mais-de-400-mil-estudantes-baianos-sao-beneficiados-com-programas-de-apoio)."
+      },
+      {
+       "titulo": "Espírito Santo: Assistência estudantil do Senac ES",
+       "texto": "Auxílio para alunos dos cursos de qualificação do Programa Senac de Gratuidade, por edital. [Edital do Senac ES](https://es.senac.br/assets/docs/perten-ser/Edital-Assistência-Estudantil0012026.pdf)."
+      },
+      {
+       "titulo": "Maranhão: Cartão Transporte Universitário",
+       "texto": "Ajuda para o transporte de estudantes de baixa renda que estudam numa cidade diferente da que moram (ensino superior e IEMA; na Grande São Luís, também o ensino médio). R$ 400 na Grande São Luís e até R$ 800 no interior. As vagas são sorteadas entre os inscritos. [Página do programa](https://transporteuniversitario.juventude.ma.gov.br/)."
+      },
+      {
+       "titulo": "Mato Grosso do Sul: MS Supera",
+       "texto": "Para quem tem baixa renda, está no CadÚnico, mora no estado há mais de dois anos e faz curso técnico de nível médio (de 18 meses ou 800 horas, no mínimo) ou faculdade. Um salário mínimo por mês. As inscrições costumam ser em março. [Regras do programa](https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/02/Publicacao-MS-Supera.pdf)."
+      },
+      {
+       "titulo": "Minas Gerais: Trilhas de Futuro",
+       "texto": "Cursos técnicos gratuitos com R$ 20 por dia de aula para alimentação e transporte, para quem tem a frequência pedida. [Página do programa](https://www.trilhasdefuturo.mg.gov.br/)."
+      },
+      {
+       "titulo": "Pernambuco: Pix Tênis",
+       "texto": "R$ 150 por ano para todos os estudantes da rede estadual comprarem o tênis do uniforme. [Decreto](https://legis.alepe.pe.gov.br/texto.aspx?id=83834)."
+      },
+      {
+       "titulo": "Rio Grande do Sul: Todo Jovem na Escola",
+       "texto": "Para quem está no ensino médio da rede estadual (até 21 anos; na EJA, até 29), no CadÚnico com renda de até R$ 660 por pessoa e com 75% de presença. R$ 150 por mês (R$ 225 no tempo integral e no técnico integrado), mais ajuda para material escolar e uma poupança por aprovação. Não é preciso se inscrever. [Governo do RS](https://estado.rs.gov.br/governo-do-estado-paga-mais-de-r-12-milhoes-em-bolsas-estudantis-do-todo-jovem-na-escola)."
+      }
      ]
     },
     {
@@ -466,6 +544,38 @@
     {
      "nome": "gov.br: Obter a carteira de Identidade Jovem (ID Jovem)",
      "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-identidade-jovem"
+    },
+    {
+     "nome": "Governo de Alagoas: Cartão Escola 10",
+     "url": "https://escola10.educacao.al.gov.br/"
+    },
+    {
+     "nome": "Governo da Bahia: Bolsa Presença",
+     "url": "https://www.ba.gov.br/educacao/noticias/2024-11/945/mais-de-400-mil-estudantes-baianos-sao-beneficiados-com-programas-de-apoio"
+    },
+    {
+     "nome": "Senac ES: edital de assistência estudantil",
+     "url": "https://es.senac.br/assets/docs/perten-ser/Edital-Assistência-Estudantil0012026.pdf"
+    },
+    {
+     "nome": "Governo do Maranhão: Cartão Transporte Universitário",
+     "url": "https://transporteuniversitario.juventude.ma.gov.br/"
+    },
+    {
+     "nome": "Governo de Mato Grosso do Sul: MS Supera",
+     "url": "https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/02/Publicacao-MS-Supera.pdf"
+    },
+    {
+     "nome": "Governo de Minas Gerais: Trilhas de Futuro",
+     "url": "https://www.trilhasdefuturo.mg.gov.br/"
+    },
+    {
+     "nome": "Assembleia de Pernambuco: decreto do Pix Tênis",
+     "url": "https://legis.alepe.pe.gov.br/texto.aspx?id=83834"
+    },
+    {
+     "nome": "Governo do RS: Todo Jovem na Escola",
+     "url": "https://estado.rs.gov.br/governo-do-estado-paga-mais-de-r-12-milhoes-em-bolsas-estudantis-do-todo-jovem-na-escola"
     }
    ]
   }

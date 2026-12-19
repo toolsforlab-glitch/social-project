@@ -105,8 +105,21 @@ def pagina_programa(g, temas, outros):
         partes.append(f"<h2>{e(s['titulo'])}</h2>")
         for p in s.get("texto", []):
             partes.append(f"<p>{com_links(p)}</p>")
+        # «tabela» (19/12/2026, pedido do responsável: valores do Pé-de-Meia em tabela); no celular cada linha vira um
+        # bloco, com o nome da coluna antes de cada valor (data-l)
+        if s.get("tabela"):
+            cab = s["tabela"]["cabecalho"]
+            partes.append('<table class="tabela-guia"><thead><tr>' + "".join(f'<th scope="col">{e(c)}</th>' for c in cab)
+                          + "</tr></thead><tbody>" + "".join(
+                              "<tr>" + "".join(f'<td data-l="{e(cab[i])}">{com_links(v)}</td>' for i, v in enumerate(linha))
+                              + "</tr>" for linha in s["tabela"]["linhas"]) + "</tbody></table>")
         if s.get("itens"):
             partes.append("<ul>" + "".join(f"<li>{com_links(i)}</li>" for i in s["itens"]) + "</ul>")
+        for p in s.get("texto_depois", []):  # parágrafos depois da tabela ou da lista
+            partes.append(f'<p class="discreto">{com_links(p)}</p>' if p.startswith("Fonte") else f"<p>{com_links(p)}</p>")
+        # «blocos» (19/12/2026, pedido do responsável): itens longos, um por estado, cada um com o seu título, separados
+        for b in s.get("blocos", []):
+            partes.append(f'<h3 class="bloco-guia">{e(b["titulo"])}</h3><p>{com_links(b["texto"])}</p>')
         if s.get("botao"):  # um botão para uma busca do site (ex.: cursos com ajuda de custo)
             b = s["botao"]
             if re.fullmatch(r"[a-z0-9-]+\.html(?:\?[a-z_]+=[a-z0-9_,-]+(?:&[a-z_]+=[a-z0-9_,-]+)*)?", b.get("url", "")):

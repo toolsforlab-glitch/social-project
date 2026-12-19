@@ -23,6 +23,11 @@ import re
 import paginas_lugar as pl
 
 MAX_ITENS = 40
+# o ícone clássico de feed (laranja, ponto e dois arcos), desenhado aqui; decorativo, o texto ao lado diz o que é
+ICONE_RSS = ('<svg class="icone-rss" viewBox="0 0 16 16" width="22" height="22" aria-hidden="true" focusable="false">'
+             '<rect width="16" height="16" rx="3" fill="#E8730C"/><circle cx="4.3" cy="11.7" r="1.6" fill="#fff"/>'
+             '<path d="M2.7 6.9a6.4 6.4 0 0 1 6.4 6.4h2.1A8.5 8.5 0 0 0 2.7 4.8z" fill="#fff"/>'
+             '<path d="M2.7 2.7a10.6 10.6 0 0 1 10.6 10.6h2A12.6 12.6 0 0 0 2.7.7z" fill="#fff"/></svg>')
 PASTA = "feeds"
 _DIAS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 _MESES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -168,14 +173,15 @@ def bloco_pagina(feitos, cfg):
     form += f'<script type="application/json" id="feed-contas">{{{contas}}}</script>\n'
     def li(chave, rot):
         return f'<li><a href="{PASTA}/{chave}.xml">{e(rot)}</a></li>'
-    lista = ('<details class="feeds-todos"><summary>Ver todos os endereços por estado e por tema</summary>\n'
+    lista = ('<section class="feeds-todos" aria-labelledby="lista-feeds">\n'
+             f'<h2 id="lista-feeds" class="titulo-feed">{ICONE_RSS}Lista de feeds</h2>\n'
              "<h3>Por lugar, todos os temas</h3><ul>"
              + li("brasil", "Todo o Brasil") + li("online", "Só on-line")
              + "".join(li(s, n) for s, n in estados) + "</ul>\n"
              "<h3>Por tema, todo o Brasil</h3><ul>"
              + "".join(li(f"brasil_{t}", r) for t, r in temas) + "</ul>\n"
-             "<p>Para um tema num estado, troque no endereço: <code>" + e(url_site + PASTA) + "/sp_tecnologia.xml</code> "
-             "(sigla do estado e tema). Use o formulário acima para não errar.</p></details>\n")
+             "<p>Para um tema num estado, use a escolha «Onde» e «Tema» acima, que monta o endereço certo "
+             "(por exemplo, <code>" + e(url_site + PASTA) + "/sp_tecnologia.xml</code>).</p></section>\n")
     return form + lista
 
 

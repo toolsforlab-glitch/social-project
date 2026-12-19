@@ -1100,6 +1100,12 @@ def main():
         texto_feeds = f.read()
     with open(pagina_feeds, "w", encoding="utf-8") as f:
         f.write(texto_feeds.replace("<!--FEEDS-->", feeds.bloco_pagina(feitos, cfg)))
+    for pag in ("feeds.html", "encaminhar.html"):  # ícone de feed (19/12/2026, pedido do responsável)
+        caminho_pag = os.path.join(docs, pag)
+        with open(caminho_pag, encoding="utf-8") as f:
+            texto_pag = f.read()
+        with open(caminho_pag, "w", encoding="utf-8") as f:
+            f.write(texto_pag.replace("<!--ICONE_RSS-->", feeds.ICONE_RSS))
     print(f"Feeds RSS: {len(feitos)}.")
     paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias, datas_cursos, nome=cfg["nome"])
     gravar_robots_llms(docs, url_site, nome)

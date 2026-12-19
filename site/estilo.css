@@ -609,6 +609,11 @@ html.cursos-com-escolha #cursos-entrada { display: none; }
 .feed-resultado label { display: block; font-weight: 700; margin-bottom: .3rem; }
 .feed-resultado input { width: 100%; max-width: 44rem; font: inherit; padding: .5rem .6rem; border: 1px solid rgba(20, 45, 104, .45); border-radius: 6px; background: #fff; }
 .feed-resultado .kit-acoes { margin: .8rem 0 .3rem; }
-.feeds-todos { margin: 1.5rem 0; }
+.feeds-todos { margin: 2rem 0 1.5rem; }
+.titulo-feed { display: flex; align-items: center; gap: .55rem; }
+.titulo-feed .icone-rss { flex: none; }
+h1.titulo-feed .icone-rss { width: 1.6rem; height: 1.6rem; }
+.destaque-feed { display: flex; gap: .75rem; align-items: flex-start; background: #FFF4E8; border-left: 4px solid #E8730C; border-radius: 6px; padding: .85rem 1rem; margin: 1rem 0 1.5rem; }
+.destaque-feed .icone-rss { flex: none; margin-top: .15rem; }
 .feeds-todos ul { columns: 2 14rem; padding-left: 1.2rem; }
 @media (min-width: 48rem) { #feed-escolha { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 44rem; } }

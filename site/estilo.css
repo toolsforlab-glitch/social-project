@@ -190,6 +190,12 @@ select:disabled { background-color: #eef0f4; color: var(--tinta-suave); cursor: 
 .onde-titulo { margin: 0 0 .3rem; font-weight: 700; color: var(--anil); }
 .onde ul { margin: 0; padding: 0; list-style: none; }
 .onde li + li { margin-top: .6rem; }
+/* Separação entre turmas e entre locais de inscrição (pedido do responsável, 19/12/2026: no celular não se via onde
+   acabava uma turma e começava a outra, e o botão parecia da turma de baixo). Uma linha e mais espaço entre itens,
+   e o nome da unidade maior, como título de cada turma. Só os itens da lista principal (> li), não os requisitos. */
+.onde > ul > li + li, .turmas-estaticas > li + li, .turmas-ficha > li + li {
+  border-top: 1px solid rgba(20, 45, 104, .28); margin-top: 1rem; padding-top: 1rem; }
+.onde > ul > li > strong:first-child, .turmas-estaticas > li > strong:first-child { font-size: 1.12rem; line-height: 1.35; }
 
 .resultado { margin: .6rem 0 0; font-weight: 700; }
 .resultado.bom { color: var(--folha); }

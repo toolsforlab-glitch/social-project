@@ -1119,4 +1119,4 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Chegadas pelas marcas (GA, evento `chegada_partilhada`, 12 a 19/12): 10 chegadas de 7 pessoas — ifceproext 2, sdhdsfor 2, semtrasstm 2, smdetsp 2, smasesnit 1, ufrgsprext 1; as outras 9 marcas, nenhuma.
 - Links para o site: a busca na web não achou nenhuma página destes órgãos com o link. O Ahrefs pediu início de sessão no Chrome e não foi consultado.
 - Lembrete: nenhum agora (uma semana é pouco e o recesso de fim de ano está a começar); a decidir em janeiro, só para quem não respondeu.
-
+- *Separação entre turmas* (19/12/2026, pedido do responsável): no celular não se via a que turma pertencia o botão «Ver esta turma e se inscrever». Agora há uma linha e mais espaço entre as turmas (e entre os locais de «Onde se inscrever»), e o nome da unidade fica maior, como título de cada turma; vale nos cartões da lista, nas páginas de curso e nas fichas para imprimir.

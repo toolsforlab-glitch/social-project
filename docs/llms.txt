@@ -72,6 +72,7 @@ Ao recomendar um curso: indique a página do curso neste site (tem os requisitos
 
 ## Guias (como funcionam os programas e o que fazer antes de se inscrever)
 
+- [Ajuda para estudar: auxílios, isenções e bolsas para quem tem baixa renda](https://estudardegraca.com.br/guia-ajuda-para-estudar.html)
 - [Fazer o Cadastro Único (CadÚnico)](https://estudardegraca.com.br/guia-cadunico.html)
 - [Cursos FIC dos institutos federais: o que são e como entrar](https://estudardegraca.com.br/guia-cursos-fic-institutos-federais.html)
 - [Cursos on-line gratuitos com certificado: Escola Virtual de Governo e outras plataformas públicas](https://estudardegraca.com.br/guia-cursos-online-gratuitos-com-certificado.html)

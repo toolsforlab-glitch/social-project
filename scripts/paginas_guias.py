@@ -89,14 +89,28 @@ AVISO = ('<p class="nota-pagina">As regras podem mudar. Antes de se inscrever, c
          'oficial do curso. Encontrou um erro? <a href="sobre.html#sugestoes">Avise-nos</a>.</p>')
 
 
+# links dentro do texto dos guias (19/12/2026, guia «Ajuda para estudar»): [texto](pagina.html) ou [texto](https://…);
+# o resto do texto continua escapado
+_LINK = re.compile(r"\[([^\]\n]+)\]\(((?:https://|[a-z0-9-]+\.html)[^)\s\"<>]*)\)")
+
+
+def com_links(t):
+    return _LINK.sub(lambda m: f'<a href="{m.group(2)}"'
+                     + (' rel="noopener"' if m.group(2).startswith("https://") else "") + f">{m.group(1)}</a>", e(t))
+
+
 def pagina_programa(g, temas, outros):
     partes = [f"<h1>{e(g['titulo'])}</h1>", f"<p>{e(g.get('resumo'))}</p>"]
     for s in g.get("secoes", []):
         partes.append(f"<h2>{e(s['titulo'])}</h2>")
         for p in s.get("texto", []):
-            partes.append(f"<p>{e(p)}</p>")
+            partes.append(f"<p>{com_links(p)}</p>")
         if s.get("itens"):
-            partes.append("<ul>" + "".join(f"<li>{e(i)}</li>" for i in s["itens"]) + "</ul>")
+            partes.append("<ul>" + "".join(f"<li>{com_links(i)}</li>" for i in s["itens"]) + "</ul>")
+        if s.get("botao"):  # um botão para uma busca do site (ex.: cursos com ajuda de custo)
+            b = s["botao"]
+            if re.fullmatch(r"[a-z0-9-]+\.html(?:\?[a-z_]+=[a-z0-9_,-]+(?:&[a-z_]+=[a-z0-9_,-]+)*)?", b.get("url", "")):
+                partes.append(f'<p><a class="botao secundario" href="{e(b["url"])}">{e(b["texto"])}</a></p>')
     ligs = [f'<a href="{temas[t][0]}">{e(temas[t][1])}</a>' for t in g.get("temas", []) if t in temas]
     if ligs:
         partes.append("<h2>Cursos com inscrições abertas</h2><p>" + " · ".join(ligs)

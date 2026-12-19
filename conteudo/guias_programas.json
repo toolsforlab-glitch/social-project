@@ -338,6 +338,136 @@
    "estado": "Publicado",
    "verificado_em": "2026-11-30",
    "revisto_por": "Claude (conferido com as fontes listadas)"
+  },
+  {
+   "id": "ajuda-para-estudar",
+   "titulo": "Ajuda para estudar: auxílios, isenções e bolsas para quem tem baixa renda",
+   "resumo": "Além do curso gratuito, há programas públicos que pagam um valor a quem estuda, dispensam taxas ou dão passagem e meia-entrada. Veja quais são, quem tem direito e onde pedir. Quase todos usam o CadÚnico.",
+   "temas": [
+    "escola",
+    "profissao"
+   ],
+   "estado": "Publicado",
+   "verificado_em": "2026-12-19",
+   "revisto_por": "Claude (conferido com as fontes listadas); aprovado pelo responsável a 19/12/2026",
+   "secoes": [
+    {
+     "titulo": "Antes de tudo: o CadÚnico",
+     "texto": [
+      "Quase todos os programas desta página usam o Cadastro Único (CadÚnico) para saber quem tem baixa renda. Se a sua família ainda não tem cadastro, ou se ele não foi atualizado nos últimos dois anos, procure o CRAS da sua cidade antes de pedir qualquer um deles. Veja [como fazer o CadÚnico](guia-cadunico.html)."
+     ]
+    },
+    {
+     "titulo": "Pé-de-Meia: dinheiro para quem faz o ensino médio na escola pública",
+     "texto": [
+      "O Pé-de-Meia, do Ministério da Educação, paga um valor a estudantes do ensino médio público de famílias com baixa renda. Não é preciso se inscrever: o MEC usa os dados da escola e do CadÚnico, e a Caixa abre uma conta no nome do estudante."
+     ],
+     "itens": [
+      "Quem tem direito: estudantes de 14 a 24 anos no ensino médio regular, ou de 19 a 24 anos na EJA, de famílias inscritas no CadÚnico com renda de até meio salário mínimo por pessoa, e com CPF regular.",
+      "R$ 200 por ano pela matrícula.",
+      "R$ 200 por mês, em nove parcelas, para quem tem pelo menos 80% de presença nas aulas. Na EJA, R$ 225 por mês, em oito parcelas.",
+      "R$ 1.000 por ano concluído com aprovação. Esse valor fica guardado e só pode ser retirado depois de terminar o ensino médio.",
+      "R$ 200 para quem está no 3.º ano e faz o Enem.",
+      "Onde acompanhar: na página do Pé-de-Meia do MEC, no botão «Consulta Pé-de-Meia», com a conta gov.br. Quem tem menos de 18 anos precisa que um responsável dê o consentimento no aplicativo Caixa Tem para usar o dinheiro."
+     ]
+    },
+    {
+     "titulo": "Auxílios nas universidades e nos institutos federais",
+     "texto": [
+      "Quem faz curso presencial numa universidade federal ou num instituto federal pode pedir auxílio estudantil, pela Política Nacional de Assistência Estudantil (Lei nº 14.914/2024). O auxílio pode ser para moradia, alimentação, transporte, inclusão digital, creche ou pré-escola para os filhos, entre outros.",
+      "Têm prioridade quem estudou em escola pública e quem tem renda familiar de até um salário mínimo por pessoa. Há também a Bolsa Permanência, para a graduação presencial e para os cursos técnicos de nível médio da rede federal, para quem tem renda de até um salário mínimo por pessoa."
+     ],
+     "itens": [
+      "Cada universidade ou instituto abre o seu próprio edital, com os valores e os prazos. Procure o setor de assistência estudantil do campus logo depois da matrícula."
+     ]
+    },
+    {
+     "titulo": "Fazer o Enem sem pagar a taxa",
+     "itens": [
+      "Quem está no último ano do ensino médio em escola pública.",
+      "Quem fez todo o ensino médio em escola pública, ou como bolsista integral em escola particular, e tem renda de até um salário mínimo e meio por pessoa.",
+      "Quem tem inscrição ativa no CadÚnico. Um cadastro desatualizado pode fazer o pedido ser negado.",
+      "Quem participa do Pé-de-Meia.",
+      "O pedido é feito na Página do Participante do Enem, com a conta gov.br, num prazo próprio (em 2026, foi em abril). Ter a isenção não é estar inscrito: a inscrição no Enem é feita depois, noutro prazo."
+     ]
+    },
+    {
+     "titulo": "ProUni: faculdade particular sem pagar mensalidade",
+     "texto": [
+      "O ProUni, do Ministério da Educação, dá bolsas em faculdades particulares a quem ainda não tem curso superior. A bolsa integral cobre toda a mensalidade e é para quem tem renda familiar de até um salário mínimo e meio por pessoa. A bolsa parcial cobre metade, e o estudante paga a outra metade.",
+      "A escolha é pela nota do Enem: é preciso ter média de pelo menos 450 pontos e nota acima de zero na redação, e ter feito o ensino médio em escola pública ou como bolsista em escola particular, entre outros casos previstos no edital."
+     ],
+     "itens": [
+      "A inscrição é gratuita e feita só na página oficial do ProUni (acessounico.mec.gov.br/prouni), com a conta gov.br. Para o 1.º semestre, costuma ser no fim de janeiro; as datas saem na página oficial."
+     ]
+    },
+    {
+     "titulo": "ID Jovem: viagem entre estados e meia-entrada",
+     "texto": [
+      "A Identidade Jovem (ID Jovem) é um documento gratuito para jovens de 15 a 29 anos de famílias com renda de até dois salários mínimos e com o CadÚnico atualizado nos últimos 24 meses. Não é preciso ser estudante."
+     ],
+     "itens": [
+      "Em cada ônibus, trem ou barco convencional entre estados, há duas vagas gratuitas e duas com 50% de desconto para quem tem a ID Jovem. Pode ajudar a chegar a um curso, a uma prova ou a uma matrícula noutro estado.",
+      "Dá meia-entrada em cinemas, teatros, shows e eventos esportivos, e dispensa a taxa da carteira de estudante.",
+      "Emite-se no aplicativo ID Jovem ou em idjovem.juventude.gov.br. O documento tem validade: depois, é preciso emitir de novo."
+     ]
+    },
+    {
+     "titulo": "Cursos deste site que pagam ajuda de custo",
+     "texto": [
+      "Alguns cursos gratuitos também pagam bolsa-auxílio, transporte ou lanche a quem frequenta. No site, esses cursos têm a etiqueta da ajuda, e logo abaixo aparece a frase da página oficial, com as condições."
+     ],
+     "botao": {
+      "texto": "Ver os cursos com ajuda de custo",
+      "url": "cursos.html?facilita=ajuda"
+     }
+    },
+    {
+     "titulo": "Cuidado com cobranças e golpes",
+     "itens": [
+      "A inscrição nestes programas é gratuita. Desconfie de quem cobra para inscrever, promete vaga garantida ou pede a senha da sua conta gov.br.",
+      "Muitos sites que oferecem «bolsas de estudo» em faculdades particulares dão desconto na mensalidade, e não curso gratuito. Leia com atenção quanto vai pagar antes de se cadastrar."
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Ministério da Educação: Pé-de-Meia (folheto, quem tem direito)",
+     "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/publicacoes/institucionais/documentos/flyer-pdm.pdf"
+    },
+    {
+     "nome": "Ministério da Educação: Pé-de-Meia (folheto, a conta é aberta automaticamente)",
+     "url": "https://www.gov.br/mec/pt-br/pe-de-meia/folder.pdf"
+    },
+    {
+     "nome": "gov.br: Consultar elegibilidade para o programa Pé-de-Meia",
+     "url": "https://www.gov.br/pt-br/servicos/consultar-elegibilidade-para-o-programa-pe-de-meia"
+    },
+    {
+     "nome": "Agência Gov (MEC): valores dos incentivos do Pé-de-Meia",
+     "url": "https://agenciagov.ebc.com.br/noticias/202410/saiba-como-o-pe-de-meia-e-financiado"
+    },
+    {
+     "nome": "IFRS Campus Ibirubá: orientações sobre o Pé-de-Meia (conta na Caixa e consentimento do responsável)",
+     "url": "https://ifrs.edu.br/ibiruba/wp-content/uploads/sites/4/2025/06/Pe-de-Meia.pdf"
+    },
+    {
+     "nome": "Lei nº 14.914/2024: Política Nacional de Assistência Estudantil",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14914.htm"
+    },
+    {
+     "nome": "Agência Brasil: quem tem direito à isenção da taxa do Enem 2026",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-04/prazo-para-isencao-de-taxa-do-enem-2026-termina-nesta-quinta-feira/"
+    },
+    {
+     "nome": "Agência Gov (MEC): como funciona a seleção do ProUni",
+     "url": "https://agenciagov.ebc.com.br/noticias/202501/prouni-entenda-como-funciona-a-selecao"
+    },
+    {
+     "nome": "gov.br: Obter a carteira de Identidade Jovem (ID Jovem)",
+     "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-identidade-jovem"
+    }
+   ]
   }
  ]
 }

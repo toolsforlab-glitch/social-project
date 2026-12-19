@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270110-850880333@cursos-gratuitos
+UID:20270110-416796730@cursos-gratuitos
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Último dia de inscrição: Informática Windows e Office Fundamental
-DESCRIPTION:Senac Candangolândia\, Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.df.senac.br/programa-de-bolsas/#t-3b7873c7
-URL:https://www.df.senac.br/programa-de-bolsas/#t-3b7873c7
+DESCRIPTION:Senac Candangolândia\, Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.df.senac.br/programa-de-bolsas/#t-5285421f
+URL:https://www.df.senac.br/programa-de-bolsas/#t-5285421f
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

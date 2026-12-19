@@ -207,6 +207,26 @@ def gerar(montar, docs, guias_planilha, temas, nome_site, url_site=""):
     return gravados
 
 
+def destaque_antes():
+    """Topo de antes.html (19/12/2026, pedido do responsável: o guia «Ajuda para estudar» estava escondido na linha de
+    links do fim da página): o guia de auxílios em destaque e, a seguir, os outros guias em páginas próprias."""
+    programas = guias_programas()
+    if not programas:
+        return ""
+    ajuda = [g for g in programas if g["id"] == "ajuda-para-estudar"]
+    outros = [g for g in programas if g["id"] != "ajuda-para-estudar"]
+    partes = []
+    if ajuda:
+        partes.append(f'<p class="destaque-ajuda"><strong><a href="{ficheiro("ajuda-para-estudar")}">Ajuda para estudar</a></strong>: '
+                      "auxílios, isenções e bolsas para quem tem baixa renda, como o Pé-de-Meia, o ProUni, o Enem sem "
+                      "pagar a taxa e programas dos estados.</p>")
+    if outros:
+        partes.append('<p class="discreto">Outros guias: ' + " · ".join(
+            f'<a href="{ficheiro(g["id"])}">{e(g["titulo"].split(":")[0])}</a>' for g in outros)
+            + f' · <a href="{INDICE}">todos os guias</a>.</p>')
+    return "\n".join(partes)
+
+
 def lista_estatica_antes(guias_planilha):
     """Links escritos no HTML de antes.html, para quem não corre JavaScript."""
     programas = guias_programas()

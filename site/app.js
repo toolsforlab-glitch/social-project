@@ -1994,15 +1994,15 @@
           var curto = ligar(meios.length < 2 ? meios[0]
             : meios.some(function (m) { return /,|\se\s/.test(m); }) ? meios.join(" / ")  // «Administração / Manutenção e Suporte em Informática»
             : meios.slice(0, -1).join(", ") + " e " + meios[meios.length - 1]);
-          if (curto.length > 170) curto = ligar(meios.slice(0, 2).join(", ") + " e mais " + (meios.length - 2));
-          juntos = esc(curto); resumido = true;
+          // longo demais: não se escolhem dois nomes para o título (davam destaque a cursos ao acaso); fica o título geral
+          if (curto.length <= 170) { juntos = esc(curto); resumido = true; }
         }
       }
       var titulo = bases.length === 1 || resumido || (bases.length <= 3 && juntos.length <= 110)
         ? juntos + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "")
-        // muitos cursos diferentes: os dois primeiros nomes e quantos mais («Eletricista, Soldador e mais 10 cursos — Bragança»)
-        : (function (dois) { return dois.join(dois.some(function (n) { return /,|\se\s|\s[–—]\s/.test(n); }) ? " / " : ", "); })(
-            nomes.slice().sort(function (a, b) { return a.length - b.length; }).slice(0, 2)) + " e mais " + (bases.length - 2) + " cursos" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
+        // muitos cursos diferentes: título geral, sem nomes (pedido do responsável, 19/12/2026: «Padeiro, Comprador e mais 78
+        // cursos» parecia dar destaque a dois cursos; eram só os dois nomes mais curtos). Os nomes ficam na lista do bloco.
+        : bases.length + " cursos com a mesma inscrição" + (ondeT || turmasT ? " — " + [ondeT, turmasT].filter(Boolean).join(", ") : "");
       var titulos = bases;
       var lista = cs.map(function (x) {
         // 12/12/2026 (M8 revista): a cidade só aparece por curso quando o bloco tem mais de uma

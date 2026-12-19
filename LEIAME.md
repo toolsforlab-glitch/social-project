@@ -30,7 +30,7 @@ Procedimento para cursos novos: `verificar.py` classifica o destino de cada curs
 
 | Aba | Para quê |
 |---|---|
-| Cursos | Todos os cursos. A coluna **Estado** decide o que aparece no site. «O que falta confirmar» é nota interna; o que deve aparecer em destaque na página do curso vai em **«Aviso no site»** (coluna BB, desde 8/12/2026) |
+| Cursos | Todos os cursos. A coluna **Estado** decide o que aparece no site. «O que falta confirmar» é nota interna; o que deve aparecer em destaque na página do curso vai em **«Aviso no site»** (coluna BE, desde 8/12/2026). A coluna **«Para estudar por conta própria»** (BF, desde 18/12/2026) = sim põe a linha no bloco da regra F11, fora da lista principal |
 | Pendências para verificar | Problemas que uma pessoa tem de ver, abertos pelas rotinas, pelos vigias e pela auditoria do site (regra T1) |
 | Divulgação | Instituições e portais contatados, com datas de envio e respostas (regra T28) |
 | Notícias | Antiga lista de notícias do setor social; já não é usada (as notícias saíram do site a 29/11/2026) |
@@ -74,6 +74,8 @@ O site fica em `docs/` (GitHub Pages). O servidor da busca por frase fica em `wo
 - **Salvar esta busca**: guarda a busca no aparelho e, na volta, mostra quantos cursos novos apareceram.
 - **Antes de se inscrever** (página `antes.html`; a aba da planilha continua «Antes de começar»): guias para tirar o CPF, criar e subir a conta gov.br, fazer o CadÚnico e entender o Jovem Aprendiz, ligados aos cursos que os exigem.
 - **Como apoiar** (página `apoiar.html`): Pix e a seção para instituições sem fins lucrativos que queiram apoiar (REGRAS M29).
+- **Para estudar por conta própria** (REGRAS F11): no fim da busca, quando o tema ou a palavra combinam, aparecem aulas em vídeo e exercícios gratuitos, sem inscrição nem certificado (Khan Academy e playlists da Univesp). Somem quando se pede certificado gratuito.
+- **Acessibilidade** (REGRAS M33): página `acessibilidade.html` com a declaração WCAG 2.2 AA e o selo do W3C no rodapé.
 - **Onde se inscrever:** endereço, horário de matrículas e o que levar, da unidade mais próxima.
 - **Botão que leva ao curso, não a uma lista:** cada curso aponta para a sua página própria (`paginas.py`, coluna "Página do curso"). No Senac PSG, cada curso mostra as turmas abertas, cada uma com a sua página e o prazo de inscrição (`turmas.py`, aba "Turmas").
 

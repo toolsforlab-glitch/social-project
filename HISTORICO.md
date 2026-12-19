@@ -1079,3 +1079,9 @@ A auditoria completa do retrato de 8/12 (3.804 páginas) confirmou: nenhuma pág
 - Acessibilidade: «Tradução em Libras» e «Vídeos com Libras» passaram a contar como «Com intérprete de Libras».
 - Pendências que reabriam todo dia: Usinas da Paz (C-0de6327f) passou a «Oculto»; o Lab 365 do SENAI SC fica de olho.
 - Correção no mesmo dia: nas páginas próprias dos cursos, a frase «Sobre as vagas / Sobre acessibilidade, a fonte diz: …» perdia o «s» final (ex.: «Legendas em Portuguê»), por um erro na expressão que tira o ponto final (cartao_curso.py). A busca (app.js) já estava certa. O texto «Para se inscrever, é preciso entrar com uma conta…» das trilhas e de 2 cursos da USP foi corrigido na planilha.
+
+## 19/12/2026 — Housekeeping depois das tarefas de sexta
+- REGRAS.md revisto: F4 (posts de redes sociais são só pistas), F10 arrumada por plataforma (UFSCar, UFES, Fiocruz, UNA-SUS, Lúmina, USP, UEMA, TIC em Trilhas e o que ficou fora), F11 com o critério «temas que não envelhecem depressa», I4 (pré-requisitos autodeclarados do TIC em Trilhas), T26 (eventos de clique do GA, um nome por caminho) e M33 nova (acessibilidade WCAG 2.2 AA autodeclarada). Lista de verificação de um curso novo: F1–F11 e o formato da conta no «Destino do link».
+- ROTINAS.md: linha «On-line, todo o Brasil» com as fontes novas (1.328 cursos on-line a 19/12) e mapa dos scripts regerado (`tic_trilhas.py`, `qualifica_pr.py`).
+- LEIAME: colunas BE «Aviso no site» e BF «Para estudar por conta própria»; bloco F11 e página de acessibilidade em «O que o site faz».
+- Tarefa 15 da sexta (influenciadores de educação no Instagram, 18/12): 15 contatos na aba «Divulgação» (10 perfis do Instagram e 5 canais do YouTube), só na planilha privada. Por decisão do responsável, as mensagens saem a 5/01/2027, na volta das férias (lembrete agendado), e é ele que as envia.

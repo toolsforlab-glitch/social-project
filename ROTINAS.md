@@ -76,7 +76,7 @@ Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, com
 | **Rio de Janeiro** (104) | EJA da rede estadual (C-7c164d46; Matrícula Fácil 2027, 1.ª fase até 04/12; a Seeduc recusa o GitHub) · Senac RJ, cartão geral do PSG (C-16e96bdf; 45 cursos por unidade em 11 cidades a 5/12; à mão, o site recusa o GitHub, tarefa do navegador) · Senac RJ + Governo do Estado (PROPAG), técnicos subsequentes (C-65877a6d; Chrome, `senac_rj_navegador.py`, diário, desde 4/12: prazo, início, cidades e contagem automáticos; 11 turmas a começar a 07/12; a concomitante fechou a 30/10) · Firjan SENAI, turma a turma do edital de qualificação profissional (`firjan_senai.py`, código, desde 30/11; ~450 turmas, 11.260 vagas, ordem de inscrição; desde 4/12 lê as colunas pela posição e manda para Rever os nomes com endereço ou cortados, regra T29) · Qualificação Setorial da Firjan fica fora (prioridade a indicados por sindicatos) · FAETEC: a oferta vista tinha entrevista · a fazer: EJA da Prefeitura do Rio (abre em janeiro; lembrete a 11/01/2027), IFRJ, IFF, CEFET/RJ |
 | **Minas Gerais, Espírito Santo** (187 e 0) | Prefeitura de Uberlândia, Centros Profissionalizantes (Chrome, `uberlandia_navegador.py`, diário, desde 2/12) · Prefeitura de Contagem (notícias oficiais) · Juiz de Fora e FUNDEC (Chrome, pendentes de VPN) · Prefeitura de BH, PMQER (vigia dos informativos mensais; 4 cursos à mão a 28/11) · Programa Autonomia e Renda Petrobras, SENAI Betim · VixCursos de Vitória (`vixcursos.py`, código, desde 28/11) · Senar MG, agenda de cursos programados (`senar_mg.py`, código, desde 29/11; regra I10) · Locais ligados a 27/11 · Trilhas de Futuro fechou a 10/11 · SENAI Betim (Petrobras) sem forma de seleção · EJA de MG: vagas remanescentes de 21/01 a 03/02/2027 · vistos a 28/11 sem nada aberto que se prove: Senac MG (API do PSG com 0 cursos; na tarefa do navegador), CEETs (seleção por notas, fora), Qualificar ES, IF Sudeste MG, IFSULDEMINAS (taxa), IFES · Senac ES, turmas do PSG do catálogo de cursos gratuitos (`senac_es.py`, código, desde 5/12; só turmas «PSG» com preço 0,00; turmas «MISTO» e cursos para crianças ficam de fora) · SENAI ES, comunicados de vagas da Gratuidade Regimental (`senai_es.py`, código, desde 30/11; lembrete do comunicado FIC 2027/1 a 18/12) · SENAI MG sem gratuidade aberta · +IFMG e MOOC do CPS lidos todos os dias por `moodle_abertos.py` (desde 28/11) · a fazer: EJA do ES e de MG em janeiro (lembrete a 12/01/2027) |
 | **Paraná, Santa Catarina, Rio Grande do Sul** (210, 129 e 56) | Senac PR, turmas do PSG turma a turma (Chrome, `senac_pr_navegador.py`, diário, desde 2/12; com diagnóstico de páginas que falham) · Guia Curitiba, cursos e oficinas gratuitos da Prefeitura (Chrome, `guia_curitiba_navegador.py`, diário, desde 2/12) · Prefeitura de Canoas (notícias oficiais) · IFRS Campus Porto Alegre e Campus Restinga, cursos de extensão e FIC (notícias oficiais, API dos sites dos câmpus, desde 9/12) · Governo do RS, últimas notícias (RS Qualificação Recomeçar, Carretas do Saber; notícias oficiais, desde 5/12) · Prefeitura de Caxias do Sul (notícias no Chrome: o GitHub não chega ao site; desde 5/12) · Locais ligados a 28/11 (aba Locais, `cursos.py`, `semanal.py`; 7 pesquisas semanais e sites de confiança por estado) · Senac RS, PSG (`senac_rs.py`, código: «Consulta Vagas») · Senar SC, agenda de treinamentos (`senar_sc.py`, código, desde 29/11; regra I10) · Senar PR, catálogo com as próximas turmas (`senar_pr.py`, código, desde 29/11; regra I10) · Senar RS, agenda (no Chrome uma vez por semana: `scripts/navegador/senar_rs.js` + `senar_navegador.py`, desde 29/11) · Senac SC, turmas «Curso Gratuito» do PSG (`senac_sc.py`, código; integrados entram desde 29/11; cursos com «Comprovante de Conhecimento Específico» entram desde 29/11, com aviso) · Senac PR, técnicos PSG 2027/1 (à mão no Chrome, editais 003 e 004/2026; tarefa do navegador) · SENAI SC, editais de gratuidade (`senai_sc.py`, código; turma aberta só nas inscrições do público em geral) · SENAI PR (nada aberto; técnicos e Qualifica Paraná no vigia) · SENAI RS (nada aberto com datas; tarefa do navegador) · EJA estadual PR (até 11/12) e RS (2.ª chamada 13/12 a 06/01) · técnicos subsequentes estaduais de SC (remanescentes 3 a 8/12) · IFSC Proeja/FIC Caçador (até 16/02/2027) · IFRS: Moodle aberto com spam escondido (pendência; vigia semanal `vigiar_spam.py` de todos os sites dos cursos) · IFC técnicos subsequentes 2027/1 (16 cursos, sorteio a 18/12) · Sesi PR Nova EJA · Sesi RS Prepara+ · a fazer: FIC por câmpus em IFPR, IFSC, IFC, IFRS, IFSul, IF Farroupilha, EJA (SESI SEJA PRO+ em SC) · Prefeitura de Porto Alegre, Programa Trajetórias (prefeitura.poa.br/trajetorias, com Senac-RS e SENAI-RS, bolsa-auxílio e vale-transporte; à mão a 12/12: 2 cartões gerais «Por abrir», inscrições de 4 a 25/01/2027) |
-| **On-line, todo o Brasil** (984) | Escola Virtual de Governo, Fundação Bradesco, FGV, Escola do Trabalhador 4.0, Aprenda Mais, Sebrae (resumo) · Senar Play, 209 cursos para quem trabalha no campo (`senar_play.py`, código, desde 28/11; regra I10) · Moodle do IFRS, cursos abertos (`ifrs_moodle.py`, desde 29/11; 28 cursos) · TIC em Trilhas, 81 trilhas de tecnologia do MCTI Futuro (`tic_trilhas.py`, código, desde 19/12; lista pública em JSON) · catálogos sob demanda (`catalogo.py`) · pesquisa semanal (`cursos.py`, Claude) |
+| **On-line, todo o Brasil** (1328, a 19/12/2026) | Escola Virtual de Governo, Fundação Bradesco, FGV, Escola do Trabalhador 4.0, Aprenda Mais, Sebrae (resumo) · Senar Play, 209 cursos para quem trabalha no campo (`senar_play.py`, código, desde 28/11; regra I10) · Moodle do IFRS, cursos abertos (`ifrs_moodle.py`, desde 29/11; 28 cursos) · TIC em Trilhas, 81 trilhas de tecnologia do MCTI Futuro (`tic_trilhas.py`, código, desde 19/12; lista pública em JSON) · catálogos sob demanda (`catalogo.py`) · pesquisa semanal (`cursos.py`, Claude) · Grandes empresas de tecnologia, 15 cursos (IBM, Cisco, Oracle; à mão, regra F9, 18/12) · PUCRS Online 24 e Uninter 7 (à mão, 18/12) · Universidades e programas públicos, à mão (regra F10, 18/12): UFSCar 86, UFES 17, Fiocruz 14, UNA-SUS 11, UFRGS Lúmina 18 (links das edições 2027 em janeiro), USP Apolo 3, UEMA Eskada 14 (só abre do Brasil) · Para estudar por conta própria (regra F11, fora da lista principal): Khan Academy 12 e 2 playlists da Univesp no YouTube (à mão, 18/12) |
 
 Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (Claude).
 
@@ -108,7 +108,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (68)
+### Rotinas do GitHub (70)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -147,6 +147,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `oxetech.py` | Cursos do dia |  | Turmas presenciais do OxeTech Lab (Governo de Alagoas, Secretaria da Ciência, Tecnologia e Inovação), lidas da lista pública do site oficial, sem Claude. |
 | `parceiros.py` | Cursos do dia, Semana | sim | Propostas de cursos enviadas por organizações parceiras. |
 | `qualifica_pg.py` | Cursos do dia |  | Cursos do Qualifica PG (Prefeitura de Praia Grande, Secretaria de Assuntos Institucionais – Seai), sem Claude. |
+| `qualifica_pr.py` | Cursos do dia |  | Qualifica Paraná (SENAI PR e Governo do Paraná; cursos gratuitos nas Escolas Móveis), lido da lista pública, sem Claude (15/12/2026). |
 | `qualifica_sp.py` | Cursos do dia |  | Cursos do Qualifica SP (Governo do Estado de São Paulo, Secretaria de Desenvolvimento Econômico), lidos da busca pública do Portal Trampolim, sem Claude. |
 | `salvador_tpe.py` | Cursos do dia |  | Turmas presenciais do Treinar para Empregar (Prefeitura de Salvador, Semdec/SIMM), lidas da lista pública do site do programa, sem Claude (23/11/2026). |
 | `sebrae.py` | Cursos do dia | sim | Cursos on-line gratuitos do Sebrae (loja.sebrae.com.br), lidos do catálogo oficial, com prova por código. |
@@ -170,10 +171,10 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senai_sc.py` | Cursos do dia |  | Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina, lidas por código, sem Claude (28/11/2026). |
 | `senar_mg.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Minas, lidos da «Agenda de Cursos Programados» oficial, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `senar_play.py` | Cursos do dia |  | Cursos on-line gratuitos do Senar Play (EaD do Serviço Nacional de Aprendizagem Rural), sem Claude (28/11/2026). |
-| `tic_trilhas.py` | Cursos do dia |  | Trilhas on-line gratuitas do TIC em Trilhas (MCTI Futuro, Softex), sem Claude (19/12/2026). |
 | `senar_pr.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Paraná, lidos do catálogo oficial com as próximas turmas, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `senar_sc.py` | Cursos do dia |  | Cursos presenciais gratuitos do Senar Santa Catarina (Formação Profissional Rural e Promoção Social), lidos da agenda oficial de treinamentos, sem Claude… |
 | `testar_site.js` | Cursos do dia, Semana, Site |  | Teste do site antes de publicar (26/11/2026): abre docs/cursos.html num navegador simulado (jsdom), com os dados |
+| `tic_trilhas.py` | Cursos do dia |  | Trilhas on-line gratuitas do TIC em Trilhas (MCTI Futuro, coordenação da Softex), sem Claude (19/12/2026). |
 | `turmas.py` | Cursos do dia, Semana, Site |  | Turmas dos cursos, lidas diretamente das páginas oficiais, sem Claude. |
 | `verificar.py` | Cursos do dia, Semana | sim | Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito e escreve o passo a passo de inscrição em linguagem simples. |
 | `verificar_organizacoes.py` | Semana, Site |  | Verificação das organizações e unidades de inscrição, sem Claude. |
@@ -223,7 +224,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
 | `paginas_guias.py` | usado por construir_site.py, paginas_cursos.py, paginas_lugar.py |  | Páginas fixas dos guias (30/11/2026, regra M21 do REGRAS.md). |
-| `paginas_lugar.py` | usado por auditar_site.py, cobertura.py, construir_site.py, paginas_cursos.py |  | Páginas fixas por lugar, para buscadores e assistentes de IA (pedido do responsável, 29/11/2026). |
+| `paginas_lugar.py` | usado por auditar_site.py, cobertura.py, construir_site.py, paginas_cursos.py… |  | Páginas fixas por lugar, para buscadores e assistentes de IA (pedido do responsável, 29/11/2026). |
 | `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
 
@@ -231,11 +232,11 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 | Lista | Quantas |
 |---|---|
-| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 133 |
-| Vigias (`vigiar.py`, lista `VIGIAS`) | 53 |
+| Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 135 |
+| Vigias (`vigiar.py`, lista `VIGIAS`) | 52 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 78 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 81 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 29 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 46 |
 
 <!-- mapa:fim -->

@@ -144,8 +144,9 @@ def curso_novo(c, hoje, gratuito):
             f"vagas: «Vagas ofertadas:{c['vagas_turno']} por turno» ({API})" if c["vagas_turno"] else "",
             f"duração: «courseWorkload {c['ch']}» ({API})" if c["ch"] else "",
             f"cidade: «courseCity {c['cidade']}» ({API})"]
+    # o ID leva a cidade: as Escolas Móveis mudam de cidade e a turma fica com o mesmo link (19/12/2026)
     return {
-        "ID": id_curso(c["link"], c["nome"]), "Estado": "Publicado" if gratuito else "Rever", "Título": c["nome"][:200],
+        "ID": id_curso(c["link"], f"{c['nome']}|{c['cidade']}"), "Estado": "Publicado" if gratuito else "Rever", "Título": c["nome"][:200],
         "Entidade": ENTIDADE, "Link": c["link"], "Local": "BR-PR", "Modalidade": "presencial", "País": "BR",
         "Região": "Paraná", "Cidade": c["cidade"], "Descrição": descricao[:900], "Origem da descrição": "Resumo",
         "Necessidades": "profissao, emprego", "Perfis": "todos", "Condição de acesso": "",

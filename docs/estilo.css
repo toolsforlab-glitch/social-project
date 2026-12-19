@@ -617,3 +617,5 @@ h1.titulo-feed .icone-rss { width: 1.6rem; height: 1.6rem; }
 .destaque-feed .icone-rss { flex: none; margin-top: .15rem; }
 .feeds-todos ul { columns: 2 14rem; padding-left: 1.2rem; }
 @media (min-width: 48rem) { #feed-escolha { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 44rem; } }
+/* ícones nos botões (19/12/2026, regra de ícones e referências visuais) */
+.botao .icone-botao { vertical-align: -.25em; margin-right: .45rem; flex: none; }

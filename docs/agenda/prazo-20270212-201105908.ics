@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270212-201105908@cursos-gratuitos
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrição: Urban Jungle: jardinagem para interiores
+DESCRIPTION:Senac Lapa Tito\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-urban-jungle-jardinagem-para-interiores#turma-9900398557
+URL:https://www.sp.senac.br/cursos-livres/curso-de-urban-jungle-jardinagem-para-interiores#turma-9900398557
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Urban Jungle: jardinagem para interiores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

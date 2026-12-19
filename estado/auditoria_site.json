@@ -2,15 +2,7 @@
  "data": "2026-12-19",
  "paginas": 5725,
  "cursos_abertos": 3330,
- "graves": {
-  "cidade de curso sem localização": [
-   "GO «Campos Lindos» em C-4cd72d42 Informática básica",
-   "GO «Campos Lindos» em C-df1ee841 Maquiador",
-   "GO «Campos Lindos» em C-e65ee223 Informática intermediária i",
-   "GO «Campos Lindos» em C-e7523f82 Corte e costura",
-   "GO «Campos Lindos» em C-ee468270 Informática intermediária i"
-  ]
- },
+ "graves": {},
  "avisos": {
   "palavra de Portugal num texto do site": [
    "guia-ajuda-para-estudar.html: «noutro» em «…to: a inscrição no enem é feita depois, noutro prazo. fonte: agência brasil, com…»"

@@ -113,6 +113,8 @@ def ler_edital(url):
         return _cache[url]
     dados = baixar(url, timeout=90)
     texto, ocr = texto_pdf(dados), False
+    if os.path.exists(DIAGNOSTICO):
+        print(f"  [diag] {url} -> {len(dados)} bytes, início {dados[:12]!r}, texto {len(texto)} car.")
     if len(texto.strip()) < 3000 or not re.search(r"gratuit", texto, re.I):
         alt = texto_ocr(dados)
         if len(alt.strip()) > len(texto.strip()) or (re.search(r"gratuit", alt, re.I) and not re.search(r"gratuit", texto, re.I)):

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270303-56795903@cursos-gratuitos
-DTSTAMP:20270303T000000Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
+UID:20270228-56795903@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
 SUMMARY:Último dia de inscrição: Cozinha Vegetariana
 DESCRIPTION:Senac Tatuapé Serra de Bragança\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cozinha-vegetariana#turma-9900405026
 URL:https://www.sp.senac.br/cursos-livres/curso-de-cozinha-vegetariana#turma-9900405026

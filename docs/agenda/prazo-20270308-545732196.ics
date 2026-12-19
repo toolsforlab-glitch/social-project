@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270302-545732196@cursos-gratuitos
-DTSTAMP:20270302T000000Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
+UID:20270308-545732196@cursos-gratuitos
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
 SUMMARY:Último dia de inscrição: Formação Básica em Confeitaria
 DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-formacao-basica-em-confeitaria#turma-9900392293
 URL:https://www.sp.senac.br/cursos-livres/curso-de-formacao-basica-em-confeitaria#turma-9900392293

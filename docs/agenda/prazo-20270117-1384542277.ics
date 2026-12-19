@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270126-1384542277@cursos-gratuitos
-DTSTAMP:20270126T000000Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+UID:20270117-1384542277@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 SUMMARY:Último dia de inscrição: Inteligência Artificial com Excel
 DESCRIPTION:Senac Santana\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-com-excel#turma-9900395333
 URL:https://www.sp.senac.br/cursos-livres/curso-de-inteligencia-artificial-com-excel#turma-9900395333

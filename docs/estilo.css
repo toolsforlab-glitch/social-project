@@ -68,6 +68,18 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 .6rem; }
 h1 { font-size: clamp(1.6rem, 4.5vw, 2.1rem); color: var(--anil); }
 h2 { font-size: 1.55rem; margin-top: 2.6rem; }
 h3 { font-size: 1.2rem; }
+h3.bloco-guia { font-size: 1.1rem; margin: 1.6rem 0 .3rem; }  /* guias: um bloco por estado (19/12/2026) */
+/* guias: tabela de valores (19/12/2026); no celular cada linha vira um bloco com o nome da coluna */
+.tabela-guia { width: 100%; border-collapse: collapse; margin: .8rem 0 1.2rem; font-size: 1rem; }
+.tabela-guia th, .tabela-guia td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid var(--pedra); }
+.tabela-guia th { background: var(--anil-claro); color: var(--anil-escuro); font-weight: 700; }
+@media (max-width: 600px) {
+  .tabela-guia thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabela-guia tr { display: block; padding: .6rem 0; border-bottom: 1px solid var(--pedra); }
+  .tabela-guia td { display: block; border: 0; padding: .15rem 0; }
+  .tabela-guia td::before { content: attr(data-l) ": "; font-weight: 700; color: var(--tinta-suave); }
+}
+
 p { margin: 0 0 1rem; max-width: 40em; }
 .discreto { color: var(--tinta-suave); font-size: 1rem; }
 

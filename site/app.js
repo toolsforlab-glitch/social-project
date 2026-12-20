@@ -1841,6 +1841,14 @@
         if (c.matricula) factos.push("Se for aprovado: matrícula " + esc(c.matricula));
         (c.turnos || []).forEach(function (t) { if (TURNO[t]) factos.push(t === "Noite" ? marca("local", TURNO[t], "facilita:noite") : TURNO[t]); });
       }
+      // com turmas: o turno vem das turmas que o cartão mostra (19/12/2026: «Bombeiro Civil» em Campinas à noite não tinha a
+      // etiqueta «À noite», que antes só saía do turno informado para o curso inteiro)
+      if (temTurmas) {
+        var turnosVistos = turmas.map(turnoDaTurma);
+        ["Manhã", "Tarde", "Noite"].forEach(function (t) {
+          if (turnosVistos.indexOf(t) >= 0) factos.push(t === "Noite" ? marca("local", TURNO[t], "facilita:noite") : TURNO[t]);
+        });
+      }
       (c.etiquetas || []).forEach(function (e) { factos.push(marca("publico", e.texto, "marca:pub:" + e.texto)); });
       (c.acessibilidade || []).forEach(function (e) { factos.push(marca("acessivel", e.texto, "marca:acc:" + e.texto)); });
       // ajuda de custo (6/12/2026): a etiqueta diz só o tipo de ajuda; a frase da fonte vai em «condicoes», por baixo

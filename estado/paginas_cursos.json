@@ -30107,7 +30107,7 @@
 "emprego"
 ],
 "titulo": "Fevereiro 2027 - Escola de Gastronomia Social Casa Culpi",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fevereiro-2027-moinho-anaconda-c-e7edeeb4.html": {
 "cidades": [
@@ -30123,7 +30123,7 @@
 "emprego"
 ],
 "titulo": "Fevereiro 2027 - Moinho Anaconda",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fibras-flexiveis-pecas-utilitarias-e-decorativas-c-dac42585.html": {
 "cidades": [
@@ -43512,6 +43512,36 @@
 ],
 "titulo": "Manutenção de Micros",
 "ultimo": "2026-12-18"
+},
+"curso-manutencao-de-motocicleta-c-1c2817b3.html": {
+"cidades": [
+"Goiânia"
+],
+"desde": "2026-12-20",
+"entidade": "Governo de Goiás – Secretaria de Estado da Retomada, com o Senai Goiás (MotoGP Social)",
+"id": "C-1c2817b3",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao"
+],
+"titulo": "Manutenção de Motocicleta",
+"ultimo": "2026-12-20"
+},
+"curso-manutencao-de-motocicletas-de-alto-desempenho-c-73a9ac1e.html": {
+"cidades": [
+"Goiânia"
+],
+"desde": "2026-12-20",
+"entidade": "Governo de Goiás – Secretaria de Estado da Retomada, com o Senai Goiás (MotoGP Social)",
+"id": "C-73a9ac1e",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao"
+],
+"titulo": "Manutenção de Motocicletas de Alto Desempenho",
+"ultimo": "2026-12-20"
 },
 "curso-manutencao-de-motores-nauticos-c-02cc9a92.html": {
 "cidades": [
@@ -63841,6 +63871,21 @@
 "tecnologia"
 ],
 "titulo": "Sistema de Injeção e Ignição Eletrônica",
+"ultimo": "2026-12-20"
+},
+"curso-sistema-de-injecao-eletronica-de-motocicleta-c-2ea75f1b.html": {
+"cidades": [
+"Goiânia"
+],
+"desde": "2026-12-20",
+"entidade": "Governo de Goiás – Secretaria de Estado da Retomada, com o Senai Goiás (MotoGP Social)",
+"id": "C-2ea75f1b",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao"
+],
+"titulo": "Sistema de Injeção Eletrônica de Motocicleta",
 "ultimo": "2026-12-20"
 },
 "curso-sistema-de-integracao-lavoura-pecuaria-floresta-ilpf-c-494e408b.html": {

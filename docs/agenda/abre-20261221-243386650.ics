@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261221-243386650@cursos-gratuitos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Abre a inscrição: Manutenção de Motocicleta
+DESCRIPTION:Goiânia. A inscrição abre hoje. Confirme na página oficial: https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/
+URL:https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/
+END:VEVENT
+END:VCALENDAR

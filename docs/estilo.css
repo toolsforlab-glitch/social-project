@@ -687,7 +687,7 @@ button.ouvir::before { --ic: var(--i-som); }
 /* ===== fim dos ícones ===== */
 
 /* Cor de destaque (regra 60-30-10, 20/12/2026, escolha do responsável: laranja queimado). Só nos botões de ação
-   principal, a que leva à inscrição (inscrever-se, página oficial, edital; «Buscar» fica azul): é a única cor quente cheia do site e não se usa em avisos.
+   principal, a que leva à inscrição (inscrever-se, página oficial, edital) e as ações finais de «Para quem encaminha» (imprimir, copiar para o WhatsApp, copiar o link); «Buscar» fica azul: é a única cor quente cheia do site e não se usa em avisos.
    Texto branco sobre o laranja: 5,7:1; laranja contra o fundo: 5,5:1; foco do teclado em azul. */
 .botao.acao { background: #b4400e; color: #fff; border: 2px solid #b4400e; }
 .botao.acao:hover { background: #933409; border-color: #933409; color: #fff; }

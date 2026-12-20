@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-1284726699@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Contador de Histórias
+DESCRIPTION:Senac São Bernardo do Campo\, São Bernardo do Campo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-contador-de-historias#turma-9900406297
+URL:https://www.sp.senac.br/cursos-livres/curso-de-contador-de-historias#turma-9900406297
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Contador de Histórias
+END:VALARM
+END:VEVENT
+END:VCALENDAR

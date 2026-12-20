@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270309-746382697@cursos-gratuitos
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Último dia de inscrição: Python I - fundamentos
+DESCRIPTION:Senac Francisco Matarazzo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-python-i-fundamentos#turma-9900394353
+URL:https://www.sp.senac.br/cursos-livres/curso-de-python-i-fundamentos#turma-9900394353
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Python I - fundamentos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270304-635231376@cursos-gratuitos
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Último dia de inscrição: Básico em Cachaça: degustação\, harmonização e serviço
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-basico-em-cachaca-degustacao-harmonizacao-e-servico#turma-9900392447
+URL:https://www.sp.senac.br/cursos-livres/curso-de-basico-em-cachaca-degustacao-harmonizacao-e-servico#turma-9900392447
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Básico em Cachaça: degustação\, harmonização e serviço
+END:VALARM
+END:VEVENT
+END:VCALENDAR

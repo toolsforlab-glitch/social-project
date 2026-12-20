@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-849307657@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Formação de Barista: métodos de preparo de cafés
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-metodos-de-preparo-de-cafes#turma-9900392676
+URL:https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-metodos-de-preparo-de-cafes#turma-9900392676
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formação de Barista: métodos de preparo de cafés
+END:VALARM
+END:VEVENT
+END:VCALENDAR

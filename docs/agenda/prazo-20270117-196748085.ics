@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-196748085@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Último dia de inscrição: Ferramentas de Planejamento e Gestão Empresarial
+DESCRIPTION:Senac Limeira\, Limeira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-ferramentas-de-planejamento-e-gestao-empresarial#turma-9900407365
+URL:https://www.sp.senac.br/cursos-livres/curso-de-ferramentas-de-planejamento-e-gestao-empresarial#turma-9900407365
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ferramentas de Planejamento e Gestão Empresarial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

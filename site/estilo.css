@@ -375,8 +375,6 @@ p.avisar a { color: var(--tinta-suave); }
 .filtros-caixa > summary { list-style: none; cursor: pointer; display: inline-block; font-weight: 700; color: var(--anil);
   border: 2px solid var(--anil); border-radius: var(--raio); padding: .6rem 1.2rem; margin-bottom: 1rem; }
 .filtros-caixa > summary::-webkit-details-marker { display: none; }
-.filtros-caixa > summary::before { content: "▸ "; }
-.filtros-caixa[open] > summary::before { content: "▾ "; }
 @media (min-width: 64rem) { .filtros-caixa > summary { display: none; } }
 /* Celular com a lista à vista (1/12/2026): a caixa vira uma «orelha» fixa no rodapé; aberta, é uma folha por cima da lista */
 .filtros-rodape { display: none; }
@@ -642,6 +640,8 @@ h1.titulo-feed .icone-rss { width: 1.6rem; height: 1.6rem; }
   --i-lua: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z%22/%3E%3C/svg%3E");
   --i-som: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 9v6h4l5 4V5L8 9z%22/%3E%3Cpath d=%22M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12%22/%3E%3C/svg%3E");
   --i-marcador: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M6 3h12v18l-6-4-6 4z%22/%3E%3C/svg%3E");
+  --i-mais: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2210%22/%3E%3Cpath d=%22M12 7.5v9M7.5 12h9%22/%3E%3C/svg%3E");
+  --i-menos: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2210%22/%3E%3Cpath d=%22M7.5 12h9%22/%3E%3C/svg%3E");
 }
 [data-filtro="onde:online"]::before,
 [data-filtro^="onde:BR-"]::before,
@@ -682,7 +682,11 @@ a.lembrar::before { --ic: var(--i-calendario); }
 button.ouvir::before { --ic: var(--i-som); }
 #cursos-salvar-busca::before { --ic: var(--i-marcador); }
 .opcao[aria-pressed="true"] .ic { display: none; }
-@media (forced-colors: active) { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before, #cursos-salvar-busca::before { forced-color-adjust: none; background-color: CanvasText; } }
+main details > summary { list-style: none; cursor: pointer; }
+main details > summary::-webkit-details-marker { display: none; }
+main details > summary::before { content: ""; --ic: var(--i-mais); display: inline-block; width: 1.1em; height: 1.1em; margin-right: .45em; vertical-align: -.2em; flex: none; background-color: currentColor; -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat; }
+main details[open] > summary::before { --ic: var(--i-menos); }
+@media (forced-colors: active) { .ic, main details > summary::before, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before, #cursos-salvar-busca::before { forced-color-adjust: none; background-color: CanvasText; } }
 @media print { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before { display: none !important; } }
 /* ===== fim dos ícones ===== */
 

@@ -21,6 +21,8 @@ I = {
  "lua": '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
  "som": '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
  "marcador": '<path d="M6 3h12v18l-6-4-6 4z"/>',
+ "mais": '<circle cx="12" cy="12" r="10"/><path d="M12 7.5v9M7.5 12h9"/>',
+ "menos": '<circle cx="12" cy="12" r="10"/><path d="M7.5 12h9"/>',
 }
 def uri(d):
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" '
@@ -52,7 +54,12 @@ regras = [('[data-filtro="onde:online"]::before', "notebook"), ('[data-filtro^="
           ("a.lembrar::before", "calendario"), ("button.ouvir::before", "som"), ("#cursos-salvar-busca::before", "marcador")]
 out += [f"{s} {{ --ic: var(--i-{i}); }}" for s, i in regras]
 out.append(".opcao[aria-pressed=\"true\"] .ic { display: none; }")
-out.append("@media (forced-colors: active) { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before, #cursos-salvar-busca::before { forced-color-adjust: none; background-color: CanvasText; } }")
+# «+» e «−» para abrir e fechar detalhes (20/12/2026, pedido do responsável: no lugar do triângulo do navegador)
+out.append("main details > summary { list-style: none; cursor: pointer; }")
+out.append("main details > summary::-webkit-details-marker { display: none; }")
+out.append('main details > summary::before { content: ""; --ic: var(--i-mais); ' + base.replace("width: 1.15em; height: 1.15em; margin-right: .4em", "width: 1.1em; height: 1.1em; margin-right: .45em") + " }")
+out.append("main details[open] > summary::before { --ic: var(--i-menos); }")
+out.append("@media (forced-colors: active) { .ic, main details > summary::before, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before, #cursos-salvar-busca::before { forced-color-adjust: none; background-color: CanvasText; } }")
 out.append("@media print { .ic, [data-filtro]::before, span.prazo::before, a.lembrar::before, button.ouvir::before { display: none !important; } }")
 out.append("/* ===== fim dos ícones ===== */")
 print("\n".join(out))

@@ -73,7 +73,8 @@
    "https://senaimt.ind.br/noticias/6583/programa-qualifica-pedra-preta-abre-400-vagas-gratuitas-de-qualificacao-profissional-para-diversas-areas": "2026-12-05"
   },
   "Governo de Goiás (portal goias.gov.br)": {
-   "https://goias.gov.br/governo-abre-selecao-com-810-vagas-em-cursos-tecnicos-gratuitos-para-2027/": "2026-11-29"
+   "https://goias.gov.br/governo-abre-selecao-com-810-vagas-em-cursos-tecnicos-gratuitos-para-2027/": "2026-11-29",
+   "https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/": "2026-12-20"
   },
   "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {},
   "Prefeitura de Goiânia (inclui Sine Goiânia)": {
@@ -663,57 +664,63 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-15",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
-  "Prefeitura do Natal – Semtas": {
-   "desde": "2026-12-19",
-   "ultima": "2026-12-19",
+  "Prefeitura de Campo Grande – CGNotícias": {
+   "desde": "2026-12-20",
+   "ultima": "2026-12-20",
    "erro": "URLError",
-   "link": "https://natal.rn.gov.br/semtas"
+   "link": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias"
   },
-  "Prefeitura de Itabuna – notícias": {
-   "desde": "2026-12-19",
-   "ultima": "2026-12-19",
+  "Instituto Federal de Minas Gerais (IFMG) – notícias": {
+   "desde": "2026-12-20",
+   "ultima": "2026-12-20",
    "erro": "URLError",
-   "link": "https://www.itabuna.ba.gov.br/"
+   "link": "https://www.ifmg.edu.br/portal/noticias"
   },
-  "Prefeitura de Timon – notícias (RSS)": {
-   "desde": "2026-12-19",
-   "ultima": "2026-12-19",
+  "Governo do Rio Grande do Sul – últimas notícias (RS Qualificação Recomeçar, Carretas do Saber)": {
+   "desde": "2026-12-20",
+   "ultima": "2026-12-20",
    "erro": "HTTPError",
-   "link": "https://timon.ma.gov.br/feed/"
+   "link": "https://www.estado.rs.gov.br/ultimas-noticias"
+  },
+  "Prefeitura de Belo Horizonte – notícias": {
+   "desde": "2026-12-20",
+   "ultima": "2026-12-20",
+   "erro": "TimeoutError",
+   "link": "https://prefeitura.pbh.gov.br/noticias"
   }
  }
 }

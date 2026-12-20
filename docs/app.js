@@ -783,13 +783,28 @@
   }
 
   // «O que facilita para você?»: o curso passa nesta opção? (usada no filtro e para contar)
-  function passaBarreira(c, id) {
-    if (id === "noite") return turnosDe(c).indexOf("Noite") >= 0;
-    if (id === "manha") return turnosDe(c).indexOf("Manhã") >= 0;
-    if (id === "tarde") return turnosDe(c).indexOf("Tarde") >= 0;
+  // Turmas abertas de um curso nas cidades indicadas (19/12/2026, pedido do responsável): com uma cidade escolhida, os
+  // filtros que dependem da turma (turno, idade, prazo acabando) olham só as turmas dessa cidade (ou das cidades a até
+  // 50 km), as mesmas que o cartão mostra. Antes, «Campinas + À noite» trazia um curso cuja turma à noite era na capital.
+  // Sem turma nessas cidades (curso válido em todo o estado), vale o curso inteiro, como no cartão.
+  function turmasNasCidades(c, cidades) {
+    var n = function (t) { return semAcentos(t || "").replace(/[^a-z0-9]+/g, " ").trim(); };
+    var alvo = cidades.map(n);
+    var lista = turmasAtuais(c).filter(function (t) { return alvo.indexOf(n(t.cidade || (t.local && t.local.municipio) || "")) >= 0; });
+    return lista.length ? lista : null;
+  }
+  function prazoDasTurmas(turmas) {
+    return turmas.filter(function (t) { return !turmaAbreEmBreve(t); }).map(function (t) { return t.prazo; })
+      .filter(function (x) { var d = diasAte(x); return x && d !== null && d >= 0; }).sort()[0] || "";
+  }
+  function passaBarreira(c, id, turmas) {
+    var turnos = turmas ? turmas.map(turnoDaTurma).filter(Boolean) : null;
+    if (id === "noite") return (turnos || turnosDe(c)).indexOf("Noite") >= 0;
+    if (id === "manha") return (turnos || turnosDe(c)).indexOf("Manhã") >= 0;
+    if (id === "tarde") return (turnos || turnosDe(c)).indexOf("Tarde") >= 0;
     // aceita menores de 18 anos: idade mínima abaixo de 18 escrita na fonte (no curso ou numa turma aberta)
     if (id === "jovens") {
-      var idades = [c.idade_minima].concat(((c.turmas || []).length ? turmasAtuais(c) : []).map(function (t) { return t.idade_minima; }))
+      var idades = [c.idade_minima].concat((turmas || ((c.turmas || []).length ? turmasAtuais(c) : [])).map(function (t) { return t.idade_minima; }))
         .map(function (x) { return parseInt(x, 10); }).filter(function (x) { return !isNaN(x); });
       return idades.some(function (x) { return x < 18; });
     }
@@ -801,7 +816,11 @@
     // ou com acessibilidade confirmada na página oficial
     if (id === "acessivel") return !!(c.acessibilidade || []).length ||
       (c.etiquetas || []).some(function (e) { return /defici/i.test(e.texto || ""); });
-    if (id === "fecha_breve") return terminaEmBreve(c);
+    if (id === "fecha_breve") {
+      if (!turmas) return terminaEmBreve(c);
+      var n = diasAte(prazoDasTurmas(turmas));
+      return n !== null && n >= 0 && n <= DIAS_ALERTA;
+    }
     if (id === "recente") return recente(c);
     return true;
   }
@@ -1150,7 +1169,9 @@
     // região (só pela busca por frase, 9/12/2026): os cursos presenciais dos estados da região
     if (/^regiao-/.test(f.onde)) { if (onlineNacional(c) || (REGIOES[f.onde.slice(7)] || []).indexOf(String(c.local || "").slice(3)) < 0) return false; }
     else if (f.onde && f.onde !== "online" && (onlineNacional(c) || c.local !== f.onde)) return false;
-    if (!f.facilita.every(function (id) { return passaBarreira(c, id); })) return false;
+    var escopo = f.facilita.length && (c.turmas || []).length && (f.cidadesTurmas || f.cidade)
+      ? turmasNasCidades(c, f.cidadesTurmas || [f.cidade]) : null;
+    if (!f.facilita.every(function (id) { return passaBarreira(c, id, escopo); })) return false;
     if (f.marca && marcasDe(c).indexOf(f.marca) < 0) return false;
     // calendário: o curso tem de ter inscrições abertas em algum dia do período (sem período: hoje)
     if ((c.turmas || []).length) { if (!turmasAtuais(c).length) return false; }
@@ -1796,10 +1817,12 @@
       else if (formato) factos.push('<span class="atencao">' + (c.certificado === "sem certificado" ? "Sem certificado" : "Certificado não informado") + "</span>");
       // regra do projeto: gratuidade só com frase da página que diga que não há custo; sem ela, avisa-se
       if (c.gratuidade_comprovada === false) factos.push(marca("atencao", "Gratuidade por confirmar", "marca:grat-confirmar"));
-      var breve = terminaEmBreve(c);
+      // com cidade escolhida, «Últimos dias» olha o prazo das turmas que o cartão mostra (19/12/2026)
+      var prazoCartao = cidade.value && temTurmas && turmas.length ? prazoDasTurmas(turmas) : prazoProximo(c);
+      var nPrazo = diasAte(prazoCartao), breve = nPrazo !== null && nPrazo >= 0 && nPrazo <= DIAS_ALERTA;
       if (novosDesde && (c.primeiro_visto || "").slice(0, 10) > novosDesde) factos.unshift('<span class="novo">Novo desde a sua última visita</span>');
       else if (recente(c)) factos.unshift(marca("novo", "Novo!", "facilita:recente"));
-      if (breve) factos.unshift(marca("urgente", quandoTermina(prazoProximo(c)), "facilita:fecha_breve"));
+      if (breve) factos.unshift(marca("urgente", quandoTermina(prazoCartao), "facilita:fecha_breve"));
       var turmasJa = turmas.filter(function (t) { return !turmaAbreEmBreve(t); });
       var turmasBreve = turmas.filter(turmaAbreEmBreve);
       if (temTurmas && !turmasJa.length && turmasBreve.length) {
@@ -2265,6 +2288,13 @@
                 var km = kmEntre(centro, pc);
                 if (km <= 50) { perto.push({ cidade: x, km: km }); if (!melhor || km < melhor.km) melhor = { km: km, cidade: x }; }
               });
+              // os filtros de turma valem para as turmas das cidades perto (19/12/2026)
+              if (melhor && buscaAtual.facilita && buscaAtual.facilita.length) {
+                var naPerto = {};
+                for (var kp in semCidade) naPerto[kp] = semCidade[kp];
+                naPerto.cidadesTurmas = perto.map(function (x) { return x.cidade; });
+                if (!passaBusca(c, naPerto)) melhor = null;
+              }
               if (melhor) { melhor.cidades = perto; pertoDe.set(c, melhor); vizinhos.push(c); }
             });
             vizinhos.sort(function (a, b) {

@@ -456,12 +456,12 @@
    "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
   },
   {
-   "data": "2026-12-20",
+   "data": "2026-12-22",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue)."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12)."
   },
   {
    "data": "2026-12-17",
@@ -616,11 +616,12 @@
    "feito": ""
   },
   {
-   "data": "2026-12-20",
+   "data": "2026-12-27",
    "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
    "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias."
   },
   {
    "data": "2027-01-05",
@@ -635,6 +636,38 @@
    "tarefa": "Pedido do responsável (20/12/2026): em janeiro, contactar grupos, coletivos e instituições de acolhimento e orientação de pessoas em situação de risco e vulnerabilidade, como movimentos negros, organizações que atendem pessoas de baixa renda, coletivos e casas de acolhimento LGBTQIA+, redes de apoio e similares. Passos: (1) levantar entidades por estado, só com contato oficial publicado pela própria entidade (site, página oficial), e registrar na aba «Divulgação» da planilha, sem repetir quem já recebeu; (2) preparar rascunhos de e-mail ou mensagem com a página «Para quem encaminha», as fichas e os feeds RSS por estado e tema; (3) tudo fica em rascunho: nada é enviado sem o responsável. Respeitar «Não quer receber» e não pôr nomes de pessoas no repositório.",
    "precisa_do_responsavel": true,
    "feito": ""
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Goiás: cursos de motos (MotoGP Social), ver se há mais inscrições",
+   "tarefa": "O Dia D de inscrições foi a 21/12/2026, em Goiânia (C-1c2817b3, C-73a9ac1e, C-2ea75f1b; https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/). Procurar em goias.gov.br (busca «motocicleta» em /wp-json/wp/v2/posts) e no Senai Goiás se abriram outra data ou vagas que sobraram. Se sim, atualizar as datas e tirar o aviso; se não, os três ficam Encerrados pela data.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "IFCE Limoeiro do Norte: curso de cálculo de engrenagens (edital a 22/12)",
+   "tarefa": "Ler o edital em https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/ (publicação prevista para 22/12/2026, das 11h às 22h; inscrições de 28/12/2026 às 11h até 01/01/2027). Criar o curso se for aberto à comunidade, sem prova, notas nem exigência de ser estudante ou profissional da área (E3, E4). Há pendência de 20/12 do vigiar.py.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "UNA-SUS: cursos de iniciação à pesquisa clínica, decidir se entram (F10)",
+   "tarefa": "Decisão do responsável. São 4 cursos on-line gratuitos da Fiocruz Brasília na UNA-SUS (Introdução à epidemiologia clínica, 20 h, e três partes de «Elaborando um protocolo de ensaio clínico randomizado», 10 h cada). Os quatro (https://www.unasus.gov.br/cursos/curso/47050, 47047, 47048 e 47049) têm matrícula até 14/06/2027, conferida no Chrome a 20/12/2026. Respondem à busca sem resultado «pesquisa clínica», mas o público é «Profissionais que trabalham com pesquisa e profissionais que desejam iniciar estudos e pesquisas no campo da pesquisa clínica», e a F10 deixa fora os cursos de pesquisa e os clínicos especializados. Se disser que sim, criar os quatro cursos; se disser que não, marcar como feito.",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": ""
+  },
+  {
+   "data": "2027-02-10",
+   "titulo": "Gerontologia e geriatria on-line do IPGG (SP): inscrições de 2027",
+   "tarefa": "Ver se abriu a edição de 2027 do curso gratuito de gerontologia e geriatria do Instituto Paulista de Geriatria e Gerontologia (100 horas, aulas ao vivo on-line, 1.000 vagas). Em 2026 as inscrições abriram em fevereiro e foram até 31/03, na página https://inscricaoeadses.saude.sp.gov.br/inscricao/gerontologiaegeriatria-2026. Conferir gratuidade, seleção, certificado e se aceita qualquer interessado. Responde às buscas sem resultado por «gerontologia».",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
   }
  ]
 }

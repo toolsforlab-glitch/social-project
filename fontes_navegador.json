@@ -414,13 +414,13 @@
   },
   {
    "nome": "Prefeitura de Juiz de Fora (cursos gratuitos de qualificação)",
-   "url": "https://www.pjf.mg.gov.br/noticias/",
+   "url": "https://www.pjf.mg.gov.br/noticias/busca.php",
    "tipo": "noticias",
    "local": "BR-MG",
    "regiao": "Minas Gerais",
    "cidade": "Juiz de Fora",
    "entidade": "Prefeitura de Juiz de Fora",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-15: 403 no Chrome mesmo com IP do Brasil."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-15: 403 no Chrome mesmo com IP do Brasil. 2026-12-20: endereço corrigido: /noticias/ dá 403, mas /noticias/busca.php abre no Chrome e mostra as notícias recentes (nada de cursos com inscrição aberta)."
   },
   {
    "nome": "Prefeitura de João Pessoa (Sedest, Qualifica João Pessoa, Centro Cultural de Mangabeira)",
@@ -490,7 +490,7 @@
    "regiao": "Espírito Santo",
    "cidade": "Cariacica",
    "entidade": "Prefeitura de Cariacica",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: erro no Chrome com IP do Brasil."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: erro no Chrome com IP do Brasil. 2026-12-20: erro do servidor («template_noticias.php»)."
   },
   {
    "nome": "Prefeitura de Vila Velha (cursos gratuitos de qualificação)",
@@ -570,7 +570,7 @@
    "regiao": "Espírito Santo",
    "cidade": "Serra",
    "entidade": "Prefeitura da Serra",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: «Server Error» no Chrome com IP do Brasil."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: /noticias dá erro 500). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: «Server Error» no Chrome com IP do Brasil. 2026-12-20: erro 500."
   },
   {
    "nome": "Senac DF – Programa de Bolsas (PSG), oferta do trimestre",
@@ -690,7 +690,7 @@
    "regiao": "Pará",
    "cidade": "Belém",
    "entidade": "Instituto Federal do Pará (IFPA)",
-   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-16: a página inicial só mostra os menus; a lista «Inscrições abertas» não abriu por /inscricoes-abertas. 2026-12-18: a lista «Inscrições abertas» está no menu da esquerda de qualquer página; os processos FIC ficam em «Outros programas». Português para Refugiados (Belém, 08 a 10/12) e Mulheres Mil (Abaetetuba, até 04/12) já fecharam."
+   "nota": "Acrescentada a 9/12/2026 (catalogação de 29/11, sonda a partir do GitHub: não abre). Procurar «cursos gratuitos», «FIC», «qualificação», «inscrições abertas», «PSG»; criar o curso só com a página oficial de inscrição e a gratuidade escrita. 2026-12-16: a página inicial só mostra os menus; a lista «Inscrições abertas» não abriu por /inscricoes-abertas. 2026-12-18: a lista «Inscrições abertas» está no menu da esquerda de qualquer página; os processos FIC ficam em «Outros programas». Português para Refugiados (Belém, 08 a 10/12) e Mulheres Mil (Abaetetuba, até 04/12) já fecharam. 2026-12-20: só os dois processos de Santarém (já na base) e o de Português para Refugiados, encerrado."
   },
   {
    "nome": "Prefeitura de Mossoró (cursos gratuitos de qualificação)",
@@ -730,7 +730,7 @@
    "regiao": "São Paulo",
    "cidade": "São Paulo, Osasco, Diadema, São Bernardo do Campo, Santos, Iguape",
    "entidade": "Fábricas de Cultura (Secretaria da Cultura do Estado de SP)",
-   "nota": "Acrescentada a 9/12/2026 (rodada das cidades grandes: Osasco e Diadema com zero cursos). O site é montado por JavaScript (sonda a partir do GitHub: sem texto no HTML). As pré-inscrições do 1.º semestre costumam abrir na primeira semana de janeiro (em 2026: de 6 a 11/01) e as vagas remanescentes seguem até 45 dias depois do início das aulas. Na unidade, conferir a lista de cursos com idade, dias e horários; criar um curso por unidade (ou por curso, se a página da unidade listar as turmas), com a página oficial de inscrição. Há cursos para crianças: entram só os de jovens e adultos."
+   "nota": "Acrescentada a 9/12/2026 (rodada das cidades grandes: Osasco e Diadema com zero cursos). O site é montado por JavaScript (sonda a partir do GitHub: sem texto no HTML). As pré-inscrições do 1.º semestre costumam abrir na primeira semana de janeiro (em 2026: de 6 a 11/01) e as vagas remanescentes seguem até 45 dias depois do início das aulas. Na unidade, conferir a lista de cursos com idade, dias e horários; criar um curso por unidade (ou por curso, se a página da unidade listar as turmas), com a página oficial de inscrição. Há cursos para crianças: entram só os de jovens e adultos. 2026-12-20: a página inicial ainda só pede a unidade e o horário; sem inscrições anunciadas."
   },
   {
    "nome": "SENAI Acre – programação de cursos (Escola SENAI, SENAI Hub, Unidade Integrada no Juruá)",

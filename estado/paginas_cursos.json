@@ -102,7 +102,7 @@
 "emprego"
 ],
 "titulo": "5S",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-a-arte-de-fazer-festas-e-eventos-tematicos-c-4c157dc9.html": {
 "cidades": [
@@ -544,7 +544,7 @@
 "emprego"
 ],
 "titulo": "Acionamentos com Inversor de Frequência",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-acoes-de-educacao-em-saude-na-farmacia-c-6d6da2b0.html": {
 "cidades": [
@@ -821,7 +821,7 @@
 "emprego"
 ],
 "titulo": "Administração de Sistemas ServiceNow - CSA",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-administracao-de-vendas-conceitos-iniciais-c-410f33f8.html": {
 "cidades": [],
@@ -1329,7 +1329,7 @@
 "emprego"
 ],
 "titulo": "Adobe Illustrator",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-adobe-photoshop-c-1c8415e4.html": {
 "cidades": [
@@ -1345,7 +1345,7 @@
 "emprego"
 ],
 "titulo": "Adobe Photoshop",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-adobe-rush-edicao-de-videos-para-midias-sociais-c-955adbed.html": {
 "cidades": [
@@ -1956,7 +1956,7 @@
 "emprego"
 ],
 "titulo": "Ajustador mecânico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-ajustes-e-reformas-do-vestuario-c-500f0894.html": {
 "cidades": [
@@ -5377,6 +5377,7 @@
 },
 "curso-assistente-de-controle-da-qualidade-c-f53834d0.html": {
 "cidades": [
+"São Paulo",
 "Sertãozinho"
 ],
 "desde": "2026-12-02",
@@ -5389,7 +5390,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Controle da Qualidade",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-assistente-de-controle-de-qualidade-senai-df-gratuidade-regi-c-4f2dbf31.html": {
 "cidades": [
@@ -6262,7 +6263,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-assistente-de-recursos-humanos-c-7a3e1be9.html": {
 "cidades": [
@@ -6716,7 +6717,7 @@
 "emprego"
 ],
 "titulo": "Assistente Financeiro",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-assistente-financeiro-c-ef81bb06.html": {
 "cidades": [
@@ -7490,7 +7491,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D Aplicado à Construção Civil",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-autocad-2d-c-b581e618.html": {
 "cidades": [
@@ -7506,7 +7507,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-autocad-basico-c-5283ea63.html": {
 "cidades": [
@@ -7837,9 +7838,9 @@
 },
 "curso-auxiliar-administrativo-c-800eab19.html": {
 "cidades": [
+"Sertãozinho",
 "São Paulo",
-"Votuporanga",
-"Sertãozinho"
+"Votuporanga"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
@@ -7851,7 +7852,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar Administrativo",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-auxiliar-administrativo-c-a9bdb815.html": {
 "cidades": [
@@ -7900,7 +7901,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar da Qualidade em Laboratórios",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-auxiliar-de-almoxarifado-c-0310d6fc.html": {
 "cidades": [
@@ -7932,7 +7933,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Análises Clínicas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-auxiliar-de-confeitaria-c-7f1b81c4.html": {
 "cidades": [
@@ -8172,7 +8173,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-auxiliar-de-logistica-c-c73e9bd8.html": {
 "cidades": [
@@ -8291,7 +8292,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Produção",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-auxiliar-de-recursos-humanos-c-94290c7d.html": {
 "cidades": [
@@ -8718,7 +8719,7 @@
 "emprego"
 ],
 "titulo": "Banco de Dados para Data Science",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-banco-de-dados-para-web-c-6535484a.html": {
 "cidades": [
@@ -9834,7 +9835,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Fabricação de Medicamentos (bpfm)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-boas-praticas-de-higiene-na-fabricacao-de-alimentos-c-23f0852c.html": {
 "cidades": [],
@@ -9864,7 +9865,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Laboratório - BPL",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-10e19caf.html": {
 "cidades": [],
@@ -12337,7 +12338,7 @@
 "emprego"
 ],
 "titulo": "Ccna V7: Switching, Routing AND Wireless Essentials",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-ccnav7-introduction-to-networks-ccna-1-c-b6848b88.html": {
 "cidades": [
@@ -12657,7 +12658,7 @@
 "emprego"
 ],
 "titulo": "Cibersegurança na Nuvem",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-ciberseguranca-sem-misterio-seguranca-digital-essencial-c-d16b7365.html": {
 "cidades": [],
@@ -14236,7 +14237,7 @@
 "emprego"
 ],
 "titulo": "Componentes da Rede de Média Tensão",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-comportamento-do-consumidor-pos-crise-c-3bf6a09e.html": {
 "cidades": [],
@@ -15776,7 +15777,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Alvenaria",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-construtor-de-alvenaria-senai-df-gratuidade-regimental-edita-c-5f62d027.html": {
 "cidades": [
@@ -15808,7 +15809,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Móveis por meio de Processos Convencionais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-consultoria-de-imagem-c-a1cd7ab4.html": {
 "cidades": [
@@ -16248,7 +16249,7 @@
 "emprego"
 ],
 "titulo": "Controle de Produção",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-controle-de-qualidade-c-78651ac9.html": {
 "cidades": [
@@ -16373,7 +16374,7 @@
 "emprego"
 ],
 "titulo": "Controle e acompanhamento de desempenho em redes sociais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-controle-organico-de-pragas-e-doencas-c-e5aae595.html": {
 "cidades": [],
@@ -17319,7 +17320,7 @@
 "emprego"
 ],
 "titulo": "Costureiro de Lingerie - Calcinha",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-costureiro-industrial-corte-e-costura-c-852c8246.html": {
 "cidades": [
@@ -17668,7 +17669,7 @@
 "emprego"
 ],
 "titulo": "Criação de Agentes de IA com o Microsoft AI Foundry",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-criacao-de-conteudo-para-midias-digitais-c-a497afcc.html": {
 "cidades": [
@@ -20432,7 +20433,7 @@
 "emprego"
 ],
 "titulo": "Dashboards com Google Looker Studio",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-databricks-fundamentals-com-teste-para-o-selo-c-4df7df74.html": {
 "cidades": [],
@@ -20518,7 +20519,7 @@
 "emprego"
 ],
 "titulo": "Deep Learning e Inteligência Artificial Generativa Aplicada",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-defensivo-agricola-automotriz-c-6ac9e4c0.html": {
 "cidades": [
@@ -21124,7 +21125,7 @@
 "emprego"
 ],
 "titulo": "Desenhista Técnico Mecânico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-desenho-arquitetonico-c-8a6bb852.html": {
 "cidades": [
@@ -21679,7 +21680,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de Agentes com IA - 103",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-desenvolvimento-de-apresentacoes-com-slides-c-c6c6b469.html": {
 "cidades": [],
@@ -22032,7 +22033,7 @@
 "emprego"
 ],
 "titulo": "Design de Jogos Digitais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-design-de-livros-impressos-e-e-books-c-535fbfa5.html": {
 "cidades": [
@@ -22065,7 +22066,7 @@
 "emprego"
 ],
 "titulo": "Design de Marca",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-design-de-mechas-e-de-cor-c-5e90e2b4.html": {
 "cidades": [
@@ -22510,7 +22511,7 @@
 "emprego"
 ],
 "titulo": "Design UX e UI",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-designer-de-interface-web-c-020fb29f.html": {
 "cidades": [
@@ -22526,7 +22527,7 @@
 "emprego"
 ],
 "titulo": "Designer de Interface Web",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-designer-de-sobrancelhas-brow-lamination-henna-mapeamento-e-c-56c7c646.html": {
 "cidades": [
@@ -22836,7 +22837,7 @@
 "emprego"
 ],
 "titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-dimensionamento-de-sistemas-hidraulicos-industriais-senai-df-c-28faeb2d.html": {
 "cidades": [
@@ -23973,7 +23974,7 @@
 "emprego"
 ],
 "titulo": "E-commerce - Construção e Operacionalização",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-e-commerce-do-planejamento-a-execucao-c-0b3070d8.html": {
 "cidades": [
@@ -24210,7 +24211,7 @@
 "emprego"
 ],
 "titulo": "Edição de Vídeos com Adobe Premiere",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-edital-no-32-2026-processo-seletivo-para-curso-de-formacao-i-c-6cd7eb77.html": {
 "cidades": [
@@ -25150,7 +25151,7 @@
 "emprego"
 ],
 "titulo": "Eletricista Automotivo de Veículos Leves",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-eletricista-de-audiovisual-c-9e330dee.html": {
 "cidades": [
@@ -25316,7 +25317,7 @@
 "emprego"
 ],
 "titulo": "Eletricista de Manutenção Industrial",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-eletricista-de-obras-c-e175a436.html": {
 "cidades": [
@@ -25760,7 +25761,7 @@
 "emprego"
 ],
 "titulo": "Eletropneumática",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-embutidos-e-defumados-carne-de-frango-c-b480e726.html": {
 "cidades": [],
@@ -26461,7 +26462,7 @@
 "emprego"
 ],
 "titulo": "Energia Solar Fotovoltaica - Tecnologias e Aplicações",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-energia-solar-fundamentos-viabilidade-e-projeto-basico-de-si-c-03870110.html": {
 "cidades": [],
@@ -26550,7 +26551,7 @@
 "emprego"
 ],
 "titulo": "Ensaios Físico-químicos Aplicados a Insumos Farmacêuticos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-ensino-e-aprendizagem-a-comunicacao-professor-aluno-c-b83eeb2b.html": {
 "cidades": [],
@@ -28769,7 +28770,7 @@
 "emprego"
 ],
 "titulo": "Excel Avançado",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-excel-avancado-i-funcoes-c-4ddca456.html": {
 "cidades": [
@@ -28854,7 +28855,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-excel-basico-c-a6eb6489.html": {
 "cidades": [
@@ -28904,7 +28905,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico com IA Generativa",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
 "cidades": [
@@ -29364,7 +29365,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Bolos Confeitados",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fabricacao-de-cachaca-c-ac6211a4.html": {
 "cidades": [],
@@ -29411,7 +29412,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Ovos de Páscoa",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fabricacao-de-ovos-de-pascoa-senai-df-gratuidade-regimental-c-7403b585.html": {
 "cidades": [
@@ -29444,7 +29445,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Pães Especiais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fabricacao-de-pizzas-artesanais-c-ebe370bf.html": {
 "cidades": [
@@ -30223,7 +30224,7 @@
 "emprego"
 ],
 "titulo": "Finanças corporativas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-financas-o-que-preciso-saber-para-empreender-c-05f909e9.html": {
 "cidades": [
@@ -31393,7 +31394,7 @@
 "emprego"
 ],
 "titulo": "Fotografia Digital",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fotografia-e-audiovisual-para-producao-de-janelas-de-libras-c-dab5d11d.html": {
 "cidades": [],
@@ -32065,7 +32066,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos da Mecatrônica",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fundamentos-da-medicina-tradicional-chinesa-c-160357c7.html": {
 "cidades": [
@@ -32241,7 +32242,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial e Análise de Dados",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
 "cidades": [
@@ -32260,7 +32261,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial Generativa - Google Cloud",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fundamentos-de-logica-teoria-dos-numeros-e-criptografia-c-7b538b6b.html": {
 "cidades": [],
@@ -32495,7 +32496,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos do Python 1",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-fundamentos-do-python-1-senai-df-gratuidade-regimental-edita-c-753b458e.html": {
 "cidades": [
@@ -33074,7 +33075,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Energia Elétrica",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-gerenciamento-de-producao-operacional-logistico-c-4dcf9540.html": {
 "cidades": [
@@ -33122,7 +33123,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Projetos Ágeis",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-gerenciamento-de-residuos-reciclaveis-e-organicos-c-a4791462.html": {
 "cidades": [],
@@ -33536,7 +33537,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-gestao-de-equipes-c-5396828e.html": {
 "cidades": [
@@ -35689,7 +35690,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Rede Wireless",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-c-32f72929.html": {
 "cidades": [
@@ -35706,7 +35707,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foun-c-799705ec.html": {
 "cidades": [
@@ -35723,7 +35724,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-implantacao-de-servicos-em-nuvem-microsoft-az-900-c-b6ec3234.html": {
 "cidades": [
@@ -35755,7 +35756,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - Microsoft AZ-900",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-implantacao-do-creep-feeding-em-propriedades-de-bovino-de-co-c-ca8f64cb.html": {
 "cidades": [],
@@ -38030,7 +38031,7 @@
 "emprego"
 ],
 "titulo": "Inspetor de Qualidade",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-inspetor-de-qualidade-c-92a2e1e1.html": {
 "cidades": [
@@ -38128,7 +38129,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Drywall",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-instalacao-de-motores-eletricos-c-810b8343.html": {
 "cidades": [
@@ -38160,7 +38161,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Pisos Laminados Melamínicos de Alta Resistência",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-instalacao-e-implementacao-de-redes-sem-fio-c-7eb95ebb.html": {
 "cidades": [
@@ -38539,7 +38540,7 @@
 "emprego"
 ],
 "titulo": "Instalador Hidráulico de Edificações",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-instalador-hidraulico-predial-c-09f52b01.html": {
 "cidades": [
@@ -38712,7 +38713,7 @@
 "emprego"
 ],
 "titulo": "Integração em Lean Seis Sigma (White Belt)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-integracao-entre-apicultura-e-sojicultura-c-d5f2b360.html": {
 "cidades": [],
@@ -38858,7 +38859,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-inteligencia-artificial-com-adobe-express-c-444d26e2.html": {
 "cidades": [
@@ -39239,7 +39240,7 @@
 "emprego"
 ],
 "titulo": "Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-internet-das-coisas-ia-e-a-revolucao-conectada-c-30125b09.html": {
 "cidades": [],
@@ -41339,7 +41340,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Desenhos e Projetos de Obras Civis",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-leitura-e-interpretacao-de-projetos-mecanicos-c-21354a27.html": {
 "cidades": [
@@ -41359,7 +41360,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Projetos Mecânicos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-letramento-digital-c-1cfd622b.html": {
 "cidades": [],
@@ -41748,7 +41749,7 @@
 "emprego"
 ],
 "titulo": "Liderança - Inovação e Gestão de Mudanças",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-lideranca-na-era-das-competencias-c-c81aaf35.html": {
 "cidades": [],
@@ -42480,7 +42481,7 @@
 "emprego"
 ],
 "titulo": "Lógica de Programação com Arduíno",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-logica-de-programacao-para-web-c-3b3bbba7.html": {
 "cidades": [],
@@ -44604,7 +44605,7 @@
 "emprego"
 ],
 "titulo": "Marketing Digital com Inteligência Artificial",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-marketing-digital-e-redes-sociais-c-d7a84cf1.html": {
 "cidades": [],
@@ -45833,7 +45834,7 @@
 "emprego"
 ],
 "titulo": "Mecânico Auxiliar Automotivo de Veículos Leves",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-mecanico-de-automovel-c-5c5b2fef.html": {
 "cidades": [
@@ -45979,7 +45980,7 @@
 "emprego"
 ],
 "titulo": "Mecânico de Injeção Eletrônica de Veículos Leves",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-mecanico-de-manutencao-c-2b78c226.html": {
 "cidades": [
@@ -46320,7 +46321,7 @@
 "emprego"
 ],
 "titulo": "Mecânico de Transmissão Mecânica de Veículos Leves",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-mecanico-de-veiculos-leves-c-681f339c.html": {
 "cidades": [
@@ -46846,7 +46847,7 @@
 "emprego"
 ],
 "titulo": "Metrologia Industrial Aplicada à Projetos Mecânicos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-metrologia-industrial-c-1eac929f.html": {
 "cidades": [
@@ -47067,7 +47068,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office Power Point",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-microsoft-office-specialist-associate-c-caa58011.html": {
 "cidades": [
@@ -47100,7 +47101,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power BI",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-microsoft-power-platform-fundamentals-pl-900-c-85d32e81.html": {
 "cidades": [
@@ -47116,7 +47117,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power Platform Fundamentals - PL-900",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-microsoft-powerpoint-2016-16-horas-trilhas-de-conhecimento-c-7a2fd0ca.html": {
 "cidades": [],
@@ -47449,7 +47450,7 @@
 "emprego"
 ],
 "titulo": "Modelagem BIM para Instalações Elétricas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-modelagem-c-c03c357d.html": {
 "cidades": [
@@ -48113,7 +48114,7 @@
 "emprego"
 ],
 "titulo": "Montador de Painéis Elétricos Industriais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-montador-de-sistemas-de-construcao-a-seco-senai-df-gratuidad-c-822b12ce.html": {
 "cidades": [
@@ -48277,7 +48278,7 @@
 "emprego"
 ],
 "titulo": "Montagem de Painel e Sanca em Drywall",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-montagem-e-apresentacao-teatral-c-02d41c43.html": {
 "cidades": [
@@ -48326,7 +48327,7 @@
 "emprego"
 ],
 "titulo": "Montagem e Manutenção de Microcomputadores",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-20"
 },
 "curso-montagem-e-manutencao-de-notebooks-c-3970a85a.html": {
 "cidades": [
@@ -48509,7 +48510,7 @@
 "emprego"
 ],
 "titulo": "Moulage Básica",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-moulage-c-c27c93bd.html": {
 "cidades": [
@@ -50503,7 +50504,7 @@
 "emprego"
 ],
 "titulo": "Operação de Transações em Blockchain",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-operacao-de-tratores-agricolas-c-e5e8cd5d.html": {
 "cidades": [
@@ -51351,7 +51352,7 @@
 "emprego"
 ],
 "titulo": "Operador de logística",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-operador-de-logistica-portuaria-c-63268992.html": {
 "cidades": [
@@ -51579,7 +51580,7 @@
 "emprego"
 ],
 "titulo": "Operador de Produção Farmacêutica",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-operador-de-producao-industrial-c-7aab82d9.html": {
 "cidades": [
@@ -52341,7 +52342,7 @@
 "emprego"
 ],
 "titulo": "Pacote Office",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-padeiro-c-3f68c464.html": {
 "cidades": [
@@ -52583,7 +52584,7 @@
 "emprego"
 ],
 "titulo": "Parametrização de Controladores para Grupos Geradores",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-particularidades-dos-sistemas-ilpf-nos-biomas-brasileiros-c-95a9f960.html": {
 "cidades": [],
@@ -53375,7 +53376,7 @@
 "emprego"
 ],
 "titulo": "Pintura Digital com Photoshop",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-pintura-em-tecido-c-978bdf44.html": {
 "cidades": [
@@ -53816,7 +53817,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Controle da Manutenção",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-planejamento-e-desenvolvimento-de-colecao-c-ec489e1f.html": {
 "cidades": [
@@ -53848,7 +53849,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Dimensionamento de Redes de Computadores",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-planejamento-e-gestao-do-turismo-receptivo-c-f915eae7.html": {
 "cidades": [
@@ -54742,7 +54743,7 @@
 "emprego"
 ],
 "titulo": "Power BI e Análise de Dados com IA",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-power-bi-funcoes-dax-c-1c880cb2.html": {
 "cidades": [
@@ -57553,7 +57554,7 @@
 "emprego"
 ],
 "titulo": "Produção de Bioprodutos Microbianos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-producao-de-biscoitos-e-bolachas-c-b46246ca.html": {
 "cidades": [
@@ -58838,7 +58839,7 @@
 "emprego"
 ],
 "titulo": "Programação de CLP em linguagem Ladder",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-de-contratos-inteligentes-em-solidity-c-27baff0a.html": {
 "cidades": [],
@@ -58883,7 +58884,7 @@
 "emprego"
 ],
 "titulo": "Programação em C#",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-em-inteligencia-artificial-generativa-c-a749ee1e.html": {
 "cidades": [
@@ -58900,7 +58901,7 @@
 "emprego"
 ],
 "titulo": "Programação em Inteligência Artificial Generativa",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-em-java-c-24bc2a69.html": {
 "cidades": [
@@ -58934,7 +58935,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-em-python-com-framework-c-cd079706.html": {
 "cidades": [
@@ -58950,7 +58951,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python com Framework",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-net-basico-c-76a9e5a7.html": {
 "cidades": [],
@@ -58980,7 +58981,7 @@
 "emprego"
 ],
 "titulo": "Programação Oracle - Java Inteligência artificial com Machine Learning",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programacao-para-robotica-c-121c5f3f.html": {
 "cidades": [
@@ -59208,7 +59209,7 @@
 "emprego"
 ],
 "titulo": "Programador e Operador de Máquinas CNC para Madeira e Derivados",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-programador-front-end-c-01dd4483.html": {
 "cidades": [
@@ -61370,7 +61371,7 @@
 "emprego"
 ],
 "titulo": "Reparação em Instalações Elétricas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-reproducao-animal-c-ec8943a0.html": {
 "cidades": [],
@@ -61444,7 +61445,7 @@
 "emprego"
 ],
 "titulo": "Requisitos e modelagem de Software",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-resiliencia-c-d02b4264.html": {
 "cidades": [],
@@ -63870,7 +63871,7 @@
 "emprego"
 ],
 "titulo": "Sistema de Pintura Airless",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-sistema-de-plantio-direto-c-492ad74a.html": {
 "cidades": [],
@@ -63914,7 +63915,7 @@
 "emprego"
 ],
 "titulo": "Sistemas de Armazenamento de Energia Elétrica - Tecnologias e Aplicações",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-sistemas-de-automacao-industrial-com-clp-c-ce99a347.html": {
 "cidades": [
@@ -64499,7 +64500,7 @@
 "emprego"
 ],
 "titulo": "Soluções de Inteligência Artificial Generativa utilizando serviços AWS",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-sommelier-cachacas-c-5c4e80f1.html": {
 "cidades": [
@@ -65138,7 +65139,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Análises Físico-químicas",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-de-atendimento-em-bares-e-restaurantes-c-069a14ae.html": {
 "cidades": [
@@ -65476,7 +65477,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Laboratório Microbiológico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-de-lubrificacao-industrial-c-90d6c841.html": {
 "cidades": [
@@ -66321,7 +66322,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Assentamento de Revestimentos Cerâmicos",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-para-bartender-c-1e7f8265.html": {
 "cidades": [
@@ -66473,7 +66474,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Elevação de Alvenaria com Função Estrutural",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-para-escovar-os-cabelos-c-2cdbd78e.html": {
 "cidades": [
@@ -66513,7 +66514,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Montagem de Sistemas Hidráulicos Prediais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-para-panificacao-fermentacao-natural-c-0802a4ce.html": {
 "cidades": [
@@ -66582,7 +66583,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Pintura Predial",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-tecnicas-para-pizzaiolo-c-aeb0f772.html": {
 "cidades": [
@@ -78620,7 +78621,7 @@
 "emprego"
 ],
 "titulo": "Yellow Belt em Lean Seis Sigma",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-20"
 },
 "curso-youtube-e-suas-potencialidades-como-ferramenta-educacional-c-2455e7fa.html": {
 "cidades": [],

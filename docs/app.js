@@ -808,7 +808,9 @@
         .map(function (x) { return parseInt(x, 10); }).filter(function (x) { return !isNaN(x); });
       return idades.some(function (x) { return x < 18; });
     }
-    if (id === "sem_internet") return c.internet === "Não";
+    // aulas sem internet (20/12/2026, decisão do responsável): a fonte diz que não precisa, ou o curso é só presencial
+    // (sem a fonte dizer que precisa). A inscrição pode ser pela internet: o botão fala das aulas.
+    if (id === "sem_internet") return c.internet === "Não" || (c.modalidade === "presencial" && c.internet !== "Sim");
     if (id === "sem_escolaridade") return ["Nenhuma", "Saber ler e escrever"].indexOf(c.escolaridade) >= 0;
     if (id === "ajuda") return !!c.ajuda && !/^n[aã]o/i.test(c.ajuda);
     if (id === "reservadas") return !!(c.etiquetas || []).length;

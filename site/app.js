@@ -540,7 +540,7 @@
     var p = prazoProximo(c);
     var txt = "Curso gratuito: " + c.titulo + (c.entidade ? " (" + c.entidade + ")" : "") +
       (p ? ". Inscrições até " + dataBonita(p) : "") + ". Página oficial: " + c.url;
-    return '<a class="whatsapp-eu" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" rel="noopener">Mandar para o meu WhatsApp</a>';
+    return '<a class="whatsapp-eu" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" rel="noopener"><img class="logo-whatsapp" src="whatsapp.svg" alt="" width="20" height="20">Mandar para o meu WhatsApp</a>';
   }
   // «Ouvir» (1/12/2026): lê o cartão em voz alta com a voz do próprio aparelho (speechSynthesis); sem custo
   var VOZ = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";

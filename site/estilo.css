@@ -692,3 +692,7 @@ button.ouvir::before { --ic: var(--i-som); }
 .botao.acao { background: #b4400e; color: #fff; border: 2px solid #b4400e; }
 .botao.acao:hover { background: #933409; border-color: #933409; color: #fff; }
 .botao.acao:focus-visible { outline-color: var(--anil); }
+/* logotipo oficial do WhatsApp (pacote de marca da Meta, arquivo sem alterações; 20/12/2026): pequeno, ao lado da
+   palavra WhatsApp, que continua escrita; decorativo (alt vazio). */
+.logo-whatsapp { width: 1.15em; height: 1.15em; vertical-align: -.22em; margin-right: .4em; }
+@media print { .logo-whatsapp { display: none; } }

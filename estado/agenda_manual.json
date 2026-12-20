@@ -616,9 +616,9 @@
    "feito": ""
   },
   {
-   "data": "2026-12-27",
+   "data": "2026-12-22",
    "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
-   "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO.",
+   "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO. Conferido a 20/12/2026: os dois ainda não aparecem em «Eventos recentes» (ninguém os acionou ou o GA ainda não processou); tentar de novo a 22/12.",
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias."

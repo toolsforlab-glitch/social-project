@@ -137,10 +137,10 @@ def como_inscrever_html(c, hoje=""):
         partes.append(f"<p>O link abre uma lista geral: nela, procure «{e(procurar)}».</p>")
     url = c.get("url") or ""
     if pdf.startswith("http"):
-        partes.append(f'<p><a class="botao" href="{e(pdf)}" rel="noopener">Abrir o edital oficial (PDF)</a>'
+        partes.append(f'<p><a class="botao acao" href="{e(pdf)}" rel="noopener">Abrir o edital oficial (PDF)</a>'
                       + (f' <a href="{e(url)}" rel="noopener">Página dos editais</a>' if url.startswith("http") else "") + "</p>")
     elif url.startswith("http"):
-        partes.append(f'<p><a class="botao" href="{e(url)}" rel="noopener">Ir para a página oficial</a></p>')
+        partes.append(f'<p><a class="botao acao" href="{e(url)}" rel="noopener">Ir para a página oficial</a></p>')
     return "<h2>Como se inscrever</h2>" + "".join(partes) if partes else ""
 
 

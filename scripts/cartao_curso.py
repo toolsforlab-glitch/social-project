@@ -244,7 +244,7 @@ def turma_html(t, c):
         rotulo, nota = destino_botao(t.get("destino"), True, t.get("inscricao"))
         if nota:
             linhas.append(f'<span class="guia-link">{nota}</span>')
-        linhas.append(f'<a class="botao" href="{e(t["link"])}" rel="noopener">{e(rotulo)}</a>')
+        linhas.append(f'<a class="botao acao" href="{e(t["link"])}" rel="noopener">{e(rotulo)}</a>')
     s = "<br>".join(linhas)
     s = re.sub(r'<br>(<details|<div class="requisitos")', r"\1", s)
     s = re.sub(r'(</details>|</ul></div>)<br>', r"\1", s)
@@ -343,7 +343,7 @@ def cartao(c, turmas, cidades, lugar):
             rotulo, nota = "Ver a página oficial", f"A inscrição ainda não abriu. Volte a partir de {e(data_bonita(c['abertura']))}."
         if str(c.get("url") or "").startswith("http"):
             corpo.append((f'<p class="guia-link">{nota}</p>' if nota else "")
-                         + f'<a class="botao secundario" href="{e(c["url"])}" rel="noopener">{e(rotulo)}</a>')
+                         + f'<a class="botao acao" href="{e(c["url"])}" rel="noopener">{e(rotulo)}</a>')
     else:
         # 8/12/2026 (auditoria): turmas só por abrir não são «com inscrições abertas»
         abertas_ja = [t for t in turmas if not t.get("por_abrir")]

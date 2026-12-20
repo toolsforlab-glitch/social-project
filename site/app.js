@@ -609,7 +609,7 @@
     if (comBotao) {
       var b = destinoBotao(t.destino, true, t.inscricao);
       if (b.nota) l.push('<span class="guia-link">' + b.nota + "</span>");
-      l.push('<a class="botao" href="' + esc(t.link) + '" rel="noopener">' + esc(b.rotulo) + "</a>");
+      l.push('<a class="botao acao" href="' + esc(t.link) + '" rel="noopener">' + esc(b.rotulo) + "</a>");
     }
     if (comBotao && tituloCurso) l.push(lembrarHtml(tituloCurso, t.prazo, t.link, [t.unidade, t.cidade].filter(Boolean).join(", ")));
     return "<li>" + l.join("<br>").replace(/<br>(<details|<div class="requisitos")/g, "$1").replace(/(<\/details>|<\/ul><\/div>)<br>/g, "$1") + "</li>";
@@ -1920,7 +1920,7 @@
                        if (porAbrir(c)) b = { rotulo: "Ver a página oficial",
                                               nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };
                        return (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
-                         '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
+                         '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
         '<p class="partilhar">' + whatsappHtml(c) + "</p>" +
@@ -2084,7 +2084,7 @@
         (c.como_me_inscrever && c.como_me_inscrever.length ? '<details class="passos"><summary>Como se inscrever</summary><ol>' +
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
-        '<a class="botao secundario" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
+        '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
         lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : mil(titulos.length) + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "", true) +
         '<p class="verificado">' + (verif ? 'Verificado em <time datetime="' + esc(verif.slice(0, 10)) + '">' + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";

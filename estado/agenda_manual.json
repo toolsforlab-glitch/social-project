@@ -298,7 +298,7 @@
    "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
    "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
    "feito": "",
-   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01.",
+   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01. A página mg.senac.br/psg, lida no Chrome a 21/12, só explica o programa, sem turmas.",
    "precisa_do_responsavel": false
   },
   {
@@ -675,7 +675,7 @@
    "titulo": "IFPI: PROEJA 2027.1 (Edital 69/2026), criar um curso por campus",
    "tarefa": "Prazo 11/01/2027. 615 vagas em técnicos com ensino médio para adultos, inscrição presencial de 01/12/2026 a 11/01/2027, sem prova, por critérios socioeconômicos (visto na pesquisa; o Chrome ficou sem ligação antes da leitura). Ler no Chrome (com scripts/navegador/ler_pdf.js) o edital https://www.ifpi.edu.br/noticias/EditalProeja2027.1Assinado1.pdf e criar um curso por campus e curso (M8): Altos (Agente de Desenvolvimento Cooperativista); Angical, Cocal e Valença (Comércio); Barras, Esperantina, Piripiri e Teresina Dirceu (Administração); Floriano (Meio Ambiente); Oeiras (Agronegócio); Parnaíba e Teresina Central (Administração e Operador de Computador); São Raimundo Nonato e Teresina Zona Sul (Gastronomia). Conferir idade mínima, escolaridade, documentos e critérios. Já há linhas ocultas criadas a partir de notícias (C-cee9c066, C-143eb2e1, C-27ddcb53, C-21281b2f, C-ff6685d0, C-ed57a0ee, C-7f3c86ff, C-b4e73564, C-1be15496): aproveitá-las em vez de repetir.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-21: edital lido no Chrome no mesmo dia; criados 16 cursos (um por curso e campus), publicados. Em Barras e Esperantina o curso é Vendedor, não Administração. As linhas ocultas de jornais ficaram ocultas.",
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
@@ -683,7 +683,7 @@
    "titulo": "DF: Centro de Referência da Mulher Brasileira, 12.º ciclo de cursos (prazo 27/12)",
    "tarefa": "Prazo 27/12/2026. 500 vagas gratuitas da Secretaria da Mulher do DF (Crochê/Amigurumi, Massagem, Design de Sobrancelhas, Celular sem Medo) no Recanto das Emas, Sol Nascente, São Sebastião e Sobradinho II, aulas a partir de 07/01/2027, para mulheres de 18 anos ou mais (16 ou mais se forem mães). Ler no Chrome a página oficial em mulher.df.gov.br (centro de referência da mulher brasileira) e o formulário; conferir a carga horária (I11, 4 horas ou mais), o certificado e a forma de escolha. Criar um curso por título (M8). A rotina das notícias já criou a linha C-90061a49 («Novo») a partir da notícia da Agência Brasília (https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df): ao criar os cursos, passar essa linha a Oculto.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-21: notícia oficial e formulário lidos no Chrome no mesmo dia; criados 4 cursos (C-27aab727, C-b0797ced, C-126b1043, C-6290a48d); C-90061a49 passou a Oculto.",
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
@@ -692,7 +692,7 @@
    "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027."
   },
   {
    "data": "2026-12-22",
@@ -703,12 +703,12 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-28",
    "titulo": "Limeira: curso de mecânica de automóveis e motocicletas (C-de70deff, Rever)",
-   "tarefa": "Inscrição presencial aberta desde 15/12/2026, sem prazo na página. Ler no Chrome https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas (lida só por WebFetch a 21/12) e, se nada faltar, passar de Rever a Publicado.",
+   "tarefa": "A página https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas não diz o prazo nem as vagas (E7), por isso o curso está em Rever. Ver no Chrome se a Prefeitura já divulgou a data da aula inaugural, o prazo ou as vagas; se sim, publicar.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "notas": "2026-12-21: criado pela tarefa diária. Página lida no Chrome a 21/12: sem prazo nem vagas."
   },
   {
    "data": "2026-12-28",

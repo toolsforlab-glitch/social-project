@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-759162320@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Bases da cozinha
+DESCRIPTION:Unidade Remota – Senac Salinópolis Endereço: Rod. PA 444\, Km 6\, QD 41\, LT 10\, SN\, Bairro: Lote Ilha do Atalaia\, Salinópolis/PA)\, Salinópolis. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/salinopolis/108/14816694#bases-da-cozinha-2027-02-01
+URL:https://www.pa.senac.br/psg/selecao/detalhar/salinopolis/108/14816694#bases-da-cozinha-2027-02-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bases da cozinha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

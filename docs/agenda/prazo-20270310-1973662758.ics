@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270310-1973662758@cursos-gratuitos
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Último dia de inscrição: Técnicas para Cozinha Quente: culinária japonesa
+DESCRIPTION:Senac Ourinhos\, Ourinhos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-cozinha-quente-culinaria-japonesa#turma-9900402176
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-para-cozinha-quente-culinaria-japonesa#turma-9900402176
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas para Cozinha Quente: culinária japonesa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

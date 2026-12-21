@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270310-1483126836@cursos-gratuitos
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Último dia de inscrição: A Arte de Fazer Festas e Eventos Temáticos
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-a-arte-de-fazer-festas-e-eventos-tematicos#turma-9900407063
+URL:https://www.sp.senac.br/cursos-livres/curso-de-a-arte-de-fazer-festas-e-eventos-tematicos#turma-9900407063
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: A Arte de Fazer Festas e Eventos Temáticos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

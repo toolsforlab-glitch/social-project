@@ -773,6 +773,22 @@
    "precisa_do_responsavel": true,
    "feito": "",
    "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "SEEDF (DF): cursos técnicos e de qualificação 2027, botão direto ao portal (M34)",
+   "tarefa": "As inscrições abrem a 11/01/2027 «pelo site oficial da SEEDF» (C-eba6f1e5). Achar a página de inscrição no site da SEEDF, pôr em «Página do curso» com o destino certo e tirar o curso de NOTICIA_SEM_PORTAL (auditar_site.py).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "EJA de Macapá: botão direto ao sistema Escola Pública (M34)",
+   "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
   }
  ]
 }

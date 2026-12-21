@@ -35,6 +35,22 @@ CARTAO_GERAL_PERMITIDO = {
     "C-1fba6d23": "FADEX, Qualifica Piauí: 8 cursos em 28 cidades, mas o edital não diz que curso há em que cidade (as turmas ainda vão ser divulgadas)",
 }
 
+# M34 (21/12/2026, pedido do responsável): o botão leva direto ao portal de inscrição; a notícia oficial só fica quando
+# não há onde se inscrever. Cada exceção com o motivo; ao abrir o portal, troca-se o destino e o curso sai daqui.
+NOTICIA = re.compile(r"/(noticias?|news|imprensa|blog|materias?)(/|$)|^https?://(www\.)?agencia[a-z]*\.|/\d{4}/\d{2}/\d{2}/", re.I)
+NOTICIA_SEM_PORTAL = {
+    "C-1735b440": "IFB Gama: cotas por inscrição presencial e ampla concorrência por envio de documentos, sem portal",
+    "C-17e33791": "EJA de Boa Vista: matrícula pelo aplicativo e por telefone",
+    "C-b08e2ad1": "Catálogo da UVPR (Paraná): a notícia não dá o endereço do catálogo",
+    "C-b61fd1c1": "EJA de Macapá: a 21/12/2026 o processo ainda não estava em escolapublica.ap.gov.br (agenda 28/12)",
+    "C-63615286": "EJA do Acre: on-line só em Rio Branco e Cruzeiro do Sul, nos outros municípios é presencial",
+    "C-eba6f1e5": "SEEDF: inscrições de 11 a 17/01/2027 «pelo site oficial da SEEDF», sem endereço na notícia (agenda 11/01)",
+    "C-1447adf4": "EJA de Mauá: inscrição presencial nas escolas",
+    "C-949769b1": "Técnico em Meio Ambiente (Volta Redonda): inscrição presencial na secretaria do colégio",
+    "C-a9809ebc": "Conecta MOC (Montes Claros): inscrição presencial na Coordenadoria da Pessoa Idosa",
+    "C-6906e86e": "IF Baiano Uruçuca: matrícula presencial ou por e-mail",
+}
+
 
 def ler(caminho):
     with open(caminho, encoding="utf-8", errors="ignore") as f:
@@ -78,6 +94,12 @@ def auditar(docs):
                 or (lista_titulo and lista_titulo.group(1).count(",") >= 3) \
                 or (lista_desc and lista_desc.group(1).count(",") >= 3):
             graves["cartão com vários cursos dentro (M8: um curso por linha da planilha)"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
+    # M34: botão que leva a uma notícia quando há portal de inscrição
+    for c in dados:
+        u = c.get("url") or ""
+        if NOTICIA.search(u) and not re.search(r"\.pdf($|[?#])", u, re.I) and c.get("id") not in NOTICIA_SEM_PORTAL:
+            graves["botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)"].append(
+                f"{c.get('id')} {c.get('titulo', '')[:50]} → {u[:90]}")
     if not any(c.get("turmas_abertas") for c in dados):
         avisos["nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)"].append("cursos.json")
 

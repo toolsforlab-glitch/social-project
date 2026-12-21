@@ -98,8 +98,13 @@ def ler_catalogo():
         horas = re.search(r"Carga hor[áa]ria\s*(\d+)\s*horas", t)
         aprende = re.search(r"O que voc[êe] vai aprender:\s*(.{10,500})", t)
         excl = re.search(r"Exclusivo para (.{3,120})", t)
+        # 21/12/2026: às vezes o «O que você vai aprender» traz só o aviso de público ou de lugar («Exclusivo para Mulheres»,
+        # «*** Centro de Treinamento…», «Crianças, adolescentes e jovens acolhidos.»): isso não é o conteúdo, fica de fora
+        txt = re.sub(r"^\**\s*Exclusivo para .{3,120}?(\*{3}|$)\s*", "", aprende.group(1).strip()).strip() if aprende else ""
+        if re.match(r"(\*|Exclusivo para|Centro de Treinamento|Crian[çc]as, adolescentes)", txt) or len(txt) < 20:
+            txt = ""
         cat[normal(limpo(tit.group(1)))] = {"titulo": limpo(tit.group(1)), "horas": horas.group(1) if horas else "",
-                                            "aprende": re.sub(r"^\**\s*Exclusivo para .{3,120}?\*{3}\s*", "", aprende.group(1).strip()) if aprende else "",
+                                            "aprende": txt,
                                             "exclusivo": excl.group(1).split("***")[0].strip() if excl else ""}
     return cat
 

@@ -35,7 +35,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 6,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 8
   },
   {
    "posicao": 40,
@@ -406,7 +406,7 @@
    "cidade": "Montes Claros",
    "uf": "MG",
    "populacao": 414240,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 59,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 34
+   "cursos_presenciais": 33
   },
   {
    "posicao": 83,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 10
   },
   {
    "posicao": 88,

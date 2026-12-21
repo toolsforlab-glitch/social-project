@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-276371887@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Matrícula 2027 na EJA da rede municipal de Goiânia
+DESCRIPTION:Goiânia. A inscrição abre hoje. Confirme na página oficial: https://ematricula.goiania.pontoid.com.br/
+URL:https://ematricula.goiania.pontoid.com.br/
+END:VEVENT
+END:VCALENDAR

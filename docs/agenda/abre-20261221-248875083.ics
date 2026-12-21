@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261221-248875083@cursos-gratuitos
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Abre a inscrição: Educação de Jovens e Adultos (EJA) 2027 – Projeto Sesc Ler\, Sesc Alagoas (1º ao 5º ano)
+DESCRIPTION:Arapiraca\, Palmeira dos Índios\, Teotônio Vilela. A inscrição abre hoje. Confirme na página oficial: https://sescler.sescalagoas.com.br/
+URL:https://sescler.sescalagoas.com.br/
+END:VEVENT
+END:VCALENDAR

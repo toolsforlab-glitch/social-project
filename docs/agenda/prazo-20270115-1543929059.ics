@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270115-2057682977@cursos-gratuitos
+UID:20270115-1543929059@cursos-gratuitos
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Último dia de inscrição: Matrícula 2027 na EJA da rede municipal de Itaquaquecetuba (1º semestre)
-DESCRIPTION:Itaquaquecetuba. Inscreva-se até hoje. Confirme na página oficial: https://www.itaquaquecetuba.sp.gov.br/portal/noticias/ver.php?id=6015
-URL:https://www.itaquaquecetuba.sp.gov.br/portal/noticias/ver.php?id=6015
+DESCRIPTION:Itaquaquecetuba. Inscreva-se até hoje. Confirme na página oficial: https://www.semecti.com.br/
+URL:https://www.semecti.com.br/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

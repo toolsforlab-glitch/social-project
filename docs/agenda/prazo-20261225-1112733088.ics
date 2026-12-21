@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20261225-2120734687@cursos-gratuitos
+UID:20261225-1112733088@cursos-gratuitos
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Último dia de inscrição: Curso de gastronomia – Emha Prospera (Cidade do Natal)
-DESCRIPTION:Campo Grande. Inscreva-se até hoje. Confirme na página oficial: https://www.campogrande.ms.gov.br/cgnoticias/noticia/cursos-gratuitos-na-cidade-do-natal-oferecem-oportunidades-de-geracao-de-renda/
-URL:https://www.campogrande.ms.gov.br/cgnoticias/noticia/cursos-gratuitos-na-cidade-do-natal-oferecem-oportunidades-de-geracao-de-renda/
+DESCRIPTION:Campo Grande. Inscreva-se até hoje. Confirme na página oficial: https://docs.google.com/forms/d/e/1FAIpQLSdmw37FmtKCUH2Zccu4dgAOeYSB9yt1xSajdpZrBnqmzdK8IQ/viewform
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdmw37FmtKCUH2Zccu4dgAOeYSB9yt1xSajdpZrBnqmzdK8IQ/viewform
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

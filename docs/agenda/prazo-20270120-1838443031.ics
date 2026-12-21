@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270120-333169027@cursos-gratuitos
+UID:20270120-1838443031@cursos-gratuitos
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Último dia de inscrição: Técnicas de Produção de Biscoitos Finos e Artesanais
-DESCRIPTION:Campo Largo. Inscreva-se até hoje. Confirme na página oficial: https://www.campolargo.pr.gov.br/cidadao/noticia/prefeitura-e-senac-oferecem-cursos-gratuitos-de-gastronomia-em-campo-largo
-URL:https://www.campolargo.pr.gov.br/cidadao/noticia/prefeitura-e-senac-oferecem-cursos-gratuitos-de-gastronomia-em-campo-largo
+DESCRIPTION:Campo Largo. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=54&tc=202700008
+URL:https://www.pr.senac.br/cursos/?uep=54&tc=202700008
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

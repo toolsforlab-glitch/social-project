@@ -29,6 +29,10 @@ LISTA = SITE + "/site/psg"
 PAGINA_PSG = "https://www.rr.senac.br/portalsenac/programa-de-gratuidade/"
 ENTIDADE = "Senac Roraima (Programa Senac de Gratuidade)"
 FRASE_GRATUIDADE = "com o objetivo de oferecer ações educacionais com custo zero à população brasileira de baixa renda"
+# 21/12/2026: o portal de seleções (que abre a partir do GitHub) repete a gratuidade; vale quando a página
+# «Programa de Gratuidade» chega ao GitHub sem o texto (desde 18/12 a frase não aparecia lá, mas aparecia no Chrome).
+FRASE_LISTA = ("vagas gratuitas em cursos de educação profissional, da Formação Inicial e do Nível Técnico, com custo "
+               "zero à população brasileira de baixa renda")
 FRASE_RENDA = "Possuir renda familiar “per capita” de até dois salários mínimos federal"
 
 
@@ -127,6 +131,9 @@ def main():
             base.guardar()
         return 0
     gratuito = citacao_valida(FRASE_GRATUIDADE, texto_psg)
+    frase_grat, pagina_grat = FRASE_GRATUIDADE, PAGINA_PSG
+    if not gratuito and citacao_valida(FRASE_LISTA, texto_de_html(lista.encode("utf-8"))):
+        gratuito, frase_grat, pagina_grat = True, FRASE_LISTA, LISTA
     renda = FRASE_RENDA if citacao_valida(FRASE_RENDA, texto_psg) else ""
     abertas = selecoes_abertas(lista)
     print(f"Senac Roraima: {len(abertas)} seleções com «Aberto»; gratuidade {'conferida' if gratuito else 'NÃO conferida'}; "
@@ -216,7 +223,7 @@ def main():
                     **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto" if situacao == "Aberta" else "Encerrado",
                     "Verificar automaticamente": "FALSE",
                     "Evidência": " | ".join(x for x in [
-                        f"gratuito: «{FRASE_GRATUIDADE}» ({PAGINA_PSG})" if gratuito else "",
+                        f"gratuito: «{frase_grat}» ({pagina_grat})" if gratuito else "",
                         f"renda: «{renda}» ({PAGINA_PSG})" if renda else ""] if x),
                     "Campos comprovados": ", ".join(x for x in ["gratuito" if gratuito else "", "renda" if renda else ""] if x),
                     "Renda máxima": renda,
@@ -256,6 +263,13 @@ def main():
             continue
         n_abertas = por_curso.get(r["ID"].strip(), []).count("Aberta")
         campos = {}
+        comprovados = r.get("Campos comprovados") or ""
+        if gratuito and "gratuito" not in comprovados:  # curso criado num dia em que a frase não foi achada
+            prova = f"gratuito: «{frase_grat}» ({pagina_grat})"
+            campos.update({"Campos comprovados": ", ".join(x for x in [comprovados, "gratuito"] if x),
+                           "Evidência": " | ".join(x for x in [r.get("Evidência") or "", prova] if x),
+                           "O que falta confirmar": ""})
+            r.update(campos)
         if pode_publicar(r):
             campos.update({"Estado": "Publicado", "Nota da verificação": nota})
         nova = "Aberto" if n_abertas else "Encerrado"

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1858903378@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Técnico em Enfermagem – Bragança (PSA Sectet 2027/01)
+DESCRIPTION:Bragança. Inscreva-se até hoje. Confirme na página oficial: https://app.proesc.com/matricula_online_sectet/portal/cursos?fase_id=3415&origem_id=&cidade_id=1244948&unidade_id=null&curso_id=null&turno_id=null
+URL:https://app.proesc.com/matricula_online_sectet/portal/cursos?fase_id=3415&origem_id=&cidade_id=1244948&unidade_id=null&curso_id=null&turno_id=null
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Enfermagem – Bragança (PSA Sectet 2027/01)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

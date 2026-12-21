@@ -52,8 +52,8 @@
     "nacional (programas federais, Sistema S nacional, Petrobras, Senar, fundações)"
    ]
   ],
-  "proximo": 2,
-  "ultima": "2026-12-14",
+  "proximo": 3,
+  "ultima": "2026-12-21",
   "consultas_ajuda": [
    "curso gratuito com bolsa-auxílio <estado>",
    "curso gratuito auxílio transporte <capital>",
@@ -121,19 +121,19 @@
    "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12. 2026-12-18: ainda não saiu (a página só tem a Chamada 03/2026, conferido no Chrome); remarcado para 22/12."
   },
   {
-   "data": "2026-12-21",
+   "data": "2026-12-28",
    "titulo": "SENAI ES: gratuidade regimental 2027/1",
    "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12."
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12."
   },
   {
    "data": "2026-12-21",
    "titulo": "IFB Samambaia: abre a EJA-EPT",
    "tarefa": "Passar C-c8f3c51e (IFB Samambaia) a «Aberto» se a página do IFB o confirmar.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "2026-12-21: inscrições abertas; C-c8f3c51e com a situação «Aberto»."
   },
   {
    "data": "2027-01-04",
@@ -294,11 +294,11 @@
    "precisa_do_responsavel": false
   },
   {
-   "data": "2027-01-07",
+   "data": "2026-12-22",
    "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
    "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
    "feito": "",
-   "notas": "",
+   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01.",
    "precisa_do_responsavel": false
   },
   {
@@ -421,7 +421,7 @@
    "titulo": "Fortaleza – Programa Autonomia Econômica: turmas de janeiro (Rever)",
    "tarefa": "Abrir o formulário on-line da notícia de 14/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas → «formulário on-line») e ver se já mostra as turmas de janeiro (Extensão de Cílios, Designer de Sobrancelhas e Social Media de 11 a 15/01; Inteligência Artificial de 18 a 22/01; Trancista de 25 a 29/01). Se mostrar, passar a Publicado as linhas C-28e0ee0a, C-5b119024, C-7386f17e, C-2b8ac367 e C-2dca71b7 (estão em Rever, postas pela tarefa e não por uma pessoa) com a frase do formulário; se não, adiar uma semana (até 11/01/2027).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "2026-12-21: o formulário já mostra turmas de janeiro: 6 cursos passados de Rever a Publicado (C-28e0ee0a, C-5b119024, C-7386f17e, C-2dca71b7, C-90035789, C-984cb6d9) e 4 criados (C-21cfe83b, C-82771589, C-0b597af3, C-172de1e5). Inteligência Artificial (C-2b8ac367) não está no formulário: item novo a 28/12."
   },
   {
    "data": "2026-12-15",
@@ -492,7 +492,8 @@
    "titulo": "Maceió: cursos da Semtes com o Senac, prazo prorrogado com datas que não batem (T14)",
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -516,12 +517,12 @@
    "feito": ""
   },
   {
-   "data": "2026-12-21",
+   "data": "2026-12-28",
    "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
    "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12."
   },
   {
    "data": "2026-12-28",
@@ -668,6 +669,110 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": ""
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "IFPI: PROEJA 2027.1 (Edital 69/2026), criar um curso por campus",
+   "tarefa": "Prazo 11/01/2027. 615 vagas em técnicos com ensino médio para adultos, inscrição presencial de 01/12/2026 a 11/01/2027, sem prova, por critérios socioeconômicos (visto na pesquisa; o Chrome ficou sem ligação antes da leitura). Ler no Chrome (com scripts/navegador/ler_pdf.js) o edital https://www.ifpi.edu.br/noticias/EditalProeja2027.1Assinado1.pdf e criar um curso por campus e curso (M8): Altos (Agente de Desenvolvimento Cooperativista); Angical, Cocal e Valença (Comércio); Barras, Esperantina, Piripiri e Teresina Dirceu (Administração); Floriano (Meio Ambiente); Oeiras (Agronegócio); Parnaíba e Teresina Central (Administração e Operador de Computador); São Raimundo Nonato e Teresina Zona Sul (Gastronomia). Conferir idade mínima, escolaridade, documentos e critérios. Já há linhas ocultas criadas a partir de notícias (C-cee9c066, C-143eb2e1, C-27ddcb53, C-21281b2f, C-ff6685d0, C-ed57a0ee, C-7f3c86ff, C-b4e73564, C-1be15496): aproveitá-las em vez de repetir.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "DF: Centro de Referência da Mulher Brasileira, 12.º ciclo de cursos (prazo 27/12)",
+   "tarefa": "Prazo 27/12/2026. 500 vagas gratuitas da Secretaria da Mulher do DF (Crochê/Amigurumi, Massagem, Design de Sobrancelhas, Celular sem Medo) no Recanto das Emas, Sol Nascente, São Sebastião e Sobradinho II, aulas a partir de 07/01/2027, para mulheres de 18 anos ou mais (16 ou mais se forem mães). Ler no Chrome a página oficial em mulher.df.gov.br (centro de referência da mulher brasileira) e o formulário; conferir a carga horária (I11, 4 horas ou mais), o certificado e a forma de escolha. Criar um curso por título (M8).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Osasco: Praça da Cidadania (Fundo Social de São Paulo), cursos a partir de 11/01/2027",
+   "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Rio Negro (PR): Qualifica Mulher Paraná, 5 cursos de 80 horas",
+   "tarefa": "Aulas a partir de 11/01/2027, vistas só em notícias. Procurar no Chrome a página da Prefeitura de Rio Negro ou da Secretaria da Mulher do Paraná com os cursos, o prazo e a inscrição. Sem página oficial, fica fora (E6).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Limeira: curso de mecânica de automóveis e motocicletas (C-de70deff, Rever)",
+   "tarefa": "Inscrição presencial aberta desde 15/12/2026, sem prazo na página. Ler no Chrome https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas (lida só por WebFetch a 21/12) e, se nada faltar, passar de Rever a Publicado.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Fortaleza: Inteligência Artificial (C-2b8ac367, Rever)",
+   "tarefa": "A notícia da Prefeitura anuncia o curso, mas a 21/12 não estava no formulário https://fortaleza-link-unico.onrender.com/. Ver se já aparece; se até 11/01/2027 não aparecer, passar a Oculto.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Campina Grande (PB): cursos de férias da Secti",
+   "tarefa": "No ano passado as inscrições abriram a 29/12. Procurar no Chrome, no site da Prefeitura de Campina Grande, os cursos de férias gratuitos de janeiro de 2027 (carga horária de 4 horas ou mais, I11).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Fortaleza – Programa Autonomia Econômica: turmas seguintes",
+   "tarefa": "Reler no Chrome o formulário https://fortaleza-link-unico.onrender.com/ e atualizar as turmas dos 10 cursos publicados: as que já começaram e não têm outra data passam a Expirado; turmas novas entram na mesma linha.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Cabo de Santo Agostinho e Ipojuca (PE): Instituto Capim Santo",
+   "tarefa": "Formação gratuita de 200 horas em gastronomia, aulas a partir de 11/01/2027, vista na pesquisa. Achar a página oficial e conferir os 5 critérios da F2 antes de criar.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Volta Redonda (RJ): técnico em Administração da rede estadual",
+   "tarefa": "Pista de jornal (Correio da Manhã, dezembro de 2026). Procurar no site da Prefeitura de Volta Redonda ou da Seeduc RJ a página oficial, como a do técnico em Meio Ambiente (C-949769b1). Sem página oficial, fica fora (E6).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-18",
+   "titulo": "SENAI-RN: técnicos gratuitos de 2027",
+   "tarefa": "No ano passado, 851 vagas abriram a 26/01. Ver no Chrome se saiu o edital de 2027 e como escolhe os alunos (E3).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "UFAM Manaus: Oficina de Produção Audiovisual",
+   "tarefa": "25 vagas, inscrições até 13/02/2027, aulas de 15/03 a 07/05, vista só em notícias (a página em ufam.edu.br é de 2024). Procurar a página oficial de 2027. Sem ela, fica fora (E6).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "IFSC Itajaí: Pescador Profissional Especializado (C-3a8bc716), decidir se entra",
+   "tarefa": "Prazo 04/02/2027. O curso escolhe por sorteio (11/02), mas depois há um teste físico eliminatório (nadar 25 metros sem limite de tempo e flutuar 10 minutos, 15/02, em Penha). Decidir se o teste físico conta como prova (E3). Edital: https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-retificacao-pdf",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
   }
  ]
 }

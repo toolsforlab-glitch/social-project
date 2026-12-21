@@ -176,6 +176,8 @@ def destino_botao(d, em_turma, inscricao=""):
         return "Abrir o site oficial", f"O botão abre a página inicial do site, não o curso. {procurar}{precisa}{extra}"
     if tipo == "pdf":
         return "Ver o edital (PDF)", "O botão abre o documento completo, em PDF." + extra
+    if tipo == "pagina":
+        return "Ver na página oficial", "O botão abre a página oficial com as informações deste processo seletivo." + extra
     if tipo == "formulario":
         return "Abrir o formulário de inscrição", "O botão abre o formulário de inscrição deste curso." + precisa + extra
     if tipo == "geral":

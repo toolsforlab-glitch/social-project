@@ -171,6 +171,11 @@ def destino_do_curso(r):
     """Para onde leva o botão do curso: coluna «Destino do link» (verificar.py) ou a tabela das fontes."""
     url = (r.get("Página do curso") or "").strip() or r["Link"]
     d = ler_destino(r.get("Destino do link"))
+    # 21/12/2026 (pedido do responsável): «Destino do link» = pdf, mas o botão leva a uma página (notícia oficial, página do
+    # processo seletivo), não a um documento. O botão não promete PDF: «Ver na página oficial».
+    if d["tipo"] == "pdf" and not re.search(r"\.pdf($|[?#])|/documents/d/|/download|drive\.google\.com|docs\.google\.com|/files/|"
+                                            r"/wp-content/uploads/", url, re.I):
+        d["tipo"] = "pagina"
     if d["tipo"]:
         d["nota"] = ""
         fixo = destino_fixo(url)

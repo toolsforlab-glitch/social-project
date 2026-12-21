@@ -274,7 +274,8 @@ def linha_nova(n, c, p, uf, hoje, sit):
         "Turno": turno if turno in ("manhã", "tarde", "noite") else "",
         "Ajuda de custo ou transporte": p.get("ajuda", "")[:300],
         "Idade mínima": (re.search(r"\b(1[4-8])\b", p.get("idade") or "") or [None, ""])[1],
-        "Página do curso": n.get("subscriptionLink") or p["url"], "Destino do link": "pdf",
+        # 21/12/2026: o link de inscrição é a página de inscrição do programa, não o PDF do edital
+        "Página do curso": n.get("subscriptionLink") or p["url"], "Destino do link": "curso" if n.get("subscriptionLink") else "pdf",
         "Precisa de internet": "",
     }
 

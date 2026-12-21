@@ -738,6 +738,9 @@
                  (d.procurar ? "Procure “" + esc(d.procurar) + "”." : "Procure o nome do curso.") + precisaConta + extra };
       case "pdf":
         return { rotulo: "Ver o edital (PDF)", nota: "O botão abre o documento completo, em PDF." + extra };
+      // 21/12/2026: marcado como edital, mas o link é uma página (notícia oficial, página do processo seletivo)
+      case "pagina":
+        return { rotulo: "Ver na página oficial", nota: "O botão abre a página oficial com as informações deste processo seletivo." + extra };
       case "formulario":
         return { rotulo: "Abrir o formulário de inscrição", nota: "O botão abre o formulário de inscrição deste curso." + precisaConta + extra };
       case "geral":

@@ -431,7 +431,9 @@
 },
 "curso-abelhas-sem-ferrao-c-bf98883d.html": {
 "cidades": [
-"Novo Hamburgo"
+"Lagoa Vermelha",
+"Novo Hamburgo",
+"Formigueiro"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -667,6 +669,22 @@
 "emprego"
 ],
 "titulo": "Adestrador de Animais/ Doma Racional de Equídeos",
+"ultimo": "2026-12-21"
+},
+"curso-adestramento-de-caes-para-pastoreio-em-rebanho-ovino-c-4bf05259.html": {
+"cidades": [
+"Quaraí"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-4bf05259",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Adestramento de Cães para Pastoreio em Rebanho Ovino",
 "ultimo": "2026-12-21"
 },
 "curso-administracao-comercializacao-de-cafe-c-5c7e067b.html": {
@@ -2923,6 +2941,40 @@
 "titulo": "Apicultura | Implantação de Apiários e Sistemas de Criação Racional",
 "ultimo": "2026-12-13"
 },
+"curso-apicultura-manejo-avancado-c-be28c4bb.html": {
+"cidades": [
+"Almirante Tamandaré do Sul"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-be28c4bb",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Apicultura - Manejo Avançado",
+"ultimo": "2026-12-21"
+},
+"curso-apicultura-manejo-basico-c-2d0795b0.html": {
+"cidades": [
+"Ajuricaba",
+"Mostardas",
+"Porto Vera Cruz"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-2d0795b0",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Apicultura - Manejo Básico",
+"ultimo": "2026-12-21"
+},
 "curso-apicultura-manejo-de-colmeia-c-ce8cb4d3.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -3077,13 +3129,26 @@
 },
 "curso-aplicacao-correta-e-segura-de-defensivos-agricolas-nr-31-c-b059f286.html": {
 "cidades": [
+"Vespasiano Corrêa",
 "Arroio Grande",
 "Giruá",
-"Itacurubi",
 "Relvado",
 "Campo Novo",
 "Manoel Viana",
-"São Sepé"
+"São Sepé",
+"Pinto Bandeira",
+"São Francisco de Assis",
+"Coxilha",
+"Alegrete",
+"Espumoso",
+"Herval",
+"Tapera",
+"Canoas",
+"Restinga Seca",
+"Catuípe",
+"Jacutinga",
+"Getúlio Vargas",
+"Augusto Pestana"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -3913,11 +3978,8 @@
 },
 "curso-artesanato-bonecos-de-pano-c-107e499c.html": {
 "cidades": [
-"Capela de Santana",
 "Não-me-toque",
-"Mato Castelhano",
-"Boa Vista do Incra",
-"Vale Verde"
+"Mato Castelhano"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -3933,11 +3995,12 @@
 },
 "curso-artesanato-bordados-a-mao-c-ac7e2e17.html": {
 "cidades": [
+"Cruzeiro do Sul",
+"Triunfo",
 "Fortaleza dos Valos",
 "Campina das Missões",
 "Espumoso",
-"São Borja",
-"Nova Palma"
+"São Borja"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -4513,7 +4576,10 @@
 },
 "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html": {
 "cidades": [
-"Rio Grande",
+"Giruá",
+"Nonoai",
+"São Paulo das Missões",
+"Santo Ângelo",
 "São Miguel das Missões",
 "Canoas"
 ],
@@ -4531,9 +4597,9 @@
 },
 "curso-artesanato-macrame-c-e74a1bf1.html": {
 "cidades": [
-"Santo Ângelo",
+"Alecrim",
+"Taquari",
 "Salto do Jacuí",
-"Barracão",
 "Lagoa Vermelha",
 "Triunfo",
 "Viamão"
@@ -4553,8 +4619,9 @@
 "curso-artesanato-material-reciclavel-c-54124ea4.html": {
 "cidades": [
 "Benjamin Constant do Sul",
+"Cerro Largo",
+"Itaqui",
 "Trindade do Sul",
-"Boa Vista do Cadeado",
 "São Borja"
 ],
 "desde": "2026-11-30",
@@ -4572,13 +4639,11 @@
 "curso-artesanato-patchwork-unindo-retalhos-de-tecidos-c-27155593.html": {
 "cidades": [
 "São José do Hortêncio",
-"São José do Ouro",
+"Getúlio Vargas",
 "Cacique Doble",
 "Esmeralda",
 "Salto do Jacuí",
-"Tupanci do Sul",
 "São Luiz Gonzaga",
-"Independência",
 "Rio Pardo"
 ],
 "desde": "2026-11-30",
@@ -4632,9 +4697,13 @@
 "Coronel Barros",
 "Capão do Cipó",
 "São Vicente do Sul",
+"Sobradinho",
 "Fortaleza dos Valos",
 "Nonoai",
-"Novo Tiradentes"
+"Rio Grande",
+"Porto Vera Cruz",
+"São Nicolau",
+"Taquari"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -6767,6 +6836,23 @@
 ],
 "titulo": "Assistente Recursos Humanos",
 "ultimo": "2026-12-18"
+},
+"curso-associativismo-c-961978a8.html": {
+"cidades": [
+"Paim Filho",
+"Barra do Quaraí"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-961978a8",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Associativismo",
+"ultimo": "2026-12-21"
 },
 "curso-associativismo-cooperativismo-e-sindicalismo-no-agronegocio-c-0659fa06.html": {
 "cidades": [],
@@ -9217,7 +9303,9 @@
 "ultimo": "2026-12-21"
 },
 "curso-basico-de-gps-sistema-de-posicionamento-global-c-585ae80d.html": {
-"cidades": [],
+"cidades": [
+"Jaguarão"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-585ae80d",
@@ -9228,7 +9316,7 @@
 "emprego"
 ],
 "titulo": "Básico de GPS - Sistema de Posicionamento Global",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-21"
 },
 "curso-basico-de-lingua-alema-ii-nivel-a1-2-c-00083c9b.html": {
 "cidades": [
@@ -9261,7 +9349,14 @@
 },
 "curso-basico-de-plantas-medicinais-condimentares-e-aromaticas-c-43f56df0.html": {
 "cidades": [
-"Esmeralda"
+"Coqueiros do Sul",
+"São Jerônimo",
+"Gravataí",
+"Barra do Ribeiro",
+"Panambi",
+"Tabaí",
+"Tucunduva",
+"Taquari"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -9273,7 +9368,7 @@
 "emprego"
 ],
 "titulo": "Básico de Plantas Medicinais, Condimentares e Aromáticas",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-21"
 },
 "curso-basico-em-cachaca-degustacao-harmonizacao-e-servico-c-d17129c0.html": {
 "cidades": [
@@ -9973,7 +10068,9 @@
 },
 "curso-boas-praticas-na-fabricacao-de-alimentos-bpf-c-4ebcebc6.html": {
 "cidades": [
-"Salvador do Sul"
+"Salvador do Sul",
+"Bossoroca",
+"Canela"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -10131,7 +10228,9 @@
 "cidades": [
 "Santa Rosa",
 "Itatiba do Sul",
+"Tapera",
 "Ibirubá",
+"Glorinha",
 "São Borja",
 "Gaurama",
 "Rolador"
@@ -12423,7 +12522,7 @@
 },
 "curso-cercas-eletricas-c-bd73b6b2.html": {
 "cidades": [
-"Piratini"
+"Rosário do Sul"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -23604,6 +23703,22 @@
 "titulo": "Doma racional",
 "ultimo": "2026-12-06"
 },
+"curso-doma-racional-c-e89751c9.html": {
+"cidades": [
+"Alegria"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-e89751c9",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Doma Racional",
+"ultimo": "2026-12-21"
+},
 "curso-doma-racional-de-equideos-c-0d1a61c3.html": {
 "cidades": [
 "Erval Velho",
@@ -23880,9 +23995,13 @@
 },
 "curso-drones-na-agricultura-presencial-c-25346660.html": {
 "cidades": [
-"Herval",
 "Porto Alegre",
-"Candelária"
+"Mostardas",
+"Dom Pedrito",
+"Itaqui",
+"Ronda Alta",
+"Sananduva",
+"Santa Maria"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -25636,7 +25755,12 @@
 "ultimo": "2026-12-16"
 },
 "curso-eletricista-rural-c-3b9f6b98.html": {
-"cidades": [],
+"cidades": [
+"Piratini",
+"São Domingos do Sul",
+"Dom Pedrito",
+"Taquari"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-3b9f6b98",
@@ -25647,7 +25771,7 @@
 "emprego"
 ],
 "titulo": "Eletricista Rural",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-21"
 },
 "curso-eletricista-rural-c-976ec637.html": {
 "cidades": [
@@ -28959,7 +29083,14 @@
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
 "cidades": [
-"Ibiaçá"
+"Ibiaçá",
+"Cambará do Sul",
+"Mampituba",
+"Ibirubá",
+"Santo Antônio da Patrulha",
+"Cruz Alta",
+"Tapera",
+"São Francisco de Assis"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -29879,7 +30010,10 @@
 },
 "curso-ferrageamento-de-equideos-c-e0e63cea.html": {
 "cidades": [
-"Pinheiro Machado"
+"Pinheiro Machado",
+"Santo Augusto",
+"Tupanciretã",
+"Aratiba"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -36070,8 +36204,18 @@
 },
 "curso-inclusao-digital-rural-windows-kit-movel-c-e7879dec.html": {
 "cidades": [
-"Bossoroca",
-"Santo Augusto"
+"Jaguarão",
+"Tavares",
+"Ijuí",
+"Santo Augusto",
+"Arroio do Tigre",
+"Barra do Rio Azul",
+"Aratiba",
+"Torres",
+"Garruchos",
+"Pirapó",
+"Fortaleza dos Valos",
+"Planalto"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -36618,7 +36762,9 @@
 },
 "curso-informatica-basica-gestao-rural-c-1951c0c7.html": {
 "cidades": [
-"Balneário Pinhal"
+"Pejuçara",
+"Balneário Pinhal",
+"Santiago"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -37973,6 +38119,22 @@
 "mudar"
 ],
 "titulo": "Inovar para crescer",
+"ultimo": "2026-12-21"
+},
+"curso-inseminacao-artificial-de-ovinos-c-95c8aaac.html": {
+"cidades": [
+"Santo Antônio das Missões"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-95c8aaac",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inseminação Artificial de Ovinos",
 "ultimo": "2026-12-21"
 },
 "curso-inseminacao-artificial-em-bovinos-c-fc60bb01.html": {
@@ -40784,7 +40946,11 @@
 "ultimo": "2026-12-21"
 },
 "curso-jardinagem-c-c6484219.html": {
-"cidades": [],
+"cidades": [
+"Ijuí",
+"Jaguarão",
+"Sapucaia do Sul"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-c6484219",
@@ -40795,7 +40961,7 @@
 "emprego"
 ],
 "titulo": "Jardinagem",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-21"
 },
 "curso-jardinagem-c-df92d2f1.html": {
 "cidades": [
@@ -48536,7 +48702,9 @@
 "ultimo": "2026-12-21"
 },
 "curso-motoniveladoras-c-cea5cc4e.html": {
-"cidades": [],
+"cidades": [
+"Fortaleza dos Valos"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-cea5cc4e",
@@ -48547,7 +48715,7 @@
 "emprego"
 ],
 "titulo": "Motoniveladoras",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-21"
 },
 "curso-motosserra-desdobramento-de-toras-c-f63c4185.html": {
 "cidades": [
@@ -49371,10 +49539,13 @@
 "curso-nota-fiscal-avulsa-eletronica-nfa-e-c-83b97c16.html": {
 "cidades": [
 "São Martinho da Serra",
-"Alegrete",
-"Pedras Altas",
 "Piratini",
-"Sananduva"
+"Santo Antônio da Patrulha",
+"Itaqui",
+"São José do Norte",
+"Santa Maria",
+"Estrela",
+"Herval"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -49568,8 +49739,8 @@
 },
 "curso-nr20-seguranca-e-saude-no-trabalho-inflamaveis-e-combustivei-c-d82c47e4.html": {
 "cidades": [
-"Dom Pedrito",
-"Coxilha"
+"São Sepé",
+"São Borja"
 ],
 "desde": "2026-12-14",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -50780,7 +50951,16 @@
 "curso-operacao-e-manutencao-de-motosserra-c-f8f202f9.html": {
 "cidades": [
 "Rolador",
-"São Vicente do Sul"
+"São Vicente do Sul",
+"Santana da Boa Vista",
+"Serafina Corrêa",
+"Lavras do Sul",
+"Sertão",
+"Cruz Alta",
+"São Luiz Gonzaga",
+"Parobé",
+"Gramado",
+"Santiago"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -50901,6 +51081,22 @@
 ],
 "titulo": "Operação e manutenção de roçadora lateral",
 "ultimo": "2026-12-13"
+},
+"curso-operacao-e-manutencao-de-turboatomizadores-nr-31-c-1fbf6b3f.html": {
+"cidades": [
+"Montenegro"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-1fbf6b3f",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operação e Manutenção de Turboatomizadores (NR 31)",
+"ultimo": "2026-12-21"
 },
 "curso-operacao-inicial-e-manutencao-basica-do-tap-c-ac40b10e.html": {
 "cidades": [],
@@ -52576,6 +52772,8 @@
 },
 "curso-panificacao-caseira-c-e73b0a46.html": {
 "cidades": [
+"Vila Lângaro",
+"Ijuí",
 "Muliterno",
 "Porto Lucena"
 ],
@@ -53230,9 +53428,28 @@
 "titulo": "Petiscos e porções",
 "ultimo": "2026-12-21"
 },
+"curso-pgr-gestao-de-pessoas-no-negocio-rural-c-d4303171.html": {
+"cidades": [
+"São Borja"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-d4303171",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego",
+"negocio"
+],
+"titulo": "PGR - Gestão de Pessoas no Negócio Rural",
+"ultimo": "2026-12-21"
+},
 "curso-pgr-imposto-de-renda-na-gestao-rural-c-0763ae07.html": {
 "cidades": [
-"Pejuçara"
+"Pejuçara",
+"Rosário do Sul",
+"Iraí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -57122,8 +57339,13 @@
 },
 "curso-processamento-de-frutas-c-a695c575.html": {
 "cidades": [
-"Alegrete",
-"Tiradentes do Sul"
+"Pinheiro Machado",
+"Morro Redondo",
+"Catuípe",
+"Paulo Bento",
+"Tupanci do Sul",
+"Frederico Westphalen",
+"General Câmara"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -57139,7 +57361,9 @@
 },
 "curso-processamento-de-hortalicas-c-75370d0e.html": {
 "cidades": [
-"Júlio de Castilhos"
+"Júlio de Castilhos",
+"Estrela",
+"Porto Alegre"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -57609,9 +57833,7 @@
 },
 "curso-producao-de-alimentos-a-base-de-arroz-e-derivados-c-55e2e239.html": {
 "cidades": [
-"Júlio de Castilhos",
-"Tabaí",
-"Entre Rios do Sul"
+"Júlio de Castilhos"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -57786,7 +58008,9 @@
 "ultimo": "2026-12-08"
 },
 "curso-producao-de-derivados-de-leite-c-69581f34.html": {
-"cidades": [],
+"cidades": [
+"Mariana Pimentel"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-69581f34",
@@ -57797,7 +58021,7 @@
 "emprego"
 ],
 "titulo": "Produção de Derivados de Leite",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-21"
 },
 "curso-producao-de-doces-para-pascoa-c-c999f15b.html": {
 "cidades": [
@@ -57817,7 +58041,8 @@
 },
 "curso-producao-de-embutidos-e-defumados-c-38a6d04a.html": {
 "cidades": [
-"Santa Margarida do Sul"
+"Santa Margarida do Sul",
+"São Borja"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -57924,7 +58149,10 @@
 "ultimo": "2026-12-17"
 },
 "curso-producao-de-hortalicas-basico-c-4ebc28f5.html": {
-"cidades": [],
+"cidades": [
+"Capão da Canoa",
+"Pejuçara"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-4ebc28f5",
@@ -57935,7 +58163,24 @@
 "emprego"
 ],
 "titulo": "Produção de Hortaliças - Básico",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-21"
+},
+"curso-producao-de-hortalicas-em-estufas-manejo-e-construcao-c-bd5ecc4e.html": {
+"cidades": [
+"Viamão",
+"Encruzilhada do Sul"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-bd5ecc4e",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Produção de Hortaliças em Estufas (Manejo e Construção)",
+"ultimo": "2026-12-21"
 },
 "curso-producao-de-moda-c-39fa8ae4.html": {
 "cidades": [
@@ -59837,6 +60082,22 @@
 "titulo": "Pulverizador Autopropelido",
 "ultimo": "2026-12-13"
 },
+"curso-pulverizador-autopropelido-nr-31-c-bea604a9.html": {
+"cidades": [
+"São João da Urtiga"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-bea604a9",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Pulverizador Autopropelido (NR 31)",
+"ultimo": "2026-12-21"
+},
 "curso-pulverizador-costal-c-046f6193.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -61289,7 +61550,10 @@
 },
 "curso-regulagem-e-manutencao-de-colheitadeiras-c-d7e4f885.html": {
 "cidades": [
-"Vitória das Missões"
+"Vitória das Missões",
+"Candelária",
+"Restinga Seca",
+"Não-me-toque"
 ],
 "desde": "2026-12-14",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -61697,7 +61961,9 @@
 },
 "curso-retroescavadeira-manutencao-e-operacao-c-a93e1130.html": {
 "cidades": [
-"Bagé"
+"Bagé",
+"Dom Pedrito",
+"Itatiba do Sul"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -61763,7 +62029,9 @@
 "curso-rocadeira-operacao-e-manutencao-c-51ace008.html": {
 "cidades": [
 "Porto Alegre",
-"Viamão"
+"Viamão",
+"Porto Lucena",
+"São Borja"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -62509,6 +62777,23 @@
 "tecnologia"
 ],
 "titulo": "Se expressando com tipos",
+"ultimo": "2026-12-21"
+},
+"curso-secagem-e-armazenamento-de-graos-c-77281b20.html": {
+"cidades": [
+"Dom Pedrito",
+"São Borja"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-77281b20",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Secagem e Armazenamento de Grãos",
 "ultimo": "2026-12-21"
 },
 "curso-see-abre-processo-seletivo-com-mais-de-8-mil-vagas-para-curs-c-aad0b98e.html": {
@@ -64573,7 +64858,14 @@
 "curso-soldador-rural-basico-c-cdb3a5fd.html": {
 "cidades": [
 "Ibirubá",
-"Alegrete"
+"Alegrete",
+"Santa Rosa",
+"Tupanciretã",
+"Agudo",
+"Arroio dos Ratos",
+"Guaíba",
+"Boa Vista do Incra",
+"São Borja"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
@@ -65109,6 +65401,22 @@
 ],
 "titulo": "Teatro para Executivos",
 "ultimo": "2026-12-19"
+},
+"curso-tecelagem-com-la-crua-c-39fd607a.html": {
+"cidades": [
+"Mostardas"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
+"id": "C-39fd607a",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tecelagem com Lã Crua",
+"ultimo": "2026-12-21"
 },
 "curso-tecnica-all-scissor-para-barbearia-c-8a59378a.html": {
 "cidades": [
@@ -76466,8 +76774,6 @@
 "Arroio Grande",
 "Canguçu",
 "Selbach",
-"Ijuí",
-"Santo Augusto",
 "Capão do Leão",
 "Catuípe",
 "André da Rocha",
@@ -76507,7 +76813,9 @@
 "ultimo": "2026-12-20"
 },
 "curso-tosquia-de-ovinos-metodo-tally-hi-c-7c7c8dae.html": {
-"cidades": [],
+"cidades": [
+"Tapes"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",
 "id": "C-7c7c8dae",
@@ -76518,7 +76826,7 @@
 "emprego"
 ],
 "titulo": "Tosquia de Ovinos - Método Tally-Hi",
-"ultimo": "2026-11-29"
+"ultimo": "2026-12-21"
 },
 "curso-trabalhador-agropecuario-em-geral-brigadista-florestal-compl-c-3a44a4ff.html": {
 "cidades": [
@@ -77289,7 +77597,11 @@
 "curso-tratores-agricolas-manutencao-e-operacao-c-f4968e07.html": {
 "cidades": [
 "Esmeralda",
-"Santana do Livramento"
+"Santana do Livramento",
+"Cruz Alta",
+"Erval Grande",
+"Palmeira das Missões",
+"Vale Verde"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Rio Grande do Sul (com os sindicatos rurais)",

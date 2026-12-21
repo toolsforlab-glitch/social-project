@@ -1,4 +1,7 @@
 Abelhas sem ferrão
+Adestramento de Cães para Pastoreio em Rebanho Ovino
+Apicultura - Manejo Avançado
+Apicultura - Manejo Básico
 Apicultura - Produção de Geleia Real
 Apicultura - Produção de Própolis
 Aplicação Correta e Segura de Defensivos Agrícolas - NR-31
@@ -13,6 +16,7 @@ Artesanato - Material Reciclável
 Artesanato - Patchwork - Unindo Retalhos de Tecidos
 Artesanato - Porongo
 Artesanato - Tingimento e Pintura em Tecido
+Associativismo
 Boas Práticas na Fabricação de Alimentos (BPF)
 Bolachas e Salgados Caseiros
 Básico de GPS - Sistema de Posicionamento Global
@@ -22,6 +26,7 @@ Cadastro Ambiental Rural - CAR
 Cercas Elétricas
 Compostagem, Húmus e Substratos
 Confecção com Lã Crua
+Doma Racional
 Drones na agricultura - presencial
 Educação Ambiental
 Eletricista Rural
@@ -31,6 +36,7 @@ Ferrageamento de Equídeos
 Guasqueiro - Trabalhar o Couro
 Inclusão Digital Rural - Windows (kit móvel)
 Informática Básica - Gestão Rural
+Inseminação Artificial de Ovinos
 Instalação de Motores Elétricos
 Irrigação localizada e fertirrigação
 Jardinagem
@@ -45,6 +51,8 @@ NR20 Segurança e Saúde no Trabalho - Inflamáveis e Combustíveis para Trabalh
 Nota Fiscal Avulsa - Eletrônica NFA-E
 Nutrição de Gado Leiteiro
 Operação e Manutenção de Motosserra
+Operação e Manutenção de Turboatomizadores (NR 31)
+PGR - GESTÃO DE PESSOAS NO NEGÓCIO RURAL
 PGR - IMPOSTO DE RENDA NA GESTÃO RURAL
 Panificação Caseira
 Processamento de Frutas
@@ -56,13 +64,17 @@ Produção de Derivados de Leite
 Produção de Embutidos e Defumados
 Produção de Frangos e Ovos Caipiras
 Produção de Hortaliças - Básico
+Produção de Hortaliças em Estufas (Manejo e Construção)
+Pulverizador Autopropelido (NR 31)
 Regulagem e Manutenção de Colheitadeiras
 Reprodução de Bovinos de Corte
 Reprodução e Melhoramento Genético de Bovinos de Leite
 Retroescavadeira - Manutenção e Operação
 Roçadeira - Operação e Manutenção
+Secagem e Armazenamento de Grãos
 Soldador Rural - Básico
 Suplementação e Confinamento de Bovinos de Corte
+Tecelagem com Lã Crua
 Tortas e Docinhos Caseiros
 Tosquia de Ovinos - Método Tally-Hi
 Tratores Agrícolas - Manutenção e Operação

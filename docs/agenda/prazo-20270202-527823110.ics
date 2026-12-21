@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-527823110@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Aplicativos Básicos em Informática: Ms Office
+DESCRIPTION:Senac Castro\, Castro. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=14&tc=202700019
+URL:https://www.pr.senac.br/cursos/?uep=14&tc=202700019
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Aplicativos Básicos em Informática: Ms Office
+END:VALARM
+END:VEVENT
+END:VCALENDAR

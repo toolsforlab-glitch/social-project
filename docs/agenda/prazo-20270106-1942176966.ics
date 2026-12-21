@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270106-1942176966@cursos-gratuitos
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Último dia de inscrição: Metrologia Industrial
+DESCRIPTION:Manaus. Inscreva-se até hoje. Confirme na página oficial: https://fieam.org.br/senai/wp-content/uploads/sites/16/2026/12/Chamada-Publica-GEP-01-2027-Cursos-Gratuitos-SENAI-Manaus.pdf#app-mei-003
+URL:https://fieam.org.br/senai/wp-content/uploads/sites/16/2026/12/Chamada-Publica-GEP-01-2027-Cursos-Gratuitos-SENAI-Manaus.pdf#app-mei-003
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Metrologia Industrial
+END:VALARM
+END:VEVENT
+END:VCALENDAR

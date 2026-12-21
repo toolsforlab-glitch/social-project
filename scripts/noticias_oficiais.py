@@ -18,8 +18,10 @@ import datetime
 import email.utils
 import html as _html
 import json
+import os
 import re
 import sys
+import time
 import urllib.parse
 
 from base import VERIFICACAO_INICIAL, Base, carregar_config, fechar_pendencia, pendencia_resumo
@@ -456,11 +458,11 @@ def noticias_da_api(fonte, hoje):
 LINK_FALHAS = "https://github.com/toolsforlab-glitch/social-project/blob/main/estado/noticias_oficiais.json#falhas"
 
 
-def atualizar_pendencia_falhas(base, estado, falhas_hoje):
+def atualizar_pendencia_falhas(base, estado, falhas_hoje, nao_lidas=()):
     """Uma linha só na aba de pendências com as fontes de notícias que não abriram a partir do GitHub (16/12/2026).
     Fonte que voltou a abrir sai da lista; sem nenhuma, a linha é marcada como feita."""
     nomes_fontes = {f["nome"] for f in FONTES}
-    falhas = {n: d for n, d in estado.get("falhas", {}).items() if n in falhas_hoje and n in nomes_fontes}
+    falhas = {n: d for n, d in estado.get("falhas", {}).items() if (n in falhas_hoje or n in nao_lidas) and n in nomes_fontes}
     estado["falhas"] = falhas
     if not falhas:
         fechar_pendencia(base, LINK_FALHAS, "todas as fontes de notícias voltaram a abrir a partir do GitHub.")
@@ -484,7 +486,22 @@ def main():
     novos = []
     falhas = estado.setdefault("falhas", {})
     falhas_hoje = set()
-    for f in FONTES:
+    # Limite de tempo (21/12/2026): com muitas páginas sem resposta (40 s cada) a etapa passava dos 40 minutos do
+    # GitHub e era cortada antes de gravar; perdia-se o que fora lido e a verificação das novas não corria.
+    # Agora para aos 28 minutos (NOTICIAS_LIMITE_MIN), grava o que leu e a rodada seguinte começa onde esta parou.
+    limite = float(os.environ.get("NOTICIAS_LIMITE_MIN", "28")) * 60
+    inicio = time.monotonic()
+    comeco = estado.get("proxima_fonte", 0) % len(FONTES)
+    ordem = FONTES[comeco:] + FONTES[:comeco]
+    nao_lidas = set()
+    estado["proxima_fonte"] = 0
+    for i, f in enumerate(ordem):
+        if time.monotonic() - inicio > limite:
+            nao_lidas = {g["nome"] for g in ordem[i:]}
+            estado["proxima_fonte"] = (comeco + i) % len(FONTES)
+            print(f"Limite de {limite / 60:.0f} minutos: {len(nao_lidas)} fontes ficam para a próxima rodada "
+                  f"(começa em «{f['nome']}»).")
+            break
         try:
             sem_data = set()
             if f.get("buscas"):
@@ -538,7 +555,7 @@ def main():
     if novos:
         base.acrescentar("Cursos", novos)
     base.guardar()
-    atualizar_pendencia_falhas(base, estado, falhas_hoje)
+    atualizar_pendencia_falhas(base, estado, falhas_hoje, nao_lidas)
     gravar_json(ESTADO, estado)
     print(f"Notícias oficiais: {len(novos)} cursos novos para a verificação.")
     return 0

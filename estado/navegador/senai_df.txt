@@ -1,4 +1,4 @@
-#LIDO|2026-12-14|https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
+#LIDO|2026-12-21|https://sistemafibra.org.br/senai/cursos_gratuidade/indexCursos.php
 C|7257|Qualificação Profissional|Administrador de Banco de Dados|Projetar, modelar e implementar bancos de dados relacionais, utilizando Sistemas de Gerenciamento (SGBDs) e a linguagem SQL para consulta e manipulação de dados.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
 T|7257|Senai Gama|Noturno|200
 T|7257|Senai Gama|Vespertino|200
@@ -86,9 +86,9 @@ T|7285|Senai Sobradinho|Online|250
 T|7285|Senai Taguatinga|Online|250
 C|3472|Qualificação Profissional|Desenvolvedor Front-End|Desenvolver capacidades básicas, técnicas e socioemocionais para produzir Interfaces para internet, de acordo com metodologia e padrões de qualidade, usabilidade, interatividade, robustez, acessibilidade e segurança da informação.|Idade mínima: 16 anos; Ensino Fundamental Completo; Ter conhecimento básico em Informática; Ter acesso à internet.
 T|3472|Senai Brasília|Noturno|200
+T|3472|Senai Gama|Noturno|200
 T|3472|Senai Gama|Matutino|200
 T|3472|Senai Gama|Vespertino|200
-T|3472|Senai Gama|Noturno|200
 T|3472|Senai Taguatinga|Vespertino|200
 T|3472|Senai Taguatinga|Matutino|200
 T|3472|Senai Taguatinga|Noturno|200
@@ -109,58 +109,58 @@ C|5182|Qualificação Profissional|Design Gráfico Criativo|Projetar produtos gr
 T|5182|Senai Brasília|Noturno|200
 T|5182|Senai Gama|Matutino|200
 T|5182|Senai Gama|Vespertino|200
-T|5182|Senai Taguatinga|Vespertino|200
 T|5182|Senai Taguatinga|Noturno|200
 T|5182|Senai Taguatinga|Online|200
+T|5182|Senai Taguatinga|Vespertino|200
 T|5182|Senai Taguatinga|Matutino|200
 C|5921|Qualificação Profissional|Design Gráfico Editorial|Diagramar e confeccionar layouts de impressos Editoriais (livro técnico; revista); utilizando técnicas de desenho artístico e publicitário, equipamentos e aplicativos gráficos específicos de informática, diagramar obedecendo a normas técnicas gráficas observando tecnologias de produção: pré-impressão, impressão e pós-impressão, dentro dos padrões de qualidade, segurança física, patrimonial e ambiental, adaptando ou readaptando os itens necessários ao acompanhamento e gestão do processo produtivo.|Ensino fundamental completo; Idade: Mínima de 16 anos; Operador de Microcomputador (Demonstrar conhecimento em Windows e Pacote Office básico)
 T|5921|Senai Brasília|Noturno|200
 T|5921|Senai Brasília|Noturno|200
 T|5921|Senai Gama|Matutino|200
 T|5921|Senai Gama|Vespertino|200
-T|5921|Senai Taguatinga|Vespertino|200
-T|5921|Senai Taguatinga|Matutino|200
 T|5921|Senai Taguatinga|Noturno|200
+T|5921|Senai Taguatinga|Matutino|200
+T|5921|Senai Taguatinga|Vespertino|200
 T|5921|Senai Taguatinga|Noturno|200
 C|6280|Qualificação Profissional|Eletricista de Instalações Prediais|Executar e manter as instalações elétricas em edificações atendendo aos requisitos técnicos, de qualidade, de saúde, higiene e segurança, e de meio ambiente.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 18 anos.
 T|6280|Senai Gama|Noturno|200
 T|6280|Senai Gama|Vespertino|200
 T|6280|Senai Gama|Matutino|200
-T|6280|Senai Gama|Matutino|200
 T|6280|Senai Gama|Vespertino|200
+T|6280|Senai Gama|Matutino|200
 T|6280|Senai Sobradinho|Noturno|200
 T|6280|Senai Taguatinga|Matutino|200
-T|6280|Senai Taguatinga|Noturno|200
 T|6280|Senai Taguatinga|Vespertino|200
+T|6280|Senai Taguatinga|Noturno|200
 T|6280|Senai Taguatinga|Vespertino|200
 T|6280|Senai Taguatinga|Matutino|200
 C|7318|Qualificação Profissional|Eletricista de Sistemas Eletroeletrônicos Veiculares|Realizar a manutenção dos sistemas eletroeletrônicos veiculares, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto.
 T|7318|Senai Taguatinga|Noturno|200
-T|7318|Senai Taguatinga|Noturno|200
 T|7318|Senai Taguatinga|Vespertino|200
+T|7318|Senai Taguatinga|Noturno|200
 T|7318|Senai Taguatinga|Vespertino|200
 C|5345|Qualificação Profissional|Eletricista Industrial|Executar trabalhos de montagem e manutenção de instalações elétricas em baixa tensão, e de sistemas elétricos de máquinas e equipamentos, interpretando esquemas e diagramas, realizando levantamento de cargas, montagem de quadro de distribuição e de comando, instalação de dispositivos, componentes e materiais, e programando controladores lógicos, de acordo com normas técnicas, ambientais, de qualidade e de segurança e saúde no trabalho.|Idade 18 anos completos;ter concluído 6ª série do Ensino Fundamental;acesso à Internet;curso/conhecimento em instalações residências ou prediais.
 T|5345|Senai Gama|Matutino|220
 T|5345|Senai Gama|Vespertino|220
 T|5345|Senai Sobradinho|Vespertino|220
 T|5345|Senai Taguatinga|Vespertino|220
-C|7330|Qualificação Profissional|Eletromecânico de Freio, Suspensão e Direção de Veículos Leves|Realizar a manutenção dos sistemas de freios, suspensão e direção, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos . Ensino fundamental incompleto.
-T|7330|Senai Taguatinga|Vespertino|200
-T|7330|Senai Taguatinga|Vespertino|200
-T|7330|Senai Taguatinga|Noturno|200
-T|7330|Senai Taguatinga|Noturno|200
+C|6623|Qualificação Profissional|Eletromecânico de Freio, Suspensão e Direção de Veículos Leves|Realizar a manutenção dos sistemas de freios, suspensão e direção, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos . Ensino fundamental incompleto.
+T|6623|Senai Taguatinga|Vespertino|200
+T|6623|Senai Taguatinga|Vespertino|200
+T|6623|Senai Taguatinga|Noturno|200
+T|6623|Senai Taguatinga|Noturno|200
 C|7287|Qualificação Profissional|Eletromecânico de Motocicletas|Executar serviços de manutenção em sistemas mecânicos e eletroeletrônicos de motocicletas, atendendo normas e padrões técnicos, de qualidade, saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto .
 T|7287|Senai Gama|Noturno|260
 C|7264|Qualificação Profissional|Eletromecânico de Motores de Combustão Interna|Realizar a manutenção dos sistemas de motores de combustão interna, considerando as normas, padrões e requisitos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Idade: mínimo de 16 anos. Ensino fundamental incompleto.
 T|7264|Senai Gama|Vespertino|200
-T|7264|Senai Taguatinga|Noturno|200
 T|7264|Senai Taguatinga|Vespertino|200
 T|7264|Senai Taguatinga|Noturno|200
+T|7264|Senai Taguatinga|Noturno|200
 T|7264|Senai Taguatinga|Vespertino|200
-C|5530|Qualificação Profissional|Encarregado de Projetos e Custos da Construção Civil|Elaborar orçamento de obras por meio de custos, matemática financeira, aplicativos computacionais, aliada à visão sistêmica de projetos de construção civil, considerando normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído o ensino médio. Ter, no mínimo, 18 anos.
-T|5530|Senai Taguatinga|Matutino|200
-T|5530|Senai Taguatinga|Online|200
-T|5530|Senai Taguatinga|Vespertino|200
+C|5978|Qualificação Profissional|Encarregado de Projetos e Custos da Construção Civil|Integrar orçamento de obras por meio de custos, matemática financeira, aplicativos computacionais, aliada à visão sistêmica de projetos de construção civil, considerando normas e procedimentos técnicos, de qualidade, de saúde e segurança e de meio ambiente.|Ter concluído ou estar cursando curso profissionalizante ou graduação na área de construção civil; Ter, no mínimo, 18 anos.
+T|5978|Senai Taguatinga|Online|200
+T|5978|Senai Taguatinga|Matutino|200
+T|5978|Senai Taguatinga|Vespertino|200
 C|4953|Qualificação Profissional|Instalador Hidráulico|Operacionalizar projetos de instalação de tubulações. Definir traçados e dimensionar tubulações. Especificar, quantificar e inspecionar materiais, além de preparar locais para instalações e realizar pré-montagem operacionais de pressão de fluídos e testes de estanqueidade. Proteger instalações e fazer manutenção em equipamentos e acessórios.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental; Ter, no mínimo, 18 anos.
 T|4953|Senai Taguatinga|Noturno|200
 T|4953|Senai Taguatinga|Vespertino|200
@@ -193,8 +193,8 @@ T|6315|Senai Gama|Noturno|230
 T|6315|Senai Gama|Vespertino|230
 T|6315|Senai Gama|Matutino|230
 T|6315|Senai Taguatinga|Matutino|230
-T|6315|Senai Taguatinga|Noturno|230
 T|6315|Senai Taguatinga|Vespertino|230
+T|6315|Senai Taguatinga|Noturno|230
 C|6329|Qualificação Profissional|Operador de Computador com IA|Desenvolver capacidades básicas, técnicas e socioemocionais para operar sistema operacional, aplicativos de escritório, produtividade e colaboração, IA seguindo normas e políticas da informação e de respeito à propriedade intelectual.|Idade mínima 14 anos. Ensino Médio Incompleto. Informática Básica.
 T|6329|Senai Brasília|Noturno|230
 T|6329|Senai Gama|Matutino|230
@@ -307,11 +307,12 @@ T|7298|Senai Taguatinga|Matutino|60
 T|7298|Senai Taguatinga|Vespertino|60
 C|7252|Aperfeiçoamento/Especialização Profissional|Pacote Adobe para Design de Moda|Realizar coleções cápsula em Adobe Illustrator e Adobe Photoshop no que diz respeito a produtos de moda de acordo com procedimentos técnicos, normas ambientais e de segurança.|Conhecimentos relativos à modelagem plana e/ou costura. Informática intermediária. Estar cursando ou ter concluído curso técnico ou formação superior correlata à área (com comprovação de conhecimentos relativos ao mesmo). Idade mínima: 16 anos. Ensino Médio.
 T|7252|Senai Taguatinga|Noturno|60
-C|7308|Aperfeiçoamento/Especialização Profissional|Processo Eleitoral da CIPA|Elaborar e executar todas as etapas do processo eleitoral da CIPA, de modo a orientar, acompanhar e fiscalizar o processo, alinhado às boas práticas de saúde e segurança no trabalho.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos.
-T|7308|Senai Gama|Vespertino|12
-T|7308|Senai Gama|Noturno|12
-T|7308|Senai Taguatinga|Vespertino|12
-T|7308|Senai Taguatinga|Noturno|12
+T|7252|Senai Taguatinga|Noturno|60
+C|7309|Aperfeiçoamento/Especialização Profissional|Processo Eleitoral da CIPA|Elaborar e executar todas as etapas do processo eleitoral da CIPA, de modo a orientar, acompanhar e fiscalizar o processo, alinhado às boas práticas de saúde e segurança no trabalho.|Ter concluído 5ª série ou 6º ano do Ensino Fundamental. Ter, no mínimo, 16 anos.
+T|7309|Senai Gama|Noturno|12
+T|7309|Senai Gama|Vespertino|12
+T|7309|Senai Taguatinga|Noturno|12
+T|7309|Senai Taguatinga|Vespertino|12
 C|6896|Aperfeiçoamento/Especialização Profissional|Produção de Portfólio Criativo|Conceber, esboçar, pesquisar, organizar, elaborar, diagramar, desenhar e executar leiaute, arte-final digital off e online e impressas, de portfólio criativo.|Ensino Fundamental II completo. Idade mínima: 16 anos. Informática Básica e conhecimentos prévios em design.
 T|6896|Senai Brasília|Noturno|80
 T|6896|Senai Brasília|Online|80

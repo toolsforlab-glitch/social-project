@@ -5135,7 +5135,7 @@
 "negocio"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-administrativo-c-9345fcc3.html": {
 "cidades": [
@@ -6516,7 +6516,7 @@
 "tecnologia"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-828e167a.html": {
 "cidades": [
@@ -9181,7 +9181,7 @@
 "emprego"
 ],
 "titulo": "Bases da cozinha",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-bases-da-cozinha-c-68ace93d.html": {
 "cidades": [
@@ -11080,7 +11080,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-cabeleireiro-c-3429b1e2.html": {
 "cidades": [
@@ -17198,7 +17198,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-costureiro-c-621949bf.html": {
 "cidades": [
@@ -18186,7 +18186,7 @@
 "emprego"
 ],
 "titulo": "Cuidador de Idoso",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-cuidador-de-idoso-c-ca167773.html": {
 "cidades": [],
@@ -20084,7 +20084,8 @@
 },
 "curso-cursos-tecnicos-a-distancia-remanso-c-cc5db6c6.html": {
 "cidades": [
-"Remanso"
+"Remanso",
+"Casa Nova"
 ],
 "desde": "2026-11-30",
 "entidade": "IF Baiano",
@@ -20118,7 +20119,8 @@
 },
 "curso-cursos-tecnicos-a-distancia-ruy-barbosa-c-f87d83a8.html": {
 "cidades": [
-"Ruy Barbosa"
+"Ruy Barbosa",
+"Macajuba"
 ],
 "desde": "2026-11-30",
 "entidade": "IF Baiano",
@@ -20822,7 +20824,7 @@
 "emprego"
 ],
 "titulo": "Depilador",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-depilador-c-11bd372c.html": {
 "cidades": [
@@ -21459,7 +21461,7 @@
 "tecnologia"
 ],
 "titulo": "Desenvolvedor Fullstack",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-desenvolvedor-mobile-c-5065a6db.html": {
 "cidades": [
@@ -27267,7 +27269,6 @@
 },
 "curso-espaco-confinado-nr-33-atualizacao-c-92533151.html": {
 "cidades": [
-"Ivaté",
 "Jacarezinho"
 ],
 "desde": "2026-11-30",
@@ -40098,7 +40099,7 @@
 "emprego"
 ],
 "titulo": "Introdução ao ChatGPT e Aplicações de IA Generativa",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-introducao-ao-corte-e-a-costura-c-bf999423.html": {
 "cidades": [
@@ -43215,7 +43216,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-manicure-e-pedicure-c-f8b270af.html": {
 "cidades": [
@@ -44101,7 +44102,7 @@
 "emprego"
 ],
 "titulo": "Maquiador",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-maquiador-c-b4e8fad3.html": {
 "cidades": [
@@ -44155,7 +44156,7 @@
 "emprego"
 ],
 "titulo": "Maquiagem Avançada",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-maquiagem-c-51596b2a.html": {
 "cidades": [
@@ -48210,7 +48211,7 @@
 "tecnologia"
 ],
 "titulo": "Montador e Reparador de Computador",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-montador-e-reparador-de-computador-c-e56dd1c6.html": {
 "cidades": [
@@ -49234,7 +49235,7 @@
 "emprego"
 ],
 "titulo": "Noções em Instalações Elétricas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-nocoes-gerais-de-auditoria-c-5d5d32f1.html": {
 "cidades": [],
@@ -51009,7 +51010,7 @@
 "negocio"
 ],
 "titulo": "Operador de Caixa",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-operador-de-caixa-c-bd749443.html": {
 "cidades": [
@@ -52961,7 +52962,7 @@
 "emprego"
 ],
 "titulo": "Penteados",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-penteados-contemporaneos-c-c9aced56.html": {
 "cidades": [
@@ -53646,7 +53647,7 @@
 "emprego"
 ],
 "titulo": "Pizzaiolo",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-pizzas-artesanais-c-951f9309.html": {
 "cidades": [
@@ -53678,7 +53679,7 @@
 "emprego"
 ],
 "titulo": "Pizzas Doces e Salgadas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-pizzas-e-calzones-tecnicas-de-preparo-c-d6b66a93.html": {
 "cidades": [
@@ -55023,7 +55024,7 @@
 "emprego"
 ],
 "titulo": "Práticas Administrativas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-praticas-administrativas-c-f968011b.html": {
 "cidades": [
@@ -55752,7 +55753,8 @@
 "Castro",
 "Francisco Beltrão",
 "Umuarama",
-"Bela Vista do Paraíso"
+"Bela Vista do Paraíso",
+"Londrina"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -57929,7 +57931,8 @@
 },
 "curso-producao-de-paes-doces-e-salgados-c-7893d6f0.html": {
 "cidades": [
-"Campo Largo"
+"Campo Largo",
+"Londrina"
 ],
 "desde": "2026-12-10",
 "entidade": "Senac Paraná (Programa Senac de Gratuidade)",
@@ -61900,7 +61903,7 @@
 "emprego"
 ],
 "titulo": "Salgadeiro",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-salgadeiro-c-f17a4b3e.html": {
 "cidades": [
@@ -66078,7 +66081,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Serviços de Manicure",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-de-servicos-de-recepcao-hoteleira-programa-trajetor-c-12fae5a8.html": {
 "cidades": [
@@ -75924,7 +75927,7 @@
 "emprego"
 ],
 "titulo": "Tecnologias de Jogos para Inovação -",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnologias-digitais-voltadas-a-economia-circular-c-f1c54580.html": {
 "cidades": [
@@ -78214,7 +78217,7 @@
 "negocio"
 ],
 "titulo": "Vendedor",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-vendedor-c-548fc924.html": {
 "cidades": [

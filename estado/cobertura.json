@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 82
+   "cursos_presenciais": 96
   },
   {
    "posicao": 2,
@@ -70,7 +70,7 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 17
+   "cursos_presenciais": 20
   },
   {
    "posicao": 11,
@@ -91,7 +91,7 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 14,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 22,
@@ -175,7 +175,7 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 11
   },
   {
    "posicao": 26,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 21
+   "cursos_presenciais": 23
   },
   {
    "posicao": 38,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 40,
@@ -357,7 +357,7 @@
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 4
   },
   {
    "posicao": 52,

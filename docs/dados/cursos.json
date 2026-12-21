@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T16:56",
+ "atualizado": "2026-12-21T00:19",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -130,7 +130,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -172,7 +172,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -203,7 +203,7 @@
      "o_que_levar": ""
     }
    ],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "2026-11-03",
    "duracao": "",
    "matricula": "",
@@ -368,7 +368,7 @@
      "telefone": "88(99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -376,7 +376,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -463,7 +463,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -471,7 +471,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -558,7 +558,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -566,7 +566,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -663,7 +663,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -671,7 +671,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -768,7 +768,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -776,7 +776,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -875,7 +875,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -883,7 +883,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -982,7 +982,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -990,7 +990,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -23903,9 +23903,9 @@
    },
    "pais": "BR",
    "regiao": "Bahia",
-   "cidade": "Ruy Barbosa",
-   "descricao": "",
-   "descricao_origem": "",
+   "cidade": "Ruy Barbosa, Macajuba",
+   "descricao": "Cursos técnicos a distância do IF Baiano (Campus Ruy Barbosa) para quem já terminou o ensino médio. No polo de Ruy Barbosa: Informática, Secretaria Escolar e Vendas. No polo de Macajuba: Informática, Secretaria Escolar e Multimeios Didáticos. São 230 vagas; Vendas dura 12 meses e os outros cursos, 18 meses. A seleção é por manifestação de interesse e a inscrição é gratuita, até 08/01/2027.",
+   "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
@@ -23971,9 +23971,9 @@
    },
    "pais": "BR",
    "regiao": "Bahia",
-   "cidade": "Remanso",
-   "descricao": "",
-   "descricao_origem": "",
+   "cidade": "Remanso, Casa Nova",
+   "descricao": "Cursos técnicos a distância do IF Baiano (Campus Remanso) para quem já terminou o ensino médio. No polo de Remanso: Informática, Redes de Computadores, Secretaria Escolar, Vendas e Multimeios Didáticos. No polo de Casa Nova: Informática, Redes de Computadores, Secretaria Escolar e Vendas. São 380 vagas, em cursos de 18 meses. A seleção é por manifestação de interesse e a inscrição é gratuita, até 08/01/2027.",
+   "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
@@ -50821,7 +50821,7 @@
    "inscricoes_ate": "2027-01-22",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-21",
    "turmas": [],
    "em_revisao": false,
@@ -100662,39 +100662,6 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=119#turma-ivate-2026-12-21",
-     "unidade": "sindicato rural",
-     "cidade": "Ivaté",
-     "local": null,
-     "inicio": "2026-12-21",
-     "fim": "2026-12-21",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Ivaté",
-     "titulo_fonte": "Espaço Confinado | NR 33 | Atualização",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 21/12/2026 a 21/12/2026, em Ivaté. Inscrição no sindicato rural: (44) 3673-1134 / (44) 98415-7278 · ruralivate@uol.com.br.",
-     "verificado_em": "2026-12-20",
-     "reserva": "",
-     "regra_vagas": ""
-    },
     {
      "por_abrir": false,
      "abertura": "",
@@ -480899,7 +480866,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -480942,7 +480909,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -480950,7 +480917,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -499364,7 +499331,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499406,7 +499373,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499414,7 +499381,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -499512,7 +499479,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499520,7 +499487,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -503339,7 +503306,7 @@
      "telefone": "3066-7000",
      "inscricao": "online",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503347,7 +503314,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -537351,7 +537318,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -537359,7 +537326,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -537456,7 +537423,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -537498,7 +537465,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -537506,7 +537473,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -537603,7 +537570,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -537611,7 +537578,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -537708,7 +537675,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -537716,7 +537683,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -578459,7 +578426,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -578467,7 +578434,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -578554,7 +578521,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -578562,7 +578529,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -578649,7 +578616,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -578657,7 +578624,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -599449,106 +599416,6 @@
    "turmas_unidade": ""
   },
   {
-   "id": "C-e8fe40c6",
-   "titulo": "Caminhão Munck | NR 31.12",
-   "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
-   "url": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=139",
-   "pagina_propria": true,
-   "local": "BR-PR",
-   "modalidade": "presencial",
-   "destino": {
-    "tipo": "curso",
-    "procurar": "",
-    "conta": "",
-    "frase": "",
-    "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma)."
-   },
-   "pais": "BR",
-   "regiao": "Paraná",
-   "cidade": "",
-   "descricao": "O “caminhão munck” possui um braço hidráulico de içamento com o qual é possível erguer, baixar ou movimentar cargas de grande peso. Entre seus principais usos estão descarregar, transportar, remover máquinas e peças pesadas em curtas distâncias e alturas. Este curso, que segue normas de saúde e segurança no trabalho, é voltado para operadores desse tipo de guincho sobre caminhões – desde que exerçam sua atividade em empresas rurais. Entre os principais conteúdos estão orientações sobre o equipamento, como funções, comandos, itens de manutenção e técnicas operacionais. As questões são apresenta",
-   "descricao_origem": "pagina",
-   "gratuidade_comprovada": true,
-   "necessidades": [
-    "profissao",
-    "emprego"
-   ],
-   "exclusivo_para": "Produtores rurais, Trabalhadores rurais",
-   "requisitos": "Maior de 18 anos; Escolaridade: Ser alfabetizado",
-   "certificado": "",
-   "certificado_comprovado": false,
-   "inscricoes_ate": "",
-   "data_por_confirmar": false,
-   "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "",
-   "turmas": [
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=139#turma-cidade-gaucha-2026-12-21",
-     "unidade": "sindicato rural",
-     "cidade": "Cidade Gaúcha",
-     "local": null,
-     "inicio": "2026-12-21",
-     "fim": "2026-12-29",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Cidade Gaúcha",
-     "titulo_fonte": "Caminhão Munck | NR 31.12",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 21/12/2026 a 29/12/2026, em Cidade Gaúcha. Inscrição no sindicato rural: (44) 3675-1245 / (44) 99172-7726 · srgaucha@gmail.com.",
-     "verificado_em": "2026-12-20",
-     "reserva": "",
-     "regra_vagas": ""
-    }
-   ],
-   "em_revisao": false,
-   "aviso": "",
-   "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
-   "inicio": "",
-   "duracao": "24 horas",
-   "matricula": "",
-   "primeiro_visto": "2026-12-17",
-   "como_me_inscrever": [
-    "Veja na lista de turmas a cidade e as datas que lhe servem.",
-    "Ligue ou escreva ao sindicato rural indicado na turma e faça a inscrição.",
-    "Pergunte se ainda há vagas e o que levar."
-   ],
-   "antes": [],
-   "idade_minima": null,
-   "idade_maxima": null,
-   "escolaridade": "",
-   "renda": "",
-   "cadunico": "",
-   "turnos": [],
-   "internet": "",
-   "ajuda": "",
-   "documentos": "",
-   "etiquetas": [],
-   "ajuda_rotulo": "",
-   "vagas": "",
-   "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
-  },
-  {
    "id": "C-d3e63d89",
    "titulo": "Bordados / Pontos Básicos",
    "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -613753,7 +613620,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -613761,7 +613628,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -613859,7 +613726,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -613867,7 +613734,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -613964,7 +613831,7 @@
      "telefone": "(88)99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -613972,7 +613839,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -614070,7 +613937,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -614078,7 +613945,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -635185,7 +635052,7 @@
    "inscricoes_ate": "2027-01-06",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-21",
    "turmas": [],
    "em_revisao": false,
@@ -638560,7 +638427,7 @@
    "inscricoes_ate": "2026-12-21",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-21",
    "turmas": [],
    "em_revisao": false,
@@ -638624,7 +638491,7 @@
    "inscricoes_ate": "2026-12-21",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-21",
    "turmas": [],
    "em_revisao": false,
@@ -638688,7 +638555,7 @@
    "inscricoes_ate": "2026-12-21",
    "data_por_confirmar": false,
    "so_futuro": false,
-   "situacao": "Por abrir",
+   "situacao": "Aberto",
    "abertura": "2026-12-21",
    "turmas": [],
    "em_revisao": false,

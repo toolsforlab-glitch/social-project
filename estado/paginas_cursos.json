@@ -102,7 +102,7 @@
 "emprego"
 ],
 "titulo": "5S",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-a-arte-de-fazer-festas-e-eventos-tematicos-c-4c157dc9.html": {
 "cidades": [
@@ -546,7 +546,7 @@
 "emprego"
 ],
 "titulo": "Acionamentos com Inversor de Frequência",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-acoes-de-educacao-em-saude-na-farmacia-c-6d6da2b0.html": {
 "cidades": [
@@ -839,7 +839,7 @@
 "emprego"
 ],
 "titulo": "Administração de Sistemas ServiceNow - CSA",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-administracao-de-vendas-conceitos-iniciais-c-410f33f8.html": {
 "cidades": [],
@@ -1347,7 +1347,7 @@
 "emprego"
 ],
 "titulo": "Adobe Illustrator",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-adobe-photoshop-c-1c8415e4.html": {
 "cidades": [
@@ -1363,7 +1363,7 @@
 "emprego"
 ],
 "titulo": "Adobe Photoshop",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-adobe-rush-edicao-de-videos-para-midias-sociais-c-955adbed.html": {
 "cidades": [
@@ -1761,7 +1761,7 @@
 },
 "curso-agricultura-de-precisao-piloto-automatico-de-maquinas-c-2400669a.html": {
 "cidades": [
-"Prudentópolis"
+"Jandaia do Sul"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -1773,7 +1773,7 @@
 "emprego"
 ],
 "titulo": "Agricultura de Precisão | Piloto Automático de Máquinas",
-"ultimo": "2026-12-14"
+"ultimo": "2026-12-21"
 },
 "curso-agricultura-de-precisao-processamento-de-imagens-de-satelite-c-8aad07fc.html": {
 "cidades": [
@@ -1840,8 +1840,11 @@
 },
 "curso-agrodigital-word-excel-e-mail-e-internet-c-cfa0f8bf.html": {
 "cidades": [
+"Tibagi",
 "Uraí",
-"Ribeirão do Pinhal"
+"Ventania",
+"Ribeirão do Pinhal",
+"Imbaú"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -1974,7 +1977,7 @@
 "emprego"
 ],
 "titulo": "Ajustador mecânico",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-ajustes-e-reformas-do-vestuario-c-500f0894.html": {
 "cidades": [
@@ -2649,7 +2652,8 @@
 },
 "curso-analise-sensorial-e-classificacao-de-cachaca-c-0ec4e938.html": {
 "cidades": [
-"Sacramento"
+"Sacramento",
+"Três Marias"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -3178,7 +3182,12 @@
 },
 "curso-aplicacao-de-defensivos-agricolas-nr-31-7-c-e9b36040.html": {
 "cidades": [
-"Adrianópolis"
+"Arapoti",
+"Paranavaí",
+"Adrianópolis",
+"Jaguariaíva",
+"Ponta Grossa",
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -4151,7 +4160,7 @@
 },
 "curso-artesanato-com-produtos-apicolas-c-6f8f2631.html": {
 "cidades": [
-"Chopinzinho"
+"Ortigueira"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -4163,11 +4172,12 @@
 "emprego"
 ],
 "titulo": "Artesanato com produtos apícolas",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-21"
 },
 "curso-artesanato-com-sementes-producao-de-biojoias-c-1fe051ad.html": {
 "cidades": [
-"Kaloré"
+"Kaloré",
+"Sertaneja"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -4309,6 +4319,22 @@
 "titulo": "Artesanato em Argila e Congêneres",
 "ultimo": "2026-12-21"
 },
+"curso-artesanato-em-bambu-tecnicas-e-criacoes-para-iniciantes-c-25f7b546.html": {
+"cidades": [
+"Sertaneja"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-25f7b546",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Artesanato em Bambu | Técnicas e Criações para Iniciantes",
+"ultimo": "2026-12-21"
+},
 "curso-artesanato-em-bambu-utilitarios-c-12eed45c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -4442,7 +4468,7 @@
 },
 "curso-artesanato-em-palha-de-milho-arte-floral-c-8afa37f0.html": {
 "cidades": [
-"Bituruna"
+"Querência do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -4454,7 +4480,7 @@
 "emprego"
 ],
 "titulo": "Artesanato em Palha de Milho | Arte Floral",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-21"
 },
 "curso-artesanato-em-palha-de-milho-decorativos-c-61008dc0.html": {
 "cidades": [],
@@ -5459,7 +5485,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Controle da Qualidade",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-de-controle-de-qualidade-senai-df-gratuidade-regi-c-4f2dbf31.html": {
 "cidades": [
@@ -5905,7 +5931,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Marketing e Vendas",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-de-marketing-e-vendas-c-25aa806f.html": {
 "cidades": [
@@ -6332,7 +6358,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-de-recursos-humanos-c-7a3e1be9.html": {
 "cidades": [
@@ -6786,7 +6812,7 @@
 "emprego"
 ],
 "titulo": "Assistente Financeiro",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-assistente-financeiro-c-ef81bb06.html": {
 "cidades": [
@@ -7537,7 +7563,7 @@
 "emprego"
 ],
 "titulo": "Auriculoterapia",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auriculoterapia-integrada-c-e1ed5d95.html": {
 "cidades": [
@@ -7577,7 +7603,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D Aplicado à Construção Civil",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-autocad-2d-c-b581e618.html": {
 "cidades": [
@@ -7593,7 +7619,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-autocad-basico-c-5283ea63.html": {
 "cidades": [
@@ -7924,9 +7950,9 @@
 },
 "curso-auxiliar-administrativo-c-800eab19.html": {
 "cidades": [
-"Sertãozinho",
 "São Paulo",
-"Votuporanga"
+"Votuporanga",
+"Sertãozinho"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
@@ -7938,7 +7964,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar Administrativo",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auxiliar-administrativo-c-a9bdb815.html": {
 "cidades": [
@@ -7987,7 +8013,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar da Qualidade em Laboratórios",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auxiliar-de-almoxarifado-c-0310d6fc.html": {
 "cidades": [
@@ -8019,7 +8045,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Análises Clínicas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auxiliar-de-confeitaria-c-7f1b81c4.html": {
 "cidades": [
@@ -8259,7 +8285,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auxiliar-de-logistica-c-c73e9bd8.html": {
 "cidades": [
@@ -8378,7 +8404,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Produção",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-auxiliar-de-recursos-humanos-c-94290c7d.html": {
 "cidades": [
@@ -8805,7 +8831,7 @@
 "emprego"
 ],
 "titulo": "Banco de Dados para Data Science",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-banco-de-dados-para-web-c-6535484a.html": {
 "cidades": [
@@ -9946,7 +9972,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Fabricação de Medicamentos (bpfm)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-boas-praticas-de-higiene-na-fabricacao-de-alimentos-c-23f0852c.html": {
 "cidades": [],
@@ -9976,7 +10002,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Laboratório - BPL",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-10e19caf.html": {
 "cidades": [],
@@ -10131,6 +10157,7 @@
 "curso-boas-praticas-no-manuseio-de-alimentos-c-61642c41.html": {
 "cidades": [
 "Campina da Lagoa",
+"Marumbi",
 "Nova Cantu",
 "Nova Tebas"
 ],
@@ -11008,9 +11035,11 @@
 },
 "curso-brigada-de-incendio-npt-017-c-50eaa248.html": {
 "cidades": [
+"Rolândia",
 "Mallet",
 "Santa Mariana",
-"Santo Antônio da Platina"
+"Santo Antônio da Platina",
+"Ponta Grossa"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -11757,7 +11786,7 @@
 "emprego"
 ],
 "titulo": "Cálculos e segurança na administração de medicamentos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-calculos-utilizados-na-dispensacao-e-controle-de-estoque-de-c-6632d666.html": {
 "cidades": [
@@ -12453,7 +12482,7 @@
 "emprego"
 ],
 "titulo": "Ccna V7: Switching, Routing AND Wireless Essentials",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-ccnav7-introduction-to-networks-ccna-1-c-b6848b88.html": {
 "cidades": [
@@ -12773,7 +12802,7 @@
 "emprego"
 ],
 "titulo": "Cibersegurança na Nuvem",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-ciberseguranca-sem-misterio-seguranca-digital-essencial-c-d16b7365.html": {
 "cidades": [],
@@ -12863,6 +12892,22 @@
 "titulo": "Clássicos da Sociologia",
 "ultimo": "2026-11-24"
 },
+"curso-classificacao-de-aveia-c-c43df872.html": {
+"cidades": [
+"Mauá da Serra"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-c43df872",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Classificação de Aveia",
+"ultimo": "2026-12-21"
+},
 "curso-classificacao-de-feijao-c-63d70b12.html": {
 "cidades": [
 "Campo do Tenente"
@@ -12882,6 +12927,8 @@
 "curso-classificacao-de-milho-e-soja-c-66e86720.html": {
 "cidades": [
 "Boa Esperança",
+"Arapoti",
+"Itambé",
 "Ribeirão do Pinhal"
 ],
 "desde": "2026-11-30",
@@ -12914,7 +12961,7 @@
 },
 "curso-classificacao-de-trigo-c-e880fbf7.html": {
 "cidades": [
-"Conselheiro Mairinck"
+"Mauá da Serra"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -12926,7 +12973,7 @@
 "emprego"
 ],
 "titulo": "Classificação de Trigo",
-"ultimo": "2026-12-16"
+"ultimo": "2026-12-21"
 },
 "curso-classificacao-e-degustacao-de-cafe-c-a28a4a8f.html": {
 "cidades": [
@@ -13266,7 +13313,8 @@
 "curso-colhedora-de-cana-de-acucar-c-ec250e1f.html": {
 "cidades": [
 "Marumbi",
-"Bom Sucesso"
+"Bom Sucesso",
+"Paraíso do Norte"
 ],
 "desde": "2026-12-15",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -13295,6 +13343,22 @@
 ],
 "titulo": "Colhedora Tangencial de Grãos | NR 31.12",
 "ultimo": "2026-12-13"
+},
+"curso-colhedora-tangencial-de-graos-operacao-e-manutencao-c-93759ad5.html": {
+"cidades": [
+"Maringá"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-93759ad5",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Colhedora Tangencial de Grãos | Operação e Manutenção",
+"ultimo": "2026-12-21"
 },
 "curso-colhedora-tangencial-de-graos-regulagens-de-colhedoras-autom-c-aa499368.html": {
 "cidades": [
@@ -13379,7 +13443,8 @@
 },
 "curso-combate-de-formigas-cortadeiras-c-24686101.html": {
 "cidades": [
-"Adrianópolis"
+"Adrianópolis",
+"Alto Paraná"
 ],
 "desde": "2026-12-18",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -13391,6 +13456,22 @@
 "emprego"
 ],
 "titulo": "Combate de formigas cortadeiras",
+"ultimo": "2026-12-21"
+},
+"curso-combate-de-formigas-cortadeiras-c-344b0bf3.html": {
+"cidades": [
+"Jaguariaíva"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-344b0bf3",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Combate de Formigas Cortadeiras",
 "ultimo": "2026-12-21"
 },
 "curso-comece-a-empreender-na-comunidade-c-bec81ce2.html": {
@@ -13542,6 +13623,22 @@
 ],
 "titulo": "Comida Natalina – Escola de Gastronomia Social Mercado Municipal",
 "ultimo": "2026-12-06"
+},
+"curso-comida-popular-cearense-sabores-de-rua-c-f3edacc5.html": {
+"cidades": [
+"Quixeré"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Centec (Rede CVT)",
+"id": "C-f3edacc5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Comida Popular Cearense: Sabores de Rua",
+"ultimo": "2026-12-21"
 },
 "curso-comidas-de-rua-c-a53adad0.html": {
 "cidades": [
@@ -14352,7 +14449,7 @@
 "emprego"
 ],
 "titulo": "Componentes da Rede de Média Tensão",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-comportamento-do-consumidor-pos-crise-c-3bf6a09e.html": {
 "cidades": [],
@@ -14683,6 +14780,23 @@
 "titulo": "Comunicação e relacionamento com seus clientes",
 "ultimo": "2026-12-21"
 },
+"curso-comunicacao-e-resolucao-de-problemas-c-45f74557.html": {
+"cidades": [
+"Paraíso do Norte",
+"Jaguariaíva"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-45f74557",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Comunicação e Resolução de Problemas",
+"ultimo": "2026-12-21"
+},
 "curso-comunicacao-eficaz-para-negocios-rurais-c-c11e524c.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -14700,10 +14814,13 @@
 },
 "curso-comunicacao-eficaz-tecnicas-e-praticas-para-falar-bem-c-f26c62fb.html": {
 "cidades": [
+"Arapoti",
 "Fernandes Pinheiro",
+"Bom Sucesso",
 "Irati",
 "Cidade Gaúcha",
 "Rosário do Ivaí",
+"Grandes Rios",
 "Nova Cantu",
 "Ubiratã"
 ],
@@ -15774,7 +15891,8 @@
 },
 "curso-conservas-molhos-e-temperos-c-3adf630a.html": {
 "cidades": [
-"Prudentópolis"
+"Prudentópolis",
+"Quedas do Iguaçu"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -15908,7 +16026,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Alvenaria",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-construtor-de-alvenaria-senai-df-gratuidade-regimental-edita-c-5f62d027.html": {
 "cidades": [
@@ -15940,7 +16058,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Móveis por meio de Processos Convencionais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-consultoria-de-imagem-c-a1cd7ab4.html": {
 "cidades": [
@@ -16380,7 +16498,7 @@
 "emprego"
 ],
 "titulo": "Controle de Produção",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-controle-de-qualidade-c-78651ac9.html": {
 "cidades": [
@@ -16505,7 +16623,7 @@
 "emprego"
 ],
 "titulo": "Controle e acompanhamento de desempenho em redes sociais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-controle-organico-de-pragas-e-doencas-c-e5aae595.html": {
 "cidades": [],
@@ -17451,7 +17569,7 @@
 "emprego"
 ],
 "titulo": "Costureiro de Lingerie - Calcinha",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-costureiro-industrial-corte-e-costura-c-852c8246.html": {
 "cidades": [
@@ -17800,7 +17918,7 @@
 "emprego"
 ],
 "titulo": "Criação de Agentes de IA com o Microsoft AI Foundry",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-criacao-de-conteudo-para-midias-digitais-c-a497afcc.html": {
 "cidades": [
@@ -18192,7 +18310,7 @@
 "emprego"
 ],
 "titulo": "Cromatografia Líquida de Alta Performance - HPLC",
-"ultimo": "2026-12-17"
+"ultimo": "2026-12-21"
 },
 "curso-cuidado-e-desenvolvimento-na-educacao-infantil-c-6edce25a.html": {
 "cidades": [],
@@ -20583,7 +20701,7 @@
 "emprego"
 ],
 "titulo": "Dashboards com Google Looker Studio",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-databricks-fundamentals-com-teste-para-o-selo-c-4df7df74.html": {
 "cidades": [],
@@ -20669,7 +20787,7 @@
 "emprego"
 ],
 "titulo": "Deep Learning e Inteligência Artificial Generativa Aplicada",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-defensivo-agricola-automotriz-c-6ac9e4c0.html": {
 "cidades": [
@@ -21111,12 +21229,12 @@
 "São João Batista do Glória",
 "Além Paraíba",
 "Pirapetinga",
-"Maria da Fé",
 "Três Marias",
 "Abaeté",
 "Ervália",
 "Dom Silvério",
-"Rio Paranaíba"
+"Rio Paranaíba",
+"Maria da Fé"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -21830,7 +21948,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de Agentes com IA - 103",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-desenvolvimento-de-apresentacoes-com-slides-c-c6c6b469.html": {
 "cidades": [],
@@ -22183,7 +22301,7 @@
 "emprego"
 ],
 "titulo": "Design de Jogos Digitais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-design-de-livros-impressos-e-e-books-c-535fbfa5.html": {
 "cidades": [
@@ -22216,7 +22334,7 @@
 "emprego"
 ],
 "titulo": "Design de Marca",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-design-de-mechas-e-de-cor-c-5e90e2b4.html": {
 "cidades": [
@@ -22661,7 +22779,7 @@
 "emprego"
 ],
 "titulo": "Design UX e UI",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-designer-de-interface-web-c-020fb29f.html": {
 "cidades": [
@@ -22677,7 +22795,7 @@
 "emprego"
 ],
 "titulo": "Designer de Interface Web",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-designer-de-sobrancelhas-brow-lamination-henna-mapeamento-e-c-56c7c646.html": {
 "cidades": [
@@ -22987,7 +23105,7 @@
 "emprego"
 ],
 "titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-dimensionamento-de-sistemas-hidraulicos-industriais-senai-df-c-28faeb2d.html": {
 "cidades": [
@@ -24144,7 +24262,7 @@
 "emprego"
 ],
 "titulo": "E-commerce - Construção e Operacionalização",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-e-commerce-do-planejamento-a-execucao-c-0b3070d8.html": {
 "cidades": [
@@ -24381,7 +24499,7 @@
 "emprego"
 ],
 "titulo": "Edição de Vídeos com Adobe Premiere",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-edital-no-32-2026-processo-seletivo-para-curso-de-formacao-i-c-6cd7eb77.html": {
 "cidades": [
@@ -25321,7 +25439,7 @@
 "emprego"
 ],
 "titulo": "Eletricista Automotivo de Veículos Leves",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-eletricista-de-audiovisual-c-9e330dee.html": {
 "cidades": [
@@ -25487,7 +25605,7 @@
 "emprego"
 ],
 "titulo": "Eletricista de Manutenção Industrial",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-eletricista-de-obras-c-e175a436.html": {
 "cidades": [
@@ -25936,7 +26054,7 @@
 "emprego"
 ],
 "titulo": "Eletropneumática",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-embutidos-e-defumados-carne-de-frango-c-b480e726.html": {
 "cidades": [],
@@ -26637,7 +26755,7 @@
 "emprego"
 ],
 "titulo": "Energia Solar Fotovoltaica - Tecnologias e Aplicações",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-energia-solar-fundamentos-viabilidade-e-projeto-basico-de-si-c-03870110.html": {
 "cidades": [],
@@ -26710,7 +26828,7 @@
 "emprego"
 ],
 "titulo": "Engenharia de Prompts na Comunicação com IA",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-ensaios-fisico-quimicos-aplicados-a-insumos-farmaceuticos-c-0067d8cd.html": {
 "cidades": [
@@ -26726,7 +26844,7 @@
 "emprego"
 ],
 "titulo": "Ensaios Físico-químicos Aplicados a Insumos Farmacêuticos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-ensino-e-aprendizagem-a-comunicacao-professor-aluno-c-b83eeb2b.html": {
 "cidades": [],
@@ -27227,8 +27345,11 @@
 },
 "curso-escavadeira-hidraulica-nr-31-12-c-bcb62483.html": {
 "cidades": [
+"Ângulo",
+"Ortigueira",
 "Imbituva",
-"Califórnia"
+"Califórnia",
+"Tibagi"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -27273,7 +27394,9 @@
 },
 "curso-escolta-de-maquinas-agricolas-c-bf383a90.html": {
 "cidades": [
-"Marilândia do Sul"
+"Marilândia do Sul",
+"Mandaguari",
+"Faxinal"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -27442,6 +27565,7 @@
 },
 "curso-espaco-confinado-nr-33-atualizacao-c-92533151.html": {
 "cidades": [
+"Nova Londrina",
 "Jacarezinho"
 ],
 "desde": "2026-11-30",
@@ -28779,7 +28903,7 @@
 },
 "curso-etica-responsabilidade-e-inovacao-c-a0be17d6.html": {
 "cidades": [
-"Mamborê"
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -28791,7 +28915,7 @@
 "emprego"
 ],
 "titulo": "Ética, Responsabilidade e Inovação",
-"ultimo": "2026-12-08"
+"ultimo": "2026-12-21"
 },
 "curso-etiqueta-profissional-c-89520a6a.html": {
 "cidades": [],
@@ -28944,7 +29068,7 @@
 "emprego"
 ],
 "titulo": "Excel Avançado",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-excel-avancado-i-funcoes-c-4ddca456.html": {
 "cidades": [
@@ -29029,7 +29153,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-excel-basico-c-a6eb6489.html": {
 "cidades": [
@@ -29079,7 +29203,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico com IA Generativa",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
 "cidades": [
@@ -29325,8 +29449,8 @@
 },
 "curso-excel-primeiros-passos-nas-planilhas-eletronicas-c-c9016142.html": {
 "cidades": [
-"Arapoti",
-"Uraí"
+"Doutor Camargo",
+"Arapoti"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -29338,7 +29462,7 @@
 "emprego"
 ],
 "titulo": "Excel | Primeiros Passos nas Planilhas Eletrônicas",
-"ultimo": "2026-12-16"
+"ultimo": "2026-12-21"
 },
 "curso-excelencia-em-vendas-c-e20d1c31.html": {
 "cidades": [
@@ -29546,7 +29670,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Bolos Confeitados",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fabricacao-de-cachaca-c-ac6211a4.html": {
 "cidades": [],
@@ -29593,7 +29717,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Ovos de Páscoa",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fabricacao-de-ovos-de-pascoa-senai-df-gratuidade-regimental-c-7403b585.html": {
 "cidades": [
@@ -29626,7 +29750,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Pães Especiais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fabricacao-de-pizzas-artesanais-c-ebe370bf.html": {
 "cidades": [
@@ -30408,7 +30532,7 @@
 "emprego"
 ],
 "titulo": "Finanças corporativas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-financas-o-que-preciso-saber-para-empreender-c-05f909e9.html": {
 "cidades": [
@@ -31578,7 +31702,7 @@
 "emprego"
 ],
 "titulo": "Fotografia Digital",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fotografia-e-audiovisual-para-producao-de-janelas-de-libras-c-dab5d11d.html": {
 "cidades": [],
@@ -32250,7 +32374,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos da Mecatrônica",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fundamentos-da-medicina-tradicional-chinesa-c-160357c7.html": {
 "cidades": [
@@ -32426,12 +32550,11 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial e Análise de Dados",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
 "cidades": [
 "Mogi das Cruzes",
-"Bauru",
 "Marília",
 "São Paulo"
 ],
@@ -32445,7 +32568,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial Generativa - Google Cloud",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fundamentos-de-logica-teoria-dos-numeros-e-criptografia-c-7b538b6b.html": {
 "cidades": [],
@@ -32680,7 +32803,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos do Python 1",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-fundamentos-do-python-1-senai-df-gratuidade-regimental-edita-c-753b458e.html": {
 "cidades": [
@@ -33259,7 +33382,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Energia Elétrica",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-gerenciamento-de-producao-operacional-logistico-c-4dcf9540.html": {
 "cidades": [
@@ -33307,7 +33430,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Projetos Ágeis",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-gerenciamento-de-residuos-reciclaveis-e-organicos-c-a4791462.html": {
 "cidades": [],
@@ -33512,7 +33635,7 @@
 },
 "curso-gestao-da-mudanca-c-a7618d5a.html": {
 "cidades": [
-"Mamborê"
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -33524,7 +33647,7 @@
 "emprego"
 ],
 "titulo": "Gestão da Mudança",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-21"
 },
 "curso-gestao-da-qualidade-em-processos-c-382e0b76.html": {
 "cidades": [
@@ -33540,7 +33663,7 @@
 "emprego"
 ],
 "titulo": "Gestão da Qualidade em Processos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-gestao-da-qualidade-em-processos-c-492d9b7b.html": {
 "cidades": [
@@ -33721,11 +33844,12 @@
 "emprego"
 ],
 "titulo": "Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-gestao-de-equipes-c-5396828e.html": {
 "cidades": [
-"Mamborê"
+"Jaguariaíva",
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -33737,7 +33861,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Equipes",
-"ultimo": "2026-12-09"
+"ultimo": "2026-12-21"
 },
 "curso-gestao-de-equipes-como-diferencial-competitivo-c-cfdd6e63.html": {
 "cidades": [],
@@ -34404,7 +34528,7 @@
 },
 "curso-gestao-financeira-analise-de-resultados-para-negocios-susten-c-e46bb5e3.html": {
 "cidades": [
-"Medianeira"
+"Arapoti"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -34417,7 +34541,7 @@
 "negocio"
 ],
 "titulo": "Gestão Financeira | Análise de Resultados para Negócios Sustentáveis",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-21"
 },
 "curso-gestao-financeira-c-26602af1.html": {
 "cidades": [],
@@ -35874,7 +35998,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Rede Wireless",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-c-32f72929.html": {
 "cidades": [
@@ -35891,7 +36015,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foun-c-799705ec.html": {
 "cidades": [
@@ -35908,7 +36032,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-implantacao-de-servicos-em-nuvem-microsoft-az-900-c-b6ec3234.html": {
 "cidades": [
@@ -35940,7 +36064,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - Microsoft AZ-900",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-implantacao-do-creep-feeding-em-propriedades-de-bovino-de-co-c-ca8f64cb.html": {
 "cidades": [],
@@ -36402,7 +36526,9 @@
 "ultimo": "2026-11-28"
 },
 "curso-inflamaveis-e-combustiveis-nr-20-basico-c-c3836079.html": {
-"cidades": [],
+"cidades": [
+"Jaguariaíva"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-c3836079",
@@ -36413,11 +36539,12 @@
 "emprego"
 ],
 "titulo": "Inflamáveis e Combustíveis | NR 20 | Básico",
-"ultimo": "2026-12-07"
+"ultimo": "2026-12-21"
 },
 "curso-inflamaveis-e-combustiveis-nr-20-intermediario-c-85a7f6a2.html": {
 "cidades": [
-"Jacarezinho"
+"Jacarezinho",
+"Paranavaí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -36722,7 +36849,7 @@
 "digital"
 ],
 "titulo": "Informática Básica e Mídias Sociais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-informatica-basica-excel-inicial-c-82d07e71.html": {
 "cidades": [
@@ -36978,7 +37105,7 @@
 "emprego"
 ],
 "titulo": "Informática Essencial",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-21"
 },
 "curso-informatica-essencial-windows-e-office-c-cc01eda7.html": {
 "cidades": [
@@ -38260,7 +38387,7 @@
 "emprego"
 ],
 "titulo": "Inspetor de Qualidade",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-inspetor-de-qualidade-c-92a2e1e1.html": {
 "cidades": [
@@ -38358,7 +38485,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Drywall",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-instalacao-de-motores-eletricos-c-810b8343.html": {
 "cidades": [
@@ -38390,7 +38517,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Pisos Laminados Melamínicos de Alta Resistência",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-instalacao-e-implementacao-de-redes-sem-fio-c-7eb95ebb.html": {
 "cidades": [
@@ -38769,7 +38896,7 @@
 "emprego"
 ],
 "titulo": "Instalador Hidráulico de Edificações",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-instalador-hidraulico-predial-c-09f52b01.html": {
 "cidades": [
@@ -38942,7 +39069,7 @@
 "emprego"
 ],
 "titulo": "Integração em Lean Seis Sigma (White Belt)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-integracao-entre-apicultura-e-sojicultura-c-d5f2b360.html": {
 "cidades": [],
@@ -39088,7 +39215,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-inteligencia-artificial-com-adobe-express-c-444d26e2.html": {
 "cidades": [
@@ -39392,7 +39519,8 @@
 "São Tiago",
 "Oratórios",
 "Felixlândia",
-"Abaeté"
+"Abaeté",
+"Papagaios"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -39469,7 +39597,7 @@
 "emprego"
 ],
 "titulo": "Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-internet-das-coisas-ia-e-a-revolucao-conectada-c-30125b09.html": {
 "cidades": [],
@@ -40823,7 +40951,8 @@
 },
 "curso-irrigacao-autopropelido-c-c9e05baa.html": {
 "cidades": [
-"Pirajuba"
+"Pirajuba",
+"Tupaciguara"
 ],
 "desde": "2026-12-09",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -41377,8 +41506,25 @@
 "titulo": "Jovem no Mercado de Trabalho",
 "ultimo": "2026-12-01"
 },
+"curso-kaizen-5s-monitoramento-e-evolucao-do-5s-na-propriedade-c-d667cfa9.html": {
+"cidades": [
+"Nova Londrina"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-d667cfa9",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Kaizen 5S | Monitoramento e Evolução do 5S na Propriedade",
+"ultimo": "2026-12-21"
+},
 "curso-kaizen-5s-organizacao-da-propriedade-c-d9fcd1d2.html": {
 "cidades": [
+"Arapoti",
 "Dois Vizinhos",
 "Ribeirão do Pinhal",
 "Santa Mariana"
@@ -41573,7 +41719,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Desenhos e Projetos de Obras Civis",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-leitura-e-interpretacao-de-projetos-mecanicos-c-21354a27.html": {
 "cidades": [
@@ -41593,7 +41739,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Projetos Mecânicos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-letramento-digital-c-1cfd622b.html": {
 "cidades": [],
@@ -41770,7 +41916,7 @@
 "emprego"
 ],
 "titulo": "Libras Básico",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-libras-basico-e-ingles-basico-modulo-1-centro-de-idiomas-do-c-6aadd0ee.html": {
 "cidades": [
@@ -41926,6 +42072,7 @@
 },
 "curso-lideranca-e-autodesenvolvimento-c-838134c9.html": {
 "cidades": [
+"Paraíso do Norte",
 "Ubiratã"
 ],
 "desde": "2026-11-30",
@@ -41982,7 +42129,7 @@
 "emprego"
 ],
 "titulo": "Liderança - Inovação e Gestão de Mudanças",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-lideranca-na-era-das-competencias-c-c81aaf35.html": {
 "cidades": [],
@@ -42714,7 +42861,7 @@
 "emprego"
 ],
 "titulo": "Lógica de Programação com Arduíno",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-logica-de-programacao-para-web-c-3b3bbba7.html": {
 "cidades": [],
@@ -44885,7 +45032,7 @@
 "emprego"
 ],
 "titulo": "Marketing Digital com Inteligência Artificial",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-marketing-digital-e-redes-sociais-c-d7a84cf1.html": {
 "cidades": [],
@@ -45126,7 +45273,7 @@
 "emprego"
 ],
 "titulo": "Marketing Nas Redes Sociais",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-marketing-para-produtores-rurais-c-8c53436e.html": {
 "cidades": [],
@@ -46114,7 +46261,7 @@
 "emprego"
 ],
 "titulo": "Mecânico Auxiliar Automotivo de Veículos Leves",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-mecanico-de-automovel-c-5c5b2fef.html": {
 "cidades": [
@@ -47127,7 +47274,7 @@
 "emprego"
 ],
 "titulo": "Metrologia Industrial Aplicada à Projetos Mecânicos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-metrologia-industrial-c-1eac929f.html": {
 "cidades": [
@@ -47348,7 +47495,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office Power Point",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-microsoft-office-specialist-associate-c-caa58011.html": {
 "cidades": [
@@ -47381,7 +47528,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power BI",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-microsoft-power-platform-fundamentals-pl-900-c-85d32e81.html": {
 "cidades": [
@@ -47397,7 +47544,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power Platform Fundamentals - PL-900",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-microsoft-powerpoint-2016-16-horas-trilhas-de-conhecimento-c-7a2fd0ca.html": {
 "cidades": [],
@@ -47730,7 +47877,7 @@
 "emprego"
 ],
 "titulo": "Modelagem BIM para Instalações Elétricas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-modelagem-c-c03c357d.html": {
 "cidades": [
@@ -48394,7 +48541,7 @@
 "emprego"
 ],
 "titulo": "Montador de Painéis Elétricos Industriais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-montador-de-sistemas-de-construcao-a-seco-senai-df-gratuidad-c-822b12ce.html": {
 "cidades": [
@@ -48558,7 +48705,7 @@
 "emprego"
 ],
 "titulo": "Montagem de Painel e Sanca em Drywall",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-montagem-e-apresentacao-teatral-c-02d41c43.html": {
 "cidades": [
@@ -48607,7 +48754,7 @@
 "emprego"
 ],
 "titulo": "Montagem e Manutenção de Microcomputadores",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-montagem-e-manutencao-de-notebooks-c-3970a85a.html": {
 "cidades": [
@@ -48687,6 +48834,7 @@
 },
 "curso-motoniveladora-nr-31-12-c-9d5ae319.html": {
 "cidades": [
+"Ortigueira",
 "Nova Tebas"
 ],
 "desde": "2026-12-09",
@@ -48792,7 +48940,7 @@
 "emprego"
 ],
 "titulo": "Moulage Básica",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-moulage-c-c27c93bd.html": {
 "cidades": [
@@ -49640,7 +49788,7 @@
 "emprego"
 ],
 "titulo": "NR-1 e Gestão de Riscos Psicossociais nas Organizações",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-21"
 },
 "curso-nr-10-complementar-seguranca-no-sistema-eletrico-de-potencia-c-d4480876.html": {
 "cidades": [],
@@ -50454,6 +50602,9 @@
 },
 "curso-olericultura-processamento-minimo-c-c5a102fe.html": {
 "cidades": [
+"Reserva",
+"Santo Inácio",
+"Colorado",
 "Mato Rico"
 ],
 "desde": "2026-11-30",
@@ -50586,8 +50737,13 @@
 "curso-operacao-de-drones-c-c0457849.html": {
 "cidades": [
 "Florestópolis",
+"Imbaú",
 "Porecatu",
+"Colorado",
+"Sertaneja",
 "Palmas",
+"Bandeirantes",
+"Jardim Olinda",
 "Andirá"
 ],
 "desde": "2026-11-30",
@@ -50619,7 +50775,10 @@
 "curso-operacao-de-empilhadeira-c-e3238137.html": {
 "cidades": [
 "Mauá da Serra",
-"Tamarana"
+"Castro",
+"Tamarana",
+"Ponta Grossa",
+"Carambeí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -50665,8 +50824,12 @@
 },
 "curso-operacao-de-motosserra-corte-de-arvores-e-tracamento-nr-31-1-c-f1ae5aec.html": {
 "cidades": [
+"Paranavaí",
+"Ortigueira",
 "Cerro Azul",
-"Palmas"
+"Ponta Grossa",
+"Palmas",
+"Carambeí"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -50789,7 +50952,7 @@
 "emprego"
 ],
 "titulo": "Operação de Transações em Blockchain",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-operacao-de-tratores-agricolas-c-e5e8cd5d.html": {
 "cidades": [
@@ -50861,6 +51024,22 @@
 ],
 "titulo": "Operação de tratores agrícolas com transbordo - Cana-de-açúcar",
 "ultimo": "2026-12-07"
+},
+"curso-operacao-de-wms-c-28576df4.html": {
+"cidades": [
+"Salvador"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Salvador – Treinar para Empregar (Semdec/SIMM)",
+"id": "C-28576df4",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Operação de WMS",
+"ultimo": "2026-12-21"
 },
 "curso-operacao-do-tap-empresas-24h-c-a479160c.html": {
 "cidades": [
@@ -51099,7 +51278,9 @@
 "ultimo": "2026-12-21"
 },
 "curso-operacao-inicial-e-manutencao-basica-do-tap-c-ac40b10e.html": {
-"cidades": [],
+"cidades": [
+"Frutal"
+],
 "desde": "2026-12-03",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
 "id": "C-ac40b10e",
@@ -51110,7 +51291,7 @@
 "emprego"
 ],
 "titulo": "Operação Inicial e Manutenção Básica do TAP",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-21"
 },
 "curso-operacionalizacao-de-valores-monetarios-c-be51c836.html": {
 "cidades": [],
@@ -51165,7 +51346,6 @@
 "Patos de Minas",
 "João Pinheiro",
 "Inconfidentes",
-"Pai Pedro",
 "João Monlevade",
 "Guarani",
 "Turmalina",
@@ -51180,7 +51360,8 @@
 "Paula Cândido",
 "Barra Longa",
 "Sacramento",
-"Buritis"
+"Buritis",
+"Caxambu"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -51569,7 +51750,8 @@
 "Abaeté",
 "Boa Esperança",
 "Campina Verde",
-"Rio Paranaíba"
+"Rio Paranaíba",
+"Pompéu"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -51662,7 +51844,7 @@
 "emprego"
 ],
 "titulo": "Operador de logística",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-operador-de-logistica-portuaria-c-63268992.html": {
 "cidades": [
@@ -51890,7 +52072,7 @@
 "emprego"
 ],
 "titulo": "Operador de Produção Farmacêutica",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-operador-de-producao-industrial-c-7aab82d9.html": {
 "cidades": [
@@ -52593,7 +52775,9 @@
 "curso-pa-carregadora-nr-31-12-c-2c2d77c8.html": {
 "cidades": [
 "Jandaia do Sul",
-"Bituruna"
+"Inajá",
+"Bituruna",
+"Arapoti"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -52652,7 +52836,7 @@
 "emprego"
 ],
 "titulo": "Pacote Office",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-padeiro-c-3f68c464.html": {
 "cidades": [
@@ -52807,8 +52991,14 @@
 },
 "curso-panificacao-rural-c-3ee976fe.html": {
 "cidades": [
+"Tibagi",
+"Ortigueira",
 "Jandaia do Sul",
-"Prudentópolis"
+"Imbaú",
+"Prudentópolis",
+"Jaguariaíva",
+"Califórnia",
+"Querência do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -52896,7 +53086,7 @@
 "emprego"
 ],
 "titulo": "Parametrização de Controladores para Grupos Geradores",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-particularidades-dos-sistemas-ilpf-nos-biomas-brasileiros-c-95a9f960.html": {
 "cidades": [],
@@ -53707,7 +53897,7 @@
 "emprego"
 ],
 "titulo": "Pintura Digital com Photoshop",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-pintura-em-tecido-c-978bdf44.html": {
 "cidades": [
@@ -54148,7 +54338,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Controle da Manutenção",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-planejamento-e-desenvolvimento-de-colecao-c-ec489e1f.html": {
 "cidades": [
@@ -54180,7 +54370,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Dimensionamento de Redes de Computadores",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-planejamento-e-gestao-do-turismo-receptivo-c-f915eae7.html": {
 "cidades": [
@@ -55074,7 +55264,7 @@
 "emprego"
 ],
 "titulo": "Power BI e Análise de Dados com IA",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-power-bi-funcoes-dax-c-1c880cb2.html": {
 "cidades": [
@@ -56393,7 +56583,7 @@
 },
 "curso-prevencao-e-combate-aos-incendios-no-meio-rural-brigada-ambi-c-a512c094.html": {
 "cidades": [
-"Maringá"
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -56405,7 +56595,7 @@
 "emprego"
 ],
 "titulo": "Prevenção e Combate aos Incêndios no Meio Rural | Brigada Ambiental de Usinas",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-21"
 },
 "curso-prevencao-e-combate-aos-incendios-no-meio-rural-reciclagem-c-d876f2e1.html": {
 "cidades": [
@@ -56522,7 +56712,7 @@
 "emprego"
 ],
 "titulo": "Primeiros socorros",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-primeiros-socorros-c-3e4ee467.html": {
 "cidades": [
@@ -56564,8 +56754,10 @@
 "curso-primeiros-socorros-c-fa3508c8.html": {
 "cidades": [
 "Cornélio Procópio",
+"Maringá",
 "Chopinzinho",
-"Jacarezinho"
+"Jacarezinho",
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -57908,7 +58100,7 @@
 "emprego"
 ],
 "titulo": "Produção de Bioprodutos Microbianos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-producao-de-biscoitos-e-bolachas-c-b46246ca.html": {
 "cidades": [
@@ -58991,7 +59183,7 @@
 "emprego"
 ],
 "titulo": "Programa de Aperfeiçoamento Gerencial",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-programa-de-desenvolvimento-de-empreendedores-c-a3778bab.html": {
 "cidades": [],
@@ -59262,7 +59454,7 @@
 "emprego"
 ],
 "titulo": "Programação em C#",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programacao-em-inteligencia-artificial-generativa-c-a749ee1e.html": {
 "cidades": [
@@ -59279,7 +59471,7 @@
 "emprego"
 ],
 "titulo": "Programação em Inteligência Artificial Generativa",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programacao-em-java-c-24bc2a69.html": {
 "cidades": [
@@ -59313,7 +59505,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programacao-em-python-com-framework-c-cd079706.html": {
 "cidades": [
@@ -59329,7 +59521,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python com Framework",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programacao-net-basico-c-76a9e5a7.html": {
 "cidades": [],
@@ -59359,7 +59551,7 @@
 "emprego"
 ],
 "titulo": "Programação Oracle - Java Inteligência artificial com Machine Learning",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programacao-para-robotica-c-121c5f3f.html": {
 "cidades": [
@@ -59587,7 +59779,7 @@
 "emprego"
 ],
 "titulo": "Programador e Operador de Máquinas CNC para Madeira e Derivados",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-programador-front-end-c-01dd4483.html": {
 "cidades": [
@@ -59689,7 +59881,7 @@
 "emprego"
 ],
 "titulo": "Programador Web",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-programador-web-em-tecnologias-front-end-c-687c4268.html": {
 "cidades": [],
@@ -60099,7 +60291,10 @@
 "ultimo": "2026-12-21"
 },
 "curso-pulverizador-costal-c-046f6193.html": {
-"cidades": [],
+"cidades": [
+"Jaguariaíva",
+"Nova Londrina"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-046f6193",
@@ -60110,7 +60305,7 @@
 "emprego"
 ],
 "titulo": "Pulverizador Costal",
-"ultimo": "2026-12-01"
+"ultimo": "2026-12-21"
 },
 "curso-pulverizador-tratorizado-com-barras-c-cc536b0a.html": {
 "cidades": [],
@@ -60406,7 +60601,7 @@
 "emprego"
 ],
 "titulo": "Qualidade no Atendimento ao Turista",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-qualificacao-de-equipes-da-aps-acolhimento-e-aconselhamento-c-bbc2a0c2.html": {
 "cidades": [],
@@ -60875,6 +61070,22 @@
 ],
 "titulo": "Receitas com Milho",
 "ultimo": "2026-12-16"
+},
+"curso-receitas-populares-com-mandioca-sabores-com-goma-c-39934acd.html": {
+"cidades": [
+"Quixeré"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Centec (Rede CVT)",
+"id": "C-39934acd",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Receitas Populares com Mandioca: Sabores com Goma",
+"ultimo": "2026-12-21"
 },
 "curso-receitas-sem-gluten-e-lactose-c-ba9c3f15.html": {
 "cidades": [
@@ -61768,7 +61979,7 @@
 "emprego"
 ],
 "titulo": "Reparação em Instalações Elétricas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-reproducao-animal-c-ec8943a0.html": {
 "cidades": [],
@@ -61842,7 +62053,7 @@
 "emprego"
 ],
 "titulo": "Requisitos e modelagem de Software",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-resiliencia-c-d02b4264.html": {
 "cidades": [],
@@ -62047,7 +62258,7 @@
 },
 "curso-rocadeira-operacao-e-manutencao-nr-31-12-c-1db47a7a.html": {
 "cidades": [
-"Palmas"
+"Joaquim Távora"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -62059,7 +62270,7 @@
 "emprego"
 ],
 "titulo": "Roçadeira | Operação e Manutenção | NR 31.12",
-"ultimo": "2026-12-16"
+"ultimo": "2026-12-21"
 },
 "curso-rochagem-uso-do-po-de-rocha-na-agricultura-c-c540b31a.html": {
 "cidades": [],
@@ -62338,6 +62549,22 @@
 ],
 "titulo": "Salgados, petiscos e tábuas para festas (Noite) 07/12/2026 a 18/12/2026 - CRAISA - CARRETA",
 "ultimo": "2026-12-07"
+},
+"curso-salvamento-em-espaco-confinado-nr-33-equipe-de-emergencia-e-c-01cb4f61.html": {
+"cidades": [
+"Maringá"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-01cb4f61",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Salvamento em Espaço Confinado | NR 33 | Equipe de Emergência e Salvamento",
+"ultimo": "2026-12-21"
 },
 "curso-saneamento-basico-no-meio-rural-c-9505b627.html": {
 "cidades": [],
@@ -64304,7 +64531,7 @@
 "emprego"
 ],
 "titulo": "Sistema de Pintura Airless",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-sistema-de-plantio-direto-c-492ad74a.html": {
 "cidades": [],
@@ -64348,7 +64575,7 @@
 "emprego"
 ],
 "titulo": "Sistemas de Armazenamento de Energia Elétrica - Tecnologias e Aplicações",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-sistemas-de-automacao-industrial-com-clp-c-ce99a347.html": {
 "cidades": [
@@ -64940,7 +65167,7 @@
 "emprego"
 ],
 "titulo": "Soluções de Inteligência Artificial Generativa utilizando serviços AWS",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-sommelier-cachacas-c-5c4e80f1.html": {
 "cidades": [
@@ -65330,7 +65557,7 @@
 "emprego"
 ],
 "titulo": "Talento Pessoal: Desenvolvendo Habilidades para o Futuro",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-21"
 },
 "curso-tanque-escavado-c-1fe6ba77.html": {
 "cidades": [
@@ -65595,7 +65822,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Análises Físico-químicas",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-de-atendimento-em-bares-e-restaurantes-c-069a14ae.html": {
 "cidades": [
@@ -65611,7 +65838,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Atendimento em Bares e Restaurantes",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-de-barbearia-c-2e8474e2.html": {
 "cidades": [
@@ -65933,7 +66160,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Laboratório Microbiológico",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-de-lubrificacao-industrial-c-90d6c841.html": {
 "cidades": [
@@ -66778,7 +67005,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Assentamento de Revestimentos Cerâmicos",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-para-bartender-c-1e7f8265.html": {
 "cidades": [
@@ -66930,7 +67157,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Elevação de Alvenaria com Função Estrutural",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-para-escovar-os-cabelos-c-2cdbd78e.html": {
 "cidades": [
@@ -66970,7 +67197,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Montagem de Sistemas Hidráulicos Prediais",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-para-panificacao-fermentacao-natural-c-0802a4ce.html": {
 "cidades": [
@@ -67039,7 +67266,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Pintura Predial",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-tecnicas-para-pizzaiolo-c-aeb0f772.html": {
 "cidades": [
@@ -76261,8 +76488,8 @@
 },
 "curso-tecnologia-de-aplicacao-inspecao-periodica-de-pulverizadores-c-77f4aa0a.html": {
 "cidades": [
-"Alvorada do Sul",
-"Ampére"
+"Maringá",
+"Palmital"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -76274,7 +76501,7 @@
 "emprego"
 ],
 "titulo": "Tecnologia de Aplicação | Inspeção Periódica de Pulverizadores",
-"ultimo": "2026-12-13"
+"ultimo": "2026-12-21"
 },
 "curso-tecnologia-e-eletrica-automotiva-c-39cc2e1e.html": {
 "cidades": [
@@ -76965,8 +77192,8 @@
 },
 "curso-trabalhador-da-mecanizacao-agricola-gps-e-aplicativos-de-loc-c-028115f1.html": {
 "cidades": [
-"Pai Pedro",
-"Guarani"
+"Guarani",
+"Pai Pedro"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
@@ -77170,7 +77397,9 @@
 "ultimo": "2026-12-18"
 },
 "curso-trabalho-em-altura-nr-35-agroindustria-c-b54e221d.html": {
-"cidades": [],
+"cidades": [
+"Arapoti"
+],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
 "id": "C-b54e221d",
@@ -77181,7 +77410,7 @@
 "emprego"
 ],
 "titulo": "Trabalho em Altura | NR 35 | Agroindústria",
-"ultimo": "2026-12-06"
+"ultimo": "2026-12-21"
 },
 "curso-trabalho-em-altura-nr-35-c-b9595964.html": {
 "cidades": [
@@ -77192,7 +77421,10 @@
 "Ibaiti",
 "Candói",
 "Luiziana",
-"Leópolis"
+"Leópolis",
+"Ponta Grossa",
+"Nova Londrina",
+"Paraíso do Norte"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -77209,11 +77441,14 @@
 "curso-trabalho-em-espaco-confinado-nr-33-trabalhador-e-vigia-c-43941529.html": {
 "cidades": [
 "Cidade Gaúcha",
+"Maringá",
+"Castro",
 "Ibaiti",
 "Candói",
 "Palmas",
 "Luiziana",
-"Jacarezinho"
+"Jacarezinho",
+"Santa Mariana"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -77653,9 +77888,17 @@
 "Candói",
 "Jacarezinho",
 "Marumbi",
+"Carambeí",
+"Ourizona",
+"Paraíso do Norte",
 "Joaquim Távora",
 "Bom Sucesso",
-"Jandaia do Sul"
+"Jandaia do Sul",
+"Maringá",
+"Ortigueira",
+"Rolândia",
+"Paranavaí",
+"Alto Paraná"
 ],
 "desde": "2026-11-30",
 "entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
@@ -77667,6 +77910,22 @@
 "emprego"
 ],
 "titulo": "Tratorista | NR 31.12",
+"ultimo": "2026-12-21"
+},
+"curso-tratorista-operador-de-excelencia-c-eafb0840.html": {
+"cidades": [
+"Paraíso do Norte"
+],
+"desde": "2026-12-21",
+"entidade": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+"id": "C-eafb0840",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Tratorista | Operador de Excelência",
 "ultimo": "2026-12-21"
 },
 "curso-treinador-para-provas-equestres-provas-de-velocidade-c-3d31d2fe.html": {
@@ -79080,7 +79339,7 @@
 "emprego"
 ],
 "titulo": "Yellow Belt em Lean Seis Sigma",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-21"
 },
 "curso-youtube-e-suas-potencialidades-como-ferramenta-educacional-c-2455e7fa.html": {
 "cidades": [],

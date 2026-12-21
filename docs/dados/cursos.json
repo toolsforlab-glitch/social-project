@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T16:45",
+ "atualizado": "2026-12-21T16:59",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -50822,12 +50822,12 @@
    "data_por_confirmar": false,
    "so_futuro": false,
    "situacao": "Aberto",
-   "abertura": "2026-12-21",
+   "abertura": "",
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-11",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "3 anos",
    "matricula": "",
@@ -325499,7 +325499,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 20/12/2026 a 08/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 09/01/2027 a 13/03/2027, Sab 8h às 12h. Senac Lapa Tito (Rua Tito, 54, Vila Romana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325532,7 +325532,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 10/02/2027 a 01/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 02/03/2027 a 08/04/2027, Ter 19h às 22h30, Qui 19h às 22h30. Senac Lapa Tito (Rua Tito, 54, Vila Romana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -325632,7 +325632,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/01/2027 a 22/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/01/2027 a 20/03/2027, Sab 13h às 17h. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325665,7 +325665,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 02/02/2027 a 21/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 22/02/2027 a 15/03/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30. Senac Bauru (O Bloco 1 está em reforma. Durante esse período nosso atendimento também será realizado na Av. Rodrigues Alves, 8-37, Centro, Bauru). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325698,7 +325698,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/02/2027 a 05/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/03/2027 a 08/05/2027, Sab 8h às 12h. Senac Catanduva (Rua Santos, 300, Centro, Catanduva). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -325798,7 +325798,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 06/01/2027 a 25/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 26/01/2027 a 02/03/2027, Ter 19h às 22h30, Qui 19h às 22h30. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325831,7 +325831,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 07/01/2027 a 26/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 27/01/2027 a 19/02/2027, Seg 8h às 12h, Qua 8h às 12h, Sex 8h às 12h. Senac São Bernardo do Campo (Av. Senador Vergueiro, 400, Centro, São Bernardo do Campo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325864,7 +325864,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 08/01/2027 a 27/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 28/01/2027 a 08/04/2027, Qui 19h às 22h30. Senac Campinas (Rua Sacramento, 490, Centro, Campinas). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -325897,7 +325897,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 28/01/2027 a 16/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 17/02/2027 a 12/05/2027, Qua 19h às 22h30. Senac Botucatu (Rua Dr. Rafael Sampaio, 85, Boa Vista, Botucatu). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -325997,7 +325997,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 26/01/2027, Seg 8h às 17h30, Ter 8h às 17h30. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326030,7 +326030,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 18/01/2027, Seg 8h às 17h, Ter 8h às 17h, Qua 8h às 17h. Senac Penha (Rua Francisco Coimbra, 403, Penha, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326063,7 +326063,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 29/12/2026 a 17/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 18/01/2027 a 12/02/2027, Seg 8h às 12h, Qua 8h às 12h, Sex 8h às 12h. Senac Lapa Faustolo (Rua Faustolo, 1347, Lapa, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326096,7 +326096,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 29/12/2026 a 17/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 18/01/2027 a 27/01/2027, Seg 8h30 às 17h30, Qua 8h30 às 17h30. Senac São Bernardo do Campo (Av. Senador Vergueiro, 400, Centro, São Bernardo do Campo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326129,7 +326129,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 09/02/2027 a 28/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 01/03/2027 a 29/03/2027, Seg 8h às 12h 13h30 às 17h30. Senac Piracicaba (Rua Santa Cruz, 1148, Bairro Alto, Piracicaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326162,7 +326162,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 11/02/2027 a 02/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 03/03/2027 a 09/04/2027, Qua 19h às 22h30, Sex 19h às 22h30. Senac Araçatuba (Av. João Arruda Brasil, 500, São Joaquim, Araçatuba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -326262,7 +326262,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/12/2026 a 14/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/01/2027 a 22/01/2027, Sex 8h às 12h. Senac Largo Treze (Rua Dr. Antônio Bento, 393, Santo Amaro, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -326362,7 +326362,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 05/01/2027 a 24/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 25/01/2027 a 12/03/2027, Seg 14h30 às 17h30, Qua 14h30 às 17h30. Senac Itapetininga (Rua Dom Joaquim, 495, Centro, Itapetininga).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326395,7 +326395,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 24/01/2027 a 12/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 13/02/2027 a 05/06/2027, Sab 8h às 12h. Senac Santos (Av. Conselheiro Nébias, 309, Vila Mathias, Santos).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -326495,7 +326495,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 21/01/2027, Seg 19h às 22h, Ter 19h às 22h, Qua 19h às 22h, Qui 19h às 22h. Senac Limeira (Rua Quadros Sobrinho, 1, Centro, Limeira). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326528,7 +326528,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/12/2026 a 15/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/01/2027 a 27/02/2027, Sab 8h às 12h. Senac Campinas (Rua Sacramento, 490, Centro, Campinas). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326561,7 +326561,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 30/12/2026 a 18/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 19/01/2027 a 29/01/2027, Seg 19h às 22h, Ter 19h às 22h, Qua 19h às 22h, Qui 19h às 22h, Sex 19h às 22h. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326594,7 +326594,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 01/01/2027 a 20/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 21/01/2027 a 25/02/2027, Qui 13h30 às 17h30. Senac Guaratinguetá (Av. Dr. João Batista Rangel Camargo, 50, Centro, Guaratinguetá). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326627,7 +326627,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/01/2027 a 22/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/01/2027 a 27/02/2027, Sab 8h às 12h. Senac Pindamonhangaba (Rua Suíça, 1255, Santana, Pindamonhangaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326660,7 +326660,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 12/01/2027 a 31/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 01/02/2027 a 19/02/2027, Seg 13h às 17h, Qua 13h às 17h, Sex 13h às 17h. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326693,7 +326693,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 31/01/2027 a 19/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 20/02/2027 a 03/04/2027, Sab 8h às 12h. Senac Santo André (Avenida Ramiro Colleoni, 110, Centro, Santo André). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -326793,7 +326793,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 07/01/2027 a 26/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 27/01/2027 a 12/02/2027, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac São José do Rio Preto (Rua Jorge Tibiriçá, 3518, Santa Cruz, São José do Rio Preto). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -326826,7 +326826,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 31/01/2027 a 19/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 20/02/2027 a 12/03/2027, Seg 19h às 22h30, Qua 19h às 22h30, Sex 19h às 22h30. Senac Sorocaba (Av. Cel. Nogueira Padilha, 2392, Vila Hortência, Sorocaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -326926,7 +326926,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 01/01/2027 a 20/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 21/01/2027 a 25/03/2027, Qui 13h30 às 17h30. Senac Ribeirão Preto (Av. Capitão Salomão, 2133, Jardim Mosteiro, Ribeirão Preto). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327027,7 +327027,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 06/01/2027 a 25/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 26/01/2027 a 11/05/2027, Ter 8h às 12h. Senac Guaratinguetá (Av. Dr. João Batista Rangel Camargo, 50, Centro, Guaratinguetá). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327060,7 +327060,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 24/01/2027 a 12/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 13/02/2027 a 29/05/2027, Sab 8h às 12h. Senac Americana (Rua Dr. Angelino Sanches, 800, Vila Gallo, Americana). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327093,7 +327093,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 06/04/2027, Ter 8h às 12h, Qui 8h às 12h. Senac Osasco (Rua Dante Batiston, 248, Centro, Osasco). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327126,7 +327126,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 09/02/2027 a 28/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 01/03/2027 a 09/04/2027, Seg 19h às 22h30, Qua 19h às 22h30, Sex 19h às 22h30. Senac Santos (Av. Conselheiro Nébias, 309, Vila Mathias, Santos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327226,7 +327226,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 20/12/2026 a 08/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 09/01/2027 a 06/03/2027, Sab 8h às 12h. Senac Santo André (Avenida Ramiro Colleoni, 110, Centro, Santo André). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327259,7 +327259,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 21/01/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac Barretos (Avenida 21, 087, Centro, Barretos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327292,7 +327292,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 23/12/2026 a 11/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 12/01/2027 a 22/01/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac Guaratinguetá (Av. Dr. João Batista Rangel Camargo, 50, Centro, Guaratinguetá). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327325,7 +327325,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 10/01/2027 a 29/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 30/01/2027 a 20/03/2027, Sab 8h às 12h. Senac Registro (Rua Teiti Koki, 105, Vila Flórida, Registro). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327358,7 +327358,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 10/01/2027 a 29/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 30/01/2027 a 20/03/2027, Sab 8h às 12h. Senac São Bernardo do Campo (Av. Senador Vergueiro, 400, Centro, São Bernardo do Campo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327391,7 +327391,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 24/01/2027 a 12/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 13/02/2027 a 10/04/2027, Sab 8h às 12h. Senac São José dos Campos (Rua Saigiro Nakamura, 400, Vila Industrial, São José dos Campos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327424,7 +327424,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/02/2027 a 22/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/02/2027 a 04/03/2027, Seg 18h30 às 22h30, Ter 18h30 às 22h30, Qua 18h30 às 22h30, Qui 18h30 às 22h30, Sex 18h30 às 22h30. Senac Itapira (Praça Bernardino de Campos, 150, Centro, Itapira). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -327457,7 +327457,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/02/2027 a 05/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/03/2027 a 08/05/2027, Sab 8h às 12h. Senac Campinas (Rua Sacramento, 490, Centro, Campinas). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327557,7 +327557,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 29/12/2026 a 17/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 18/01/2027 a 07/06/2027, Seg 8h às 12h, Qua 8h às 12h, Sex 8h às 12h. Senac Lapa Tito (Rua Tito, 54, Vila Romana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327657,7 +327657,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 17/01/2027 a 05/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/02/2027 a 24/04/2027, Sab 8h às 12h. Senac Marília (Rua Paraíba, 125, Centro, Marília). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327757,7 +327757,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 12/01/2027 a 31/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 01/02/2027 a 08/03/2027, Seg 8h às 12h, Ter 8h às 12h. Senac Campinas (Rua Sacramento, 490, Centro, Campinas). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327857,7 +327857,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/01/2027 a 14/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/02/2027 a 18/05/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -327957,7 +327957,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 22/06/2027, Ter 13h30 às 17h30, Qui 13h30 às 17h30. Senac Lapa Faustolo (Rua Faustolo, 1347, Lapa, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -328057,7 +328057,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/01/2027 a 14/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/02/2027 a 23/06/2027, Seg 13h30 às 17h30, Qua 13h30 às 17h30. Senac Araçatuba (Av. João Arruda Brasil, 500, São Joaquim, Araçatuba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328090,7 +328090,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 29/04/2027, Ter 8h às 12h, Qua 8h às 12h, Qui 8h às 12h, Sex 8h às 12h. Senac Pindamonhangaba (Rua Suíça, 1255, Santana, Pindamonhangaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -328190,7 +328190,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 22/01/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30, Sex 13h30 às 17h30. Senac Taboão da Serra (Rua Salvador Branco de Andrade, 182, Jardim São Miguel, Taboão da Serra). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328223,7 +328223,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/01/2027 a 22/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/01/2027 a 20/03/2027, Sab 8h às 12h. Senac Penha (Rua Francisco Coimbra, 403, Penha, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328256,7 +328256,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 10/03/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30. Senac São Carlos (Rua Episcopal, 700, Centro, São Carlos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328289,7 +328289,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 31/01/2027 a 19/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 20/02/2027 a 24/04/2027, Sab 8h às 12h. Senac Votuporanga (Rua Guaporé, 3221, Nova Boa Vista, Votuporanga). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -328389,7 +328389,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 21/01/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30, Sex 13h30 às 17h30. Senac São Miguel Paulista (Av. Marechal Tito, 1500, São Miguel Paulista, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -328489,7 +328489,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 12/02/2027, Seg 18h30 às 22h30, Qua 18h30 às 22h30, Sex 18h30 às 22h30. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328522,7 +328522,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 23/12/2026 a 11/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 12/01/2027 a 02/02/2027, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30, Sex 13h30 às 17h30. Senac Guarulhos Celestino (Rua Padre Celestino, 108, Centro, Guarulhos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328555,7 +328555,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 29/12/2026 a 17/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 18/01/2027 a 04/02/2027, Seg 8h às 12h, Ter 8h às 12h, Qua 8h às 12h, Qui 8h às 12h. Senac Ourinhos (R. Duque de Caxias, 679, Vila Recreio, Ourinhos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328588,7 +328588,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 05/01/2027 a 24/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 25/01/2027 a 09/03/2027, Seg 8h às 12h, Ter 8h às 12h. Senac Mogi Guaçu (Rua Adelino Damião, 55, Jardim Paulista, Mogi Guaçu). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328621,7 +328621,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 06/01/2027 a 25/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 26/01/2027 a 11/03/2027, Ter 13h30 às 17h30, Qui 13h30 às 17h30. Senac Votuporanga (Rua Guaporé, 3221, Nova Boa Vista, Votuporanga). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328654,7 +328654,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 13/01/2027 a 01/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 02/02/2027 a 03/03/2027, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac Catanduva (Rua Santos, 300, Centro, Catanduva). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328687,7 +328687,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/01/2027 a 10/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/02/2027 a 29/04/2027, Qui 8h às 12h. Senac Penha (Rua Francisco Coimbra, 403, Penha, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328720,7 +328720,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/01/2027 a 14/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/02/2027 a 02/03/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30, Sex 13h30 às 17h30. Senac São José dos Campos (Rua Saigiro Nakamura, 400, Vila Industrial, São José dos Campos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328753,7 +328753,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 30/03/2027, Ter 8h às 12h, Qui 8h às 12h. Senac Marília (Rua Paraíba, 125, Centro, Marília). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328786,7 +328786,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 16/03/2027, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac Pindamonhangaba (Rua Suíça, 1255, Santana, Pindamonhangaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -328886,7 +328886,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 20/12/2026 a 08/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 09/01/2027 a 20/03/2027, Sab 8h às 12h. Senac Vila Prudente (Rua do Orfanato, 316, Vila Prudente, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328919,7 +328919,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/12/2026 a 15/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/01/2027 a 03/04/2027, Sab 8h às 12h. Senac Registro (Rua Teiti Koki, 105, Vila Flórida, Registro). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328952,7 +328952,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 05/01/2027 a 24/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 25/01/2027 a 08/03/2027, Seg 8h às 12h, Ter 8h às 12h. Senac Mogi Guaçu (Rua Adelino Damião, 55, Jardim Paulista, Mogi Guaçu). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -328985,7 +328985,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 06/01/2027 a 25/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 26/01/2027 a 23/02/2027, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac São Miguel Paulista (Av. Marechal Tito, 1500, São Miguel Paulista, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329018,7 +329018,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/01/2027 a 02/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 03/02/2027 a 11/03/2027, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac Mogi Guaçu (Rua Adelino Damião, 55, Jardim Paulista, Mogi Guaçu). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329051,7 +329051,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 25/03/2027, Ter 8h às 13h, Qui 8h às 13h. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329084,7 +329084,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 23/03/2027, Ter 8h às 12h, Qui 8h às 12h. Senac Bauru (O Bloco 1 está em reforma. Durante esse período nosso atendimento também será realizado na Av. Rodrigues Alves, 8-37, Centro, Bauru). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329117,7 +329117,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 30/01/2027 a 18/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 19/02/2027 a 09/03/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac Santana (Rua Voluntários da Pátria, 3167, Santana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -329217,7 +329217,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 17/12/2026 a 05/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/01/2027 a 18/01/2027, Seg 13h30 às 17h30, Qua 13h30 às 17h30, Sex 13h30 às 17h30. Senac Sorocaba (Av. Cel. Nogueira Padilha, 2392, Vila Hortência, Sorocaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329250,7 +329250,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 23/12/2026 a 11/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 12/01/2027 a 28/01/2027, Ter 8h às 12h, Qui 8h às 12h. Senac Osasco (Rua Dante Batiston, 248, Centro, Osasco). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329283,7 +329283,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 30/12/2026 a 18/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 19/01/2027 a 28/01/2027, Ter 8h às 12h, Qua 8h às 12h, Qui 8h às 12h, Sex 8h às 12h. Senac Santos (Av. Conselheiro Nébias, 309, Vila Mathias, Santos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329316,7 +329316,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 01/01/2027 a 20/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 21/01/2027 a 02/02/2027, Ter 18h30 às 22h30, Qui 18h30 às 22h30, Sex 18h30 às 22h30. Senac São Bernardo do Campo (Av. Senador Vergueiro, 400, Centro, São Bernardo do Campo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329349,7 +329349,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 02/01/2027 a 21/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 22/01/2027 a 29/01/2027, Seg 8h às 12h, Ter 8h às 12h, Qua 8h às 12h, Qui 8h às 12h, Sex 8h às 12h. Senac Guaratinguetá (Av. Dr. João Batista Rangel Camargo, 50, Centro, Guaratinguetá). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329382,7 +329382,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 02/01/2027 a 21/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 22/01/2027 a 05/03/2027, Sex 13h30 às 17h30. Senac Salto (Avenida Dra. Sonia Maria Bulle Lopes, 1245, Jardim Buru, Salto). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329415,7 +329415,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 10/01/2027 a 29/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 30/01/2027 a 06/03/2027, Sab 8h às 12h. Senac Pindamonhangaba (Rua Suíça, 1255, Santana, Pindamonhangaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329448,7 +329448,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/01/2027 a 14/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/02/2027 a 24/02/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30. Senac Limeira (Rua Quadros Sobrinho, 1, Centro, Limeira). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329481,7 +329481,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/01/2027 a 15/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/02/2027 a 01/03/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qui 13h30 às 17h30. Senac Americana (Rua Dr. Angelino Sanches, 800, Vila Gallo, Americana). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329514,7 +329514,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 02/02/2027 a 21/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 22/02/2027 a 05/03/2027, Seg 8h30 às 12h30, Qua 8h30 às 12h30, Sex 8h30 às 12h30. Senac Largo Treze (Rua Dr. Antônio Bento, 393, Santo Amaro, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329547,7 +329547,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/02/2027 a 05/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/03/2027 a 17/04/2027, Sab 8h às 12h. Senac Jundiaí (Rua Vicente Magaglio, 50, Jardim Paulista, Jundiaí). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329580,7 +329580,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 16/02/2027 a 07/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 08/03/2027 a 24/03/2027, Seg 13h30 às 17h30, Qua 13h30 às 17h30. Senac Aclimação (Rua Pires da Mota, 838, Aclimação, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -329680,7 +329680,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 27/12/2026 a 15/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 16/01/2027 a 13/02/2027, Sab 13h às 17h. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329713,7 +329713,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/02/2027 a 05/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/03/2027 a 03/04/2027, Sab 13h às 17h. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -329813,7 +329813,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/01/2027 a 22/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/01/2027 a 27/02/2027, Sab 8h às 12h. Senac Catanduva (Rua Santos, 300, Centro, Catanduva). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329846,7 +329846,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 05/01/2027 a 24/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 25/01/2027 a 17/02/2027, Seg 19h às 22h30, Qua 19h às 22h30. Senac São José do Rio Preto (Rua Jorge Tibiriçá, 3518, Santa Cruz, São José do Rio Preto). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329879,7 +329879,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 06/01/2027 a 25/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 26/01/2027 a 18/02/2027, Ter 19h às 22h30, Qui 19h às 22h30. Senac Piracicaba (Rua Santa Cruz, 1148, Bairro Alto, Piracicaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329912,7 +329912,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 28/01/2027 a 16/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 17/02/2027 a 10/03/2027, Seg 19h às 22h30, Qua 19h às 22h30. Senac Santana (Rua Voluntários da Pátria, 3167, Santana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -329945,7 +329945,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 14/02/2027 a 05/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/03/2027 a 17/04/2027, Sab 8h às 12h. Senac Pindamonhangaba (Rua Suíça, 1255, Santana, Pindamonhangaba). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -330045,7 +330045,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 03/02/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330078,7 +330078,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 23/12/2026 a 11/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 12/01/2027 a 04/02/2027, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30. Senac Araraquara (Rua João Gurgel, 1935, Carmo, Araraquara). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330111,7 +330111,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 23/12/2026 a 11/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 12/01/2027 a 23/02/2027, Ter 13h30 às 17h30, Qui 13h30 às 17h30. Senac Francisco Matarazzo (Av. Francisco Matarazzo, 249, Barra Funda, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330144,7 +330144,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 17/01/2027 a 05/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 06/02/2027 a 08/05/2027, Sab 8h às 12h. Senac Largo Treze (Rua Dr. Antônio Bento, 393, Santo Amaro, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -330244,7 +330244,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 22/12/2026 a 10/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 11/01/2027 a 15/02/2027, Seg 19h às 22h30, Qua 19h às 22h30. Senac Santana (Rua Voluntários da Pátria, 3167, Santana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330277,7 +330277,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 03/01/2027 a 22/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 23/01/2027 a 13/03/2027, Sab 8h às 12h. Senac Santana (Rua Voluntários da Pátria, 3167, Santana, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330310,7 +330310,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 24/01/2027 a 12/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 13/02/2027 a 10/04/2027, Sab 8h às 12h. Senac Jaú (Rua São Sebastião, 145, Chácara B. Miraglia, Jaú). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330343,7 +330343,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 16/02/2027 a 07/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 08/03/2027 a 22/03/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30. Senac Campinas (Rua Sacramento, 490, Centro, Campinas). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -330476,7 +330476,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 10/01/2027 a 29/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 30/01/2027 a 27/02/2027, Sab 8h às 12h. Senac Tiradentes (Av. Tiradentes, 822, Centro, São Paulo). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -330576,7 +330576,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 12/01/2027 a 31/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 01/02/2027 a 30/07/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30, Qua 13h30 às 17h30, Qui 13h30 às 17h30, Sex 13h30 às 17h30. Senac Catanduva (Rua Santos, 300, Centro, Catanduva). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -490420,7 +490420,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 30/12/2026 a 18/01/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 19/01/2027 a 18/02/2027, Ter 8h30 às 12h30, Qui 8h30 às 12h30. Senac Campos do Jordão (Av. Frei Orestes Girardi, 3549, Atalaia, Campos do Jordão). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -490453,7 +490453,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 31/01/2027 a 19/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 20/02/2027 a 08/05/2027, Sab 8h às 12h. Senac Santo André (Avenida Ramiro Colleoni, 110, Centro, Santo André). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -490486,7 +490486,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 16/02/2027 a 07/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 08/03/2027 a 05/04/2027, Seg 13h30 às 17h30, Ter 13h30 às 17h30. Senac Ourinhos (R. Duque de Caxias, 679, Vila Recreio, Ourinhos). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -498995,7 +498995,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Brazlândia (Av. Veredinha S/N Área Especial nº 6 - Ao lado da Emater. CEP: 72720 - 660). 500 horas, 11 vagas com bolsa de 100%, de 08/03/2027 a 01/09/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499028,7 +499028,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 500 horas, 13 vagas com bolsa de 100%, de 08/03/2027 a 27/08/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499061,7 +499061,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 500 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 13/09/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499094,7 +499094,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 500 horas, 6 vagas com bolsa de 100%, de 08/03/2027 a 13/09/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499102,7 +499102,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "500 horas",
    "matricula": "",
@@ -499196,7 +499196,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 160 horas, 10 vagas com bolsa de 100%, de 22/02/2027 a 31/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499229,7 +499229,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 160 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 09/07/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499262,7 +499262,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 160 horas, 5 vagas com bolsa de 100%, de 22/02/2027 a 02/07/2027, turno noturno, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499270,7 +499270,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -499364,7 +499364,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 200 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 25/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Anos iniciais do Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499397,7 +499397,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 200 horas, 25 vagas com bolsa de 100%, de 22/02/2027 a 25/08/2027, turno matutino, SEG, QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Anos iniciais do Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499430,7 +499430,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 200 horas, 5 vagas com bolsa de 100%, de 22/02/2027 a 25/06/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Anos iniciais do Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499463,7 +499463,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 200 horas, 20 vagas com bolsa de 100%, de 22/02/2027 a 25/06/2027, turno matutino, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Anos iniciais do Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499471,7 +499471,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "200 horas",
    "matricula": "",
@@ -499565,7 +499565,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 180 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 19/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499598,7 +499598,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 180 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 11/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499631,7 +499631,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 180 horas, 18 vagas com bolsa de 100%, de 15/02/2027 a 11/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499664,7 +499664,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac São Sebastião (Q. 101 Conjunto 08 - São Sebastião, DF. CEP - 71692 - 040). 180 horas, 18 vagas com bolsa de 100%, de 15/02/2027 a 19/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499697,7 +499697,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 172 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 26/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499705,7 +499705,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "180 horas",
    "matricula": "",
@@ -499799,7 +499799,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 212 horas, 10 vagas com bolsa de 100%, de 15/02/2027 a 24/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499832,7 +499832,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 212 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 21/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499865,7 +499865,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 212 horas, 5 vagas com bolsa de 100%, de 15/02/2027 a 30/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499898,7 +499898,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Recanto das Emas (Q Quadra 102 Área especial S/N). 212 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 30/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499931,7 +499931,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 212 horas, 5 vagas com bolsa de 100%, de 15/02/2027 a 30/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -499964,7 +499964,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac São Sebastião (Q. 101 Conjunto 08 - São Sebastião, DF. CEP - 71692 - 040). 212 horas, 12 vagas com bolsa de 100%, de 15/02/2027 a 30/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos Finais do Ensino Fundamental (6º ao 9º Ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -499972,7 +499972,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "212 horas",
    "matricula": "",
@@ -500066,7 +500066,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 80 horas, 19 vagas com bolsa de 100%, de 22/03/2027 a 19/04/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500074,7 +500074,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "80 horas",
    "matricula": "",
@@ -500168,7 +500168,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 60 horas, 19 vagas com bolsa de 100%, de 15/02/2027 a 05/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500201,7 +500201,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 60 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 05/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500209,7 +500209,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "60 horas",
    "matricula": "",
@@ -500303,7 +500303,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Candangolândia (QRO, Área Especial 1, Candangolândia. CEP: 71725 - 000). 100 horas, 20 vagas com bolsa de 100%, de 16/02/2027 a 15/04/2027, turno matutino, TER, QUI E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500336,7 +500336,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 02/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500369,7 +500369,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 19/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500402,7 +500402,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 100 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 02/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500435,7 +500435,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 100 horas, 6 vagas com bolsa de 100%, de 01/03/2027 a 28/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500468,7 +500468,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac São Sebastião (Q. 101 Conjunto 08 - São Sebastião, DF. CEP - 71692 - 040). 100 horas, 20 vagas com bolsa de 100%, de 16/02/2027 a 11/05/2027, turno vespertino, TE R E QUI. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500501,7 +500501,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 100 horas, 15 vagas com bolsa de 100%, de 22/02/2027 a 14/05/2027, turno noturno, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500534,7 +500534,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 100 horas, 20 vagas com bolsa de 100%, de 22/02/2027 a 23/04/2027, turno matutino, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 9º ano do Ensino Fundamental II.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500542,7 +500542,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "100 horas",
    "matricula": "",
@@ -500636,7 +500636,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 42 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 24/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500644,7 +500644,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "42 horas",
    "matricula": "",
@@ -500738,7 +500738,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Ceilândia (QNN 01 Conjunto D Lotes 04/06. CEP – 72225 - 014). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500746,7 +500746,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -500840,7 +500840,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 160 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 09/07/2027, turno noturno, SEG , QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -500873,7 +500873,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 160 horas, 10 vagas com bolsa de 100%, de 22/02/2027 a 02/07/2027, turno noturno, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500881,7 +500881,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -500975,7 +500975,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 160 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 04/05/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental II completo (9º ano completo).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -500983,7 +500983,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -501077,7 +501077,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 210 horas, 5 vagas com bolsa de 100%, de 08/03/2027 a 17/06/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental I (1º ao 5º ano) completo; conhecimento: Conhecimento e prática em costura básica.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501085,7 +501085,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "210 horas",
    "matricula": "",
@@ -501179,7 +501179,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 60 horas, 20 vagas com bolsa de 100%, de 22/03/2027 a 12/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental incompleto; conhecimento: conhecimentos básicos do Sistema Operacional Windows.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501187,7 +501187,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "60 horas",
    "matricula": "",
@@ -501281,7 +501281,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1200 horas, 20 vagas com bolsa de 100%, de 08/03/2027 a 22/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando o 1º ano do Ensin o Médio , no mínimo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501289,7 +501289,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -501383,7 +501383,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1600 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 02/10/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -501416,7 +501416,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 1600 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 02/11/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -501449,7 +501449,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1600 horas, 1 vagas com bolsa de 100%, de 01/03/2027 a 02/11/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -501482,7 +501482,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1600 horas, 6 vagas com bolsa de 100%, de 01/03/2027 a 02/10/2028, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -501515,7 +501515,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1600 horas, 2 vagas com bolsa de 100%, de 08/03/2027 a 01/05/2029, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501523,7 +501523,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1600 horas",
    "matricula": "",
@@ -501617,7 +501617,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Gama (Quadra 01 Conjunto I Lote 407/409/411 Setor Norte Gama - DF / 72.430 - 109). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -501650,7 +501650,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno, SEG, QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501658,7 +501658,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -501752,7 +501752,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 12 vagas com bolsa de 100%, de 01/03/2027 a 07/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando Ensino Médio; conhecimento: Conhecimentos em Informática Básica.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501760,7 +501760,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "36 horas",
    "matricula": "",
@@ -501854,7 +501854,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 72 horas, 4 vagas com bolsa de 100%, de 01/03/2027 a 30/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: candidato (a) deve estar cursando , n o m í nimo , o 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501862,7 +501862,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "72 horas",
    "matricula": "",
@@ -501956,7 +501956,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 32 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 11/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental Completo; conhecimento: Conhecimentos básicos de informática, sistema operacional (Windows) e navegador de internet . Noções básicas de fotografia ou vídeo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -501964,7 +501964,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "32 horas",
    "matricula": "",
@@ -502058,7 +502058,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 190 horas, 3 vagas com bolsa de 100%, de 22/02/2027 a 18/06/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502066,7 +502066,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "190 horas",
    "matricula": "",
@@ -502160,7 +502160,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 17 vagas com bolsa de 100%, de 15/02/2027 a 02/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Cursando; conhecimento: Para o bom desempenho no curso é importante que o aluno tenha conhecimentos mínimos em informática: Operador de Computador; Informática Windows e Office Fundamental; Assistente de Tecnologia; Informática Básica.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502193,7 +502193,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 36 horas, 10 vagas com bolsa de 100%, de 22/03/2027 a 05/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Cursando; conhecimento: Para o bom desempenho no curso é importante que o aluno tenha conhecimentos mínimos em informática: Operador de Computador; Informática Windows e Office Fundamental; Assistente de Tecnologia; Informática Básica.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502226,7 +502226,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 36 horas, 20 vagas com bolsa de 100%, de 01/03/2027 a 19/03/2027, turno matutino, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Cursando; conhecimento: Para o bom desempenho no curso é importante que o aluno tenha conhecimentos mínimos em informática: Operador de Computador; Informática Windows e Office Fundamental; Assistente de Tecnologia; Informática Básica.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502234,7 +502234,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "36 horas",
    "matricula": "",
@@ -502328,7 +502328,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 64 horas, 10 vagas com bolsa de 100%, de 02/03/2027 a 22/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502361,7 +502361,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 64 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 22/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502369,7 +502369,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "64 horas",
    "matricula": "",
@@ -502463,7 +502463,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 42 horas, 3 vagas com bolsa de 100%, de 09/03/2027 a 22/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o ensino médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502496,7 +502496,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 42 horas, 10 vagas com bolsa de 100%, de 15/02/2027 a 01/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o ensino médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502529,7 +502529,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 42 horas, 10 vagas com bolsa de 100%, de 15/02/2027 a 24/02/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o ensino médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502537,7 +502537,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "42 horas",
    "matricula": "",
@@ -502631,7 +502631,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 800 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando o Ensino Médio , no mínimo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502664,7 +502664,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 800 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 01/12/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando o Ensino Médio , no mínimo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502672,7 +502672,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -502766,7 +502766,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 1200 horas, 12 vagas com bolsa de 100%, de 01/03/2027 a 15/06/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502774,7 +502774,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -502868,7 +502868,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 1200 horas, 10 vagas com bolsa de 100%, de 09/03/2027 a 10/10/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando 2º ano do Ensino Médio , no mínimo; conhecimento: Assistente de Tecnologia.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -502901,7 +502901,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 1200 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 22/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando 2º ano do Ensino Médio , no mínimo; conhecimento: Assistente de Tecnologia.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -502909,7 +502909,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -503003,7 +503003,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 800 horas, 20 vagas com bolsa de 100%, de 01/03/2027 a 29/03/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Cursando 1 º ano do Ensino Médio , no mínimo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503011,7 +503011,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -503105,7 +503105,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 1200 horas, 17 vagas com bolsa de 100%, de 01/03/2027 a 02/10/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Médio incompleto (Cursando no mínimo, o 2º ano).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503113,7 +503113,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -503207,7 +503207,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS / Quadra 06, 172, Bloco A, Andar 1,2,3 e 4, Asa Sul, CEP: 70.306 - 908). 24 horas, 15 vagas com bolsa de 100%, de 23/02/2027 a 18/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Médio incompleto, no mínimo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503215,7 +503215,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "24 horas",
    "matricula": "",
@@ -503309,7 +503309,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 160 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 04/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503317,7 +503317,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -503411,7 +503411,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 200 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 18/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503419,7 +503419,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "200 horas",
    "matricula": "",
@@ -503513,7 +503513,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 160 horas, 8 vagas com bolsa de 100%, de 08/03/2027 a 24/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503521,7 +503521,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -503615,7 +503615,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 60 horas, 10 vagas com bolsa de 100%, de 15/02/2027 a 12/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503623,7 +503623,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "60 horas",
    "matricula": "",
@@ -503717,7 +503717,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 40 horas, 8 vagas com bolsa de 100%, de 08/03/2027 a 01/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio cursando.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503725,7 +503725,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40 horas",
    "matricula": "",
@@ -503819,7 +503819,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 48 horas, 15 vagas com bolsa de 100%, de 15/02/2027 a 26/02/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -503852,7 +503852,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 48 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 02/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503860,7 +503860,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "48 horas",
    "matricula": "",
@@ -503954,7 +503954,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 160 horas, 12 vagas com bolsa de 100%, de 08/03/2027 a 04/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -503987,7 +503987,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Santa Maria (QC 01 conjunto H Lote 01 - Santa Maria Central , CEP 72535 - 080). 160 horas, 8 vagas com bolsa de 100%, de 09/03/2027 a 03/08/2027, turno vespertino, TER E QUI. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -503995,7 +503995,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -504089,7 +504089,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 17 vagas com bolsa de 100%, de 01/03/2027 a 18/10/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Ensino Médio (1º ao 3º ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -504122,7 +504122,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 16 vagas com bolsa de 100%, de 08/03/2027 a 05/09/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Ensino Médio (1º ao 3º ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504130,7 +504130,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504224,7 +504224,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 800 horas, 5 vagas com bolsa de 100%, de 22/03/2027 a 19/04/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504232,7 +504232,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -504326,7 +504326,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 15 vagas com bolsa de 100%, de 02/03/2027 a 16/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Cursando, no mínimo, 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504334,7 +504334,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504428,7 +504428,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 17 vagas com bolsa de 100%, de 01/03/2027 a 15/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -504461,7 +504461,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 19 vagas com bolsa de 100%, de 01/03/2027 a 20/02/2029, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Cursando, no mínimo, o 2° ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504469,7 +504469,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504563,7 +504563,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 15 vagas com bolsa de 100%, de 08/03/2027 a 25/10/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Ensino Médio incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -504596,7 +504596,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 16 vagas com bolsa de 100%, de 01/03/2027 a 31/05/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: Ensino Médio incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504604,7 +504604,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504698,7 +504698,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 29/08/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -504731,7 +504731,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 1200 horas, 25 vagas com bolsa de 100%, de 01/03/2027 a 15/06/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504739,7 +504739,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504833,7 +504833,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 15 vagas com bolsa de 100%, de 01/03/2027 a 15/06/2028, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Cursando 2º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504841,7 +504841,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -504935,7 +504935,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1012 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 10/07/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: estar cursando, no mínimo, o 2º ano do Ensino Médio, ou ter Ensino Médio completo ou equivalente.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504943,7 +504943,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1012 horas",
    "matricula": "",
@@ -505037,7 +505037,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1600 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 18/10/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -505070,7 +505070,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1600 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 24/04/2029, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505078,7 +505078,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1600 horas",
    "matricula": "",
@@ -505172,7 +505172,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1260 horas, 23 vagas com bolsa de 100%, de 01/03/2027 a 06/07/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio incompleto , no mínimo (cursando o 3º Ano).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505180,7 +505180,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1260 horas",
    "matricula": "",
@@ -505274,7 +505274,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.04 Bloco A Edifício Centro Oeste Lojas 106 a 136.). 1200 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 18/10/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -505307,7 +505307,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 1200 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 29/08/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -505340,7 +505340,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 1200 horas, 5 vagas com bolsa de 100%, de 01/03/2027 a 29/09/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 17 anos; escolaridade: 2.º ano do Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505348,7 +505348,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "1200 horas",
    "matricula": "",
@@ -505442,7 +505442,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 160 horas, 6 vagas com bolsa de 100%, de 08/03/2027 a 04/05/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505450,7 +505450,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -505544,7 +505544,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 40 horas, 8 vagas com bolsa de 100%, de 08/03/2027 a 19/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505552,7 +505552,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40 horas",
    "matricula": "",
@@ -505646,7 +505646,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 300 horas, 8 vagas com bolsa de 100%, de 08/03/2027 a 24/06/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Anos Iniciais do Ensino Fundamental completo (1º ao 5º Ano).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505654,7 +505654,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "300 horas",
    "matricula": "",
@@ -505748,7 +505748,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 260 horas, 12 vagas com bolsa de 100%, de 08/03/2027 a 09/07/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos Iniciais do Ensino Fundamental (1º ao 5º ano) completos.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505756,7 +505756,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "260 horas",
    "matricula": "",
@@ -505850,7 +505850,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 100 horas, 10 vagas com bolsa de 100%, de 09/03/2027 a 03/06/2027, turno vespertino, TER E QUI. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505858,7 +505858,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "100 horas",
    "matricula": "",
@@ -505952,7 +505952,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 144 horas, 6 vagas com bolsa de 100%, de 08/03/2027 a 04/06/2027, turno vespertino, SEG, QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -505960,7 +505960,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "144 horas",
    "matricula": "",
@@ -506054,7 +506054,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 160 horas, 6 vagas com bolsa de 100%, de 08/03/2027 a 24/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Anos iniciais do Ensino Fundamental (1º ao 5º ano) complet o.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506062,7 +506062,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -506156,7 +506156,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Plano Piloto (SCS Q.0 7 , Bloco A Loja 3, Asa Sul, Brasília - DF, CEP: 70.307 - 902). 800 horas, 10 vagas com bolsa de 100%, de 08/03/2027 a 07/08/2028, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506189,7 +506189,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 800 horas, 6 vagas com bolsa de 100%, de 08/03/2027 a 03/01/2028, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506222,7 +506222,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 800 horas, 4 vagas com bolsa de 100%, de 22/03/2027 a 19/04/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Médio Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506230,7 +506230,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "800 horas",
    "matricula": "",
@@ -506324,7 +506324,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 30 horas, 12 vagas com bolsa de 100%, de 08/03/2027 a 17/03/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506357,7 +506357,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Santa Maria (QC 01 conjunto H Lote 01 - Santa Maria Central , CEP 72535 - 080). 30 horas, 10 vagas com bolsa de 100%, de 22/02/2027 a 03/03/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506365,7 +506365,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "30 horas",
    "matricula": "",
@@ -506459,7 +506459,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Santa Maria (QC 01 conjunto H Lote 01 - Santa Maria Central , CEP 72535 - 080). 30 horas, 10 vagas com bolsa de 100%, de 22/02/2027 a 09/03/2027, turno matutino, SEG, TER E QUA. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506492,7 +506492,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 30 horas, 5 vagas com bolsa de 100%, de 23/02/2027 a 18/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506525,7 +506525,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 30 horas, 5 vagas com bolsa de 100%, de 26/02/2027 a 23/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 14 anos; escolaridade: Ensino Fundamental Incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506533,7 +506533,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "30 horas",
    "matricula": "",
@@ -506627,7 +506627,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 280 horas, 18 vagas com bolsa de 100%, de 15/02/2027 a 17/06/2027, turno vespertino, SEG A QUI. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -506660,7 +506660,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 280 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 22/06/2027, turno matutino, TER A SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: Ensino Fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506668,7 +506668,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "280 horas",
    "matricula": "",
@@ -506762,7 +506762,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 160 horas, 18 vagas com bolsa de 100%, de 15/02/2027 a 12/04/2027, turno matutino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 18 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506770,7 +506770,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -506864,7 +506864,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Planaltina (Setor Recreativo Cultural S/N, Área A, Planaltina/DF / Antigo Ginásio de Múltiplas Funções , CEP: 73390 - 000). 40 horas, 14 vagas com bolsa de 100%, de 08/03/2027 a 08/04/2027, turno vespertino, TE R E QUI. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental (6º ao 9º ano) incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506872,7 +506872,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "40 horas",
    "matricula": "",
@@ -506966,7 +506966,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 24 horas, 10 vagas com bolsa de 100%, de 02/03/2027 a 18/03/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -506974,7 +506974,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "24 horas",
    "matricula": "",
@@ -507068,7 +507068,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 160 horas, 2 vagas com bolsa de 100%, de 22/02/2027 a 31/05/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando Ensino Médio.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507076,7 +507076,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -507170,7 +507170,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 408 horas, 10 vagas com bolsa de 100%, de 01/03/2027 a 21/09/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental Completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507178,7 +507178,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "408 horas",
    "matricula": "",
@@ -507272,7 +507272,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 160 horas, 20 vagas com bolsa de 100%, de 15/02/2027 a 19/05/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -507305,7 +507305,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 160 horas, 17 vagas com bolsa de 100%, de 15/02/2027 a 12/04/2027, turno vespertino, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: anos iniciais do Ensino Fundamental (1º ao 5º ano) completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507313,7 +507313,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "160 horas",
    "matricula": "",
@@ -507407,7 +507407,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 24 horas, 5 vagas com bolsa de 100%, de 23/03/2027 a 08/04/2027, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino fundamental completo.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507415,7 +507415,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "24 horas",
    "matricula": "",
@@ -507509,7 +507509,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Sobradinho (Quadra 4, Conjunto E, Área Especial 5 - Sobradinho I - DF. CEP: 73025 - 034). 80 horas, 5 vagas com bolsa de 100%, de 22/03/2027 a 19/04/2027, turno vespertino. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Fundamental II Incompleto.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507517,7 +507517,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "80 horas",
    "matricula": "",
@@ -507611,7 +507611,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 28 horas, 17 vagas com bolsa de 100%, de 01/03/2027 a 22/03/2027, turno noturno, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Ensino Fundamental Completo; conhecimento: Possuir conhecimentos básicos de Windows e internet.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507619,7 +507619,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "28 horas",
    "matricula": "",
@@ -507713,7 +507713,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 156 horas, 20 vagas com bolsa de 100%, de 22/02/2027 a 28/06/2027, turno noturno, SEG QUA E SEX. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 15 anos; escolaridade: Cursando o Ensino Médio; conhecimento: Informática intermediária / Assistente de Tecnologia.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507721,7 +507721,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "156 horas",
    "matricula": "",
@@ -507815,7 +507815,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Senac Taguatinga (Setor QNG, Área Especial nº 39. Taguatinga Norte. CEP – 72130 - 390). 900 horas, 23 vagas com bolsa de 100%, de 01/03/2027 a 15/08/2028, turno noturno. Inscrição na plataforma do Senac DF de 17/11/2026 a 10/01/2027, por ordem de inscrição; encontro preparatório obrigatório antes das aulas. Vagas remanescentes a partir de 28/01/2027. Requisitos: idade mínima: 16 anos; escolaridade: Ensino Médio incompleto (Cursando no mínimo, o 2º ano).",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -507823,7 +507823,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "900 horas",
    "matricula": "",
@@ -509276,7 +509276,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 26/01/2027 a 14/02/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 15/02/2027 a 02/03/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac Bauru (O Bloco 1 está em reforma. Durante esse período nosso atendimento também será realizado na Av. Rodrigues Alves, 8-37, Centro, Bauru). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -588285,6 +588285,281 @@
    "turmas_unidade": ""
   },
   {
+   "id": "C-28e0ee0a",
+   "titulo": "Extensão de Cílios",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Extensão de Cílios",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turmas: Sine Municipal Parquelândia (Rua Dom Lino, 546), de 11 a 15/01/2027, de segunda a sexta, das 13h às 17h; Sine Municipal Aldeota (Avenida Santos Dumont, 2500), de 25 a 29/01/2027, de segunda a sexta, das 17h30 às 21h30.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "negocio"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-11",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-14",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja as turmas e clique em «Quero me inscrever» na que serve para você.",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-5b119024",
+   "titulo": "Designer de Sobrancelhas",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Designer de Sobrancelhas",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turma no Instituto Viva Agapê (Rua Pedro Sampaio, 453, Vila Velha), de 18 a 22/01/2027, de segunda a sexta, das 13h30 às 17h.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "negocio"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-18",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-14",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja a turma e clique em «Quero me inscrever».",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Tarde"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-7386f17e",
+   "titulo": "Social Media",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Social Media",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turmas de 12 a 26/01/2027, às terças e quintas: Sine Municipal Aldeota (Avenida Santos Dumont, 2500), das 13h30 às 16h30; Sine Municipal Siqueira (Avenida Augusto dos Anjos, 2466, Bonsucesso), das 9h às 12h.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "digital",
+    "profissao",
+    "negocio"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-12",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-14",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja as turmas e clique em «Quero me inscrever» na que serve para você.",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-2dca71b7",
+   "titulo": "Trancista",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Trancista",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turma no Instituto Doando Que Se Recebe (Rua Einstein, 1322, Vila Peri), de 11 a 15/01/2027, de segunda a sexta, das 13h30 às 17h.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "negocio"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-11",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-14",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja a turma e clique em «Quero me inscrever».",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Tarde"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
    "id": "C-43e27f2c",
    "titulo": "Acredita no Primeiro Passo – Instalador de Sistemas Fotovoltaicos (Povoado Brejinho, Caxias, MA)",
    "entidade": "FADEX e IFMA – Programa Acredita no Primeiro Passo",
@@ -612653,7 +612928,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "2027-02-01",
    "duracao": "40 horas (Horário: 8h30 às 11h30)",
    "matricula": "",
@@ -612720,7 +612995,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "inicio": "2027-02-01",
    "duracao": "9 horas (Horário.: 8h30 às 12h30)",
    "matricula": "",
@@ -614660,7 +614935,7 @@
      "telefone": "",
      "inscricao": "online",
      "info": "Inscrições de 16/02/2027 a 07/03/2027 (as bolsas abrem às 12h do primeiro dia), por ordem de inscrição, enquanto houver vagas. Aulas de 08/03/2027 a 03/06/2027, Seg 19h às 22h30, Ter 19h às 22h30, Qua 19h às 22h30, Qui 19h às 22h30, Sex 19h às 22h30. Senac Bauru (O Bloco 1 está em reforma. Durante esse período nosso atendimento também será realizado na Av. Rodrigues Alves, 8-37, Centro, Bauru). Neste curso, todos os encontros são presenciais na unidade do Senac que você escolheu.",
-     "verificado_em": "2026-12-20",
+     "verificado_em": "2026-12-21",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -650444,6 +650719,142 @@
    "documentos": "Documento pessoal e comprovante de endereço",
    "etiquetas": [],
    "ajuda_rotulo": "Ajuda de transporte e lanche ou alimentação (com condições)",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-90035789",
+   "titulo": "Auxiliar Administrativo",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Auxiliar Administrativo",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turma no Sine Municipal Panamericano (Rua Rio Grande do Sul, 860), de 12 a 26/01/2027, às terças e quintas, das 9h às 12h.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-12",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-21",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja a turma e clique em «Quero me inscrever».",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Manhã"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-984cb6d9",
+   "titulo": "Manicure",
+   "entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas",
+   "pagina_propria": true,
+   "local": "BR-CE",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "lista",
+    "procurar": "Manicure",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Ceará",
+   "cidade": "Fortaleza",
+   "descricao": "Curso gratuito de capacitação profissional da Prefeitura de Fortaleza, para pessoas com 16 anos ou mais que moram em Fortaleza. Turmas de 11 a 15/01/2027, de segunda a sexta, das 13h30 às 17h: Cozinha Solidária da Tia Lu (Rua Mozart Pinto, 502, Monte Castelo) e Instituto Viva Agapê (Rua Pedro Sampaio, 453, Vila Velha).",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "negocio"
+   ],
+   "exclusivo_para": "residentes em Fortaleza",
+   "requisitos": "pessoas com 16 anos ou mais, residentes em Fortaleza",
+   "certificado": "gratuito",
+   "certificado_comprovado": true,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-21",
+   "inicio": "2027-01-11",
+   "duracao": "30 a 50 horas, conforme a modalidade",
+   "matricula": "",
+   "primeiro_visto": "2026-12-21",
+   "como_me_inscrever": [
+    "Abra a notícia da Prefeitura de Fortaleza e clique em «formulário on-line».",
+    "Escolha o curso, veja as turmas e clique em «Quero me inscrever» na que serve para você.",
+    "Preencha os seus dados. A inscrição é só por esse formulário."
+   ],
+   "antes": [],
+   "idade_minima": 16,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Tarde"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
    "vagas": "",
    "acessibilidade": [],
    "turmas_abertas": null,

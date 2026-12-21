@@ -681,7 +681,7 @@
   {
    "data": "2026-12-22",
    "titulo": "DF: Centro de Referência da Mulher Brasileira, 12.º ciclo de cursos (prazo 27/12)",
-   "tarefa": "Prazo 27/12/2026. 500 vagas gratuitas da Secretaria da Mulher do DF (Crochê/Amigurumi, Massagem, Design de Sobrancelhas, Celular sem Medo) no Recanto das Emas, Sol Nascente, São Sebastião e Sobradinho II, aulas a partir de 07/01/2027, para mulheres de 18 anos ou mais (16 ou mais se forem mães). Ler no Chrome a página oficial em mulher.df.gov.br (centro de referência da mulher brasileira) e o formulário; conferir a carga horária (I11, 4 horas ou mais), o certificado e a forma de escolha. Criar um curso por título (M8).",
+   "tarefa": "Prazo 27/12/2026. 500 vagas gratuitas da Secretaria da Mulher do DF (Crochê/Amigurumi, Massagem, Design de Sobrancelhas, Celular sem Medo) no Recanto das Emas, Sol Nascente, São Sebastião e Sobradinho II, aulas a partir de 07/01/2027, para mulheres de 18 anos ou mais (16 ou mais se forem mães). Ler no Chrome a página oficial em mulher.df.gov.br (centro de referência da mulher brasileira) e o formulário; conferir a carga horária (I11, 4 horas ou mais), o certificado e a forma de escolha. Criar um curso por título (M8). A rotina das notícias já criou a linha C-90061a49 («Novo») a partir da notícia da Agência Brasília (https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df): ao criar os cursos, passar essa linha a Oculto.",
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-21: criado pela tarefa diária."

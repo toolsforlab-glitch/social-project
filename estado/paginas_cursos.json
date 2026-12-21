@@ -5728,6 +5728,22 @@
 "titulo": "Assistente de Logística",
 "ultimo": "2026-11-24"
 },
+"curso-assistente-de-logistica-c-0b597af3.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+"id": "C-0b597af3",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de Logística",
+"ultimo": "2026-12-21"
+},
 "curso-assistente-de-logistica-c-1624efeb.html": {
 "cidades": [
 "Palhoça"
@@ -22843,6 +22859,22 @@
 "negocio"
 ],
 "titulo": "Designer de Sobrancelhas",
+"ultimo": "2026-12-21"
+},
+"curso-designer-de-unhas-c-172de1e5.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+"id": "C-172de1e5",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Designer de Unhas",
 "ultimo": "2026-12-21"
 },
 "curso-designer-grafico-de-embalagens-c-12349ce7.html": {
@@ -45047,6 +45079,22 @@
 "titulo": "Marketing de Conteúdo em Redes Sociais com Inteligência Artificial",
 "ultimo": "2026-12-20"
 },
+"curso-marketing-digital-c-21cfe83b.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+"id": "C-21cfe83b",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"digital",
+"negocio"
+],
+"titulo": "Marketing Digital",
+"ultimo": "2026-12-21"
+},
 "curso-marketing-digital-c-4e6590e9.html": {
 "cidades": [
 "Doverlândia"
@@ -53053,6 +53101,54 @@
 "titulo": "Panificação e Confeitaria",
 "ultimo": "2026-12-21"
 },
+"curso-panificacao-minipaes-de-festa-c-0faec307.html": {
+"cidades": [
+"Limeira"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Limeira e Governo do Estado de São Paulo (Programa Cozinhalimento)",
+"id": "C-0faec307",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Panificação: Minipães de Festa",
+"ultimo": "2026-12-21"
+},
+"curso-panificacao-paes-rusticos-c-21f1f564.html": {
+"cidades": [
+"Limeira"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Limeira e Governo do Estado de São Paulo (Programa Cozinhalimento)",
+"id": "C-21f1f564",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Panificação: Pães Rústicos",
+"ultimo": "2026-12-21"
+},
+"curso-panificacao-queridinho-das-padarias-c-6a9429fc.html": {
+"cidades": [
+"Limeira"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Limeira e Governo do Estado de São Paulo (Programa Cozinhalimento)",
+"id": "C-6a9429fc",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Panificação: Queridinho das Padarias",
+"ultimo": "2026-12-21"
+},
 "curso-panificacao-rural-c-3ee976fe.html": {
 "cidades": [
 "Tibagi",
@@ -53074,6 +53170,22 @@
 "emprego"
 ],
 "titulo": "Panificação Rural",
+"ultimo": "2026-12-21"
+},
+"curso-panificacao-sabores-de-sucesso-c-c2257bda.html": {
+"cidades": [
+"Limeira"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Limeira e Governo do Estado de São Paulo (Programa Cozinhalimento)",
+"id": "C-c2257bda",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Panificação: Sabores de Sucesso",
 "ultimo": "2026-12-21"
 },
 "curso-panificacao-tecnicas-e-bases-c-98a7227d.html": {
@@ -61261,6 +61373,22 @@
 ],
 "titulo": "Recepcionista",
 "ultimo": "2026-12-01"
+},
+"curso-recepcionista-c-82771589.html": {
+"cidades": [
+"Fortaleza"
+],
+"desde": "2026-12-21",
+"entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
+"id": "C-82771589",
+"local": "BR-CE",
+"regiao": "Ceará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Recepcionista",
+"ultimo": "2026-12-21"
 },
 "curso-recepcionista-c-cf6d8584.html": {
 "cidades": [
@@ -73041,6 +73169,22 @@
 ],
 "titulo": "Técnico em Meio Ambiente",
 "ultimo": "2026-12-13"
+},
+"curso-tecnico-em-meio-ambiente-colegio-estadual-rondonia-c-949769b1.html": {
+"cidades": [
+"Volta Redonda"
+],
+"desde": "2026-12-21",
+"entidade": "Governo do Estado do Rio de Janeiro (Colégio Estadual Rondônia), divulgado pela Prefeitura de Volta Redonda",
+"id": "C-949769b1",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Técnico em Meio Ambiente – Colégio Estadual Rondônia",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-meio-ambiente-curuca-psa-sectet-2027-01-c-c0047bed.html": {
 "cidades": [

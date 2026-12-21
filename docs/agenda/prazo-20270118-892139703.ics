@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-892139703@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Faina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=68721e23-6957-4b08-a1ed-16187bfc07bb#turma-9fe4e50b-49fe-4e7c-8661-50cbff4d14bf
+URL:https://cotec.go.gov.br/curso/535edd2e-b604-4540-a1a6-6092e4829f19?cidade=68721e23-6957-4b08-a1ed-16187bfc07bb#turma-9fe4e50b-49fe-4e7c-8661-50cbff4d14bf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Barbeiro: especialidades em cortes masculinos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

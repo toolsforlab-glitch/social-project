@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-796569450@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Assistente de estoque e faturamento
+DESCRIPTION:Cotec Padre Antônio Vérmey\, Palmeiras de Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/8bfee3a6-8231-4af6-bceb-fe66adeb9c6e?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-adb0d7e3-69ba-4099-912e-34046b907f9b
+URL:https://cotec.go.gov.br/curso/8bfee3a6-8231-4af6-bceb-fe66adeb9c6e?cidade=a306e323-01c8-47f6-8ab0-eb5a4edeec82#turma-adb0d7e3-69ba-4099-912e-34046b907f9b
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de estoque e faturamento
+END:VALARM
+END:VEVENT
+END:VCALENDAR

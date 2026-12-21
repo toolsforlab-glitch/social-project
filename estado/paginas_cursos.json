@@ -5622,6 +5622,22 @@
 "titulo": "Assistente de E-Commerce",
 "ultimo": "2026-12-11"
 },
+"curso-assistente-de-estoque-e-faturamento-c-4225b550.html": {
+"cidades": [
+"Palmeiras de Goiás"
+],
+"desde": "2026-12-21",
+"entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
+"id": "C-4225b550",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Assistente de estoque e faturamento",
+"ultimo": "2026-12-21"
+},
 "curso-assistente-de-experiencia-do-cliente-c-221e4d93.html": {
 "cidades": [
 "Campos do Jordão"
@@ -9077,6 +9093,8 @@
 "cidades": [
 "Novo Gama",
 "Goiânia",
+"Faina",
+"Goiás",
 "Anápolis",
 "Goianésia"
 ],
@@ -18922,7 +18940,6 @@
 },
 "curso-culinaria-massas-e-molhos-c-2a0788c9.html": {
 "cidades": [
-"Piranhas",
 "Itapirapuã",
 "Mozarlândia",
 "Anápolis"
@@ -19015,8 +19032,7 @@
 "curso-culinaria-producao-de-pizzas-c-23f0ca38.html": {
 "cidades": [
 "Ceres",
-"Anápolis",
-"Piranhas"
+"Anápolis"
 ],
 "desde": "2026-12-15",
 "entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
@@ -25781,6 +25797,22 @@
 "titulo": "Eletricista Industrial",
 "ultimo": "2026-11-26"
 },
+"curso-eletricista-industrial-ifes-aracruz-aracruz-programa-autonom-c-07403def.html": {
+"cidades": [
+"Aracruz"
+],
+"desde": "2026-12-21",
+"entidade": "IFES – Aracruz, com a FAIFSul e a Petrobras (Programa Autonomia e Renda Petrobras)",
+"id": "C-07403def",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Eletricista Industrial – IFES Aracruz Aracruz (Programa Autonomia e Renda Petrobras)",
+"ultimo": "2026-12-21"
+},
 "curso-eletricista-industrial-senai-df-gratuidade-regimental-edital-c-049ffd18.html": {
 "cidades": [
 "Gama",
@@ -25831,7 +25863,8 @@
 },
 "curso-eletricista-instalador-predial-de-baixa-tensao-c-e3eecb52.html": {
 "cidades": [
-"Aruanã"
+"Aruanã",
+"Goiás"
 ],
 "desde": "2026-12-16",
 "entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
@@ -36739,6 +36772,7 @@
 "curso-informatica-avancada-i-c-e1a36887.html": {
 "cidades": [
 "Pires do Rio",
+"Goiás",
 "Caiapônia",
 "Santa Helena de Goiás"
 ],
@@ -41444,6 +41478,19 @@
 ],
 "titulo": "JavaScript (básico)",
 "ultimo": "2026-11-28"
+},
+"curso-jogo-teatral-c-e0f94221.html": {
+"cidades": [],
+"desde": "2026-12-21",
+"entidade": "Aprenda Mais (MEC, Rede Federal) — IFRS",
+"id": "C-e0f94221",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Jogo Teatral",
+"ultimo": "2026-12-21"
 },
 "curso-jogos-de-equipe-c-dae33cc8.html": {
 "cidades": [
@@ -48631,6 +48678,22 @@
 ],
 "titulo": "Montador de Andaime, Formas e Escoramento – SENAI São José dos Campos (noite) – Programa Autonomia e Renda Petrobras",
 "ultimo": "2026-11-28"
+},
+"curso-montador-de-andaimes-ifes-aracruz-aracruz-programa-autonomia-c-926e566e.html": {
+"cidades": [
+"Aracruz"
+],
+"desde": "2026-12-21",
+"entidade": "IFES – Aracruz, com a FAIFSul e a Petrobras (Programa Autonomia e Renda Petrobras)",
+"id": "C-926e566e",
+"local": "BR-ES",
+"regiao": "Espírito Santo",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Montador de Andaimes – IFES Aracruz Aracruz (Programa Autonomia e Renda Petrobras)",
+"ultimo": "2026-12-21"
 },
 "curso-montador-de-andaimes-ifsul-sapucaia-do-sul-programa-autonomi-c-de2f133b.html": {
 "cidades": [
@@ -63331,6 +63394,22 @@
 "titulo": "Segurança Digital e Privacidade",
 "ultimo": "2026-11-25"
 },
+"curso-seguranca-do-trabalho-aplicada-a-eletricidade-c-3acb6ff6.html": {
+"cidades": [
+"Goiás"
+],
+"desde": "2026-12-21",
+"entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
+"id": "C-3acb6ff6",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Segurança do trabalho aplicada à eletricidade",
+"ultimo": "2026-12-21"
+},
 "curso-seguranca-do-trabalho-para-o-esocial-c-2af25805.html": {
 "cidades": [
 "São Paulo",
@@ -63968,6 +64047,7 @@
 "Novo Gama",
 "Aparecida de Goiânia",
 "Aruanã",
+"Faina",
 "Abadiânia",
 "Padre Bernardo",
 "Anápolis",
@@ -64010,6 +64090,7 @@
 },
 "curso-servicos-de-beleza-depilacao-c-e3cdf3fa.html": {
 "cidades": [
+"Goiás",
 "Aruanã",
 "Caldas Novas"
 ],
@@ -64033,9 +64114,11 @@
 "Minaçu",
 "Uruaçu",
 "Goiânia",
+"Faina",
 "Anápolis",
 "Águas Lindas de Goiás",
 "Planaltina",
+"Goiás",
 "Catalão",
 "Nerópolis"
 ],
@@ -64076,6 +64159,7 @@
 "Goiânia",
 "Aparecida de Goiânia",
 "Formosa",
+"Goiás",
 "Mineiros",
 "Anápolis",
 "Morrinhos",
@@ -64147,6 +64231,7 @@
 "Aparecida de Goiânia",
 "Goiânia",
 "Formosa",
+"Faina",
 "Anápolis",
 "Águas Lindas de Goiás",
 "Pires do Rio",
@@ -66518,6 +66603,7 @@
 "cidades": [
 "Aparecida de Goiânia",
 "Mineiros",
+"Goiás",
 "Goiânia"
 ],
 "desde": "2026-12-15",
@@ -77905,22 +77991,6 @@
 "emprego"
 ],
 "titulo": "Tranças e Penteados",
-"ultimo": "2026-12-21"
-},
-"curso-trancista-c-2dca71b7.html": {
-"cidades": [
-"Fortaleza"
-],
-"desde": "2026-12-21",
-"entidade": "Prefeitura de Fortaleza (Secretaria Municipal do Desenvolvimento Econômico – Programa Autonomia Econômica, Plano Fortaleza Inclusiva)",
-"id": "C-2dca71b7",
-"local": "BR-CE",
-"regiao": "Ceará",
-"temas": [
-"profissao",
-"negocio"
-],
-"titulo": "Trancista",
 "ultimo": "2026-12-21"
 },
 "curso-trancista-c-2dca71b7.html": {

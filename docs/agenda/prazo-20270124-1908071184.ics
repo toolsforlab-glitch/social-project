@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-1908071184@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Faina. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=68721e23-6957-4b08-a1ed-16187bfc07bb#turma-96b04779-011c-47f3-ac4f-6381ff2c1203
+URL:https://cotec.go.gov.br/curso/a707e4cd-b489-49c2-8793-d99821490f9f?cidade=68721e23-6957-4b08-a1ed-16187bfc07bb#turma-96b04779-011c-47f3-ac4f-6381ff2c1203
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Serviços de beleza: cabeleireiro e escovista
+END:VALARM
+END:VEVENT
+END:VCALENDAR

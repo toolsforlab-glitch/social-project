@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270225-722472310@cursos-gratuitos
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Último dia de inscrição: Informática avançada i
+DESCRIPTION:Cotec Goiandira Ayres do Couto\, Goiás. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/0a10dda2-0974-48fc-8b2d-5a6cdfcea231?cidade=0ec78bf1-04f4-4161-8e73-46a73bc0c0e3#turma-ca9ea234-abc3-4357-8513-fcdb211d362e
+URL:https://cotec.go.gov.br/curso/0a10dda2-0974-48fc-8b2d-5a6cdfcea231?cidade=0ec78bf1-04f4-4161-8e73-46a73bc0c0e3#turma-ca9ea234-abc3-4357-8513-fcdb211d362e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática avançada i
+END:VALARM
+END:VEVENT
+END:VCALENDAR

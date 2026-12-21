@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1772386039@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Eletricista Industrial – IFES Aracruz Aracruz (Programa Autonomia e Renda Petrobras)
+DESCRIPTION:Aracruz. Inscreva-se até hoje. Confirme na página oficial: https://ifs.estudante.autonomiaerenda.com.br/edital/77
+URL:https://ifs.estudante.autonomiaerenda.com.br/edital/77
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Eletricista Industrial – IFES Aracruz Aracruz (Programa Autonomia e Renda Petrobras)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1647558892@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Piripiri
+DESCRIPTION:Piripiri. Inscreva-se até hoje. Confirme na página oficial: https://www.ifpi.edu.br/noticias/EditalProeja2027.1Assinado1.pdf
+URL:https://www.ifpi.edu.br/noticias/EditalProeja2027.1Assinado1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Piripiri
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1540,6 +1540,22 @@
 "titulo": "Agente de Combate às Endemias",
 "ultimo": "2026-12-21"
 },
+"curso-agente-de-desenvolvimento-cooperativista-integrado-ao-ensino-c-5d6a1ffe.html": {
+"cidades": [
+"Altos"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-5d6a1ffe",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Agente de Desenvolvimento Cooperativista integrado ao ensino médio (EJA/Proeja) – IFPI Campus Altos",
+"ultimo": "2026-12-21"
+},
 "curso-agente-de-desenvolvimento-socioambiental-c-cc2ae01a.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -12603,6 +12619,21 @@
 "titulo": "Celebrante de Casamento",
 "ultimo": "2026-12-16"
 },
+"curso-celular-sem-medo-so-para-mulheres-c-6290a48d.html": {
+"cidades": [
+"Brasília"
+],
+"desde": "2026-12-21",
+"entidade": "Secretaria da Mulher do Distrito Federal – Centros de Referência da Mulher Brasileira (com a Ação Social Renascer)",
+"id": "C-6290a48d",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"digital"
+],
+"titulo": "Celular sem Medo (só para mulheres)",
+"ultimo": "2026-12-21"
+},
 "curso-cercas-eletricas-c-bd73b6b2.html": {
 "cidades": [
 "Rosário do Sul"
@@ -18351,6 +18382,22 @@
 "titulo": "Crie um site simples usando HTML, CSS e JavaScript",
 "ultimo": "2026-11-24"
 },
+"curso-croche-e-amigurumi-so-para-mulheres-c-27aab727.html": {
+"cidades": [
+"Brasília"
+],
+"desde": "2026-12-21",
+"entidade": "Secretaria da Mulher do Distrito Federal – Centros de Referência da Mulher Brasileira (com a Ação Social Renascer)",
+"id": "C-27aab727",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Crochê e Amigurumi (só para mulheres)",
+"ultimo": "2026-12-21"
+},
 "curso-cromatografia-liquida-de-alta-performance-hplc-c-9d6243ce.html": {
 "cidades": [
 "São Paulo"
@@ -22501,6 +22548,22 @@
 "emprego"
 ],
 "titulo": "Design de Sobrancelhas",
+"ultimo": "2026-12-21"
+},
+"curso-design-de-sobrancelhas-so-para-mulheres-c-126b1043.html": {
+"cidades": [
+"Brasília"
+],
+"desde": "2026-12-21",
+"entidade": "Secretaria da Mulher do Distrito Federal – Centros de Referência da Mulher Brasileira (com a Ação Social Renascer)",
+"id": "C-126b1043",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Design de Sobrancelhas (só para mulheres)",
 "ultimo": "2026-12-21"
 },
 "curso-design-do-olhar-sobrancelhas-e-cilios-c-fa9f9f13.html": {
@@ -45668,6 +45731,22 @@
 "titulo": "Massagem Relaxante",
 "ultimo": "2026-12-09"
 },
+"curso-massagem-so-para-mulheres-c-b0797ced.html": {
+"cidades": [
+"Brasília"
+],
+"desde": "2026-12-21",
+"entidade": "Secretaria da Mulher do Distrito Federal – Centros de Referência da Mulher Brasileira (com a Ação Social Renascer)",
+"id": "C-b0797ced",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Massagem (só para mulheres)",
+"ultimo": "2026-12-21"
+},
 "curso-massagem-tui-na-c-50be40ea.html": {
 "cidades": [
 "Guaratinguetá",
@@ -51891,6 +51970,22 @@
 "titulo": "Operador de Computador integrado ao ensino médio (EJA, curso FIC)",
 "ultimo": "2026-12-14"
 },
+"curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-4666ed02.html": {
+"cidades": [
+"Parnaíba"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-4666ed02",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"digital"
+],
+"titulo": "Operador de Computador integrado ao ensino médio (EJA/Proeja) – IFPI Campus Parnaíba",
+"ultimo": "2026-12-21"
+},
 "curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-7285b283.html": {
 "cidades": [
 "Palmas"
@@ -51906,6 +52001,22 @@
 ],
 "titulo": "Operador de Computador integrado ao ensino médio (EJA/Proeja) – IFTO Palmas",
 "ultimo": "2026-12-15"
+},
+"curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-9a96a763.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-9a96a763",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"digital"
+],
+"titulo": "Operador de Computador integrado ao ensino médio (EJA/Proeja) – IFPI Campus Teresina Central",
+"ultimo": "2026-12-21"
 },
 "curso-operador-de-computador-integrado-ao-ensino-medio-eja-proeja-c-f18ea754.html": {
 "cidades": [
@@ -68181,6 +68292,22 @@
 "titulo": "Técnico em Administração integrado ao ensino médio (EJA) – IFSP Campus São Paulo",
 "ultimo": "2026-12-18"
 },
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-129c1639.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-129c1639",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Teresina Central",
+"ultimo": "2026-12-21"
+},
 "curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-2c89d5e5.html": {
 "cidades": [
 "Macapá"
@@ -68198,6 +68325,22 @@
 "titulo": "Técnico em Administração integrado ao ensino médio (EJA – Proeja)",
 "ultimo": "2026-11-25"
 },
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-527d8d38.html": {
+"cidades": [
+"Parnaíba"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-527d8d38",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Parnaíba",
+"ultimo": "2026-12-21"
+},
 "curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-679324b1.html": {
 "cidades": [
 "Porto Grande"
@@ -68214,6 +68357,38 @@
 ],
 "titulo": "Técnico em Administração integrado ao ensino médio (EJA – Proeja)",
 "ultimo": "2026-11-25"
+},
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-ab5c2af1.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-ab5c2af1",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Teresina Dirceu",
+"ultimo": "2026-12-21"
+},
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-eja-proej-c-e3fc5cf7.html": {
+"cidades": [
+"Piripiri"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-e3fc5cf7",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Piripiri",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-administracao-itaituba-psa-sectet-2027-01-c-4bb5b012.html": {
 "cidades": [
@@ -68714,6 +68889,22 @@
 ],
 "titulo": "Técnico em Agronegócio – Altamira (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-agronegocio-integrado-ao-ensino-medio-eja-proeja-c-39f8b213.html": {
+"cidades": [
+"Oeiras"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-39f8b213",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Agronegócio integrado ao ensino médio (EJA/Proeja) – IFPI Campus Oeiras",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-agronegocio-itaituba-psa-sectet-2027-01-c-aa698c7f.html": {
 "cidades": [
@@ -69470,6 +69661,54 @@
 ],
 "titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFSP Campus Birigui",
 "ultimo": "2026-12-18"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-proeja-ifp-c-a537f0df.html": {
+"cidades": [
+"Valença do Piauí"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-a537f0df",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA/Proeja) – IFPI Campus Valença",
+"ultimo": "2026-12-21"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-proeja-ifp-c-a59ae620.html": {
+"cidades": [
+"Cocal"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-a59ae620",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA/Proeja) – IFPI Campus Cocal",
+"ultimo": "2026-12-21"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-proeja-ifp-c-f23ea601.html": {
+"cidades": [
+"Angical do Piauí"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-f23ea601",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA/Proeja) – IFPI Campus Angical",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-comercio-subsequente-para-quem-ja-terminou-o-ensi-c-f7319a50.html": {
 "cidades": [
@@ -71349,6 +71588,38 @@
 ],
 "titulo": "Técnico em Gastronomia – Castanhal (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-gastronomia-integrado-ao-ensino-medio-eja-proeja-c-0d15c3d9.html": {
+"cidades": [
+"Teresina"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-0d15c3d9",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Gastronomia integrado ao ensino médio (EJA/Proeja) – IFPI Campus Teresina Zona Sul",
+"ultimo": "2026-12-21"
+},
+"curso-tecnico-em-gastronomia-integrado-ao-ensino-medio-eja-proeja-c-315cc7df.html": {
+"cidades": [
+"São Raimundo Nonato"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-315cc7df",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Gastronomia integrado ao ensino médio (EJA/Proeja) – IFPI Campus São Raimundo Nonato",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-gastronomia-salvaterra-psa-sectet-2027-01-c-6c28526a.html": {
 "cidades": [
@@ -73365,6 +73636,22 @@
 ],
 "titulo": "Técnico em Meio Ambiente integrado ao ensino médio (EJA-EPT) – IFB Campus Estrutural",
 "ultimo": "2026-12-11"
+},
+"curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja-proej-c-08c5104a.html": {
+"cidades": [
+"Floriano"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-08c5104a",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Meio Ambiente integrado ao ensino médio (EJA/Proeja) – IFPI Campus Floriano",
+"ultimo": "2026-12-21"
 },
 "curso-tecnico-em-meio-ambiente-integrado-ao-ensino-medio-eja-proej-c-8889752e.html": {
 "cidades": [
@@ -79292,6 +79579,38 @@
 "negocio"
 ],
 "titulo": "Vendedor",
+"ultimo": "2026-12-21"
+},
+"curso-vendedor-integrado-ao-ensino-medio-eja-proeja-ifpi-campus-ba-c-2bbcf4d5.html": {
+"cidades": [
+"Barras"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-2bbcf4d5",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Vendedor integrado ao ensino médio (EJA/Proeja) – IFPI Campus Barras",
+"ultimo": "2026-12-21"
+},
+"curso-vendedor-integrado-ao-ensino-medio-eja-proeja-ifpi-campus-es-c-7f83a9d1.html": {
+"cidades": [
+"Esperantina"
+],
+"desde": "2026-12-21",
+"entidade": "Instituto Federal do Piauí (IFPI)",
+"id": "C-7f83a9d1",
+"local": "BR-PI",
+"regiao": "Piauí",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Vendedor integrado ao ensino médio (EJA/Proeja) – IFPI Campus Esperantina",
 "ultimo": "2026-12-21"
 },
 "curso-vendendo-mais-e-melhor-no-varejo-c-29b12cec.html": {

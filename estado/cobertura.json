@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 96
+   "cursos_presenciais": 95
   },
   {
    "posicao": 2,
@@ -21,21 +21,21 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 97
+   "cursos_presenciais": 101
   },
   {
    "posicao": 4,
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 14
   },
   {
    "posicao": 5,
    "cidade": "Salvador",
    "uf": "BA",
    "populacao": 2417678,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 6,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 49
+   "cursos_presenciais": 53
   },
   {
    "posicao": 9,
@@ -77,7 +77,7 @@
    "cidade": "Porto Alegre",
    "uf": "RS",
    "populacao": 1332845,
-   "cursos_presenciais": 28
+   "cursos_presenciais": 29
   },
   {
    "posicao": 12,
@@ -91,7 +91,7 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 14,
@@ -133,7 +133,7 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 21
+   "cursos_presenciais": 25
   },
   {
    "posicao": 20,
@@ -175,7 +175,7 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 13
   },
   {
    "posicao": 26,
@@ -189,7 +189,7 @@
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 28,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 23
+   "cursos_presenciais": 24
   },
   {
    "posicao": 38,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 11
   },
   {
    "posicao": 40,
@@ -357,7 +357,7 @@
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 52,
@@ -427,7 +427,7 @@
    "cidade": "Maringá",
    "uf": "PR",
    "populacao": 409657,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 10
   },
   {
    "posicao": 62,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 67,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 13
+   "cursos_presenciais": 18
   },
   {
    "posicao": 73,
@@ -553,7 +553,7 @@
    "cidade": "Canoas",
    "uf": "RS",
    "populacao": 347657,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 80,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 35
+   "cursos_presenciais": 34
   },
   {
    "posicao": 83,
@@ -602,7 +602,7 @@
    "cidade": "Pelotas",
    "uf": "RS",
    "populacao": 325685,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 87,
@@ -637,7 +637,7 @@
    "cidade": "Palmas",
    "uf": "TO",
    "populacao": 302692,
-   "cursos_presenciais": 35
+   "cursos_presenciais": 34
   },
   {
    "posicao": 92,
@@ -658,7 +658,7 @@
    "cidade": "Limeira",
    "uf": "SP",
    "populacao": 291869,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 5
   },
   {
    "posicao": 95,

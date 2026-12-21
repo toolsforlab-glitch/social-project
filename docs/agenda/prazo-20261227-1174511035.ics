@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261227-1174511035@cursos-gratuitos
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Último dia de inscrição: Crochê e Amigurumi (só para mulheres)
+DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df
+URL:https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Crochê e Amigurumi (só para mulheres)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

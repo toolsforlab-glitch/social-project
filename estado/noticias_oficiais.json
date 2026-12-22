@@ -678,51 +678,45 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
-  "Prefeitura de Senador Canedo": {
-   "desde": "2026-12-21",
-   "ultima": "2026-12-21",
-   "erro": "HTTPError",
-   "link": "https://www.senadorcanedo.go.gov.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura do Natal – Semtas": {
-   "desde": "2026-12-21",
-   "ultima": "2026-12-21",
-   "erro": "URLError",
-   "link": "https://natal.rn.gov.br/semtas"
-  },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
+  },
+  "Prefeitura de Camaragibe – notícias (RSS)": {
+   "desde": "2026-12-22",
+   "ultima": "2026-12-22",
+   "erro": "URLError",
+   "link": "https://www.camaragibe.pe.gov.br/feed/"
   }
  },
  "proxima_fonte": 0

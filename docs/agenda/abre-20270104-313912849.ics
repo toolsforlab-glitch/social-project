@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270104-313912849@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abre a inscrição: Gestão de Cadeia de Suprimentos
+DESCRIPTION:A inscrição abre hoje. Confirme na página oficial: https://fieam.org.br/senai/wp-content/uploads/sites/16/2026/12/Chamada-Publica-GEP-01-2027-Cursos-Gratuitos-SENAI-Manaus.pdf
+URL:https://fieam.org.br/senai/wp-content/uploads/sites/16/2026/12/Chamada-Publica-GEP-01-2027-Cursos-Gratuitos-SENAI-Manaus.pdf
+END:VEVENT
+END:VCALENDAR

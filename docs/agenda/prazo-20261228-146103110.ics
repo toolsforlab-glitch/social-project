@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261228-146103110@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Último dia de inscrição: Agente de Informações Turísticas
+DESCRIPTION:Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://send.rr.senac.br/site/psg/curso_selecao/32161939#agente-de-informacoes-turisticas-boa-vista-2027-02-01
+URL:https://send.rr.senac.br/site/psg/curso_selecao/32161939#agente-de-informacoes-turisticas-boa-vista-2027-02-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Agente de Informações Turísticas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

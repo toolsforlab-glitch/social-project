@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261228-1350990411@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Último dia de inscrição: Assistente de Recursos Humanos
+DESCRIPTION:Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://send.rr.senac.br/site/psg/curso_selecao/32161939#assistente-de-recursos-humanos-boa-vista-2027-01-25
+URL:https://send.rr.senac.br/site/psg/curso_selecao/32161939#assistente-de-recursos-humanos-boa-vista-2027-01-25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Recursos Humanos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

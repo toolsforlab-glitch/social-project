@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261228-1875219432@cursos-gratuitos
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Último dia de inscrição: Técnico em Eventos
+DESCRIPTION:Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://send.rr.senac.br/site/psg/curso_selecao/7845#tecnico-em-eventos-boa-vista-2027-01-21
+URL:https://send.rr.senac.br/site/psg/curso_selecao/7845#tecnico-em-eventos-boa-vista-2027-01-21
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Eventos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

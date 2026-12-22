@@ -97,7 +97,7 @@ def periodo_inscricoes(texto):
     return ini, fim, f"{datas[0]} a {datas[1]} PERÍODO DE INSCRIÇÕES"
 
 
-def selecao(texto):
+def selecao(texto, url=""):
     s = simples(texto)
     # a frase do próprio edital manda: «A seleção para as vagas será por sorteio público / por ordem de inscrição»
     m = re.search(r"selecao (?:para as vagas |dos candidatos )?sera (?:realizada )?(?:por|pela|mediante|atraves de) ([a-z ]{4,40})", s)
@@ -108,6 +108,13 @@ def selecao(texto):
         if "ordem de inscricao" in frase:
             return "ordem de inscrição"
         return f"«{frase.strip()}» (ver no edital; prova ou entrevista: fora, E3)"
+    # 22/12/2026: o IFSC põe a forma de seleção no nome do PDF (…-ordem-de-inscricao-…, …-sorteio-…); vale mais do que
+    # achar «prova» ou «entrevista» soltas no texto (o edital 27 de 2027-1, por ordem de inscrição, caía em «com prova»)
+    nome = simples(url.rsplit("/", 1)[-1].replace("-", " ").replace("_", " "))
+    if "ordem de inscricao" in nome:
+        return "ordem de inscrição"
+    if "sorteio" in nome and "lista" not in nome and "resultado" not in nome:
+        return "sorteio"
     if re.search(r"teste de nivelamento|prova objetiva|prova escrita|entrevista|analise (de|do) curriculo", s):
         return "com prova, teste ou entrevista (fora, E3, salvo se só valer para alguns cursos)"
     if "sorteio" in s:
@@ -149,7 +156,7 @@ def main():
             continue
         ini, fim, frase = periodo_inscricoes(texto)
         gratis = "nao cobra mensalidade" in simples(texto)
-        sel = selecao(texto)
+        sel = selecao(texto, url)
         linhas = por_link.get(chave_edital(url), [])
         print(f"  · {titulo[:70]} | inscrições {ini or '?'} a {fim or '?'} | grátis: {'sim' if gratis else 'não achado'} | "
               f"seleção: {sel} | {len(linhas)} cursos no site")

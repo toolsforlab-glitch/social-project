@@ -87,7 +87,8 @@ def auditar(docs):
         texto = f"{c.get('titulo') or ''} {c.get('descricao') or ''}"
         n = [int(x) for x in re.findall(r"\b(\d{1,3})\s+cursos\b", texto, re.I)]
         # 15/12/2026: «(2 horas)», «(2h)» são a carga dos módulos de um só curso (Senar RS), não cursos diferentes
-        itens = len(re.findall(r"\((?!\d+\s*h(?:oras?)?\s*\))\d+(?:\s+vagas?)?(?:[^)]{0,30})\)", c.get("descricao") or ""))
+        # 22/12/2026: «(8h às 12h)», «(18h30 às 22h)» são horários (EJA do Sesc PE), também não contam
+        itens = len(re.findall(r"\((?!\d+\s*h(?:oras?)?\s*\)|\d{1,2}h\d{0,2}\b)\d+(?:\s+vagas?)?(?:[^)]{0,30})\)", c.get("descricao") or ""))
         lista_titulo = re.search(r":([^:]*)$", c.get("titulo") or "")
         lista_desc = re.search(r"\bCursos?:\s*([^.]+)", c.get("descricao") or "")
         if (n and max(n) >= 3) or itens >= 4 or len(re.findall(r"Técnico em ", texto)) >= 3 \

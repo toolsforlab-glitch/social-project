@@ -70,7 +70,7 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 20
+   "cursos_presenciais": 17
   },
   {
    "posicao": 11,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 11
   },
   {
    "posicao": 40,
@@ -413,7 +413,7 @@
    "cidade": "Boa Vista",
    "uf": "RR",
    "populacao": 413486,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 38
   },
   {
    "posicao": 60,
@@ -630,7 +630,7 @@
    "cidade": "Suzano",
    "uf": "SP",
    "populacao": 307429,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 91,
@@ -672,7 +672,7 @@
    "cidade": "Juazeiro do Norte",
    "uf": "CE",
    "populacao": 286120,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 6
   },
   {
    "posicao": 97,

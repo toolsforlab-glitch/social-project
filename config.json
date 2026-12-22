@@ -19,14 +19,13 @@
   "modelo_cursos": "claude-haiku-5-5",
   "modelo_auditoria": "claude-sonnet-5-5",
   "precos_por_milhao_tokens": {
-    "claude-haiku-5-5": [
-      1,
-      5
-    ],
-    "claude-sonnet-5-5": [
-      3,
-      15
-    ]
+    "_nota": "22/12/2026: preços oficiais da API (US$ por milhão de tokens: entrada, saída). Haiku 5.5 cobra pelo tamanho do pedido: até 100 mil tokens 0,10/0,50; acima, 0,50/2,50. Leitura de cache = 10% da entrada; escrita de cache = 125%. Pesquisa web: 10 US$ por mil.",
+    "claude-haiku-5-5": {
+      "ate": [0.1, 0.5],
+      "limite": 100000,
+      "acima": [0.5, 2.5]
+    },
+    "claude-sonnet-5-5": [2, 10]
   },
   "noticias": {
     "max_por_dia": 8,

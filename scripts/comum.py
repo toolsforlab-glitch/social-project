@@ -156,6 +156,7 @@ def claude(modelo, sistema, pedido, max_tokens=4000, ferramentas=None, max_conti
                 raise
         depurar(f"resposta-{int(time.time() * 1000)}.json", resp)
         somar_uso(uso_total, resp.get("usage") or {})
+        uso_total["custo_tokens"] = uso_total.get("custo_tokens", 0) + custo_de_resposta(resp.get("usage") or {}, modelo)
         conteudo = resp.get("content") or []
         textos.append("".join(b.get("text", "") for b in conteudo if b.get("type") == "text"))
         if resp.get("stop_reason") == "pause_turn":
@@ -194,13 +195,33 @@ def depurar(nome, conteudo):
             f.write(conteudo if isinstance(conteudo, str) else json.dumps(conteudo, ensure_ascii=False, indent=1))
 
 
+def _precos(modelo, tokens_pedido=0):
+    """(entrada, saída) em US$ por milhão de tokens. 22/12/2026: os preços estavam desatualizados (Haiku 5.5 a 1/5,
+    o preço do Haiku 4.5) e a estimativa saía cerca de 5 vezes acima da fatura; o Haiku 5.5 tem dois escalões pelo
+    tamanho do pedido."""
+    p = config().get("precos_por_milhao_tokens", {}).get(modelo, [2, 10])
+    if isinstance(p, dict):
+        return p["acima"] if tokens_pedido > p.get("limite", 100000) else p["ate"]
+    return p
+
+
+def custo_de_resposta(uso, modelo):
+    """Custo dos tokens de uma resposta da API (sem a pesquisa web)."""
+    pedido = (uso.get("input_tokens") or 0) + (uso.get("cache_read_input_tokens") or 0) + \
+        (uso.get("cache_creation_input_tokens") or 0)
+    e, s = _precos(modelo, pedido)
+    return ((uso.get("input_tokens") or 0) * e + (uso.get("cache_creation_input_tokens") or 0) * e * 1.25
+            + (uso.get("cache_read_input_tokens") or 0) * e * 0.1 + (uso.get("output_tokens") or 0) * s) / 1e6
+
+
 def custo_estimado(uso, modelo):
-    precos = config().get("precos_por_milhao_tokens", {}).get(modelo, [3, 15])
-    entrada = (uso.get("input_tokens", 0) + uso.get("cache_creation_input_tokens", 0)) * precos[0] / 1e6
-    entrada += uso.get("cache_read_input_tokens", 0) * precos[0] * 0.1 / 1e6
-    saida = uso.get("output_tokens", 0) * precos[1] / 1e6
+    """Estimativa em US$: tokens (somados resposta a resposta em claude(), por causa dos escalões) + pesquisa web."""
+    if "custo_tokens" in uso:
+        tokens = uso["custo_tokens"]
+    else:
+        tokens = custo_de_resposta(uso, modelo)
     web = uso.get("pesquisas_web", 0) * 10 / 1000
-    return round(entrada + saida + web, 4)
+    return round(tokens + web, 4)
 
 
 # ---------------------------------------------------------------- Links

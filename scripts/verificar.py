@@ -1,5 +1,6 @@
 """Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito
 e escreve o passo a passo de inscrição em linguagem simples."""
+import datetime
 import html
 import os
 import re
@@ -7,7 +8,7 @@ import urllib.error
 import urllib.parse
 import sys
 
-from base import ACAO_SOB_DEMANDA, DESCRICAO_PAGINA, ENCERRADO, certificado_da_frase, exige_prova, gratuidade_explicita, provas_do_gpt, DESCRICAO_RESUMO, texto_de_html, COLUNAS_BARREIRAS, ESCOLARIDADES, CAMPOS_PROVA, HISTORICO, SITUACOES, Base, citacao_valida, carregar_config, etiquetas_acessibilidade, hoje_iso, perfis_da_frase, registo_historico, sim, visivel
+from base import ACAO_SOB_DEMANDA, pagina_diz_encerrado, registar_pendencia, DESCRICAO_PAGINA, ENCERRADO, certificado_da_frase, exige_prova, gratuidade_explicita, provas_do_gpt, DESCRICAO_RESUMO, texto_de_html, COLUNAS_BARREIRAS, ESCOLARIDADES, CAMPOS_PROVA, HISTORICO, SITUACOES, Base, citacao_valida, carregar_config, etiquetas_acessibilidade, hoje_iso, perfis_da_frase, registo_historico, sim, visivel
 from comum import ErroClaude, baixar, baixar_final, claude, custo_estimado, dominio_permitido, extrair_json, verificar_link
 from paginas import chave as chave_titulo, destino_do_link, destino_texto, e_pagina_do_curso, encontrar_pagina, titulo_curto
 
@@ -40,6 +41,9 @@ evidência é a frase exata da página que o diz.
 (ex.: "certificado gratuito", "emissão do certificado sem custo", "taxa de R$ 20 pelo certificado"); senão null. \
 A evidência é a frase que fala do certificado.
 - "inscricoes_ate": data AAAA-MM-DD só se a página indicar a data limite de INSCRIÇÃO; senão null.
+- "fim_evento": data AAAA-MM-DD do ÚLTIMO dia das aulas ou do evento, só quando a página dá um período fechado para \
+uma oficina, workshop, minicurso, carreta, mutirão ou evento (ex.: "entre os dias 7 e 20 de dezembro" → o dia 20); \
+senão null. Não é o prazo de inscrição nem o início das aulas. A evidência é a frase com o período.
 - "restricoes": quem pode entrar (idade, renda, escolaridade, endereço, já ser estudante…), só se a página o \
 disser; senão null.
 - "idade_minima": número, só se a página indicar idade mínima; senão null.
@@ -211,6 +215,49 @@ def pagina_do_curso(r, dominios):
     return pagina, nota, texto_de_html(bruto)[:MAX_CARACTERES]
 
 
+DIAS_POR_CONFIRMAR = 14  # «Por confirmar» há este tempo, sem prazo comprovado: sai do site (21/12/2026)
+DIAS_ENTRE_VERIFICACOES = 3  # «Por confirmar» publicado: volta a ser verificado a cada 3 dias, na rotina diária
+
+
+def dias_entre(a, b):
+    try:
+        return (datetime.date.fromisoformat(b[:10]) - datetime.date.fromisoformat(a[:10])).days
+    except ValueError:
+        return 0
+
+
+def comprovado_campo(r, campo):
+    return campo in [c.strip() for c in (r.get("Campos comprovados") or "").lower().split(",")]
+
+
+def por_confirmar_urgente(r, hoje_txt):
+    """Curso no site com inscrições «Por confirmar» e sem verificação há 3 dias ou mais."""
+    return ((r.get("Situação das inscrições") or "").strip() == "Por confirmar"
+            and (r.get("Estado") or "").strip() == "Publicado"
+            and dias_entre(r.get("Última verificação") or "2000-01-01", hoje_txt) >= DIAS_ENTRE_VERIFICACOES)
+
+
+def fechado_na_inscricao(r, pagina_curso, pagina):
+    """(frase, link) se a página de inscrição disser que acabou («Evento encerrado», formulário que não aceita
+    respostas…). Lê a «Página do curso» (o botão do site, M34) e, se for outra, a página que a verificação leu."""
+    alvo = (r.get("Página do curso") or "").strip()
+    if alvo and alvo != pagina_curso:
+        try:
+            dados, final = baixar_final(alvo, timeout=30)
+            if "/closedform" in final:
+                return "o formulário não aceita mais respostas", alvo
+            frase = pagina_diz_encerrado(texto_de_html(dados))
+            if frase:
+                return frase, alvo
+        except Exception:  # noqa: BLE001
+            pass
+    if pagina_curso:
+        frase = pagina_diz_encerrado(pagina)
+        if frase:
+            return frase, pagina_curso
+    return None
+
+
 def main():
     base = Base()
     # instituições com catálogo a varrer (aba "Catálogos"); uma nova com curso claramente sob demanda entra sozinha
@@ -246,17 +293,19 @@ def main():
                   and "loja.sebrae.com.br" not in r["Link"] + (r.get("Página do curso") or "")
                   and (r.get("Verificar automaticamente", "") == "" or sim(r.get("Verificar automaticamente")))
                   # rotina diária: só as propostas de uma origem (ex.: «notícia oficial», de noticias_oficiais.py)
-                  and (not os.environ.get("VERIFICAR_ORIGEM") or r.get("Origem") == os.environ["VERIFICAR_ORIGEM"])
+                  and (not os.environ.get("VERIFICAR_ORIGEM") or r.get("Origem") == os.environ["VERIFICAR_ORIGEM"]
+                       # «Por confirmar» no site: verificado a cada 3 dias, venha de onde vier (21/12/2026)
+                       or por_confirmar_urgente(r, hoje_txt))
                   # durante um piloto, os cursos online de outros países não aparecem no site: não gastar com eles
                   and not (r.get("Local") == "online" and pais_piloto
                            and r.get("País") not in (pais_piloto, "Internacional", ""))]
     # primeiro os que ainda não têm passo a passo, depois os verificados há mais tempo
-    candidatos.sort(key=lambda r: (bool(r.get("Como me inscrever")), r.get("Nota da verificação") != "",
-                                   r.get("Última verificação") or ""))
+    candidatos.sort(key=lambda r: (not por_confirmar_urgente(r, hoje_txt), bool(r.get("Como me inscrever")),
+                                   r.get("Nota da verificação") != "", r.get("Última verificação") or ""))
     candidatos = candidatos[:MAX_POR_EXECUCAO]
     print(f"A verificar {len(candidatos)} cursos")
 
-    historico = []
+    historico, pendencias = [], []
     alteracoes, custo_total, contagem = [], 0.0, {"aberto": 0, "encerrado": 0, "incerto": 0, "falhou": 0}
     for r in candidatos:
         dominios = cfg["cursos"]["dominios"].get(r.get("Local"), [])
@@ -275,6 +324,27 @@ def main():
             contagem["falhou"] += 1
             alteracoes.append((r["_linha"], {"Nota da verificação": f"{hoje_txt}: não foi possível abrir a página ({type(e).__name__})."}))
             print(f"  ✗ {r['Título']}: página não abriu ({type(e).__name__})")
+            continue
+        # página de inscrição que diz que acabou (21/12/2026): fecha sem perguntar ao Claude e abre pendência
+        fechou = fechado_na_inscricao(r, pagina_curso, pagina)
+        if fechou:
+            frase, onde = fechou
+            contagem["encerrado"] += 1
+            nota = f"{hoje_txt}: a página de inscrição diz «{frase}» ({onde})."
+            revisto = bool((r.get("Revisto por pessoa") or "").strip())
+            depois = {"Última verificação": hoje_txt, "Nota da verificação": nota, "Por confirmar desde": ""}
+            if revisto:
+                depois.update({"Mudança a rever": "TRUE", "O que falta confirmar": f"Revisto por pessoa, mas {nota[12:]}"})
+            else:
+                depois.update({"Situação das inscrições": "Encerrado"})
+                if r.get("Estado") in ("Novo", "Publicado"):
+                    depois["Estado"] = "Expirado"
+            alteracoes.append((r["_linha"], depois))
+            historico.append(registo_historico(r, "Código", "encerrado", depois, nota))
+            pendencias.append((f"Curso fechado pela página de inscrição: {r['Título'][:120]} ({r.get('ID', '')}). {nota}",
+                               "Conferir se a frase é deste curso; se não for, reabrir o curso e marcar «Revisto por pessoa».",
+                               onde))
+            print(f"  ⨯ {r['Título']}: {nota}")
             continue
         dados = {k: r.get(k, "") for k in ("Título", "Entidade", "Local", "Cidade", "Requisitos",
                                             "Inscrições até", "Início")}
@@ -322,6 +392,14 @@ def main():
         situacao = res.get("situacao") if res.get("situacao") in ("aberto", "encerrado") else "incerto"
         if situacao != "incerto" and "situacao" not in provas:
             situacao = "incerto"
+        # último dia de uma oficina ou evento com período fechado (21/12/2026): passado esse dia, o curso acabou
+        fim_evento = str(res.get("fim_evento") or "")[:10] if "fim_evento" in provas else ""
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", fim_evento):
+            fim_evento = ""
+            provas.pop("fim_evento", None)
+        if fim_evento and fim_evento < hoje_txt:
+            situacao = "encerrado"
+            provas["situacao"] = provas["fim_evento"]
         # Entidades onde uma pessoa confirmou (Sites de confiança) que o botão de inscrição na página quer dizer
         # inscrições abertas: com esse botão na página deste curso, e sem a página dizer que encerraram, vale a regra.
         botao = next((t for d, t in cfg["cursos"].get("botao_inscricao", {}).items()
@@ -392,6 +470,16 @@ def main():
                                               f"“{botao}”).")
         # para onde leva o botão do site (regra em paginas.py): a página do curso, ou o que o link abre de facto
         campos["Destino do link"] = destino_do_curso_verificado(r, pagina_curso, res, ev, pagina)
+        if fim_evento:
+            campos["Último dia do evento"] = fim_evento
+        # «Por confirmar» há 14 dias ou mais (21/12/2026, decisão do responsável): sai do site e vira pendência.
+        # Só cursos sem prazo comprovado (com prazo, é a data que manda) e não revistos por uma pessoa.
+        desde = (r.get("Por confirmar desde") or "").strip()[:10]
+        if situacao == "incerto":
+            desde = desde or hoje_txt
+            campos["Por confirmar desde"] = desde
+        else:
+            campos["Por confirmar desde"] = ""
         # públicos prioritários: só os que a frase da página nomeia; sem frase, o curso é para todos
         if not (r.get("Revisto por pessoa") or "").strip():
             nomeados = perfis_da_frase(provas.get("publico", ""))
@@ -455,7 +543,16 @@ def main():
                     campos[coluna] = str(v)[:300]
             if situacao == "encerrado" and r.get("Estado") in ("Novo", "Publicado"):
                 campos["Estado"] = "Expirado"
-                motivos.append("A página diz que as inscrições terminaram: passou a Expirado.")
+                motivos.append(f"O evento acabou a {fim_evento}: passou a Expirado." if fim_evento and fim_evento < hoje_txt
+                               else "A página diz que as inscrições terminaram: passou a Expirado.")
+            elif (situacao == "incerto" and r.get("Estado") == "Publicado" and not comprovado_campo(r, "data")
+                  and desde and dias_entre(desde, hoje_txt) >= DIAS_POR_CONFIRMAR):
+                campos["Estado"] = "Oculto"
+                campos["Notas"] = (f"{hoje_txt}: saiu do site: «Por confirmar» desde {desde} (regra dos {DIAS_POR_CONFIRMAR} dias)."
+                                   + (" " + r["Notas"] if r.get("Notas") else ""))[:900]
+                pendencias.append((f"Saiu do site por estar «Por confirmar» desde {desde}: {r['Título'][:120]} ({r.get('ID', '')})",
+                                   "Confirmar na página oficial se as inscrições estão abertas; se estiverem, voltar a Publicado "
+                                   "e marcar «Revisto por pessoa».", pagina_curso or r["Link"]))
             elif gratuito == "não" and r.get("Estado") in ("Novo", "Publicado"):
                 campos["Estado"] = "Rever"
                 motivos.append("A página indica que pode não ser gratuito: passou a Rever.")
@@ -523,6 +620,8 @@ def main():
         print(f"Instituições novas com cursos sob demanda (catálogo a varrer): {', '.join(novos_catalogos)}")
     if HISTORICO in base.abas():
         base.acrescentar(HISTORICO, historico)
+    for problema, o_que, link in pendencias:
+        registar_pendencia(base, problema, o_que, link, origem="verificar.py")
     base.guardar()
     print(f"\nResumo: {contagem} | custo estimado: {round(custo_total, 3)} USD")
     return 0

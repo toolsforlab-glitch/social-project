@@ -300,7 +300,7 @@ CAMPOS_PROVA = {"situacao": "situação", "gratuito": "gratuito", "inscricoes_at
                 "prioridade_cadunico": "cadunico", "turnos": "turno", "precisa_internet": "internet",
                 "ajuda_custo": "ajuda", "documentos": "documentos", "publico": "público",
                 "acessibilidade": "acessibilidade", "conteudo": "conteúdo", "para_que_serve": "para que serve", "programa": "programa",
-                "certificado": "certificado", "sob_demanda": "sob demanda"}
+                "certificado": "certificado", "sob_demanda": "sob demanda", "fim_evento": "último dia"}
 # Curso sob demanda (regra do responsável, 21/11/2026): só para cursos CLARAMENTE sob demanda. A página do curso tem
 # de o dizer com palavras suas (no seu ritmo, a qualquer momento, sob demanda, acesso imediato, autoinstrucional…);
 # um botão "Inscreva-se" sozinho não chega. Nesses cursos não se exige a frase "inscrições abertas", desde que o
@@ -312,6 +312,28 @@ ACAO_SOB_DEMANDA = re.compile(r"no seu (pr[óo]prio )?ritmo|a qualquer (momento|
                               r"pode se inscrever a qualquer|sem data (de|para) (in[íi]cio|come[çc]ar)", re.I)
 ENCERRADO = re.compile(r"inscri[çc][õo]es\s+(est[ãa]o\s+)?encerrad|esgotad|curso\s+(foi\s+)?encerrad|"
                        r"n[ãa]o\s+h[áa]\s+vagas|indispon[íi]vel", re.I)
+
+# Página de inscrição que diz que acabou (21/12/2026, decisão do responsável depois do Ateliê Criativo de Belford Roxo,
+# que ficou no site com a página do Sympla a dizer «Evento encerrado»): fecha o curso sem perguntar ao Claude e abre
+# pendência. Só frases fortes; «inscrições encerradas» só conta se a página não disser também «inscrições abertas»
+# (portais com vários processos mostram os dois).
+FECHADO_FORTE = re.compile(r"evento\s+encerrado|vendas\s+encerradas|n[ãa]o\s+(?:est[áa]\s+)?(?:mais\s+)?aceit\w*\s+"
+                           r"(?:mais\s+)?respostas|no\s+longer\s+accepting\s+responses|formul[áa]rio\s+(?:foi\s+)?encerrado",
+                           re.I)
+FECHADO_FRACO = re.compile(r"inscri[çc][õo]es\s+(?:est[ãa]o\s+)?encerradas", re.I)
+ABERTO_NA_PAGINA = re.compile(r"inscri[çc][õo]es\s+(?:est[ãa]o\s+)?abertas|inscreva-se", re.I)
+
+
+def pagina_diz_encerrado(texto):
+    """Frase da página de inscrição que diz que acabou, ou ''."""
+    m = FECHADO_FORTE.search(texto or "")
+    if m:
+        return m.group(0)
+    m = FECHADO_FRACO.search(texto or "")
+    if m and not ABERTO_NA_PAGINA.search(texto):
+        return m.group(0)
+    return ""
+
 
 # Acessibilidade para pessoas com deficiência: uma etiqueta só existe quando a frase da fonte nomeia o recurso.
 # Um curso DE Libras ou SOBRE acessibilidade não conta (isso é o tema, não um recurso oferecido a quem estuda).

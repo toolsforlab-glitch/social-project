@@ -418,6 +418,8 @@
   function porAbrir(c) { return !!(c.abertura && c.abertura > hojeIso()); }
   function janelaCurso(c) {
     if (porAbrir(c)) return periodo ? abertaNoPeriodo(c.abertura, c.inscricoes_ate || "") : diasAte(c.abertura) <= DIAS_POR_ABRIR;
+    // oficina ou evento com último dia comprovado (21/12/2026, janela.py): depois desse dia sai da lista
+    if (c.fim_evento && c.fim_evento < hojeIso()) return false;
     return abertaNoPeriodo("", c.inscricoes_ate || "");
   }
   function semFuturos(lista) { return (lista || []).filter(function (c) { return !c.so_futuro; }); }

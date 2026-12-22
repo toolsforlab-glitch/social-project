@@ -7,7 +7,8 @@ exportação (construir_site.exportar_dados) aplica esta regra uma vez e tudo o 
 curso, números, llms.txt) usa o resultado. A regra é a mesma de app.js:
 - turma atual: com prazo, prazo de hoje em diante; sem prazo, início depois de hoje (ou sem início);
 - turma por abrir: inscrição futura com data de abertura, e prazo (ou início) de hoje em diante;
-- curso sem turmas: encerrado se o prazo comprovado já passou; por abrir se a abertura é depois de hoje.
+- curso sem turmas: encerrado se o prazo comprovado já passou, ou o último dia comprovado de uma oficina ou evento
+  (21/12/2026); por abrir se a abertura é depois de hoje.
 A data de «hoje» é a de Brasília (o site é para o Brasil; às 22h em Brasília já é amanhã em UTC).
 """
 import datetime
@@ -52,6 +53,9 @@ def estado(c, dia):
         return "futuro" if any(turma_futura(t, dia) for t in turmas) else "encerrado"
     prazo = _d(c.get("inscricoes_ate")) if not c.get("data_por_confirmar") else ""
     if prazo and prazo < dia:
+        return "encerrado"
+    # oficina, carreta ou evento com período fechado na fonte (21/12/2026): depois do último dia não há onde ir
+    if _d(c.get("fim_evento")) and _d(c.get("fim_evento")) < dia:
         return "encerrado"
     return "aberto"
 

@@ -875,6 +875,8 @@ def exportar_dados(base, cfg, atualizado=None):
             # uma data só aparece se estiver comprovada na página ou confirmada por uma pessoa
             "inscricoes_ate": r.get("Inscrições até", "") if comprovado(r, "data") else "",
             "data_por_confirmar": bool(r.get("Inscrições até")) and not comprovado(r, "data"),
+            # último dia de uma oficina, carreta ou evento com período fechado, comprovado (21/12/2026): só fecha o curso
+            "fim_evento": valor_comprovado(r, "Último dia do evento", "último dia"),
             "so_futuro": so_futuro,
             "situacao": ("Aberto" if any(t["situacao"] == "Aberta" for t in turmas) else "Por confirmar") if turmas
                         else situacao_do_curso(r),

@@ -789,6 +789,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-21: regra M34 (botão direto ao portal)."
+  },
+  {
+   "data": "2027-01-19",
+   "titulo": "Títulos das páginas de curso (M35): efeito no Google",
+   "tarefa": "No Search Console (só leitura), comparar 28 dias antes e depois de 22/12/2026: posição média, aparições e cliques das páginas de curso, sobretudo as que ganharam a cidade no título. Contar ao responsável; se piorou, rever o padrão com ele antes de mudar.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-22: padrão novo aplicado a pedido do responsável."
   }
  ]
 }

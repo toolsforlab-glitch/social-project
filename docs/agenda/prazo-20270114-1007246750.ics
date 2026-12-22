@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270114-1007246750@cursos-gratuitos
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último dia de inscrição: Cálculo de Engrenagens de Dentes Retos e Helicoidais e Processos de Fabricação – IFCE campus Limoeiro do Norte
+DESCRIPTION:Limoeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/
+URL:https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cálculo de Engrenagens de Dentes Retos e Helicoidais e Processos de Fabricação – IFCE campus Limoeiro do Norte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

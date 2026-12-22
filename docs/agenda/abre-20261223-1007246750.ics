@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20261223-1007246750@cursos-gratuitos
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Abre a inscrição: Cálculo de Engrenagens de Dentes Retos e Helicoidais e Processos de Fabricação – IFCE campus Limoeiro do Norte
+DESCRIPTION:Limoeiro do Norte. A inscrição abre hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/
+URL:https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/
+END:VEVENT
+END:VCALENDAR

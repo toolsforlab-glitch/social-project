@@ -63,7 +63,7 @@
    "cidade": "Recife",
    "uf": "PE",
    "populacao": 1488920,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 2
   },
   {
    "posicao": 10,
@@ -224,7 +224,7 @@
    "cidade": "Jaboatão dos Guararapes",
    "uf": "PE",
    "populacao": 644037,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 6
   },
   {
    "posicao": 33,
@@ -469,7 +469,7 @@
    "cidade": "Caruaru",
    "uf": "PE",
    "populacao": 378048,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 4
   },
   {
    "posicao": 68,

@@ -99,6 +99,15 @@ def periodo_inscricoes(texto):
 
 def selecao(texto):
     s = simples(texto)
+    # a frase do próprio edital manda: «A seleção para as vagas será por sorteio público / por ordem de inscrição»
+    m = re.search(r"selecao (?:para as vagas |dos candidatos )?sera (?:realizada )?(?:por|pela|mediante|atraves de) ([a-z ]{4,40})", s)
+    if m:
+        frase = m.group(1)
+        if "sorteio" in frase:
+            return "sorteio"
+        if "ordem de inscricao" in frase:
+            return "ordem de inscrição"
+        return f"«{frase.strip()}» (ver no edital; prova ou entrevista: fora, E3)"
     if re.search(r"teste de nivelamento|prova objetiva|prova escrita|entrevista|analise (de|do) curriculo", s):
         return "com prova, teste ou entrevista (fora, E3, salvo se só valer para alguns cursos)"
     if "sorteio" in s:

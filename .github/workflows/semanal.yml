@@ -133,6 +133,11 @@ jobs:
         timeout-minutes: 15
         run: cd scripts && python3 vigiar_spam.py
 
+      - name: QualificaPro (instituições com cursos presenciais que ainda não são fontes; só descobre, abre pendência)
+        if: ${{ always() }}
+        timeout-minutes: 20
+        run: cd scripts && python3 qualificapro.py || echo 'QualificaPro não lido'
+
       - name: Mapa das rotinas em dia? (ROTINAS.md, só avisa)
         if: ${{ always() }}
         timeout-minutes: 2

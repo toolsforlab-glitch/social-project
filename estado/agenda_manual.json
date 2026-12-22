@@ -529,7 +529,7 @@
    "titulo": "Taubaté: reler as turmas das Escolas do Trabalho (57 cursos)",
    "tarefa": "Abrir no Chrome https://emt.sigadep.com.br/proximas-turmas (a lista é viva: turmas, vagas que restam e «Matrículas abertas»). Para cada curso da Entidade «Escolas do Trabalho da Prefeitura de Taubaté»: sem nenhuma turma com «Matrículas abertas», passar a Expirado; se mudaram as turmas, corrigir a descrição, o início e a duração; cursos novos, criar. A página não dá prazo de inscrição, por isso os cursos não saem sozinhos. Repetir todas as semanas até 16/02/2027 (última turma a começar) ou até haver leitor automático (pendência aberta a 18/12/2026).",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-22: substituído pelo leitor automático taubate_emt.py, na rotina diária (pendência de 18/12).",
    "notas": "2026-12-18: criado pela tarefa diária."
   },
   {

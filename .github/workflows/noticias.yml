@@ -255,6 +255,16 @@ jobs:
         timeout-minutes: 10
         run: cd scripts && python3 cotec.py
 
+      - name: Turmas das Escolas do Trabalho de Taubaté (lista de próximas turmas, código; 22/12/2026)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: cd scripts && python3 taubate_emt.py
+
+      - name: Editais do IFSC (prazo dos cursos já no site e editais novos em pendência, código; 22/12/2026)
+        if: ${{ always() }}
+        timeout-minutes: 15
+        run: cd scripts && python3 ifsc_editais.py
+
       - name: Turmas gratuitas da Firjan SENAI no Rio de Janeiro (edital de Qualificação Profissional gratuita em PDF, tabela lida por código com pdfplumber, sem Claude)
         if: ${{ always() }}
         timeout-minutes: 10

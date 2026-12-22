@@ -108,7 +108,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (71)
+### Rotinas do GitHub (74)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -140,6 +140,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `ifrn_fic.py` | Cursos do dia |  | Cursos FIC, de extensão e ProEJA do IFRN, lidos do portal oficial de processos seletivos, sem Claude (25/11/2026). |
 | `ifro_fic.py` | Cursos do dia |  | Cursos FIC dos campi do IFRO, lidos dos editais oficiais, sem Claude (25/11/2026). |
 | `ifrs_moodle.py` | Cursos do dia | sim | Cursos on-line abertos do Moodle do IFRS («Cursos Gratuitos e Abertos, inscreva-se já!»), com prova por código (29/11/2026). |
+| `ifsc_editais.py` | Cursos do dia |  | Editais de ingresso do IFSC (técnicos, qualificação profissional e idiomas), lidos por código, sem Claude (22/12/2026). |
 | `indexnow.py` | Site |  | Avisa os buscadores (Bing, Yandex, Seznam, Naver e outros que usam o IndexNow) das páginas que mudaram na última publicação do site (1/12/2026, preparação para o… |
 | `mapa_rotinas.py` | Semana |  | Mapa das rotinas, gerado a partir do próprio repositório (housekeeping de 2/12/2026, pedido do responsável). |
 | `matricula_edital.py` | Cursos do dia |  | Data de matrícula tirada do edital, para o site mostrar «Se for aprovado: matrícula de … a …» (25/11/2026). |
@@ -150,6 +151,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `qualifica_pg.py` | Cursos do dia |  | Cursos do Qualifica PG (Prefeitura de Praia Grande, Secretaria de Assuntos Institucionais – Seai), sem Claude. |
 | `qualifica_pr.py` | Cursos do dia |  | Qualifica Paraná (SENAI PR e Governo do Paraná; cursos gratuitos nas Escolas Móveis), lido da lista pública, sem Claude (15/12/2026). |
 | `qualifica_sp.py` | Cursos do dia |  | Cursos do Qualifica SP (Governo do Estado de São Paulo, Secretaria de Desenvolvimento Econômico), lidos da busca pública do Portal Trampolim, sem Claude. |
+| `qualificapro.py` | Semana |  | QualificaPro (Ministério do Trabalho): instituições com cursos presenciais que ainda não são fontes do site (22/12/2026). |
 | `salvador_tpe.py` | Cursos do dia |  | Turmas presenciais do Treinar para Empregar (Prefeitura de Salvador, Semdec/SIMM), lidas da lista pública do site do programa, sem Claude (23/11/2026). |
 | `sebrae.py` | Cursos do dia | sim | Cursos on-line gratuitos do Sebrae (loja.sebrae.com.br), lidos do catálogo oficial, com prova por código. |
 | `semanal.py` | Semana |  | Uma vez por semana: publicação para o canal de WhatsApp, cartaz em PDF com QR code e newsletter. Se houver chave do Brevo, envia a newsletter e manda a publicação de… |
@@ -174,6 +176,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_play.py` | Cursos do dia |  | Cursos on-line gratuitos do Senar Play (EaD do Serviço Nacional de Aprendizagem Rural), sem Claude (28/11/2026). |
 | `senar_pr.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Paraná, lidos do catálogo oficial com as próximas turmas, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `senar_sc.py` | Cursos do dia |  | Cursos presenciais gratuitos do Senar Santa Catarina (Formação Profissional Rural e Promoção Social), lidos da agenda oficial de treinamentos, sem Claude… |
+| `taubate_emt.py` | Cursos do dia |  | Escolas do Trabalho da Prefeitura de Taubaté (SP): próximas turmas, lidas por código, sem Claude (22/12/2026). |
 | `testar_site.js` | Cursos do dia, Semana, Site |  | Teste do site antes de publicar (26/11/2026): abre docs/cursos.html num navegador simulado (jsdom), com os dados |
 | `tic_trilhas.py` | Cursos do dia |  | Trilhas on-line gratuitas do TIC em Trilhas (MCTI Futuro, coordenação da Softex), sem Claude (19/12/2026). |
 | `turmas.py` | Cursos do dia, Semana, Site |  | Turmas dos cursos, lidas diretamente das páginas oficiais, sem Claude. |
@@ -245,7 +248,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 83 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 69 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 68 |
 
 ### Avisos do mapa
 

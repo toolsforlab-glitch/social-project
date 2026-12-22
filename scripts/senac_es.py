@@ -23,6 +23,7 @@ import html as _html
 import json
 import re
 import sys
+import time
 
 from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim, texto_de_html
 from comum import baixar
@@ -55,16 +56,35 @@ def br(d):
 
 
 def links_dos_cursos():
-    vistos = []
+    """(links, total que a lista diz ter). O total vem de «N cursos encontrados» na primeira página."""
+    vistos, total = [], 0
     for n in range(1, 9):
         url = LISTA if n == 1 else f"{LISTA}&pagina={n}"
         pagina = baixar(url, timeout=60).decode("utf-8", "replace")
+        if n == 1:
+            m = re.search(r"(\d+)\s+cursos?\s+encontrad", texto_de_html(pagina.encode("utf-8")))
+            total = int(m.group(1)) if m else 0
         novos = [u.replace("://www.", "://") for u in re.findall(r"https?://(?:www\.)?es\.senac\.br/cursos/[a-z0-9-]+-\d+", pagina)]
         novos = [u for u in dict.fromkeys(novos) if u not in vistos]
         if not novos:
             break
         vistos += novos
-    return vistos
+    return vistos, total
+
+
+def ler_catalogo(tentativas=3, pausa=45):
+    """22/12/2026: o site às vezes responde sem a lista e sem a frase do PSG (18, 19 e 21/12, leituras do GitHub),
+    e na leitura seguinte responde bem. Tenta até 3 vezes, com pausa, antes de desistir."""
+    for i in range(tentativas):
+        texto_psg = texto_de_html(baixar(PSG, timeout=60))
+        urls, total = links_dos_cursos()
+        if urls and citacao_valida(FRASE_GRATUIDADE, texto_psg) and (not total or len(urls) >= total):
+            return texto_psg, urls, total
+        print(f"Senac ES: tentativa {i + 1}: {len(urls)} de {total or '?'} cursos na lista; "
+              f"frase do PSG {'presente' if citacao_valida(FRASE_GRATUIDADE, texto_psg) else 'ausente'}.")
+        if i + 1 < tentativas:
+            time.sleep(pausa)
+    return texto_psg, urls, total
 
 
 def ler_curso(url):
@@ -111,8 +131,7 @@ def main():
     garantir_aba(base)
     hoje = hoje_ceara()
     try:
-        texto_psg = texto_de_html(baixar(PSG, timeout=60))
-        urls = links_dos_cursos()
+        texto_psg, urls, total = ler_catalogo()
     except Exception as e:  # noqa: BLE001
         print(f"Senac ES: o catálogo não abriu ({type(e).__name__}: {e}). Nada alterado.")
         registar_pendencia(base, f"Senac ES (PSG): o catálogo de cursos não abriu ({type(e).__name__}).",
@@ -129,6 +148,10 @@ def main():
         registar_pendencia(base, "Senac ES (PSG): a lista de cursos gratuitos veio vazia; nada foi alterado.",
                            "Se a lista abre no seu navegador com cursos.", LISTA, origem="senac_es.py")
         return 0
+    # lista incompleta (páginas que vieram vazias): lê-se o que veio, mas não se encerra nenhuma turma por faltar
+    incompleta = bool(total) and len(urls) < total
+    if incompleta:
+        print(f"Senac ES: a lista veio incompleta ({len(urls)} de {total}); nenhuma turma é encerrada por faltar.")
     print(f"Senac ES: {len(urls)} cursos na lista «Curso Gratuito»; gratuidade {'conferida' if gratuito else 'NÃO conferida'}; "
           f"renda {'conferida' if renda else 'não'}; ordem de inscrição {'conferida' if ordem else 'não'}.")
     if not gratuito:
@@ -265,7 +288,7 @@ def main():
     if misto:
         print(f"Senac ES: {misto} turmas «MISTO» (parte das vagas paga) ficaram de fora.")
     for link, t in existentes.items():
-        if link not in vistos and t.get("Situação") != "Encerrada":
+        if link not in vistos and t.get("Situação") != "Encerrada" and not incompleta:
             nota_fim = ("Fora das regras do site (curso para crianças ou que exige ser da área)."
                         if link.split("#")[0] in fora else "Saiu do catálogo de cursos gratuitos do Senac ES.")
             alteracoes.append((t["_linha"], {"Situação": "Encerrada", "Última verificação": hoje, "Notas": nota_fim}))

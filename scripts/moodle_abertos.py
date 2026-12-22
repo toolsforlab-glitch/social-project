@@ -27,6 +27,7 @@ import html
 import os
 import re
 import sys
+import time
 import unicodedata
 
 from base import (NECESSIDADES, necessidades_para_claude, registar_pendencia, DESCRICAO_PAGINA, HISTORICO, VERIFICACAO_INICIAL, Base,
@@ -88,8 +89,21 @@ IFMG_AREAS_FORA = {"ProGestores", "Formação para EaD"}
 _TURMA = re.compile(r"\bturmas?\b|\b20\d\d\.\d\b|com tutores|\biniciantes\s+20\d\d\b", re.I)
 
 
-def ler_ifmg():
-    pag = baixar(IFMG_SITE + "/", timeout=90).decode("utf-8", "replace")
+def ler_ifmg(tentativas=3, pausa=60):
+    # 22/12/2026: a partir do GitHub a página inicial esgota o tempo em muitas leituras (18 a 21/12) e abre noutras
+    # (21/12 à noite: 150 cursos). Tenta até 3 vezes, com mais tempo e uma pausa, antes de desistir.
+    for i in range(tentativas):
+        try:
+            pag = baixar(IFMG_SITE + "/", timeout=150).decode("utf-8", "replace")
+            if 'data-course-id="' in pag:
+                break
+            print(f"  · Plataforma +IFMG: tentativa {i + 1}: a página veio sem a lista de cursos.")
+        except Exception as e:  # noqa: BLE001
+            print(f"  · Plataforma +IFMG: tentativa {i + 1}: {e}")
+            if i + 1 == tentativas:
+                raise
+        if i + 1 < tentativas:
+            time.sleep(pausa)
     cursos = []
     for b in re.split(r'<div class="card dashboard-card " role="listitem"', pag)[1:]:
         cid = re.search(r'data-course-id="(\d+)"', b)

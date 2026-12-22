@@ -25201,6 +25201,62 @@
 "titulo": "Educação de Jovens e Adultos (EJA) 2027 – Projeto Sesc Ler, Sesc Alagoas (1º ao 5º ano)",
 "ultimo": "2026-12-19"
 },
+"curso-educacao-de-jovens-e-adultos-eja-2027-sesc-pernambuco-anos-f-c-252f1aa4.html": {
+"cidades": [
+"Caruaru",
+"Garanhuns",
+"Jaboatão dos Guararapes",
+"Arcoverde"
+],
+"desde": "2026-12-21",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade)",
+"id": "C-252f1aa4",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "Educação de Jovens e Adultos (EJA) 2027 – Sesc Pernambuco (anos finais, 6º ao 9º ano)",
+"ultimo": "2026-12-21"
+},
+"curso-educacao-de-jovens-e-adultos-eja-2027-sesc-pernambuco-anos-i-c-ee379241.html": {
+"cidades": [
+"Araripina",
+"Arcoverde",
+"Belo Jardim",
+"Bodocó",
+"Buíque",
+"Goiana",
+"Recife",
+"Jaboatão dos Guararapes"
+],
+"desde": "2026-12-21",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade)",
+"id": "C-ee379241",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "Educação de Jovens e Adultos (EJA) 2027 – Sesc Pernambuco (anos iniciais, 1º ao 5º ano)",
+"ultimo": "2026-12-21"
+},
+"curso-educacao-de-jovens-e-adultos-eja-2027-sesc-pernambuco-ensino-c-1bcb81f9.html": {
+"cidades": [
+"Jaboatão dos Guararapes",
+"Caruaru"
+],
+"desde": "2026-12-21",
+"entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade)",
+"id": "C-1bcb81f9",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"escola"
+],
+"titulo": "Educação de Jovens e Adultos (EJA) 2027 – Sesc Pernambuco (ensino médio)",
+"ultimo": "2026-12-21"
+},
 "curso-educacao-em-direitos-humanos-c-79a7cc15.html": {
 "cidades": [],
 "desde": "2026-11-30",

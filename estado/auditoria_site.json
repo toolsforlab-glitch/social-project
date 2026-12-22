@@ -1,14 +1,18 @@
 {
  "data": "2026-12-21",
- "paginas": 5904,
- "cursos_abertos": 3422,
- "graves": {},
+ "paginas": 5909,
+ "cursos_abertos": 3425,
+ "graves": {
+  "cartão com vários cursos dentro (M8: um curso por linha da planilha)": [
+   "C-1bcb81f9 Educação de Jovens e Adultos (EJA) 2027 – Sesc Pernambuco (e"
+  ]
+ },
  "avisos": {
   "palavra de Portugal num texto do site": [
    "guia-ajuda-para-estudar.html: «noutro» em «…to: a inscrição no enem é feita depois, noutro prazo. fonte: agência brasil, com…»"
   ],
   "títulos repetidos": [
-   "12 títulos em 24 páginas"
+   "13 títulos em 26 páginas"
   ]
  }
 }

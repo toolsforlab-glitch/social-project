@@ -83,7 +83,10 @@ def ler_agenda():
     for it in itens:
         t = it.get("Item2") or {}
         nome_cbo = (t.get("TarefaNomeCbo") or "").strip()
-        nome = (t.get("TarefaNomePopular") or "").strip() or nome_cbo
+        nome = (t.get("TarefaNomePopular") or "").strip()
+        # 22/12/2026: o nome popular às vezes vem cortado («/ Peças Íntimas»); aí vale o nome completo da fonte
+        if not nome or re.match(r"^\W", nome):
+            nome = nome_cbo
         tel = (t.get("CooperadoTel") or "").strip()
         if re.sub(r"\D", "", tel) == "":
             tel = ""

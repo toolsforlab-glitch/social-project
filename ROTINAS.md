@@ -43,7 +43,7 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
 **Auditorias do ChatGPT** (à mão, ChatGPT da assinatura, regra T5): a rotina «Rodar um passo» prepara o texto (`consultar_gpt.py` → `estado/auditoria_chatgpt.md`; `chatgpt_certificado.py` → `estado/chatgpt_certificado.md`); o responsável cola no ChatGPT e devolve a resposta; `aplicar_chatgpt.py` / `aplicar_certificado.py` provam cada frase. Pedidos escritos à mão (revisão de cursos novos, procura em estados fracos) são conferidos pelo Claude; a resposta fica em `estado/`.
 
 **Auditoria do site** (regras T5 e T31; pedido do responsável, 8/12/2026). Em duas camadas:
-- **Automática, a cada publicação** (todas as rotinas que geram o site: Cursos do dia, Semana, Atualizar o site e Rodar um passo): `auditar_site.py` confere o site gerado (cursos encerrados nas listas, páginas de curso aberto sem link ou «encerradas», links quebrados no HTML, na busca e no `llms.txt`, «gratuito» sem prova, contagens, números do dia, JSON-LD, datas do sitemap, palavras de Portugal e títulos repetidos). Grava `estado/auditoria_site.json`; se houver problema grave, abre uma linha em «Pendências para verificar», que a tarefa diária trata. Nunca impede a publicação.
+- **Automática, a cada publicação** (todas as rotinas que geram o site: Cursos do dia, Semana, Atualizar o site e Rodar um passo): `auditar_site.py` confere o site gerado (cursos encerrados nas listas, botões que levam a notícias fora de `NOTICIA_SEM_PORTAL` (M34), páginas de curso aberto sem link ou «encerradas», links quebrados no HTML, na busca e no `llms.txt`, «gratuito» sem prova, contagens, números do dia, JSON-LD, datas do sitemap, palavras de Portugal e títulos repetidos). Grava `estado/auditoria_site.json`; se houver problema grave, abre uma linha em «Pendências para verificar», que a tarefa diária trata. Nunca impede a publicação.
 - **Externa, uma vez por semana** (ChatGPT da assinatura, com acesso à pasta do Drive; o responsável pediu semanal, 8/12/2026): um lembrete nesta conversa, às terças, faz o Claude preparar o pacote com `preparar_auditoria.py` (site do dia em zip, pedido preenchido a partir de `conteudo/pedido_auditoria_site.md`, resultado da auditoria automática e o relatório anterior) e gravá-lo em «Estudar de Graça\Auditorias do site\AAAA-MM-DD». O responsável pede ao ChatGPT que siga o «PEDIDO DE AUDITORIA.md» dessa pasta; o ChatGPT deixa lá o «RELATORIO DE AUDITORIA.md» e o «problemas.csv». O Claude confere cada problema no site e no código, corrige a causa (não a página solta) e, se a auditoria automática não pegou o problema, acrescenta a verificação a `auditar_site.py`. Decisões que cabem ao responsável (ex.: curso com taxa e isenção) ficam para ele. O site em zip (uns 16 MB) só fica nas pastas das últimas 4 semanas: o lembrete apaga o `site_AAAA-MM-DD.zip` das mais antigas e mantém o pedido, o relatório e o `problemas.csv` (autorização do responsável, 8/12/2026). O mesmo lembrete testa se o site já aparece na busca na internet do Claude (3 buscas fixas; em 8/12/2026 ainda não aparecia, enquanto o ChatGPT já o indicava) e diz o resultado no aviso. Primeira: 8/12/2026 (pasta «Auditorias do site\2026-12-08»).
 
 ## 2. Fontes por estado
@@ -177,7 +177,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `testar_site.js` | Cursos do dia, Semana, Site |  | Teste do site antes de publicar (26/11/2026): abre docs/cursos.html num navegador simulado (jsdom), com os dados |
 | `tic_trilhas.py` | Cursos do dia |  | Trilhas on-line gratuitas do TIC em Trilhas (MCTI Futuro, coordenação da Softex), sem Claude (19/12/2026). |
 | `turmas.py` | Cursos do dia, Semana, Site |  | Turmas dos cursos, lidas diretamente das páginas oficiais, sem Claude. |
-| `verificar.py` | Cursos do dia, Semana | sim | Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito e escreve o passo a passo de inscrição em linguagem simples. |
+| `verificar.py` | Cursos do dia, Semana | sim | Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito e escreve o passo a passo de inscrição em linguagem simples.… |
 | `verificar_organizacoes.py` | Semana, Site |  | Verificação das organizações e unidades de inscrição, sem Claude. |
 | `vez.py` | Cursos do dia, Semana, Site |  | Ordem entre as rotinas e disparo de reserva (corre no início de cada rotina, antes de tudo o resto). |
 | `vigiar.py` | Cursos do dia |  | Vigia páginas oficiais que ainda não têm leitor próprio porque, quando foram vistas, não havia nada aberto. |
@@ -213,7 +213,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 
-### Módulos comuns (usados pelos outros scripts) (11)
+### Módulos comuns (usados pelos outros scripts) (12)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -221,13 +221,20 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `base.py` | usado por ajuda_custo.py, aprenda_mais.py, arquivar.py, auditar_site.py… |  | Acesso à base de dados no Google Sheets. |
 | `cartao_curso.py` | usado por paginas_cursos.py |  | Cartão do curso na página fixa, com a mesma estrutura e as mesmas classes do cartão da lista de cursos (app.js, «cartao»), escrito no HTML para o Google ler sem… |
 | `comum.py` | usado por ajuda_custo.py, aprenda_mais.py, autonomia_renda.py, base.py… | sim | Funções compartilhadas pelas rotinas: configuração, arquivos, Claude e verificação de links. |
+| `feeds.py` | usado por construir_site.py |  | Feeds RSS para parceiros (pedido do responsável, 19/12/2026). |
 | `janela.py` | usado por auditar_site.py, cartao_curso.py, construir_site.py, paginas_cursos.py… |  | Quando um curso está aberto, por abrir ou encerrado: a mesma regra em todo o site (8/12/2026). |
 | `paginas.py` | usado por construir_site.py, verificar.py |  | Encontrar a página própria de um curso, sem Claude. |
 | `paginas_cursos.py` | usado por paginas_lugar.py |  | Uma página por curso, para buscadores e assistentes de IA (pedido do responsável, 30/11/2026). |
 | `paginas_guias.py` | usado por construir_site.py, paginas_cursos.py, paginas_lugar.py |  | Páginas fixas dos guias (30/11/2026, regra M21 do REGRAS.md). |
-| `paginas_lugar.py` | usado por auditar_site.py, cobertura.py, construir_site.py, paginas_cursos.py… |  | Páginas fixas por lugar, para buscadores e assistentes de IA (pedido do responsável, 29/11/2026). |
+| `paginas_lugar.py` | usado por auditar_site.py, cobertura.py, construir_site.py, feeds.py… |  | Páginas fixas por lugar, para buscadores e assistentes de IA (pedido do responsável, 29/11/2026). |
 | `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
+
+### Sem uso (1)
+
+| Script | Onde corre | Claude | O que faz |
+|---|---|---|---|
+| `gerar_icones.py` | — |  | Gera o bloco de ícones do site/estilo.css (máscaras SVG em data URI, 19/12/2026). Uso: python3 scripts/gerar_icones.py > bloco.css e troque o bloco entre «Ícones» e… |
 
 ### Listas de fontes
 
@@ -236,8 +243,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 135 |
 | Vigias (`vigiar.py`, lista `VIGIAS`) | 52 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 81 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 83 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 49 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 69 |
+
+### Avisos do mapa
+
+- gerar_icones.py: nenhum workflow, tarefa ou script o usa (candidato a sair; decide o responsável)
 
 <!-- mapa:fim -->

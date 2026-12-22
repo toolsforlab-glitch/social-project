@@ -94,6 +94,10 @@ def auditar(docs):
                 or (lista_titulo and lista_titulo.group(1).count(",") >= 3) \
                 or (lista_desc and lista_desc.group(1).count(",") >= 3):
             graves["cartão com vários cursos dentro (M8: um curso por linha da planilha)"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
+    # título cortado na fonte (22/12/2026: «/ Peças Íntimas» do Senar MG, «/ INCLUSÃO DIGITAL - …» de Montes Claros)
+    for c in dados:
+        if re.match(r"^\W", c.get("titulo") or ""):
+            graves["título começa por um sinal (nome cortado na fonte)"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
     # M34: botão que leva a uma notícia quando há portal de inscrição
     for c in dados:
         u = c.get("url") or ""

@@ -1,5 +1,6 @@
 """Verificação semanal: o Claude relê a página de cada curso visível, confirma se continua aberto e gratuito
-e escreve o passo a passo de inscrição em linguagem simples."""
+e escreve o passo a passo de inscrição em linguagem simples. Na rotina diária: cursos da tarefa diária e publicados
+«Por confirmar» há 3 dias ou mais (T36); a página de inscrição que diz que acabou fecha o curso (E9)."""
 import datetime
 import html
 import os

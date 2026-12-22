@@ -797,6 +797,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-22: padrão novo aplicado a pedido do responsável."
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Portais locais de cidades até 100 mil habitantes: sugerir links para o site",
+   "tarefa": "Pedido do responsável (22/12/2026), depois de ver visitas vindas de osaogoncalo.com.br. Varrer portais de notícias locais (jornais, rádios e sites de notícias da cidade) de cidades com até 100 mil habitantes onde o site tem cursos abertos, começando pelas que têm mais cursos. Para cada portal: nome, endereço, cidade, se já publica notícias de cursos gratuitos e o contato público (página de contato, e-mail ou WhatsApp de pauta). Entregar ao responsável uma planilha ou lista e um rascunho curto de mensagem por portal, com o link da página da cidade no site (ex.: cursos-gratuitos-<cidade>-<uf>.html). Só rascunhos: quem envia é o responsável. Notícias desses portais continuam sendo só pistas (F4).",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
   }
  ]
 }

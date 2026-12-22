@@ -117,7 +117,7 @@
    "titulo": "SENAI AM: Chamada Pública 2027",
    "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-22: a Chamada Pública 01/2027 saiu (fieam.org.br/senai/chamada-publica/) e foi lida pelo leitor: 65 cursos na planilha, 64 no site. Os cursos estão como «misto» e sem cidade, por isso não contam em Manaus na cobertura.",
    "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12. 2026-12-18: ainda não saiu (a página só tem a Chamada 03/2026, conferido no Chrome); remarcado para 22/12."
   },
   {
@@ -294,11 +294,11 @@
    "precisa_do_responsavel": false
   },
   {
-   "data": "2026-12-22",
+   "data": "2027-01-07",
    "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
    "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
    "feito": "",
-   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01. A página mg.senac.br/psg, lida no Chrome a 21/12, só explica o programa, sem turmas.",
+   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01. A página mg.senac.br/psg, lida no Chrome a 21/12, só explica o programa, sem turmas. 2026-12-22: a API continua com 0 cursos PSG nas 37 unidades (a mesma API responde para o Senac+, por isso está a funcionar); reposto em 07/01.",
    "precisa_do_responsavel": false
   },
   {
@@ -456,12 +456,12 @@
    "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-24",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12)."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12)."
   },
   {
    "data": "2026-12-17",
@@ -493,7 +493,7 @@
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -617,12 +617,12 @@
    "feito": ""
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-29",
    "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
    "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO. Conferido a 20/12/2026: os dois ainda não aparecem em «Eventos recentes» (ninguém os acionou ou o GA ainda não processou); tentar de novo a 22/12.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias."
+   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12."
   },
   {
    "data": "2027-01-05",
@@ -643,7 +643,7 @@
    "titulo": "Goiás: cursos de motos (MotoGP Social), ver se há mais inscrições",
    "tarefa": "O Dia D de inscrições foi a 21/12/2026, em Goiânia (C-1c2817b3, C-73a9ac1e, C-2ea75f1b; https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/). Procurar em goias.gov.br (busca «motocicleta» em /wp-json/wp/v2/posts) e no Senai Goiás se abriram outra data ou vagas que sobraram. Se sim, atualizar as datas e tirar o aviso; se não, os três ficam Encerrados pela data.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-22: sem nova data nem vagas remanescentes em goias.gov.br (a notícia de 19/12 continua só com o Dia D de 21/12; nenhuma notícia nova com «motocicleta»); os três ficam encerrados pela data.",
    "notas": ""
   },
   {
@@ -687,19 +687,19 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-29",
    "titulo": "Osasco: Praça da Cidadania (Fundo Social de São Paulo), cursos a partir de 11/01/2027",
    "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027."
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12."
   },
   {
    "data": "2026-12-22",
    "titulo": "Rio Negro (PR): Qualifica Mulher Paraná, 5 cursos de 80 horas",
    "tarefa": "Aulas a partir de 11/01/2027, vistas só em notícias. Procurar no Chrome a página da Prefeitura de Rio Negro ou da Secretaria da Mulher do Paraná com os cursos, o prazo e a inscrição. Sem página oficial, fica fora (E6).",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-22: sem página oficial da Prefeitura de Rio Negro nem do Governo do Paraná com os cursos (só notícias); fica fora (E6).",
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {

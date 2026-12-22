@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270311-2029550432@cursos-gratuitos
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Último dia de inscrição: Espaços Confinados para Vigias e Trabalhadores Autorizados
+DESCRIPTION:Senac Limeira\, Limeira. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-espacos-confinados-para-vigias-e-trabalhadores-autorizados#turma-9900403499
+URL:https://www.sp.senac.br/cursos-livres/curso-de-espacos-confinados-para-vigias-e-trabalhadores-autorizados#turma-9900403499
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Espaços Confinados para Vigias e Trabalhadores Autorizados
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270201-892864790@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrição: Coordenador de Projetos Sociais
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-coordenador-de-projetos-sociais#turma-9900407724
+URL:https://www.sp.senac.br/cursos-livres/curso-de-coordenador-de-projetos-sociais#turma-9900407724
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Coordenador de Projetos Sociais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

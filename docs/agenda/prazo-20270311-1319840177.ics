@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270311-1319840177@cursos-gratuitos
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Último dia de inscrição: Processos Criativos em Moda
+DESCRIPTION:Senac Lapa Faustolo\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-processos-criativos-em-moda#turma-9900401341
+URL:https://www.sp.senac.br/cursos-livres/curso-de-processos-criativos-em-moda#turma-9900401341
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Processos Criativos em Moda
+END:VALARM
+END:VEVENT
+END:VCALENDAR

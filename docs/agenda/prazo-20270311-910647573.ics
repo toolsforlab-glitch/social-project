@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270311-910647573@cursos-gratuitos
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Último dia de inscrição: Técnicas Básicas de Canto para Expressão Musical
+DESCRIPTION:Senac Pindamonhangaba\, Pindamonhangaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-basicas-de-canto-para-expressao-musical#turma-9900395474
+URL:https://www.sp.senac.br/cursos-livres/curso-de-tecnicas-basicas-de-canto-para-expressao-musical#turma-9900395474
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnicas Básicas de Canto para Expressão Musical
+END:VALARM
+END:VEVENT
+END:VCALENDAR

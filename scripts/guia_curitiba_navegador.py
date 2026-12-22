@@ -23,7 +23,7 @@ import os
 import re
 import sys
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, registar_pendencia
+from base import VERIFICACAO_INICIAL, Base, carregar_config, frase_certificado_gratuito, registar_pendencia
 from turmas import hoje_ceara, necessidades
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -189,7 +189,9 @@ def main():
         if h is None and sessoes and curso_cat:  # soma das sessões só para cursos (oficinas soltas de museu não somam)
             h = sum(minutos(s.split(" ")[1].split("-")[1]) - minutos(s.split(" ")[1].split("-")[0]) for s in sessoes) / 60
             frase_h = "; ".join(sessoes[:6])
-        if h is not None and h < 4:
+        # I11 revista (22/12/2026): com menos de 4 horas, só com certificado gratuito escrito na página do evento
+        frase_cert = frase_certificado_gratuito(e["desc"] + "\n" + e["obs"]) if (h is not None and h < 4) else ""
+        if h is not None and h < 4 and not frase_cert:
             fora.append(f"{titulo[:45]} ({h:g} h, I11)")
             continue
         if h is None and not curso_cat:
@@ -210,8 +212,9 @@ def main():
                 f"inscrição: «{m_insc.group(0).strip()}» ({link})" if m_insc else "",
                 f"curso: «{e['sub_linha']}» ({link})" if e.get("sub") else "",
                 f"duração: «{frase_h}» ({link})" if frase_h else "",
-                f"idade: «{m_idade.group(0)}» ({link})" if m_idade else ""]
-        comp = [x for x, ok in [("gratuito", True), ("data", True), ("duração", bool(h)), ("idade", bool(m_idade))] if ok]
+                f"idade: «{m_idade.group(0)}» ({link})" if m_idade else "",
+                f"certificado: «{frase_cert}» ({link})" if frase_cert else ""]
+        comp = [x for x, ok in [("gratuito", True), ("data", True), ("duração", bool(h)), ("idade", bool(m_idade)), ("certificado", bool(frase_cert))] if ok]
         linha = {
             "ID": ident,
             "Estado": estado, "Título": titulo[:200], "Entidade": entidade[:200], "Link": link, "Local": "BR-PR",
@@ -219,7 +222,7 @@ def main():
             "Descrição": desc_curta[:600], "Origem da descrição": "Texto da página" if desc_curta else "",
             "Necessidades": necessidades(e["cat"], titulo), "Perfis": "todos",
             "Requisitos": (f"Ter {idade} anos ou mais" if idade else ""), "Idade mínima": idade,
-            "Certificado": "desconhecido", "Inscrições até": prazo, "Início": ini, "Duração": h_txt[:200],
+            "Certificado": "gratuito" if frase_cert else "desconhecido", "Inscrições até": prazo, "Início": ini, "Duração": h_txt[:200],
             "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": FONTE,
             "Notas": (f"{hoje}: Guia Curitiba, lido no Chrome (guia_curitiba_navegador.py; pedido do responsável de 2/12/2026). "
                       f"Local: {e['local'] or '?'} ({e['end'] or '?'}); sessões: {e['sessoes'] or '?'}; fim {br(fim)}.")[:900],
@@ -232,7 +235,7 @@ def main():
             "Situação das inscrições": "Aberto" if hoje <= prazo else "Encerrado", "Verificar automaticamente": "FALSE",
             "Evidência": " | ".join(x for x in evid if x)[:1500], "Campos comprovados": ", ".join(comp),
             "Página do curso": link, "Destino do link": (f"lista | procurar: «{e['sub'][:60]}»" if e.get("sub") else "curso"),
-            "O que falta confirmar": ("Certificado: a página não diz." + ("" if h else " Carga horária: a página não diz (I11).")
+            "O que falta confirmar": (("" if frase_cert else "Certificado: a página não diz.") + ("" if h else " Carga horária: a página não diz (I11).")
                                       + (" A página não diz até quando há inscrição (prazo = véspera do início)." if not m_insc else "")),
             "Mudança a rever": "FALSE",
         }
@@ -261,6 +264,9 @@ def main():
     base.guardar()
     print(f"Guia Curitiba: {len(novos)} cursos novos ({len(novos) - rever} publicados, {rever} em Rever), "
           f"{len(alteracoes)} atualizados; fora: {len(fora)} ({'; '.join(fora[:6])}).")
+    curtos = [f for f in fora if "I11)" in f]
+    print(f"Guia Curitiba: {len(curtos)} com menos de 4 horas e sem certificado gratuito escrito (I11)"
+          + (f": {'; '.join(curtos[:10])}." if curtos else "."))
     return 0
 
 

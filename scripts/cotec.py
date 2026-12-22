@@ -20,7 +20,7 @@ import json
 import re
 import sys
 
-from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, texto_de_html
+from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, texto_de_html, frase_certificado_gratuito
 from comum import baixar
 from turmas import ABA, garantir_aba, hoje_ceara, id_curso, id_turma, necessidades, registo
 
@@ -150,8 +150,9 @@ def main():
                 problemas.append("a turma não tem data de início")
             if not carga:
                 problemas.append("o curso não tem carga horária")
-            elif carga.isdigit() and int(carga) < 4:
-                problemas.append("menos de 4 horas")
+            elif carga.isdigit() and int(carga) < 4 and not frase_certificado_gratuito(
+                    texto_de_html(str(c.get("description") or c.get("descricao") or "").encode())):
+                problemas.append("menos de 4 horas e sem certificado gratuito escrito (I11)")
             campos = {
                 "Título na fonte": c.get("name", ""), "Unidade na fonte": f"Cotec {escola}" if escola else "Cotec",
                 "Unidade": "", "Cidade": cidade,

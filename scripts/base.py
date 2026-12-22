@@ -614,12 +614,30 @@ def horas_formato_curto(r):
     return None
 
 
+def frase_certificado_gratuito(texto):
+    """Primeira frase do texto que diz, sem dúvida, que o certificado é gratuito (certificado_da_frase), ou ""."""
+    for frase in re.split(r"(?<=[.!?])\s+|\n+", texto or ""):
+        if certificado_da_frase("gratuito", frase.strip()) == "gratuito":
+            return frase.strip()
+    return ""
+
+
+def curto_com_certificado(r):
+    """Regra I11 revista (22/12/2026, decisão do responsável, para quem precisa juntar horas complementares): um formato
+    curto com menos de 4 horas entra só com a informação «claríssima e cristalina»: horas provadas, certificado gratuito
+    comprovado por frase, gratuidade comprovada e data de início ou prazo comprovados."""
+    h = horas_formato_curto(r)
+    return (h is not None and h > 0 and (r.get("Certificado") or "").strip() == "gratuito"
+            and comprovado(r, "certificado") and comprovado(r, "gratuito")
+            and (bool((r.get("Início") or "").strip()) or comprovado(r, "data")))
+
+
 def formato_curto_valido(r):
-    """True se não é formato curto, ou se é e tem 4 horas ou mais provadas (regra I11)."""
+    """True se não é formato curto; se é, com 4 horas ou mais provadas, ou com menos e certificado gratuito comprovado (I11)."""
     if not formato_curto(r.get("Título")):
         return True
     h = horas_formato_curto(r)
-    return h is not None and h >= 4
+    return (h is not None and h >= 4) or curto_com_certificado(r)
 
 
 def curso_no_site(r, cfg):

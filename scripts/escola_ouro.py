@@ -24,7 +24,7 @@ import json
 import re
 import sys
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, texto_de_html
+from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, frase_certificado_gratuito, registar_pendencia, texto_de_html
 from comum import baixar
 from turmas import hoje_ceara, necessidades
 
@@ -140,8 +140,11 @@ def main():
         if not titulo or (ini and ini < hoje):
             continue
         h = horas(c.get("ds_duracao"))
-        if h is not None and h < 4:
-            fora.append(f"{titulo[:50]} ({c.get('ds_duracao')})")
+        # I11 revista (22/12/2026): com menos de 4 horas, só com certificado gratuito escrito na descrição oficial
+        frase_cert = (frase_certificado_gratuito(texto_de_html(str(c.get("ds_descricao") or "").encode()))
+                      if h is not None and h < 4 else "")
+        if h is not None and h < 4 and not frase_cert:
+            fora.append(f"{titulo[:50]} ({c.get('ds_duracao')}, menos de 4 horas)")
             continue
         preco = c.get("vl_preco")
         if preco not in (0, "0", "0.00", 0.0, None):
@@ -160,9 +163,10 @@ def main():
                 f"data: aulas de {br(ini)} a {br(fim)}, {horario} ({link}; lista oficial {API})" if ini else "",
                 f"duração: «{c.get('ds_duracao')}» ({link})" if h_txt else "",
                 f"público: «{morador}» ({link})" if morador else "",
-                f"idade: «{m_idade.group(0)}» ({link})" if m_idade else ""]
+                f"idade: «{m_idade.group(0)}» ({link})" if m_idade else "",
+                f"certificado: «{frase_cert}» ({link})" if frase_cert else ""]
         comp = [x for x, ok in [("gratuito", gratuito), ("data", bool(ini)), ("duração", bool(h_txt)),
-                                ("público", bool(morador)), ("idade", bool(m_idade))] if ok]
+                                ("público", bool(morador)), ("idade", bool(m_idade)), ("certificado", bool(frase_cert))] if ok]
         descricao = re.sub(r"\s+", " ", texto_de_html(str(c.get("ds_descricao") or "").encode()))[:500]
         linha = {
             "ID": "C-" + hashlib.sha1(f"{link}|{titulo.lower()}".encode()).hexdigest()[:8],
@@ -171,7 +175,7 @@ def main():
             "Cidade": "Santo André", "Descrição": descricao, "Origem da descrição": "Texto da página" if descricao else "",
             "Necessidades": necessidades(c.get("ds_categoria") or "", titulo), "Perfis": "todos",
             "Condição de acesso": morador[:200], "Requisitos": "\n".join(reqs)[:1200], "Idade mínima": str(idade or ""),
-            "Certificado": "desconhecido", "Inscrições até": "", "Início": ini, "Duração": h_txt, "Link verificado": "SIM",
+            "Certificado": "gratuito" if frase_cert else "desconhecido", "Inscrições até": "", "Início": ini, "Duração": h_txt, "Link verificado": "SIM",
             "Primeiro visto": hoje, "Última verificação": hoje, "Origem": FONTE,
             "Notas": (f"{hoje}: Escola de Ouro Andreense, lido na lista pública do portal (escola_ouro.py; pedido do responsável de "
                       f"2/12/2026: cobrir a Grande São Paulo). Local: {local or '?'}; {horario}; {c.get('ds_horario_info') or ''}."
@@ -200,6 +204,9 @@ def main():
     base.guardar()
     print(f"Escola de Ouro: {len(novos)} cursos novos ({sum(1 for n in novos if n['Estado'] == 'Publicado')} publicados), "
           f"{len(alteracoes)} atualizados; fora: {len(fora)} ({'; '.join(fora[:5])}).")
+    curtos = [f for f in fora if "menos de 4 horas" in f]
+    print(f"Escola de Ouro: {len(curtos)} com menos de 4 horas e sem certificado gratuito escrito (I11)"
+          + (f": {'; '.join(curtos[:10])}." if curtos else "."))
     return 0
 
 

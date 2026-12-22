@@ -1023,9 +1023,11 @@ def main():
                        f'<p><a class="botao secundario" href="{html.escape(form)}" target="_blank" rel="noopener">Mandar uma sugestão ou avisar um erro</a></p>\n') if form else ""
     url_site = (cfg.get("url_site") or "").rstrip("/") + "/"
 
-    def montar(conteudo, titulo, descricao, ficheiro, pagina="lugar"):
-        """A página completa no modelo do site (base.html), com o endereço canónico (29/11/2026)."""
-        titulo = html.escape(titulo_curto(html.unescape(titulo), nome), quote=False)
+    def montar(conteudo, titulo, descricao, ficheiro, pagina="lugar", titulo_pronto=False):
+        """A página completa no modelo do site (base.html), com o endereço canónico (29/11/2026). «titulo_pronto»: o
+        título já vem no tamanho certo (páginas dos cursos, paginas_cursos.titulo_curso, 22/12/2026)."""
+        if not titulo_pronto:
+            titulo = html.escape(titulo_curto(html.unescape(titulo), nome), quote=False)
         descricao = descricao_curta(descricao)
         pagina_html = (modelo_base.replace("{{CONTEUDO}}", conteudo)
                        .replace("{{TITULO}}", titulo)

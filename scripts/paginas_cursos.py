@@ -181,6 +181,95 @@ def _parenteses_longos(t):
     return re.sub(r"\s*\([^()]{13,}\)", "", t).strip()
 
 
+TITULO_CURSO_MAX = 70  # 22/12/2026: o limite de 60 é de exibição, não de posição; até 70 para não perder a cidade
+
+
+def _simples(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def _tira_lugar(nome, lugar):
+    """O nome sem a cidade que já traz («Técnico em Administração – Itaituba» → «Técnico em Administração»)."""
+    if not lugar:
+        return nome
+    padrao = r"\s*(?:[–-]|,|\bem\b|\bde\b)?\s*\(?" + re.escape(lugar) + r"\)?(?=\s*(?:[–(,-]|$))"
+    sem = re.sub(padrao, "", nome, count=1, flags=re.I).strip(" –-,")
+    return sem if len(sem) >= 8 else nome
+
+
+def titulo_curso(nome, lugar, gratis=True, rotulo=None, maximo=TITULO_CURSO_MAX):
+    """Título das páginas de curso num só padrão (pedido do responsável, 22/12/2026):
+    «Nome do curso – curso gratuito em Cidade» ou «Nome do curso – curso gratuito on-line»; nos fechados,
+    «Nome do curso – Cidade – inscrições encerradas». O nome do site não entra (o Google mostra-o à parte). A cidade e o
+    «gratuito» nunca saem; se não couber, tiram-se os parênteses compridos do nome, depois a palavra «curso» e só então
+    se corta o nome. Se o nome já traz a cidade, ela passa para o fim, como nos outros. Sem prova de gratuidade, «curso em Cidade»."""
+    nome = re.sub(r"\s+", " ", nome or "").strip() or "Curso sem nome"
+    lugar = (lugar or "").strip()
+    curso = "curso gratuito" if gratis else "curso"
+    if rotulo:
+        sem_lugar, com_lugar = f" – {rotulo}", (f" – {lugar} – {rotulo}" if lugar else f" – {rotulo}")
+    elif lugar == "on-line" or not lugar:
+        sem_lugar = com_lugar = f" – {curso} on-line" if lugar else f" – {curso}"
+    else:
+        sem_lugar, com_lugar = f" – {curso}", f" – {curso} em {lugar}"
+    tem = bool(lugar) and lugar != "on-line" and f" {_simples(lugar)} " in f" {_simples(nome)} "
+    base = _tira_lugar(nome, lugar) if tem else nome
+    fim = com_lugar if (not tem or base != nome) else sem_lugar
+    if len(base) + len(fim) <= maximo:
+        return base + fim
+    base = _parenteses_longos(base) or base
+    if len(base) + len(fim) <= maximo:
+        return base + fim
+    if fim.startswith(" – curso gratuito em "):
+        fim = fim.replace(" – curso gratuito em ", " – gratuito em ", 1)
+        if len(base) + len(fim) <= maximo:
+            return base + fim
+    sobra = max(30, maximo - len(fim))  # o nome não fica com menos de 30 caracteres (o título pode passar um pouco)
+    return cortar_nome(base, sobra) + fim
+
+
+def _lugar_fechado(info):
+    """Cidade (ou estado, ou «on-line») das páginas de cursos fechados, para os títulos não se repetirem."""
+    lugar = ((info.get("cidades") or [""])[0] or "").strip()
+    if not lugar and info.get("local") == "online":
+        return "on-line"
+    return lugar or (info.get("local") or "").replace("BR-", "")
+
+
+def cortar_nome(texto, maximo):
+    if len(texto) <= maximo:
+        return texto
+    return texto[:maximo - 1].rsplit(" ", 1)[0].rstrip(" ,.;:–-(") + "…"
+
+
+def desambiguar_cursos(paginas):
+    """Títulos iguais em páginas diferentes: primeiro deixa-se o nome inteiro (o corte é que os igualava, ex.: «Técnico
+    Subsequente em…»), até 100 caracteres; se ainda se repetirem e as instituições forem outras, junta-se a instituição.
+    Devolve {ficheiro: título}."""
+    def repetidos(titulos):
+        g = {}
+        for f, t in titulos.items():
+            g.setdefault(t, []).append(f)
+        return [fs for fs in g.values() if len(fs) > 1]
+    info_de = {f: (info, monta) for f, _, info, monta in paginas}
+    finais = {f: t for f, t, _, _ in paginas}
+    for fs in repetidos(finais):
+        for f in fs:
+            info, monta = info_de[f]
+            finais[f] = monta(info.get("titulo") or "", maximo=100)
+    for fs in repetidos(finais):
+        ents = [re.sub(r"\s*\(.*$", "", info_de[f][0].get("entidade") or "").strip() for f in fs]
+        if len(set(ents)) < 2:
+            continue
+        for f, ent in zip(fs, ents):
+            info, monta = info_de[f]
+            if ent:
+                finais[f] = monta(f"{(info.get('titulo') or '').strip()} ({cortar_nome(ent, 30)})", maximo=100)
+    return finais
+
+
 def desambiguar(paginas, encurtar, cortar_palavra, TITULO_MAX=60):
     """Títulos (<title>) diferentes para páginas diferentes (auditoria de 12/12/2026: 122 títulos repetidos em 452
     páginas). O título é encurtado para 60 caracteres e, nos cursos com o mesmo nome noutra cidade, escola ou edital, o
@@ -317,19 +406,24 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
             onde = "on-line" if c.get("modalidade") == "online" else (", ".join(cid[:3]) or c.get("regiao") or "")
             # sem prova de gratuidade, o título e a descrição não dizem «gratuito» (auditoria de 8/12/2026)
             gratis = c.get("gratuidade_comprovada") is not False
-            titulo = f"{c['titulo']} – curso{' gratuito' if gratis else ''}" + (f" em {onde}" if onde and onde != "on-line" else " on-line") + \
-                f" | {cfg['nome']}"
+            lugar = "on-line" if c.get("modalidade") == "online" else ((cid[:1] or [""])[0] or c.get("regiao") or "")
+            titulo = titulo_curso(c["titulo"], lugar, gratis)
+            monta = (lambda n, lugar=lugar, gratis=gratis, **k: titulo_curso(n, lugar, gratis, **k))
             desc = (f"{c['titulo']}, de {c.get('entidade', '')}: curso{' gratuito' if gratis else ''}"
                     + (" on-line" if c.get("modalidade") == "online" else f" presencial em {onde}")
                     + ("" if gratis else ", gratuidade por confirmar")
                     + f". {situacao_texto(c, hoje)}. Requisitos, como se inscrever e o link oficial.")
         elif info.get("id") in (cfg.get("_cursos_ocultos") or ()):
             corpo = pagina_fora(info, nav(info), parecidos(info, f))
-            titulo = f"{info.get('titulo', '')} – não está mais no site | {cfg['nome']}"
+            lugar = _lugar_fechado(info)
+            titulo = titulo_curso(info.get("titulo", ""), lugar, rotulo="não está mais no site")
+            monta = (lambda n, lugar=lugar, **k: titulo_curso(n, lugar, rotulo="não está mais no site", **k))
             desc = f"{info.get('titulo', '')}, de {info.get('entidade', '')}: este curso não está mais no site. Veja cursos parecidos abertos."
         else:
             corpo = pagina_encerrada(info, nav(info), parecidos(info, f))
-            titulo = f"{info.get('titulo', '')} – inscrições encerradas | {cfg['nome']}"
+            lugar = _lugar_fechado(info)
+            titulo = titulo_curso(info.get("titulo", ""), lugar, rotulo="inscrições encerradas")
+            monta = (lambda n, lugar=lugar, **k: titulo_curso(n, lugar, rotulo="inscrições encerradas", **k))
             desc = f"{info.get('titulo', '')}, de {info.get('entidade', '')}: inscrições encerradas. Veja cursos parecidos abertos."
         # dados estruturados (regra M22): Course nas abertas, migalhas em todas
         url_site = cfg.get("url_site", "")
@@ -343,11 +437,11 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
         corpo += seo.bloco(seo.migalhas(url_site, passos))
         if f in abertos:
             corpo += seo.bloco(seo.curso(c, url_site, f, cid, c.get("descricao") or desc))
-        paginas.append((f, corpo, titulo, desc, info))
+        paginas.append((f, corpo, titulo, desc, info, monta))
         datas[f] = (info.get("ultimo") or hoje)[:10]
-    finais = desambiguar([(f, t, info) for f, _, t, _, info in paginas], getattr(montar, "encurtar", None),
-                         getattr(montar, "cortar", None), getattr(montar, "maximo", 60))
-    for f, corpo, titulo, desc, _ in paginas:
+    # um só padrão de título (22/12/2026); desambiguar() (12/12/2026) fica para referência, já não é usado
+    finais = desambiguar_cursos([(f, t, info, monta) for f, _, t, _, info, monta in paginas])
+    for f, corpo, titulo, desc, _, _ in paginas:
         with open(os.path.join(docs, f), "w", encoding="utf-8") as fh:
-            fh.write(montar(corpo, e(finais.get(f, titulo)), desc, f))
+            fh.write(montar(corpo, e(finais.get(f, titulo)), desc, f, titulo_pronto=True))
     return datas, mapa

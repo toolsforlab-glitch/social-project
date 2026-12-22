@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20261227-1796839591@cursos-gratuitos
+UID:20261227-590653195@cursos-gratuitos
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Último dia de inscrição: Celular sem Medo (só para mulheres)
-DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df
-URL:https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df
+DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://docs.google.com/forms/d/e/1FAIpQLScJr8v2csp1QYP0TTX7gS2l8URHLwHkWWpNlaHvFLNPz15XMg/viewform
+URL:https://docs.google.com/forms/d/e/1FAIpQLScJr8v2csp1QYP0TTX7gS2l8URHLwHkWWpNlaHvFLNPz15XMg/viewform
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

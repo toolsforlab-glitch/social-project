@@ -1359,9 +1359,9 @@
       Array.prototype.forEach.call(document.querySelectorAll(".fonte-interna"), function (x) {
         x.textContent = "Fonte: base interna do site, atualizada em " + quando + " (horário de Brasília).";
       });
-      el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas (em " + resultados.toLocaleString("pt-BR") + " cursos e oficinas)"], [total - online, "presenciais (" + pct(total - online) + ")"],
+      el("numeros-cartoes").innerHTML = [[total, "oportunidades com inscrições abertas, em " + resultados.toLocaleString("pt-BR") + " cursos e oficinas"], [total - online, "presenciais (" + pct(total - online) + ")"],
         [online, "on-line (" + pct(online) + ")", onlineBrasil && onlineBrasil < online ? onlineBrasil.toLocaleString("pt-BR") + " para todo o Brasil" : ""],
-        [cert, "com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
+        [cert, "oportunidades com certificado gratuito (" + pct(cert) + ")"]].map(function (x) {
         return '<div class="numero-cartao"><b>' + x[0].toLocaleString("pt-BR") + "</b><span>" + esc(x[1]) + "</span>" +
           (x[2] ? '<span class="numero-detalhe">' + esc(x[2]) + "</span>" : "") + "</div>";
       }).join("");

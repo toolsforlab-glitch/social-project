@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270221-498890056@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Governador Otávio Lage\, Padre Bernardo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-13eb983d-16d9-4650-ae1d-a492228060e2
+URL:https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=8552749c-4798-48cb-a700-cb0ccf7199f0#turma-13eb983d-16d9-4650-ae1d-a492228060e2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

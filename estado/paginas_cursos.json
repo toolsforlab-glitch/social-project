@@ -18214,6 +18214,22 @@
 "titulo": "Costureiro",
 "ultimo": "2026-12-23"
 },
+"curso-costureiro-c-ea36e638.html": {
+"cidades": [
+"Catalão"
+],
+"desde": "2026-12-23",
+"entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
+"id": "C-ea36e638",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Costureiro",
+"ultimo": "2026-12-23"
+},
 "curso-costureiro-c-f8487253.html": {
 "cidades": [
 "Maceió"
@@ -18325,6 +18341,23 @@
 ],
 "titulo": "Costureiro Industrial do Vestuário",
 "ultimo": "2026-11-24"
+},
+"curso-costureiro-industrial-do-vestuario-c-75676ee6.html": {
+"cidades": [
+"Itapuranga",
+"Uruana"
+],
+"desde": "2026-12-23",
+"entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
+"id": "C-75676ee6",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Costureiro industrial do vestuário",
+"ultimo": "2026-12-23"
 },
 "curso-costureiro-operador-de-maquina-reta-c-db41c78b.html": {
 "cidades": [
@@ -21079,6 +21112,19 @@
 ],
 "titulo": "Cursos livres gratuitos do SENAI-SP (Gratuidade Regimental)",
 "ultimo": "2026-11-27"
+},
+"curso-cursos-online-e-gratuitos-do-qualifica-sp-tem-formacao-em-es-c-8423f120.html": {
+"cidades": [],
+"desde": "2026-12-23",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-8423f120",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Cursos online e gratuitos do Qualifica SP têm formação em estética, beleza e gestão de negócios; confira",
+"ultimo": "2026-12-23"
 },
 "curso-cursos-regulares-remotos-de-linguas-2027-1-do-nucleo-de-ling-c-cec8358a.html": {
 "cidades": [],
@@ -37891,6 +37937,30 @@
 ],
 "titulo": "Informática Básica",
 "ultimo": "2026-11-24"
+},
+"curso-informatica-basica-c-f2dde8c0.html": {
+"cidades": [
+"Santa Helena de Goiás",
+"Cachoeira Alta",
+"Porangatu",
+"Goianésia",
+"Novo Planalto",
+"Niquelândia",
+"Mimoso de Goiás",
+"Padre Bernardo"
+],
+"desde": "2026-12-23",
+"entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
+"id": "C-f2dde8c0",
+"local": "BR-GO",
+"regiao": "Goiás",
+"temas": [
+"profissao",
+"emprego",
+"digital"
+],
+"titulo": "Informática básica",
+"ultimo": "2026-12-23"
 },
 "curso-informatica-basica-com-inteligencia-artificial-c-42c759ee.html": {
 "cidades": [

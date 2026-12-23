@@ -131,7 +131,30 @@
    "inscricao_ate": "2026-12-14",
    "cursos": 1,
    "tentativas": 1
+  },
+  "senai-pe-qua-presencial-90-vagas-paulista-202612230736194250311-pdf|QUA_-_PRESENCIAL_-_90_VAGAS_-_PAULISTA_202612230736194250311.pdf|0": {
+   "data": "2026-12-23",
+   "inscricao_ate": "2027-01-24",
+   "cursos": 3,
+   "tentativas": 1
+  },
+  "senai-pe-edital-caruaru-app-customiza-o-de-adere-os-para-c-20261223082801105148|EDITAL__-_CARUARU_-_APP_-_CUSTOMIZA__O_DE_ADERE_OS_PARA_C_202612230828011051489-compactado.pdf|0": {
+   "data": "2026-12-23",
+   "inscricao_ate": "2027-01-08",
+   "cursos": 2,
+   "tentativas": 1
+  },
+  "senai-pe-edital-app-goiana-250-vagas-presencial-202612230757001669050-pdf|EDITAL_-_APP_-_GOIANA_-_250_VAGAS_-_PRESENCIAL_202612230757001669050.pdf|0": {
+   "data": "2026-12-23",
+   "inscricao_ate": "2026-12-29",
+   "cursos": 8,
+   "tentativas": 1
+  },
+  "senai-pe-edital-app-presencial-150-vagas-paulista-202612230739111854002-pdf|EDITAL_-_APP_-_PRESENCIAL_-_150_VAGAS_-_PAULISTA_202612230739111854002.pdf|0": {
+   "data": "2026-12-23",
+   "inscricao_ate": "2027-01-03",
+   "cursos": 3,
+   "tentativas": 1
   }
- },
- "lista_vazia_desde": "2026-12-17"
+ }
 }

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1015917038@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Oratória e comunicação
+DESCRIPTION:Cotec Governador Onofre Quinan\, Anápolis. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0f6f9803-c4b0-4604-a402-3dce9ae31538
+URL:https://cotec.go.gov.br/curso/cb8352bf-f87d-4099-8d7e-acfc6bfd6e5a?cidade=9fd76e79-3d73-49a3-a439-b6eee8e7e148#turma-0f6f9803-c4b0-4604-a402-3dce9ae31538
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Oratória e comunicação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

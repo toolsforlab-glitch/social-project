@@ -1,7 +1,11 @@
 {
  "data": "2026-12-23",
- "paginas": 5999,
- "cursos_abertos": 3590,
- "graves": {},
+ "paginas": 6004,
+ "cursos_abertos": 3592,
+ "graves": {
+  "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
+   "C-8423f120 Cursos online e gratuitos do Qualifica SP têm form → https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/"
+  ]
+ },
  "avisos": {}
 }

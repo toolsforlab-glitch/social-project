@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270328-519730182@cursos-gratuitos
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Último dia de inscrição: Costureiro industrial do vestuário
+DESCRIPTION:Cotec Celso Monteiro Furtado\, Itapuranga. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/5d04954d-5bc7-4e0e-abe6-0448f5ba2210?cidade=f5d0172f-e091-41d7-8fa4-2c9eddb1d80c#turma-d1938580-6fe7-4f5b-88ad-e31ba2a07e4d
+URL:https://cotec.go.gov.br/curso/5d04954d-5bc7-4e0e-abe6-0448f5ba2210?cidade=f5d0172f-e091-41d7-8fa4-2c9eddb1d80c#turma-d1938580-6fe7-4f5b-88ad-e31ba2a07e4d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Costureiro industrial do vestuário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

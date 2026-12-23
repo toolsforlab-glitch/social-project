@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-327195496@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Luiz Humberto de Menezes\, Cachoeira Alta. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-36d045ac-f6e5-49ee-be86-522808358aaf
+URL:https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=ddf9ff32-5dfe-4bb5-9c89-0fd9b3b73caf#turma-36d045ac-f6e5-49ee-be86-522808358aaf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

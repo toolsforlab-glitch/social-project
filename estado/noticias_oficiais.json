@@ -731,7 +731,97 @@
    "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.sescpb.com.br/noticias/"
+  },
+  "Governo do Ceará – Cagece Capacita": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "HTTPError",
+   "link": "https://www.ce.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Rondônia – IDEP": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://rondonia.ro.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Porto Velho": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.portovelho.ro.gov.br/noticias"
+  },
+  "Governo de Pernambuco – SEDEPE (Qualifica PE)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.sedepe.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás (portal goias.gov.br)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Anápolis (inclui Sine Anápolis)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.anapolis.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Senador Canedo": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.senadorcanedo.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Utramig – Fundação de Educação para o Trabalho de MG": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "JSONDecodeError",
+   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Nova Iguaçu": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "JSONDecodeError",
+   "link": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts"
+  },
+  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "RemoteDisconnected",
+   "link": "https://fgtas.rs.gov.br/noticias"
+  },
+  "Prefeitura de Cotia": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.cotia.sp.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de São Vicente – notícias": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.saovicente.sp.gov.br/noticias"
+  },
+  "Secretaria de Educação de Pernambuco (SEE-PE) – inclui Escolas Técnicas Estaduais (ETEs) e EJA": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://portal.educacao.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Nossa Senhora do Socorro": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://socorro.se.gov.br/noticias"
   }
  },
- "proxima_fonte": 0
+ "proxima_fonte": 83
 }

@@ -597,13 +597,6 @@
   },
   {
    "data": "2027-01-05",
-   "titulo": "Retomar a divulgação (e-mails e influenciadores)",
-   "tarefa": "Decisão do responsável (19/12/2026): a divulgação por e-mail e a procura de influenciadores param no fim de ano e voltam a 5/1/2027. Nesse dia: ver na aba Divulgação quem não respondeu aos envios de 12/12 e decidir se vale um lembrete curto, em rascunho (T28); retomar a lista de influenciadores. A Semas de Campina Grande (e-mail devolvido) fica de fora, por decisão do responsável.",
-   "precisa_do_responsavel": true,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-05",
    "titulo": "Prezunic e Senac RJ: 92 vagas (açougue, padaria e confeitaria), inscrições até 15/01/2027",
    "tarefa": "Decisão do responsável (19/12/2026): não escrever ao Senac RJ agora; tratar disto a 5/1/2027. Nesse dia: reabrir no Chrome o formulário oficial (https://relacionamento.rj.senac.br/forms/index.asp?id=17093) e o site do Senac RJ, e ver se já há texto oficial com a gratuidade, as datas e a forma de seleção (só jornais não bastam: E6/E7; com prova ou entrevista fica fora: E3). Se houver, criar os cursos (um por curso e cidade). Se não houver, preparar no mesmo dia um rascunho de e-mail ao Senac RJ para o responsável enviar (T9), porque as inscrições acabam a 15/01/2027. Pendência na linha «Pista (notícia): Prezunic e Senac RJ».",
    "precisa_do_responsavel": true,
@@ -623,20 +616,6 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12."
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "Canal do WhatsApp do site (retomar com a divulgação)",
-   "tarefa": "Decisão do responsável (19/12/2026): começar em janeiro, quando a audiência voltar. Formato escolhido: canal do WhatsApp (seguidores ilimitados, números não aparecem), não comunidade. Passos: (1) o responsável cria o canal no celular (Atualizações › + › Criar canal; nome «Estudar de Graça», descrição curta, logo) e manda o link; (2) toda semana preparar o post com cursos novos e prazos acabando, links com ?de=canal, mostrar o texto e só publicar pelo WhatsApp Web no Chrome depois do «pode» dele, post a post; (3) link «Siga nosso canal no WhatsApp» no site, com a dica do sino, mostrando antes onde fica.",
-   "precisa_do_responsavel": true,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-07",
-   "titulo": "Divulgação para grupos e redes de apoio a pessoas em vulnerabilidade",
-   "tarefa": "Pedido do responsável (20/12/2026): em janeiro, contactar grupos, coletivos e instituições de acolhimento e orientação de pessoas em situação de risco e vulnerabilidade, como movimentos negros, organizações que atendem pessoas de baixa renda, coletivos e casas de acolhimento LGBTQIA+, redes de apoio e similares. Passos: (1) levantar entidades por estado, só com contato oficial publicado pela própria entidade (site, página oficial), e registrar na aba «Divulgação» da planilha, sem repetir quem já recebeu; (2) preparar rascunhos de e-mail ou mensagem com a página «Para quem encaminha», as fichas e os feeds RSS por estado e tema; (3) tudo fica em rascunho: nada é enviado sem o responsável. Respeitar «Não quer receber» e não pôr nomes de pessoas no repositório.",
-   "precisa_do_responsavel": true,
-   "feito": ""
   },
   {
    "data": "2026-12-22",
@@ -799,20 +778,20 @@
    "notas": "2026-12-22: padrão novo aplicado a pedido do responsável."
   },
   {
-   "data": "2027-01-07",
-   "titulo": "Portais locais de cidades até 100 mil habitantes: sugerir links para o site",
-   "tarefa": "Pedido do responsável (22/12/2026), depois de ver visitas vindas de osaogoncalo.com.br. Varrer portais de notícias locais (jornais, rádios e sites de notícias da cidade) de cidades com até 100 mil habitantes onde o site tem cursos abertos, começando pelas que têm mais cursos. Para cada portal: nome, endereço, cidade, se já publica notícias de cursos gratuitos e o contato público (página de contato, e-mail ou WhatsApp de pauta). Entregar ao responsável uma planilha ou lista e um rascunho curto de mensagem por portal, com o link da página da cidade no site (ex.: cursos-gratuitos-<cidade>-<uf>.html). Só rascunhos: quem envia é o responsável. Notícias desses portais continuam sendo só pistas (F4).",
-   "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
-  },
-  {
    "data": "2027-01-12",
    "titulo": "Pré-vestibulares e concursos (M36): o que as pesquisas novas trouxeram",
    "tarefa": "Ver no registo da busca quinzenal de janeiro (pesquisas *-pre-vestibular e *-concursos) quantos cursos entraram e os motivos dos que ficaram fora; conferir no Chrome o Pré-Vestibular Social da Cecierj (C-56e22bfa, https://cecierj.edu.br/pre-vestibular-social/) e os cursinhos citados nos motivos de 23/12 (UFBA, Steve Biko, UFMG Equalizar, Ufal Paespe, UFPA PUA, PREVUPE, UFRR, UEMS, UFMS) que abrem turmas 2027. Criar os que cumprirem as regras.",
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-23: varredura nacional feita; 2 cursos (UEL, Cecierj)."
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Aumento de alcance: portais locais, e-mails, influenciadores, grupos de apoio e canal do WhatsApp",
+   "tarefa": "Decisão do responsável (23/12/2026): é tudo a mesma frente de aumento de alcance e fica junto, no mesmo dia (07/01/2027; ele pensou em antecipar para quando o uso do Claude renova, se disser «antecipa»). Tudo em rascunho: nada é enviado nem publicado sem o responsável (T28).\n(1) Portais locais: Pedido do responsável (22/12/2026), depois de ver visitas vindas de osaogoncalo.com.br. Varrer portais de notícias locais (jornais, rádios e sites de notícias da cidade) de cidades com até 100 mil habitantes onde o site tem cursos abertos, começando pelas que têm mais cursos. Para cada portal: nome, endereço, cidade, se já publica notícias de cursos gratuitos e o contato público (página de contato, e-mail ou WhatsApp de pauta). Entregar ao responsável uma planilha ou lista e um rascunho curto de mensagem por portal, com o link da página da cidade no site (ex.: cursos-gratuitos-<cidade>-<uf>.html). Só rascunhos: quem envia é o responsável. Notícias desses portais continuam sendo só pistas (F4).\n(2) E-mails e influenciadores: Decisão do responsável (19/12/2026): a divulgação por e-mail e a procura de influenciadores param no fim de ano e voltavam a 5/1/2027 (juntado a 07/01 a 23/12). Nesse dia: ver na aba Divulgação quem não respondeu aos envios de 12/12 e decidir se vale um lembrete curto, em rascunho (T28); retomar a lista de influenciadores. A Semas de Campina Grande (e-mail devolvido) fica de fora, por decisão do responsável.\n(3) Grupos e redes de apoio: Pedido do responsável (20/12/2026): em janeiro, contactar grupos, coletivos e instituições de acolhimento e orientação de pessoas em situação de risco e vulnerabilidade, como movimentos negros, organizações que atendem pessoas de baixa renda, coletivos e casas de acolhimento LGBTQIA+, redes de apoio e similares. Passos: (1) levantar entidades por estado, só com contato oficial publicado pela própria entidade (site, página oficial), e registrar na aba «Divulgação» da planilha, sem repetir quem já recebeu; (2) preparar rascunhos de e-mail ou mensagem com a página «Para quem encaminha», as fichas e os feeds RSS por estado e tema; (3) tudo fica em rascunho: nada é enviado sem o responsável. Respeitar «Não quer receber» e não pôr nomes de pessoas no repositório.\n(4) Canal do WhatsApp: Decisão do responsável (19/12/2026): começar em janeiro, quando a audiência voltar. Formato escolhido: canal do WhatsApp (seguidores ilimitados, números não aparecem), não comunidade. Passos: (1) o responsável cria o canal no celular (Atualizações › + › Criar canal; nome «Estudar de Graça», descrição curta, logo) e manda o link; (2) toda semana preparar o post com cursos novos e prazos acabando, links com ?de=canal, mostrar o texto e só publicar pelo WhatsApp Web no Chrome depois do «pode» dele, post a post; (3) link «Siga nosso canal no WhatsApp» no site, com a dica do sino, mostrando antes onde fica.",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
   }
  ]
 }

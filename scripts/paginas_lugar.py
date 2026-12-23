@@ -439,8 +439,8 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     # cursos que só têm turmas por abrir (so_futuro): ficam fora das listas, mas têm página própria aberta («Inscrições
     # abrem em…») e uma secção «Inscrições que abrem em breve» na página do estado e da cidade. Até 8/12/2026 a página
     # deles dizia «inscrições encerradas» e nenhuma página do site ligava a ela (Ahrefs: páginas órfãs).
-    futuros = [c for c in cursos if c.get("so_futuro") and not online_nacional(c)]
-    cursos = [c for c in cursos if not c.get("so_futuro")]
+    futuros = [c for c in cursos if janela.so_por_abrir(c, hoje) and not online_nacional(c)]
+    cursos = [c for c in cursos if not janela.so_por_abrir(c, hoje)]
     online = [c for c in cursos if online_nacional(c)]
     por_estado, por_cidade, chave_cidades = {}, {}, {}
     for c in cursos:
@@ -765,6 +765,18 @@ def marcar_data_da_pagina(docs, base, ficheiros, datas, hoje, nome=""):
                **({"isPartOf": {"@type": "WebSite", "name": nome, "url": base}} if nome else {})}
         bloco = ('<script type="application/ld+json" data-pagina>'
                  + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>\n")
+        # migalhas nas páginas fixas que não as têm (Sobre, Números, Antes de se inscrever…; regra M22, auditoria do
+        # ChatGPT de 22/12/2026): página inicial › nome da página, tirado do <h1>
+        sem_migalhas = MARCA_DATA.sub("", texto)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", texto, re.S)
+        if f != "index.html" and '"BreadcrumbList"' not in sem_migalhas and h1 and nome:
+            nome_pagina = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
+            if nome_pagina:
+                mig = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": nome, "item": base},
+                    {"@type": "ListItem", "position": 2, "name": nome_pagina}]}
+                bloco += ('<script type="application/ld+json" data-pagina>'
+                          + json.dumps(mig, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>\n")
         texto = MARCA_DATA.sub("", texto).replace("</body>", bloco + "</body>", 1)
         with open(caminho, "w", encoding="utf-8") as fh:
             fh.write(texto)

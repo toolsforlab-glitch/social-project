@@ -267,6 +267,35 @@ def desambiguar_cursos(paginas):
             info, monta = info_de[f]
             if ent:
                 finais[f] = monta(f"{(info.get('titulo') or '').strip()} ({cortar_nome(ent, 30)})", maximo=100)
+    # mesma instituição (auditoria do ChatGPT de 22/12/2026: 17 títulos repetidos em 37 fichas). (a) Nomes que só
+    # diferem no fim, depois dos 100 caracteres («EducaSUS – … – PSE – EJA» e «… – Educação Infantil»): fica o começo
+    # curto e a parte que distingue. (b) Cidades diferentes: junta-se a primeira cidade que só um deles tem. (c) Nomes
+    # e cidades iguais (o mesmo curso em duas linhas, quase sempre já encerrado): numera-se pela data de entrada.
+    for fs in repetidos(finais):
+        nomes = [(info_de[f][0].get("titulo") or "").split() for f in fs]
+        n = 0
+        while all(len(x) > n for x in nomes) and len({x[n] for x in nomes}) == 1:
+            n += 1
+        caudas = [" ".join(x[n:]).strip(" –-") for x in nomes]
+        if n and all(caudas) and len(set(caudas)) == len(fs):
+            comeco = cortar_nome(" ".join(nomes[0][:n]).strip(" –-"), 40)
+            for f, cauda in zip(fs, caudas):
+                info, monta = info_de[f]
+                finais[f] = monta(f"{comeco} – {cauda}", maximo=100)
+    for fs in repetidos(finais):
+        cids = [list(info_de[f][0].get("cidades") or []) for f in fs]
+        if len({tuple(sorted(c)) for c in cids}) == len(fs):
+            for f, c in zip(fs, cids):
+                outras = {x for g in cids if g is not c for x in g}
+                so_deste = [x for x in c if x not in outras]
+                if so_deste:
+                    info, monta = info_de[f]
+                    finais[f] = monta(f"{(info.get('titulo') or '').strip()} ({so_deste[0]})", maximo=100)
+    for fs in repetidos(finais):
+        ordem = sorted(fs, key=lambda f: (info_de[f][0].get("desde") or "", f))
+        for i, f in enumerate(ordem[1:], start=2):
+            info, monta = info_de[f]
+            finais[f] = monta(f"{(info.get('titulo') or '').strip()} ({i})", maximo=100)
     return finais
 
 

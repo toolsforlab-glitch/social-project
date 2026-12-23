@@ -111,7 +111,11 @@ def requisitos_de(c, t):
     def chave(x):
         x = re.sub(r"^(requisito\s+(de\s+idade|espec[íi]fico)|escolaridade(\s+m[íi]nima|\s+a\s+partir\s+de)?|"
                    r"idade(\s+m[íi]nima)?)\s*:\s*", "", x.lower())
-        return re.sub(r"[^a-z0-9à-ú]+", " ", x).strip()
+        x = re.sub(r"[^a-z0-9à-ú]+", " ", x).strip()
+        # a mesma exigência com outras palavras («O aluno deverá ter concluído o Nível Fundamental» e «Ter concluído o
+        # Ensino Fundamental», SENAI SP; auditoria do ChatGPT de 22/12/2026): mesma chave
+        x = re.sub(r"^(o aluno|o candidato|a pessoa|voc[eê])( dever[aá])? ", "", x)
+        return re.sub(r"\bn[ií]vel (fundamental|m[eé]dio)\b", r"ensino \1", x).strip()
 
     # edital com vários cursos («CUIDADOR DE IDOSO – Idade mínima: 18 anos», depois a escolaridade desse curso): as
     # linhas da fonte ficam todas, pela ordem, para cada requisito não se soltar do seu curso (auditoria, 8/12/2026)

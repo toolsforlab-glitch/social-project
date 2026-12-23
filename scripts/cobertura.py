@@ -118,7 +118,7 @@ def main():
     hoje = datetime.date.today().isoformat()
     conta, cursos_df = {}, 0
     for c in cursos:
-        if c.get("so_futuro") or paginas_lugar.online_nacional(c) or not str(c.get("local", "")).startswith("BR-"):
+        if paginas_lugar.janela.so_por_abrir(c, paginas_lugar.janela.hoje()) or paginas_lugar.online_nacional(c) or not str(c.get("local", "")).startswith("BR-"):
             continue
         uf = c["local"][3:5]
         cidades = paginas_lugar.cidades_do_curso(c, hoje)

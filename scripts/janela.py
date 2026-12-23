@@ -57,7 +57,20 @@ def estado(c, dia):
     # oficina, carreta ou evento com período fechado na fonte (21/12/2026): depois do último dia não há onde ir
     if _d(c.get("fim_evento")) and _d(c.get("fim_evento")) < dia:
         return "encerrado"
+    # curso sem turmas com abertura futura comprovada («Por abrir», 23/12/2026, auditoria do ChatGPT de 22/12)
+    if abre_depois(c, dia):
+        return "futuro"
     return "aberto"
+
+
+def so_por_abrir(c, dia):
+    """O curso ainda não tem inscrições abertas: só turmas por abrir (so_futuro) ou, sem turmas, abertura futura.
+    Até 23/12/2026 só o so_futuro contava, e 104 cursos «Por abrir» sem turmas apareciam nas listas e nas contagens
+    de «inscrições abertas» das páginas de estado, cidade e tema (auditoria do ChatGPT de 22/12/2026, itens 2.4 e 2.5).
+    A busca (app.js) continua a mostrá-los com «Inscrições abrem em …» nos 60 dias antes da abertura."""
+    if c.get("so_futuro"):
+        return True
+    return not c.get("turmas") and bool(abre_depois(c, dia))
 
 
 def abre_depois(c, dia):

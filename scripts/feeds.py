@@ -115,7 +115,7 @@ def gerar(cursos, cfg, docs):
     nome = cfg["nome"]
     estados = {l["id"]: re.sub(r"^Brasil\s*[–-]\s*", "", l.get("rotulo") or "") for l in cfg["cursos"]["locais"]
                if str(l.get("id", "")).startswith("BR-")}
-    abertos = [c for c in cursos if not c.get("so_futuro")]
+    abertos = [c for c in cursos if not pl.janela.so_por_abrir(c, hoje)]
     lugares = [("brasil", "Todo o Brasil", "em todo o Brasil, presenciais e on-line", lambda c: True),
                ("online", "On-line", "on-line, para fazer de qualquer lugar do Brasil", pl.online_nacional)]
     for uf in sorted(estados, key=lambda u: estados[u]):

@@ -69,7 +69,7 @@ def auditar(docs):
         est = janela.estado(c, dia)
         if est == "encerrado":
             graves["curso encerrado ainda na lista"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
-        elif est == "futuro" and not c.get("so_futuro"):
+        elif est == "futuro" and not janela.so_por_abrir(c, dia):
             graves["curso só com inscrições por abrir mostrado como aberto"].append(f"{c.get('id')} {c.get('titulo', '')[:60]}")
 
     # aviso público que não é frase (9/12/2026: a coluna «Turmas abertas (cartão geral)» tinha sido renomeada para
@@ -141,6 +141,13 @@ def auditar(docs):
             for h in set(re.findall(r'(?:href="|\(|")(?:https://estudardegraca\.com\.br/)?([a-z0-9-]+\.html)', ler(caminho))):
                 if h not in ficheiros and not h.startswith(("curso-", "cursos-gratuitos-")):
                     graves["link interno quebrado"].append(f"{origem} → {h}")
+
+    # 5a. curso que ainda vai abrir dentro da lista principal de inscrições abertas (auditoria do ChatGPT de 22/12/2026:
+    # 104 cursos «Por abrir» sem turmas em 548 itens de 78 páginas; a lista principal é a primeira «lista-estatica»)
+    for f, t in paginas.items():
+        lista = re.search(r'<ul class="lista lista-estatica">(.*?)</ul>', t, re.S)
+        if lista and "Inscrições a partir de" in lista.group(1):
+            graves["curso por abrir na lista de inscrições abertas"].append(f)
 
     # 5. contagem escrita × itens da lista
     for f, t in paginas.items():

@@ -562,6 +562,11 @@ def gratuidade_comprovada(r):
     evidencia = r.get("Evidência") or ""
     if "Tudo gratuito" in evidencia:
         return True
+    # F6: escola pública sem frase própria usa a LDB, art. 3.º, VI («gratuidade do ensino público em estabelecimentos
+    # oficiais»). A palavra «gratuidade» não passava em gratuidade_explicita e o curso aparecia com «Gratuidade por
+    # confirmar» (auditoria do ChatGPT de 22/12/2026, Karatê do IFRO Vilhena). Só vale com o link da LDB na prova.
+    if re.search(r"gratuito: «gratuidade do ensino público em estabelecimentos oficiais» \(https?://www\.planalto\.gov\.br/ccivil_03/leis/l9394\.htm", evidencia):
+        return True
     return any(gratuidade_explicita(f) for f in re.findall(r"«([^»]*)»", evidencia))
 
 

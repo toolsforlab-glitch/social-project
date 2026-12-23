@@ -482,7 +482,7 @@ def exemplos_frase(cursos, hoje):
         t = unicodedata.normalize("NFD", str(t or "").lower())
         return " " + re.sub(r"[^a-z0-9]+", " ", "".join(ch for ch in t if unicodedata.category(ch) != "Mn")) + " "
 
-    vis = [c for c in cursos if not c.get("so_futuro") and c.get("modalidade") != "online"]
+    vis = [c for c in cursos if not janela.so_por_abrir(c, hoje) and c.get("modalidade") != "online"]
     out = {}
     for uf, cap in CAPITAIS_FRASE.items():
         na_capital = [c for c in vis if c.get("local") == uf and (uf == "BR-DF" or norm(cap).strip() in

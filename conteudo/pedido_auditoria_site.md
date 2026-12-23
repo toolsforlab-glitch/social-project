@@ -35,8 +35,11 @@ Pasta: `G:\My Drive\07. Personal\05. Work Archive\Estudar de Graça\Auditorias d
 **O que é de propósito e não deve contar como erro** (mas deve ser contado e relatado à parte):
 - Páginas de cursos encerrados continuam no ar para sempre, com o aviso «As inscrições deste curso estão encerradas» e cursos parecidos (regra M20). É normal que não recebam link de outras páginas.
 - Páginas de cidade e de tema por estado também nunca saem do ar; sem cursos, dizem que não há cursos agora.
-- Cursos com campo `so_futuro: true` (turmas anunciadas, inscrições ainda por abrir) não entram nas listas principais; aparecem na seção «Inscrições que abrem em breve» das páginas de estado e de cidade.
+- Cursos com campo `so_futuro: true` (turmas anunciadas, inscrições ainda por abrir), e desde 23/12/2026 também os cursos sem turmas com `abertura` depois do dia da publicação, não entram nas listas principais nem nas contagens de «inscrições abertas» das páginas fixas; aparecem na seção «Inscrições que abrem em breve» das páginas de estado e de cidade. Na busca (`cursos.html`) eles aparecem nos 60 dias antes da abertura, com «Inscrições abrem em …».
 - Nas páginas de curso, as turmas aparecem em dois grupos: «Turmas com inscrições abertas» e «Turmas com inscrições a abrir». Um curso pode ter um aviso público (`aviso` em `dados/cursos.json`), mostrado em destaque na página.
+- A página inicial não tem migalhas (BreadcrumbList): é o primeiro nível. As outras páginas fixas têm.
+- Cursos de saúde da UNA-SUS e da Fiocruz com público-alvo de profissionais e estudantes da área entram quando são abertos a qualquer pessoa que se cadastre e voltados também a nível médio, técnicos e agentes de saúde (regra F10, decisão do responsável); o público-alvo aparece no aviso.
+- As páginas das trilhas do TIC em Trilhas (ticemtrilhas.org.br/trail/…) respondem com HTTP 404, mas mostram a trilha normalmente no navegador (o site monta a página com JavaScript). Só é erro se o navegador não mostrar a trilha.
 - Os títulos das páginas não têm números de cursos de propósito; a contagem fica no texto, com a data («Na atualização de {DATA_BR}, eram…»).
 
 ## O que verificar

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 102
+   "cursos_presenciais": 157
   },
   {
    "posicao": 2,
@@ -56,7 +56,7 @@
    "cidade": "Curitiba",
    "uf": "PR",
    "populacao": 1773718,
-   "cursos_presenciais": 53
+   "cursos_presenciais": 57
   },
   {
    "posicao": 9,
@@ -91,14 +91,14 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 3
   },
   {
    "posicao": 14,
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 7
   },
   {
    "posicao": 15,
@@ -182,14 +182,14 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 27,
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 5
   },
   {
    "posicao": 28,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 30,
@@ -259,7 +259,7 @@
    "cidade": "Londrina",
    "uf": "PR",
    "populacao": 555965,
-   "cursos_presenciais": 24
+   "cursos_presenciais": 25
   },
   {
    "posicao": 38,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 15
   },
   {
    "posicao": 46,
@@ -357,7 +357,7 @@
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 52,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 13
   },
   {
    "posicao": 57,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 67,
@@ -525,7 +525,7 @@
    "cidade": "Franca",
    "uf": "SP",
    "populacao": 352536,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 76,
@@ -623,7 +623,7 @@
    "cidade": "Taubaté",
    "uf": "SP",
    "populacao": 310739,
-   "cursos_presenciais": 59
+   "cursos_presenciais": 62
   },
   {
    "posicao": 90,
@@ -658,7 +658,7 @@
    "cidade": "Limeira",
    "uf": "SP",
    "populacao": 291869,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 7
   },
   {
    "posicao": 95,
@@ -679,7 +679,7 @@
    "cidade": "Foz do Iguaçu",
    "uf": "PR",
    "populacao": 285415,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 98,

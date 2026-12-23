@@ -650,7 +650,7 @@ h1.titulo-feed .icone-rss { width: 1.6rem; height: 1.6rem; }
 [data-filtro="facilita:ajuda"]::before,
 [data-filtro="facilita:noite"]::before,
 [data-filtro="facilita:fecha_breve"]::before,
-.urgente::before,
+.urgente:not(.filtravel)::before,
 li.publico:not(.filtravel)::before,
 span.prazo::before,
 a.lembrar::before,
@@ -675,7 +675,7 @@ button.ouvir::before,
 [data-filtro="marca:cert-gratuito"]::before { --ic: var(--i-medalha); }
 [data-filtro="facilita:ajuda"]::before { --ic: var(--i-moedas); }
 [data-filtro="facilita:noite"]::before { --ic: var(--i-lua); }
-[data-filtro="facilita:fecha_breve"]::before, .urgente::before { --ic: var(--i-relogio); }
+[data-filtro="facilita:fecha_breve"]::before, .urgente:not(.filtravel)::before { --ic: var(--i-relogio); }
 li.publico:not(.filtravel)::before { --ic: var(--i-relogio); }
 span.prazo::before { --ic: var(--i-calendario); }
 a.lembrar::before { --ic: var(--i-calendario); }

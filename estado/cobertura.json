@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 156
+   "cursos_presenciais": 174
   },
   {
    "posicao": 2,
@@ -91,7 +91,7 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 14,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 6
   },
   {
    "posicao": 22,
@@ -182,7 +182,7 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 27,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 6
   },
   {
    "posicao": 30,
@@ -273,14 +273,14 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 10
   },
   {
    "posicao": 40,
    "cidade": "Aparecida de Goiânia",
    "uf": "GO",
    "populacao": 527796,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 7
   },
   {
    "posicao": 41,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 15
+   "cursos_presenciais": 17
   },
   {
    "posicao": 46,
@@ -350,14 +350,14 @@
    "cidade": "Mogi das Cruzes",
    "uf": "SP",
    "populacao": 451505,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 13
   },
   {
    "posicao": 51,
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 4
   },
   {
    "posicao": 52,
@@ -546,7 +546,7 @@
    "cidade": "Cascavel",
    "uf": "PR",
    "populacao": 348051,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 79,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 7
   },
   {
    "posicao": 88,

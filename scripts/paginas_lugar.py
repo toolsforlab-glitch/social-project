@@ -439,7 +439,9 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
     # cursos que só têm turmas por abrir (so_futuro): ficam fora das listas, mas têm página própria aberta («Inscrições
     # abrem em…») e uma secção «Inscrições que abrem em breve» na página do estado e da cidade. Até 8/12/2026 a página
     # deles dizia «inscrições encerradas» e nenhuma página do site ligava a ela (Ahrefs: páginas órfãs).
-    futuros = [c for c in cursos if janela.so_por_abrir(c, hoje) and not online_nacional(c)]
+    # os on-line por abrir também entram aqui: só assim têm página própria «Inscrições abrem em…» (23/12/2026: Meninas
+    # Programadoras ficou com a página «encerradas»); as secções «abrem em breve» filtram pelo estado
+    futuros = [c for c in cursos if janela.so_por_abrir(c, hoje)]
     cursos = [c for c in cursos if not janela.so_por_abrir(c, hoje)]
     online = [c for c in cursos if online_nacional(c)]
     por_estado, por_cidade, chave_cidades = {}, {}, {}
@@ -596,6 +598,8 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                         + "\n" + navegar + rodape)
         else:
             conteudo = cab + SEM_CURSOS.format(o_que="on-line gratuitos", onde="hoje") + "\n" + rodape
+        if n == 1:  # on-line por abrir (23/12/2026): secção «abrem em breve» na primeira página, como nos estados
+            conteudo = conteudo.replace(rodape, secao_em_breve([c for c in futuros if online_nacional(c)], "online") + rodape, 1)
         gravar(nomes[n - 1], "Cursos e oficinas gratuitos on-line" + (f", página {n}" if n > 1 else "") + f" | {nome_site}",
                "Cursos, oficinas, workshops e minicursos on-line e gratuitos, com o link oficial para se "
                "inscrever. Lista atualizada todo dia." + (f" Página {n}." if n > 1 else ""), conteudo)

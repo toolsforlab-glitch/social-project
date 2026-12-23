@@ -457,7 +457,10 @@ _FALA_DO_CURSO = re.compile(r"curso|bolsa|aula|estud|matr[ií]cula|capacita|form
 _EXIGE_PROVA = re.compile(
     r"prova (?:objetiva|escrita|de conhecimentos?|de sele[çc][ãa]o|classificat[óo]ria|eliminat[óo]ria)|"
     # 23/12/2026: «pré-vestibular» e «preparação para o vestibular» são o curso, não a forma de entrar nele
-    r"(?<!pr[ée]-)(?<!pr[ée] )(?<!pr[ée])(?<!para o )(?<!para os )(?<!rumo ao )(?<!pro )\bvestibular|exame de sele[çc][ãa]o|exame classificat[óo]rio|teste seletivo|"
+    # (23/12/2026: só conta o vestibular como forma de entrar: «por vestibular», «ingresso via vestibular»...)
+    r"(?:\bpor|\bvia|\bmediante|\btem|\bh[áa]|\bexige|\bprestar|\bfazer|atrav[ée]s d[eo]|sele[çc][ãa]o|ingresso|processo seletivo|aprova[çc][ãa]o n[oa]|"
+    r"realiza[çc][ãa]o d[eo]|classificad[oa]s? n[oa])(?: por| via| pelo| pela| de| do| da)?(?: o| um| uma)? vestibular|"
+    r"exame de sele[çc][ãa]o|exame classificat[óo]rio|teste seletivo|"
     r"(?:nota|notas|m[ée]dia|pontua[çc][ãa]o|resultado)s? (?:obtidas? )?(?:no|do|nas provas do) ENEM|"
     r"ingresso pelo ENEM|pontos no ENEM|avalia[çc][ãa]o escrita|"
     # 24/11/2026 (regra do responsável): também fica fora o que obriga a disputar a vaga mostrando que se sabe mais:

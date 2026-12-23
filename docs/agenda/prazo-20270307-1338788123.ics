@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270307-1338788123@cursos-gratuitos
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Fernando Cunha Júnior\, Piranhas. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-56f34f64-ef09-4dff-a485-e140ae2f5295
+URL:https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=7bd40333-12ba-4eff-b410-04f11eea14f5#turma-56f34f64-ef09-4dff-a485-e140ae2f5295
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

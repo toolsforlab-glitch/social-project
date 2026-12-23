@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1102440278@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Ruth Vilaça Correia Leite Cardoso\, Caiapônia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-41c7a2c6-b13f-465c-87dd-0edf07718cbc
+URL:https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=7ccad785-83c6-4207-8157-917a8b994f05#turma-41c7a2c6-b13f-465c-87dd-0edf07718cbc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

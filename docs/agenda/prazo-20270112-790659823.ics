@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-790659823@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Informática básica
+DESCRIPTION:Cotec Genervino Evangelista da Fonseca\, Campos Lindos. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-a0b0549b-ed95-48fa-a6bc-bdae007ae946
+URL:https://cotec.go.gov.br/curso/83e917da-91e1-4890-b4da-6b321f33f20b?cidade=e7599af2-87ef-432b-9e54-c7304da3b2bb#turma-a0b0549b-ed95-48fa-a6bc-bdae007ae946
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Informática básica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1838,6 +1838,7 @@
 },
 "curso-agricultura-de-precisao-qgis-para-o-setor-rural-c-8de7383d.html": {
 "cidades": [
+"Faxinal",
 "Jandaia do Sul",
 "Andirá"
 ],
@@ -3547,7 +3548,7 @@
 "digital"
 ],
 "titulo": "Aprenda a vender melhor no e-commerce",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-23"
 },
 "curso-aprendendo-a-confeitar-com-bico-c-c259dd6b.html": {
 "cidades": [
@@ -16444,6 +16445,21 @@
 "emprego"
 ],
 "titulo": "Confeiteiro – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-23"
+},
+"curso-confira-os-cursos-com-inscricoes-para-estudar-no-ifb-em-2027-c-b1198bf3.html": {
+"cidades": [
+"Brasília"
+],
+"desde": "2026-12-23",
+"entidade": "Instituto Federal de Brasília (IFB)",
+"id": "C-b1198bf3",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"profissao"
+],
+"titulo": "Confira os cursos com inscrições para estudar no IFB em 2027",
 "ultimo": "2026-12-23"
 },
 "curso-conflitos-internacionais-c-1707c6d0.html": {
@@ -37940,14 +37956,19 @@
 },
 "curso-informatica-basica-c-f2dde8c0.html": {
 "cidades": [
+"Caiapônia",
 "Santa Helena de Goiás",
 "Cachoeira Alta",
+"Campos Lindos",
 "Porangatu",
+"Palmeiras de Goiás",
 "Goianésia",
 "Novo Planalto",
+"Catalão",
 "Niquelândia",
 "Mimoso de Goiás",
-"Padre Bernardo"
+"Padre Bernardo",
+"Piranhas"
 ],
 "desde": "2026-12-23",
 "entidade": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás",
@@ -45621,6 +45642,22 @@
 ],
 "titulo": "Manutenção Mecânica",
 "ultimo": "2026-11-24"
+},
+"curso-manutencao-mecanica-de-colhedora-automotriz-de-cana-modulo-6-c-05ce3371.html": {
+"cidades": [
+"Frutal"
+],
+"desde": "2026-12-23",
+"entidade": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
+"id": "C-05ce3371",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Manutenção Mecânica de Colhedora Automotriz de Cana - Módulo 6",
+"ultimo": "2026-12-23"
 },
 "curso-manutencao-para-operadores-de-maquinas-c-38fa4005.html": {
 "cidades": [
@@ -59852,6 +59889,7 @@
 "Minas Novas",
 "Machado",
 "Ervália",
+"Perdigão",
 "Porteirinha",
 "São João da Ponte",
 "Viçosa",

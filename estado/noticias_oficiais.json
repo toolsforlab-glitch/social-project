@@ -586,7 +586,8 @@
    "https://www.aracaju.se.gov.br/noticias/120676/prefeitura-conclui-quatro-turmas-de-qualificacao-profissional-nas-areas-de-confeitaria-e-tecnologia": "2026-12-09",
    "https://www.aracaju.se.gov.br/noticias/120667/prefeitura-de-aracaju-inicia-cursos-gratuitos-de-inteligencia-artificial-e-eletricista-predial-por-meio-da-fundat": "2026-12-09",
    "https://www.aracaju.se.gov.br/noticias/120540/prefeitura-amplia-oferta-de-cursos-gratuitos-de-qualificacao-profissional-nos-bairros-de-aracaju": "2026-12-09",
-   "https://www.aracaju.se.gov.br/noticias/121153/prefeitura-conclui-curso-de-informatica-avancada-e-fortalece-qualificacao-profissional-na-zona-de-expansao": "2026-12-23"
+   "https://www.aracaju.se.gov.br/noticias/121153/prefeitura-conclui-curso-de-informatica-avancada-e-fortalece-qualificacao-profissional-na-zona-de-expansao": "2026-12-23",
+   "https://www.aracaju.se.gov.br/noticias/121181/prefeitura-promove-oficina-de-marketing-digital-e-destaca-avancos-na-economia-solidaria": "2026-12-23"
   },
   "Instituto Federal de Sergipe (IFS) – últimas notícias": {
    "http://www.ifs.edu.br/ultimas-noticias/13086-ifs-abre-pre-inscricoes-para-curso-nacional-de-capacitacao-de-merendeiras.html": "2026-12-09"
@@ -626,7 +627,8 @@
    "https://www.ifb.edu.br/estude-no-ifb/noticias/49308-nota-a-comunidade-sobre-o-processo-seletivo-2027-1": "2026-12-10",
    "https://www.ifb.edu.br/estude-no-ifb/noticias/49036-ifb-esta-com-vagas-abertas-para-cursos-2027-1": "2026-12-10",
    "https://www.ifb.edu.br/estude-no-ifb/noticias/48842-ifb-lanca-edital-com-mais-de-2-mil-vagas-de-cursos-tecnicos-para-o-primeiro-semestre-de-2027": "2026-12-10",
-   "https://www.ifb.edu.br/estude-no-ifb/noticias/49034-cursos-tecnicos-integrados-a-educacao-de-jovens-e-adultos-eja-inscricoes-abertas": "2026-12-10"
+   "https://www.ifb.edu.br/estude-no-ifb/noticias/49034-cursos-tecnicos-integrados-a-educacao-de-jovens-e-adultos-eja-inscricoes-abertas": "2026-12-10",
+   "https://www.ifb.edu.br/estude-no-ifb/noticias/49512-confira-os-cursos-com-inscricoes-para-estudar-no-ifb-em-2027": "2026-12-23"
   },
   "Prefeitura de Garanhuns – notícias (RSS)": {},
   "Prefeitura de Camaragibe – notícias (RSS)": {
@@ -714,114 +716,24 @@
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
-  "Prefeitura do Natal – Semtas": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://natal.rn.gov.br/semtas"
-  },
-  "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "HTTPError",
-   "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
-  },
-  "Sesc Paraíba – notícias (PCG)": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://www.sescpb.com.br/noticias/"
-  },
-  "Governo do Ceará – Cagece Capacita": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "HTTPError",
-   "link": "https://www.ce.gov.br/wp-json/wp/v2/posts"
-  },
-  "Governo de Rondônia – IDEP": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://rondonia.ro.gov.br/wp-json/wp/v2/posts"
-  },
   "Prefeitura de Porto Velho": {
    "desde": "2026-12-23",
    "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.portovelho.ro.gov.br/noticias"
   },
-  "Governo de Pernambuco – SEDEPE (Qualifica PE)": {
+  "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "TimeoutError",
+   "link": "https://www.ifto.edu.br/editais/em-aberto"
+  },
+  "Prefeitura de Camaragibe – notícias (RSS)": {
    "desde": "2026-12-23",
    "ultima": "2026-12-23",
    "erro": "URLError",
-   "link": "https://www.sedepe.pe.gov.br/wp-json/wp/v2/posts"
-  },
-  "Governo de Goiás (portal goias.gov.br)": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
-  },
-  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de Anápolis (inclui Sine Anápolis)": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://www.anapolis.go.gov.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de Senador Canedo": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://www.senadorcanedo.go.gov.br/wp-json/wp/v2/posts"
-  },
-  "Utramig – Fundação de Educação para o Trabalho de MG": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "JSONDecodeError",
-   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de Nova Iguaçu": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "JSONDecodeError",
-   "link": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts"
-  },
-  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "RemoteDisconnected",
-   "link": "https://fgtas.rs.gov.br/noticias"
-  },
-  "Prefeitura de Cotia": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://www.cotia.sp.gov.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de São Vicente – notícias": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://www.saovicente.sp.gov.br/noticias"
-  },
-  "Secretaria de Educação de Pernambuco (SEE-PE) – inclui Escolas Técnicas Estaduais (ETEs) e EJA": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://portal.educacao.pe.gov.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de Nossa Senhora do Socorro": {
-   "desde": "2026-12-23",
-   "ultima": "2026-12-23",
-   "erro": "URLError",
-   "link": "https://socorro.se.gov.br/noticias"
+   "link": "https://www.camaragibe.pe.gov.br/feed/"
   }
  },
- "proxima_fonte": 83
+ "proxima_fonte": 0
 }

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270117-1769941857@cursos-gratuitos
-DTSTAMP:20270117T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:20270314-1769941857@cursos-gratuitos
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 SUMMARY:Último dia de inscrição: Culinária: noções básicas de salgadeiro
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-d213d507-2349-452f-9fd6-326ce72afabe
 URL:https://cotec.go.gov.br/curso/55fd811a-0d77-42e2-aac0-4e3c6733accb?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-d213d507-2349-452f-9fd6-326ce72afabe

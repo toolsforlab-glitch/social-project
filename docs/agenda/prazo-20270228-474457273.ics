@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270117-474457273@cursos-gratuitos
-DTSTAMP:20270117T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:20270228-474457273@cursos-gratuitos
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
 SUMMARY:Último dia de inscrição: Técnicas de massagem
 DESCRIPTION:Cotec Sebastião de Siqueira\, Aparecida de Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/7e53a3b8-f0d0-43e0-83b6-e9713b9bb806?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-06b3956b-406b-4c50-b357-6573f6506ce4
 URL:https://cotec.go.gov.br/curso/7e53a3b8-f0d0-43e0-83b6-e9713b9bb806?cidade=9ced067c-b5b8-49a9-9a72-6bc65a80eb62#turma-06b3956b-406b-4c50-b357-6573f6506ce4

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270131-1816662737@cursos-gratuitos
-DTSTAMP:20270131T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+UID:20270221-1816662737@cursos-gratuitos
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
 SUMMARY:Último dia de inscrição: Auxiliar administrativo
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-a5a9a4a5-9715-419c-b256-9c88dba5ece8
 URL:https://cotec.go.gov.br/curso/02ba4dcb-bb94-4b0a-8e08-3ac464d6f805?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-a5a9a4a5-9715-419c-b256-9c88dba5ece8

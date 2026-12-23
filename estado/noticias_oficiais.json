@@ -537,7 +537,8 @@
    "https://www.saovicente.sp.gov.br/informacao/conecta-sv-forma-mais-de-30-alunos-em-curso-gratuito-de-informatica-na-area-continental": "2026-12-09",
    "https://www.saovicente.sp.gov.br/informacao/sao-vicente-abre-inscricoes-para-curso-gratuito-sobre-vendas-no-e-commerce": "2026-12-11",
    "https://www.saovicente.sp.gov.br/informacao/sao-vicente-conclui-cursos-profissionalizantes-e-amplia-oportunidades-de-insercao-no-mercado-de-trabalho": "2026-12-12",
-   "https://www.saovicente.sp.gov.br/informacao/galeria-de-fotos/sao-vicente-conclui-cursos-profissionalizantes-e-amplia-oportunidades-de-insercao-no-mercado-de-trabalho": "2026-12-12"
+   "https://www.saovicente.sp.gov.br/informacao/galeria-de-fotos/sao-vicente-conclui-cursos-profissionalizantes-e-amplia-oportunidades-de-insercao-no-mercado-de-trabalho": "2026-12-12",
+   "https://www.saovicente.sp.gov.br/sao-vicente-abre-inscricoes-para-curso-gratuito-de-pacote-office-na-area-continental": "2026-12-23"
   },
   "Prefeitura de Campina Grande": {
    "https://campinagrande.pb.gov.br/prefeitura-de-campina-grande-realiza-festival-estrelas-da-borborema-com-alunos-dos-cursos-gratuitos-de-arte-educacao/": "2026-12-02"
@@ -584,7 +585,8 @@
    "https://www.aracaju.se.gov.br/noticias/120722/prefeitura-de-aracaju-conclui-curso-de-gestao-empreendedora-e-financeira-e-promove-oficina-de-promotor-de-vendas": "2026-12-09",
    "https://www.aracaju.se.gov.br/noticias/120676/prefeitura-conclui-quatro-turmas-de-qualificacao-profissional-nas-areas-de-confeitaria-e-tecnologia": "2026-12-09",
    "https://www.aracaju.se.gov.br/noticias/120667/prefeitura-de-aracaju-inicia-cursos-gratuitos-de-inteligencia-artificial-e-eletricista-predial-por-meio-da-fundat": "2026-12-09",
-   "https://www.aracaju.se.gov.br/noticias/120540/prefeitura-amplia-oferta-de-cursos-gratuitos-de-qualificacao-profissional-nos-bairros-de-aracaju": "2026-12-09"
+   "https://www.aracaju.se.gov.br/noticias/120540/prefeitura-amplia-oferta-de-cursos-gratuitos-de-qualificacao-profissional-nos-bairros-de-aracaju": "2026-12-09",
+   "https://www.aracaju.se.gov.br/noticias/121153/prefeitura-conclui-curso-de-informatica-avancada-e-fortalece-qualificacao-profissional-na-zona-de-expansao": "2026-12-23"
   },
   "Instituto Federal de Sergipe (IFS) – últimas notícias": {
    "http://www.ifs.edu.br/ultimas-noticias/13086-ifs-abre-pre-inscricoes-para-curso-nacional-de-capacitacao-de-merendeiras.html": "2026-12-09"
@@ -678,45 +680,57 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
-  "Prefeitura de Camaragibe – notícias (RSS)": {
-   "desde": "2026-12-22",
-   "ultima": "2026-12-22",
+  "Prefeitura do Natal – Semtas": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
    "erro": "URLError",
-   "link": "https://www.camaragibe.pe.gov.br/feed/"
+   "link": "https://natal.rn.gov.br/semtas"
+  },
+  "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "HTTPError",
+   "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
+  },
+  "Sesc Paraíba – notícias (PCG)": {
+   "desde": "2026-12-23",
+   "ultima": "2026-12-23",
+   "erro": "URLError",
+   "link": "https://www.sescpb.com.br/noticias/"
   }
  },
  "proxima_fonte": 0

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270117-2085665145@cursos-gratuitos
-DTSTAMP:20270117T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:20270124-2085665145@cursos-gratuitos
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 SUMMARY:Último dia de inscrição: Serviços de beleza: design de sobrancelhas e henna
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-bb325ed3-c683-4149-95b2-8aa1e32b97ae
 URL:https://cotec.go.gov.br/curso/daade853-9a3d-4b31-82ab-01a19f0e04bd?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-bb325ed3-c683-4149-95b2-8aa1e32b97ae

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270221-1544188291@cursos-gratuitos
-DTSTAMP:20270221T000000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+UID:20270314-1544188291@cursos-gratuitos
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 SUMMARY:Último dia de inscrição: Modelagem: masculina\, infantil e feminina
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/6400daf9-5006-41e6-a1e2-bf63746679c7?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-fbdd88ad-611e-41fb-bd9a-ab6deca74eec
 URL:https://cotec.go.gov.br/curso/6400daf9-5006-41e6-a1e2-bf63746679c7?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-fbdd88ad-611e-41fb-bd9a-ab6deca74eec

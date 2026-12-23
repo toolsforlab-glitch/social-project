@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270228-1453507545@cursos-gratuitos
-DTSTAMP:20270228T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+UID:20270404-1453507545@cursos-gratuitos
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
 SUMMARY:Último dia de inscrição: Informática intermediária ii
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-4bc15449-33e8-49ae-b5f1-66ee011b7769
 URL:https://cotec.go.gov.br/curso/c51f58a2-54d6-4373-a1a5-acd5e098ed6e?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-4bc15449-33e8-49ae-b5f1-66ee011b7769

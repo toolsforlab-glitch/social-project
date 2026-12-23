@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-2068182687@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Auxiliar De Segurança Do Trabalho
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.trampolim.sp.gov.br/pt/curso/0cc87110-51bc-f111-aaae-70a8a5a9c8b9/
+URL:https://www.trampolim.sp.gov.br/pt/curso/0cc87110-51bc-f111-aaae-70a8a5a9c8b9/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar De Segurança Do Trabalho
+END:VALARM
+END:VEVENT
+END:VCALENDAR

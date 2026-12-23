@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-521205686@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Confeitaria: doces para festas
+DESCRIPTION:Cotec Sebastião de Siqueira\, Senador Canedo. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/e1c2e02e-bcd1-4732-8996-ce68331d86e8?cidade=12e4e641-967f-4ade-aeb2-f8c490889fef#turma-e9aaa709-5d07-453e-adac-0a4177ee23fc
+URL:https://cotec.go.gov.br/curso/e1c2e02e-bcd1-4732-8996-ce68331d86e8?cidade=12e4e641-967f-4ade-aeb2-f8c490889fef#turma-e9aaa709-5d07-453e-adac-0a4177ee23fc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeitaria: doces para festas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

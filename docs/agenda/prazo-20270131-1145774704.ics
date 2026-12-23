@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270131-1145774704@cursos-gratuitos
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Último dia de inscrição: Manicure e pedicure
+DESCRIPTION:Senac Nova Prata\, Nova Prata. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-nova-prata-manicure-e-pedicure-manha-2026-12-31
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-nova-prata-manicure-e-pedicure-manha-2026-12-31
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Manicure e pedicure
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270111-1095725563@cursos-gratuitos
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Último dia de inscrição: Assistente Administrativo
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.trampolim.sp.gov.br/pt/curso/5fe4516c-8ac9-f111-a05a-7ced8da822c0/
+URL:https://www.trampolim.sp.gov.br/pt/curso/5fe4516c-8ac9-f111-a05a-7ced8da822c0/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente Administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

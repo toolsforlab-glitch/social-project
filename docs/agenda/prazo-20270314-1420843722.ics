@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270117-1420843722@cursos-gratuitos
-DTSTAMP:20270117T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:20270314-1420843722@cursos-gratuitos
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 SUMMARY:Último dia de inscrição: Auxiliar pedagógico
 DESCRIPTION:Cotec Sebastião de Siqueira\, Goiânia. Inscreva-se até hoje. Confirme na página oficial: https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-929f8b3c-fe12-469c-bf53-3fe038344cee
 URL:https://cotec.go.gov.br/curso/f2848630-2d1e-4668-a6a7-183a3a0e4825?cidade=79f77fe8-b424-4693-be80-ac2e9653a739#turma-929f8b3c-fe12-469c-bf53-3fe038344cee

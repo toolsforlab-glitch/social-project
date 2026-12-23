@@ -64,7 +64,7 @@ Escolha 40 cursos ao acaso de `dados/cursos.json`, de estados e instituições d
 2. Confira que os requisitos estão com as palavras da fonte, um por linha, sem repetição.
 3. Se tiver acesso à internet: abra o link oficial e diga se a página abre, se diz que é gratuito e se as datas batem. Não faça login, não preencha formulários e não clique em botões de inscrição. Se não tiver acesso, diga isso no relatório e pule esta parte.
 4. Para cursos com `aviso`, confira que o aviso aparece na página do curso e que bate com a fonte.
-5. Procure em todos os cursos (não só na amostra) sinais de curso que deveria estar fora pelas regras: «processo seletivo com prova», «redação», «nota do ENEM», «análise de currículo», «bolsa parcial», «taxa de inscrição», «mensalidade», «R$».
+5. Procure em todos os cursos (não só na amostra) sinais de curso que deveria estar fora pelas regras: «processo seletivo com prova», «redação», «nota do ENEM», «análise de currículo», «bolsa parcial», «taxa de inscrição», «mensalidade», «R$». Cursinhos pré-vestibulares, preparação para o Encceja e preparatórios para concursos públicos podem estar na lista: neles, a regra da prova vale para a entrada no próprio cursinho (sorteio, ordem de inscrição ou seleção pela renda são aceitos), não para o vestibular, o Enem ou o concurso para o qual o curso prepara.
 
 ### 4. Linguagem
 1. Todo o texto do site deve estar em português do Brasil. Procure palavras de Portugal, por exemplo: «secção», «ficheiro», «telemóvel», «ecrã», «utilizador», «noutro», «contacto», «registo», «equipa», «facto», «palavra-passe», «descarregar», «está a fazer».

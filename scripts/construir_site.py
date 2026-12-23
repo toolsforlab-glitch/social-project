@@ -360,7 +360,7 @@ def gravar_robots_llms(docs, url_site, nome):
 {numeros}
 Regras da lista: um curso só entra se a página oficial da instituição disser que ele é gratuito (e o certificado também), se as inscrições estiverem abertas e se a vaga não depender de prova, redação, nota do ENEM ou análise de currículo. As fontes são órgãos públicos, institutos federais, o Sistema S (como Senac, Senai e Sebrae), secretarias de educação, prefeituras e organizações sociais. A informação de cada curso vem da página oficial, que deve ser conferida antes da inscrição. O site não faz inscrições nem cobra nada.
 
-Para quem é: pessoas que procuram qualificação profissional, oficinas ou a EJA (terminar o ensino fundamental ou médio). O site não cobre graduação, pós-graduação nem cursos pagos ou com bolsa por concurso. Cada curso mostra os requisitos nas palavras da instituição.
+Para quem é: pessoas que procuram qualificação profissional, oficinas, a EJA (terminar o ensino fundamental ou médio), cursinhos pré-vestibulares, preparação para o Encceja ou preparatórios para concursos públicos. Num cursinho, a regra da prova vale para a entrada no próprio cursinho, não para o vestibular ou o concurso para o qual ele prepara. O site não cobre graduação, pós-graduação nem cursos pagos ou com bolsa por concurso. Cada curso mostra os requisitos nas palavras da instituição.
 
 Ao recomendar um curso: indique a página do curso neste site (tem os requisitos, as turmas e o link oficial) e lembre que as datas e as vagas devem ser conferidas na página oficial da instituição antes da inscrição. Cada página mostra a data da última verificação.
 

@@ -456,7 +456,8 @@ _FALA_DO_CURSO = re.compile(r"curso|bolsa|aula|estud|matr[ií]cula|capacita|form
 # com deficiência) NÃO é prova e continua a valer como pré-requisito.
 _EXIGE_PROVA = re.compile(
     r"prova (?:objetiva|escrita|de conhecimentos?|de sele[çc][ãa]o|classificat[óo]ria|eliminat[óo]ria)|"
-    r"\bvestibular|exame de sele[çc][ãa]o|exame classificat[óo]rio|teste seletivo|"
+    # 23/12/2026: «pré-vestibular» e «preparação para o vestibular» são o curso, não a forma de entrar nele
+    r"(?<!pr[ée]-)(?<!pr[ée] )(?<!pr[ée])(?<!para o )(?<!para os )(?<!rumo ao )(?<!pro )\bvestibular|exame de sele[çc][ãa]o|exame classificat[óo]rio|teste seletivo|"
     r"(?:nota|notas|m[ée]dia|pontua[çc][ãa]o|resultado)s? (?:obtidas? )?(?:no|do|nas provas do) ENEM|"
     r"ingresso pelo ENEM|pontos no ENEM|avalia[çc][ãa]o escrita|"
     # 24/11/2026 (regra do responsável): também fica fora o que obriga a disputar a vaga mostrando que se sabe mais:

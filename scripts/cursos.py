@@ -71,7 +71,11 @@ responsável, 23/11/2026).
 seleção ou teste seletivo (regra do responsável, 23/11/2026), e também redação, entrevista de nível ou de \
 conhecimento e análise de currículo (24/11/2026): nada que obrigue a disputar a vaga mostrando que se sabe mais. \
 Seleção por ordem de inscrição, sorteio, entrevista só de orientação ou prioridade por renda pode entrar. Pertencer a um grupo (baixa renda, CadÚnico, mulheres, pessoas LGBTQIA+, migrantes, \
-pessoas com deficiência, jovens, pessoas idosas) NÃO é prova: esses cursos entram, com o grupo em "exclusivo_para".
+pessoas com deficiência, jovens, pessoas idosas) NÃO é prova: esses cursos entram, com o grupo em "exclusivo_para". \
+Cursos que PREPARAM para o vestibular, o Enem, o Encceja ou concursos públicos (pré-vestibular, cursinho popular, \
+preparatório) podem entrar: o que conta é como se entra no próprio cursinho (regra do responsável, 23/12/2026). Excluir \
+os que cobram mensalidade, material ou taxa sem isenção, os de faculdades particulares e empresas que usam o curso \
+grátis para vender planos, e os sites comerciais de concursos e bancos de questões.
 4e. NÃO entram cursos com certificado pago, mesmo que o curso seja gratuito: «ou é grátis ou não é» (regra do \
 responsável, 24/11/2026). Curso gratuito sem certificado pode entrar. \
 4f. Oficinas, workshops e minicursos gratuitos também entram, com as mesmas regras, se tiverem 4 horas ou mais \
@@ -282,6 +286,23 @@ def rodizio(tarefas, hoje=None, historico=None):
 # our user agent»): ficam fora da lista de cada pesquisa (13/12/2026; continuam válidos como fonte na verificação).
 DOMINIOS_RECUSADOS_API = {"estadao.com.br", "correiodopovo.com.br"}
 
+# 23/12/2026 (pedido do responsável): pré-vestibulares populares, preparação para o Encceja e preparatórios para
+# concursos públicos. Estes cursos são quase sempre de projetos de extensão de universidades e institutos que não estão
+# na aba de sites de confiança, de prefeituras, de defensorias e de ONGs conhecidas: nestas pesquisas a lista do estado
+# ganha os domínios públicos brasileiros (gov.br, edu.br, def.br, jus.br, mp.br, leg.br) e as redes de cursinhos
+# populares. As regras de sempre continuam (gratuito, sem prova, página oficial com prazo; F4: notícia é só pista).
+DOMINIOS_EXTRA_POR_TIPO = {
+    "pre-vestibular": ["gov.br", "edu.br", "def.br", "educafro.org.br", "redeemancipa.org.br"],
+    "concursos": ["gov.br", "edu.br", "def.br", "jus.br", "mp.br", "leg.br"],
+}
+
+
+def dominios_da_pesquisa(tarefa, cfg):
+    base_dom = [d for d in cfg["dominios"].get(tarefa["local"], []) if d not in DOMINIOS_RECUSADOS_API]
+    tipo = tarefa["id"].split("-", 1)[1] if "-" in tarefa["id"] else ""
+    extra = DOMINIOS_EXTRA_POR_TIPO.get(tipo, [])
+    return base_dom + [d for d in extra if d not in base_dom]
+
 
 def guardar_rendimento(resultados, hoje_txt):
     dados = ler_rendimento()
@@ -318,7 +339,7 @@ def main():
     novos, alteracoes, falhas, custo_total, pesquisas_web = [], [], 0, 0.0, 0
     resultados = {}
     for t in tarefas:
-        dominios = [d for d in cfg["dominios"].get(t["local"], []) if d not in DOMINIOS_RECUSADOS_API]
+        dominios = dominios_da_pesquisa(t, cfg)
         if not dominios:
             print(f"\n== {t['id']} == sem sites de confiança para {t['local']}; ignorada")
             continue

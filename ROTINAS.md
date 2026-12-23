@@ -248,7 +248,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 83 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 67 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 65 |
 
 ### Avisos do mapa
 

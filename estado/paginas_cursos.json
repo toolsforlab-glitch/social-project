@@ -20985,7 +20985,7 @@
 "profissao"
 ],
 "titulo": "Cursos técnicos a distância (Remanso)",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-23"
 },
 "curso-cursos-tecnicos-a-distancia-ribeira-do-pombal-paripiranga-e-c-0fd22676.html": {
 "cidades": [
@@ -21020,7 +21020,7 @@
 "profissao"
 ],
 "titulo": "Cursos técnicos a distância (Ruy Barbosa)",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-23"
 },
 "curso-cursos-tecnicos-a-distancia-santo-estevao-c-bbd64b5d.html": {
 "cidades": [
@@ -35705,7 +35705,7 @@
 "profissao"
 ],
 "titulo": "Governo do Paraná lança catálogo com 154 cursos online gratuitos e de curta duração",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-23"
 },
 "curso-gramatica-basica-do-ingles-c-6f51cda0.html": {
 "cidades": [],
@@ -57486,6 +57486,21 @@
 "titulo": "Pré-matrícula 2027 na EJA da rede municipal do Paulista",
 "ultimo": "2026-12-18"
 },
+"curso-pre-vestibular-gratuito-c-ad0359ea.html": {
+"cidades": [
+"Londrina"
+],
+"desde": "2026-12-22",
+"entidade": "Universidade Estadual de Londrina (UEL)",
+"id": "C-ad0359ea",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"materias"
+],
+"titulo": "Pré-vestibular gratuito",
+"ultimo": "2026-12-23"
+},
 "curso-precaucoes-para-a-transmissao-de-microrganismos-na-atencao-p-c-a6a05667.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -77012,7 +77027,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Segurança do Trabalho",
-"ultimo": "2026-12-15"
+"ultimo": "2026-12-23"
 },
 "curso-tecnico-em-seguranca-do-trabalho-cameta-psa-sectet-2027-01-c-4d0fe5f8.html": {
 "cidades": [

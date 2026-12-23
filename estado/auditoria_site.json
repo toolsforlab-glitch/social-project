@@ -1,8 +1,12 @@
 {
  "data": "2026-12-22",
- "paginas": 5977,
- "cursos_abertos": 3512,
- "graves": {},
+ "paginas": 5978,
+ "cursos_abertos": 3513,
+ "graves": {
+  "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
+   "C-ad0359ea Pré-vestibular gratuito → https://www.parana.pr.gov.br/aen/Noticia/UEL-abre-inscricoes-para-450-vagas-do-curso-espec"
+  ]
+ },
  "avisos": {
   "palavra de Portugal num texto do site": [
    "guia-ajuda-para-estudar.html: «noutro» em «…m curso, a uma prova ou a uma matrícula noutro estado. dá meia-entrada em cinema…»"

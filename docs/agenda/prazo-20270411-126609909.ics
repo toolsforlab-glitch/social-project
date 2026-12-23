@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270411-126609909@cursos-gratuitos
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Último dia de inscrição: Ccna V7: Switching\, Routing AND Wireless Essentials
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/ccna-v7-switching-routing-and-wireless-essentials/92800#escola-134-2027-04-12-63f2c8
+URL:https://www.sp.senai.br/curso/ccna-v7-switching-routing-and-wireless-essentials/92800#escola-134-2027-04-12-63f2c8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ccna V7: Switching\, Routing AND Wireless Essentials
+END:VALARM
+END:VEVENT
+END:VCALENDAR

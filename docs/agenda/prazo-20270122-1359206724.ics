@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-1359206724@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-microsoft-ai901/112089#escola-134-2027-01-23-f1de54
+URL:https://www.sp.senai.br/curso/implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-microsoft-ai901/112089#escola-134-2027-01-23-f1de54
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901
+END:VALARM
+END:VEVENT
+END:VCALENDAR

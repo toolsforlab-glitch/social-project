@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270529-279243487@cursos-gratuitos
+DTSTAMP:20270529T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Último dia de inscrição: Redes de computadores - Implantação de redes locais
+DESCRIPTION:SENAI São Caetano do Sul – Centro\, São Caetano do Sul. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/redes-de-computadores-implantacao-de-redes-locais/102339#escola-134-2027-05-30-a73e0e
+URL:https://www.sp.senai.br/curso/redes-de-computadores-implantacao-de-redes-locais/102339#escola-134-2027-05-30-a73e0e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Redes de computadores - Implantação de redes locais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

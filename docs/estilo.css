@@ -397,6 +397,12 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .turma-detalhes { margin: .35rem 0 .2rem; }
 .turma-detalhes > summary { cursor: pointer; font-weight: 700; color: var(--anil); padding: .45rem 0; min-height: 2.75rem; display: list-item; }
 .turma-detalhes > summary span { font-weight: 400; color: var(--tinta-suave); font-size: .95rem; }
+/* cursos com muitas turmas (23/12/2026): turmas por cidade, cada cidade numa caixa que se abre */
+.turmas-cidade { border-top: 1px solid var(--linha, #ddd); }
+.turmas-cidade > summary { cursor: pointer; font-weight: 700; color: var(--anil); padding: .55rem 0; min-height: 2.75rem; display: list-item; }
+.turmas-unidade-nome { margin: .6rem 0 .2rem; }
+.turmas-unidade { margin: .2rem 0 .4rem; }
+.turmas-comum { margin: .8rem 0; }
 .turma-detalhes[open] > summary { margin-bottom: .2rem; }
 @media print { .turma-detalhes > summary { display: none; } }
 /* Cartão do curso mais curto no celular (23/11/2026): descrição em 2 linhas com «ler mais»; link simples para a

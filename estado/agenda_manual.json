@@ -805,6 +805,14 @@
    "precisa_do_responsavel": true,
    "feito": "",
    "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Pré-vestibulares e concursos (M36): o que as pesquisas novas trouxeram",
+   "tarefa": "Ver no registo da busca quinzenal de janeiro (pesquisas *-pre-vestibular e *-concursos) quantos cursos entraram e os motivos dos que ficaram fora; conferir no Chrome o Pré-Vestibular Social da Cecierj (C-56e22bfa, https://cecierj.edu.br/pre-vestibular-social/) e os cursinhos citados nos motivos de 23/12 (UFBA, Steve Biko, UFMG Equalizar, Ufal Paespe, UFPA PUA, PREVUPE, UFRR, UEMS, UFMS) que abrem turmas 2027. Criar os que cumprirem as regras.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-23: varredura nacional feita; 2 cursos (UEL, Cecierj)."
   }
  ]
 }

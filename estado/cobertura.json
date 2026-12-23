@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 157
+   "cursos_presenciais": 156
   },
   {
    "posicao": 2,
@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 101
+   "cursos_presenciais": 100
   },
   {
    "posicao": 4,
@@ -70,14 +70,14 @@
    "cidade": "Goiânia",
    "uf": "GO",
    "populacao": 1437366,
-   "cursos_presenciais": 17
+   "cursos_presenciais": 16
   },
   {
    "posicao": 11,
    "cidade": "Porto Alegre",
    "uf": "RS",
    "populacao": 1332845,
-   "cursos_presenciais": 29
+   "cursos_presenciais": 4
   },
   {
    "posicao": 12,
@@ -105,7 +105,7 @@
    "cidade": "São Luís",
    "uf": "MA",
    "populacao": 1037775,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 16,
@@ -133,7 +133,7 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 25
+   "cursos_presenciais": 6
   },
   {
    "posicao": 20,
@@ -224,7 +224,7 @@
    "cidade": "Jaboatão dos Guararapes",
    "uf": "PE",
    "populacao": 644037,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 33,
@@ -287,7 +287,7 @@
    "cidade": "Serra",
    "uf": "ES",
    "populacao": 520653,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 42,
@@ -329,7 +329,7 @@
    "cidade": "Vila Velha",
    "uf": "ES",
    "populacao": 467722,
-   "cursos_presenciais": 3
+   "cursos_presenciais": 2
   },
   {
    "posicao": 48,
@@ -343,7 +343,7 @@
    "cidade": "Porto Velho",
    "uf": "RO",
    "populacao": 460434,
-   "cursos_presenciais": 2
+   "cursos_presenciais": 1
   },
   {
    "posicao": 50,
@@ -364,7 +364,7 @@
    "cidade": "Macapá",
    "uf": "AP",
    "populacao": 442933,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 53,
@@ -413,7 +413,7 @@
    "cidade": "Boa Vista",
    "uf": "RR",
    "populacao": 413486,
-   "cursos_presenciais": 38
+   "cursos_presenciais": 37
   },
   {
    "posicao": 60,
@@ -441,7 +441,7 @@
    "cidade": "Diadema",
    "uf": "SP",
    "populacao": 393237,
-   "cursos_presenciais": 37
+   "cursos_presenciais": 0
   },
   {
    "posicao": 64,
@@ -469,7 +469,7 @@
    "cidade": "Caruaru",
    "uf": "PE",
    "populacao": 378048,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 68,
@@ -518,7 +518,7 @@
    "cidade": "Cariacica",
    "uf": "ES",
    "populacao": 353491,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 3
   },
   {
    "posicao": 75,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 88,

@@ -1,14 +1,14 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "paginas": 5978,
- "cursos_abertos": 3513,
- "graves": {},
- "avisos": {
-  "palavra de Portugal num texto do site": [
-   "guia-ajuda-para-estudar.html: «noutro» em «…m curso, a uma prova ou a uma matrícula noutro estado. dá meia-entrada em cinema…»"
+ "cursos_abertos": 3512,
+ "graves": {
+  "página de curso aberto diz «encerradas»": [
+   "curso-meninas-programadoras-introducao-a-programacao-100-online-c-3aaabd2d.html"
   ],
-  "títulos repetidos": [
-   "17 títulos em 37 páginas"
+  "página de curso aberto sem link de outra página": [
+   "curso-meninas-programadoras-introducao-a-programacao-100-online-c-3aaabd2d.html"
   ]
- }
+ },
+ "avisos": {}
 }

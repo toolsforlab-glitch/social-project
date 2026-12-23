@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:49",
+ "atualizado": "2026-12-23T00:07",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -132,7 +132,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -174,7 +174,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -205,7 +205,7 @@
      "o_que_levar": ""
     }
    ],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "2026-11-03",
    "duracao": "",
    "matricula": "",
@@ -372,7 +372,7 @@
      "telefone": "88(99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -380,7 +380,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -468,7 +468,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -476,7 +476,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -564,7 +564,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -572,7 +572,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -670,7 +670,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -678,7 +678,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -776,7 +776,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -784,7 +784,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -884,7 +884,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -892,7 +892,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -992,7 +992,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -1000,7 +1000,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -105575,39 +105575,6 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=127#turma-rondon-2026-12-23",
-     "unidade": "sindicato rural",
-     "cidade": "Rondon",
-     "local": null,
-     "inicio": "2026-12-23",
-     "fim": "2026-12-23",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Rondon",
-     "titulo_fonte": "Trabalho em Altura | NR 35",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 23/12/2026 a 23/12/2026, em Rondon. Inscrição no sindicato rural: (44) 3672-1260 / (44) 98455-2663 · sindruralrondon@gmail.com.",
-     "verificado_em": "2026-12-22",
-     "reserva": "",
-     "regra_vagas": ""
-    },
     {
      "por_abrir": false,
      "abertura": "",
@@ -491852,7 +491819,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -491895,7 +491862,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -491903,7 +491870,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -494934,7 +494901,7 @@
    "cidade": "Joinville",
    "descricao": "Curso técnico gratuito do IFSC de Joinville, à tarde, para quem está no ensino médio ou vai começar em 2027, em outra escola. Dura 3 semestres e tem 32 vagas, por ordem de inscrição. Metade das vagas é para quem fez todo o ensino fundamental em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -510455,7 +510422,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -510497,7 +510464,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -510505,7 +510472,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -510604,7 +510571,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -510612,7 +510579,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -514497,7 +514464,7 @@
      "telefone": "3066-7000",
      "inscricao": "online",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -514505,7 +514472,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -526830,76 +526797,6 @@
    "renda": "Renda familiar de até 2 salários mínimos por pessoa",
    "cadunico": "",
    "turnos": [
-    "Noite"
-   ],
-   "internet": "",
-   "ajuda": "",
-   "documentos": "",
-   "etiquetas": [],
-   "ajuda_rotulo": "",
-   "vagas": "",
-   "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
-  },
-  {
-   "id": "C-b9809494",
-   "titulo": "EJA ensino médio no Sesc Pernambuco (Piedade, Jaboatão dos Guararapes, e Caruaru) – bolsas do PCG 2027",
-   "entidade": "Sesc Pernambuco (Programa de Comprometimento e Gratuidade – PCG)",
-   "url": "https://sescpe.org.br/sobre-o-sesc/programa-de-comprometimento-e-gratuidade-pcg/",
-   "pagina_propria": true,
-   "local": "BR-PE",
-   "modalidade": "presencial",
-   "destino": {
-    "tipo": "curso",
-    "procurar": "",
-    "conta": "",
-    "frase": "",
-    "nota": ""
-   },
-   "pais": "BR",
-   "regiao": "Pernambuco",
-   "cidade": "Jaboatão dos Guararapes, Caruaru",
-   "descricao": "Educação de Jovens e Adultos (EJA), ensino médio, com aulas 100% presenciais de segunda a sexta: no Sesc Piedade (Jaboatão dos Guararapes), de manhã (8h às 12h) ou à noite (18h30 às 22h), e no Sesc Caruaru, à noite. São 330 bolsas no ano (165 por semestre).",
-   "descricao_origem": "resumo",
-   "gratuidade_comprovada": true,
-   "necessidades": [
-    "escola"
-   ],
-   "exclusivo_para": "Renda familiar por pessoa de até 2 salários mínimos (autodeclaração assinada, Anexo I do edital)",
-   "requisitos": "Ter idade a partir de 18 anos completos\nTer concluído o Ensino Fundamental\nTer concluído a Série/ano anterior a qual está concorrendo à vaga\nRenda familiar por pessoa de até 2 salários mínimos",
-   "certificado": "",
-   "certificado_comprovado": false,
-   "inscricoes_ate": "",
-   "data_por_confirmar": false,
-   "fim_evento": "",
-   "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "2026-12-15",
-   "turmas": [],
-   "em_revisao": false,
-   "aviso": "",
-   "onde_inscrever": [],
-   "verificado_em": "2026-12-09",
-   "inicio": "2027-01-18",
-   "duracao": "",
-   "matricula": "",
-   "primeiro_visto": "2026-12-09",
-   "como_me_inscrever": [
-    "A partir de 15/12/2026, vá à secretaria da escola do Sesc Piedade (Rua Goiana, s/n, Piedade, Jaboatão dos Guararapes; telefone (81) 3361-0097) ou do Sesc Caruaru (Rua Rui Limeira Rosal, Petrópolis; telefone (81) 3721-3967) e faça a inscrição; depois a secretaria encaminha você à Central de Relacionamento.",
-    "Leve a ficha de inscrição e a autodeclaração de baixa renda (Anexo I do edital) assinadas.",
-    "Acompanhe a lista dos selecionados no site do Sesc PE e no quadro de avisos da unidade e confirme a bolsa na secretaria no prazo.",
-    "As aulas começam em 18/01/2027."
-   ],
-   "antes": [],
-   "idade_minima": 18,
-   "idade_maxima": null,
-   "escolaridade": "Fundamental completo",
-   "renda": "Renda familiar de até 2 salários mínimos por pessoa",
-   "cadunico": "",
-   "turnos": [
-    "Manhã",
     "Noite"
    ],
    "internet": "",
@@ -549552,7 +549449,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -549560,7 +549457,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -549658,7 +549555,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -549700,7 +549597,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -549708,7 +549605,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -549806,7 +549703,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -549814,7 +549711,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -549912,7 +549809,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -549920,7 +549817,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -586831,7 +586728,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -586839,7 +586736,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -586927,7 +586824,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -586935,7 +586832,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -587023,7 +586920,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -587031,7 +586928,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -610402,7 +610299,7 @@
    "cidade": "Vilhena",
    "descricao": "Curso gratuito de karatê do IFRO em Vilhena, com 160 horas, de fevereiro a novembro de 2027, e certificado para quem tiver 75% de frequência e 70% de aproveitamento. Há duas turmas para a comunidade, às segundas e quartas, com 20 vagas cada: das 9h às 10h ou das 17h às 18h. Uma terceira turma, das 16h às 17h, é só para alunos da Escola Deputado Genival Nunes. As vagas vão por ordem de inscrição, sem prova. A turma só abre se 80% das vagas forem preenchidas.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
@@ -623034,7 +622931,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Araranguá), com 60 horas, de fevereiro a maio de 2027. São 40 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623101,7 +622998,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso gratuito do IFSC, à tarde, em Araranguá, com 160 horas, de fevereiro a julho de 2027. São 16 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623170,7 +623067,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Araranguá), com 40 horas, de fevereiro a julho de 2027. São 40 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "materias"
    ],
@@ -623236,7 +623133,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso gratuito do IFSC, à tarde, em Araranguá, com 40 horas, de abril a junho de 2027. São 12 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623305,7 +623202,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso gratuito do IFSC, à tarde, em Araranguá, com 160 horas, de fevereiro a dezembro de 2027. São 18 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623374,7 +623271,7 @@
    "cidade": "Gaspar",
    "descricao": "Curso gratuito do IFSC, à tarde, em Gaspar, com 160 horas, de março a outubro de 2027. São 40 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "direitos"
@@ -623443,7 +623340,7 @@
    "cidade": "São Carlos",
    "descricao": "Curso gratuito do IFSC, à tarde, em São Carlos, com 40 horas, de março a dezembro de 2027. São 20 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "mudar"
    ],
@@ -623511,7 +623408,7 @@
    "cidade": "Lages",
    "descricao": "Curso gratuito do IFSC, à tarde, em Lages, com 160 horas, de março a dezembro de 2027. São 25 vagas, por ordem de inscrição.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -623579,7 +623476,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Criciúma), com 80 horas, de fevereiro a julho de 2027. São 25 vagas, por sorteio. Há um encontro on-line ao vivo por semana, das 18h30 às 22h30.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "tecnologia",
     "profissao"
@@ -623646,7 +623543,7 @@
    "cidade": "Balneário Rincão",
    "descricao": "Curso gratuito do IFSC, à noite, em Balneário Rincão, com 160 horas, de fevereiro a julho de 2027. São 20 vagas, por sorteio. As aulas são na Escola Arroio Rincão.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "digital",
     "emprego"
@@ -623715,7 +623612,7 @@
    "cidade": "Balneário Rincão",
    "descricao": "Curso gratuito do IFSC, à noite, em Balneário Rincão, com 200 horas, de fevereiro a julho de 2027. São 20 vagas, por sorteio. As aulas são na Escola Arroio Rincão.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623784,7 +623681,7 @@
    "cidade": "Balneário Rincão",
    "descricao": "Curso gratuito do IFSC, à noite, em Balneário Rincão, com 200 horas, de fevereiro a julho de 2027. São 20 vagas, por sorteio. As aulas são na Escola Arroio Rincão.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623853,7 +623750,7 @@
    "cidade": "Florianópolis",
    "descricao": "Curso gratuito do IFSC, à noite, em Florianópolis, com 160 horas, de março a maio de 2027. São 12 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -623922,7 +623819,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Florianópolis-Continente), com 60 horas, de março a maio de 2027. São 100 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
@@ -623988,7 +623885,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Florianópolis-Continente), com 20 horas, de abril a maio de 2027. São 50 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -624055,7 +623952,7 @@
    "cidade": "Gaspar",
    "descricao": "Curso gratuito do IFSC, à tarde, em Gaspar, com 90 horas, de fevereiro a julho de 2027. São 20 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "negocio"
@@ -624124,7 +624021,7 @@
    "cidade": "",
    "descricao": "Curso gratuito do IFSC, a distância (câmpus Urupema), com 40 horas, de fevereiro a julho de 2027. São 50 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -624191,7 +624088,7 @@
    "cidade": "Urupema",
    "descricao": "Curso gratuito do IFSC, à noite, em Urupema, com 80 horas, de fevereiro a julho de 2027. São 40 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "negocio"
    ],
@@ -624259,7 +624156,7 @@
    "cidade": "Urupema",
    "descricao": "Curso gratuito do IFSC, à noite, em Urupema, com 60 horas, de fevereiro a julho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -624328,7 +624225,7 @@
    "cidade": "Urupema",
    "descricao": "Curso gratuito do IFSC, à noite, em Urupema, com 60 horas, de fevereiro a julho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "portugues"
    ],
@@ -624396,7 +624293,7 @@
    "cidade": "Canoinhas",
    "descricao": "Curso gratuito do IFSC, à noite, em Canoinhas, com 40 horas, de fevereiro a julho de 2027. São 25 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624464,7 +624361,7 @@
    "cidade": "Florianópolis",
    "descricao": "Curso gratuito do IFSC, de manhã, em Florianópolis, com 80 horas, de março a julho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624532,7 +624429,7 @@
    "cidade": "Florianópolis",
    "descricao": "Curso gratuito do IFSC, à noite, em Florianópolis, com 80 horas, de março a julho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624600,7 +624497,7 @@
    "cidade": "Garopaba",
    "descricao": "Curso gratuito do IFSC, à tarde ou à noite, em Garopaba, com 80 horas, de fevereiro a julho de 2027. São 16 vagas, por sorteio. São duas turmas: 15 vagas à tarde e 1 à noite.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624669,7 +624566,7 @@
    "cidade": "Gaspar",
    "descricao": "Curso gratuito do IFSC, à tarde, em Gaspar, com 60 horas, de fevereiro a junho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624737,7 +624634,7 @@
    "cidade": "Jaraguá do Sul",
    "descricao": "Curso gratuito do IFSC, à noite, em Jaraguá do Sul, com 60 horas, de fevereiro a julho de 2027. São 40 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "portugues"
    ],
@@ -624805,7 +624702,7 @@
    "cidade": "São Carlos",
    "descricao": "Curso gratuito do IFSC, à noite, em São Carlos, com 160 horas, de fevereiro a dezembro de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -624873,7 +624770,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso gratuito do IFSC, à noite, em São Lourenço do Oeste, com 40 horas, de março a junho de 2027. São 25 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "portugues"
    ],
@@ -624941,7 +624838,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso gratuito do IFSC, à noite, em São Lourenço do Oeste, com 40 horas, de março a junho de 2027. São 7 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "portugues"
    ],
@@ -625009,7 +624906,7 @@
    "cidade": "São Miguel do Oeste",
    "descricao": "Curso gratuito do IFSC, à noite, em São Miguel do Oeste, com 40 horas, de fevereiro a julho de 2027. São 30 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -625077,7 +624974,7 @@
    "cidade": "Urupema",
    "descricao": "Curso gratuito do IFSC, à tarde, em Urupema, com 60 horas, de fevereiro a julho de 2027. São 25 vagas, por sorteio.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "linguas"
    ],
@@ -625145,7 +625042,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso técnico gratuito do IFSC de Araranguá para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 32 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625214,7 +625111,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso técnico gratuito do IFSC de Araranguá para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 32 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625283,7 +625180,7 @@
    "cidade": "Araranguá",
    "descricao": "Curso técnico gratuito do IFSC de Araranguá para quem já terminou o ensino médio, à noite. Dura 3 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625352,7 +625249,7 @@
    "cidade": "Caçador",
    "descricao": "Curso técnico gratuito do IFSC de Caçador para quem já terminou o ensino médio, à noite. Dura 2 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625421,7 +625318,7 @@
    "cidade": "Chapecó",
    "descricao": "Curso técnico gratuito do IFSC de Chapecó para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625490,7 +625387,7 @@
    "cidade": "Chapecó",
    "descricao": "Curso técnico gratuito do IFSC de Chapecó para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625559,7 +625456,7 @@
    "cidade": "Chapecó",
    "descricao": "Curso técnico gratuito do IFSC de Chapecó para quem já terminou o ensino médio. Dura 3 semestres e tem 40 vagas, por ordem de inscrição. É semipresencial, com aula presencial três vezes por semana, à noite. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625628,7 +625525,7 @@
    "cidade": "Criciúma",
    "descricao": "Curso técnico gratuito do IFSC de Criciúma para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 45 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625697,7 +625594,7 @@
    "cidade": "Criciúma",
    "descricao": "Curso técnico gratuito do IFSC de Criciúma para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 45 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625766,7 +625663,7 @@
    "cidade": "",
    "descricao": "Curso técnico gratuito do IFSC de Criciúma para quem já terminou o ensino médio. Dura 3 semestres e tem 80 vagas, por ordem de inscrição. É a distância. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625833,7 +625730,7 @@
    "cidade": "Lages",
    "descricao": "Curso técnico gratuito do IFSC de Lages para quem já terminou o ensino médio, à noite. Dura 2 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625902,7 +625799,7 @@
    "cidade": "Lages",
    "descricao": "Curso técnico gratuito do IFSC de Lages para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -625971,7 +625868,7 @@
    "cidade": "Lages",
    "descricao": "Curso técnico gratuito do IFSC de Lages para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -626040,7 +625937,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso técnico gratuito do IFSC de São Lourenço do Oeste para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -626109,7 +626006,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso técnico gratuito do IFSC de São Lourenço do Oeste para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -626178,7 +626075,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso técnico gratuito do IFSC de São Lourenço do Oeste para quem já terminou o ensino médio, à noite. Dura 4 semestres e tem 40 vagas, por ordem de inscrição. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -626247,7 +626144,7 @@
    "cidade": "São Lourenço do Oeste",
    "descricao": "Curso técnico gratuito do IFSC de São Lourenço do Oeste para quem já terminou o ensino médio. Dura 2 semestres e tem 35 vagas, por ordem de inscrição. É semipresencial, com aula presencial na quinta-feira à noite. Metade das vagas é para quem estudou em escola pública.",
    "descricao_origem": "resumo",
-   "gratuidade_comprovada": false,
+   "gratuidade_comprovada": true,
    "necessidades": [
     "profissao",
     "emprego"
@@ -626371,7 +626268,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -626379,7 +626276,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -626478,7 +626375,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -626486,7 +626383,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -626584,7 +626481,7 @@
      "telefone": "(88)99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -626592,7 +626489,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -626691,7 +626588,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -626699,7 +626596,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -636909,7 +636806,7 @@
    "abertura": "",
    "turmas": [],
    "em_revisao": false,
-   "aviso": "Curso para quem trabalha ou quer trabalhar na saúde; confira o público-alvo.",
+   "aviso": "O público-alvo deste curso, segundo a UNA-SUS, são profissionais da área da saúde (incluindo agentes comunitários de saúde e agentes de endemias) e estudantes da área de saúde.",
    "onde_inscrever": [],
    "verificado_em": "2026-12-18",
    "inicio": "",
@@ -653350,7 +653247,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -653358,7 +653255,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "20h/aula",
    "matricula": "",
@@ -653458,7 +653355,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-22",
+     "verificado_em": "2026-12-23",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -653466,7 +653363,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-23",
    "inicio": "",
    "duracao": "20h/aula",
    "matricula": "",

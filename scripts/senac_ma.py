@@ -285,6 +285,20 @@ inscrição, "local_inscricao" e "frase_local_inscricao" (o texto exato onde o l
 
 # ------------------------------------------------------------------ documento
 
+def modalidade_da_turma(t):
+    """«tipo de ação» da linha da turma na tabela (código da turma | carga | vagas | PRESENCIAL/EAD/SEMIPRESENCIAL),
+    lido na frase copiada do documento. Devolve presencial, online, misto ou ''."""
+    cod = (t.get("codigo") or "").strip()
+    frase = t.get("frase") or ""
+    if not cod:
+        return ""
+    m = re.search(re.escape(cod) + r"\s*\|[^|]*\|[^|]*\|\s*(semi-?presencial|presencial|ead|a dist[âa]ncia)", frase, re.I)
+    if not m:
+        return ""
+    v = m.group(1).lower()
+    return "misto" if v.startswith("semi") else "presencial" if v == "presencial" else "online"
+
+
 MARCA_OCR = "[texto lido por OCR de um PDF digitalizado]"
 
 
@@ -1812,10 +1826,13 @@ def correr(fonte):
                     "ID": id_curso(fonte["lista"], titulo), "Estado": "Novo", "Título": titulo[:200],
                     "Entidade": fonte["entidade"], "Link": fonte["lista"], "Página do curso": pagina,
                     "Local": fonte["local"],
-                    # 15/12/2026 (auditoria de 13/12): edital «na modalidade semipresencial» → misto, não presencial
-                    "Modalidade": "misto" if re.search(r"semipresencial|semi-presencial", f"{e.get('title') or ''} {texto[:3000]}", re.I) else "presencial",
+                    # 15/12/2026 (auditoria de 13/12): edital «na modalidade semipresencial» → misto, não presencial.
+                    # 23/12/2026: na tabela com «tipo de ação» por turma (SENAI AM: «APP.ALE.056 | 40h | 20 |
+                    # PRESENCIAL»), vale a da turma; antes todos os 65 cursos da Chamada 01/2027 ficaram «misto», sem
+                    # cidade, porque a Chamada fala de cursos semipresenciais
+                    "Modalidade": modalidade_da_turma(t) or ("misto" if re.search(r"semipresencial|semi-presencial", f"{e.get('title') or ''} {texto[:3000]}", re.I) else "presencial"),
                     "País": "BR", "Região": fonte["regiao"],
-                    "Cidade": "", "Descrição": "", "Necessidades": necessidades("", titulo),
+                    "Cidade": t.get("cidade") if modalidade_da_turma(t) in ("presencial", "misto") and t.get("cidade") else "", "Descrição": "", "Necessidades": necessidades("", titulo),
                     "Perfis": ", ".join(perfis_da_frase(edital["reserva"])) or "todos",
                     "Condição de acesso": "", "Requisitos": requisito_fixo, "Certificado": "desconhecido", "Inscrições até": "",
                     "Início": "", "Duração": (f"{t['carga_horaria']} horas" if re.fullmatch(r"\d+(?:[.,]\d+)?", str(t.get("carga_horaria") or "").strip()) else str(t.get("carga_horaria") or "")), "Link verificado": "SIM",

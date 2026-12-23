@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270312-475649762@cursos-gratuitos
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Último dia de inscrição: Planejamento de Design Digital
+DESCRIPTION:Senac Lapa Scipião\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-planejamento-de-design-digital#turma-9900393379
+URL:https://www.sp.senac.br/cursos-livres/curso-de-planejamento-de-design-digital#turma-9900393379
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Planejamento de Design Digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270119-273891702@cursos-gratuitos
+UID:20270119-1505520882@cursos-gratuitos
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Último dia de inscrição: Pré-vestibular gratuito
-DESCRIPTION:Londrina. Inscreva-se até hoje. Confirme na página oficial: https://www.parana.pr.gov.br/aen/Noticia/UEL-abre-inscricoes-para-450-vagas-do-curso-especial-pre-vestibular-gratuito
-URL:https://www.parana.pr.gov.br/aen/Noticia/UEL-abre-inscricoes-para-450-vagas-do-curso-especial-pre-vestibular-gratuito
+DESCRIPTION:Londrina. Inscreva-se até hoje. Confirme na página oficial: https://sites.uel.br/sebec/
+URL:https://sites.uel.br/sebec/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

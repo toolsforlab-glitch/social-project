@@ -493,7 +493,7 @@
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -792,6 +792,14 @@
    "precisa_do_responsavel": true,
    "feito": "",
    "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
+  },
+  {
+   "data": "2026-12-24",
+   "titulo": "IF Baiano Prosel 2027: criar os técnicos subsequentes EaD de Itaberaba, Teixeira de Freitas e Ibirataia/Gandu/Uruçuca",
+   "tarefa": "A notícia do IF Baiano de 22/12/2026 (https://ifbaiano.edu.br/portal/prosel-2027-inscricoes-abertas-para-mais-de-25-mil-vagas-em-cursos-tecnicos-subsequentes/) dá seleção por ordem de inscrição. Ler no Chrome as páginas https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/, https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-teixeira-de-freitas-dezembro-2026/ e https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/ e criar um curso por linha (curso e polo, M8), com a frase da LDB (F6). Pendência de origem: linha 236.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
   }
  ]
 }

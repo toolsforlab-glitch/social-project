@@ -16,7 +16,7 @@ import time
 # horário de Brasília (UTC-3, sem horário de verão desde 2019): a data e a hora da última atualização aparecem no site
 BRASILIA = datetime.timezone(datetime.timedelta(hours=-3))
 
-from base import DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
+from base import separar_indicado, DESCRICAO_PAGINA, Base, gratuidade_comprovada, carregar_config, comprovado, curso_no_site, formato_curto, formato_curto_valido, etiqueta_idade, etiqueta_publico, etiquetas_acessibilidade, registar_pendencia, sim, visivel
 from comum import caminho, gravar_json
 import janela
 import paginas_guias
@@ -868,7 +868,8 @@ def exportar_dados(base, cfg, atualizado=None):
             "descricao": r.get("Descrição", ""), "descricao_origem": origem_descricao(r),
             # sem frase da página que diga que não há custo: o site mostra «Gratuidade por confirmar»
             "gratuidade_comprovada": gratuidade_comprovada(r), "necessidades": lista(r.get("Necessidades")),
-            "exclusivo_para": r.get("Condição de acesso", ""), "requisitos": r.get("Requisitos", ""),
+            "exclusivo_para": r.get("Condição de acesso", ""), "requisitos": separar_indicado(r.get("Requisitos", ""))[0],
+            "indicado_para": separar_indicado(r.get("Requisitos", ""))[1],
             # o certificado só aparece com prova (frase da página, ou GPT conferido por código) ou revisto por pessoa
             "certificado": r.get("Certificado", "") if comprovado(r, "certificado") else "",
             "certificado_comprovado": comprovado(r, "certificado"),

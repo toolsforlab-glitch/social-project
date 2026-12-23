@@ -131,8 +131,20 @@ class Base:
                 del self.dados[aba][n - 1]
             return
         folha = self.folha.worksheet(aba)
-        for n in linhas:
-            folha.delete_rows(n)
+        # blocos de linhas seguidas num só pedido (23/12/2026: 5 mil linhas repetidas das turmas da Firjan SENAI; uma
+        # chamada por linha passava o limite de escritas da API do Google)
+        blocos, ini, fim = [], linhas[0], linhas[0]
+        for n in linhas[1:]:
+            if n == ini - 1:
+                ini = n
+            else:
+                blocos.append((ini, fim))
+                ini = fim = n
+        blocos.append((ini, fim))
+        for i in range(0, len(blocos), 100):
+            self.folha.batch_update({"requests": [
+                {"deleteDimension": {"range": {"sheetId": folha.id, "dimension": "ROWS", "startIndex": a - 1, "endIndex": b}}}
+                for a, b in blocos[i:i + 100]]})
         self._cache.pop(aba, None)
 
     def criar_aba(self, aba, cabecalho):
@@ -550,6 +562,23 @@ def certificado_da_frase(valor, frase):
                                                  r"(direito\s+a\s+)?certificad|sem\s+certificad", frase, re.I):
         return "sem certificado"
     return ""
+
+
+_INDICADO = re.compile(r"(?:Perfil profissional\s+)?Este curso é (?:indicado )?para\s[^.]*(?:\.|$)", re.I)
+
+
+def separar_indicado(texto):
+    """«Este curso é para estudantes e profissionais da área…» (perfil do curso no Senac SP, separado dos
+    pré-requisitos) não é exigência: sai dos requisitos e aparece como «Indicado para, segundo a instituição»
+    (decisão do responsável de 23/12/2026, depois da auditoria do ChatGPT de 22/12 ler o de Jornalismo Esportivo como
+    E4). Devolve (requisitos sem a frase, frase)."""
+    texto = texto or ""
+    m = _INDICADO.search(texto)
+    if not m:
+        return texto, ""
+    resto = (texto[:m.start()] + texto[m.end():]).strip()
+    resto = re.sub(r"[ \t]+\n|\n{2,}", "\n", re.sub(r"[ \t]{2,}", " ", resto)).strip()
+    return resto, m.group(0).strip()
 
 
 def gratuidade_comprovada(r):

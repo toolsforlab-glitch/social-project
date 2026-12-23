@@ -1875,6 +1875,8 @@
       frasesAcess.forEach(function (f) { condicoes.push("Sobre acessibilidade, a fonte diz: “" + esc(f.replace(/[.\s]+$/, "")) + "”"); });
       if (c.ajuda && c.ajuda_rotulo) condicoes.push("Sobre a ajuda, a fonte diz: “" + esc(String(c.ajuda).replace(/\s*;;\s*/g, "; ").replace(/[.;\s]+$/, "")) + "”");
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
+      // perfil do curso, não exigência (23/12/2026; base.separar_indicado e cartao_curso.py)
+      if (c.indicado_para) condicoes.push("Indicado para, segundo a instituição: “" + esc(c.indicado_para.replace(/^(Perfil profissional\s+)?Este curso é (indicado )?para\s+/i, "").replace(/[.\s]+$/, "")) + "”");
       // com turmas, os documentos são os de cada turma
       var levarCurso = c.documentos && !temTurmas ? levarHtml(c.documentos) : "";
       // Atenção (6/12/2026): as páginas fixas de cada curso usam uma cópia deste cartão em scripts/cartao_curso.py;
@@ -1977,6 +1979,8 @@
       var condicoes = [];
       (c.etiquetas || []).forEach(function (e) { condicoes.push("Sobre as vagas, a fonte diz: “" + esc(e.frase.replace(/[.\s]+$/, "")) + "”"); });
       if (c.gratuidade_comprovada === false) condicoes.push(GRATUIDADE_AVISO);
+      // perfil do curso, não exigência (23/12/2026; base.separar_indicado e cartao_curso.py)
+      if (c.indicado_para) condicoes.push("Indicado para, segundo a instituição: “" + esc(c.indicado_para.replace(/^(Perfil profissional\s+)?Este curso é (indicado )?para\s+/i, "").replace(/[.\s]+$/, "")) + "”");
       var cidadeComum = comuns(function (x) { return x.cidade || ""; });
       // título (29/11/2026, a pedido do responsável): diz o que é o curso. O nome-base tira do título as partes que
       // repetem a entidade ou o programa («SENAI Betim», «Programa Autonomia e Renda Petrobras») e o turno entre

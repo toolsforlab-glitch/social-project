@@ -315,8 +315,21 @@ def main():
             ocultos.add(chave(r.get("Título", "")))
         else:
             cursos.setdefault(chave(r.get("Título", "")), r["ID"].strip())
-    existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA)
-                  if (t.get("Link da turma") or "").startswith(SITE + "/sites/default/files/")}
+    # os PDFs estão em firjansenai.com.br, sem «www»: até 23/12/2026 o filtro só aceitava SITE (com «www»), nenhuma
+    # turma contava como já existente e cada leitura acrescentava todas de novo (5.031 linhas repetidas; a página de
+    # Assistente de Operações em Logística mostrava 434 turmas, eram 31). As repetidas saem aqui: fica a mais recente.
+    def da_firjan(t):
+        return re.match(r"https://(www\.)?firjansenai\.com\.br/sites/default/files/", (t.get("Link da turma") or "").strip())
+    por_link = {}
+    for t in base.tabela(ABA):
+        if da_firjan(t):
+            por_link.setdefault(t["Link da turma"].strip(), []).append(t)
+    repetidas = [t["_linha"] for lst in por_link.values() if len(lst) > 1
+                 for t in sorted(lst, key=lambda t: ((t.get("Última verificação") or ""), t["_linha"]))[:-1]]
+    if repetidas:
+        print(f"Turmas repetidas removidas: {len(repetidas)}")
+        base.remover_linhas(ABA, repetidas)
+    existentes = {t["Link da turma"].strip(): t for t in base.tabela(ABA) if da_firjan(t)}
     novas, alteracoes, historico, cursos_novos, vistos = [], [], [], [], set()
     renomeadas = {}  # link antigo (nome cortado) -> nome inteiro
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}

@@ -194,9 +194,11 @@ def sem_ancora(u):
     return str(u or "").split("#")[0]
 
 
-def turma_html(t, c):
-    linhas = [f"<strong>{e(t.get('unidade') or (t.get('local') or {}).get('nome') or '')}</strong>"
-              + (f" ({e(t['cidade'])})" if t.get("cidade") else "")]
+def turma_html(t, c, omitir=()):
+    """omitir: blocos iguais em todas as turmas, mostrados uma vez antes da lista (cursos com muitas turmas)."""
+    linhas = [] if "unidade" in omitir else [
+        f"<strong>{e(t.get('unidade') or (t.get('local') or {}).get('nome') or '')}</strong>"
+        + (f" ({e(t['cidade'])})" if t.get("cidade") else "")]
     dias = t.get("dias") or ""
     if re.match(r"^\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*(a|até|-)\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*$", dias, re.I) and t.get("inicio"):
         dias = ""
@@ -215,20 +217,20 @@ def turma_html(t, c):
     else:
         linhas.append('<span class="prazo">Inscrições abertas. O prazo não está indicado: inscreva-se antes do início da turma</span>')
     det, tipos = [], []
-    if t.get("info"):
+    if t.get("info") and "info" not in omitir:
         det.append(e(t["info"]))
     if t.get("inscricao") == "online":
         linhas.append("Inscrição pela internet." if t.get("info") else "Aulas on-line ao vivo. Inscrição pela internet.")
-    if t.get("inscricao") == "presencial":
+    if t.get("inscricao") == "presencial" and "presencial" not in omitir:
         linhas.append("Inscrição presencial" + (f" em: {e(t['local_texto'])}{mapa_html(t['local_texto'], c.get('local'))}"
                                                 if t.get("local_texto") else " na unidade"))
     if t.get("inscricao") != "pagina" and t.get("telefone"):
         det.append("Dúvidas: " + e(t["telefone"]))
         tipos.append("telefone")
     reqs = requisitos_de(c, t)
-    if reqs:
+    if reqs and "requisitos" not in omitir:
         linhas.append(requisitos_html(reqs))
-    if t.get("documentos"):
+    if t.get("documentos") and "documentos" not in omitir:
         det.append(levar_html(t["documentos"]))
         tipos.insert(len(tipos) - 1 if "telefone" in tipos else len(tipos), "documentos")
     u = None if (t.get("inscricao") == "presencial" and t.get("local_texto")) else t.get("local")
@@ -248,13 +250,79 @@ def turma_html(t, c):
                       + (f" <span>({e(rot)})</span>" if rot else "") + "</summary>" + "<br>".join(det) + "</details>")
     if str(t.get("link") or "").startswith("http"):
         rotulo, nota = destino_botao(t.get("destino"), True, t.get("inscricao"))
-        if nota:
+        if nota and "nota" not in omitir:
             linhas.append(f'<span class="guia-link">{nota}</span>')
         linhas.append(f'<a class="botao acao" href="{e(t["link"])}" rel="noopener">{e(rotulo)}</a>')
     s = "<br>".join(linhas)
     s = re.sub(r'<br>(<details|<div class="requisitos")', r"\1", s)
     s = re.sub(r'(</details>|</ul></div>)<br>', r"\1", s)
     return f"<li>{s}</li>"
+
+
+# Cursos com muitas turmas (auditoria do ChatGPT de 22/12/2026: Firjan SENAI com 434 e 294 turmas passava de 500 KB;
+# decisão do responsável de 23/12/2026): os requisitos, o que levar e a nota do botão iguais em todas as turmas aparecem
+# uma vez antes da lista, e as turmas ficam agrupadas por cidade, cada cidade numa caixa que se abre.
+MUITAS_TURMAS = 40
+
+
+def blocos_comuns(turmas, c):
+    omitir, partes = [], []
+    reqs = [tuple(requisitos_de(c, t)) for t in turmas]
+    if reqs and reqs[0] and all(r == reqs[0] for r in reqs):
+        omitir.append("requisitos")
+        partes.append(requisitos_html(list(reqs[0])))
+    docs = [t.get("documentos") or "" for t in turmas]
+    if docs[0] and all(d == docs[0] for d in docs):
+        omitir.append("documentos")
+        partes.append(levar_html(docs[0]))
+    notas = [destino_botao(t.get("destino"), True, t.get("inscricao"))[1] if str(t.get("link") or "").startswith("http") else ""
+             for t in turmas]
+    if notas[0] and all(n == notas[0] for n in notas):
+        omitir.append("nota")
+        partes.append(f'<p class="guia-link">{notas[0]}</p>')
+    if not partes:
+        return (), ""
+    return tuple(omitir), ('<div class="turmas-comum"><p class="onde-titulo">Para todas as turmas</p>' + "".join(partes) + "</div>")
+
+
+def _comum_da_unidade(ts, c):
+    """Linhas iguais em todas as turmas da mesma unidade (inscrição presencial, informação): uma vez por unidade."""
+    omitir, partes = [], []
+    t0 = ts[0]
+    if t0.get("inscricao") == "presencial" and all(t.get("inscricao") == "presencial" and t.get("local_texto") == t0.get("local_texto") for t in ts):
+        omitir.append("presencial")
+        partes.append("Inscrição presencial" + (f" em: {e(t0['local_texto'])}{mapa_html(t0['local_texto'], c.get('local'))}"
+                                                 if t0.get("local_texto") else " na unidade"))
+    if t0.get("info") and all(t.get("info") == t0.get("info") for t in ts):
+        omitir.append("info")
+        partes.append(e(t0["info"]))
+    html_ = ("<p class=\"turmas-unidade\">" + "<br>".join(partes) + "</p>") if partes else ""
+    reqs = [tuple(requisitos_de(c, t)) for t in ts]
+    if reqs[0] and all(r == reqs[0] for r in reqs):
+        omitir.append("requisitos")
+        html_ += requisitos_html(list(reqs[0]))
+    return omitir, html_
+
+
+def turmas_por_cidade(grupo, c, nome, omitir):
+    cidades = {}
+    for t in grupo:
+        cidades.setdefault(t.get("cidade") or "Outras", []).append(t)
+    caixas = []
+    for cidade, ts in sorted(cidades.items(), key=lambda x: (-len(x[1]), x[0])):
+        unidades = {}
+        for t in ts:
+            unidades.setdefault(t.get("unidade") or "", []).append(t)
+        miolo = []
+        for un, tu in unidades.items():
+            om, cab = _comum_da_unidade(tu, c) if len(tu) > 1 else ([], "")
+            miolo.append((f'<p class="turmas-unidade-nome"><strong>{e(un)}</strong></p>' if un else "")
+                         + cab + "<ul>" + "".join(turma_html(t, c, tuple(omitir) + tuple(om) + (("unidade",) if un else ()))
+                                                  for t in tu) + "</ul>")
+        caixas.append(f'<details class="turmas-cidade"><summary>{e(cidade)} ({len(ts)} '
+                      + ("turma" if len(ts) == 1 else "turmas") + ')</summary>' + "".join(miolo) + "</details>")
+    return (f'<div class="onde turmas"><p class="onde-titulo">{nome} ({len(grupo)}, em {len(cidades)} '
+            + ("cidade" if len(cidades) == 1 else "cidades") + ')</p>' + "".join(caixas) + "</div>")
 
 
 def cartao(c, turmas, cidades, lugar):
@@ -307,6 +375,8 @@ def cartao(c, turmas, cidades, lugar):
         condicoes.append(f"Sobre a ajuda, a fonte diz: “{e(re.sub(r'[.;\s]+$', '', re.sub(r'\s*;;\s*', '; ', c['ajuda'])))}”")
     if c.get("gratuidade_comprovada") is False:
         condicoes.append(GRATUIDADE_AVISO)
+    if c.get("indicado_para"):  # perfil do curso, não exigência (23/12/2026; base.separar_indicado)
+        condicoes.append(f"Indicado para, segundo a instituição: “{e(re.sub(r'^(Perfil profissional\s+)?Este curso é (indicado )?para\s+', '', c['indicado_para']).rstrip('. '))}”")
     desc = ('<p class="descricao">' + ("" if c.get("descricao_origem") == "pagina" else '<span class="rotulo">Em resumo:</span> ')
             + e(c["descricao"]) + "</p>") if c.get("descricao") else ""
     vagas = ('<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>' if c.get("vagas") == "sorteio"
@@ -354,8 +424,14 @@ def cartao(c, turmas, cidades, lugar):
         # 8/12/2026 (auditoria): turmas só por abrir não são «com inscrições abertas»
         abertas_ja = [t for t in turmas if not t.get("por_abrir")]
         por_abrir = [t for t in turmas if t.get("por_abrir")]
+        omitir, comum = blocos_comuns(turmas, c) if len(turmas) > MUITAS_TURMAS else ((), "")
+        corpo.append(comum)
         for grupo, nome in ((abertas_ja, "Turmas com inscrições abertas"), (por_abrir, "Turmas com inscrições a abrir")):
-            if grupo:
+            if not grupo:
+                continue
+            if len(turmas) > MUITAS_TURMAS:
+                corpo.append(turmas_por_cidade(grupo, c, nome, omitir))
+            else:
                 corpo.append(f'<div class="onde turmas"><p class="onde-titulo">{nome}</p><ul>'
                              + "".join(turma_html(t, c) for t in grupo) + "</ul></div>")
         if not any(sem_ancora(t.get("link")) == sem_ancora(c.get("url")) for t in turmas) and str(c.get("url") or "").startswith("http"):

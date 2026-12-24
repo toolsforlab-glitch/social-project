@@ -70,15 +70,19 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
         por_degrau.setdefault(c["_degrau"], []).append(c)
     for nome, num, sub in DEGRAUS:
         v = por_degrau.get(nome, [])
+        # cada etapa numa seção; as três ligadas por uma linha vertical, como uma escada (pedido do responsável,
+        # 24/12/2026: a borda do último curso colava no título da etapa seguinte e parecia uma régua solta)
         rotulo = (f'<span class="degrau-num">{num}</span> ' if num else "") + e(nome)
         if not v:
             if num:
-                partes.append(f'<h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. Nenhum curso nesta etapa agora.</p>\n')
+                partes.append(f'<section class="degrau vazio"><h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. '
+                              f'Nenhum curso nesta etapa agora.</p></section>\n')
             continue
         v = sorted(v, key=lambda c: (pl.prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))
-        partes.append(f'<h3>{rotulo} ({len(v)})</h3>\n<p class="meta">{e(sub)}.</p>\n')
+        classe = "degrau" if num else "degrau sem-num"
+        partes.append(f'<section class="{classe}"><h3>{rotulo} ({len(v)})</h3>\n<p class="meta">{e(sub)}.</p>\n')
         if not agrupar_cidade or len(v) <= 10:
-            partes.append(ul(item(c, hoje, onde) for c in v))
+            partes.append(ul(item(c, hoje, onde) for c in v) + "</section>\n")
             continue
         grupos = {}
         for c in v:
@@ -89,6 +93,7 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
             if len(g) > POR_CIDADE:
                 partes.append(f"<details><summary>Ver mais {len(g) - POR_CIDADE} cursos em {e(cid)}</summary>\n"
                               + ul(item(c, hoje, onde) for c in g[POR_CIDADE:]) + "</details>\n")
+        partes.append("</section>\n")
     return "".join(partes) + pl.secao_em_breve(futuros, onde)
 
 

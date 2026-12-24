@@ -709,5 +709,15 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 
 /* Páginas de área profissional (regra M37, prévia de 24/12/2026) */
 .aviso-area { background: var(--anil-claro); border-radius: var(--raio); padding: .75rem 1rem; }
-.degrau-num { display: inline-flex; align-items: center; justify-content: center; width: 1.8rem; height: 1.8rem;
-  border-radius: 50%; background: var(--anil); color: var(--cal); font-size: 1rem; margin-right: .3rem; }
+/* etapas das páginas de área como uma escada (24/12/2026): número à esquerda, linha vertical a ligar as etapas */
+.degrau { position: relative; padding-left: 2.9rem; margin-top: 1.6rem; }
+.degrau::before { content: ""; position: absolute; left: .89rem; top: 2.1rem; bottom: -1.6rem; border-left: 2px solid #c5cbe0; }
+.degrau:has(+ :not(.degrau))::before, .degrau:last-child::before, .degrau.sem-num::before { display: none; }
+.degrau > h3 { margin: 0 0 .2rem; padding-top: .15rem; }
+.degrau-num { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--anil); color: var(--cal); font-size: 1rem; }
+.degrau .lista > .curso:first-child { padding-top: .8rem; }
+.degrau .lista > .curso:last-child { border-bottom: 0; padding-bottom: .4rem; }
+.degrau.vazio .degrau-num { background: #c5cbe0; color: var(--anil-escuro); }
+.degrau.vazio > h3 { color: var(--tinta-suave); }
+.degrau.vazio > .meta { margin: 0; }

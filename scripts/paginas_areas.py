@@ -12,6 +12,8 @@ import html
 import os
 import re
 
+import json
+
 import janela
 import paginas_lugar as pl
 
@@ -104,6 +106,17 @@ def melhores_online(lista, n=MAX_ONLINE):
     return out
 
 
+REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_areas.json")
+
+
+def ler_registo():
+    try:
+        with open(REGISTO, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {"cidades": {}}
+
+
 def gerar(cursos, areas, cfg, montar, docs):
     """cursos: os de cursos.json; areas: id → {assunto, tambem, eixo, degrau}. Devolve os ficheiros gravados."""
     hoje = janela.hoje()
@@ -129,6 +142,12 @@ def gerar(cursos, areas, cfg, montar, docs):
     for c in online:
         for a in assuntos_do(c, areas):
             online_area.setdefault(a, []).append(c)
+    # página de área de cidade não sai do ar (pedido do responsável, 24/12/2026): a cidade que um dia teve 3 cursos
+    # na área fica no registo; quando tiver menos, a página diz isso e leva aos cursos on-line e às cidades perto
+    registo = ler_registo()
+    for (a, uf, cidade), lista in por_area_cid.items():
+        if len(lista) >= MIN_CIDADE and a in ca.ASSUNTOS:
+            registo["cidades"].setdefault(f"{a}|{uf}|{cidade}", hoje)
     gravados = []
     aviso = ('<p class="aviso-area">Os cursos estão em ordem, do mais curto ao mais longo. Essa ordem é uma sugestão do '
              'Estudar de Graça, não da instituição. Antes de se inscrever, confira os requisitos na página oficial.</p>\n')
@@ -154,7 +173,7 @@ def gerar(cursos, areas, cfg, montar, docs):
         v = melhores_online([c for c in online_area.get(a, []) if not janela.so_por_abrir(c, hoje)])
         if not v:
             return ""
-        return ("<h2>Também dá para fazer de casa, on-line</h2>\n<p class=\"meta\">Precisa de internet. Confira na página "
+        return ("<h2 id=\"online\">Também dá para fazer de casa, on-line</h2>\n<p class=\"meta\">Precisa de internet. Confira na página "
                 "do curso se funciona no celular.</p>\n" + ul(item(c, hoje, "online") for c in v))
 
     def gravar(ficheiro, titulo, descricao, conteudo):
@@ -193,14 +212,29 @@ def gerar(cursos, areas, cfg, montar, docs):
                    f"{titulo}: presenciais por etapa, on-line e cursos que ajudam a se destacar, com o link oficial.",
                    cab + corpo)
         # cidades com 3 cursos ou mais na área
-        for (aa, uf, cidade), lista in por_area_cid.items():
-            if aa != a or len(lista) < MIN_CIDADE:
+        cidades_a = sorted({tuple(k.split("|", 2)[1:]) for k in registo["cidades"] if k.split("|", 1)[0] == a})
+        for uf, cidade in cidades_a:
+            if uf not in estados:
                 continue
+            lista = por_area_cid.get((a, uf, cidade), [])
             sigla = uf[3:]
             titulo = f"Cursos gratuitos de {a.lower()} em {cidade} ({sigla})"
             cab = (f"<h1>{e(titulo)}</h1>\n<p>{e(a)} faz parte do eixo {e(eixo)}, na organização dos cursos "
                    f"profissionais do MEC.</p>\n")
-            corpo = aviso + f"<h2>Na sua área, em {e(cidade)}</h2>\n" + bloco_degraus(lista, hoje, uf)
+            area_uf = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html"
+            if len(lista) >= MIN_CIDADE:
+                corpo = aviso + f"<h2>Na sua área, em {e(cidade)}</h2>\n" + bloco_degraus(lista, hoje, uf)
+            else:
+                abertos = [c for c in lista if not janela.so_por_abrir(c, hoje)]
+                agora = (f"há só {len(abertos)} curso{'s' if len(abertos) > 1 else ''} presencia"
+                         f"{'is' if len(abertos) > 1 else 'l'} de {e(a.lower())} com inscrições abertas em {e(cidade)}"
+                         if abertos else f"não há curso presencial de {e(a.lower())} com inscrições abertas em {e(cidade)}")
+                corpo = (f'<p class="aviso-area">Neste momento {agora}. As inscrições abrem várias vezes por ano e esta '
+                         f'página é atualizada todos os dias. Enquanto isso, veja os <a href="#online">cursos on-line</a>, '
+                         f'os <a href="#perto">cursos em cidades perto</a> ou <a href="{area_uf}">{e(a.lower())} em todo o '
+                         f'estado</a>.</p>\n')
+                if lista:
+                    corpo += f"<h2>Na sua área, em {e(cidade)}</h2>\n" + bloco_degraus(lista, hoje, uf)
             corpo += bloco_online(a)
             centro = pl.coordenadas(uf, cidade)
             if centro:
@@ -221,7 +255,7 @@ def gerar(cursos, areas, cfg, montar, docs):
                 if outras:
                     vista = [x for x in outras if x[0] <= RAIO_VISTA] or outras[:3]
                     resto = outras[len(vista):]
-                    corpo += (f"<h2>Em outras cidades {e(pl.de(estados[uf]))}, da mais perto à mais longe</h2>\n"
+                    corpo += (f"<h2 id=\"perto\">Em outras cidades {e(pl.de(estados[uf]))}, da mais perto à mais longe</h2>\n"
                               f'<p class="meta">Distâncias em linha reta a partir de {e(cidade)}: o caminho de verdade, '
                               f'por estrada ou de barco, costuma ser maior.</p>\n'
                               + ul(item_longe(km, c2, cidade, c, hoje, uf) for km, c2, c in vista[:12]))
@@ -231,12 +265,19 @@ def gerar(cursos, areas, cfg, montar, docs):
                                   + ul(item_longe(km, c2, cidade, c, hoje, uf) for km, c2, c in resto[:40]) + "</details>\n")
             corpo += destacar(a, uf, cidade, {id(c) for c in lista})
             pag_cidade = f"{pl.PREFIXO}{pl.slug(cidade)}-{sigla.lower()}.html"
-            corpo += (f'<p class="nota-pagina"><a href="{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html">{e(a)} '
+            corpo += (f'<p class="nota-pagina"><a href="{area_uf}">{e(a)} '
                       f'em todo o estado</a>' + (f' · <a href="{pag_cidade}">Todos os cursos gratuitos em {e(cidade)}</a>'
                                                  if os.path.exists(os.path.join(docs, pag_cidade)) else "") + '</p>\n')
+            # o aviso só leva a blocos que existem nesta página
+            if 'id="perto"' not in corpo:
+                corpo = re.sub(r', os <a href="#perto">cursos em cidades perto</a>', "", corpo)
+            if 'id="online"' not in corpo:
+                corpo = re.sub(r'veja os <a href="#online">cursos on-line</a>(, | ou )', "veja ", corpo)
             gravar(f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla.lower()}.html", f"{titulo} | {nome_site}",
                    f"{titulo}: presenciais por etapa, on-line, outras cidades perto e cursos que ajudam a se destacar.",
                    cab + corpo)
     for c in ativos:
         c.pop("_degrau", None)
+    with open(REGISTO, "w", encoding="utf-8") as f:
+        json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
     return gravados

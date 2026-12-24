@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270114-124811462@cursos-gratuitos
-DTSTAMP:20270114T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:20270117-124811462@cursos-gratuitos
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 SUMMARY:Último dia de inscrição: Costurinhas: ajustes
 DESCRIPTION:Senac Santos\, Santos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-costurinhas-ajustes#turma-9900395197
 URL:https://www.sp.senac.br/cursos-livres/curso-de-costurinhas-ajustes#turma-9900395197

@@ -706,3 +706,8 @@ main details[open] > summary::before { --ic: var(--i-menos); }
    palavra WhatsApp, que continua escrita; decorativo (alt vazio). */
 .logo-whatsapp { width: 1.15em; height: 1.15em; vertical-align: -.22em; margin-right: .4em; }
 @media print { .logo-whatsapp { display: none; } }
+
+/* Páginas de área profissional (regra M37, prévia de 24/12/2026) */
+.aviso-area { background: var(--anil-claro); border-radius: var(--raio); padding: .75rem 1rem; }
+.degrau-num { display: inline-flex; align-items: center; justify-content: center; width: 1.8rem; height: 1.8rem;
+  border-radius: 50%; background: var(--anil); color: var(--cal); font-size: 1rem; margin-right: .3rem; }

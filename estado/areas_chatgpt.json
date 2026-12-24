@@ -1,0 +1,3923 @@
+{
+ "data": "2026-12-24",
+ "origem": "Auditoria do ChatGPT, pasta Auditorias do site/2026-12-24 - areas",
+ "decisoes": [
+  {
+   "id": "C-57a82950",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b2318b66",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f53834d0",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f5a3e3d7",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-efb2e619",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b0ed62d1",
+   "assunto": "Administração e escritório",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e0fb0d10",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5b50fe01",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9c7bc9ab",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-899b4acd",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6bd83298",
+   "assunto": "Administração e escritório",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-16e96bdf",
+   "assunto": "Administração e escritório",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b3c9ec77",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0c95ea31",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-49881a77",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b870830d",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-713129cf",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0e1a14c3",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-92a2e1e1",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d164a5ce",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5e18ee9a",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-da6406fd",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4845a937",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c81aaf35",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-379616dd",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-038f8211",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-643ddbc2",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b50f838b",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f8791e40",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2c121e31",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5721df61",
+   "assunto": "Administração e escritório",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-688d7d4c",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-40f2d8f7",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9e818e71",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0655c9e8",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3c95ee3e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b74552f7",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-ab453380",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-14a386a5",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-40a09d22",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-744c01d0",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a2f70735",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8de7383d",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-22731458",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b059f286",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e9b36040",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-af2718c2",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4d62c1ed",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bd776ebc",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-26271fb1",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-585ae80d",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1707c03f",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e77926cc",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c7f11151",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cb0c9004",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b407370c",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9347d462",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c5bd08cf",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-032433f7",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-ce16dd1e",
+   "assunto": "Transporte e condução",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e5d26817",
+   "assunto": "Construção civil e reformas",
+   "area": "Mensuração Espacial e Volumétrica",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c932171e",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c7a98299",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b853dc79",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-15d11906",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-582f5f6e",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-654ef3c6",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-41671614",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-50ace374",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4dc5f89f",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-327ecf19",
+   "assunto": "Mecânica e manutenção",
+   "area": "Manutenção e Operação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f63c4185",
+   "assunto": "Agricultura e pecuária",
+   "area": "Silvicultura",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f8f202f9",
+   "assunto": "Agricultura e pecuária",
+   "area": "Silvicultura",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-76790ffb",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2220e188",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1db47a7a",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-00039a60",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-aa3142de",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f998a086",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7a16c8ea",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5c8317d5",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4ecfadf9",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b912ca23",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-ac811fb5",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-146e0161",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a10bf556",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-05bfd4b2",
+   "assunto": "Agricultura e pecuária",
+   "area": "Silvicultura",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-54124ea4",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-27155593",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8edf0b74",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-518c3db5",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cbe79696",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8750459c",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f283f3d6",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4c94ad14",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b6435511",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6ff75e5c",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a204b0c7",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-adde4172",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7781d764",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bb4bfb59",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-01f69cc6",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a18ac5f4",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-af67ab7d",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7bf2a7fb",
+   "assunto": "Artesanato",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7578bcda",
+   "assunto": "Música, artes e cultura",
+   "area": "Manifestações Artísticas",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f4a69496",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-62eb9b17",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-18055ce7",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c609c3d0",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e9c6291b",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a1cd7ab4",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d209081e",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bcbb42a9",
+   "assunto": "Indústria e produção",
+   "area": "Química",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a00327a3",
+   "assunto": "Beleza e estética",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a611c80b",
+   "assunto": "Beleza e estética",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2642a049",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-447ab032",
+   "assunto": "Não é formação profissional",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e7aef29d",
+   "assunto": "Beleza e estética",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-50be40ea",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-264f3206",
+   "assunto": "Beleza e estética",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c10cfd00",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b581e618",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e42c5345",
+   "assunto": "Construção civil e reformas",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2c94e142",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2642a98a",
+   "assunto": "Construção civil e reformas",
+   "area": "Construção de Obras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9e4e27f0",
+   "assunto": "Construção civil e reformas",
+   "area": "Construção de Obras",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a18cf8e1",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-45a6a557",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c3c4777e",
+   "assunto": "Indústria e produção",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e8366fce",
+   "assunto": "Indústria e produção",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a60ec7be",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-33bf6321",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-51bb892f",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-34e348e5",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-67506f54",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-793629f8",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c5056a2f",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a85a0319",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-aa070e56",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-49f1e90b",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bef84419",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-39fa8ae4",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0218b80b",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-89683530",
+   "assunto": "Costura e moda",
+   "area": "Têxtil e Vestuário",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8ec2bfca",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-03eda8d5",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2dd49b5e",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d77826ce",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-83d77fc4",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c719e1bc",
+   "assunto": "Não é formação profissional",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3501db51",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-39f33e2f",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b4fd7d18",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-23a58fdc",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-951f9309",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a130f80a",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-345c0de5",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bf22b3b2",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7f4a6308",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5892942c",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bc345cdc",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f04d3de8",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-357dae1f",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1918c71e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d776aa60",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-06436df7",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8dde1e4c",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6e3fa1cd",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-176f936e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e97e6f6e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a97cfc46",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fe453250",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-45738739",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f43db7da",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a11c0889",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fe0e60a9",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0574eac5",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f5b84883",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0f1b469c",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8cba3d0b",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-47ebdec7",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-31df5511",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-043622ad",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2c69f26c",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a3aa536e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7e5a412e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8749b0dd",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-70b14e4a",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-128d0f66",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-64510020",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-12b0f166",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b1a56c39",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-21cfe83b",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dd400dd7",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-45dee760",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8ae0d83e",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6fbddfd7",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e9043d2d",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d7a84cf1",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-56d52d49",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-60a1624d",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-efca8b1d",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-63e5d7fd",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-078997fb",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d0807c18",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-93993502",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1e20cda9",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-210f1026",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-06aa0adb",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-83205b77",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f6a12b34",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1eca44ea",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-279e4921",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a87eeb5f",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5856e9cb",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f6201df1",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a0380e00",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-55c3e3ba",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4670267c",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3230d47d",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e1c9f134",
+   "assunto": "Educação e trabalho social",
+   "area": "Tecnologia, Inovação e Práticas Laboratoriais",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3cd6a50a",
+   "assunto": "Não é formação profissional",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6a225708",
+   "assunto": "Educação e trabalho social",
+   "area": "Tecnologia, Inovação e Práticas Laboratoriais",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0d204f88",
+   "assunto": "Eletricidade e energia",
+   "area": "Sistemas de Energia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3631cd2e",
+   "assunto": "Eletricidade e energia",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7daf0a5a",
+   "assunto": "Eletricidade e energia",
+   "area": "Sistemas de Energia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9ecf4c4a",
+   "assunto": "Eletricidade e energia",
+   "area": "Sistemas de Energia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-474cfc2e",
+   "assunto": "Eletricidade e energia",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7af104a8",
+   "assunto": "Eletrônica e automação",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-70f55227",
+   "assunto": "Eletrônica e automação",
+   "area": "Eletrônica e Automação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a6aba480",
+   "assunto": "Eletrônica e automação",
+   "area": "Eletrônica e Automação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6d50219e",
+   "assunto": "Eletrônica e automação",
+   "area": "Eletrônica e Automação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-81d008e9",
+   "assunto": "Eletrônica e automação",
+   "area": "Eletrônica e Automação",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-aa552170",
+   "assunto": "Eletrônica e automação",
+   "area": "Eletrônica e Automação",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d7418cce",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "area": "Infraestrutura de Informação e Comunicação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a080df26",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f1514137",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-22a0cb3e",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0659fa06",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8c46f36e",
+   "assunto": "Eletricidade e energia",
+   "area": "Sistemas de Energia",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-05849100",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c11e524c",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-38c8d68a",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-30390dea",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-07e25002",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-76a5d48a",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8bdf6585",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f9c08ff1",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a7756a3b",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3f2dcf49",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dbb79453",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-beaf15ff",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8dd56980",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-29e28d05",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1e78ddf2",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b219a32c",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e31904f8",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7ff05cc1",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0e28fea8",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7032c074",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7722fb2f",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-700405dd",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0dacb121",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-69e7c74e",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0c1394a7",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7ec00fb5",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f294a30c",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-192018e2",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-89147727",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-969dca9c",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8704f226",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fa91b3a5",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1ee91075",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6ee1fee7",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d56944e3",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-92e26dab",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8ff6225b",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8d6c9da5",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cae6991e",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-822486db",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f57338f8",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f6147c22",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4bb249a0",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-83b97c16",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0763ae07",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6b953f32",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1850150a",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bbe267fc",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-aab74477",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cee388c6",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8e8ec201",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-78950767",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e78d8bf9",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9dcaa4cf",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1b908872",
+   "assunto": "Indústria e produção",
+   "area": "Química",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c1b4fa66",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f67bd9f0",
+   "assunto": "Indústria e produção",
+   "area": "Química",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fa64630b",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4f13b4af",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c2c1d82a",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0e16c1bd",
+   "assunto": "Indústria e produção",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b54ef761",
+   "assunto": "Indústria e produção",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3ec99c3b",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "area": "Infraestrutura de Informação e Comunicação",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-34f0c595",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e0a27795",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0fd22676",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f9370809",
+   "assunto": "Educação e trabalho social",
+   "area": "Tecnologia, Inovação e Práticas Laboratoriais",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b166be3c",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5694925e",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f18ea754",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-99b107c0",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e9fd1eac",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-11ae08fa",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1cdc0038",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2e673a32",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d751fe69",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2383aa8d",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-558e2969",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-94075e15",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3fe430bf",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bac8d49e",
+   "assunto": "Logística e estoque",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f71fcb2f",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7baa4b44",
+   "assunto": "Mecânica e manutenção",
+   "area": "Metalmecânica",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-81e2db8c",
+   "assunto": "Mecânica e manutenção",
+   "area": "Manutenção e Operação",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9f2ca3bf",
+   "assunto": "Mecânica e manutenção",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-65729abf",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5ebf200f",
+   "assunto": "Mecânica e manutenção",
+   "area": "Manutenção e Operação",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f9b133de",
+   "assunto": "Meio ambiente",
+   "area": "Proteção e Reabilitação de Ecossistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f4e2c787",
+   "assunto": "Meio ambiente",
+   "area": "Proteção e Reabilitação de Ecossistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0710e20c",
+   "assunto": "Meio ambiente",
+   "area": "Proteção e Reabilitação de Ecossistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-89649d41",
+   "assunto": "Meio ambiente",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6a35f3f6",
+   "assunto": "Meio ambiente",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1abdbdac",
+   "assunto": "Meio ambiente",
+   "area": "Proteção e Reabilitação de Ecossistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-59acd72a",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f1c54580",
+   "assunto": "Meio ambiente",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-be7dfe99",
+   "assunto": "Mineração",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fe9303a5",
+   "assunto": "Música, artes e cultura",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c8860eda",
+   "assunto": "Música, artes e cultura",
+   "area": "Manifestações Artísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-948765a5",
+   "assunto": "Música, artes e cultura",
+   "area": "Manifestações Artísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-98499abf",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0850eabe",
+   "assunto": "Música, artes e cultura",
+   "area": "Manifestações Artísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3b89ad2d",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bff3dbd8",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-44eae6d4",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4f569d35",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4c394b1c",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a8c48161",
+   "assunto": "Artesanato",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b93b5d2b",
+   "assunto": "Cozinha, gastronomia e bar",
+   "area": "Serviços de Gastronomia",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-778127cb",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b5a52514",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-79a87642",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a3a2deed",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-66a42cd5",
+   "assunto": "Agricultura e pecuária",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b2000c0c",
+   "assunto": "Pesca e aquicultura",
+   "area": "Pesca e Aquicultura",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-df68cb76",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-849cee28",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f83ec5b4",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-62fbdb62",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-147ce3a8",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-07433ce4",
+   "assunto": "Administração e escritório",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-62375f72",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4b16d190",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-50dc2294",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4275969e",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-84ad3d81",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-17a3a7b7",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d1b971d3",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-704328ec",
+   "assunto": "Educação e trabalho social",
+   "area": "Tecnologia, Inovação e Práticas Laboratoriais",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-78cf7eed",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f2213b58",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-30125b09",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3283123b",
+   "assunto": "Informática básica e escritório digital",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9d415a5c",
+   "assunto": "Agricultura e pecuária",
+   "area": "Produção Agrícola e Pecuária",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e33c1b1f",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-de535cb3",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-57aadbba",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-63cfc6f5",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a5d13672",
+   "assunto": "Programação, dados e sistemas",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-424929da",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1655302f",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-60a93ab9",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b9969a98",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-590a7dd4",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f566ea44",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cfdd6e63",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1ad44ed6",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e94e5f17",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "area": "Infraestrutura de Informação e Comunicação",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c4a2b1b1",
+   "assunto": "Não é formação profissional",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a4c6beda",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0e597c1d",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e15698db",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0978483b",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9c466b50",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-749abc21",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-ec547740",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-30b19b16",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b22f20b2",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-18f6ccea",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1c493893",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4aabc537",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-259f7c16",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c610e51d",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-71d5e46c",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e2d04743",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b5b9763f",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bf7cd11f",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3fc67925",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bfb8f806",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-78fb5f80",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7516f010",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-16936f66",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4a04cdba",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-afb58a32",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1598504e",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dbf6e353",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-891d0da2",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-33050d3d",
+   "assunto": "Não é formação profissional",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-576e2f02",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bdd74404",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2ed454a6",
+   "assunto": "Saúde e cuidado de pessoas",
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fe0a19c0",
+   "assunto": "Meio ambiente",
+   "area": "Proteção e Reabilitação de Ecossistemas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a1cc425d",
+   "assunto": "Segurança do trabalho e vigilância",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0688a5bc",
+   "assunto": "Segurança do trabalho e vigilância",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-55620f41",
+   "assunto": "Segurança do trabalho e vigilância",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3acb6ff6",
+   "assunto": "Segurança do trabalho e vigilância",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-59432366",
+   "assunto": "Segurança do trabalho e vigilância",
+   "area": "",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-36ba4747",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": "",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bcb62483",
+   "assunto": "Transporte e condução",
+   "area": "Operações de Transporte",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-579e2203",
+   "assunto": "Transporte e condução",
+   "area": "Operações de Transporte",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2c2d77c8",
+   "assunto": "Transporte e condução",
+   "area": "Operações de Transporte",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fa3688f3",
+   "assunto": "Transporte e condução",
+   "area": "Operações de Transporte",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-79f7ef07",
+   "assunto": "Transporte e condução",
+   "area": "Operações de Transporte",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cf92b266",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-a9ded071",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2617c257",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b681c897",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Apoio técnico a eventos",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-39bcb2dc",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fcc51bd6",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Apoio técnico a eventos",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b03dec76",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Apoio técnico a eventos",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-93ce53d5",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f83a3821",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cc2c8202",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fab0ac6f",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-199d6ded",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-19369f0e",
+   "assunto": "Turismo, hotelaria e eventos",
+   "area": "Atividades Turísticas",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-58b6a2c7",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-5c7e067b",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7f8cd184",
+   "assunto": "Administração e escritório",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-669e85f9",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-7e00dfab",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f794c410",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-33c46e8c",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-16e20ef3",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-49abf649",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-43b85b68",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b2517dda",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-26a3116d",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b569d46f",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-080b59d0",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-57de3c52",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-c9c5db5a",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fea53751",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-93b14e9d",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0b3070d8",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e1348a7c",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-79c3535d",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-3fe0e246",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-668b39e5",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b0f8ebd9",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-69bc73b4",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-f646b51d",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-74391889",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d85e924c",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-18565605",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-76be8fba",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-16d9c747",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-03bd669d",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1dd2cac6",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-54d65cae",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d0781212",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dc0a1fac",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-8c53436e",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-d0279ff1",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-9e6d7c21",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-da5104d6",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dbf97171",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-b6d044da",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-dbf25244",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-40e341d7",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e30aab50",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-896c8a55",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4fa89d44",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-212879db",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-cc5c36c9",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-e79c86b6",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-bd373c1a",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-1b7f8493",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2b5dfdbd",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-fb1d5397",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-31089672",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-4f9463d6",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-be9ea4cd",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-6906e86e",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "",
+   "certeza": "baixa",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-ca8f74e5",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "alta",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-793a8bd8",
+   "assunto": "Design, fotografia e comunicação",
+   "area": "Design",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-2d5bdd01",
+   "assunto": "Vendas, atendimento e comércio",
+   "area": "Comercial",
+   "certeza": "média",
+   "fonte": "duvidas"
+  },
+  {
+   "id": "C-0ec4e938",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-25283b08",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-91e2ab9b",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-4d1cec0e",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-032b847b",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-9d6243ce",
+   "assunto": "Indústria e produção",
+   "area": "Química",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-b480e726",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-22f4b0fd",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-0067d8cd",
+   "assunto": "Indústria e produção",
+   "area": "Química",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-a21b5734",
+   "assunto": "Recursos humanos",
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-4b41c5a1",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-24ff44e7",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-c07c84a3",
+   "assunto": "Indústria e produção",
+   "area": "Manufatura",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-c189107f",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-a4c47995",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-6c59830d",
+   "assunto": "Construção civil e reformas",
+   "area": "Construção de Obras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-7a3e1be9",
+   "assunto": "Recursos humanos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-81a44cfd",
+   "assunto": "Informática básica e escritório digital",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-0e734679",
+   "assunto": "Educação e trabalho social",
+   "area": "Gestão Educacional",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-01c52333",
+   "assunto": "Pesca e aquicultura",
+   "area": "Pesca e Aquicultura",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-999f11ba",
+   "assunto": null,
+   "area": "Gestão e Promoção da Saúde e Bem-Estar",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-b36a23f5",
+   "assunto": null,
+   "area": "Construção de Obras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-41850ab5",
+   "assunto": null,
+   "area": "Construção de Obras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-54db7044",
+   "assunto": "Finanças, contabilidade e crédito",
+   "area": "Operações Financeiras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-e6067dcd",
+   "assunto": null,
+   "area": "Têxtil e Vestuário",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-5826f46c",
+   "assunto": null,
+   "area": "Design",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-960994ff",
+   "assunto": null,
+   "area": "Comunicação Midiática",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-2e8f39ee",
+   "assunto": "Não é formação profissional",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-c870ea48",
+   "assunto": "Não é formação profissional",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-39cc2e1e",
+   "assunto": "Mecânica e manutenção",
+   "area": "Manutenção e Operação",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-ffa5be5c",
+   "assunto": null,
+   "area": "Gerencial",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-05faee33",
+   "assunto": "Logística e estoque",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-7a93f9f0",
+   "assunto": "Mecânica e manutenção",
+   "area": "Metalmecânica",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-b2b91d71",
+   "assunto": null,
+   "area": "Materiais",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-2fe81b82",
+   "assunto": null,
+   "area": "Materiais",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-ae006b92",
+   "assunto": "Mecânica e manutenção",
+   "area": "Metalmecânica",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-ac5dde48",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-9e0e53a2",
+   "assunto": "Programação, dados e sistemas",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-65819247",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-6fc0d228",
+   "assunto": "Construção civil e reformas",
+   "area": "Construção de Obras",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-02cc9a92",
+   "assunto": null,
+   "area": "Manutenção e Operação",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": true
+  },
+  {
+   "id": "C-33baa842",
+   "assunto": "Mecânica e manutenção",
+   "area": "Manutenção e Operação",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-2c43df96",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-73b5537b",
+   "assunto": "Programação, dados e sistemas",
+   "area": "Desenvolvimento de Sistemas",
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-d570bdbc",
+   "assunto": "Não é formação profissional",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  },
+  {
+   "id": "C-89520a6a",
+   "assunto": "Não é formação profissional",
+   "area": null,
+   "certeza": "alta",
+   "fonte": "amostra",
+   "so_area": false
+  }
+ ]
+}

@@ -21,6 +21,11 @@ TAREFAS=duvidas (pedido do responsável, 24/12/2026): segunda passada só nos cu
 auditoria (Sonnet). Grava a nova escolha («Claude Sonnet» ou, se continuar em dúvida, «dúvida (Sonnet)») e guarda a
 escolha anterior em estado/areas_duvidas.json, para a auditoria do ChatGPT comparar.
 
+TAREFAS=aplicar_chatgpt (auditoria do ChatGPT de 24/12/2026, decisão do responsável): lê estado/areas_chatgpt.json e
+grava as escolhas conferidas contra as listas: nas dúvidas, certeza alta ou média vira «ChatGPT»; certeza baixa fica
+«dúvida (ChatGPT, certeza baixa)» com a escolha dele, para abrir a página do curso. Da amostra, só as mudanças de
+certeza alta. Na mesma rodada, o Degrau de todos os cursos classificados é recalculado pela regra do código.
+
 ENSAIO_PLANILHA=1: classifica uma amostra de 80 cursos variados, grava o resultado em estado/areas_amostra.json e
 não mexe na planilha.
 """
@@ -116,7 +121,7 @@ Cursos:
 Responda só com JSON entre <json></json>: [{{"id": "...", "assunto": "...", "area": "...", "pagina": false, "duvida": false}}]"""
 
 TECNICO = re.compile(r"^\s*(curso\s+)?t[ée]cnico\s+(em|de)\b|\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b"
-                     , re.I)
+                     r"|\bt[ée]cnico\s+(integrado|concomitante|subsequente)\b|\bhabilita[çc][ãa]o\s+t[ée]cnica\b", re.I)
 NAO_TECNICO = re.compile(r"\bt[ée]cnicas?\b", re.I)
 
 
@@ -134,7 +139,8 @@ def horas(duracao):
 
 def degrau(r):
     titulo, desc = r.get("Título") or "", r.get("Descrição") or ""
-    if TECNICO.search(titulo) or re.search(r"\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b", desc, re.I):
+    if TECNICO.search(titulo) or re.search(r"\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b|"
+                                           r"\bt[ée]cnico\s+(integrado|concomitante|subsequente)\b", desc, re.I):
         return "Curso técnico"
     h = horas(r.get("Duração"))
     if h is None:
@@ -193,12 +199,67 @@ def garantir_colunas(base):
     base._cache.pop("Cursos", None)
 
 
+def aplicar_chatgpt(base, hoje, ensaio):
+    from comum import ler_json
+    dados = ler_json("estado/areas_chatgpt.json", {}).get("decisoes", [])
+    linhas = base.tabela("Cursos")
+    por_id = {r.get("ID"): r for r in linhas if r.get("ID")}
+    alteracoes, contagem = {}, {}
+    for d in dados:
+        r = por_id.get(d.get("id"))
+        if not r or (r.get("Revisto por pessoa") or "").strip():
+            continue
+        assunto = d.get("assunto") or (r.get("Assunto") if d.get("so_area") else "")
+        area = d.get("area") or ""
+        if assunto == FORA:
+            campos = {"Eixo": "", "Área tecnológica": "", "Assunto": FORA, "Degrau": ""}
+        elif assunto in ASSUNTOS:
+            eixo = ASSUNTOS[assunto][0]
+            campos = {"Eixo": eixo, "Área tecnológica": area if area in EIXOS[eixo] else "", "Assunto": assunto,
+                      "Degrau": degrau(r)}
+        else:
+            contagem["recusada (fora da lista)"] = contagem.get("recusada (fora da lista)", 0) + 1
+            continue
+        baixa = d.get("certeza") == "baixa"
+        campos["Área: como saiu"] = (f"dúvida (ChatGPT, certeza baixa), {hoje}" if baixa
+                                     else f"ChatGPT ({d.get('certeza')}, {d.get('fonte')}), {hoje}")
+        alteracoes[r["_linha"]] = campos
+        chave = "baixa" if baixa else d.get("fonte")
+        contagem[chave] = contagem.get(chave, 0) + 1
+    # Degrau recalculado em todos os cursos já classificados (regra revista com a auditoria: técnico integrado,
+    # concomitante ou subsequente e «habilitação técnica» contam como curso técnico)
+    mudou_degrau = 0
+    for r in linhas:
+        if r["_linha"] in alteracoes or (r.get("Revisto por pessoa") or "").strip():
+            continue
+        a = (r.get("Assunto") or "").strip()
+        if not a or a == FORA:
+            continue
+        novo = degrau(r)
+        if novo != (r.get("Degrau") or "").strip():
+            alteracoes[r["_linha"]] = {"Degrau": novo}
+            mudou_degrau += 1
+    contagem["degrau recalculado"] = mudou_degrau
+    print("Aplicação da auditoria:", contagem)
+    if not ensaio:
+        base.atualizar("Cursos", sorted(alteracoes.items()))
+        baixas = [d["id"] for d in dados if d.get("certeza") == "baixa"]
+        if baixas:
+            registar_pendencia(base, f"Áreas (M37): {len(baixas)} curso(s) com certeza baixa na auditoria do ChatGPT.",
+                               "Abrir a página de cada um (lista em estado/areas_chatgpt.json, certeza «baixa») e "
+                               "confirmar ou corrigir o Assunto; depois tirar a «dúvida» da coluna «Área: como saiu».",
+                               "https://github.com/toolsforlab-glitch/social-project/blob/main/estado/areas_chatgpt.json",
+                               origem="classificar_areas.py")
+
+
 def main():
     ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
     cfg = config()
     modelo = cfg.get("modelo_cursos", "claude-haiku-5-5")
     hoje = datetime.date.today().isoformat()
     base = Base()
+    if (os.environ.get("TAREFAS") or "").strip() == "aplicar_chatgpt":
+        return aplicar_chatgpt(base, hoje, ensaio)
     if not ensaio:
         garantir_colunas(base)
     linhas = base.tabela("Cursos")

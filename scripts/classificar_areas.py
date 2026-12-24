@@ -17,6 +17,10 @@ O Claude (modelo_cursos) só escolhe nas listas fechadas; o código confere cada
 estiver nelas. Linhas com «Revisto por pessoa» e linhas que já têm Eixo ou Assunto não são tocadas (para refazer
 uma, apagar o Assunto). Cursos Ocultos ou arquivados ficam de fora.
 
+TAREFAS=duvidas (pedido do responsável, 24/12/2026): segunda passada só nos cursos em dúvida, com o modelo de
+auditoria (Sonnet). Grava a nova escolha («Claude Sonnet» ou, se continuar em dúvida, «dúvida (Sonnet)») e guarda a
+escolha anterior em estado/areas_duvidas.json, para a auditoria do ChatGPT comparar.
+
 ENSAIO_PLANILHA=1: classifica uma amostra de 80 cursos variados, grava o resultado em estado/areas_amostra.json e
 não mexe na planilha.
 """
@@ -156,20 +160,20 @@ def classificar_lote(lote, modelo):
     return {str(x.get("id")): x for x in resposta if isinstance(x, dict)}, uso
 
 
-def conferir(r, x, hoje):
+def conferir(r, x, hoje, quem="Claude"):
     """Valores a gravar, conferidos contra as listas fechadas."""
     assunto = str((x or {}).get("assunto") or "").strip()
     area = str((x or {}).get("area") or "").strip()
     if assunto == FORA:
-        return {"Eixo": "", "Área tecnológica": "", "Assunto": FORA, "Degrau": "", "Área: como saiu": f"Claude, {hoje}"}
+        return {"Eixo": "", "Área tecnológica": "", "Assunto": FORA, "Degrau": "", "Área: como saiu": f"{quem}, {hoje}"}
     if assunto not in ASSUNTOS:
-        return {"Área: como saiu": f"dúvida ({assunto[:40] or 'sem resposta'}), {hoje}"}
+        return {"Área: como saiu": f"dúvida{' (Sonnet)' if quem != 'Claude' else ''} ({assunto[:40] or 'sem resposta'}), {hoje}"}
     eixo = ASSUNTOS[assunto][0]
     if area not in EIXOS[eixo]:
         area = ""
-    como = "página" if (x or {}).get("pagina") is True else "Claude"
+    como = "página" if (x or {}).get("pagina") is True else quem
     if (x or {}).get("duvida") is True:
-        como = "dúvida"
+        como = "dúvida" + (" (Sonnet)" if quem != "Claude" else "")
     return {"Eixo": eixo, "Área tecnológica": area, "Assunto": assunto, "Degrau": degrau(r),
             "Área: como saiu": f"{como}, {hoje}"}
 
@@ -198,9 +202,18 @@ def main():
     if not ensaio:
         garantir_colunas(base)
     linhas = base.tabela("Cursos")
-    alvo = [r for r in linhas if (r.get("Estado") or "").strip() in ("Publicado", "Novo")
-            and not (r.get("Revisto por pessoa") or "").strip()
-            and not (r.get("Assunto") or "").strip() and not (r.get("Eixo") or "").strip()]
+    duvidas_modo = (os.environ.get("TAREFAS") or "").strip() == "duvidas"
+    quem = "Claude"
+    if duvidas_modo:
+        modelo = cfg.get("modelo_auditoria", "claude-sonnet-5-5")
+        quem = "Claude Sonnet"
+        alvo = [r for r in linhas if (r.get("Estado") or "").strip() in ("Publicado", "Novo")
+                and not (r.get("Revisto por pessoa") or "").strip()
+                and (r.get("Área: como saiu") or "").startswith("dúvida") and "(Sonnet)" not in (r.get("Área: como saiu") or "")]
+    else:
+        alvo = [r for r in linhas if (r.get("Estado") or "").strip() in ("Publicado", "Novo")
+                and not (r.get("Revisto por pessoa") or "").strip()
+                and not (r.get("Assunto") or "").strip() and not (r.get("Eixo") or "").strip()]
     print(f"Cursos a classificar: {len(alvo)} (de {len(linhas)} linhas)")
     if ensaio:
         random.seed(24)
@@ -213,12 +226,12 @@ def main():
             custo += float((uso or {}).get("custo_tokens", 0) or 0)
     alteracoes, amostra, contagem = [], [], {}
     for r in alvo:
-        campos = conferir(r, respostas.get(r["ID"]), hoje)
+        campos = conferir(r, respostas.get(r["ID"]), hoje, quem)
         alteracoes.append((r["_linha"], campos))
         chave = campos.get("Assunto") or "(dúvida)"
         contagem[chave] = contagem.get(chave, 0) + 1
         amostra.append({"id": r["ID"], "titulo": r.get("Título"), "entidade": r.get("Entidade"),
-                        "duracao": r.get("Duração"), **campos})
+                        "duracao": r.get("Duração"), "antes": {c: r.get(c, "") for c in COLUNAS}, **campos})
     print(f"Custo estimado: US$ {custo:.3f}")
     for k, v in sorted(contagem.items(), key=lambda kv: -kv[1]):
         print(f"  {v:5d}  {k}")
@@ -231,6 +244,11 @@ def main():
         print("Ensaio: nada gravado na planilha.")
         return
     base.atualizar("Cursos", alteracoes)
+    if duvidas_modo:
+        gravar_json("estado/areas_duvidas.json", {"data": hoje, "modelo": modelo, "revistos": len(alvo),
+                                                   "continuam_em_duvida": len(duvidas), "cursos": amostra})
+        print(f"Segunda passada: {len(alvo)} cursos; continuam em dúvida: {len(duvidas)}.")
+        return
     gravar_json("estado/areas.json", {"data": hoje, "classificados": len(alvo), "contagem": contagem,
                                        "duvidas": [{"id": a["id"], "titulo": a["titulo"]} for a in duvidas][:400]})
     if duvidas:

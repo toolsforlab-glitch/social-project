@@ -1,0 +1,379 @@
+{
+ "motivo": "Revisão de 24/12/2026: a passada dos assuntos novos levou animais de criação e hortas para Cuidados com animais e Jardinagem; voltam para o assunto anterior, com Jardinagem como segundo assunto nas hortas e plantas.",
+ "correcoes": [
+  {
+   "id": "C-6a087e1b",
+   "titulo": "Viveiros e Propagação de Mudas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-227f5155",
+   "titulo": "Compostagem",
+   "campos": {
+    "Eixo": "Ambiente e Saúde",
+    "Área tecnológica": "",
+    "Assunto": "Meio ambiente",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-e461d945",
+   "titulo": "Olericultura Básica",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-f3e44f71",
+   "titulo": "Cultivo de Plantas Medicinais",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-0d1a61c3",
+   "titulo": "Doma Racional de Equídeos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-8d7f2bf9",
+   "titulo": "Equideocultura - Rédeas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-1034a7f5",
+   "titulo": "Casqueamento em Bovinos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-6a8ed95a",
+   "titulo": "Equideocultura - Doma Racional",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-abcf02d3",
+   "titulo": "Fruticultura - Implantação do Pomar",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-9f96127b",
+   "titulo": "Fruticultura - Manejo do Pomar",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-b4dbe4e0",
+   "titulo": "Olericultura / Programa Jovem no Campo - Empreendedorismo 40 horas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-63f6424d",
+   "titulo": "Horta - Implantação",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-56728413",
+   "titulo": "Horta Caseira",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-080df4e5",
+   "titulo": "Doma racional",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-93c6bdee",
+   "titulo": "Equideocultura - Aplicação de medicamentos e vacinas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-58fb0766",
+   "titulo": "Equideocultura - Casqueamento e ferrageamento",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-f0a1b480",
+   "titulo": "Equideocultura - Manejo de potros",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-a6d6eff6",
+   "titulo": "Equideocultura - Preparo do animal para a lida com o gado bovino",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-10e37233",
+   "titulo": "Rédeas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-bf98883d",
+   "titulo": "Abelhas sem ferrão",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-cbcaeaf9",
+   "titulo": "Manejo de Equinos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-43f56df0",
+   "titulo": "Básico de Plantas Medicinais, Condimentares e Aromáticas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-e0e63cea",
+   "titulo": "Ferrageamento de Equídeos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-816c6a9c",
+   "titulo": "Manejo Reprodutivo de Ovinos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-e5966b1e",
+   "titulo": "Básico de Pequenos Frutos - Amora-preta, Framboesa, Mirtilo e Morango",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-834a8c8a",
+   "titulo": "Manejo Sanitário de Bovinos de Corte",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-5c14a4b1",
+   "titulo": "Reprodução de Bovinos de Corte",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-14348a5b",
+   "titulo": "Manejo da Ordenha e Qualidade do Leite",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-1a7d52ea",
+   "titulo": "Frutíferas em Vasos",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-232182eb",
+   "titulo": "Plantando para o Futuro - Horta no Acolhimento",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-47f2bd57",
+   "titulo": "Produção de Mudas Nativas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-5d63e27a",
+   "titulo": "Rédeas",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-3230d47d",
+   "titulo": "Brincando de horta na educação infantil: aprender com a natureza",
+   "campos": {
+    "Eixo": "Desenvolvimento Educacional e Social",
+    "Área tecnológica": "",
+    "Assunto": "Educação e trabalho social",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  },
+  {
+   "id": "C-01626c81",
+   "titulo": "Manejo e Conservação do Solo | Prática de Campo",
+   "campos": {
+    "Eixo": "Recursos Naturais",
+    "Área tecnológica": "Produção Agrícola e Pecuária",
+    "Assunto": "Agricultura e pecuária",
+    "Assunto também": "Jardinagem e paisagismo",
+    "Área: como saiu": "Claude (revisto: animais de criação e hortas ficam em Agricultura e pecuária), 2026-12-24"
+   }
+  }
+ ]
+}

@@ -27,6 +27,9 @@ assunto só para «Jardinagem e paisagismo» ou «Cuidados com animais», os doi
 «Assunto também», um segundo assunto quando o curso serve claramente a duas áreas. O curso aparece nas páginas dos
 dois assuntos; o eixo continua o do assunto principal.
 
+TAREFAS=corrigir: grava as correções escritas à mão em estado/areas_correcoes.json ({"correcoes": [{"id", "campos"}]}),
+conferidas contra as listas (assunto e assunto também da lista; eixo e área do assunto).
+
 TAREFAS=aplicar_chatgpt (auditoria do ChatGPT de 24/12/2026, decisão do responsável): lê estado/areas_chatgpt.json e
 grava as escolhas conferidas contra as listas: nas dúvidas, certeza alta ou média vira «ChatGPT»; certeza baixa fica
 «dúvida (ChatGPT, certeza baixa)» com a escolha dele, para abrir a página do curso. Da amostra, só as mudanças de
@@ -342,12 +345,35 @@ def segundo_assunto(base, cfg, hoje, ensaio):
         base.atualizar("Cursos", alteracoes)
 
 
+def corrigir(base, ensaio):
+    from comum import ler_json
+    linhas = {r.get("ID"): r for r in base.tabela("Cursos") if r.get("ID")}
+    alteracoes, recusadas = [], []
+    for c in ler_json("estado/areas_correcoes.json", {}).get("correcoes", []):
+        r, campos = linhas.get(c.get("id")), dict(c.get("campos") or {})
+        a = campos.get("Assunto", (r or {}).get("Assunto", ""))
+        ok = r and (a in ASSUNTOS or a == FORA) and campos.get("Assunto também", "") in list(ASSUNTOS) + [""]
+        if ok and a in ASSUNTOS:
+            campos["Eixo"] = ASSUNTOS[a][0]
+            if campos.get("Área tecnológica") and campos["Área tecnológica"] not in EIXOS[campos["Eixo"]]:
+                campos["Área tecnológica"] = ""
+        if not ok:
+            recusadas.append(c.get("id"))
+            continue
+        alteracoes.append((r["_linha"], campos))
+    print(f"Correções: {len(alteracoes)} a gravar; recusadas: {recusadas}")
+    if not ensaio:
+        base.atualizar("Cursos", alteracoes)
+
+
 def main():
     ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
     cfg = config()
     modelo = cfg.get("modelo_cursos", "claude-haiku-5-5")
     hoje = datetime.date.today().isoformat()
     base = Base()
+    if (os.environ.get("TAREFAS") or "").strip() == "corrigir":
+        return corrigir(base, ensaio)
     if (os.environ.get("TAREFAS") or "").strip() == "segundo":
         return segundo_assunto(base, cfg, hoje, ensaio)
     if (os.environ.get("TAREFAS") or "").strip() == "aplicar_chatgpt":

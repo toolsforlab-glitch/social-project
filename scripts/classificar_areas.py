@@ -1,0 +1,245 @@
+"""Área profissional de cada curso pelos eixos do MEC (regra M37, decisão do responsável, 24/12/2026).
+
+Grava na aba Cursos quatro colunas, criadas se faltarem:
+- «Eixo»: um dos 12 eixos tecnológicos do Catálogo Nacional de Cursos Técnicos (sem o Militar), ou vazio quando o
+  curso não é formação profissional (matérias da escola, direitos, idiomas, EJA, dinheiro e vida pessoal: esses
+  ficam nos temas de sempre do site).
+- «Área tecnológica»: uma das áreas tecnológicas do catálogo dentro do eixo (atualização de 2024), ou vazio quando
+  nenhuma serve (Produção Alimentícia e Segurança não têm áreas no catálogo).
+- «Assunto»: o nome popular da área no site (por exemplo, «Beleza e estética»), de uma lista fechada; cada assunto
+  pertence a um só eixo. É ele que dá nome às páginas de área.
+- «Degrau»: sai do código, não do Claude: «Curso técnico» (nome de curso técnico ou «curso técnico» na descrição),
+  «Qualificação profissional» (160 horas ou mais, o mínimo do Guia de Cursos FIC do MEC), «Para começar ou
+  aperfeiçoar» (menos de 160 horas) ou «Duração não informada».
+- «Área: como saiu»: «página» (a descrição diz o eixo), «Claude» ou «dúvida», com a data.
+
+O Claude (modelo_cursos) só escolhe nas listas fechadas; o código confere cada resposta e deixa em branco o que não
+estiver nelas. Linhas com «Revisto por pessoa» e linhas que já têm Eixo ou Assunto não são tocadas (para refazer
+uma, apagar o Assunto). Cursos Ocultos ou arquivados ficam de fora.
+
+ENSAIO_PLANILHA=1: classifica uma amostra de 80 cursos variados, grava o resultado em estado/areas_amostra.json e
+não mexe na planilha.
+"""
+import concurrent.futures
+import datetime
+import json
+import os
+import random
+import re
+import sys
+
+from base import Base, registar_pendencia
+from comum import claude, config, extrair_json, gravar_json
+
+EIXOS = {
+    "Ambiente e Saúde": ["Gestão e Promoção da Saúde e Bem-Estar", "Proteção e Reabilitação de Ecossistemas"],
+    "Controle e Processos Industriais": ["Eletrônica e Automação", "Manutenção e Operação", "Metalmecânica",
+                                         "Sistemas de Energia"],
+    "Desenvolvimento Educacional e Social": ["Gestão Educacional", "Intervenção Social",
+                                             "Tecnologia, Inovação e Práticas Laboratoriais"],
+    "Gestão e Negócios": ["Comercial", "Gerencial", "Operações Financeiras"],
+    "Informação e Comunicação": ["Desenvolvimento de Sistemas", "Infraestrutura de Informação e Comunicação"],
+    "Infraestrutura": ["Construção de Obras", "Mensuração Espacial e Volumétrica", "Operações de Transporte"],
+    "Produção Alimentícia": [],
+    "Produção Cultural e Design": ["Comunicação Midiática", "Design", "Manifestações Artísticas"],
+    "Produção Industrial": ["Manufatura", "Materiais", "Química", "Têxtil e Vestuário"],
+    "Recursos Naturais": ["Mineração e Extração", "Pesca e Aquicultura", "Produção Agrícola e Pecuária", "Silvicultura"],
+    "Segurança": [],
+    "Turismo, Hospitalidade e Lazer": ["Acolhimento e Hospedagem", "Apoio técnico a eventos", "Atividades Turísticas",
+                                       "Recreação e Sociabilidade", "Serviços de Gastronomia"],
+}
+# assunto do site -> (eixo, o que entra)
+ASSUNTOS = {
+    "Beleza e estética": ("Ambiente e Saúde", "cabeleireiro, barbeiro, manicure, maquiagem, depilação, estética, massagem, podologia"),
+    "Saúde e cuidado de pessoas": ("Ambiente e Saúde", "cuidador de idosos ou de crianças, primeiros socorros, agente de saúde, farmácia, enfermagem, saúde mental"),
+    "Meio ambiente": ("Ambiente e Saúde", "reciclagem, gestão de resíduos, educação ambiental, saneamento"),
+    "Eletricidade e energia": ("Controle e Processos Industriais", "eletricista, instalações elétricas, energia solar, NR-10"),
+    "Mecânica e manutenção": ("Controle e Processos Industriais", "mecânica de carros e motos, refrigeração e ar-condicionado, solda, usinagem, manutenção de máquinas"),
+    "Eletrônica e automação": ("Controle e Processos Industriais", "eletrônica, automação, robótica, CLP, mecatrônica"),
+    "Educação e trabalho social": ("Desenvolvimento Educacional e Social", "monitor, auxiliar de sala, mediação, trabalho social, Libras para o trabalho de intérprete"),
+    "Administração e escritório": ("Gestão e Negócios", "assistente administrativo, recepção, secretariado, gestão, liderança, qualidade"),
+    "Vendas, atendimento e comércio": ("Gestão e Negócios", "vendas, atendimento ao cliente, operador de caixa, comércio, marketing de vendas"),
+    "Empreendedorismo e pequenos negócios": ("Gestão e Negócios", "abrir negócio, MEI, gestão de pequeno negócio, preço, fluxo de caixa do negócio"),
+    "Finanças, contabilidade e crédito": ("Gestão e Negócios", "contabilidade, departamento pessoal, finanças de empresas, crédito, seguros"),
+    "Logística e estoque": ("Gestão e Negócios", "logística, almoxarifado, estoque, compras, armazém"),
+    "Recursos humanos": ("Gestão e Negócios", "recrutamento, rotinas de pessoal, gestão de pessoas"),
+    "Informática básica e escritório digital": ("Informação e Comunicação", "informática básica, Windows, Word, Excel, internet, celular, ferramentas de escritório"),
+    "Programação, dados e sistemas": ("Informação e Comunicação", "programação, desenvolvimento de sistemas e sites, dados, inteligência artificial, jogos"),
+    "Redes, suporte e manutenção de computadores": ("Informação e Comunicação", "redes, suporte técnico, montagem e manutenção de computadores, segurança da informação"),
+    "Construção civil e reformas": ("Infraestrutura", "pedreiro, pintor, encanador, azulejista, carpinteiro de obra, desenho de obras, topografia"),
+    "Transporte e condução": ("Infraestrutura", "motorista, operador de máquinas pesadas, empilhadeira, transporte de cargas e de pessoas"),
+    "Panificação, confeitaria e alimentos": ("Produção Alimentícia", "padeiro, confeiteiro, salgados, doces, processamento e conservação de alimentos"),
+    "Artesanato": ("Produção Cultural e Design", "crochê, tricô, bordado, macramê, bijuterias, artesanato em geral"),
+    "Design, fotografia e comunicação": ("Produção Cultural e Design", "design gráfico, fotografia, vídeo, edição, redes sociais e marketing digital como comunicação, produção de conteúdo"),
+    "Música, artes e cultura": ("Produção Cultural e Design", "música, teatro, dança, artes visuais, produção cultural"),
+    "Costura e moda": ("Produção Industrial", "costura, corte e costura, modelagem, conserto de roupas, moda"),
+    "Indústria e produção": ("Produção Industrial", "operador de produção, química, plásticos, marcenaria e móveis, materiais"),
+    "Agricultura e pecuária": ("Recursos Naturais", "agricultura, horta, pecuária, apicultura, agroindústria rural, florestas"),
+    "Pesca e aquicultura": ("Recursos Naturais", "pesca, criação de peixes, aquicultura"),
+    "Segurança do trabalho e vigilância": ("Segurança", "segurança do trabalho, normas regulamentadoras (NR), brigada de incêndio, vigilante, bombeiro civil"),
+    "Cozinha, gastronomia e bar": ("Turismo, Hospitalidade e Lazer", "cozinheiro, auxiliar de cozinha, garçom, barista, bartender, churrasco"),
+    "Turismo, hotelaria e eventos": ("Turismo, Hospitalidade e Lazer", "turismo, guia, hotelaria, camareira, recepção de hotel, eventos, lazer e recreação"),
+}
+FORA = "Não é formação profissional"
+COLUNAS = ["Eixo", "Área tecnológica", "Assunto", "Degrau", "Área: como saiu"]
+LOTE = 40
+
+SISTEMA = """Você classifica cursos gratuitos de um site brasileiro de cursos para pessoas em situação de \
+vulnerabilidade, pela organização dos cursos profissionais do MEC (eixos tecnológicos e áreas tecnológicas do \
+Catálogo Nacional de Cursos Técnicos). Escolha SEMPRE nas listas dadas, com os nomes exatamente como estão escritos. \
+Não invente categorias."""
+
+PEDIDO = """Para cada curso, escolha:
+1. "assunto": um da lista abaixo, pelo que o curso ensina para o trabalho. Use "{fora}" quando o curso não prepara \
+para uma ocupação: matérias da escola e cultura geral (história, filosofia, matemática, pré-Enem, pré-vestibular), \
+direitos e cidadania, idiomas e Libras para a vida, EJA e supletivo, finanças pessoais e vida pessoal, \
+desenvolvimento pessoal sem ocupação.
+2. "area": a área tecnológica, dentro do eixo do assunto escolhido, que melhor serve; "" se nenhuma serve ou se o \
+eixo não tem áreas.
+3. "pagina": true só se a descrição disser com todas as letras o eixo tecnológico do curso.
+4. "duvida": true se o curso puder caber, com o mesmo peso, em dois assuntos de eixos diferentes.
+
+Assuntos (assunto: eixo; o que entra):
+{assuntos}
+
+Áreas tecnológicas por eixo:
+{areas}
+
+Cursos:
+{cursos}
+
+Responda só com JSON entre <json></json>: [{{"id": "...", "assunto": "...", "area": "...", "pagina": false, "duvida": false}}]"""
+
+TECNICO = re.compile(r"^\s*(curso\s+)?t[ée]cnico\s+(em|de)\b|\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b"
+                     , re.I)
+NAO_TECNICO = re.compile(r"\bt[ée]cnicas?\b", re.I)
+
+
+def horas(duracao):
+    """Horas da coluna Duração («60 horas», «10 horas-aula», «1h30»), ou None."""
+    d = (duracao or "").lower().replace(",", ".")
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(?:h\b|horas?|hrs?)", d)
+    if not m:
+        return None
+    try:
+        return float(m.group(1))
+    except ValueError:
+        return None
+
+
+def degrau(r):
+    titulo, desc = r.get("Título") or "", r.get("Descrição") or ""
+    if TECNICO.search(titulo) or re.search(r"\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b", desc, re.I):
+        return "Curso técnico"
+    h = horas(r.get("Duração"))
+    if h is None:
+        return "Duração não informada"
+    return "Qualificação profissional" if h >= 160 else "Para começar ou aperfeiçoar"
+
+
+def texto_curso(r):
+    desc = re.sub(r"\s+", " ", r.get("Descrição") or "")[:280]
+    return json.dumps({"id": r["ID"], "titulo": r.get("Título", ""), "instituicao": (r.get("Entidade") or "")[:80],
+                       "descricao": desc, "duracao": r.get("Duração", "")}, ensure_ascii=False)
+
+
+def classificar_lote(lote, modelo):
+    assuntos = "\n".join(f"- {a}: {e}; {o}" for a, (e, o) in ASSUNTOS.items()) + f"\n- {FORA}: (nenhum eixo)"
+    areas = "\n".join(f"- {e}: {', '.join(a) if a else '(nenhuma)'}" for e, a in EIXOS.items())
+    pedido = PEDIDO.format(fora=FORA, assuntos=assuntos, areas=areas, cursos="\n".join(texto_curso(r) for r in lote))
+    texto, uso = claude(modelo, SISTEMA, pedido, max_tokens=6000, pensar=False)
+    try:
+        resposta = extrair_json(texto) or []
+    except Exception:  # noqa: BLE001
+        resposta = []
+    return {str(x.get("id")): x for x in resposta if isinstance(x, dict)}, uso
+
+
+def conferir(r, x, hoje):
+    """Valores a gravar, conferidos contra as listas fechadas."""
+    assunto = str((x or {}).get("assunto") or "").strip()
+    area = str((x or {}).get("area") or "").strip()
+    if assunto == FORA:
+        return {"Eixo": "", "Área tecnológica": "", "Assunto": FORA, "Degrau": "", "Área: como saiu": f"Claude, {hoje}"}
+    if assunto not in ASSUNTOS:
+        return {"Área: como saiu": f"dúvida ({assunto[:40] or 'sem resposta'}), {hoje}"}
+    eixo = ASSUNTOS[assunto][0]
+    if area not in EIXOS[eixo]:
+        area = ""
+    como = "página" if (x or {}).get("pagina") is True else "Claude"
+    if (x or {}).get("duvida") is True:
+        como = "dúvida"
+    return {"Eixo": eixo, "Área tecnológica": area, "Assunto": assunto, "Degrau": degrau(r),
+            "Área: como saiu": f"{como}, {hoje}"}
+
+
+def garantir_colunas(base):
+    cab = base.cabecalho("Cursos")
+    faltam = [c for c in COLUNAS if c not in cab]
+    if not faltam or base.local:
+        if base.local:
+            base.dados["Cursos"][0].extend(faltam)
+        return
+    folha = base.folha.worksheet("Cursos")
+    if folha.col_count < len(cab) + len(faltam):
+        folha.add_cols(len(cab) + len(faltam) - folha.col_count)
+    from base import letra
+    folha.update(range_name=f"{letra(len(cab))}1", values=[faltam], value_input_option="RAW")
+    base._cache.pop("Cursos", None)
+
+
+def main():
+    ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
+    cfg = config()
+    modelo = cfg.get("modelo_cursos", "claude-haiku-5-5")
+    hoje = datetime.date.today().isoformat()
+    base = Base()
+    if not ensaio:
+        garantir_colunas(base)
+    linhas = base.tabela("Cursos")
+    alvo = [r for r in linhas if (r.get("Estado") or "").strip() in ("Publicado", "Novo")
+            and not (r.get("Revisto por pessoa") or "").strip()
+            and not (r.get("Assunto") or "").strip() and not (r.get("Eixo") or "").strip()]
+    print(f"Cursos a classificar: {len(alvo)} (de {len(linhas)} linhas)")
+    if ensaio:
+        random.seed(24)
+        alvo = random.sample(alvo, min(80, len(alvo)))
+    lotes = [alvo[i:i + LOTE] for i in range(0, len(alvo), LOTE)]
+    respostas, custo = {}, 0.0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for res, uso in ex.map(lambda l: classificar_lote(l, modelo), lotes):
+            respostas.update(res)
+            custo += float((uso or {}).get("custo_tokens", 0) or 0)
+    alteracoes, amostra, contagem = [], [], {}
+    for r in alvo:
+        campos = conferir(r, respostas.get(r["ID"]), hoje)
+        alteracoes.append((r["_linha"], campos))
+        chave = campos.get("Assunto") or "(dúvida)"
+        contagem[chave] = contagem.get(chave, 0) + 1
+        amostra.append({"id": r["ID"], "titulo": r.get("Título"), "entidade": r.get("Entidade"),
+                        "duracao": r.get("Duração"), **campos})
+    print(f"Custo estimado: US$ {custo:.3f}")
+    for k, v in sorted(contagem.items(), key=lambda kv: -kv[1]):
+        print(f"  {v:5d}  {k}")
+    duvidas = [a for a in amostra if str(a.get("Área: como saiu", "")).startswith("dúvida")]
+    if ensaio:
+        gravar_json("estado/areas_amostra.json", {"data": hoje, "contagem": contagem, "cursos": amostra})
+        for a in amostra:
+            print(f"  {a['id']} | {str(a['titulo'])[:60]} | {a.get('Assunto', '')} | {a.get('Área tecnológica', '')} | "
+                  f"{a.get('Degrau', '')} | {a.get('Área: como saiu', '')}")
+        print("Ensaio: nada gravado na planilha.")
+        return
+    base.atualizar("Cursos", alteracoes)
+    gravar_json("estado/areas.json", {"data": hoje, "classificados": len(alvo), "contagem": contagem,
+                                       "duvidas": [{"id": a["id"], "titulo": a["titulo"]} for a in duvidas][:400]})
+    if duvidas:
+        registar_pendencia(base, f"Áreas (M37): {len(duvidas)} curso(s) ficaram em dúvida na classificação por eixo.",
+                           "Ver a lista em estado/areas.json e preencher Eixo, Área tecnológica e Assunto à mão, ou "
+                           "confirmar a escolha do Claude (coluna «Área: como saiu»).",
+                           "https://github.com/toolsforlab-glitch/social-project/blob/main/estado/areas.json",
+                           origem="classificar_areas.py")
+    print(f"Gravado: {len(alteracoes)} cursos; {len(duvidas)} em dúvida.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

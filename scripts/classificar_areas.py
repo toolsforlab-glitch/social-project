@@ -51,7 +51,7 @@ EIXOS = {
 # assunto do site -> (eixo, o que entra)
 ASSUNTOS = {
     "Beleza e estética": ("Ambiente e Saúde", "cabeleireiro, barbeiro, manicure, maquiagem, depilação, estética, massagem, podologia"),
-    "Saúde e cuidado de pessoas": ("Ambiente e Saúde", "cuidador de idosos ou de crianças, primeiros socorros, agente de saúde, farmácia, enfermagem, saúde mental"),
+    "Saúde e cuidado de pessoas": ("Ambiente e Saúde", "cuidador de idosos ou de crianças, primeiros socorros, agente de saúde, farmácia, enfermagem, saúde mental, práticas integrativas (auriculoterapia, reiki)"),
     "Meio ambiente": ("Ambiente e Saúde", "reciclagem, gestão de resíduos, educação ambiental, saneamento"),
     "Eletricidade e energia": ("Controle e Processos Industriais", "eletricista, instalações elétricas, energia solar, NR-10"),
     "Mecânica e manutenção": ("Controle e Processos Industriais", "mecânica de carros e motos, refrigeração e ar-condicionado, solda, usinagem, manutenção de máquinas"),
@@ -61,7 +61,7 @@ ASSUNTOS = {
     "Vendas, atendimento e comércio": ("Gestão e Negócios", "vendas, atendimento ao cliente, operador de caixa, comércio, marketing de vendas"),
     "Empreendedorismo e pequenos negócios": ("Gestão e Negócios", "abrir negócio, MEI, gestão de pequeno negócio, preço, fluxo de caixa do negócio"),
     "Finanças, contabilidade e crédito": ("Gestão e Negócios", "contabilidade, departamento pessoal, finanças de empresas, crédito, seguros"),
-    "Logística e estoque": ("Gestão e Negócios", "logística, almoxarifado, estoque, compras, armazém"),
+    "Logística e estoque": ("Gestão e Negócios", "logística, almoxarifado, estoque, compras, armazém (área Gerencial)"),
     "Recursos humanos": ("Gestão e Negócios", "recrutamento, rotinas de pessoal, gestão de pessoas"),
     "Informática básica e escritório digital": ("Informação e Comunicação", "informática básica, Windows, Word, Excel, internet, celular, ferramentas de escritório"),
     "Programação, dados e sistemas": ("Informação e Comunicação", "programação, desenvolvimento de sistemas e sites, dados, inteligência artificial, jogos"),
@@ -76,6 +76,7 @@ ASSUNTOS = {
     "Indústria e produção": ("Produção Industrial", "operador de produção, química, plásticos, marcenaria e móveis, materiais"),
     "Agricultura e pecuária": ("Recursos Naturais", "agricultura, horta, pecuária, apicultura, agroindústria rural, florestas"),
     "Pesca e aquicultura": ("Recursos Naturais", "pesca, criação de peixes, aquicultura"),
+    "Mineração": ("Recursos Naturais", "mineração, operação de mina, extração, garimpo legal, petróleo e gás"),
     "Segurança do trabalho e vigilância": ("Segurança", "segurança do trabalho, normas regulamentadoras (NR), brigada de incêndio, vigilante, bombeiro civil"),
     "Cozinha, gastronomia e bar": ("Turismo, Hospitalidade e Lazer", "cozinheiro, auxiliar de cozinha, garçom, barista, bartender, churrasco"),
     "Turismo, hotelaria e eventos": ("Turismo, Hospitalidade e Lazer", "turismo, guia, hotelaria, camareira, recepção de hotel, eventos, lazer e recreação"),

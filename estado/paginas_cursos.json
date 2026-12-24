@@ -74211,6 +74211,22 @@
 "titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Alcobaça",
 "ultimo": "2026-12-24"
 },
+"curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-gandu-c-2a59caff.html": {
+"cidades": [
+"Gandu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-2a59caff",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Gandu",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-iacu-c-ca9473ad.html": {
 "cidades": [
 "Iaçu"
@@ -74225,6 +74241,22 @@
 "tecnologia"
 ],
 "titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-ibirat-c-3fc08068.html": {
+"cidades": [
+"Ibirataia"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-3fc08068",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Ibirataia",
 "ultimo": "2026-12-24"
 },
 "curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-milagr-c-cea57ac0.html": {
@@ -75946,6 +75978,36 @@
 "titulo": "Técnico em Multimeios Didáticos – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-2c9cf467.html": {
+"cidades": [
+"Alcobaça"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-2c9cf467",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Alcobaça",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-4f52bb7f.html": {
+"cidades": [
+"Itanhém"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-4f52bb7f",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Itanhém",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-9a4989a4.html": {
 "cidades": [
 "Iaçu"
@@ -75959,6 +76021,51 @@
 "profissao"
 ],
 "titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-b970cad3.html": {
+"cidades": [
+"Gandu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-b970cad3",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Gandu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-d20343e4.html": {
+"cidades": [
+"Ibirataia"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-d20343e4",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Ibirataia",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-f147ac7a.html": {
+"cidades": [
+"Caravelas"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-f147ac7a",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Caravelas",
 "ultimo": "2026-12-24"
 },
 "curso-tecnico-em-multimidia-c-3c65dd49.html": {
@@ -76952,6 +77059,38 @@
 "titulo": "Técnico em Redes de Computadores",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-redes-de-computadores-ead-subsequente-if-baiano-p-c-77014a96.html": {
+"cidades": [
+"Ibirataia"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-77014a96",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Redes de Computadores (EaD, subsequente) – IF Baiano, polo Ibirataia",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-redes-de-computadores-ead-subsequente-if-baiano-p-c-e2b3300c.html": {
+"cidades": [
+"Gandu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-e2b3300c",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Redes de Computadores (EaD, subsequente) – IF Baiano, polo Gandu",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-redes-de-computadores-paragominas-psa-sectet-2027-c-135b5a52.html": {
 "cidades": [
 "Paragominas"
@@ -77051,6 +77190,21 @@
 "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Milagres",
 "ultimo": "2026-12-24"
 },
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-5a0fcefb.html": {
+"cidades": [
+"Gandu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-5a0fcefb",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Gandu",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-5d46b046.html": {
 "cidades": [
 "Iaçu"
@@ -77066,6 +77220,36 @@
 "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Iaçu",
 "ultimo": "2026-12-24"
 },
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-864c3751.html": {
+"cidades": [
+"Itanhém"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-864c3751",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Itanhém",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-963c0bbb.html": {
+"cidades": [
+"Caravelas"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-963c0bbb",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Caravelas",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-b326556e.html": {
 "cidades": [
 "Alcobaça"
@@ -77079,6 +77263,21 @@
 "profissao"
 ],
 "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Alcobaça",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-ba9c4f9a.html": {
+"cidades": [
+"Ibirataia"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-ba9c4f9a",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Ibirataia",
 "ultimo": "2026-12-24"
 },
 "curso-tecnico-em-secretaria-escolar-salvaterra-psa-sectet-2027-01-c-b47beb20.html": {
@@ -78041,6 +78240,36 @@
 "titulo": "Técnico em Vendas com ensino médio (EJA) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
 },
+"curso-tecnico-em-vendas-ead-subsequente-if-baiano-polo-caravelas-c-c3091b69.html": {
+"cidades": [
+"Caravelas"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-c3091b69",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Vendas (EaD, subsequente) – IF Baiano, polo Caravelas",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-vendas-ead-subsequente-if-baiano-polo-gandu-c-8228cb16.html": {
+"cidades": [
+"Gandu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-8228cb16",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Vendas (EaD, subsequente) – IF Baiano, polo Gandu",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-vendas-ead-subsequente-if-baiano-polo-iacu-c-d1351e0e.html": {
 "cidades": [
 "Iaçu"
@@ -78054,6 +78283,21 @@
 "profissao"
 ],
 "titulo": "Técnico em Vendas (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-vendas-ead-subsequente-if-baiano-polo-ibirataia-c-222ced52.html": {
+"cidades": [
+"Ibirataia"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-222ced52",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Vendas (EaD, subsequente) – IF Baiano, polo Ibirataia",
 "ultimo": "2026-12-24"
 },
 "curso-tecnico-em-vestuario-subsequente-para-quem-ja-terminou-o-ens-c-62553f0f.html": {

@@ -718,6 +718,6 @@ main details[open] > summary::before { --ic: var(--i-menos); }
   width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--anil); color: var(--cal); font-size: 1rem; }
 .degrau .lista > .curso:first-child { padding-top: .8rem; }
 .degrau .lista > .curso:last-child { border-bottom: 0; padding-bottom: .4rem; }
-.degrau.vazio .degrau-num { background: #c5cbe0; color: var(--anil-escuro); }
-.degrau.vazio > h3 { color: var(--tinta-suave); }
-.degrau.vazio > .meta { margin: 0; }
+.degrau.etapa-vazia .degrau-num { background: #c5cbe0; color: var(--anil-escuro); }
+.degrau.etapa-vazia > h3 { color: var(--tinta-suave); }
+.degrau.etapa-vazia > .meta { margin: 0; }

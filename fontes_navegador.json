@@ -430,7 +430,7 @@
    "regiao": "Paraíba",
    "cidade": "João Pessoa",
    "entidade": "Prefeitura de João Pessoa",
-   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição."
+   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição. 2026-12-24: wp-json lido no Chrome (posts desde 04/12): nada de cursos com inscrição aberta (rematrículas do Centro da Pessoa Idosa, Escola do Consumidor sem turmas); nada a criar."
   },
   {
    "nome": "Prefeitura do Jaboatão dos Guararapes (cursos com o SENAI, cursos para mulheres)",
@@ -600,7 +600,7 @@
    "entidade": "Prefeitura de Teresina",
    "tipo": "noticias",
    "url": "https://www.teresina.pi.gov.br/",
-   "nota": "Desde 5/12/2026 (cobertura T27: Teresina com 1 curso presencial). O GitHub não chega ao site (URLError); no Chrome, a API https://www.teresina.pi.gov.br/wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title responde e é a forma mais rápida de ver as notícias."
+   "nota": "Desde 5/12/2026 (cobertura T27: Teresina com 1 curso presencial). O GitHub não chega ao site (URLError); no Chrome, a API https://www.teresina.pi.gov.br/wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title responde e é a forma mais rápida de ver as notícias. 2026-12-24: wp-json lido no Chrome (posts desde 04/12): só cursos já começados ou encerrados (Canva e CapCut, garçom e bartender, design de sobrancelhas) e oficinas de um dia; nada a criar."
   },
   {
    "nome": "Prefeitura de Caxias do Sul – notícias",

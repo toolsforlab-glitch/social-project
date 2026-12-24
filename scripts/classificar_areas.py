@@ -25,7 +25,7 @@ TAREFAS=segundo (decisão do responsável, 24/12/2026: «quando os cursos possue
 um guia, uma ajuda ao estudante»): uma passada em todos os cursos profissionais já classificados que (1) pode trocar o
 assunto só para «Jardinagem e paisagismo» ou «Cuidados com animais», os dois assuntos novos, e (2) grava, na coluna
 «Assunto também», um segundo assunto quando o curso serve claramente a duas áreas. O curso aparece nas páginas dos
-dois assuntos; o eixo continua o do assunto principal.
+dois assuntos; o eixo continua o do assunto principal. «—» quer dizer que o curso foi visto e não tem segundo assunto.
 
 TAREFAS=corrigir: grava as correções escritas à mão em estado/areas_correcoes.json ({"correcoes": [{"id", "campos"}]}),
 conferidas contra as listas (assunto e assunto também da lista; eixo e área do assunto).
@@ -335,6 +335,8 @@ def segundo_assunto(base, cfg, hoje, ensaio):
             campos["Assunto também"] = tambem
         if campos.get("Assunto também"):
             contagem["tambem"] += 1
+        elif x:
+            campos["Assunto também"] = "—"  # visto, sem segundo assunto: não volta a ser perguntado
         if campos:
             alteracoes.append((r["_linha"], campos))
             exemplos.append({"id": r["ID"], "titulo": r.get("Título"), "assunto": atual, **campos})

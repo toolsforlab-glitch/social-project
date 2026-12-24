@@ -58,6 +58,10 @@ def item_longe(km, cidade_curso, base_cidade, c, hoje, uf, por_terra=True):
 
 
 def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
+    """Degraus só com cursos de inscrições abertas; os que só têm turmas por abrir vão para «abrem em breve» (regra
+    da auditoria automática: nenhum curso por abrir na lista de abertos)."""
+    futuros = [c for c in lista if janela.so_por_abrir(c, hoje)]
+    lista = [c for c in lista if not janela.so_por_abrir(c, hoje)]
     partes = []
     por_degrau = {}
     for c in lista:
@@ -83,7 +87,7 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
             if len(g) > POR_CIDADE:
                 partes.append(f"<details><summary>Ver mais {len(g) - POR_CIDADE} cursos em {e(cid)}</summary>\n"
                               + ul(item(c, hoje, onde) for c in g[POR_CIDADE:]) + "</details>\n")
-    return "".join(partes)
+    return "".join(partes) + pl.secao_em_breve(futuros, onde)
 
 
 def melhores_online(lista, n=MAX_ONLINE):
@@ -226,9 +230,10 @@ def gerar(cursos, areas, cfg, montar, docs):
                         corpo += (f"<details><summary>Ver cidades mais longe ({len(resto)} cursos)</summary>\n"
                                   + ul(item_longe(km, c2, cidade, c, hoje, uf) for km, c2, c in resto[:40]) + "</details>\n")
             corpo += destacar(a, uf, cidade, {id(c) for c in lista})
+            pag_cidade = f"{pl.PREFIXO}{pl.slug(cidade)}-{sigla.lower()}.html"
             corpo += (f'<p class="nota-pagina"><a href="{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html">{e(a)} '
-                      f'em todo o estado</a> · <a href="{pl.PREFIXO}{pl.slug(cidade)}-{sigla.lower()}.html">Todos os cursos '
-                      f'gratuitos em {e(cidade)}</a></p>\n')
+                      f'em todo o estado</a>' + (f' · <a href="{pag_cidade}">Todos os cursos gratuitos em {e(cidade)}</a>'
+                                                 if os.path.exists(os.path.join(docs, pag_cidade)) else "") + '</p>\n')
             gravar(f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla.lower()}.html", f"{titulo} | {nome_site}",
                    f"{titulo}: presenciais por etapa, on-line, outras cidades perto e cursos que ajudam a se destacar.",
                    cab + corpo)

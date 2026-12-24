@@ -21,6 +21,12 @@ TAREFAS=duvidas (pedido do responsável, 24/12/2026): segunda passada só nos cu
 auditoria (Sonnet). Grava a nova escolha («Claude Sonnet» ou, se continuar em dúvida, «dúvida (Sonnet)») e guarda a
 escolha anterior em estado/areas_duvidas.json, para a auditoria do ChatGPT comparar.
 
+TAREFAS=segundo (decisão do responsável, 24/12/2026: «quando os cursos possuem temas compostos […] é mais para ser
+um guia, uma ajuda ao estudante»): uma passada em todos os cursos profissionais já classificados que (1) pode trocar o
+assunto só para «Jardinagem e paisagismo» ou «Cuidados com animais», os dois assuntos novos, e (2) grava, na coluna
+«Assunto também», um segundo assunto quando o curso serve claramente a duas áreas. O curso aparece nas páginas dos
+dois assuntos; o eixo continua o do assunto principal.
+
 TAREFAS=aplicar_chatgpt (auditoria do ChatGPT de 24/12/2026, decisão do responsável): lê estado/areas_chatgpt.json e
 grava as escolhas conferidas contra as listas: nas dúvidas, certeza alta ou média vira «ChatGPT»; certeza baixa fica
 «dúvida (ChatGPT, certeza baixa)» com a escolha dele, para abrir a página do curso. Da amostra, só as mudanças de
@@ -83,6 +89,8 @@ ASSUNTOS = {
     "Música, artes e cultura": ("Produção Cultural e Design", "música, teatro, dança, artes visuais, produção cultural"),
     "Costura e moda": ("Produção Industrial", "costura, corte e costura, modelagem, conserto de roupas, moda"),
     "Indústria e produção": ("Produção Industrial", "operador de produção, química, plásticos, marcenaria e móveis, materiais"),
+    "Jardinagem e paisagismo": ("Infraestrutura", "jardineiro, jardinagem, plantas ornamentais, jardins verticais, paisagismo"),
+    "Cuidados com animais": ("Recursos Naturais", "banho e tosa, pet shop, adestramento, cuidados com cães e gatos, técnico em veterinária"),
     "Agricultura e pecuária": ("Recursos Naturais", "agricultura, horta, pecuária, apicultura, agroindústria rural, florestas"),
     "Pesca e aquicultura": ("Recursos Naturais", "pesca, criação de peixes, aquicultura"),
     "Mineração": ("Recursos Naturais", "mineração, operação de mina, extração, garimpo legal, petróleo e gás"),
@@ -252,12 +260,96 @@ def aplicar_chatgpt(base, hoje, ensaio):
                                origem="classificar_areas.py")
 
 
+PEDIDO_SEGUNDO = """Cada curso já tem um assunto. Para cada um, responda:
+1. "novo": só se o curso for de jardinagem ou paisagismo, escreva "Jardinagem e paisagismo"; só se for de cuidados com \
+animais de estimação ou de veterinária, escreva "Cuidados com animais"; nos outros casos, "".
+2. "tambem": outro assunto da lista, diferente do principal, quando o curso também serve claramente a quem procura \
+esse outro assunto (exemplo: «Preço de venda para salões de beleza» = Empreendedorismo e pequenos negócios, e também \
+Beleza e estética). Na dúvida, "".
+
+Assuntos:
+{assuntos}
+
+Cursos:
+{cursos}
+
+Responda só com JSON entre <json></json>: [{{"id": "...", "novo": "", "tambem": ""}}]"""
+
+
+def segundo_lote(lote, modelo):
+    assuntos = "\n".join(f"- {a}: {o}" for a, (e, o) in ASSUNTOS.items())
+    cursos = "\n".join(json.dumps({**json.loads(texto_curso(r)), "assunto": r.get("Assunto", "")}, ensure_ascii=False)
+                       for r in lote)
+    texto, uso = claude(modelo, SISTEMA, PEDIDO_SEGUNDO.format(assuntos=assuntos, cursos=cursos), max_tokens=5000,
+                        pensar=False)
+    try:
+        resposta = extrair_json(texto) or []
+    except Exception:  # noqa: BLE001
+        resposta = []
+    return {str(x.get("id")): x for x in resposta if isinstance(x, dict)}, uso
+
+
+def segundo_assunto(base, cfg, hoje, ensaio):
+    modelo = cfg.get("modelo_cursos", "claude-haiku-5-5")
+    cab = base.cabecalho("Cursos")
+    if "Assunto também" not in cab and not base.local and not ensaio:
+        from base import letra
+        folha = base.folha.worksheet("Cursos")
+        if folha.col_count < len(cab) + 1:
+            folha.add_cols(1)
+        folha.update(range_name=f"{letra(len(cab))}1", values=[["Assunto também"]], value_input_option="RAW")
+        base._cache.pop("Cursos", None)
+    linhas = base.tabela("Cursos")
+    alvo = [r for r in linhas if (r.get("Estado") or "").strip() in ("Publicado", "Novo")
+            and not (r.get("Revisto por pessoa") or "").strip()
+            and (r.get("Assunto") or "").strip() in ASSUNTOS and not (r.get("Assunto também") or "").strip()]
+    if ensaio:
+        random.seed(5)
+        alvo = random.sample(alvo, min(120, len(alvo)))
+    print(f"Segunda área: {len(alvo)} cursos")
+    lotes = [alvo[i:i + LOTE] for i in range(0, len(alvo), LOTE)]
+    respostas, custo = {}, 0.0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for res, uso in ex.map(lambda l: segundo_lote(l, modelo), lotes):
+            respostas.update(res)
+            custo += float((uso or {}).get("custo_tokens", 0) or 0)
+    alteracoes, contagem, exemplos = [], {"novo": 0, "tambem": 0}, []
+    for r in alvo:
+        x = respostas.get(r["ID"]) or {}
+        atual = r.get("Assunto", "").strip()
+        campos = {}
+        novo = str(x.get("novo") or "").strip()
+        if novo in ("Jardinagem e paisagismo", "Cuidados com animais") and novo != atual:
+            eixo = ASSUNTOS[novo][0]
+            campos.update({"Eixo": eixo, "Assunto": novo, "Área tecnológica": "",
+                           "Área: como saiu": f"Claude (assunto novo), {hoje}"})
+            campos["Assunto também"] = atual if atual != FORA else ""
+            atual = novo
+            contagem["novo"] += 1
+        tambem = str(x.get("tambem") or "").strip()
+        if not campos.get("Assunto também") and tambem in ASSUNTOS and tambem != atual:
+            campos["Assunto também"] = tambem
+        if campos.get("Assunto também"):
+            contagem["tambem"] += 1
+        if campos:
+            alteracoes.append((r["_linha"], campos))
+            exemplos.append({"id": r["ID"], "titulo": r.get("Título"), "assunto": atual, **campos})
+    print(f"Custo estimado: US$ {custo:.3f}; {contagem}")
+    for e in exemplos[:50]:
+        print(f"  {e['id']} | {str(e['titulo'])[:55]} | {e['assunto']} | também: {e.get('Assunto também', '')}")
+    gravar_json("estado/areas_segundo.json", {"data": hoje, "ensaio": ensaio, "contagem": contagem, "cursos": exemplos})
+    if not ensaio:
+        base.atualizar("Cursos", alteracoes)
+
+
 def main():
     ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
     cfg = config()
     modelo = cfg.get("modelo_cursos", "claude-haiku-5-5")
     hoje = datetime.date.today().isoformat()
     base = Base()
+    if (os.environ.get("TAREFAS") or "").strip() == "segundo":
+        return segundo_assunto(base, cfg, hoje, ensaio)
     if (os.environ.get("TAREFAS") or "").strip() == "aplicar_chatgpt":
         return aplicar_chatgpt(base, hoje, ensaio)
     if not ensaio:

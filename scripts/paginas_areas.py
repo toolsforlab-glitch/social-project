@@ -75,7 +75,7 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
         rotulo = (f'<span class="degrau-num">{num}</span> ' if num else "") + e(nome)
         if not v:
             if num:
-                partes.append(f'<section class="degrau vazio"><h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. '
+                partes.append(f'<section class="degrau etapa-vazia"><h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. '
                               f'Nenhum curso nesta etapa agora.</p></section>\n')
             continue
         v = sorted(v, key=lambda c: (pl.prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))

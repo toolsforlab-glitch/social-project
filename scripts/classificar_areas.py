@@ -92,8 +92,8 @@ ASSUNTOS = {
     "Música, artes e cultura": ("Produção Cultural e Design", "música, teatro, dança, artes visuais, produção cultural"),
     "Costura e moda": ("Produção Industrial", "costura, corte e costura, modelagem, conserto de roupas, moda"),
     "Indústria e produção": ("Produção Industrial", "operador de produção, química, plásticos, marcenaria e móveis, materiais"),
-    "Jardinagem e paisagismo": ("Infraestrutura", "jardineiro, jardinagem, plantas ornamentais, jardins verticais, paisagismo"),
-    "Cuidados com animais": ("Recursos Naturais", "banho e tosa, pet shop, adestramento, cuidados com cães e gatos, técnico em veterinária"),
+    "Jardinagem e paisagismo": ("Infraestrutura", "jardineiro, jardinagem, plantas ornamentais, jardins verticais, paisagismo (horta, pomar e plantas medicinais ficam em Agricultura e pecuária)"),
+    "Cuidados com animais": ("Recursos Naturais", "banho e tosa, pet shop, adestramento de cães, cuidados com cães e gatos, técnico em veterinária (animais de criação, como bois, cavalos, ovelhas e abelhas, ficam em Agricultura e pecuária)"),
     "Agricultura e pecuária": ("Recursos Naturais", "agricultura, horta, pecuária, apicultura, agroindústria rural, florestas"),
     "Pesca e aquicultura": ("Recursos Naturais", "pesca, criação de peixes, aquicultura"),
     "Mineração": ("Recursos Naturais", "mineração, operação de mina, extração, garimpo legal, petróleo e gás"),
@@ -264,8 +264,9 @@ def aplicar_chatgpt(base, hoje, ensaio):
 
 
 PEDIDO_SEGUNDO = """Cada curso já tem um assunto. Para cada um, responda:
-1. "novo": só se o curso for de jardinagem ou paisagismo, escreva "Jardinagem e paisagismo"; só se for de cuidados com \
-animais de estimação ou de veterinária, escreva "Cuidados com animais"; nos outros casos, "".
+1. "novo": só se o curso for de jardinagem ou paisagismo (não de horta, pomar ou plantas medicinais), escreva \
+"Jardinagem e paisagismo"; só se for de cuidados com animais de estimação ou de técnico em veterinária (não de animais \
+de criação, como bois, cavalos, ovelhas e abelhas), escreva "Cuidados com animais"; nos outros casos, "".
 2. "tambem": outro assunto da lista, diferente do principal, quando o curso também serve claramente a quem procura \
 esse outro assunto (exemplo: «Preço de venda para salões de beleza» = Empreendedorismo e pequenos negócios, e também \
 Beleza e estética). Na dúvida, "".

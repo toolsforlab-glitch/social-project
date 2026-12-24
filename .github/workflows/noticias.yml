@@ -353,6 +353,13 @@ jobs:
         timeout-minutes: 5
         run: cd scripts && python3 expirar.py
 
+      - name: Área profissional dos cursos novos pelos eixos do MEC (regra M37; Haiku, centavos)
+        if: ${{ always() }}
+        timeout-minutes: 10
+        run: |
+          cd scripts && python3 classificar_areas.py || echo 'áreas não classificadas'
+          TAREFAS=segundo python3 classificar_areas.py || echo 'segundo assunto não gravado'
+
       - name: Atualizar o site a partir da planilha
         id: construir
         if: ${{ always() }}

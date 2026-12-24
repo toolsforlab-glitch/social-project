@@ -14,7 +14,12 @@ Cada curso recebeu, de listas fechadas:
 
 Cursos que não preparam para uma ocupação (matérias da escola, cultura geral, pré-vestibular, direitos e cidadania, idiomas e Libras para a vida, EJA, finanças pessoais, desenvolvimento pessoal) ficam com o assunto «Não é formação profissional» e sem eixo: no site eles ficam nos temas de sempre.
 
-Números: 5.116 cursos classificados; 829 ficaram como «dúvida» (72 deles sem assunto). O arquivo **amostra_areas.csv** tem 465 cursos: até 10 de cada assunto, escolhidos ao acaso, e mais 150 dos marcados como «dúvida».
+Números: 5.116 cursos classificados pelo Claude Haiku; 829 ficaram como «dúvida». Esses passaram depois por uma segunda leitura com um modelo mais forte (Claude Sonnet): 273 foram resolvidos e 507 continuam em dúvida.
+
+Arquivos:
+
+- **amostra_areas.csv** (tarefa 1): 465 cursos da primeira classificação, até 10 de cada assunto escolhidos ao acaso e mais 150 dos marcados como «dúvida» (antes da segunda leitura).
+- **duvidas_parte1.csv**, **duvidas_parte2.csv** e **duvidas_parte3.csv** (tarefa 2): os 507 cursos que continuam em dúvida, com a escolha do Haiku e a do Sonnet lado a lado, 169 em cada arquivo.
 
 ## Listas usadas
 
@@ -67,7 +72,7 @@ Números: 5.116 cursos classificados; 829 ficaram como «dúvida» (72 deles sem
 - **Segurança**: (o catálogo não lista áreas)
 - **Turismo, Hospitalidade e Lazer**: Acolhimento e Hospedagem, Apoio técnico a eventos, Atividades Turísticas, Recreação e Sociabilidade, Serviços de Gastronomia
 
-## O que peço
+## Tarefa 1: revisar a amostra (amostra_areas.csv)
 
 1. **Revise cada linha da amostra** e aponte só as que estão erradas ou duvidosas: assunto, área tecnológica ou degrau. Para o degrau, confira só se o código errou (por exemplo, um curso técnico que não foi reconhecido, ou uma duração mal lida).
 2. **Para cada erro, diga o valor certo** escolhido nas mesmas listas, e o motivo em uma frase. Se souber que o MEC põe aquela ocupação noutro eixo (pelo Catálogo Nacional de Cursos Técnicos ou pelo Guia de Cursos FIC), diga qual documento.
@@ -78,7 +83,20 @@ Números: 5.116 cursos classificados; 829 ficaram como «dúvida» (72 deles sem
 
 Não invente informações sobre os cursos: julgue pelo título, pela instituição, pela descrição e pela duração que estão no arquivo.
 
-## Formato da resposta
+## Tarefa 2: decidir os cursos em dúvida (duvidas_parte1, 2 e 3)
+
+Um arquivo por vez, na ordem, para nenhuma linha ficar de fora. Para cada curso do arquivo:
+
+1. Escolha o **assunto** (da lista acima) e a **área tecnológica** (dentro do eixo do assunto, ou vazio). Pode ser a escolha do Haiku, a do Sonnet ou outra da lista.
+2. Diga a **certeza**: alta, média ou baixa. Use baixa quando o título e a descrição não deixam saber o que o curso ensina; nesses casos, eu abro a página do curso.
+
+Responda com uma tabela com **todas** as linhas do arquivo, na mesma ordem:
+
+| ID | Assunto | Área tecnológica | Certeza |
+
+No fim de cada arquivo, escreva quantas linhas respondeu, para eu conferir que não faltou nenhuma.
+
+## Formato da resposta da tarefa 1
 
 Primeiro, uma tabela só com as linhas que precisam mudar:
 

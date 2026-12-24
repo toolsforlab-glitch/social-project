@@ -1092,6 +1092,15 @@ def main():
     # para os títulos das páginas dos cursos sem repetições (paginas_cursos.desambiguar, 12/12/2026)
     montar.encurtar, montar.cortar, montar.maximo = (lambda t: titulo_curto(t, nome)), cortar_palavra, TITULO_MAX
     lugares, datas_cursos = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
+    # páginas de área profissional (regra M37), em prévia: noindex, fora do sitemap e sem links (24/12/2026)
+    try:
+        import paginas_areas
+        areas = {r["ID"]: {"assunto": (r.get("Assunto") or "").strip(), "tambem": (r.get("Assunto também") or "").strip(),
+                           "eixo": (r.get("Eixo") or "").strip(), "degrau": (r.get("Degrau") or "").strip()}
+                 for r in base.tabela("Cursos") if r.get("ID") and (r.get("Assunto") or "").strip()}
+        print(f"Páginas de área (prévia): {len(paginas_areas.gerar(cursos_site, areas, cfg, montar, docs))}.")
+    except Exception as ex:  # noqa: BLE001  (a prévia nunca derruba o site)
+        print(f"AVISO: páginas de área não geradas ({type(ex).__name__}: {ex})")
     # guias em páginas próprias, também os da planilha que antes só o app.js mostrava (30/11/2026)
     with open(os.path.join(docs, "dados", "guias.json"), encoding="utf-8") as f:
         guias_planilha = json.load(f)["guias"]

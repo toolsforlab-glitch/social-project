@@ -74195,6 +74195,54 @@
 "titulo": "Técnico em Informática – Curuçá (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-alcoba-c-27901f7e.html": {
+"cidades": [
+"Alcobaça"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-27901f7e",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Alcobaça",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-iacu-c-ca9473ad.html": {
+"cidades": [
+"Iaçu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-ca9473ad",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-informatica-ead-subsequente-if-baiano-polo-milagr-c-cea57ac0.html": {
+"cidades": [
+"Milagres"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-cea57ac0",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"tecnologia"
+],
+"titulo": "Técnico em Informática (EaD, subsequente) – IF Baiano, polo Milagres",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-informatica-integrado-ao-ensino-medio-eja-proeja-c-20b36079.html": {
 "cidades": [
 "Macapá"
@@ -75898,6 +75946,21 @@
 "titulo": "Técnico em Multimeios Didáticos – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-multimeios-didaticos-ead-subsequente-if-baiano-po-c-9a4989a4.html": {
+"cidades": [
+"Iaçu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-9a4989a4",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Multimeios Didáticos (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-multimidia-c-3c65dd49.html": {
 "cidades": [
 "São Paulo",
@@ -76973,6 +77036,51 @@
 "titulo": "Técnico em Secretaria Escolar – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-279206e5.html": {
+"cidades": [
+"Milagres"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-279206e5",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Milagres",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-5d46b046.html": {
+"cidades": [
+"Iaçu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-5d46b046",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
+},
+"curso-tecnico-em-secretaria-escolar-ead-subsequente-if-baiano-polo-c-b326556e.html": {
+"cidades": [
+"Alcobaça"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-b326556e",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Alcobaça",
+"ultimo": "2026-12-24"
+},
 "curso-tecnico-em-secretaria-escolar-salvaterra-psa-sectet-2027-01-c-b47beb20.html": {
 "cidades": [
 "Salvaterra"
@@ -77932,6 +78040,21 @@
 ],
 "titulo": "Técnico em Vendas com ensino médio (EJA) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
+},
+"curso-tecnico-em-vendas-ead-subsequente-if-baiano-polo-iacu-c-d1351e0e.html": {
+"cidades": [
+"Iaçu"
+],
+"desde": "2026-12-24",
+"entidade": "IF Baiano",
+"id": "C-d1351e0e",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Vendas (EaD, subsequente) – IF Baiano, polo Iaçu",
+"ultimo": "2026-12-24"
 },
 "curso-tecnico-em-vestuario-subsequente-para-quem-ja-terminou-o-ens-c-62553f0f.html": {
 "cidades": [

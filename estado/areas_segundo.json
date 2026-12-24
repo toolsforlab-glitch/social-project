@@ -1,0 +1,316 @@
+{
+ "data": "2026-12-24",
+ "ensaio": true,
+ "contagem": {
+  "novo": 3,
+  "tambem": 49
+ },
+ "cursos": [
+  {
+   "id": "C-1fa5baab",
+   "titulo": "Masseiro",
+   "assunto": "Beleza e estética",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-d751fe69",
+   "titulo": "Importação: rotinas e procedimentos",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Logística e estoque"
+  },
+  {
+   "id": "C-1435f28d",
+   "titulo": "Elaboração de Manual de Boas Práticas e POP para Comércio e Serviços de Alimentação",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "Segurança do trabalho e vigilância"
+  },
+  {
+   "id": "C-52393f40",
+   "titulo": "Higiene no Trabalho: iluminação, som e agentes químicos",
+   "assunto": "Segurança do trabalho e vigilância",
+   "Assunto também": "Meio ambiente"
+  },
+  {
+   "id": "C-6ff75e5c",
+   "titulo": "Cursos gratuitos de qualificação da Fundação Bradesco em Campinas (presenciais, inscrição na lista de espera)",
+   "assunto": "Artesanato",
+   "Assunto também": "Costura e moda"
+  },
+  {
+   "id": "C-c8b1e909",
+   "titulo": "Design para quem não é Designer",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Administração e escritório"
+  },
+  {
+   "id": "C-34a6d058",
+   "titulo": "Boas Práticas Agrícolas",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Meio ambiente"
+  },
+  {
+   "id": "C-f9c08ff1",
+   "titulo": "Empreendedorismo Digital",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Informática básica e escritório digital"
+  },
+  {
+   "id": "C-d104312d",
+   "titulo": "Alcance seu cliente melhorando a divulgação do seu negócio",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-26271fb1",
+   "titulo": "Boas práticas de uso e conservação da água nas propriedades rurais",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Meio ambiente"
+  },
+  {
+   "id": "C-b18998d0",
+   "titulo": "Design para Criação de Layouts",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Artesanato"
+  },
+  {
+   "id": "C-5e66925b",
+   "titulo": "Café da Manhã de Hotel: Preparo e Atendimento",
+   "assunto": "Turismo, hotelaria e eventos",
+   "Assunto também": "Cozinha, gastronomia e bar"
+  },
+  {
+   "id": "C-47089253",
+   "titulo": "Noções de Amarração de Cargas no Transporte Rodoviário",
+   "assunto": "Transporte e condução",
+   "Assunto também": "Segurança do trabalho e vigilância"
+  },
+  {
+   "id": "C-6be44cc3",
+   "titulo": "Artesanato - Introdução a Costura e Transformação das Peças do Vestuário",
+   "assunto": "Costura e moda",
+   "Assunto também": "Artesanato"
+  },
+  {
+   "id": "C-3a44a4ff",
+   "titulo": "Trabalhador agropecuário em geral / Brigadista Florestal - Complementar",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Segurança do trabalho e vigilância"
+  },
+  {
+   "id": "C-75f22c60",
+   "titulo": "Técnicas para Confeitaria: produções sem glúten e sem lactose",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Cozinha, gastronomia e bar"
+  },
+  {
+   "id": "C-967f00fb",
+   "titulo": "Comida Natalina",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Cozinha, gastronomia e bar"
+  },
+  {
+   "id": "C-02f3e2c0",
+   "titulo": "Processamento caseiro do milho",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-0763ae07",
+   "titulo": "PGR - IMPOSTO DE RENDA NA GESTÃO RURAL",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-a85b4570",
+   "titulo": "Processamento caseiro de carnes de peixes",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-69a52165",
+   "titulo": "Técnico em Veterinária – Belém (PSA Sectet 2027/01)",
+   "assunto": "Cuidados com animais",
+   "Eixo": "Recursos Naturais",
+   "Assunto": "Cuidados com animais",
+   "Área tecnológica": "",
+   "Área: como saiu": "Claude (assunto novo), 2026-12-24",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-6fbddfd7",
+   "titulo": "Marketing Digital | Geração de Conteúdo com Inteligência Artificial",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-a1209d85",
+   "titulo": "Organização de Shows",
+   "assunto": "Turismo, hotelaria e eventos",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-7d190f1f",
+   "titulo": "Controle de caixa simplificado",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Finanças, contabilidade e crédito"
+  },
+  {
+   "id": "C-fdde53ec",
+   "titulo": "Assistente de Produção 3d",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-e77926cc",
+   "titulo": "Cafeicultura - Produtos agroindustriais como forma de agregação de valor",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-f1514137",
+   "titulo": "AVV - Educação Financeira e Empreendedora",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Finanças, contabilidade e crédito"
+  },
+  {
+   "id": "C-d9aac0e9",
+   "titulo": "Tópicos Especiais em Meio Ambiente",
+   "assunto": "Meio ambiente",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-032433f7",
+   "titulo": "Custos para produzir no campo",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Finanças, contabilidade e crédito"
+  },
+  {
+   "id": "C-c609c3d0",
+   "titulo": "Banhista – Auxiliar de Pet Shop (Caminho da Capacitação, Guarulhos)",
+   "assunto": "Cuidados com animais",
+   "Eixo": "Recursos Naturais",
+   "Assunto": "Cuidados com animais",
+   "Área tecnológica": "",
+   "Área: como saiu": "Claude (assunto novo), 2026-12-24",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-495a1896",
+   "titulo": "Ideação de uma Startup: Principais Aspectos Legais",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Finanças, contabilidade e crédito"
+  },
+  {
+   "id": "C-61008dc0",
+   "titulo": "Artesanato em palha de milho - Decorativos",
+   "assunto": "Artesanato",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-64553af7",
+   "titulo": "Queijos Artesanais do Brasil",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-4757ec01",
+   "titulo": "Organizador de Eventos",
+   "assunto": "Turismo, hotelaria e eventos",
+   "Assunto também": "Administração e escritório"
+  },
+  {
+   "id": "C-146e0161",
+   "titulo": "Urban Jungle: jardinagem para interiores",
+   "assunto": "Jardinagem e paisagismo",
+   "Eixo": "Infraestrutura",
+   "Assunto": "Jardinagem e paisagismo",
+   "Área tecnológica": "",
+   "Área: como saiu": "Claude (assunto novo), 2026-12-24",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-cc5c36c9",
+   "titulo": "Quero colocar minha empresa na internet",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-2c43df96",
+   "titulo": "Processamento de Peixes",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Pesca e aquicultura"
+  },
+  {
+   "id": "C-a0380e00",
+   "titulo": "Tráfego Pago Como Anunciar no Instagram e Facebook",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Vendas, atendimento e comércio"
+  },
+  {
+   "id": "C-83ff679a",
+   "titulo": "Implantação e Gestão de Agências de Turismo",
+   "assunto": "Turismo, hotelaria e eventos",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-78228165",
+   "titulo": "Mecânica Agrícola | Oficina Volante",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-39f33e2f",
+   "titulo": "Nutrição em Hospitais - gastronomia como diferencial",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-0a997bf9",
+   "titulo": "PCM – Planejamento e Controle da Manutenção",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "Indústria e produção"
+  },
+  {
+   "id": "C-1e7f8265",
+   "titulo": "Técnicas para Bartender",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "Turismo, hotelaria e eventos"
+  },
+  {
+   "id": "C-b50b1982",
+   "titulo": "Administração rural - Noções básicas",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-9647ecc2",
+   "titulo": "Garçom",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "Turismo, hotelaria e eventos"
+  },
+  {
+   "id": "C-67b96b51",
+   "titulo": "Piscicultura: Sistemas de Cultivo",
+   "assunto": "Pesca e aquicultura",
+   "Assunto também": "Agricultura e pecuária"
+  },
+  {
+   "id": "C-969dca9c",
+   "titulo": "Negócios Baseados em Plataformas Digitais",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Vendas, atendimento e comércio"
+  },
+  {
+   "id": "C-aa8e425d",
+   "titulo": "Técnicas de Produção de Sobremesas",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "Cozinha, gastronomia e bar"
+  },
+  {
+   "id": "C-ffa5be5c",
+   "titulo": "Trilha de Empreendedorismo - UNISUAM",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Administração e escritório"
+  }
+ ]
+}

@@ -86,7 +86,9 @@
    "https://www.anapolis.go.gov.br/prefeitura-abre-inscricoes-para-duas-novas-turmas-de-oficina-de-panetone/": "2026-12-05",
    "https://www.anapolis.go.gov.br/prefeitura-abre-inscricoes-para-cursos-gratuitos-de-ingles-oratoria-inteligencia-artificial-e-outras-areas/": "2026-12-09"
   },
-  "Prefeitura de Senador Canedo": {},
+  "Prefeitura de Senador Canedo": {
+   "https://senadorcanedo.go.gov.br/100-alunos-concluem-cursos-de-qualificacao-em-senador-canedo/": "2026-12-24"
+  },
   "Prefeitura de Rio Verde": {},
   "Instituto Federal de Mato Grosso (IFMT) – reitoria e campi": {
    "https://ifmt.edu.br/blog/abertas-inscricoes-para-96-vagas-em-cursos-tecnicos-subsequentes-em-6-campi/": "2026-11-29",
@@ -301,7 +303,8 @@
    "https://portal.educacao.pe.gov.br/secretaria-de-educacao-de-pernambuco-lanca-edital-com-mais-de-95-mil-vagas-para-cursos-tecnicos-subsequentes-presenciais/": "2026-11-29"
   },
   "Instituto Federal de Pernambuco (IFPE) – reitoria e campi": {
-   "https://portal.ifpe.edu.br/noticias/mec-e-fnde-abrem-inscricoes-para-curso-de-capacitacao-para-merendeiras/": "2026-12-04"
+   "https://portal.ifpe.edu.br/noticias/mec-e-fnde-abrem-inscricoes-para-curso-de-capacitacao-para-merendeiras/": "2026-12-04",
+   "https://portal.ifpe.edu.br/noticias/ifpe-prorroga-inscricoes-para-cursos-tecnicos-em-bezerros-goiana-e-santa-cruz-do-capibaribe/": "2026-12-24"
   },
   "Prefeitura de Arapiraca": {
    "https://web.arapiraca.al.gov.br/2026/11/prefeitura-de-arapiraca-inicia-primeira-turma-do-curso-de-excel-do-basico-ao-avancado/": "2026-12-05"
@@ -682,55 +685,55 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "Prefeitura de Porto Velho": {
    "desde": "2026-12-23",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.portovelho.ro.gov.br/noticias"
   },
   "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
    "desde": "2026-12-23",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "TimeoutError",
    "link": "https://www.ifto.edu.br/editais/em-aberto"
   },
   "Prefeitura de Camaragibe – notícias (RSS)": {
    "desde": "2026-12-23",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-24",
    "erro": "URLError",
    "link": "https://www.camaragibe.pe.gov.br/feed/"
   }

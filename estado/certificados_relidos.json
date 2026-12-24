@@ -1,8 +1,15 @@
 {
  "data": "2026-12-24",
  "ensaio": true,
- "cursos_sem_certificado": 38,
- "paginas_relidas": 38,
- "paginas_sem_abrir": 0,
- "achados": []
+ "cursos_sem_certificado": 4143,
+ "paginas_relidas": 2500,
+ "paginas_sem_abrir": 1242,
+ "achados": [
+  {
+   "id": "C-54b412d9",
+   "titulo": "Rastreabilidade Vegetal",
+   "url": "https://ead.senar.org.br/cursos/rastreabilidade-vegetal",
+   "frase": "Tópicos relacionados RASTREABILIDADE, PRODUÇÃO VEGETAL, CERTIFICAÇÃO Matricule-se gratuitamente Carga horária 20 horas Duração 30 Dias Próxima turma Início imediato Aulas 100% Online Com Certificado Curso Sem tutoria Público a que o curso é destinado Produtores e administradores rurais interessados "
+  }
+ ]
 }

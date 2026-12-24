@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 174
+   "cursos_presenciais": 179
   },
   {
    "posicao": 2,
@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 100
+   "cursos_presenciais": 101
   },
   {
    "posicao": 4,
@@ -91,14 +91,14 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 10
   },
   {
    "posicao": 14,
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 15,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 5
   },
   {
    "posicao": 22,
@@ -182,14 +182,14 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 6
   },
   {
    "posicao": 27,
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 5
+   "cursos_presenciais": 4
   },
   {
    "posicao": 28,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 9
   },
   {
    "posicao": 40,

@@ -288,6 +288,56 @@ def gerar(cursos, areas, cfg, montar, docs):
                    cab + corpo)
     for c in ativos:
         c.pop("_degrau", None)
+    inserir_nas_cidades(docs, por_area_cid, estados, hoje)
     with open(REGISTO, "w", encoding="utf-8") as f:
         json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
     return gravados
+
+
+MOSTRAR_AREAS = 6
+MARCA_CIDADE = '<h2 class="so-leitor">Cursos com inscrições abertas</h2>'
+
+
+def inserir_nas_cidades(docs, por_area_cid, estados, hoje):
+    """Bloco «Por área profissional» no topo de cada página de cidade (pedido do responsável, 24/12/2026: primeiro
+    caminho do site até as páginas de área). Lista as áreas com curso presencial de inscrições abertas na cidade, da
+    que tem mais cursos para a que tem menos; cada uma leva à página de área da cidade ou, se ela não existir, à do
+    estado. A página de cidade é refeita a cada construção, por isso o bloco entra de novo sempre."""
+    por_cidade = {}
+    for (a, uf, cidade), lista in por_area_cid.items():
+        if a not in ca.ASSUNTOS or uf not in estados:
+            continue
+        n = sum(1 for c in lista if not janela.so_por_abrir(c, hoje))
+        if n:
+            por_cidade.setdefault((uf, cidade), []).append((a, n))
+    feitas = 0
+    for (uf, cidade), areas_cid in por_cidade.items():
+        sigla = uf[3:].lower()
+        caminho = os.path.join(docs, f"{pl.PREFIXO}{pl.slug(cidade)}-{sigla}.html")
+        if not os.path.exists(caminho):
+            continue
+        with open(caminho, encoding="utf-8") as f:
+            texto = f.read()
+        texto = re.sub(r'<section class="por-area">.*?</section>\n', "", texto, flags=re.S)
+        if MARCA_CIDADE not in texto:
+            continue
+        areas_cid.sort(key=lambda x: (-x[1], x[0]))
+        def li(a, n):
+            pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla}.html"
+            if not os.path.exists(os.path.join(docs, pag)):
+                pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html"
+            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s" if n > 1 else ""}</span></li>\n'
+        vis = "".join(li(a, n) for a, n in areas_cid[:MOSTRAR_AREAS])
+        resto = areas_cid[MOSTRAR_AREAS:]
+        bloco = (f'<section class="por-area"><h2>Cursos por área profissional em {e(cidade)}</h2>\n'
+                 '<p class="meta">Em cada área, do curso curto ao técnico, com cursos on-line para completar.</p>\n'
+                 f'<ul class="areas-lista">\n{vis}</ul>\n')
+        if resto:
+            bloco += (f'<details><summary>Ver mais {len(resto)} área{"s" if len(resto) > 1 else ""}</summary>\n'
+                      f'<ul class="areas-lista">\n{"".join(li(a, n) for a, n in resto)}</ul></details>\n')
+        bloco += "</section>\n"
+        texto = texto.replace(MARCA_CIDADE, bloco + MARCA_CIDADE, 1)
+        with open(caminho, "w", encoding="utf-8") as f:
+            f.write(texto)
+        feitas += 1
+    print(f"Bloco de áreas nas páginas de cidade: {feitas}.")

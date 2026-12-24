@@ -721,3 +721,15 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 .degrau.etapa-vazia .degrau-num { background: #c5cbe0; color: var(--anil-escuro); }
 .degrau.etapa-vazia > h3 { color: var(--tinta-suave); }
 .degrau.etapa-vazia > .meta { margin: 0; }
+/* «Para se destacar na área» entra na escada com uma estrela no lugar do número (24/12/2026, pedido do responsável:
+   um «4» diria que vem depois do curso técnico; um «+» parecia botão de abrir). Estrela cheia, como máscara, na cor
+   do texto da bolinha; decorativa (aria-hidden no HTML). Logo depois da última etapa, a linha chega até a estrela,
+   tracejada: é um complemento, não a etapa seguinte. Com outro bloco no meio, fica só a estrela no título. */
+.degrau.destacar { margin-top: 2.6rem; }
+.degrau + .degrau.destacar { margin-top: 1.6rem; }
+.degrau:has(+ .degrau.destacar)::before { border-left-style: dashed; }
+.degrau.destacar > h2 { margin: 0 0 .5rem; font-size: 1.35rem; line-height: 1.3; padding-top: .02rem; }
+.degrau.destacar > h3 { margin: 1.1rem 0 .2rem; padding-top: 0; }
+.degrau-estrela::before { content: ""; width: 1.05rem; height: 1.05rem; background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z%22/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z%22/%3E%3C/svg%3E") center / contain no-repeat; }

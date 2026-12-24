@@ -6,7 +6,8 @@ com «noindex», fora do sitemap e sem links a partir do resto do site, até o r
 - Ordem: título; eixo do MEC; aviso de que a ordem é sugestão do site; presenciais em degraus (agrupados por cidade
   nas páginas de estado, 5 por cidade e o resto em «Ver mais»); até 3 on-line da área; outras cidades do estado da
   mais perto à mais longe (até 150 km à vista, ou as 3 mais perto se nenhuma estiver a 150 km, o resto em «Ver
-  cidades mais longe»); «Para se destacar na área»; links finais.
+  cidades mais longe»); «Para se destacar na área», marcado com uma estrela e ligado à escada quando vem logo depois
+  dela; links finais.
 """
 import html
 import os
@@ -166,13 +167,17 @@ def gerar(cursos, areas, cfg, montar, docs):
         if not lat_pres and not lat_on:
             return ""
         onde_txt = f" em {e(cidade)}" if cidade else f" {e(pl.em(estados[uf]))}"
-        out = (f"<h2>Para se destacar na área</h2>\n<p>Cursos de outras áreas que ajudam quem trabalha com "
+        # o bloco entra na escada com uma estrela no lugar do número (pedido do responsável, 24/12/2026: um «4» diria
+        # que vem depois do curso técnico e um «+» parecia botão de abrir); logo depois da última etapa, a linha da
+        # escada chega até a estrela, tracejada (estilo.css)
+        out = ('<section class="degrau destacar">\n<h2><span class="degrau-num degrau-estrela" aria-hidden="true"></span> '
+               f"Para se destacar na área</h2>\n<p>Cursos de outras áreas que ajudam quem trabalha com "
                f"{e(a.lower())}: atender bem, vender, divulgar e cuidar do dinheiro do próprio negócio.</p>\n")
         if lat_pres:
             out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in melhores_online(lat_pres, 4))
         if lat_on:
             out += "<h3>On-line, de qualquer lugar</h3>\n" + ul(item(c, hoje, "online") for c in melhores_online(lat_on, 3))
-        return out
+        return out + "</section>\n"
 
     def bloco_online(a):
         v = melhores_online([c for c in online_area.get(a, []) if not janela.so_por_abrir(c, hoje)])

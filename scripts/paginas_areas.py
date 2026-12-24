@@ -288,7 +288,7 @@ def gerar(cursos, areas, cfg, montar, docs):
                    cab + corpo)
     for c in ativos:
         c.pop("_degrau", None)
-    inserir_nas_cidades(docs, por_area_cid, estados, hoje)
+    inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca)
     with open(REGISTO, "w", encoding="utf-8") as f:
         json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
     return gravados
@@ -298,7 +298,7 @@ MOSTRAR_AREAS = 6
 MARCA_CIDADE = '<h2 class="so-leitor">Cursos com inscrições abertas</h2>'
 
 
-def inserir_nas_cidades(docs, por_area_cid, estados, hoje):
+def inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca):
     """Bloco «Por área profissional» no topo de cada página de cidade (pedido do responsável, 24/12/2026: primeiro
     caminho do site até as páginas de área). Lista as áreas com curso presencial de inscrições abertas na cidade, da
     que tem mais cursos para a que tem menos; cada uma leva à página de área da cidade ou, se ela não existir, à do

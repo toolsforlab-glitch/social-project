@@ -539,9 +539,10 @@ def certificado_da_frase(valor, frase):
     if re.search(r"[12]\s*[ªa]\.?\s*via|segunda\s+via|primeira\s+via|reimpress", frase, re.I):
         return ""
     # o certificado tem de ser o que é gratuito: «certificado gratuito», «o certificado é emitido gratuitamente»;
+    # «CERTIFICAÇÃO Matricule-se gratuitamente» não serve: certificação era o tema do curso (24/12/2026, Senar)
     # «curso gratuito e com certificado» não chega (é o curso que é gratuito)
     if valor == "gratuito" and gratuidade_explicita(frase) and re.search(
-            r"certifica\w*(\s+\S+){0,5}?\s+(gratuit|sem\s+(qualquer\s+)?(custo|[ôo]nus|taxa|cobran)|isent|"
+            r"certificad\w*(\s+\S+){0,5}?\s+(gratuit|sem\s+(qualquer\s+)?(custo|[ôo]nus|taxa|cobran)|isent|"
             r"n[ãa]o\s+(tem|possui|ter[áa]|h[áa])\s+(nenhum(a)?\s+|qualquer\s+)?(custo|taxa|cobran))", frase, re.I):
         return "gratuito"
     # «Totalmente gratuitos, inclusive o certificado.» (perguntas frequentes da Aprenda Mais, MEC, 24/11/2026)

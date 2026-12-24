@@ -134,11 +134,11 @@ def gerar(cursos, areas, cfg, montar, docs):
              'Estudar de Graça, não da instituição. Antes de se inscrever, confira os requisitos na página oficial.</p>\n')
 
     def destacar(a, uf, cidade, ja):
-        lat_pres = [c for c in presenciais if c.get("local") == uf and id(c) not in ja
+        lat_pres = [c for c in presenciais if c.get("local") == uf and id(c) not in ja and not janela.so_por_abrir(c, hoje)
                     and set(assuntos_do(c, areas)) & set(LATERAIS) and a not in assuntos_do(c, areas)
                     and (not cidade or cidade in (pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c)))]
         lat_on = [c for c in online if set(assuntos_do(c, areas)) & set(LATERAIS) and a not in assuntos_do(c, areas)
-                  and c.get("certificado") == "gratuito"]
+                  and c.get("certificado") == "gratuito" and not janela.so_por_abrir(c, hoje)]
         if not lat_pres and not lat_on:
             return ""
         onde_txt = f" em {e(cidade)}" if cidade else f" {e(pl.em(estados[uf]))}"
@@ -151,7 +151,7 @@ def gerar(cursos, areas, cfg, montar, docs):
         return out
 
     def bloco_online(a):
-        v = melhores_online(online_area.get(a, []))
+        v = melhores_online([c for c in online_area.get(a, []) if not janela.so_por_abrir(c, hoje)])
         if not v:
             return ""
         return ("<h2>Também dá para fazer de casa, on-line</h2>\n<p class=\"meta\">Precisa de internet. Confira na página "
@@ -214,7 +214,7 @@ def gerar(cursos, areas, cfg, montar, docs):
                         continue
                     km = pl.distancia_km(centro, pos)
                     for c in l2:
-                        if id(c) not in ids:
+                        if id(c) not in ids and not janela.so_por_abrir(c, hoje):
                             outras.append((km, cid2, c))
                             ids.add(id(c))
                 outras.sort(key=lambda x: (x[0], x[1]))

@@ -1,0 +1,1640 @@
+{
+ "data": "2026-12-24",
+ "classificados": 5116,
+ "contagem": {
+  "Não é formação profissional": 539,
+  "Panificação, confeitaria e alimentos": 257,
+  "Beleza e estética": 271,
+  "Finanças, contabilidade e crédito": 109,
+  "Empreendedorismo e pequenos negócios": 140,
+  "Vendas, atendimento e comércio": 188,
+  "Eletricidade e energia": 104,
+  "Costura e moda": 140,
+  "Segurança do trabalho e vigilância": 135,
+  "Informática básica e escritório digital": 247,
+  "Administração e escritório": 230,
+  "Redes, suporte e manutenção de computadores": 100,
+  "Cozinha, gastronomia e bar": 183,
+  "Recursos humanos": 86,
+  "Logística e estoque": 89,
+  "Programação, dados e sistemas": 279,
+  "Saúde e cuidado de pessoas": 288,
+  "Design, fotografia e comunicação": 293,
+  "Música, artes e cultura": 45,
+  "Agricultura e pecuária": 550,
+  "Meio ambiente": 91,
+  "Turismo, hotelaria e eventos": 130,
+  "(dúvida)": 72,
+  "Construção civil e reformas": 78,
+  "Pesca e aquicultura": 24,
+  "Indústria e produção": 48,
+  "Mecânica e manutenção": 171,
+  "Eletrônica e automação": 50,
+  "Mineração": 5,
+  "Transporte e condução": 33,
+  "Educação e trabalho social": 45,
+  "Artesanato": 96
+ },
+ "duvidas": [
+  {
+   "id": "C-26602af1",
+   "titulo": "Gestão financeira"
+  },
+  {
+   "id": "C-9ecf4c4a",
+   "titulo": "NR 10 – Segurança em instalações e serviços em eletricidade"
+  },
+  {
+   "id": "C-6f2e51b2",
+   "titulo": "Comunicação Empresarial"
+  },
+  {
+   "id": "C-1e20cda9",
+   "titulo": "Otimização de resultados de marketing digital - chatbot"
+  },
+  {
+   "id": "C-ca8f74e5",
+   "titulo": "Venda mais nas redes sociais"
+  },
+  {
+   "id": "C-8704f226",
+   "titulo": "O que é economia criativa?"
+  },
+  {
+   "id": "C-06aa0adb",
+   "titulo": "Presença digital: como construir a sua e qual a importância"
+  },
+  {
+   "id": "C-dc0a1fac",
+   "titulo": "Marketing digital: planejar para vender pela Internet"
+  },
+  {
+   "id": "C-d5590029",
+   "titulo": "Quando e como captar recursos para negócios criativos?"
+  },
+  {
+   "id": "C-69bc73b4",
+   "titulo": "Faça do facebook uma ferramenta para aumentar vendas"
+  },
+  {
+   "id": "C-14a386a5",
+   "titulo": "A gestão da propriedade rural por um novo ponto de vista"
+  },
+  {
+   "id": "C-ea6d2743",
+   "titulo": "Fluxo de caixa como ferramenta de gestão para o seu negócio"
+  },
+  {
+   "id": "C-8cba3d0b",
+   "titulo": "Faça seu negócio se destacar no LinkedIn"
+  },
+  {
+   "id": "C-38c8d68a",
+   "titulo": "Descomplica: gestão sustentável para pequenos negócios"
+  },
+  {
+   "id": "C-dbf25244",
+   "titulo": "Oportunidades em marketplaces"
+  },
+  {
+   "id": "C-4d62c1ed",
+   "titulo": "Avaliação da gestão na propriedade rural"
+  },
+  {
+   "id": "C-bd776ebc",
+   "titulo": "Boas práticas como diferencial na gestão das propriedades rurais"
+  },
+  {
+   "id": "C-3cc96337",
+   "titulo": "Fluxo de caixa para pessoa jurídica"
+  },
+  {
+   "id": "C-d7e01993",
+   "titulo": "Planejamento de marketing: ferramentas práticas"
+  },
+  {
+   "id": "C-26a3116d",
+   "titulo": "Como divulgar sua empresa"
+  },
+  {
+   "id": "C-8d6c9da5",
+   "titulo": "Receita de sucesso: seu negócio no caminho certo"
+  },
+  {
+   "id": "C-1fc204d0",
+   "titulo": "Design Thinking: melhore seus resultados nas mídias sociais"
+  },
+  {
+   "id": "C-032433f7",
+   "titulo": "Custos para produzir no campo"
+  },
+  {
+   "id": "C-fb9885ea",
+   "titulo": "Formação do preço de venda"
+  },
+  {
+   "id": "C-7e5a412e",
+   "titulo": "Influência Digital"
+  },
+  {
+   "id": "C-1eca44ea",
+   "titulo": "STORYTELLING como ferramenta de negócios"
+  },
+  {
+   "id": "C-8c46f36e",
+   "titulo": "Aumentando a lucratividade com energia"
+  },
+  {
+   "id": "C-9b1f15fb",
+   "titulo": "Inteligência Emocional"
+  },
+  {
+   "id": "C-12177b30",
+   "titulo": "Preço de vendas para moda"
+  },
+  {
+   "id": "C-1f426a85",
+   "titulo": "Preço de vendas para alimentação fora do lar"
+  },
+  {
+   "id": "C-54db7044",
+   "titulo": "Fluxo de caixa para moda"
+  },
+  {
+   "id": "C-e6a40744",
+   "titulo": "Fluxo de Caixa para Beleza"
+  },
+  {
+   "id": "C-16d0665c",
+   "titulo": "Compliance Sob Medida"
+  },
+  {
+   "id": "C-e94e5f17",
+   "titulo": "Boas práticas: segurança de dados para pequenas empresas"
+  },
+  {
+   "id": "C-60a1624d",
+   "titulo": "Marketing nas Mídias Sociais"
+  },
+  {
+   "id": "C-29e28d05",
+   "titulo": "Expansão: a estratégia de crescimento certa para seu negócio"
+  },
+  {
+   "id": "C-8dd56980",
+   "titulo": "Estratégia financeira para o crescimento"
+  },
+  {
+   "id": "C-d00b65fd",
+   "titulo": "Customer success - Como conquistar e manter clientes"
+  },
+  {
+   "id": "C-4845a937",
+   "titulo": "LGPD - A sua empresa está preparada?"
+  },
+  {
+   "id": "C-6ee1fee7",
+   "titulo": "Planejamento estratégico para empreendedores"
+  },
+  {
+   "id": "C-ef8268a3",
+   "titulo": "Liderando Pessoas - UNIFESO"
+  },
+  {
+   "id": "C-66508345",
+   "titulo": "Gerenciamento de Conflitos - UNIFESO"
+  },
+  {
+   "id": "C-37ba5332",
+   "titulo": "Comunicação Não Violenta - UNIFESO"
+  },
+  {
+   "id": "C-822486db",
+   "titulo": "Transformação Digital - UNIFESO"
+  },
+  {
+   "id": "C-ea329152",
+   "titulo": "Renda Extra: ideias para ganhar dinheiro hoje"
+  },
+  {
+   "id": "C-0dacb121",
+   "titulo": "IA na prática para pequenos negócios"
+  },
+  {
+   "id": "C-d0781212",
+   "titulo": "Marketing digital: estratégias e aplicações para conquistar clientes"
+  },
+  {
+   "id": "C-07e25002",
+   "titulo": "Economia Criativa"
+  },
+  {
+   "id": "C-f8923928",
+   "titulo": "Ética e Integridade para Micro e Pequenas Empresas"
+  },
+  {
+   "id": "C-e0649bdc",
+   "titulo": "Favela é potência, bora decolar!"
+  },
+  {
+   "id": "C-54d65cae",
+   "titulo": "Marketing digital para sua empresa: reforçando sua presença"
+  },
+  {
+   "id": "C-d7a84cf1",
+   "titulo": "Marketing digital e redes sociais"
+  },
+  {
+   "id": "C-1dd2cac6",
+   "titulo": "Marketing digital para sua empresa: primeiros passos"
+  },
+  {
+   "id": "C-d8517153",
+   "titulo": "Marketing digital para sua empresa: equipe comercial"
+  },
+  {
+   "id": "C-669e85f9",
+   "titulo": "Análise de resultados em marketing digital"
+  },
+  {
+   "id": "C-69e7c74e",
+   "titulo": "Imersão Empreendedora em IA - Always On"
+  },
+  {
+   "id": "C-d1cdf480",
+   "titulo": "Contrata Mais Brasil na prática: guia para o MEI"
+  },
+  {
+   "id": "C-a080df26",
+   "titulo": "3 passos para o sucesso em compras governamentais"
+  },
+  {
+   "id": "C-6b953f32",
+   "titulo": "Reforma Tributária"
+  },
+  {
+   "id": "C-ffa5be5c",
+   "titulo": "Trilha de Empreendedorismo - UNISUAM"
+  },
+  {
+   "id": "C-cb92d2ad",
+   "titulo": "Atendimento inclusivo PCD e neurodiversidade"
+  },
+  {
+   "id": "C-c9c5db5a",
+   "titulo": "Dropshipping"
+  },
+  {
+   "id": "C-f8791e40",
+   "titulo": "Módulo 5 - Liderança e gestão de equipes"
+  },
+  {
+   "id": "C-a21b5734",
+   "titulo": "Módulo 4 - Plano de capacitação e desenvolvimento"
+  },
+  {
+   "id": "C-0f779f2c",
+   "titulo": "Como formalizar seu negócio como microempreendedor individual"
+  },
+  {
+   "id": "C-f566ea44",
+   "titulo": "Formação de equipes como estratégia de sucesso"
+  },
+  {
+   "id": "C-cf26e8c2",
+   "titulo": "Nota fiscal eletrônica"
+  },
+  {
+   "id": "C-f1b1d21e",
+   "titulo": "Já sou empresário. E agora?"
+  },
+  {
+   "id": "C-45d3da0e",
+   "titulo": "Planeje-se para o comércio eletrônico"
+  },
+  {
+   "id": "C-a4c47995",
+   "titulo": "Simples nacional"
+  },
+  {
+   "id": "C-5856e9cb",
+   "titulo": "Sua empresa nas redes sociais"
+  },
+  {
+   "id": "C-032b847b",
+   "titulo": "Controle de gastos no serviço"
+  },
+  {
+   "id": "C-2ad9948b",
+   "titulo": "Controle de gastos no comércio"
+  },
+  {
+   "id": "C-ce9e881f",
+   "titulo": "Ganhe mercado com o plano de marketing"
+  },
+  {
+   "id": "C-cfdd6e63",
+   "titulo": "Gestão de equipes como diferencial competitivo"
+  },
+  {
+   "id": "C-cbc01d0b",
+   "titulo": "Receita de sucesso: cardápio, cozinha e alimentos"
+  },
+  {
+   "id": "C-e79c86b6",
+   "titulo": "Receita de sucesso: equipe e atendimento"
+  },
+  {
+   "id": "C-033f5d82",
+   "titulo": "Criatividade"
+  },
+  {
+   "id": "C-47bc77eb",
+   "titulo": "Empreendedorismo como opção de carreira"
+  },
+  {
+   "id": "C-785759c8",
+   "titulo": "Como administrar um pequeno negócio"
+  },
+  {
+   "id": "C-4d1cec0e",
+   "titulo": "Como reconhecer características empreendedoras"
+  },
+  {
+   "id": "C-cec4f90b",
+   "titulo": "Inovação e agilidade: o futuro do empreendedorismo"
+  },
+  {
+   "id": "C-91fec56b",
+   "titulo": "Análise de negócio: pesquisa de mercado"
+  },
+  {
+   "id": "C-d21f3f16",
+   "titulo": "Como analisar o mercado"
+  },
+  {
+   "id": "C-cfd8ccdf",
+   "titulo": "Inovação pós-pandemia"
+  },
+  {
+   "id": "C-4d824a85",
+   "titulo": "Volte a empreender!"
+  },
+  {
+   "id": "C-b569d46f",
+   "titulo": "Como usar sites de busca para sua empresa"
+  },
+  {
+   "id": "C-be9ea4cd",
+   "titulo": "Utilize SEO e SEM"
+  },
+  {
+   "id": "C-76be8fba",
+   "titulo": "Links patrocinados"
+  },
+  {
+   "id": "C-4483697e",
+   "titulo": "Técnicas de vídeo marketing"
+  },
+  {
+   "id": "C-05849100",
+   "titulo": "Bootcamp Negócios do Futuro"
+  },
+  {
+   "id": "C-93993502",
+   "titulo": "Os segredos por trás de um Instagram Vendedor"
+  },
+  {
+   "id": "C-157373f3",
+   "titulo": "O papel do titular de dados: quem é e o que diz a LGPD"
+  },
+  {
+   "id": "C-023d7af8",
+   "titulo": "Como registro minha empresa?"
+  },
+  {
+   "id": "C-abba1b9b",
+   "titulo": "Da ideia ao modelo de negócio"
+  },
+  {
+   "id": "C-6513b5fc",
+   "titulo": "Gestão de negócios na prática"
+  },
+  {
+   "id": "C-b853dc79",
+   "titulo": "Gestão estratégica da propriedade rural"
+  },
+  {
+   "id": "C-43a35883",
+   "titulo": "Inovar para crescer"
+  },
+  {
+   "id": "C-cc5c36c9",
+   "titulo": "Quero colocar minha empresa na internet"
+  },
+  {
+   "id": "C-4df7b33d",
+   "titulo": "Quero que minha empresa cresça"
+  },
+  {
+   "id": "C-0109b950",
+   "titulo": "Gestão de Bares e Restaurantes"
+  },
+  {
+   "id": "C-b6d044da",
+   "titulo": "Operação da loja virtual"
+  },
+  {
+   "id": "C-700405dd",
+   "titulo": "Gestão financeira para moda"
+  },
+  {
+   "id": "C-da5104d6",
+   "titulo": "O que fazer para começar a vender online?"
+  },
+  {
+   "id": "C-016d6a23",
+   "titulo": "Missões Empresariais"
+  },
+  {
+   "id": "C-d164a5ce",
+   "titulo": "Inteligência Artificial para Pequenas e Médias Empresas"
+  },
+  {
+   "id": "C-2068c698",
+   "titulo": "Educação financeira pessoal"
+  },
+  {
+   "id": "C-9e818e71",
+   "titulo": "Storytelling com Dados para Comunicação Profissional de Sucesso"
+  },
+  {
+   "id": "C-866584b8",
+   "titulo": "Assistente de Marketing e Vendas"
+  },
+  {
+   "id": "C-849cee28",
+   "titulo": "Aspectos Introdutórios de Business Intelligence"
+  },
+  {
+   "id": "C-93b14e9d",
+   "titulo": "E-commerce: Noções de Tecnologia, Segurança e Operacionalização"
+  },
+  {
+   "id": "C-64510020",
+   "titulo": "Introdução à Experiência do Usuário (UX)"
+  },
+  {
+   "id": "C-c81aaf35",
+   "titulo": "Liderança na Era das Competências"
+  },
+  {
+   "id": "C-038f8211",
+   "titulo": "Locação Imobiliária: Introdução aos Contratos e Segmentos"
+  },
+  {
+   "id": "C-20ce4b13",
+   "titulo": "Mecanismos de Pesquisas em Ambientes Digitais"
+  },
+  {
+   "id": "C-078997fb",
+   "titulo": "Modelos de Negócio em Comunicação Digital"
+  },
+  {
+   "id": "C-969dca9c",
+   "titulo": "Negócios Baseados em Plataformas Digitais"
+  },
+  {
+   "id": "C-e30aab50",
+   "titulo": "Pesquisa de Mercado"
+  },
+  {
+   "id": "C-4fa89d44",
+   "titulo": "Princípios de Marketing Analytics para Gerar Insights"
+  },
+  {
+   "id": "C-2074b3c6",
+   "titulo": "Questões Éticas no Uso de IA: Desafios de Representações e Vieses Sociais"
+  },
+  {
+   "id": "C-fae0bee9",
+   "titulo": "Redes Sociais: Conceitos e Organização"
+  },
+  {
+   "id": "C-d570bdbc",
+   "titulo": "Saúde Física e Mental na Internet"
+  },
+  {
+   "id": "C-576e2f02",
+   "titulo": "Saúde Mental no Ambiente de Trabalho"
+  },
+  {
+   "id": "C-c4a2b1b1",
+   "titulo": "Segurança Digital"
+  },
+  {
+   "id": "C-643c4eba",
+   "titulo": "Storytelling e Técnicas de Apresentação: Conceitos Gerais de Comunicação"
+  },
+  {
+   "id": "C-b169415e",
+   "titulo": "IA na Palma da Mão: Seu celular mais inteligente"
+  },
+  {
+   "id": "C-b166be3c",
+   "titulo": "FluencIA: Tudo o que você precisar saber para usar IA com confiança"
+  },
+  {
+   "id": "C-c7d77aeb",
+   "titulo": "IA para Estudantes: Aprenda Mais com Copilot"
+  },
+  {
+   "id": "C-99b107c0",
+   "titulo": "Organize, Analise e Apresente Dados com Microsoft 365"
+  },
+  {
+   "id": "C-4b6da8f5",
+   "titulo": "Topografia"
+  },
+  {
+   "id": "C-1918c71e",
+   "titulo": "Audiovisual na Escola"
+  },
+  {
+   "id": "C-28822c44",
+   "titulo": "Comércio Eletrônico"
+  },
+  {
+   "id": "C-b219a32c",
+   "titulo": "Finanças para Empreendedores"
+  },
+  {
+   "id": "C-bac8d49e",
+   "titulo": "Sistemas de Informação Aplicados ao Varejo"
+  },
+  {
+   "id": "C-dabf32b8",
+   "titulo": "Criando Trabalhos Acadêmicos com Ferramentas Digitais"
+  },
+  {
+   "id": "C-b407370c",
+   "titulo": "Comercialização e Marketing dos Produtos Orgânicos"
+  },
+  {
+   "id": "C-df68cb76",
+   "titulo": "Empreendedorismo na Aquicultura"
+  },
+  {
+   "id": "C-c7a98299",
+   "titulo": "Gestão Agroindustrial"
+  },
+  {
+   "id": "C-89520a6a",
+   "titulo": "Etiqueta Profissional"
+  },
+  {
+   "id": "C-ac5dde48",
+   "titulo": "Business Intelligence com Power bi"
+  },
+  {
+   "id": "C-e9c6291b",
+   "titulo": "Consultoria de Imagem"
+  },
+  {
+   "id": "C-03b5ff42",
+   "titulo": "Fotografia com Smartphone"
+  },
+  {
+   "id": "C-31df5511",
+   "titulo": "Ferramentas de Marketing Digital"
+  },
+  {
+   "id": "C-1ad44ed6",
+   "titulo": "Rotinas de departamento pessoal"
+  },
+  {
+   "id": "C-891d0da2",
+   "titulo": "Recepção em Serviços de Saúde"
+  },
+  {
+   "id": "C-a130f80a",
+   "titulo": "Técnicas para copeiro(a) hospitalar"
+  },
+  {
+   "id": "C-c6922df4",
+   "titulo": "Inteligência Artificial (IA): Aplicações na Indústria"
+  },
+  {
+   "id": "C-6a35f3f6",
+   "titulo": "Governaça, Social e Ambiental para a Sustentabilidade"
+  },
+  {
+   "id": "C-2470484c",
+   "titulo": "Inteligência Artificial na Indústria"
+  },
+  {
+   "id": "C-c07f8c82",
+   "titulo": "Técnicas em Implementação de Dashboards e Power BI"
+  },
+  {
+   "id": "C-f1c54580",
+   "titulo": "Tecnologias Digitais voltadas à Economia Circular"
+  },
+  {
+   "id": "C-558e2969",
+   "titulo": "Logística Sustentável"
+  },
+  {
+   "id": "C-89649d41",
+   "titulo": "Governança Social e Ambiental para Sustentabilidade"
+  },
+  {
+   "id": "C-94075e15",
+   "titulo": "Logística Sustentável"
+  },
+  {
+   "id": "C-fa8a7606",
+   "titulo": "Agente de Produção e Consumo Sustentáveis"
+  },
+  {
+   "id": "C-b0f8ebd9",
+   "titulo": "Excelência no atendimento ao cliente em farmácias e drogarias"
+  },
+  {
+   "id": "C-57de3c52",
+   "titulo": "Criação de Novos Produtos"
+  },
+  {
+   "id": "C-50dc2294",
+   "titulo": "Excel para Ciência de Dados – Intermediário"
+  },
+  {
+   "id": "C-18565605",
+   "titulo": "Influência dos Fatores Mercadológicos na Decisão de Preços"
+  },
+  {
+   "id": "C-f294a30c",
+   "titulo": "Introdução à Sociedade Limitada"
+  },
+  {
+   "id": "C-9425220f",
+   "titulo": "Introdução aos Canais de Distribuição"
+  },
+  {
+   "id": "C-3acc9517",
+   "titulo": "Campanhas Políticas em Ambientes Digitais"
+  },
+  {
+   "id": "C-a5a07d6b",
+   "titulo": "Empreendedorismo no Esporte"
+  },
+  {
+   "id": "C-4b16d190",
+   "titulo": "Excel para Ciência de Dados - Avançado"
+  },
+  {
+   "id": "C-5e18ee9a",
+   "titulo": "Introdução ao Scrum"
+  },
+  {
+   "id": "C-a04d8c2e",
+   "titulo": "LaTeX"
+  },
+  {
+   "id": "C-e1c9f134",
+   "titulo": "Inteligência Artificial em Ambientes Educacionais"
+  },
+  {
+   "id": "C-49abf649",
+   "titulo": "Atendimento ao Cliente Nos Serviços de Saúde"
+  },
+  {
+   "id": "C-0b809763",
+   "titulo": "Profissional de Inteligência Artificial"
+  },
+  {
+   "id": "C-83d77fc4",
+   "titulo": "Gastronomia regional no turismo de pesca"
+  },
+  {
+   "id": "C-16e96bdf",
+   "titulo": "Cursos gratuitos do Programa Senac de Gratuidade no Senac Rio de Janeiro"
+  },
+  {
+   "id": "C-6bd83298",
+   "titulo": "Cursos de qualificação gratuitos da Fundação Paulistana (Prefeitura de São Paulo), com pré-inscrição contínua"
+  },
+  {
+   "id": "C-210f1026",
+   "titulo": "Portfólios Digitais"
+  },
+  {
+   "id": "C-186aeb4a",
+   "titulo": "Comunicação e Marketing Pessoal: autopromoção profissional e processos eletivos"
+  },
+  {
+   "id": "C-03bd669d",
+   "titulo": "Marketing Digital: ferramentas gratuitas para promoção de vendas"
+  },
+  {
+   "id": "C-4670267c",
+   "titulo": "Web Designer"
+  },
+  {
+   "id": "C-6a225708",
+   "titulo": "Tecnologia da Informação na Educação - TICSEDUCA"
+  },
+  {
+   "id": "C-79c3535d",
+   "titulo": "Espanhol básico para atendimento a clientes - I"
+  },
+  {
+   "id": "C-3fe0e246",
+   "titulo": "Espanhol básico para atendimento a clientes - II"
+  },
+  {
+   "id": "C-c932171e",
+   "titulo": "Formação de educadores em sistemas agroflorestais sintrópicos"
+  },
+  {
+   "id": "C-b5b9763f",
+   "titulo": "Atendente de Farmácia - Balconista"
+  },
+  {
+   "id": "C-84ad3d81",
+   "titulo": "Fundamentos de Power BI"
+  },
+  {
+   "id": "C-31089672",
+   "titulo": "Técnico em Marketing"
+  },
+  {
+   "id": "C-a9ded071",
+   "titulo": "Marketing Turístico"
+  },
+  {
+   "id": "C-ebdc2c0f",
+   "titulo": "Programador Web"
+  },
+  {
+   "id": "C-dbb03816",
+   "titulo": "Técnico em Publicidade"
+  },
+  {
+   "id": "C-d209081e",
+   "titulo": "Consultoria em Imagem e Estilo"
+  },
+  {
+   "id": "C-16e20ef3",
+   "titulo": "Assistente de Marketing e Vendas"
+  },
+  {
+   "id": "C-3e8f9714",
+   "titulo": "Técnico em Administração"
+  },
+  {
+   "id": "C-f18ea754",
+   "titulo": "Operador de Computador integrado ao ensino médio – EJA (Proeja/FIC) – IFSC Caçador 2027/1"
+  },
+  {
+   "id": "C-fea53751",
+   "titulo": "Dynamics 365: Fundamentos de CRM (Certificação MB-910)"
+  },
+  {
+   "id": "C-0c95ea31",
+   "titulo": "Dynamics 365: Fundamentos de ERP (Certificação MB-920)"
+  },
+  {
+   "id": "C-744c01d0",
+   "titulo": "Agregação de Valores aos Produtos Rurais"
+  },
+  {
+   "id": "C-0d204f88",
+   "titulo": "Agroenergia: transição energética sustentável"
+  },
+  {
+   "id": "C-f794c410",
+   "titulo": "Apresentação de Produtos Rurais"
+  },
+  {
+   "id": "C-0659fa06",
+   "titulo": "Associativismo, Cooperativismo e Sindicalismo no Agronegócio"
+  },
+  {
+   "id": "C-f4806ac2",
+   "titulo": "Atendimento ao Cliente para Produtores Rurais"
+  },
+  {
+   "id": "C-f9b133de",
+   "titulo": "Boas Práticas de Conservação da Vegetação Nativa I: Aspectos Legais"
+  },
+  {
+   "id": "C-d0bab48d",
+   "titulo": "Boas Práticas na Fabricação de Produtos de Carnes Embutidas"
+  },
+  {
+   "id": "C-1707c03f",
+   "titulo": "CADEC"
+  },
+  {
+   "id": "C-43b85b68",
+   "titulo": "Comercialização de Produtos Agrícolas com Valor Agregado"
+  },
+  {
+   "id": "C-9347d462",
+   "titulo": "Compostagem para Fertilização Orgânica"
+  },
+  {
+   "id": "C-c11e524c",
+   "titulo": "Comunicação Eficaz para Negócios Rurais"
+  },
+  {
+   "id": "C-f57338f8",
+   "titulo": "Crédito Fundiário na prática"
+  },
+  {
+   "id": "C-e3cfc345",
+   "titulo": "Crédito Rural"
+  },
+  {
+   "id": "C-62375f72",
+   "titulo": "Dados e sensores no campo: a base da IA"
+  },
+  {
+   "id": "C-f4e2c787",
+   "titulo": "Devolução Legal de Embalagens de Defensivos Agrícolas"
+  },
+  {
+   "id": "C-b3c9ec77",
+   "titulo": "Direção, Liderança e Motivação na Empresa Rural"
+  },
+  {
+   "id": "C-4275969e",
+   "titulo": "Ferramentas digitais e plataformas de IA para o agro"
+  },
+  {
+   "id": "C-8749b0dd",
+   "titulo": "Instagram para Produtores Rurais"
+  },
+  {
+   "id": "C-78cf7eed",
+   "titulo": "Inteligência Artificial na gestão da produção"
+  },
+  {
+   "id": "C-f2213b58",
+   "titulo": "Inteligência Artificial no Campo"
+  },
+  {
+   "id": "C-9d415a5c",
+   "titulo": "Introdução à Inteligência Artificial no agro"
+  },
+  {
+   "id": "C-8c53436e",
+   "titulo": "Marketing para Produtores Rurais"
+  },
+  {
+   "id": "C-cb7dac2b",
+   "titulo": "Marketplace para Produtores Rurais"
+  },
+  {
+   "id": "C-9e6d7c21",
+   "titulo": "Mercado e Comercialização de Produtos Agrícolas"
+  },
+  {
+   "id": "C-40e341d7",
+   "titulo": "Organização e Exposição de Produtos em Eventos"
+  },
+  {
+   "id": "C-1ee91075",
+   "titulo": "Planejamento Estratégico da Empresa Rural"
+  },
+  {
+   "id": "C-1abdbdac",
+   "titulo": "Plano de Prevenção de Incêndios Florestais em Propriedades Rurais"
+  },
+  {
+   "id": "C-59acd72a",
+   "titulo": "Práticas ESG no meio rural"
+  },
+  {
+   "id": "C-0688a5bc",
+   "titulo": "Prevenção de Acidentes com Defensivos Agrícolas – NR-31.7"
+  },
+  {
+   "id": "C-55620f41",
+   "titulo": "Prevenção de Acidentes com Máquinas Agrícolas - NR 31.12"
+  },
+  {
+   "id": "C-2220e188",
+   "titulo": "Projetos práticos de IA no agro"
+  },
+  {
+   "id": "C-cc536b0a",
+   "titulo": "Pulverizador Tratorizado com Barras"
+  },
+  {
+   "id": "C-5cd0fbb6",
+   "titulo": "Pulverizadores"
+  },
+  {
+   "id": "C-48f64a1d",
+   "titulo": "Pulverizadores Costais"
+  },
+  {
+   "id": "C-41c8cc95",
+   "titulo": "Qualidade da Água para Irrigação"
+  },
+  {
+   "id": "C-64553af7",
+   "titulo": "Queijos Artesanais do Brasil"
+  },
+  {
+   "id": "C-3a00767c",
+   "titulo": "Saneamento Básico para o Meio Rural"
+  },
+  {
+   "id": "C-59432366",
+   "titulo": "Segurança no uso de EPIs para aplicação de defensivos agrícolas"
+  },
+  {
+   "id": "C-1850150a",
+   "titulo": "Seguro Rural"
+  },
+  {
+   "id": "C-00039a60",
+   "titulo": "Sistema de Enriquecimento de Dejetos Bovinos para Uso Agropecuário"
+  },
+  {
+   "id": "C-918226e8",
+   "titulo": "Sistemas de Orientação por Satélite"
+  },
+  {
+   "id": "C-4026bfb3",
+   "titulo": "Tecnologia para Uso Eficiente da Água no Campo"
+  },
+  {
+   "id": "C-f998a086",
+   "titulo": "Tratamento de Dejetos Animais"
+  },
+  {
+   "id": "C-05bfd4b2",
+   "titulo": "Viveiro de mudas para uso próprio: legislação"
+  },
+  {
+   "id": "C-2d5bdd01",
+   "titulo": "WhatsApp Business para Produtores Rurais"
+  },
+  {
+   "id": "C-d971d33b",
+   "titulo": "Plano de Negócios da Propriedade Rural"
+  },
+  {
+   "id": "C-24ff44e7",
+   "titulo": "Processamento de Carne de Frango"
+  },
+  {
+   "id": "C-89e3bf63",
+   "titulo": "Fluxo de Caixa da Atividade Rural"
+  },
+  {
+   "id": "C-79f7ef07",
+   "titulo": "Transporte de Animais Vivos: Legislação, Segurança e Bem-Estar"
+  },
+  {
+   "id": "C-a0cf43a4",
+   "titulo": "Derivados de Leite"
+  },
+  {
+   "id": "C-654ef3c6",
+   "titulo": "Jardineiro"
+  },
+  {
+   "id": "C-518c3db5",
+   "titulo": "Artesanato de Costura em Tecidos"
+  },
+  {
+   "id": "C-7a16c8ea",
+   "titulo": "Tratores e Implementos Agrícolas - Operação e Manutenção"
+  },
+  {
+   "id": "C-b2517dda",
+   "titulo": "Comercialização na Propriedade Rural"
+  },
+  {
+   "id": "C-36ba4747",
+   "titulo": "Controle de qualidade no transporte do leite"
+  },
+  {
+   "id": "C-4b41c5a1",
+   "titulo": "Processamento de Carne Suína"
+  },
+  {
+   "id": "C-a076201b",
+   "titulo": "Empreendedorismo Rural"
+  },
+  {
+   "id": "C-4bb249a0",
+   "titulo": "Emissão de Nota Fiscal Eletrônica do Produtor Rural"
+  },
+  {
+   "id": "C-f3e44f71",
+   "titulo": "Cultivo de Plantas Medicinais"
+  },
+  {
+   "id": "C-ce16dd1e",
+   "titulo": "Drone - Pilotagem e Operação - Modalidade Presencial"
+  },
+  {
+   "id": "C-f6908f1b",
+   "titulo": "Motosserra - Operação e Manutenção no Corte de Árvores"
+  },
+  {
+   "id": "C-b5a52514",
+   "titulo": "Processamento de Carne Ovina"
+  },
+  {
+   "id": "C-199d6ded",
+   "titulo": "Turismo Rural – Valorização e Atratividade da Gastronomia Local"
+  },
+  {
+   "id": "C-9505b627",
+   "titulo": "Saneamento Básico no meio Rural"
+  },
+  {
+   "id": "C-704328ec",
+   "titulo": "Inteligência Artificial em Educação e Aprendizagem"
+  },
+  {
+   "id": "C-bf7cd11f",
+   "titulo": "Auriculoterapia"
+  },
+  {
+   "id": "C-668b39e5",
+   "titulo": "Estratégias de Visual Merchandising"
+  },
+  {
+   "id": "C-3fc67925",
+   "titulo": "Cuidado, Saúde e Desenvolvimento na Infância"
+  },
+  {
+   "id": "C-4784c56a",
+   "titulo": "Cuidador Infantil"
+  },
+  {
+   "id": "C-f5a3e3d7",
+   "titulo": "Assistente de Secretaria Escolar"
+  },
+  {
+   "id": "C-579e2203",
+   "titulo": "Monitor de Transporte Escolar"
+  },
+  {
+   "id": "C-2c121e31",
+   "titulo": "Organização do Trabalho Escolar"
+  },
+  {
+   "id": "C-bdf18c50",
+   "titulo": "Agricultura de Precisão | GPS"
+  },
+  {
+   "id": "C-8de7383d",
+   "titulo": "Agricultura de Precisão | QGIS Para o Setor Rural"
+  },
+  {
+   "id": "C-e9b36040",
+   "titulo": "Aplicação de Defensivos Agrícolas | NR 31.7"
+  },
+  {
+   "id": "C-54a7f213",
+   "titulo": "Pulverizador Autopropelido"
+  },
+  {
+   "id": "C-046f6193",
+   "titulo": "Pulverizador Costal"
+  },
+  {
+   "id": "C-77f4aa0a",
+   "titulo": "Tecnologia de Aplicação | Inspeção Periódica de Pulverizadores"
+  },
+  {
+   "id": "C-0ef2933c",
+   "titulo": "Apicultura | Pólen, Própolis e Cera Alveolada"
+  },
+  {
+   "id": "C-dc713f70",
+   "titulo": "Apicultura | Produção de Rainhas e Geleia Real"
+  },
+  {
+   "id": "C-3a07c773",
+   "titulo": "Manejo de Abelhas sem Ferrão"
+  },
+  {
+   "id": "C-af2718c2",
+   "titulo": "Armazenagem de Grãos"
+  },
+  {
+   "id": "C-22731458",
+   "titulo": "Ambiência na Avicultura | Painéis Controladores"
+  },
+  {
+   "id": "C-327ecf19",
+   "titulo": "Manutenção Preventiva de Equipamentos de Aviário"
+  },
+  {
+   "id": "C-7ff05cc1",
+   "titulo": "Gestão Rural | Noções Básicas de Administração da Propriedade"
+  },
+  {
+   "id": "C-128d0f66",
+   "titulo": "Introdução ao Marketing Digital | Conectando Produtores e Clientes"
+  },
+  {
+   "id": "C-6fbddfd7",
+   "titulo": "Marketing Digital | Geração de Conteúdo com Inteligência Artificial"
+  },
+  {
+   "id": "C-5396828e",
+   "titulo": "Gestão de Equipes"
+  },
+  {
+   "id": "C-54743651",
+   "titulo": "Liderança | Desenvolvimento de Líderes"
+  },
+  {
+   "id": "C-cfa0f8bf",
+   "titulo": "AgroDigital | Word, Excel, E-mail e Internet"
+  },
+  {
+   "id": "C-bcb62483",
+   "titulo": "Escavadeira Hidráulica | NR 31.12"
+  },
+  {
+   "id": "C-2c2d77c8",
+   "titulo": "Pá Carregadora | NR 31.12"
+  },
+  {
+   "id": "C-fa3688f3",
+   "titulo": "Retroescavadeira | NR 31.12"
+  },
+  {
+   "id": "C-78228165",
+   "titulo": "Mecânica Agrícola | Oficina Volante"
+  },
+  {
+   "id": "C-1db47a7a",
+   "titulo": "Roçadeira | Operação e Manutenção | NR 31.12"
+  },
+  {
+   "id": "C-3dab1b2b",
+   "titulo": "Implementos Agrícolas | Semeadeira e Plantadeira"
+  },
+  {
+   "id": "C-da7529f1",
+   "titulo": "Implementos Agrícolas | Plantadeiras Mecânicas"
+  },
+  {
+   "id": "C-5ebf200f",
+   "titulo": "Tratorista | Manutenção de Tratores"
+  },
+  {
+   "id": "C-5c8317d5",
+   "titulo": "Tratorista | NR 31.12"
+  },
+  {
+   "id": "C-fab0ac6f",
+   "titulo": "Turismo Rural | Gestão de Negócios"
+  },
+  {
+   "id": "C-a2f70735",
+   "titulo": "Agricultura de Precisão - Mapeamento de Propriedades"
+  },
+  {
+   "id": "C-9ae7b5e5",
+   "titulo": "Gestão de Marketing – Fundamentos de Marketing"
+  },
+  {
+   "id": "C-bbe267fc",
+   "titulo": "Carpinteiro / Construção de Móveis Rústicos com Aproveitamento de Madeira"
+  },
+  {
+   "id": "C-1e78ddf2",
+   "titulo": "Fase 3 - Programa Assistência Gerencial no SPR – Módulo 3"
+  },
+  {
+   "id": "C-5c7e067b",
+   "titulo": "Administração / Comercialização de Café"
+  },
+  {
+   "id": "C-b480e726",
+   "titulo": "Embutidos e Defumados - Carne de Frango"
+  },
+  {
+   "id": "C-6087e066",
+   "titulo": "Produtos Alimentícios a Base de Mel"
+  },
+  {
+   "id": "C-ac6211a4",
+   "titulo": "Fabricação de Cachaça"
+  },
+  {
+   "id": "C-0ec4e938",
+   "titulo": "Análise Sensorial e Classificação de Cachaça"
+  },
+  {
+   "id": "C-40a09d22",
+   "titulo": "AVV - AP - Processamento de Imagens de Satélite"
+  },
+  {
+   "id": "C-91e2ab9b",
+   "titulo": "Beneficiamento de Verduras e Legumes"
+  },
+  {
+   "id": "C-22f4b0fd",
+   "titulo": "Embutidos e Defumados - Produtos Especiais"
+  },
+  {
+   "id": "C-22a0cb3e",
+   "titulo": "AVV - Fase 2 - Programa Assistência Gerencial no SPR – Módulo 2"
+  },
+  {
+   "id": "C-25283b08",
+   "titulo": "BPF - Lácteos e Produtos Derivados"
+  },
+  {
+   "id": "C-e5d26817",
+   "titulo": "Drone de Asa Rotativa – Mapeamento Automatizado"
+  },
+  {
+   "id": "C-6fc0d228",
+   "titulo": "Bombeiro Hidráulico"
+  },
+  {
+   "id": "C-b32969a8",
+   "titulo": "Administração / Inclusão Digital"
+  },
+  {
+   "id": "C-1381e25e",
+   "titulo": "Agricultura de Precisão - Controladores de Precisão"
+  },
+  {
+   "id": "C-41671614",
+   "titulo": "Jardineiro"
+  },
+  {
+   "id": "C-65729abf",
+   "titulo": "Operação e Manutenção de Roçadeira e Podadora"
+  },
+  {
+   "id": "C-70f55227",
+   "titulo": "Drone (Asa Rotativa) – Manutenção Básica de Drone Agrícola"
+  },
+  {
+   "id": "C-76790ffb",
+   "titulo": "Plantas Medicinais"
+  },
+  {
+   "id": "C-bbe0cad8",
+   "titulo": "Cosmética Natural e Autocuidado"
+  },
+  {
+   "id": "C-bcbb42a9",
+   "titulo": "Cosmética Natural a Base de Mel e Derivados"
+  },
+  {
+   "id": "C-8bdf6585",
+   "titulo": "Educação Financeira e Empreendedora"
+  },
+  {
+   "id": "C-f1514137",
+   "titulo": "AVV - Educação Financeira e Empreendedora"
+  },
+  {
+   "id": "C-b3331441",
+   "titulo": "Artesanato em Tecidos / Peças Íntimas"
+  },
+  {
+   "id": "C-62eb9b17",
+   "titulo": "Progearte / Mod. 8 Monitoramento da Qualidade e do Perfil"
+  },
+  {
+   "id": "C-18055ce7",
+   "titulo": "Progearte / Mod. 9 Preparação e Realização da Feira"
+  },
+  {
+   "id": "C-9dcaa4cf",
+   "titulo": "Montagem de Móveis e Artefatos"
+  },
+  {
+   "id": "C-9a93d031",
+   "titulo": "Inclusão social e laboral das pessoas com deficiência intelectual ou transtorno do espectro autista"
+  },
+  {
+   "id": "C-b2000c0c",
+   "titulo": "Aquaponia"
+  },
+  {
+   "id": "C-e43db497",
+   "titulo": "Avicultura básica"
+  },
+  {
+   "id": "C-26271fb1",
+   "titulo": "Boas práticas de uso e conservação da água nas propriedades rurais"
+  },
+  {
+   "id": "C-e77926cc",
+   "titulo": "Cafeicultura - Produtos agroindustriais como forma de agregação de valor"
+  },
+  {
+   "id": "C-c7f11151",
+   "titulo": "Cerqueiro - Arame liso e farpado"
+  },
+  {
+   "id": "C-cb0c9004",
+   "titulo": "Cerqueiro - Cerca elétrica"
+  },
+  {
+   "id": "C-44eae6d4",
+   "titulo": "Como montar uma agroindústria de vegetais"
+  },
+  {
+   "id": "C-15d11906",
+   "titulo": "Gestão rural na prática"
+  },
+  {
+   "id": "C-50ace374",
+   "titulo": "Jardineiro - Condução, manutenção e reforma"
+  },
+  {
+   "id": "C-4dc5f89f",
+   "titulo": "Jardineiro - Implantação do jardim"
+  },
+  {
+   "id": "C-fd33853f",
+   "titulo": "Piscicultura - Cultivo em tanque escavado"
+  },
+  {
+   "id": "C-0ba59003",
+   "titulo": "Processamento caseiro de produtos de higiene e limpeza"
+  },
+  {
+   "id": "C-02f3e2c0",
+   "titulo": "Processamento caseiro do milho"
+  },
+  {
+   "id": "C-cccd0f22",
+   "titulo": "Processamento caseiro do tomate"
+  },
+  {
+   "id": "C-f48a866f",
+   "titulo": "Processamento caseiro do tomate"
+  },
+  {
+   "id": "C-75370d0e",
+   "titulo": "Processamento de Hortaliças"
+  },
+  {
+   "id": "C-ac7e2e17",
+   "titulo": "Artesanato - Bordados a Mão"
+  },
+  {
+   "id": "C-27155593",
+   "titulo": "Artesanato - Patchwork - Unindo Retalhos de Tecidos"
+  },
+  {
+   "id": "C-f8f202f9",
+   "titulo": "Operação e Manutenção de Motosserra"
+  },
+  {
+   "id": "C-8edf0b74",
+   "titulo": "Artesanato - Tingimento e Pintura em Tecido"
+  },
+  {
+   "id": "C-0763ae07",
+   "titulo": "PGR - IMPOSTO DE RENDA NA GESTÃO RURAL"
+  },
+  {
+   "id": "C-cbe79696",
+   "titulo": "Confecção com Lã Crua"
+  },
+  {
+   "id": "C-107e499c",
+   "titulo": "Artesanato - Bonecos de Pano"
+  },
+  {
+   "id": "C-83b97c16",
+   "titulo": "Nota Fiscal Avulsa - Eletrônica NFA-E"
+  },
+  {
+   "id": "C-cea5cc4e",
+   "titulo": "Motoniveladoras"
+  },
+  {
+   "id": "C-b059f286",
+   "titulo": "Aplicação Correta e Segura de Defensivos Agrícolas - NR-31"
+  },
+  {
+   "id": "C-25346660",
+   "titulo": "Drones na agricultura - presencial"
+  },
+  {
+   "id": "C-7bf2a7fb",
+   "titulo": "Guasqueiro - Trabalhar o Couro"
+  },
+  {
+   "id": "C-c5bd08cf",
+   "titulo": "Compostagem, Húmus e Substratos"
+  },
+  {
+   "id": "C-54124ea4",
+   "titulo": "Artesanato - Material Reciclável"
+  },
+  {
+   "id": "C-a93e1130",
+   "titulo": "Retroescavadeira - Manutenção e Operação"
+  },
+  {
+   "id": "C-585ae80d",
+   "titulo": "Básico de GPS - Sistema de Posicionamento Global"
+  },
+  {
+   "id": "C-be7dfe99",
+   "titulo": "Auxiliar de plataforma"
+  },
+  {
+   "id": "C-5892942c",
+   "titulo": "Assistente de Marketing Digital"
+  },
+  {
+   "id": "C-e8366fce",
+   "titulo": "Pintor Industrial Rolo e Trincha"
+  },
+  {
+   "id": "C-c3c4777e",
+   "titulo": "Pintor Industrial - Rolo e Trincha"
+  },
+  {
+   "id": "C-b93b5d2b",
+   "titulo": "Pizzaiolo"
+  },
+  {
+   "id": "C-d5c12d8f",
+   "titulo": "Pintor de Edificações"
+  },
+  {
+   "id": "C-7af104a8",
+   "titulo": "Desenvolvedor de Projetos Maker em Fablab"
+  },
+  {
+   "id": "C-36b5e61e",
+   "titulo": "Marceneiro"
+  },
+  {
+   "id": "C-5446e42e",
+   "titulo": "Desenvolvedor de Conteúdos Youtube"
+  },
+  {
+   "id": "C-e0a27795",
+   "titulo": "Cursos de Tecnologia da Informação"
+  },
+  {
+   "id": "C-f04d3de8",
+   "titulo": "Assistente de Marketing Digital EAD"
+  },
+  {
+   "id": "C-582f5f6e",
+   "titulo": "IA para Fazendeiros"
+  },
+  {
+   "id": "C-a41eebf0",
+   "titulo": "Modelagem em Révit"
+  },
+  {
+   "id": "C-57a82950",
+   "titulo": "Administração e Planejamento de Negócios"
+  },
+  {
+   "id": "C-4c29287e",
+   "titulo": "Assistente Administrativo"
+  },
+  {
+   "id": "C-bc345cdc",
+   "titulo": "Assistente de Marketing Digital"
+  },
+  {
+   "id": "C-33bf6321",
+   "titulo": "Assistente em Produção para Editoriais e Publicidade"
+  },
+  {
+   "id": "C-03eda8d5",
+   "titulo": "Bares e Restaurantes - gestão"
+  },
+  {
+   "id": "C-590a7dd4",
+   "titulo": "Bem-estar e Saúde Mental em Gestão de Pessoas"
+  },
+  {
+   "id": "C-7028d937",
+   "titulo": "BIM - Revit avançado"
+  },
+  {
+   "id": "C-1424ab30",
+   "titulo": "BIM - Revit essencial"
+  },
+  {
+   "id": "C-d776aa60",
+   "titulo": "Blender 3D - Básico: Modelagem, Iluminação e Render"
+  },
+  {
+   "id": "C-718d7589",
+   "titulo": "Branded Content como Estratégia de Comunicação"
+  },
+  {
+   "id": "C-f83ec5b4",
+   "titulo": "Business Intelligence como Estratégia de Gestão"
+  },
+  {
+   "id": "C-7471370b",
+   "titulo": "Captação de Vídeos com DSLR ou Mirrorless"
+  },
+  {
+   "id": "C-62fbdb62",
+   "titulo": "Cidades Inteligentes"
+  },
+  {
+   "id": "C-e0fb0d10",
+   "titulo": "Comunicação Assertiva nas Organizações"
+  },
+  {
+   "id": "C-5b50fe01",
+   "titulo": "Comunicação Integrada nas Organizações"
+  },
+  {
+   "id": "C-8dde1e4c",
+   "titulo": "Concept Art para Animação 2D"
+  },
+  {
+   "id": "C-9c7bc9ab",
+   "titulo": "Condomínio 4.0: gestão sustentável"
+  },
+  {
+   "id": "C-7291559c",
+   "titulo": "Construção de Bots com IA"
+  },
+  {
+   "id": "C-a1cd7ab4",
+   "titulo": "Consultoria de Imagem"
+  },
+  {
+   "id": "C-34e348e5",
+   "titulo": "Consultoria de Imagem e Estilo Plus Size"
+  },
+  {
+   "id": "C-c8860eda",
+   "titulo": "Contador de Histórias"
+  },
+  {
+   "id": "C-67506f54",
+   "titulo": "Coolhunting"
+  },
+  {
+   "id": "C-176f936e",
+   "titulo": "Copywriting: redação web para marketing e vendas"
+  },
+  {
+   "id": "C-c5056a2f",
+   "titulo": "Criação de Moda com Inteligência Artificial"
+  },
+  {
+   "id": "C-ff99256f",
+   "titulo": "Criação de Peças Gráficas para Marketing Digital"
+  },
+  {
+   "id": "C-a85a0319",
+   "titulo": "Criação e Desenvolvimento de Figurino"
+  },
+  {
+   "id": "C-a73f55b4",
+   "titulo": "Criação e Publicação de Games"
+  },
+  {
+   "id": "C-a97cfc46",
+   "titulo": "Decoração de Interiores Residenciais"
+  },
+  {
+   "id": "C-aa070e56",
+   "titulo": "Desenhista de Moda"
+  },
+  {
+   "id": "C-8a6bb852",
+   "titulo": "Desenho Arquitetônico"
+  },
+  {
+   "id": "C-a52ac7bf",
+   "titulo": "Design e Ativismo"
+  },
+  {
+   "id": "C-f43db7da",
+   "titulo": "Divulgação de eventos em redes sociais"
+  }
+ ]
+}

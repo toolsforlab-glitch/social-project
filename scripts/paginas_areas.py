@@ -473,6 +473,23 @@ PREVIA_CURSOS = {
     "curso-cuidador-de-idoso-c-05fd07fd.html", "curso-maquiagem-produtos-c-977d210e.html",
 }
 ORDEM_DEGRAUS = [d[0] for d in DEGRAUS[:3]]
+# especialização técnica pede o curso técnico antes: não é sugestão de qualificação para quem está começando
+POS_TECNICO = re.compile(r"especializa[cç][aã]o t[eé]cnica|p[oó]s[- ]t[eé]cnic", re.I)
+
+
+def sugestao_segura(x, a, areas, degrau_alvo):
+    """Limite do responsável (25/12/2026: «o que julgar estranho não crie»): o cartão só entra se o curso é da
+    área pelo assunto principal (não pelo «Assunto também»), se a classificação não ficou em dúvida ou com certeza
+    baixa, e se não é uma especialização técnica fora do lugar."""
+    info = areas.get(x.get("id")) or {}
+    if info.get("assunto") != a:
+        return False
+    como = (info.get("como") or "").lower()
+    if como.startswith("dúvida") or "baixa" in como:
+        return False
+    if POS_TECNICO.search(x.get("titulo") or "") and degrau_alvo != "Curso técnico":
+        return False
+    return True
 
 
 def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca):
@@ -480,12 +497,15 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
     até 2 cursos abertos no estado (os da cidade da primeira turma primeiro). No curso técnico, o último degrau, mostra
     «Para se destacar». Sem duração, só o link da trilha. Curso fora das áreas profissionais e curso on-line para
     todo o Brasil não têm bloco (não há trilha nacional)."""
-    feitos = 0
+    feitos, filtrados = 0, [0]
     for c in ativos:
         pagina = pl.FICHEIRO_CURSO.get(c.get("id"))
         if not pagina or (PREVIA_CURSOS and pagina not in PREVIA_CURSOS):
             continue
         a = (areas.get(c.get("id")) or {}).get("assunto")
+        como = ((areas.get(c.get("id")) or {}).get("como") or "").lower()
+        if como.startswith("dúvida") or "baixa" in como:
+            continue  # área do próprio curso incerta: sem bloco (limite do responsável)
         uf = c.get("local")
         if a not in ca.ASSUNTOS or uf not in estados or pl.online_nacional(c):
             continue
@@ -546,8 +566,10 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                 else:
                     rotulo = "Para aperfeiçoar"
                 vistos, cand = {chave(c)}, []
-                pres = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
-                        and not janela.so_por_abrir(x, hoje)]
+                todos = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
+                         and not janela.so_por_abrir(x, hoje)]
+                pres = [x for x in todos if sugestao_segura(x, a, areas, nome)]
+                filtrados[0] += len(todos) - len(pres)
                 pres.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []), pl.prazo_do_curso(x, hoje) or "9999"))
                 for x in pres:
                     if chave(x) not in vistos:
@@ -562,7 +584,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     if len(cand) > 2:
                         extra += f'<p class="meta"><a href="{trilha}">Ver os {len(cand)} cursos desta etapa</a></p>'
                 else:
-                    on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome
+                    on = [x for x in online if sugestao_segura(x, a, areas, nome) and x.get("_degrau") == nome
                           and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")
                           and chave(x) != chave(c)][:2]
                     txt = (f"{e(rotulo)}. " if j == i + 1 else "") + \
@@ -588,4 +610,5 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
         with open(caminho, "w", encoding="utf-8") as f:
             f.write(texto)
         feitos += 1
-    print(f"Bloco «Depois deste curso»: {feitos} páginas{' (prévia)' if PREVIA_CURSOS else ''}.")
+    print(f"Bloco «Depois deste curso»: {feitos} páginas{' (prévia)' if PREVIA_CURSOS else ''}; "
+          f"{filtrados[0]} sugestões deixadas de fora pelo limite (área só pelo «também», dúvida, especialização).")

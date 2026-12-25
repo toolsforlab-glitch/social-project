@@ -1097,7 +1097,8 @@ def main():
     try:
         import paginas_areas
         areas = {r["ID"]: {"assunto": (r.get("Assunto") or "").strip(), "tambem": (r.get("Assunto também") or "").strip(),
-                           "eixo": (r.get("Eixo") or "").strip(), "degrau": (r.get("Degrau") or "").strip()}
+                           "eixo": (r.get("Eixo") or "").strip(), "degrau": (r.get("Degrau") or "").strip(),
+                           "como": (r.get("Área: como saiu") or "").strip()}
                  for r in base.tabela("Cursos") if r.get("ID") and (r.get("Assunto") or "").strip()}
         paginas_area = paginas_areas.gerar(cursos_site, areas, cfg, montar, docs)
         print(f"Páginas de área: {len(paginas_area)}.")

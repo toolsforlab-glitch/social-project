@@ -209,8 +209,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                          f'abertas agora. Para completar, mostramos cursos on-line e de áreas que ajudam.</p>\n'
                          + f"<h2>Na sua área, {e(pl.em(nome_uf))}</h2>\n" + bloco_degraus(lista, hoje, uf))
             else:
-                corpo = (f'<p class="aviso-area">Não achamos curso presencial de {e(a.lower())} com inscrições abertas '
-                         f'{e(pl.em(nome_uf))} agora. Veja abaixo o que dá para fazer enquanto isso.</p>\n')
+                # curto, para o primeiro curso subir; a área e o estado já estão no título (pedido do responsável, 24/12/2026)
+                corpo = '<p class="aviso-area">Não achamos cursos presenciais abertos agora.</p>\n'
             corpo += bloco_online(a) + destacar(a, uf, "", {id(c) for c in lista})
             if not lista:
                 corpo += ('<h2>Quer saber quando abrir?</h2>\n<p>Salve a busca na <a href="cursos.html">página de '

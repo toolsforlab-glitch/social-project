@@ -387,6 +387,13 @@ p.avisar a { color: var(--tinta-suave); }
   .filtros-caixa.flutuante .filtros-rodape { display: block; position: sticky; bottom: 0; background: var(--cal);
     padding: .75rem 0 1rem; margin-top: 1rem; border-top: 1px solid var(--pedra); }
   .filtros-rodape .botao { width: 100%; }
+  /* painel sem resultado: a frase e os atalhos que tiram um filtro, acima de «Mudar as opções» (25/12/2026) */
+  .sem-resultado { margin-bottom: .75rem; }
+  .sem-resultado[hidden] { display: none; }
+  .sem-resultado-titulo { margin: 0 0 .2rem; font-weight: 700; }
+  .sem-resultado .discreto { margin: 0 0 .4rem; }
+  .sem-resultado-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+  .sem-resultado-lista .filtro-ativo { min-height: 2.75rem; text-align: left; }
   body.tem-orelha main { padding-bottom: 5rem; }
   /* ao navegar pelo teclado, o item com foco não fica escondido atrás do botão fixo «Mudar a busca» (WCAG 2.4.11, 18/12/2026) */
   html:has(body.tem-orelha) { scroll-padding-bottom: 6rem; }

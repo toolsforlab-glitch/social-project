@@ -1598,6 +1598,7 @@
     }
     var lista = el("cursos-lista");
     var contagem = el("cursos-contagem");
+    var botaoVerLista = el("cursos-ver-lista");
     var todos = [], todosComFuturos = [];
     // «Para estudar por conta própria» (regra F11, 18/12/2026): grupo à parte, fora das contagens; aparece no fim da lista
     // quando o tema ou a palavra buscada combinam com alguma aula
@@ -2213,6 +2214,45 @@
     function aberturaNaCidade(c) { return turmasDaCidade(c).map(function (t) { return t.abertura || ""; }).sort()[0] || ""; }
     function copiaBusca(b) { var c = {}; for (var k in b) c[k] = b[k]; return c; }
 
+    // Painel sem resultado: «Nenhum curso com essas opções.» e até 3 atalhos que tiram um filtro de cada vez, só os que
+    // dão cursos, do que dá mais para o que dá menos (25/12/2026). Os atalhos usam o mesmo «tirar» dos filtros escolhidos.
+    function mostrarSemResultado(busca, ativos, o) {
+      var rodape = botaoVerLista && botaoVerLista.parentNode;
+      if (!rodape) return;
+      var caixa = el("cursos-sem-resultado");
+      if (!caixa) { caixa = document.createElement("div"); caixa.id = "cursos-sem-resultado"; caixa.className = "sem-resultado"; rodape.insertBefore(caixa, botaoVerLista); }
+      if (!busca) { caixa.hidden = true; caixa.innerHTML = ""; return; }
+      var tentativas = [];
+      ativos.forEach(function (a) {
+        var partes = a[0].split(":"), tipo = partes.shift(), valor = partes.join(":"), b = copiaBusca(busca), txt = "";
+        if (tipo === "quero") { b.quero = busca.quero.filter(function (x) { return x !== valor; }); txt = "Sem «" + a[1] + "»"; }
+        else if (tipo === "facilita") { b.facilita = busca.facilita.filter(function (x) { return x !== valor; }); txt = "Sem «" + a[1] + "»"; }
+        else if (tipo === "duracao") { b.duracao = ""; txt = "Com qualquer duração"; }
+        else if (tipo === "certificado") { b.certificado = false; txt = "Sem exigir certificado gratuito"; }
+        else if (tipo === "cidade") { b.cidade = ""; txt = "Em todo o estado, não só em " + a[1]; }
+        else if (tipo === "texto") { b.texto = ""; b.soTitulo = false; txt = "Sem a palavra " + a[1]; }
+        else if (tipo === "onde") { b.onde = ""; b.cidade = ""; txt = "Em todo o Brasil"; }
+        else return;
+        tentativas.push([a[0], txt, b]);
+      });
+      if (o && !ativos.some(function (a) { return a[0] === "onde"; })) {
+        var bb = copiaBusca(busca); bb.onde = ""; bb.cidade = "";
+        tentativas.push(["onde", "Em todo o Brasil", bb]);
+      }
+      var opcoes = tentativas.map(function (t) {
+        var base = t[2].cidade ? todosComFuturos : todos;
+        // na mesma unidade do botão «Ver N resultados» (os cursos da mesma inscrição contam 1)
+        return { tirar: t[0], txt: t[1], n: agrupar(base.filter(function (c) { return passaBusca(c, t[2]); })).length };
+      }).filter(function (x) { return x.n > 0; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 3);
+      caixa.hidden = false;
+      caixa.innerHTML = '<p class="sem-resultado-titulo">Nenhum curso com essas opções.</p>' + (opcoes.length
+        ? '<p class="discreto">Toque para tirar um filtro:</p><ul class="sem-resultado-lista">' + opcoes.map(function (x) {
+            return '<li><button type="button" class="filtro-ativo" data-tirar="' + esc(x.tirar) + '">' + esc(x.txt) + ": " +
+              (x.n === 1 ? "1 resultado" : mil(x.n) + " resultados") + "</button></li>";
+          }).join("") + "</ul>"
+        : '<p class="discreto">Tire uma das opções acima para ver mais cursos.</p>');
+    }
+
     function filtrar() {
       // a palavra buscada aparece na caixa do topo (vinda de um link «?texto=», de «Você quis dizer» ou da caixa);
       // numa lista que veio de uma frase, a caixa mostra a frase inteira, como antes
@@ -2361,7 +2401,12 @@
       notaGrupos.textContent = "Alguns resultados reúnem vários cursos com a mesma inscrição.";
       notaGrupos.hidden = !(res.length && nQuadros !== res.length);
       var botaoVer = el("cursos-ver-lista");
-      if (botaoVer) botaoVer.textContent = res.length ? "Ver " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") : "Fechar (nenhum curso com essas opções)";
+      // sem resultado, o botão do painel não manda fechar: «Mudar as opções» volta ao topo dos filtros, e o painel diz
+      // que filtro tirar para achar cursos (pedido do responsável, 25/12/2026)
+      if (botaoVer) {
+        botaoVer.textContent = res.length ? "Ver " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") : "Mudar as opções";
+        botaoVer.setAttribute("data-vazio", res.length ? "" : "1");
+      }
       medirBusca(texto.value, res.length);
       // filtros ativos, visíveis no topo da lista (na coluna da esquerda podem ficar fora da vista), cada um com ✕
       var ativos = [];
@@ -2396,6 +2441,7 @@
             (ativos.length ? " com estas escolhas" : " no momento") + ". Os cursos abaixo são on-line e servem em qualquer lugar.</p>" : "");
       }
       notaBarreiras.hidden = !barreiras.length && !(certificado && certificado.checked) && !(duracao && duracao.value);
+      mostrarSemResultado(res.length ? null : buscaAtual, ativos, o);  // depois de montar «ativos»
       // «Terminam em breve»: no topo, os cursos desta escolha cujas inscrições acabam nos próximos 3 dias
       var breves = res.filter(terminaEmBreve).sort(function (a, b) { return prazoProximo(a).localeCompare(prazoProximo(b)); });
       var caixaBreve = el("cursos-breve");
@@ -2671,7 +2717,7 @@
       if (b && b.getAttribute("aria-pressed") === "true") medir("filtro", { filtro: "facilita", valor: b.getAttribute("data-barreira") });
     });
     var caixaAtivosEv = el("cursos-ativos");
-    if (caixaAtivosEv) caixaAtivosEv.addEventListener("click", function (ev) {
+    function tirarPeloBotao(ev) {
       var b = ev.target.closest("button[data-tirar]");
       if (!b) return;
       var partes = b.getAttribute("data-tirar").split(":"), tipo = partes.shift(), valor = partes.join(":");
@@ -2707,6 +2753,11 @@
         periodo = null; calendarioRedesenhar();
       }
       filtrar();
+    }
+    if (caixaAtivosEv) caixaAtivosEv.addEventListener("click", tirarPeloBotao);
+    // os atalhos do painel sem resultado tiram o filtro do mesmo jeito (o painel fica aberto, com a nova contagem)
+    if (botaoVerLista) botaoVerLista.parentNode.addEventListener("click", function (ev) {
+      if (ev.target.closest("#cursos-sem-resultado")) tirarPeloBotao(ev);
     });
     // clicar numa marca do curso (ex.: On-line, Certificado gratuito, Para mulheres) filtra a lista por ela
     lista.addEventListener("click", function (ev) {
@@ -2833,6 +2884,10 @@
     }
     var verLista = el("cursos-ver-lista");
     if (verLista) verLista.addEventListener("click", function () {
+      if (verLista.getAttribute("data-vazio") === "1") {  // «Mudar as opções»: volta ao topo dos filtros, painel aberto
+        caixaFiltros.scrollTo ? caixaFiltros.scrollTo({ top: 0, behavior: "smooth" }) : (caixaFiltros.scrollTop = 0);
+        return;
+      }
       caixaFiltros.open = false;
       contagem.scrollIntoView({ behavior: "smooth", block: "start" });
     });

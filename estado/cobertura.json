@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "limiar": 3,
  "cidades": [
   {
@@ -182,7 +182,7 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 27,

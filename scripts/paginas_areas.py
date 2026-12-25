@@ -298,6 +298,23 @@ def pagina_nacional(a):
     return f"{PREFIXO}{pl.slug(a)}-online.html"
 
 
+def dias_do_periodo(txt):
+    """«de 27/01 a 05/02/2027» → 10 (dias corridos, contando os dois); None se não houver as duas datas."""
+    import datetime as dt
+    m = re.search(r"(\d{1,2})/(\d{1,2})(?:/(\d{4}))?\s*(?:a|até)\s*(\d{1,2})/(\d{1,2})/(\d{4})", txt or "")
+    if not m:
+        return None
+    d1, m1, a1, d2, m2, a2 = m.groups()
+    try:
+        fim = dt.date(int(a2), int(m2), int(d2))
+        ini = dt.date(int(a1 or a2), int(m1), int(d1))
+        if ini > fim and not a1:
+            ini = ini.replace(year=ini.year - 1)
+    except ValueError:
+        return None
+    return (fim - ini).days + 1 if ini <= fim else None
+
+
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_areas.json")
 
 
@@ -325,6 +342,9 @@ def gerar(cursos, areas, cfg, montar, docs):
         # ensino médio técnico e técnico integrado são curso técnico, mesmo com o Degrau antigo da planilha
         if ca.TECNICO.search(c.get("titulo") or "") and c["_degrau"] != "Curso técnico":
             c["_degrau"] = "Curso técnico"
+        # sem carga horária, mas com período de até 19 dias: não cabem 160 horas (M37)
+        if c["_degrau"] == "Duração não informada" and (dias_do_periodo(c.get("duracao")) or 99) <= 19:
+            c["_degrau"] = "Para começar ou aperfeiçoar"
     presenciais = [c for c in ativos if not pl.online_nacional(c) and c.get("local") in estados]
     online = [c for c in ativos if pl.online_nacional(c)]
     por_area_uf, por_area_cid = {}, {}

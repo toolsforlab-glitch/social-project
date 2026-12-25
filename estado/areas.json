@@ -1,117 +1,38 @@
 {
- "data": "2026-12-24",
- "classificados": 81,
+ "data": "2026-12-25",
+ "classificados": 18,
  "contagem": {
-  "Administração e escritório": 4,
-  "Recursos humanos": 4,
-  "Empreendedorismo e pequenos negócios": 14,
-  "Finanças, contabilidade e crédito": 5,
-  "Vendas, atendimento e comércio": 4,
-  "Design, fotografia e comunicação": 8,
-  "Cozinha, gastronomia e bar": 2,
-  "Não é formação profissional": 2,
-  "Informática básica e escritório digital": 4,
-  "Meio ambiente": 1,
-  "Agricultura e pecuária": 2,
-  "Construção civil e reformas": 4,
-  "Programação, dados e sistemas": 1,
-  "Indústria e produção": 6,
-  "Panificação, confeitaria e alimentos": 18,
-  "Música, artes e cultura": 1,
-  "Educação e trabalho social": 1
+  "Não é formação profissional": 5,
+  "Administração e escritório": 5,
+  "Vendas, atendimento e comércio": 3,
+  "Redes, suporte e manutenção de computadores": 2,
+  "Informática básica e escritório digital": 2,
+  "Artesanato": 1
  },
  "duvidas": [
   {
-   "id": "C-f8791e40",
-   "titulo": "Módulo 5 - Liderança e gestão de equipes"
+   "id": "C-963c0bbb",
+   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Caravelas"
   },
   {
-   "id": "C-a21b5734",
-   "titulo": "Módulo 4 - Plano de capacitação e desenvolvimento"
+   "id": "C-864c3751",
+   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Itanhém"
   },
   {
-   "id": "C-f566ea44",
-   "titulo": "Formação de equipes como estratégia de sucesso"
+   "id": "C-ba9c4f9a",
+   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Ibirataia"
   },
   {
-   "id": "C-45d3da0e",
-   "titulo": "Planeje-se para o comércio eletrônico"
+   "id": "C-5a0fcefb",
+   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Gandu"
   },
   {
-   "id": "C-5856e9cb",
-   "titulo": "Sua empresa nas redes sociais"
+   "id": "C-6c22ab9c",
+   "titulo": "Trampolim está com 500 vagas abertas em cursos profissionalizantes gratuitos"
   },
   {
-   "id": "C-ce9e881f",
-   "titulo": "Ganhe mercado com o plano de marketing"
-  },
-  {
-   "id": "C-cfdd6e63",
-   "titulo": "Gestão de equipes como diferencial competitivo"
-  },
-  {
-   "id": "C-e79c86b6",
-   "titulo": "Receita de sucesso: equipe e atendimento"
-  },
-  {
-   "id": "C-b569d46f",
-   "titulo": "Como usar sites de busca para sua empresa"
-  },
-  {
-   "id": "C-be9ea4cd",
-   "titulo": "Utilize SEO e SEM"
-  },
-  {
-   "id": "C-76be8fba",
-   "titulo": "Links patrocinados"
-  },
-  {
-   "id": "C-05849100",
-   "titulo": "Bootcamp Negócios do Futuro"
-  },
-  {
-   "id": "C-93993502",
-   "titulo": "Os segredos por trás de um Instagram Vendedor"
-  },
-  {
-   "id": "C-b853dc79",
-   "titulo": "Gestão estratégica da propriedade rural"
-  },
-  {
-   "id": "C-cc5c36c9",
-   "titulo": "Quero colocar minha empresa na internet"
-  },
-  {
-   "id": "C-4df7b33d",
-   "titulo": "Quero que minha empresa cresça"
-  },
-  {
-   "id": "C-d0bab48d",
-   "titulo": "Boas Práticas na Fabricação de Produtos de Carnes Embutidas"
-  },
-  {
-   "id": "C-64553af7",
-   "titulo": "Queijos Artesanais do Brasil"
-  },
-  {
-   "id": "C-065fa44b",
-   "titulo": "Ensino Médio Técnico em Multimídia"
-  },
-  {
-   "id": "C-b03dec76",
-   "titulo": "Produção e Coordenação de Cenografia para Eventos"
-  },
-  {
-   "id": "C-e42c5345",
-   "titulo": "Desenho Técnico"
-  },
-  {
-   "id": "C-a9fbcc8b",
-   "titulo": "Construtor de Móveis por meio de Processos Convencionais"
-  },
-  {
-   "id": "C-4ecfadf9",
-   "titulo": "Técnico em Agroindústria integrado ao ensino médio (EJA EPT) – IFMT Campus Sorriso"
+   "id": "C-c76d7e08",
+   "titulo": "Prefeitura de Aracaju promove inclusão e valoriza a criatividade com oficina de artes no Ciras"
   }
  ]
 }

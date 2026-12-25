@@ -355,7 +355,7 @@ def gerar(cursos, areas, cfg, montar, docs):
         lat_on = ordenar_laterais(lat_on, laterais, areas, 3)
         if not lat_pres and not lat_on:
             return ""
-        onde_txt = f" em {e(cidade)}" if cidade else f" {e(pl.em(estados[uf]))}"
+        onde_txt = f" em {e(cidade)}" if cidade else (f" {e(pl.em(estados[uf]))}" if uf in estados else "")
         # o bloco entra na escada com uma estrela no lugar do número (pedido do responsável, 24/12/2026: um «4» diria
         # que vem depois do curso técnico e um «+» parecia botão de abrir); logo depois da última etapa, a linha da
         # escada chega até a estrela, tracejada (estilo.css)

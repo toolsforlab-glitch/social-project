@@ -489,7 +489,8 @@ def gerar(cursos, areas, cfg, montar, docs):
             return (f'<li><a href="{PREFIXO}{pl.slug(a2)}-{pl.slug(nome_)}.html">{e(nome_)}</a> '
                     f'<span>{n_} curso{"s" if n_ != 1 else ""}</span></li>\n')
         com = "".join(li(n_, nome_) for n_, nome_, _ in cont if n_)
-        sem = "".join(li(n_, nome_) for n_, nome_, _ in cont if not n_)
+        sem = "".join(f'<li><a href="{PREFIXO}{pl.slug(a2)}-{pl.slug(nome_)}.html">{e(nome_)}</a></li>\n'
+                      for n_, nome_, _ in cont if not n_)
         out = f'<h2{ancora}>Presencial: escolha o seu estado</h2>\n'
         out += (f'<ul class="areas-lista">\n{com}</ul>\n' if com else
                 f'<p class="meta">Nenhum curso presencial de {e(a2.lower())} aberto agora em nenhum estado.</p>\n')
@@ -528,7 +529,7 @@ def gerar(cursos, areas, cfg, montar, docs):
             pag = f"{PREFIXO}{pl.slug(a2)}-{pl.slug(estados[uf2])}.html" if uf2 else pagina_nacional(a2)
             return f'<li><a href="{pag}">{e(a2)}</a> <span>{n_} curso{"s" if n_ != 1 else ""} presencia{"is" if n_ != 1 else "l"}</span></li>\n'
         com = "".join(li(n_, a2) for n_, a2 in cont if n_)
-        sem = "".join(li(n_, a2) for n_, a2 in cont if not n_)
+        sem = "".join(re.sub(r" <span>.*?</span>", "", li(n_, a2)) for n_, a2 in cont if not n_)
         out = ('<section class="por-area"><h2>Escolha a área profissional</h2>\n<p class="meta">Em cada área, os cursos '
                'em ordem, do curso curto ao técnico, com cursos on-line para completar.</p>\n'
                f'<ul class="areas-lista">\n{com}</ul>\n')

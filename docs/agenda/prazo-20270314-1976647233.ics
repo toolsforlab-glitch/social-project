@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270314-1976647233@cursos-gratuitos
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Último dia de inscrição: Assistente de Recursos Humanos
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900392694
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-recursos-humanos#turma-9900392694
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente de Recursos Humanos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

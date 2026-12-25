@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270302-1282244741@cursos-gratuitos
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Último dia de inscrição: Assistente Administrativo
+DESCRIPTION:Senac São João da Boa Vista\, São João da Boa Vista. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-administrativo#turma-9900407907
+URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-administrativo#turma-9900407907
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Assistente Administrativo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

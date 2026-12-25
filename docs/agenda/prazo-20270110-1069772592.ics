@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-1069772592@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Farmácia Hospitalar: a dispensação e a segurança do paciente
+DESCRIPTION:Senac Araçatuba\, Araçatuba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-farmacia-hospitalar-a-dispensacao-e-a-seguranca-do-paciente#turma-9900406191
+URL:https://www.sp.senac.br/cursos-livres/curso-de-farmacia-hospitalar-a-dispensacao-e-a-seguranca-do-paciente#turma-9900406191
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Farmácia Hospitalar: a dispensação e a segurança do paciente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

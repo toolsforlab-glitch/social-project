@@ -90,7 +90,7 @@ SEG_TRABALHO = re.compile(r"seguran[cç]a (do|no) trabalho|\bNR[- ]?\d|preven[c�
                           r"brigad|inc[eê]ndio|sa[uú]de e seguran", re.I)
 # cursos feitos para um público próprio (servidores, professores) não servem de lateral para quem trabalha na área
 PUBLICO_PROPRIO = re.compile(r"servi[cç]o p[uú]blico|setor p[uú]blico|administra[cç][aã]o p[uú]blica|servidor|"
-                             r"na escola|escolar\b|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil", re.I)
+                             r"na escola|escolar\b|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil|sala de aula|pedag[oó]g", re.I)
 # dentro de cada área lateral, os temas que mais servem a quem trabalha noutra profissão vêm antes
 PREFERIDOS = {
     EMP: re.compile(r"\bMEI\b|microempreend|empreend|abrir (o |um |seu )?neg[oó]cio|pequeno neg", re.I),

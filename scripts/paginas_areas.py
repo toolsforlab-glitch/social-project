@@ -90,7 +90,7 @@ SEG_TRABALHO = re.compile(r"seguran[cç]a (do|no) trabalho|\bNR[- ]?\d|preven[c�
                           r"brigad|inc[eê]ndio|sa[uú]de e seguran", re.I)
 # cursos feitos para um público próprio (servidores, professores) não servem de lateral para quem trabalha na área
 PUBLICO_PROPRIO = re.compile(r"servi[cç]o p[uú]blico|setor p[uú]blico|administra[cç][aã]o p[uú]blica|servidor|"
-                             r"na escola|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil", re.I)
+                             r"na escola|escolar\b|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil", re.I)
 # dentro de cada área lateral, os temas que mais servem a quem trabalha noutra profissão vêm antes
 PREFERIDOS = {
     EMP: re.compile(r"\bMEI\b|microempreend|empreend|abrir (o |um |seu )?neg[oó]cio|pequeno neg", re.I),
@@ -530,11 +530,12 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     cand.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []),
                                              pl.prazo_do_curso(x, hoje) or "9999"))
                     if cand:
-                        txt = "O próximo passo" + (f", em {e(cid0)} ou perto:" if cid0 else ":")
+                        na_cidade = cid0 and cid0 in (pl.cidades_do_curso(cand[0], hoje) or [])
+                        txt = "O próximo passo" + (f", em {e(cid0)}:" if na_cidade else f" {e(pl.em(estados[uf]))}:")
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     else:
                         on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome
-                              and not janela.so_por_abrir(x, hoje)][:2]
+                              and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")][:2]
                         txt = f"O próximo passo. Nenhum curso presencial aberto nesta etapa {e(pl.em(estados[uf]))} agora."
                         if on:
                             txt += " On-line, de qualquer lugar:"

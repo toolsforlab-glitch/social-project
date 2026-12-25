@@ -533,7 +533,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                         # em cartões, como o próximo passo (pedido do responsável, 25/12/2026)
                         base.sort(key=lambda x: pl.prazo_do_curso(x, hoje) or "9999")
                         n = len(base)
-                        txt = f"Mais adiante, {e(onde_m)}:"
+                        txt = f"Para depois da {e(DEGRAUS[j - 1][0].lower())}, {e(onde_m)}:"
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in base[:2]) + "</ul>"
                         if n > 2:
                             extra += f'<p class="meta"><a href="{trilha}">Ver os {n} cursos desta etapa</a></p>'

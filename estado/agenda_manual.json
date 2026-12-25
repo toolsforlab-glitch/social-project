@@ -126,7 +126,7 @@
    "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12."
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito."
   },
   {
    "data": "2026-12-21",
@@ -493,7 +493,7 @@
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",

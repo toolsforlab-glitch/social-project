@@ -500,20 +500,30 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
             trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])
         link = (f'<p class="depois-link"><a href="{trilha}">Ver a trilha de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
         d = c.get("_degrau")
+        def sugestao(x):
+            pag = pl.FICHEIRO_CURSO.get(x.get("id"))
+            cid = list(pl.cidades_do_curso(x, hoje) or pl.cidades_futuras(x) or [])
+            onde = ("on-line" if pl.online_nacional(x) else
+                    "em " + (cid0 if cid0 in cid else ", ".join(cid[:2])) if cid else "")
+            partes = [re.sub(r"\s*\(.*$", "", x.get("entidade") or ""), (x.get("duracao") or "").strip(), onde]
+            nome = f'<a href="{pag}">{e(x.get("titulo"))}</a>' if pag else e(x.get("titulo"))
+            return f'<li>{nome}<span>{e(" · ".join(p for p in partes if p))}</span></li>'
+
+        # «Para se destacar» em todos os cursos (pedido do responsável, 25/12/2026: não há razão para só o técnico ter)
+        laterais = LATERAIS_POR_AREA.get(a, ([V, EMP, FIN, INF], ""))[0]
+        lat = [x for x in online if set(assuntos_do(x, areas)) & set(laterais) and a not in assuntos_do(x, areas)
+               and x.get("certificado") == "gratuito" and not janela.so_por_abrir(x, hoje)]
+        lat = ordenar_laterais(lat, laterais, areas, 2)
+        destaque = ('<div class="depois-passo destacar"><span class="degrau-num degrau-estrela" aria-hidden="true"></span>'
+                    '<p class="depois-nome">Para se destacar</p><p class="meta">'
+                    f'Para {e(frase_laterais(laterais))}. On-line, com certificado gratuito:</p>'
+                    '<ul class="depois-lista">' + "".join(sugestao(x) for x in lat) + "</ul></div>") if lat else ""
         if d not in ORDEM_DEGRAUS:
             bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
-                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n' + link + "</section>\n")
+                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n'
+                     + (f'<div class="depois-escada">{destaque}</div>\n' if destaque else "") + link + "</section>\n")
         else:
             i = ORDEM_DEGRAUS.index(d)
-
-            def sugestao(x):
-                pag = pl.FICHEIRO_CURSO.get(x.get("id"))
-                cid = list(pl.cidades_do_curso(x, hoje) or pl.cidades_futuras(x) or [])
-                onde = ("on-line" if pl.online_nacional(x) else
-                        "em " + (cid0 if cid0 in cid else ", ".join(cid[:2])) if cid else "")
-                partes = [re.sub(r"\s*\(.*$", "", x.get("entidade") or ""), (x.get("duracao") or "").strip(), onde]
-                nome = f'<a href="{pag}">{e(x.get("titulo"))}</a>' if pag else e(x.get("titulo"))
-                return f'<li>{nome}<span>{e(" · ".join(p for p in partes if p))}</span></li>'
 
             passos = []
             for j, (nome, num, sub) in enumerate(DEGRAUS[:3]):
@@ -564,16 +574,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     cls += " com-cursos"
                 passos.append(f'<div class="depois-passo{cls}"><span class="degrau-num">{num}</span><p class="depois-nome">'
                               f'{nome_h}</p><p class="meta">{txt}</p>{extra}</div>')
-            if i == 2:
-                laterais = LATERAIS_POR_AREA.get(a, ([V, EMP, FIN, INF], ""))[0]
-                lat = [x for x in online if set(assuntos_do(x, areas)) & set(laterais) and a not in assuntos_do(x, areas)
-                       and x.get("certificado") == "gratuito" and not janela.so_por_abrir(x, hoje)]
-                lat = ordenar_laterais(lat, laterais, areas, 2)
-                if lat:
-                    passos.append('<div class="depois-passo proximo destacar"><span class="degrau-num degrau-estrela" '
-                                  'aria-hidden="true"></span><p class="depois-nome">Para se destacar</p><p class="meta">'
-                                  f'Para {e(frase_laterais(laterais))}. On-line, com certificado gratuito:</p>'
-                                  '<ul class="depois-lista">' + "".join(sugestao(x) for x in lat) + "</ul></div>")
+            if destaque:
+                passos.append(destaque)
             bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
                      f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n<div class="depois-escada">'
                      + "\n".join(passos) + "</div>\n" + link + "</section>\n")

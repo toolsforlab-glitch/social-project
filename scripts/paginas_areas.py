@@ -404,6 +404,7 @@ def gerar(cursos, areas, cfg, montar, docs):
             gravar(f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla.lower()}.html", f"{titulo} | {nome_site}",
                    f"{titulo}: presenciais por etapa, on-line, outras cidades perto e cursos que ajudam a se destacar.",
                    cab + corpo)
+    inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca)
     for c in ativos:
         c.pop("_degrau", None)
     inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca)
@@ -459,3 +460,107 @@ def inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca):
             f.write(texto)
         feitas += 1
     print(f"Bloco de áreas nas páginas de cidade: {feitas}.")
+
+
+# «Depois deste curso» na página de cada curso (pedido do responsável, 25/12/2026). Em prévia só nestas páginas,
+# escolhidas para cobrir os casos (curto, qualificação, técnico, várias cidades, etapa seguinte vazia, sem duração);
+# com a lista vazia, vale para todos os cursos.
+PREVIA_CURSOS = {
+    "curso-esmaltacao-em-gel-c-1d541fc7.html", "curso-manicure-e-pedicure-c-eb046089.html",
+    "curso-tecnico-em-podologia-c-bbfc0ae1.html", "curso-tecnico-em-podologia-belem-psa-sectet-2027-01-c-ef0e8ba1.html",
+    "curso-maquiagem-c-73dfca6e.html", "curso-piscicultura-sistemas-de-cultivo-c-67b96b51.html",
+    "curso-auxiliar-administrativo-c-90035789.html", "curso-costureiro-c-3b70e98d.html",
+    "curso-cuidador-de-idoso-c-05fd07fd.html", "curso-maquiagem-produtos-c-977d210e.html",
+}
+ORDEM_DEGRAUS = [d[0] for d in DEGRAUS[:3]]
+
+
+def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca):
+    """Bloco «Depois deste curso»: a escada da área com «Você está aqui» no degrau do curso e, no degrau seguinte,
+    até 2 cursos abertos no estado (os da cidade da primeira turma primeiro). No curso técnico, o último degrau, mostra
+    «Para se destacar». Sem duração, só o link da trilha. Curso fora das áreas profissionais e curso on-line para
+    todo o Brasil não têm bloco (não há trilha nacional)."""
+    feitos = 0
+    for c in ativos:
+        pagina = pl.FICHEIRO_CURSO.get(c.get("id"))
+        if not pagina or (PREVIA_CURSOS and pagina not in PREVIA_CURSOS):
+            continue
+        a = (areas.get(c.get("id")) or {}).get("assunto")
+        uf = c.get("local")
+        if a not in ca.ASSUNTOS or uf not in estados or pl.online_nacional(c):
+            continue
+        caminho = os.path.join(docs, pagina)
+        if not os.path.exists(caminho):
+            continue
+        cidades = list(pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c) or [])
+        cid0 = cidades[0] if cidades else ""
+        trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(cid0)}-{uf[3:].lower()}.html" if cid0 else ""
+        onde_trilha = f"em {cid0}"
+        if not trilha or not os.path.exists(os.path.join(docs, trilha)):
+            trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])
+        link = (f'<p class="depois-link"><a href="{trilha}">Ver a trilha de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
+        d = c.get("_degrau")
+        if d not in ORDEM_DEGRAUS:
+            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
+                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n' + link + "</section>\n")
+        else:
+            i = ORDEM_DEGRAUS.index(d)
+
+            def sugestao(x):
+                pag = pl.FICHEIRO_CURSO.get(x.get("id"))
+                cid = list(pl.cidades_do_curso(x, hoje) or pl.cidades_futuras(x) or [])
+                onde = ("on-line" if pl.online_nacional(x) else
+                        "em " + (cid0 if cid0 in cid else ", ".join(cid[:2])) if cid else "")
+                partes = [re.sub(r"\s*\(.*$", "", x.get("entidade") or ""), (x.get("duracao") or "").strip(), onde]
+                nome = f'<a href="{pag}">{e(x.get("titulo"))}</a>' if pag else e(x.get("titulo"))
+                return f'<li>{nome}<span>{e(" · ".join(p for p in partes if p))}</span></li>'
+
+            passos = []
+            for j, (nome, num, sub) in enumerate(DEGRAUS[:3]):
+                cls, extra, txt = "", "", e(sub) + "."
+                if j == i:
+                    cls, txt = " aqui", e(sub) + ", como este."
+                    nome_h = f'{e(nome)} <span class="aqui-tag">Você está aqui</span>'
+                else:
+                    nome_h = e(nome)
+                if j == i + 1:
+                    cls = " proximo"
+                    cand = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
+                            and not janela.so_por_abrir(x, hoje)]
+                    cand.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []),
+                                             pl.prazo_do_curso(x, hoje) or "9999"))
+                    if cand:
+                        txt = "O próximo passo" + (f", em {e(cid0)} ou perto:" if cid0 else ":")
+                        extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
+                    else:
+                        on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome
+                              and not janela.so_por_abrir(x, hoje)][:2]
+                        txt = f"O próximo passo. Nenhum curso presencial aberto nesta etapa {e(pl.em(estados[uf]))} agora."
+                        if on:
+                            txt += " On-line, de qualquer lugar:"
+                            extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
+                passos.append(f'<div class="depois-passo{cls}"><span class="degrau-num">{num}</span><p class="depois-nome">'
+                              f'{nome_h}</p><p class="meta">{txt}</p>{extra}</div>')
+            if i == 2:
+                laterais = LATERAIS_POR_AREA.get(a, ([V, EMP, FIN, INF], ""))[0]
+                lat = [x for x in online if set(assuntos_do(x, areas)) & set(laterais) and a not in assuntos_do(x, areas)
+                       and x.get("certificado") == "gratuito" and not janela.so_por_abrir(x, hoje)]
+                lat = ordenar_laterais(lat, laterais, areas, 2)
+                if lat:
+                    passos.append('<div class="depois-passo proximo destacar"><span class="degrau-num degrau-estrela" '
+                                  'aria-hidden="true"></span><p class="depois-nome">Para se destacar</p><p class="meta">'
+                                  f'Para {e(frase_laterais(laterais))}. On-line, com certificado gratuito:</p>'
+                                  '<ul class="depois-lista">' + "".join(sugestao(x) for x in lat) + "</ul></div>")
+            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
+                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n<div class="depois-escada">'
+                     + "\n".join(passos) + "</div>\n" + link + "</section>\n")
+        with open(caminho, encoding="utf-8") as f:
+            texto = f.read()
+        texto = re.sub(r'<section class="depois-curso">.*?</section>\n', "", texto, flags=re.S)
+        if "</article>" not in texto:
+            continue
+        texto = texto.replace("</article>", "</article>\n" + bloco, 1)
+        with open(caminho, "w", encoding="utf-8") as f:
+            f.write(texto)
+        feitos += 1
+    print(f"Bloco «Depois deste curso»: {feitos} páginas{' (prévia)' if PREVIA_CURSOS else ''}.")

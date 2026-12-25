@@ -73,15 +73,19 @@ VISITAS = os.path.join(RAIZ, "estado", "visitas.json")
 
 
 def visitas(agora):
-    """Visitas por dia (horário de Brasília), últimos 7 dias, e a parte que o Google Analytics vê (estimativa)."""
+    """Visitas por dia (horário de Brasília), últimos 14 dias (a soma «sete_dias» é dos 7 últimos), a parte que o Google
+    Analytics vê (estimativa) e, desde 25/12/2026 (pergunta do responsável sobre quantas visitas chegam à inscrição),
+    as páginas de curso abertas («acesso») e os cliques nos botões de inscrição ou edital dos cursos («inscricao»).
+    Os cliques não são visitas: uma visita pode clicar em vários cursos."""
     hoje = agora.astimezone(BRASILIA).replace(hour=0, minute=0, second=0, microsecond=0)
-    dias, soma = [], {"visitas": 0, "ja_aceitavam": 0, "ja_recusavam": 0, "sem_resposta": 0, "aceitaram": 0, "recusaram": 0}
-    for k in range(6, -1, -1):
+    dias, soma = [], {"visitas": 0, "ja_aceitavam": 0, "ja_recusavam": 0, "sem_resposta": 0, "aceitaram": 0, "recusaram": 0,
+                      "paginas_de_curso": 0, "cliques_inscricao": 0}
+    for k in range(13, -1, -1):
         ini = (hoje - dt.timedelta(days=k)).astimezone(dt.timezone.utc)
         fim = ini + dt.timedelta(days=1)
         linhas = consultar(
             "SELECT blob1 AS a, blob3 AS e, SUM(_sample_interval) AS n FROM estudar_acessos "
-            "WHERE blob1 IN ('visita', 'cookies-sim', 'cookies-nao') "
+            "WHERE blob1 IN ('visita', 'cookies-sim', 'cookies-nao', 'acesso', 'inscricao') "
             f"AND timestamp >= toDateTime('{ini:%Y-%m-%d %H:%M:%S}') AND timestamp < toDateTime('{fim:%Y-%m-%d %H:%M:%S}') "
             "GROUP BY a, e")
         n = {(x["a"], x["e"]): int(float(x["n"])) for x in linhas}
@@ -89,9 +93,12 @@ def visitas(agora):
              "visitas": sum(v for (a, _), v in n.items() if a == "visita"),
              "ja_aceitavam": n.get(("visita", "sim"), 0), "ja_recusavam": n.get(("visita", "nao"), 0),
              "sem_resposta": n.get(("visita", "pendente"), 0),
-             "aceitaram": n.get(("cookies-sim", "-"), 0), "recusaram": n.get(("cookies-nao", "-"), 0)}
-        for c in soma:
-            soma[c] += d[c]
+             "aceitaram": n.get(("cookies-sim", "-"), 0), "recusaram": n.get(("cookies-nao", "-"), 0),
+             "paginas_de_curso": sum(v for (a, _), v in n.items() if a == "acesso"),
+             "cliques_inscricao": sum(v for (a, _), v in n.items() if a == "inscricao")}
+        if k <= 6:
+            for c in soma:
+                soma[c] += d[c]
         dias.append(d)
     for d in dias + [soma]:
         # o Google Analytics vê quem já tinha aceitado e quem aceita durante a visita

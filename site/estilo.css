@@ -754,8 +754,8 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 .depois-passo:last-child::before { display: none; }
 .depois-passo .degrau-num { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center;
   width: 1.8rem; height: 1.8rem; border-radius: 50%; background: #c5cbe0; color: var(--anil-escuro); font-size: 1rem; }
-.depois-passo.aqui .degrau-num, .depois-passo.destacar .degrau-num { background: var(--anil); color: var(--cal); }
-.depois-passo.proximo:not(.destacar) .degrau-num { background: var(--cal); color: var(--anil); border: 2px solid var(--anil); box-sizing: border-box; }
+/* bolinha azul-escura: etapa com cursos (ou a do próprio curso); cinza: sem cursos agora (pedido do responsável) */
+.depois-passo.com-cursos .degrau-num, .depois-passo.destacar .degrau-num { background: var(--anil); color: var(--cal); }
 .depois-nome { margin: 0; font-weight: 700; line-height: 1.8rem; }
 .depois-passo .meta { margin: 0; }
 .aqui-tag { display: inline-block; margin-left: .4rem; font-size: .8rem; background: var(--anil); color: var(--cal); border-radius: 999px;

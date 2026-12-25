@@ -559,6 +559,9 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                         if on:
                             txt += " On-line, de qualquer lugar:"
                             extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
+                # bolinha azul-escura = etapa com cursos (ou a do próprio curso); cinza = sem cursos agora
+                if j == i or "depois-lista" in extra:
+                    cls += " com-cursos"
                 passos.append(f'<div class="depois-passo{cls}"><span class="degrau-num">{num}</span><p class="depois-nome">'
                               f'{nome_h}</p><p class="meta">{txt}</p>{extra}</div>')
             if i == 2:

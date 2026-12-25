@@ -1,5 +1,8 @@
-"""Páginas de área profissional (regra M37; decisões do responsável de 24/12/2026). Em PRÉVIA: as páginas são gravadas
-no sitemap e indexáveis desde 24/12/2026 (pedido do responsável); as páginas de cidade levam a elas.
+"""Trilhas: páginas de área profissional por estado, cidade e para o Brasil todo, e os caminhos até elas (regra M37).
+
+No sitemap e indexáveis desde 24/12/2026. Também grava o bloco «Cursos por área profissional» nas páginas de cidade,
+o bloco «Depois deste curso» nas páginas de curso, o índice das áreas nas páginas de profissionalizantes e o
+redirecionamento das páginas antigas de informática, tecnologia e empreendedorismo (25/12/2026).
 
 - Uma página por assunto e estado (todas, para os três casos: completo, mediano e escasso) e uma por assunto e cidade
   com 3 cursos presenciais ou mais na área. Um curso conta no assunto principal e no «Assunto também».
@@ -687,7 +690,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
         onde_trilha = f"em {cid0}"
         if not trilha or not os.path.exists(os.path.join(docs, trilha)):
             trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])
-        link = (f'<p class="depois-link"><a href="{trilha}">Ver a trilha de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
+        link = (f'<p class="depois-link"><a href="{trilha}">Ver todos os cursos de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
         d = c.get("_degrau")
         def sugestao(x):
             pag = pl.FICHEIRO_CURSO.get(x.get("id"))
@@ -708,8 +711,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     f'Para {e(frase_dos_cartoes(lat, areas, laterais))}. On-line, com certificado gratuito:</p>'
                     '<ul class="depois-lista">' + "".join(sugestao(x) for x in lat) + "</ul></div>") if lat else ""
         if d not in ORDEM_DEGRAUS:
-            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
-                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n'
+            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso é da área de '
+                     f'{e(a.lower())}.</p>\n'
                      + (f'<div class="depois-escada">{destaque}</div>\n' if destaque else "") + link + "</section>\n")
         else:
             i = ORDEM_DEGRAUS.index(d)
@@ -774,8 +777,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                               f'{e(nome)}</p><p class="meta">{txt}</p>{extra}</div>')
             if destaque:
                 passos.append(destaque)
-            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
-                     f'{e(a.lower())}, que vai do curso curto ao técnico.</p>\n<div class="depois-escada">'
+            bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Os cursos de '
+                     f'{e(a.lower())}, do mais curto ao mais longo (uma sugestão do Estudar de Graça):</p>\n<div class="depois-escada">'
                      + "\n".join(passos) + "</div>\n" + link + "</section>\n")
         with open(caminho, encoding="utf-8") as f:
             texto = f.read()

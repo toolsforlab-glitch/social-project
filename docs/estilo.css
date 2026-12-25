@@ -744,3 +744,25 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 .areas-lista span { color: var(--tinta-suave); flex: none; }
 .por-area details { margin-top: .4rem; }
 .por-area summary { font-weight: 700; color: var(--anil); cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+
+/* páginas de curso: «Depois deste curso», a escada da área com o degrau do curso (25/12/2026) */
+.depois-curso { margin: 2rem 0 1.5rem; padding-top: 1.2rem; border-top: 2px solid var(--pedra); }
+.depois-curso > h2 { margin: 0 0 .3rem; }
+.depois-escada { margin: 1rem 0 .4rem; }
+.depois-passo { position: relative; padding-left: 2.9rem; padding-bottom: 1.1rem; }
+.depois-passo::before { content: ""; position: absolute; left: .89rem; top: 2.1rem; bottom: 0; border-left: 2px solid #c5cbe0; }
+.depois-passo:last-child::before { display: none; }
+.depois-passo .degrau-num { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%; background: #c5cbe0; color: var(--anil-escuro); font-size: 1rem; }
+.depois-passo.aqui .degrau-num, .depois-passo.destacar .degrau-num { background: var(--anil); color: var(--cal); }
+.depois-passo.proximo:not(.destacar) .degrau-num { background: var(--cal); color: var(--anil); border: 2px solid var(--anil); box-sizing: border-box; }
+.depois-nome { margin: 0; font-weight: 700; line-height: 1.8rem; }
+.depois-passo .meta { margin: 0; }
+.aqui-tag { display: inline-block; margin-left: .4rem; font-size: .8rem; background: var(--anil); color: var(--cal); border-radius: 999px;
+  padding: .1rem .55rem; vertical-align: .1rem; }
+.depois-lista { list-style: none; margin: .5rem 0 0; padding: 0; }
+.depois-lista li { background: #fff; border: 1px solid var(--pedra); border-radius: var(--raio); padding: .6rem .8rem; margin-bottom: .5rem;
+  display: flex; flex-direction: column; gap: .15rem; }
+.depois-lista a { font-weight: 700; }
+.depois-lista span { color: var(--tinta-suave); font-size: .95rem; }
+.depois-link a { font-weight: 700; }

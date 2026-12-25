@@ -531,7 +531,9 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                                              pl.prazo_do_curso(x, hoje) or "9999"))
                     if cand:
                         na_cidade = cid0 and cid0 in (pl.cidades_do_curso(cand[0], hoje) or [])
-                        txt = "O próximo passo" + (f", em {e(cid0)}:" if na_cidade else f" {e(pl.em(estados[uf]))}:")
+                        txt = "O próximo passo" + (f", em {e(cid0)}:" if na_cidade else
+                                                  f", em outras cidades {e(pl.de(estados[uf]))}:" if cid0 else
+                                                  f" {e(pl.em(estados[uf]))}:")
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     else:
                         on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome

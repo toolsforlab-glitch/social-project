@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270308-1197059880@cursos-gratuitos
-DTSTAMP:20270308T000000Z
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270309
+UID:20270216-1197059880@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
 SUMMARY:Último dia de inscrição: Assistente de Marketing e Vendas
 DESCRIPTION:Senac São José do Rio Preto\, São José do Rio Preto. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-marketing-e-vendas-presencial-ead#turma-9900397349
 URL:https://www.sp.senac.br/cursos-livres/curso-de-assistente-de-marketing-e-vendas-presencial-ead#turma-9900397349

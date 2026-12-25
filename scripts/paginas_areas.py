@@ -523,6 +523,18 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     nome_h = f'{e(nome)} <span class="aqui-tag">Você está aqui</span>'
                 else:
                     nome_h = e(nome)
+                if j > i + 1:
+                    # degraus depois do próximo: quantos há, com um exemplo (pedido do responsável, 25/12/2026)
+                    mais = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome
+                            and not janela.so_por_abrir(x, hoje)]
+                    na_cid = [x for x in mais if cid0 and cid0 in (pl.cidades_do_curso(x, hoje) or [])]
+                    base, onde_m = (na_cid, f"em {cid0}") if na_cid else (mais, pl.em(estados[uf]))
+                    if base:
+                        n = len(base)
+                        txt = (f"{n} curso{'s' if n > 1 else ''} aberto{'s' if n > 1 else ''} {e(onde_m)}, como "
+                               f"{e(base[0].get('titulo'))}.")
+                    else:
+                        txt = f"Nenhum curso aberto nesta etapa {e(pl.em(estados[uf]))} agora."
                 if j == i + 1:
                     cls = " proximo"
                     cand = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c

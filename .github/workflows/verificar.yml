@@ -74,6 +74,7 @@ jobs:
         id: teste
         run: |
           npm i --no-save --no-audit --no-fund --silent jsdom@24
+          python3 scripts/bloquear_publicacao.py || { git checkout -- docs && git clean -fdq docs; echo "::error::A auditoria achou links internos quebrados; fica publicada a versão anterior."; exit 1; }
           node scripts/testar_site.js || { git checkout -- docs && git clean -fdq docs; echo "::error::O site novo não passou no teste; fica publicada a versão anterior."; exit 1; }
       - name: Publicar
         if: ${{ always() }}

@@ -75,7 +75,7 @@ LATERAIS_POR_AREA = {
 LATERAIS = sorted({x for v, _ in LATERAIS_POR_AREA.values() for x in v})
 # o que cada área lateral ensina, para a frase do bloco
 FRASE_LATERAL = {
-    V: "atender bem e vender", EMP: "ter o próprio negócio", FIN: "cuidar do dinheiro", INF: "usar o computador",
+    V: "vender bem", EMP: "ter o próprio negócio", FIN: "cuidar do dinheiro", INF: "usar o computador",
     DES: "divulgar o trabalho", SEG: "trabalhar com segurança", ADM: "organizar o trabalho",
     SAU: "cuidar de pessoas e dar os primeiros socorros", EDU: "ensinar e lidar com pessoas",
     "Agricultura e pecuária": "cuidar da terra e dos animais", "Eletrônica e automação": "lidar com equipamentos eletrônicos",
@@ -88,6 +88,9 @@ FRASE_LATERAL = {
 }
 SEG_TRABALHO = re.compile(r"seguran[cç]a (do|no) trabalho|\bNR[- ]?\d|preven[cç]|primeiros socorros|\bEPI|acidente|"
                           r"brigad|inc[eê]ndio|sa[uú]de e seguran", re.I)
+# cursos feitos para um público próprio (servidores, professores) não servem de lateral para quem trabalha na área
+PUBLICO_PROPRIO = re.compile(r"servi[cç]o p[uú]blico|setor p[uú]blico|administra[cç][aã]o p[uú]blica|servidor|"
+                             r"na escola|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil", re.I)
 BASICO = re.compile(r"b[aá]sic|introdu|inicia|fundamentos|primeiros passos|essencia", re.I)
 
 
@@ -97,7 +100,10 @@ def ordenar_laterais(lista, laterais, areas, n):
     import classificar_areas as ca
     grupos = {l: [] for l in laterais}
     for c in lista:
-        meus = assuntos_do(c, areas)
+        # só o assunto principal: o «Assunto também» puxava cursos de outra profissão (Bartender em beleza)
+        meus = [(areas.get(c.get("id")) or {}).get("assunto")]
+        if PUBLICO_PROPRIO.search(c.get("titulo") or ""):
+            continue
         for l in laterais:
             if l in meus:
                 # a área «Segurança do trabalho e vigilância» junta vigilante e segurança do trabalho; como lateral
@@ -263,6 +269,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                     and (not cidade or cidade in (pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c)))]
         lat_on = [c for c in online if set(assuntos_do(c, areas)) & set(laterais) and a not in assuntos_do(c, areas)
                   and c.get("certificado") == "gratuito" and not janela.so_por_abrir(c, hoje)]
+        lat_pres = ordenar_laterais(lat_pres, laterais, areas, 4)
+        lat_on = ordenar_laterais(lat_on, laterais, areas, 3)
         if not lat_pres and not lat_on:
             return ""
         onde_txt = f" em {e(cidade)}" if cidade else f" {e(pl.em(estados[uf]))}"
@@ -273,9 +281,9 @@ def gerar(cursos, areas, cfg, montar, docs):
                f"Para se destacar na área</h2>\n<p>Cursos de outras áreas que ajudam quem trabalha com "
                f"{e(a.lower())}: {e(frase_laterais(laterais))}.</p>\n")
         if lat_pres:
-            out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in ordenar_laterais(lat_pres, laterais, areas, 4))
+            out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in lat_pres)
         if lat_on:
-            out += "<h3>On-line, de qualquer lugar</h3>\n" + ul(item(c, hoje, "online") for c in ordenar_laterais(lat_on, laterais, areas, 3))
+            out += "<h3>On-line, de qualquer lugar</h3>\n" + ul(item(c, hoje, "online") for c in lat_on)
         return out + "</section>\n"
 
     def bloco_online(a):

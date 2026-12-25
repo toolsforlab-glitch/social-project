@@ -530,11 +530,14 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     na_cid = [x for x in mais if cid0 and cid0 in (pl.cidades_do_curso(x, hoje) or [])]
                     base, onde_m = (na_cid, f"em {cid0}") if na_cid else (mais, pl.em(estados[uf]))
                     if base:
+                        # em cartões, como o próximo passo (pedido do responsável, 25/12/2026)
+                        base.sort(key=lambda x: pl.prazo_do_curso(x, hoje) or "9999")
                         n = len(base)
-                        pag_ex = pl.FICHEIRO_CURSO.get(base[0].get("id"))
-                        ex = (f'<a href="{pag_ex}">{e(base[0].get("titulo"))}</a>' if pag_ex else e(base[0].get("titulo")))
-                        txt = (f'<a href="{trilha}">{n} curso{"s" if n > 1 else ""} aberto{"s" if n > 1 else ""} '
-                               f'{e(onde_m)}</a>, como {ex}.')
+                        txt = f"Mais adiante, {e(onde_m)}:"
+                        extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in base[:2]) + "</ul>"
+                        if n > 2:
+                            extra += f'<p class="meta"><a href="{trilha}">Ver os {n} cursos desta etapa</a></p>'
+
                     else:
                         txt = f"Nenhum curso aberto nesta etapa {e(pl.em(estados[uf]))} agora."
                 if j == i + 1:

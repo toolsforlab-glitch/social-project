@@ -731,11 +731,26 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
             trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])
         link = (f'<p class="depois-link"><a href="{trilha}">Ver todos os cursos de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
         d = c.get("_degrau")
+        centro = pl.coordenadas(uf, cid0) if cid0 else None
+
+        def perto(x):
+            """(km, cidade) da turma mais perto da cidade deste curso; None sem coordenadas."""
+            cid = list(pl.cidades_do_curso(x, hoje) or pl.cidades_futuras(x) or [])
+            if cid0 in cid:
+                return 0, cid0
+            dist = [(pl.distancia_km(centro, pos), c2) for c2 in cid for pos in [pl.coordenadas(uf, c2)] if pos]
+            return min(dist) if dist else None
+
         def sugestao(x):
             pag = pl.FICHEIRO_CURSO.get(x.get("id"))
             cid = list(pl.cidades_do_curso(x, hoje) or pl.cidades_futuras(x) or [])
             onde = ("on-line" if pl.online_nacional(x) else
                     "em " + (cid0 if cid0 in cid else ", ".join(cid[:2])) if cid else "")
+            # sempre com a distância (pedido do responsável, 25/12/2026)
+            if centro and not pl.online_nacional(x) and cid0 not in cid:
+                p_ = perto(x)
+                if p_:
+                    onde = f"em {p_[1]}, a {round(p_[0])} km de {cid0}"
             partes = [re.sub(r"\s*\(.*$", "", x.get("entidade") or ""), (x.get("duracao") or "").strip(), onde]
             nome = f'<a href="{pag}">{e(x.get("titulo"))}</a>' if pag else e(x.get("titulo"))
             return f'<li>{nome}<span>{e(" · ".join(p for p in partes if p))}</span></li>'
@@ -783,7 +798,12 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                 pres = [x for x in todos if sugestao_segura(x, a, areas, nome)
                         and fc.mesma_familia(c.get("titulo"), x.get("titulo"))]
                 filtrados[0] += len(todos) - len(pres)
-                pres.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []), pl.prazo_do_curso(x, hoje) or "9999"))
+                # só até 150 km da cidade deste curso, do mais perto ao mais longe (pedido do responsável, 25/12/2026:
+                # o «próximo passo» de um curso em Paranaguá levava a cidades a 270–460 km)
+                if centro:
+                    pres = [x for x in pres if (perto(x) or (9999,))[0] <= RAIO_VISTA]
+                pres.sort(key=lambda x: ((perto(x) or (9999,))[0] if centro else cid0 not in (pl.cidades_do_curso(x, hoje) or []),
+                                         pl.prazo_do_curso(x, hoje) or "9999"))
                 for x in pres:
                     if chave(x) not in vistos:
                         vistos.add(chave(x))
@@ -792,7 +812,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     # o lugar no título da etapa só quando todos os cartões mostrados são dessa cidade; senão, cada
                     # cartão diz a sua (auditoria do ChatGPT: «em Araranguá» com um cartão de outra cidade)
                     todos_na_cidade = cid0 and all(cid0 in (pl.cidades_do_curso(x, hoje) or []) for x in cand[:2])
-                    txt = e(rotulo) + (f", em {e(cid0)}:" if todos_na_cidade else ":")
+                    txt = e(rotulo) + (f", em {e(cid0)}:" if todos_na_cidade else
+                                       f", a até {RAIO_VISTA} km de {e(cid0)} (em linha reta):" if centro else ":")
                     extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     if len(cand) > 2:
                         extra += f'<p class="meta"><a href="{trilha}">Ver os {len(cand)} cursos desta etapa</a></p>'
@@ -801,7 +822,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                           and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")
                           and chave(x) != chave(c) and fc.mesma_familia(c.get("titulo"), x.get("titulo"))][:2]
                     # sem «O próximo passo» antes de uma etapa vazia; «no estado de …» para não confundir com a capital
-                    txt = f"Nenhum curso presencial aberto nesta etapa no estado {e(pl.de(estados[uf]))} agora."
+                    txt = (f"Nenhum curso presencial aberto nesta etapa a até {RAIO_VISTA} km de {e(cid0)} agora." if centro
+                           else f"Nenhum curso presencial aberto nesta etapa no estado {e(pl.de(estados[uf]))} agora.")
                     if on:
                         txt += " On-line, de qualquer lugar:"
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"

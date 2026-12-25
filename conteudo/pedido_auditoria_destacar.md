@@ -1,4 +1,4 @@
-# Pedido de auditoria: bloco «Para se destacar na área» (Estudar de Graça)
+# Pedido de auditoria: «Para se destacar na área» e «Depois deste curso» (Estudar de Graça)
 
 Data: 24/12/2026. O pedido é para o ChatGPT, que tem acesso local à pasta «Codigo (copia do GitHub)» no Drive.
 
@@ -22,10 +22,11 @@ O código está em `scripts/paginas_areas.py`, em `LATERAIS_POR_AREA`, `PREFERID
 
 ## O arquivo para auditar
 
-`estado/destacar_para_auditoria.json`, com duas partes:
+`estado/destacar_para_auditoria.json`, com três partes:
 
 - `listas`: as 32 áreas, cada uma com o eixo do MEC, as áreas laterais em ordem e a fonte citada;
-- `amostra`: 20 trilhas reais, uma por área, sorteadas, com os cursos que aparecem hoje em «Para se destacar».
+- `amostra`: 20 trilhas reais, uma por área, sorteadas, com os cursos que aparecem hoje em «Para se destacar»;
+- `amostra_cursos`: 30 páginas de curso reais, sorteadas, com o bloco «Depois deste curso» (tarefa 3).
 
 As 32 áreas possíveis como laterais são as mesmas 32 de `listas` (campo `area`). Uma área não pode ser lateral de si mesma.
 
@@ -49,6 +50,16 @@ Para cada curso de cada trilha, diga:
 
 Abra a página da trilha se precisar de contexto. Não é preciso abrir as páginas dos cursos.
 
+## Tarefa 3: o bloco «Depois deste curso» em 30 páginas de curso
+
+No fim de cada página de curso há o bloco «Depois deste curso» (regra M37 (10), em REGRAS.md). Ele mostra a escada da área: a etapa do curso («Você está aqui») e, nas outras etapas, até 2 cursos presenciais abertos no estado (os da cidade da turma primeiro) ou, sem presenciais, até 2 on-line da mesma etapa. No fim vem «Para se destacar». As etapas são: «Para começar ou aperfeiçoar» (menos de 160 horas), «Qualificação profissional» (160 horas ou mais) e «Curso técnico».
+
+Para cada página de `amostra_cursos`, diga:
+
+- se a etapa marcada como a do curso está certa (pelo nome e pela carga horária do curso);
+- para cada cartão: se é um passo que faz sentido para quem fez este curso, «sim», «em parte» ou «não», com o motivo em uma frase;
+- se alguma frase do bloco pode confundir quem lê (por exemplo, «Nenhum curso presencial aberto nesta etapa»).
+
 ## Formato da resposta
 
 Grave a resposta em `estado/destacar_chatgpt.json`, neste formato:
@@ -60,6 +71,9 @@ Grave a resposta em `estado/destacar_chatgpt.json`, neste formato:
   ],
   "amostra": [
     {"pagina": "https://estudardegraca.com.br/...", "curso": "título exato", "ajuda": "sim", "motivo": "..."}
+  ],
+  "cursos": [
+    {"pagina": "https://estudardegraca.com.br/...", "etapa_certa": true, "cartoes": [{"titulo": "título exato", "faz_sentido": "sim", "motivo": "..."}], "frase_confusa": ""}
   ],
   "observacoes_gerais": "até 5 frases"
 }

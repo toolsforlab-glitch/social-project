@@ -985,5 +985,1424 @@
     }
    ]
   }
+ ],
+ "amostra_cursos": [
+  {
+   "pagina": "https://estudardegraca.com.br/curso-projetos-eletricos-prediais-c-c133375e.html",
+   "curso": "Projetos Elétricos Prediais",
+   "instituicao": "SENAI Amazonas (Programa SENAI de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de eletricidade e energia em Manaus",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Amazonas agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Amazonas agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, lidar com equipamentos eletrônicos e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Introdução a Arduino, o básico para começar",
+       "info": "UFRGS · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-operador-de-caixa-c-02f30b39.html",
+   "curso": "Operador De Caixa",
+   "instituicao": "Governo de São Paulo – Qualifica SP (Portal Trampolim)",
+   "link_da_trilha": "Ver a trilha de vendas, atendimento e comércio em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Para depois da qualificação profissional em São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFSP Campus Birigui",
+       "info": "Instituto Federal de São Paulo · 3 anos · em Birigui"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, divulgar o trabalho e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Fotografia de produto com celular",
+       "info": "UFSCar · 4 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-programador-de-sistemas-c-814b6f35.html",
+   "curso": "Programador de Sistemas",
+   "instituicao": "Senac Sergipe (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de programação, dados e sistemas em Sergipe",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades de Sergipe:",
+     "cartoes": [
+      {
+       "titulo": "Gestão de Indicadores com Excel e Power BI Desktop",
+       "info": "SENAI Sergipe · 60 horas · em Aracaju"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em Sergipe agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para divulgar o trabalho, cuidar de computadores e redes e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Fotografia de produto com celular",
+       "info": "UFSCar · 4 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Hardware do Computador",
+       "info": "Cisco Networking Academy · 6 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-operacao-de-motosserra-tracamento-de-madeiras-c-fac7d054.html",
+   "curso": "Operação de Motosserra | Traçamento de Madeiras",
+   "instituicao": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais)",
+   "link_da_trilha": "Ver a trilha de agricultura e pecuária no Paraná",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Paraná agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Paraná agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, cuidar do dinheiro e trabalhar com segurança. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Finanças pessoais e planejamento financeiro",
+       "info": "PUCRS Online · 10 horas-aula · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-fotografia-de-publicidade-c-60a0dc17.html",
+   "curso": "Fotografia de Publicidade",
+   "instituicao": "Senac Distrito Federal (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de design, fotografia e comunicação em Brasília",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em Brasília:",
+     "cartoes": [
+      {
+       "titulo": "Fotógrafo",
+       "info": "Senac Distrito Federal · 190 horas · em Brasília"
+      },
+      {
+       "titulo": "Design Gráfico Criativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+       "info": "SENAI Distrito Federal · 200 horas-aula · em Brasília"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Para depois da qualificação profissional, em Brasília:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Design de Interiores",
+       "info": "Senac Distrito Federal · 1200 horas · em Brasília"
+      },
+      {
+       "titulo": "Técnico em Produção de Áudio e Vídeo",
+       "info": "Senac Distrito Federal · 1200 horas · em Brasília"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-instalador-de-sistemas-drywall-c-6b1ebc8b.html",
+   "curso": "Instalador de Sistemas Drywall",
+   "instituicao": "Firjan SENAI (Gratuidade Regimental)",
+   "link_da_trilha": "Ver a trilha de construção civil e reformas no Rio de Janeiro",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Rio de Janeiro agora. On-line, de qualquer lugar:",
+     "cartoes": [
+      {
+       "titulo": "Topografia",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Autodesk REVIT - Plataforma BIM na Construção Civil – IFSC Criciúma",
+       "info": "Instituto Federal de Santa Catarina · 80 horas · on-line"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Rio de Janeiro agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, fazer instalações elétricas e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-instalador-de-sistemas-fotovoltaicos-ifsc-ararangua-c-32160efb.html",
+   "curso": "Instalador de Sistemas Fotovoltaicos – IFSC Araranguá",
+   "instituicao": "Instituto Federal de Santa Catarina (IFSC)",
+   "link_da_trilha": "Ver a trilha de eletricidade e energia em Santa Catarina",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em Araranguá:",
+     "cartoes": [
+      {
+       "titulo": "Segurança em Serviços de Eletricidade (NR-10) – IFSC Araranguá",
+       "info": "Instituto Federal de Santa Catarina · 40 horas · em Araranguá"
+      },
+      {
+       "titulo": "Redes Elétricas: Diagnósticos Energéticos das Propriedades Rurais",
+       "info": "Senar Santa Catarina · 16 horas · em Santa Terezinha do Progresso"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de Santa Catarina:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Eletroeletrônica (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
+       "info": "Instituto Federal de Santa Catarina · 4 semestres · em Chapecó"
+      },
+      {
+       "titulo": "Técnico em Eletrotécnica (subsequente, para quem já terminou o ensino médio) – IFSC Criciúma",
+       "info": "Instituto Federal de Santa Catarina · 4 semestres · em Criciúma"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, lidar com equipamentos eletrônicos e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Introdução a Arduino, o básico para começar",
+       "info": "UFRGS · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-tecnico-em-gastronomia-salvaterra-psa-sectet-2027-01-c-6c28526a.html",
+   "curso": "Técnico em Gastronomia – Salvaterra (PSA Sectet 2027/01)",
+   "instituicao": "Sectet – Secretaria de Estado de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica do Pará",
+   "link_da_trilha": "Ver a trilha de cozinha, gastronomia e bar no Pará",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Pará agora. On-line, de qualquer lugar:",
+     "cartoes": [
+      {
+       "titulo": "Preparando alimentos seguros",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Higiene e Saúde dos Manipuladores de Alimentos",
+       "info": "Sebrae · 2 horas · on-line"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Pará agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": true,
+     "frase": "Nível médio, com nome do catálogo do MEC, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para preparar e vender alimentos, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-importacao-rotinas-e-procedimentos-c-d751fe69.html",
+   "curso": "Importação: rotinas e procedimentos",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de vendas, atendimento e comércio em Ribeirão Preto",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Para depois da qualificação profissional, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFSP Campus Birigui",
+       "info": "Instituto Federal de São Paulo · 3 anos · em Birigui"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, divulgar o trabalho e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Fotografia de produto com celular",
+       "info": "UFSCar · 4 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-tecnico-em-gastronomia-turmas-a-partir-de-fevereiro-de-2027-c-f6d94a67.html",
+   "curso": "Técnico em Gastronomia - turmas a partir de Fevereiro de 2027",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de cozinha, gastronomia e bar em Salto",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Cardápio Francês",
+       "info": "Senac São Paulo · 24 horas · em Bebedouro"
+      },
+      {
+       "titulo": "Cardápio Português",
+       "info": "Senac São Paulo · 24 horas · em Mogi Guaçu, São Paulo"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Pizzaiolo",
+       "info": "Senac São Paulo · 160 horas · em Bebedouro"
+      },
+      {
+       "titulo": "Cozinheiro",
+       "info": "Senac São Paulo · 750 horas · em Águas de São Pedro, Campos do Jordão"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": true,
+     "frase": "Nível médio, com nome do catálogo do MEC, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para preparar e vender alimentos, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-mecanico-de-veiculos-leves-c-681f339c.html",
+   "curso": "Mecânico de Veículos Leves",
+   "instituicao": "Firjan SENAI (Gratuidade Regimental)",
+   "link_da_trilha": "Ver a trilha de mecânica e manutenção em Rio de Janeiro",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Rio de Janeiro agora. On-line, de qualquer lugar:",
+     "cartoes": [
+      {
+       "titulo": "Industria 4.0: Programador de Máquina CNC - Fresadora",
+       "info": "IFMG · 30 horas · on-line"
+      },
+      {
+       "titulo": "Industria 4.0: Programador de Máquina CNC - Torno",
+       "info": "IFMG · 30 horas · on-line"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Rio de Janeiro agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, fazer instalações elétricas e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-assistente-de-gestao-ambiental-c-8dfe7737.html",
+   "curso": "Assistente de Gestão Ambiental",
+   "instituicao": "SENAI Pará (Gratuidade Regimental)",
+   "link_da_trilha": "Ver a trilha de meio ambiente em Juruti",
+   "etapas": [
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, usar o computador e cuidar da terra e dos animais. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-instalacao-eletrica-predial-ifsc-criciuma-c-15f25ca8.html",
+   "curso": "Instalação Elétrica Predial – IFSC Criciúma",
+   "instituicao": "Instituto Federal de Santa Catarina (IFSC)",
+   "link_da_trilha": "Ver a trilha de eletricidade e energia em Santa Catarina",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades de Santa Catarina:",
+     "cartoes": [
+      {
+       "titulo": "Segurança em Serviços de Eletricidade (NR-10) – IFSC Araranguá",
+       "info": "Instituto Federal de Santa Catarina · 40 horas · em Araranguá"
+      },
+      {
+       "titulo": "Redes Elétricas: Diagnósticos Energéticos das Propriedades Rurais",
+       "info": "Senar Santa Catarina · 16 horas · em Santa Terezinha do Progresso"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de Santa Catarina:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Eletroeletrônica (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
+       "info": "Instituto Federal de Santa Catarina · 4 semestres · em Chapecó"
+      },
+      {
+       "titulo": "Técnico em Eletrotécnica (subsequente, para quem já terminou o ensino médio) – IFSC Criciúma",
+       "info": "Instituto Federal de Santa Catarina · 4 semestres · em Criciúma"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, lidar com equipamentos eletrônicos e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Introdução a Arduino, o básico para começar",
+       "info": "UFRGS · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-ensino-medio-tecnico-em-publicidade-c-e63c7ef2.html",
+   "curso": "Ensino Médio Técnico em Publicidade",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de design, fotografia e comunicação em Santos",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em Santos:",
+     "cartoes": [
+      {
+       "titulo": "Design para quem não é Designer",
+       "info": "Senac São Paulo · 48 horas · em Santos"
+      },
+      {
+       "titulo": "Criação de Conteúdo para Mídias Digitais",
+       "info": "Senac São Paulo · 28 horas · em Santos"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-eletromecanico-de-freio-suspensao-e-direcao-de-veiculos-leve-c-00f24106.html",
+   "curso": "Eletromecânico de Freio, Suspensão e Direção de Veículos Leves – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+   "instituicao": "SENAI Distrito Federal (Gratuidade Regimental)",
+   "link_da_trilha": "Ver a trilha de mecânica e manutenção em Taguatinga",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades do Distrito Federal:",
+     "cartoes": [
+      {
+       "titulo": "Análise de Vibração – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+       "info": "SENAI Distrito Federal · 36 horas-aula · em Gama"
+      },
+      {
+       "titulo": "Dimensionamento de Sistemas Hidráulicos Industriais – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+       "info": "SENAI Distrito Federal · 36 horas-aula · em Gama"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Distrito Federal agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, fazer instalações elétricas e ter o próprio negócio. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-instrutores-de-treinamento-e-desenvolvimento-c-f2f3f49f.html",
+   "curso": "Instrutores de Treinamento e Desenvolvimento",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de educação e trabalho social em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, cuidar de pessoas e dar os primeiros socorros e trabalhar com arte. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos e Diretrizes do SUS",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-cardapio-diet-e-light-c-9c5d0fa2.html",
+   "curso": "Cardápio Diet e Light",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de cozinha, gastronomia e bar em Marília",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Pizzaiolo",
+       "info": "Senac São Paulo · 160 horas · em Bebedouro"
+      },
+      {
+       "titulo": "Cozinheiro",
+       "info": "Senac São Paulo · 750 horas · em Águas de São Pedro, Campos do Jordão"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para preparar e vender alimentos, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-comida-popular-cearense-sabores-de-rua-c-f3edacc5.html",
+   "curso": "Comida Popular Cearense: Sabores de Rua",
+   "instituicao": "Instituto Centec (Rede CVT)",
+   "link_da_trilha": "Ver a trilha de panificação, confeitaria e alimentos no Ceará",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa no Ceará agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Ceará agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-design-sprint-desenvolvimento-agil-de-projetos-c-45738739.html",
+   "curso": "Design Sprint: desenvolvimento ágil de projetos",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de design, fotografia e comunicação em Presidente Prudente",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em Presidente Prudente:",
+     "cartoes": [
+      {
+       "titulo": "Ensino Médio Técnico em Multimídia",
+       "info": "Senac São Paulo · 3000 horas · em Presidente Prudente"
+      },
+      {
+       "titulo": "Fotógrafo",
+       "info": "Senac São Paulo · 190 horas · em São Paulo"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-organizacao-de-shows-c-a1209d85.html",
+   "curso": "Organização de Shows",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de turismo, hotelaria e eventos em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Para depois da qualificação profissional, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Hospedagem integrado ao ensino médio (EJA) – IFSP Campus Barretos",
+       "info": "Instituto Federal de São Paulo · 3 anos · em Barretos"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para vender bem, cozinhar e usar o computador. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      },
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-maquiagem-artistica-proteses-de-silicone-e-transfer-c-976869af.html",
+   "curso": "Maquiagem Artística: próteses de silicone e transfer",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de beleza e estética em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Barbeiro",
+       "info": "Senac São Paulo · 172 horas · em São Paulo"
+      },
+      {
+       "titulo": "Maquiador",
+       "info": "Senac São Paulo · 160 horas · em São Paulo"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-manejo-integrado-de-pragas-e-doencas-mip-d-c-16f547b9.html",
+   "curso": "Manejo Integrado de Pragas e Doenças - MIP&D",
+   "instituicao": "SENAR Minas (Sistema FAEMG, com os sindicatos rurais)",
+   "link_da_trilha": "Ver a trilha de agricultura e pecuária em Minas Gerais",
+   "etapas": [
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, cuidar do dinheiro e trabalhar com segurança. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Finanças pessoais e planejamento financeiro",
+       "info": "PUCRS Online · 10 horas-aula · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-ciclo-do-saneamento-tratamento-de-agua-e-efluentes-c-146ad5e6.html",
+   "curso": "Ciclo do Saneamento: tratamento de água e efluentes",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de meio ambiente em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo. Nenhum curso presencial aberto nesta etapa em São Paulo agora. On-line, de qualquer lugar:",
+     "cartoes": [
+      {
+       "titulo": "Agente de Desenvolvimento Socioambiental",
+       "info": "IFRS · 200 horas · on-line"
+      },
+      {
+       "titulo": "Agente de Gestão de Resíduos Sólidos",
+       "info": "IFRS · 200 horas · on-line"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para trabalhar com segurança, usar o computador e cuidar da terra e dos animais. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      },
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-barbeiro-c-37d5a1d9.html",
+   "curso": "Barbeiro",
+   "instituicao": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+   "link_da_trilha": "Ver a trilha de beleza e estética em Diadema",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Maquiador",
+       "info": "Senac São Paulo · 160 horas · em São Paulo"
+      },
+      {
+       "titulo": "Manicure e Pedicure",
+       "info": "Senac São Paulo · 160 horas · em São Bernardo do Campo"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-operador-de-logistica-c-290ae645.html",
+   "curso": "Operador de logística",
+   "instituicao": "SENAI São Paulo (Gratuidade Regimental)",
+   "link_da_trilha": "Ver a trilha de logística e estoque em São Paulo",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Para aperfeiçoar, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Gestão de Estoque",
+       "info": "Governo de São Paulo – Qualifica SP · 30 horas"
+      },
+      {
+       "titulo": "Básico em Logística",
+       "info": "Senac São Paulo · 32 horas · em Jundiaí"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": true,
+     "frase": "160 horas ou mais, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Logística integrado ao ensino médio (EJA) – IFSP Campus Jacareí",
+       "info": "Instituto Federal de São Paulo · 3 anos · em Jacareí"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, transportar pessoas e cargas e trabalhar com segurança. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "EPI e EPC",
+       "info": "Aprenda Mais · 20 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-cabeleireiro-tecnicas-de-corte-e-escovacao-c-eb4da70e.html",
+   "curso": "Cabeleireiro: Técnicas de Corte e Escovação",
+   "instituicao": "Fundação Florestan Fernandes (Prefeitura de Diadema)",
+   "link_da_trilha": "Ver a trilha de beleza e estética em Diadema",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Barbeiro",
+       "info": "Senac São Paulo · 172 horas · em Guaratinguetá, São Paulo"
+      },
+      {
+       "titulo": "Maquiador",
+       "info": "Senac São Paulo · 160 horas · em São Paulo"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-trafego-pago-como-anunciar-no-instagram-e-facebook-c-a0380e00.html",
+   "curso": "Tráfego Pago Como Anunciar no Instagram e Facebook",
+   "instituicao": "Senac Distrito Federal (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de design, fotografia e comunicação em Brasília",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em Brasília:",
+     "cartoes": [
+      {
+       "titulo": "Fotógrafo",
+       "info": "Senac Distrito Federal · 190 horas · em Brasília"
+      },
+      {
+       "titulo": "Design Gráfico Criativo – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+       "info": "SENAI Distrito Federal · 200 horas-aula · em Brasília"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Para depois da qualificação profissional, em Brasília:",
+     "cartoes": [
+      {
+       "titulo": "Técnico em Design de Interiores",
+       "info": "Senac Distrito Federal · 1200 horas · em Brasília"
+      },
+      {
+       "titulo": "Técnico em Produção de Áudio e Vídeo",
+       "info": "Senac Distrito Federal · 1200 horas · em Brasília"
+      }
+     ]
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, ter o próprio negócio e vender bem. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-tecnico-em-secretaria-escolar-salvaterra-psa-sectet-2027-01-c-b47beb20.html",
+   "curso": "Técnico em Secretaria Escolar – Salvaterra (PSA Sectet 2027/01)",
+   "instituicao": "Sectet – Secretaria de Estado de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica do Pará",
+   "link_da_trilha": "Ver a trilha de administração e escritório no Pará",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Pará agora. On-line, de qualquer lugar:",
+     "cartoes": [
+      {
+       "titulo": "Noções Básicas do Trabalho Remoto",
+       "info": "Escola Virtual de Governo · 10 horas · on-line"
+      },
+      {
+       "titulo": "Planejamento e Organização Pessoal no Trabalho",
+       "info": "Escola Virtual de Governo · 20 horas · on-line"
+      }
+     ]
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa no Pará agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": true,
+     "frase": "Nível médio, com nome do catálogo do MEC, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para usar o computador, cuidar do dinheiro e lidar com equipes. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Microsoft Word 2016 - Básico",
+       "info": "Fundação Bradesco · 9 horas · on-line"
+      },
+      {
+       "titulo": "Finanças pessoais e planejamento financeiro",
+       "info": "PUCRS Online · 10 horas-aula · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-cosmeticos-antienvelhecimento-e-anticelulite-manipulacao-em-c-f842cd1b.html",
+   "curso": "Cosméticos Antienvelhecimento e Anticelulite: manipulação em farmácias",
+   "instituicao": "Senac São Paulo (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de beleza e estética em Campinas",
+   "etapas": [
+    {
+     "etapa": "Para começar ou aperfeiçoar",
+     "e_a_deste_curso": true,
+     "frase": "Cursos de menos de 160 horas, como este.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Qualificação profissional",
+     "e_a_deste_curso": false,
+     "frase": "O próximo passo, em outras cidades de São Paulo:",
+     "cartoes": [
+      {
+       "titulo": "Barbeiro",
+       "info": "Senac São Paulo · 172 horas · em Guaratinguetá, São Paulo"
+      },
+      {
+       "titulo": "Maquiador",
+       "info": "Senac São Paulo · 160 horas · em São Paulo"
+      }
+     ]
+    },
+    {
+     "etapa": "Curso técnico",
+     "e_a_deste_curso": false,
+     "frase": "Nenhum curso presencial aberto nesta etapa em São Paulo agora.",
+     "cartoes": []
+    },
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/curso-manicure-e-pedicure-c-f8b270af.html",
+   "curso": "Manicure e Pedicure",
+   "instituicao": "Senac Tocantins (Programa Senac de Gratuidade)",
+   "link_da_trilha": "Ver a trilha de beleza e estética em Gurupi",
+   "etapas": [
+    {
+     "etapa": "Para se destacar",
+     "e_a_deste_curso": false,
+     "frase": "Para ter o próprio negócio, vender bem e cuidar do dinheiro. On-line, com certificado gratuito:",
+     "cartoes": [
+      {
+       "titulo": "Será que sou empreendedor?",
+       "info": "Sebrae · 2 horas · on-line"
+      },
+      {
+       "titulo": "Fundamentos do Engajamento do Cliente",
+       "info": "IBM SkillsBuild · 10 a 40 horas · on-line"
+      }
+     ]
+    }
+   ]
+  }
  ]
 }

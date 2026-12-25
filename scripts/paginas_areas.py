@@ -9,8 +9,9 @@ redirecionamento das páginas antigas de informática, tecnologia e empreendedor
 - Ordem: título; eixo do MEC; aviso de que a ordem é sugestão do site; presenciais em degraus (agrupados por cidade
   nas páginas de estado, 5 por cidade e o resto em «Ver mais»); até 3 on-line da área; outras cidades do estado da
   mais perto à mais longe (até 150 km à vista, ou as 3 mais perto se nenhuma estiver a 150 km, o resto em «Ver
-  cidades mais longe»); «Para se destacar na área», marcado com uma estrela e ligado à escada quando vem logo depois
-  dela; links finais.
+  cidades mais longe»). Com etapas, «Para se destacar na área» vem logo depois do curso técnico, ligado à escada com
+  uma estrela, e «Inscrições que abrem em breve» fica por último; sem etapas, «Para se destacar» fecha a página.
+  Links finais.
 """
 import html
 import os
@@ -223,7 +224,7 @@ def item_longe(km, cidade_curso, base_cidade, c, hoje, uf, por_terra=True):
             f'{e(base_cidade)}</strong></p>\n<p class="meta">{e(c.get("entidade"))} · {e(" · ".join(factos))}</p></li>')
 
 
-def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
+def bloco_degraus(lista, hoje, onde, agrupar_cidade=False, separar=False):
     """Degraus só com cursos de inscrições abertas; os que só têm turmas por abrir vão para «abrem em breve» (regra
     da auditoria automática: nenhum curso por abrir na lista de abertos)."""
     futuros = [c for c in lista if janela.so_por_abrir(c, hoje)]
@@ -258,6 +259,9 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False):
                 partes.append(f"<details><summary>Ver mais {len(g) - POR_CIDADE} cursos em {e(cid)}</summary>\n"
                               + ul(item(c, hoje, onde) for c in g[POR_CIDADE:]) + "</details>\n")
         partes.append("</section>\n")
+    # separar=True devolve (etapas, «abrem em breve»): a página põe o «abrem em breve» por último (M37, ordem)
+    if separar:
+        return "".join(partes), pl.secao_em_breve(futuros, onde)
     return "".join(partes) + pl.secao_em_breve(futuros, onde)
 
 
@@ -415,18 +419,26 @@ def gerar(cursos, areas, cfg, montar, docs):
             titulo = f"Cursos gratuitos de {a.lower()} {pl.em(nome_uf)}"
             cab = (f"<h1>{e(titulo)}</h1>\n<p>{e(a)} faz parte do eixo {e(eixo)}, na organização dos cursos "
                    f"profissionais do MEC.</p>\n")
+            breve = ""
             if len(lista) >= MIN_CIDADE:
-                corpo = (aviso + f"<h2>Na sua área, {e(pl.em(nome_uf))}</h2>\n"
-                         + bloco_degraus(lista, hoje, uf, agrupar_cidade=True))
+                etapas, breve = bloco_degraus(lista, hoje, uf, agrupar_cidade=True, separar=True)
+                corpo = aviso + f"<h2>Na sua área, {e(pl.em(nome_uf))}</h2>\n" + etapas
             elif lista:
                 corpo = (f'<p class="aviso-area">{pl.em(nome_uf)[:1].upper() + pl.em(nome_uf)[1:]} há só {len(lista)} curso'
                          f'{"s" if len(lista) > 1 else ""} presencia{"is" if len(lista) > 1 else "l"} de {e(a.lower())} com inscrições '
                          f'abertas agora. Para completar, mostramos cursos on-line e de áreas que ajudam.</p>\n'
-                         + f"<h2>Na sua área, {e(pl.em(nome_uf))}</h2>\n" + bloco_degraus(lista, hoje, uf))
+                         + f"<h2>Na sua área, {e(pl.em(nome_uf))}</h2>\n")
+                etapas, breve = bloco_degraus(lista, hoje, uf, separar=True)
+                corpo += etapas
             else:
                 # curto, para o primeiro curso subir; a área e o estado já estão no título (pedido do responsável, 24/12/2026)
                 corpo = '<p class="aviso-area">Não achamos cursos presenciais abertos agora.</p>\n'
-            corpo += bloco_online(a) + destacar(a, uf, "", {id(c) for c in lista})
+            # com etapas: «Para se destacar» logo depois do curso técnico, depois o que dá para fazer agora e por
+            # último o que ainda vai abrir (pedido do responsável, 25/12/2026)
+            if lista:
+                corpo += destacar(a, uf, "", {id(c) for c in lista}) + bloco_online(a) + breve
+            else:
+                corpo += bloco_online(a) + destacar(a, uf, "", set())
             if not lista:
                 corpo += ('<h2>Quer saber quando abrir?</h2>\n<p>Salve a busca na <a href="cursos.html">página de '
                           'cursos</a> ou siga o canal do Estudar de Graça no WhatsApp: os cursos novos saem lá toda semana.</p>\n')
@@ -447,7 +459,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                    f"profissionais do MEC.</p>\n")
             area_uf = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html"
             if len(lista) >= MIN_CIDADE:
-                corpo = aviso + f"<h2>Na sua área, em {e(cidade)}</h2>\n" + bloco_degraus(lista, hoje, uf)
+                etapas, breve = bloco_degraus(lista, hoje, uf, separar=True)
+                corpo = aviso + f"<h2>Na sua área, em {e(cidade)}</h2>\n" + etapas
             else:
                 abertos = [c for c in lista if not janela.so_por_abrir(c, hoje)]
                 agora = (f"há só {len(abertos)} curso{'s' if len(abertos) > 1 else ''} presencia"
@@ -457,8 +470,12 @@ def gerar(cursos, areas, cfg, montar, docs):
                          f'página é atualizada todos os dias. Enquanto isso, veja os <a href="#online">cursos on-line</a>, '
                          f'os <a href="#perto">cursos em cidades perto</a> ou <a href="{area_uf}">{e(a.lower())} em todo o '
                          f'estado</a>.</p>\n')
+                breve = ""
                 if lista:
-                    corpo += f"<h2>Na sua área, em {e(cidade)}</h2>\n" + bloco_degraus(lista, hoje, uf)
+                    etapas, breve = bloco_degraus(lista, hoje, uf, separar=True)
+                    corpo += f"<h2>Na sua área, em {e(cidade)}</h2>\n" + etapas
+            if lista:
+                corpo += destacar(a, uf, cidade, {id(c) for c in lista})
             corpo += bloco_online(a)
             centro = pl.coordenadas(uf, cidade)
             if centro:
@@ -487,7 +504,7 @@ def gerar(cursos, areas, cfg, montar, docs):
                     if resto:
                         corpo += (f"<details><summary>Ver cidades mais longe ({len(resto)} cursos)</summary>\n"
                                   + ul(item_longe(km, c2, cidade, c, hoje, uf) for km, c2, c in resto[:40]) + "</details>\n")
-            corpo += destacar(a, uf, cidade, {id(c) for c in lista})
+            corpo += breve if lista else destacar(a, uf, cidade, set())
             pag_cidade = f"{pl.PREFIXO}{pl.slug(cidade)}-{sigla.lower()}.html"
             corpo += (f'<p class="nota-pagina"><a href="{area_uf}">{e(a)} '
                       f'em todo o estado</a>' + (f' · <a href="{pag_cidade}">Todos os cursos gratuitos em {e(cidade)}</a>'
@@ -529,12 +546,14 @@ def gerar(cursos, areas, cfg, montar, docs):
                  'na página do curso se funciona no celular. A ordem, do mais curto ao mais longo, é uma sugestão do '
                  'Estudar de Graça.</p>\n')
         if abertos_on:
-            corpo += f"<h2>On-line, de qualquer lugar ({len(abertos_on)})</h2>\n" + bloco_degraus(on, hoje, "online")
+            etapas, breve = bloco_degraus(on, hoje, "online", separar=True)
+            corpo += f"<h2>On-line, de qualquer lugar ({len(abertos_on)})</h2>\n" + etapas
         else:
+            breve = pl.secao_em_breve([c for c in on if janela.so_por_abrir(c, hoje)], "online")
             corpo += (f'<p>Nenhum curso on-line de {e(a.lower())} aberto agora. '
                       '<a href="#presencial">Veja os presenciais por estado</a>.</p>\n')
         corpo += destacar(a, None, "", set())
-        corpo += lista_estados(a, ' id="presencial"')
+        corpo += lista_estados(a, ' id="presencial"') + breve
         corpo += ('<p class="nota-pagina"><a href="cursos-profissionalizantes-gratuitos.html">Todas as áreas profissionais</a> · '
                   '<a href="cursos-gratuitos-online.html">Todos os cursos on-line</a></p>\n')
         titulo = f"Cursos gratuitos de {a.lower()}: on-line e por estado"

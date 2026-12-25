@@ -622,6 +622,7 @@ def gerar(cursos, areas, cfg, montar, docs):
             REDIRECIONADAS.append(antigo)
     print(f"Páginas nacionais de área: 32; páginas antigas de tema levadas às áreas: {len(REDIRECIONADAS)}.")
     inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca)
+    inserir_nos_estados(docs, por_area_uf, estados, hoje, ca)
     for c in ativos:
         c.pop("_degrau", None)
     with open(REGISTO, "w", encoding="utf-8") as f:
@@ -676,6 +677,47 @@ def inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca):
             f.write(texto)
         feitas += 1
     print(f"Bloco de áreas nas páginas de cidade: {feitas}.")
+
+
+def inserir_nos_estados(docs, por_area_uf, estados, hoje, ca):
+    """O mesmo bloco «Cursos por área profissional» no topo de cada página de estado (pedido do responsável,
+    25/12/2026; pesa uns 4 KB numa página de centenas). Cada área leva à página de área do estado ou, se ela não
+    existir, à página nacional on-line da área."""
+    feitas = 0
+    for uf, nome_uf in estados.items():
+        areas_uf = []
+        for a in ca.ASSUNTOS:
+            n = sum(1 for c in por_area_uf.get((a, uf), []) if not janela.so_por_abrir(c, hoje))
+            if n:
+                areas_uf.append((a, n))
+        caminho = os.path.join(docs, f"{pl.PREFIXO}{pl.slug(nome_uf)}.html")
+        if not areas_uf or not os.path.exists(caminho):
+            continue
+        with open(caminho, encoding="utf-8") as f:
+            texto = f.read()
+        texto = re.sub(r'<section class="por-area">.*?</section>\n', "", texto, flags=re.S)
+        if MARCA_CIDADE not in texto:
+            continue
+        areas_uf.sort(key=lambda x: (-x[1], x[0]))
+        def li(a, n):
+            pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(nome_uf)}.html"
+            if not os.path.exists(os.path.join(docs, pag)):
+                pag = f"{PREFIXO}{pl.slug(a)}-online.html"
+            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s" if n > 1 else ""}</span></li>\n'
+        vis = "".join(li(a, n) for a, n in areas_uf[:MOSTRAR_AREAS])
+        resto = areas_uf[MOSTRAR_AREAS:]
+        bloco = (f'<section class="por-area"><h2>Cursos por área profissional {e(pl.em(nome_uf))}</h2>\n'
+                 '<p class="meta">Em cada área, do curso curto ao técnico, com cursos on-line para completar.</p>\n'
+                 f'<ul class="areas-lista">\n{vis}</ul>\n')
+        if resto:
+            bloco += (f'<details><summary>Ver mais {len(resto)} área{"s" if len(resto) > 1 else ""}</summary>\n'
+                      f'<ul class="areas-lista">\n{"".join(li(a, n) for a, n in resto)}</ul></details>\n')
+        bloco += "</section>\n"
+        texto = texto.replace(MARCA_CIDADE, bloco + MARCA_CIDADE, 1)
+        with open(caminho, "w", encoding="utf-8") as f:
+            f.write(texto)
+        feitas += 1
+    print(f"Bloco de áreas nas páginas de estado: {feitas}.")
 
 
 # «Depois deste curso» na página de cada curso (pedido do responsável, 25/12/2026). Com a lista vazia, vale para

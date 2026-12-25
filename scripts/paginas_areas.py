@@ -531,8 +531,10 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     base, onde_m = (na_cid, f"em {cid0}") if na_cid else (mais, pl.em(estados[uf]))
                     if base:
                         n = len(base)
-                        txt = (f"{n} curso{'s' if n > 1 else ''} aberto{'s' if n > 1 else ''} {e(onde_m)}, como "
-                               f"{e(base[0].get('titulo'))}.")
+                        pag_ex = pl.FICHEIRO_CURSO.get(base[0].get("id"))
+                        ex = (f'<a href="{pag_ex}">{e(base[0].get("titulo"))}</a>' if pag_ex else e(base[0].get("titulo")))
+                        txt = (f'<a href="{trilha}">{n} curso{"s" if n > 1 else ""} aberto{"s" if n > 1 else ""} '
+                               f'{e(onde_m)}</a>, como {ex}.')
                     else:
                         txt = f"Nenhum curso aberto nesta etapa {e(pl.em(estados[uf]))} agora."
                 if j == i + 1:

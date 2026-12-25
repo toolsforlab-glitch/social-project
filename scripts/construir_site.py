@@ -1129,7 +1129,7 @@ def main():
         with open(caminho_pag, "w", encoding="utf-8") as f:
             f.write(texto_pag.replace("<!--ICONE_RSS-->", feeds.ICONE_RSS))
     print(f"Feeds RSS: {len(feitos)}.")
-    paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + lugares + guias + paginas_area, datas_cursos, nome=cfg["nome"])
+    paginas_lugar.gravar_sitemap(docs, url_site, [f for f in PAGINAS if f != "cursos.html"] + [f for f in lugares if f not in getattr(sys.modules.get("paginas_areas"), "REDIRECIONADAS", [])] + guias + paginas_area, datas_cursos, nome=cfg["nome"])
     gravar_robots_llms(docs, url_site, nome)
     print(f"Páginas por lugar e por tema: {len(lugares)}; páginas de cursos: {len(datas_cursos)}; guias: {len(guias)}.")
     for antigo in ("noticias.html", os.path.join("dados", "noticias.json")):  # notícias retiradas a 29/11/2026

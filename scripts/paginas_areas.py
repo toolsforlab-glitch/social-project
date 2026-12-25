@@ -288,6 +288,13 @@ def frase_laterais(laterais):
     return ", ".join(f[:-1]) + " e " + f[-1] if len(f) > 1 else (f[0] if f else "")
 
 
+REDIRECIONADAS = []  # páginas antigas de tema que agora levam às áreas (fora do sitemap)
+
+
+def pagina_nacional(a):
+    return f"{PREFIXO}{pl.slug(a)}-online.html"
+
+
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_areas.json")
 
 
@@ -362,11 +369,14 @@ def gerar(cursos, areas, cfg, montar, docs):
         return out + "</section>\n"
 
     def bloco_online(a):
-        v = melhores_online([c for c in online_area.get(a, []) if not janela.so_por_abrir(c, hoje)])
+        todos_on = [c for c in online_area.get(a, []) if not janela.so_por_abrir(c, hoje)]
+        v = melhores_online(todos_on)
         if not v:
             return ""
+        mais = (f'<p><a href="{pagina_nacional(a)}">Ver todos os {len(todos_on)} cursos on-line de {e(a.lower())}</a></p>\n'
+                if len(todos_on) > len(v) else "")
         return ("<h2 id=\"online\">Também dá para fazer de casa, on-line</h2>\n<p class=\"meta\">Precisa de internet. Confira na página "
-                "do curso se funciona no celular.</p>\n" + ul(item(c, hoje, "online") for c in v))
+                "do curso se funciona no celular.</p>\n" + ul(item(c, hoje, "online") for c in v) + mais)
 
     def gravar(ficheiro, titulo, descricao, conteudo):
         pagina = montar(conteudo, html.escape(titulo), descricao, ficheiro)
@@ -470,6 +480,106 @@ def gerar(cursos, areas, cfg, montar, docs):
     inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca)
     for c in ativos:
         c.pop("_degrau", None)
+    # páginas nacionais de cada área: on-line para todo o Brasil e o caminho para os presenciais de cada estado
+    # (pedido do responsável, 25/12/2026: «fecham o buraco de quem não tem curso perto»)
+    def conta_uf(a2, uf2):
+        return sum(1 for c in por_area_uf.get((a2, uf2), []) if not janela.so_por_abrir(c, hoje))
+
+    def lista_estados(a2, ancora=""):
+        cont = sorted(((conta_uf(a2, u), n, u) for u, n in estados.items()), key=lambda x: (-x[0], x[1]))
+        def li(n_, nome_):
+            return (f'<li><a href="{PREFIXO}{pl.slug(a2)}-{pl.slug(nome_)}.html">{e(nome_)}</a> '
+                    f'<span>{n_} curso{"s" if n_ != 1 else ""}</span></li>\n')
+        com = "".join(li(n_, nome_) for n_, nome_, _ in cont if n_)
+        sem = "".join(li(n_, nome_) for n_, nome_, _ in cont if not n_)
+        out = f'<h2{ancora}>Presencial: escolha o seu estado</h2>\n'
+        out += (f'<ul class="areas-lista">\n{com}</ul>\n' if com else
+                f'<p class="meta">Nenhum curso presencial de {e(a2.lower())} aberto agora em nenhum estado.</p>\n')
+        if sem:
+            out += f'<details><summary>Estados sem curso presencial agora</summary>\n<ul class="areas-lista">\n{sem}</ul></details>\n'
+        return out
+
+    for a in sorted(ca.ASSUNTOS):
+        on = [c for c in online_area.get(a, [])]
+        abertos_on = [c for c in on if not janela.so_por_abrir(c, hoje)]
+        corpo = (f'<p class="meta">Eixo {e(eixo_de[a])}, na organização dos cursos profissionais do MEC.</p>\n'
+                 '<p class="aviso-area">Cursos on-line para fazer de qualquer lugar do Brasil. Precisa de internet; confira '
+                 'na página do curso se funciona no celular. A ordem, do mais curto ao mais longo, é uma sugestão do '
+                 'Estudar de Graça.</p>\n')
+        if abertos_on:
+            corpo += f"<h2>On-line, de qualquer lugar ({len(abertos_on)})</h2>\n" + bloco_degraus(on, hoje, "online")
+        else:
+            corpo += (f'<p>Nenhum curso on-line de {e(a.lower())} aberto agora. '
+                      '<a href="#presencial">Veja os presenciais por estado</a>.</p>\n')
+        corpo += destacar(a, None, "", set())
+        corpo += lista_estados(a, ' id="presencial"')
+        corpo += ('<p class="nota-pagina"><a href="cursos-profissionalizantes-gratuitos.html">Todas as áreas profissionais</a> · '
+                  '<a href="cursos-gratuitos-online.html">Todos os cursos on-line</a></p>\n')
+        titulo = f"Cursos gratuitos de {a.lower()}: on-line e por estado"
+        gravar(pagina_nacional(a), f"{titulo} | {nome_site}",
+               f"Cursos gratuitos de {a.lower()} para fazer on-line de qualquer lugar do Brasil, do curso curto ao técnico, "
+               "e os presenciais de cada estado.", f"<h1>{e(titulo)}</h1>\n" + corpo)
+
+    # as 63 páginas antigas de tema entram nas regras novas (pedido do responsável, 25/12/2026: «não quero deixar
+    # nada desatualizado e antigo para trás»): profissionalizantes viram o índice das áreas; informática, tecnologia
+    # e empreendedorismo levam à área correspondente
+    def indice_areas(uf2):
+        cont = sorted(((conta_uf(a2, uf2) if uf2 else sum(conta_uf(a2, u) for u in estados), a2) for a2 in ca.ASSUNTOS),
+                      key=lambda x: (-x[0], x[1]))
+        def li(n_, a2):
+            pag = f"{PREFIXO}{pl.slug(a2)}-{pl.slug(estados[uf2])}.html" if uf2 else pagina_nacional(a2)
+            return f'<li><a href="{pag}">{e(a2)}</a> <span>{n_} curso{"s" if n_ != 1 else ""} presencia{"is" if n_ != 1 else "l"}</span></li>\n'
+        com = "".join(li(n_, a2) for n_, a2 in cont if n_)
+        sem = "".join(li(n_, a2) for n_, a2 in cont if not n_)
+        out = ('<section class="por-area"><h2>Escolha a área profissional</h2>\n<p class="meta">Em cada área, os cursos '
+               'em ordem, do curso curto ao técnico, com cursos on-line para completar.</p>\n'
+               f'<ul class="areas-lista">\n{com}</ul>\n')
+        if sem:
+            out += (f'<details><summary>Áreas sem curso presencial agora ({len(sem.splitlines())})</summary>\n'
+                    f'<ul class="areas-lista">\n{sem}</ul></details>\n')
+        return out + "</section>\n"
+
+    MARCA_LISTA = re.compile(r'<h2 class="so-leitor">Cursos com inscrições abertas</h2>\n<ul class="lista lista-estatica">.*?</ul>\n', re.S)
+    for uf, nome_uf in estados.items():
+        caminho = os.path.join(docs, f"cursos-profissionalizantes-gratuitos-{pl.slug(nome_uf)}.html")
+        if os.path.exists(caminho):
+            with open(caminho, encoding="utf-8") as f:
+                t = f.read()
+            t2 = MARCA_LISTA.sub(lambda m: indice_areas(uf), t, count=1)
+            if t2 != t:
+                with open(caminho, "w", encoding="utf-8") as f:
+                    f.write(t2)
+    caminho = os.path.join(docs, "cursos-profissionalizantes-gratuitos.html")
+    if os.path.exists(caminho):
+        with open(caminho, encoding="utf-8") as f:
+            t = f.read()
+        i0 = t.find("<h2>On-line, de qualquer lugar")
+        i1 = t.find('<p class="nota-pagina">', i0)
+        if i0 > 0 and i1 > i0:
+            t = t[:i0] + indice_areas(None) + t[i1:]
+            with open(caminho, "w", encoding="utf-8") as f:
+                f.write(t)
+    REDIRECIONADAS.clear()
+    destino_tema = {"informatica": "Informática básica e escritório digital", "tecnologia": "Programação, dados e sistemas",
+                    "empreendedorismo": "Empreendedorismo e pequenos negócios"}
+    url_site = (cfg.get("url") or "https://estudardegraca.com.br").rstrip("/") + "/"
+    for tema, a in destino_tema.items():
+        alvos = {f"cursos-gratuitos-de-{tema}.html": pagina_nacional(a)}
+        for uf, nome_uf in estados.items():
+            alvos[f"cursos-gratuitos-de-{tema}-{pl.slug(nome_uf)}.html"] = f"{PREFIXO}{pl.slug(a)}-{pl.slug(nome_uf)}.html"
+        for antigo, novo in alvos.items():
+            caminho = os.path.join(docs, antigo)
+            if not os.path.exists(caminho) or not os.path.exists(os.path.join(docs, novo)):
+                continue
+            pagina = montar(f'<h1>Esta página mudou</h1>\n<p>Os cursos de {e(a.lower())} agora ficam em '
+                            f'<a href="{novo}">{e(a)}</a>.</p>\n', html.escape(f"{a} | {nome_site}"),
+                            f"Cursos gratuitos de {a.lower()}.", antigo)
+            pagina = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url_site}{novo}">', pagina)
+            pagina = pagina.replace("<head>", f'<head>\n<meta http-equiv="refresh" content="0; url={novo}">', 1)
+            with open(caminho, "w", encoding="utf-8") as f:
+                f.write(pagina)
+            REDIRECIONADAS.append(antigo)
+    print(f"Páginas nacionais de área: 32; páginas antigas de tema levadas às áreas: {len(REDIRECIONADAS)}.")
     inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca)
     with open(REGISTO, "w", encoding="utf-8") as f:
         json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
@@ -652,6 +762,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     if on:
                         txt += " On-line, de qualquer lugar:"
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
+                        extra += (f'<p class="meta"><a href="{pagina_nacional(a)}">Ver os cursos on-line de '
+                                  f'{e(a.lower())}</a></p>')
                 if extra:
                     cls += " com-cursos"
                     if nome == "Curso técnico":

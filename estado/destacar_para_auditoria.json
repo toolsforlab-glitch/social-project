@@ -1,0 +1,989 @@
+{
+ "gerado_em": "2026-12-24",
+ "listas": [
+  {
+   "area": "Beleza e estética",
+   "eixo_mec": "Ambiente e Saúde",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Finanças, contabilidade e crédito",
+    "Design, fotografia e comunicação"
+   ],
+   "fonte": "trabalho por conta própria (salão, atendimento em casa)"
+  },
+  {
+   "area": "Saúde e cuidado de pessoas",
+   "eixo_mec": "Ambiente e Saúde",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Educação e trabalho social",
+    "Informática básica e escritório digital",
+    "Administração e escritório"
+   ],
+   "fonte": "NR-32 (segurança em serviços de saúde); CBO de cuidadores"
+  },
+  {
+   "area": "Meio ambiente",
+   "eixo_mec": "Ambiente e Saúde",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Informática básica e escritório digital",
+    "Agricultura e pecuária",
+    "Administração e escritório"
+   ],
+   "fonte": "CNCT, eixo Ambiente e Saúde"
+  },
+  {
+   "area": "Eletricidade e energia",
+   "eixo_mec": "Controle e Processos Industriais",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Eletrônica e automação",
+    "Empreendedorismo e pequenos negócios",
+    "Informática básica e escritório digital"
+   ],
+   "fonte": "NR-10 (eletricidade); muitos autônomos"
+  },
+  {
+   "area": "Mecânica e manutenção",
+   "eixo_mec": "Controle e Processos Industriais",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Eletricidade e energia",
+    "Empreendedorismo e pequenos negócios",
+    "Informática básica e escritório digital"
+   ],
+   "fonte": "NR-12 (máquinas); oficinas próprias"
+  },
+  {
+   "area": "Eletrônica e automação",
+   "eixo_mec": "Controle e Processos Industriais",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Eletricidade e energia",
+    "Programação, dados e sistemas",
+    "Informática básica e escritório digital"
+   ],
+   "fonte": "NR-10 e NR-12; CNCT"
+  },
+  {
+   "area": "Educação e trabalho social",
+   "eixo_mec": "Desenvolvimento Educacional e Social",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Saúde e cuidado de pessoas",
+    "Música, artes e cultura",
+    "Administração e escritório"
+   ],
+   "fonte": "CBO de educadores sociais"
+  },
+  {
+   "area": "Administração e escritório",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Finanças, contabilidade e crédito",
+    "Recursos humanos",
+    "Vendas, atendimento e comércio"
+   ],
+   "fonte": "CNCT, eixo Gestão e Negócios; trabalho com carteira"
+  },
+  {
+   "area": "Vendas, atendimento e comércio",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Design, fotografia e comunicação",
+    "Finanças, contabilidade e crédito",
+    "Empreendedorismo e pequenos negócios"
+   ],
+   "fonte": "CBO de vendedores; CNCT"
+  },
+  {
+   "area": "Empreendedorismo e pequenos negócios",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Finanças, contabilidade e crédito",
+    "Vendas, atendimento e comércio",
+    "Design, fotografia e comunicação",
+    "Informática básica e escritório digital"
+   ],
+   "fonte": "trabalho por conta própria"
+  },
+  {
+   "area": "Finanças, contabilidade e crédito",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Administração e escritório",
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio"
+   ],
+   "fonte": "CNCT, eixo Gestão e Negócios"
+  },
+  {
+   "area": "Logística e estoque",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Transporte e condução",
+    "Segurança do trabalho e vigilância",
+    "Administração e escritório"
+   ],
+   "fonte": "NR-11 (movimentação de cargas); trabalho com carteira"
+  },
+  {
+   "area": "Recursos humanos",
+   "eixo_mec": "Gestão e Negócios",
+   "laterais_em_ordem": [
+    "Administração e escritório",
+    "Informática básica e escritório digital",
+    "Educação e trabalho social",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "CNCT, eixo Gestão e Negócios"
+  },
+  {
+   "area": "Informática básica e escritório digital",
+   "eixo_mec": "Informação e Comunicação",
+   "laterais_em_ordem": [
+    "Administração e escritório",
+    "Programação, dados e sistemas",
+    "Vendas, atendimento e comércio",
+    "Design, fotografia e comunicação"
+   ],
+   "fonte": "trabalho com carteira; CNCT"
+  },
+  {
+   "area": "Programação, dados e sistemas",
+   "eixo_mec": "Informação e Comunicação",
+   "laterais_em_ordem": [
+    "Design, fotografia e comunicação",
+    "Redes, suporte e manutenção de computadores",
+    "Empreendedorismo e pequenos negócios",
+    "Administração e escritório"
+   ],
+   "fonte": "CNCT, eixo Informação e Comunicação"
+  },
+  {
+   "area": "Redes, suporte e manutenção de computadores",
+   "eixo_mec": "Informação e Comunicação",
+   "laterais_em_ordem": [
+    "Programação, dados e sistemas",
+    "Eletrônica e automação",
+    "Vendas, atendimento e comércio",
+    "Empreendedorismo e pequenos negócios"
+   ],
+   "fonte": "CNCT; muitos autônomos"
+  },
+  {
+   "area": "Construção civil e reformas",
+   "eixo_mec": "Infraestrutura",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Eletricidade e energia",
+    "Empreendedorismo e pequenos negócios",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "NR-18 (obras) e NR-35 (altura); muitos autônomos"
+  },
+  {
+   "area": "Transporte e condução",
+   "eixo_mec": "Infraestrutura",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Logística e estoque",
+    "Mecânica e manutenção",
+    "Vendas, atendimento e comércio"
+   ],
+   "fonte": "CTB e NRs; CBO de motoristas"
+  },
+  {
+   "area": "Panificação, confeitaria e alimentos",
+   "eixo_mec": "Produção Alimentícia",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Finanças, contabilidade e crédito",
+    "Design, fotografia e comunicação"
+   ],
+   "fonte": "Anvisa (boas práticas); trabalho por conta própria"
+  },
+  {
+   "area": "Artesanato",
+   "eixo_mec": "Produção Cultural e Design",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Design, fotografia e comunicação",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "trabalho por conta própria"
+  },
+  {
+   "area": "Design, fotografia e comunicação",
+   "eixo_mec": "Produção Cultural e Design",
+   "laterais_em_ordem": [
+    "Informática básica e escritório digital",
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Música, artes e cultura"
+   ],
+   "fonte": "trabalho por conta própria; CNCT"
+  },
+  {
+   "area": "Música, artes e cultura",
+   "eixo_mec": "Produção Cultural e Design",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Design, fotografia e comunicação",
+    "Educação e trabalho social",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "trabalho por conta própria"
+  },
+  {
+   "area": "Costura e moda",
+   "eixo_mec": "Produção Industrial",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Finanças, contabilidade e crédito",
+    "Design, fotografia e comunicação"
+   ],
+   "fonte": "trabalho por conta própria (costura em casa)"
+  },
+  {
+   "area": "Indústria e produção",
+   "eixo_mec": "Produção Industrial",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Mecânica e manutenção",
+    "Logística e estoque",
+    "Informática básica e escritório digital"
+   ],
+   "fonte": "NR-12 (máquinas); trabalho com carteira"
+  },
+  {
+   "area": "Jardinagem e paisagismo",
+   "eixo_mec": "Infraestrutura",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Agricultura e pecuária",
+    "Segurança do trabalho e vigilância",
+    "Vendas, atendimento e comércio"
+   ],
+   "fonte": "trabalho por conta própria; NR-31"
+  },
+  {
+   "area": "Cuidados com animais",
+   "eixo_mec": "Recursos Naturais",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Finanças, contabilidade e crédito",
+    "Agricultura e pecuária"
+   ],
+   "fonte": "trabalho por conta própria (banho e tosa)"
+  },
+  {
+   "area": "Agricultura e pecuária",
+   "eixo_mec": "Recursos Naturais",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Finanças, contabilidade e crédito",
+    "Segurança do trabalho e vigilância",
+    "Mecânica e manutenção"
+   ],
+   "fonte": "NR-31 (trabalho rural); agricultura familiar"
+  },
+  {
+   "area": "Pesca e aquicultura",
+   "eixo_mec": "Recursos Naturais",
+   "laterais_em_ordem": [
+    "Empreendedorismo e pequenos negócios",
+    "Segurança do trabalho e vigilância",
+    "Panificação, confeitaria e alimentos",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "NR-30 e NR-31; pesca artesanal"
+  },
+  {
+   "area": "Mineração",
+   "eixo_mec": "Recursos Naturais",
+   "laterais_em_ordem": [
+    "Segurança do trabalho e vigilância",
+    "Mecânica e manutenção",
+    "Eletricidade e energia",
+    "Meio ambiente"
+   ],
+   "fonte": "NR-22 (mineração)"
+  },
+  {
+   "area": "Segurança do trabalho e vigilância",
+   "eixo_mec": "Segurança",
+   "laterais_em_ordem": [
+    "Saúde e cuidado de pessoas",
+    "Informática básica e escritório digital",
+    "Administração e escritório",
+    "Transporte e condução"
+   ],
+   "fonte": "CBO de vigilantes (primeiros socorros)"
+  },
+  {
+   "area": "Cozinha, gastronomia e bar",
+   "eixo_mec": "Turismo, Hospitalidade e Lazer",
+   "laterais_em_ordem": [
+    "Panificação, confeitaria e alimentos",
+    "Empreendedorismo e pequenos negócios",
+    "Vendas, atendimento e comércio",
+    "Finanças, contabilidade e crédito"
+   ],
+   "fonte": "Anvisa (boas práticas); CNCT"
+  },
+  {
+   "area": "Turismo, hotelaria e eventos",
+   "eixo_mec": "Turismo, Hospitalidade e Lazer",
+   "laterais_em_ordem": [
+    "Vendas, atendimento e comércio",
+    "Cozinha, gastronomia e bar",
+    "Informática básica e escritório digital",
+    "Design, fotografia e comunicação"
+   ],
+   "fonte": "CNCT, eixo Turismo, Hospitalidade e Lazer"
+  }
+ ],
+ "amostra": [
+  {
+   "pagina": "https://estudardegraca.com.br/area-jardinagem-e-paisagismo-santa-catarina.html",
+   "titulo_da_pagina": "Cursos gratuitos de jardinagem e paisagismo em Santa Catarina",
+   "area": "Jardinagem e paisagismo",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Programa Join.Cubo: capacitação para empreendedores (turma 2027/1)",
+     "resumo": "Prefeitura de Joinville – Secretaria de Desenvolvimento Econômico e Inovação Presencial em Joinville · Aulas de 3 horas por semana, de fevereiro a julho de 2027 · Inscrições até 17/01/2027 · Morar em"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Apicultura - Meliponicultura",
+     "resumo": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais) Presencial em Lages · 16 horas · Inscrições abertas Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Prevenção de Acidentes e Doenças Relacionadas ao Trabalho Rural",
+     "resumo": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais) Presencial em Campos Novos · 24 horas · Inscrições abertas O que se aprende: Relações humanas no trabalho Conceitos de legislação"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Assistente de Marketing e Vendas",
+     "resumo": "Senac Santa Catarina (Programa Senac de Gratuidade) Presencial em Lages, Videira, Caçador · 160 horas · Inscrições abertas O Assistente de Marketing e Vendas é o profissional que apoia a execução de"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Agroecologia: para além de uma agricultura sustentável",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 16 horas · Inscrições abertas · Certificado gratuito Neste curso, veremos um panorama geral sobre a Agroecologia. Iniciaremos com uma análise dos im"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-redes-suporte-e-manutencao-de-computadores-piaui.html",
+   "titulo_da_pagina": "Cursos gratuitos de redes, suporte e manutenção de computadores no Piauí",
+   "area": "Redes, suporte e manutenção de computadores",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Piauí",
+     "titulo": "Técnico em Comércio integrado ao ensino médio (EJA/Proeja) – IFPI Campus Angical",
+     "resumo": "Instituto Federal do Piauí (IFPI) Presencial em Angical do Piauí · até 3 anos · Inscrições até 11/01/2027 Para adultos que terminaram o ensino fundamental: estuda o ensino médio junto com o curso téc"
+    },
+    {
+     "grupo": "Presenciais no Piauí",
+     "titulo": "Vendedor integrado ao ensino médio (EJA/Proeja) – IFPI Campus Barras",
+     "resumo": "Instituto Federal do Piauí (IFPI) Presencial em Barras · até 3 anos · Inscrições até 11/01/2027 Para adultos que terminaram o ensino fundamental: estuda o ensino médio junto com a qualificação de Ven"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução à Análise de Dados - Microsoft Power BI",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 5 horas · Inscrições abertas · Certificado gratuito Neste curso, você conhecerá as principais atribuições de um analista de dados, suas habilidades, taref"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução a Arduino, o básico para começar",
+     "resumo": "UFRGS (Lúmina – cursos abertos) On-line · 20 horas · Inscrições abertas · Certificado gratuito Este é um curso introdutório para interessados em aprender mais sobre programação e eletrônica, no qual"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-meio-ambiente-rio-de-janeiro.html",
+   "titulo_da_pagina": "Cursos gratuitos de meio ambiente no Rio de Janeiro",
+   "area": "Meio ambiente",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Rio de Janeiro",
+     "titulo": "Cursos gratuitos do Programa Senac de Gratuidade no Senac Rio de Janeiro",
+     "resumo": "Senac Rio de Janeiro (Programa Senac de Gratuidade) Presencial em Rio de Janeiro, Angra dos Reis, Barra do Piraí, Barra Mansa, Cabo Frio, Campos dos Goytacazes e outras cidades · Inscrições abertas C"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Microsoft Word 2016 - Básico",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 9 horas · Inscrições abertas · Certificado gratuito Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, q"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Agroecologia: para além de uma agricultura sustentável",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 16 horas · Inscrições abertas · Certificado gratuito Neste curso, veremos um panorama geral sobre a Agroecologia. Iniciaremos com uma análise dos im"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-costura-e-moda-uruana-go.html",
+   "titulo_da_pagina": "Cursos gratuitos de costura e moda em Uruana (GO)",
+   "area": "Costura e moda",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Uruana",
+     "titulo": "Atendimento ao público",
+     "resumo": "Colégios Tecnológicos de Goiás (Cotec) – Governo de Goiás Presencial em Uruana · 40 horas · Inscrições até 04/04/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Finanças pessoais e planejamento financeiro",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a relação entre finanças pessoais e educação financeira e qual o impacto das finanças pessoais"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-musica-artes-e-cultura-amazonas.html",
+   "titulo_da_pagina": "Cursos gratuitos de música, artes e cultura no Amazonas",
+   "area": "Música, artes e cultura",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fotografia de produto com celular",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 4 horas · Inscrições abertas · Certificado gratuito A fotografia de produtos com celular é uma maneira prática e econômica de elaborar boas imagens"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Inclusão Escolar: Desafiando nossas Preconcepções",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a problematização dos modelos médicos e sociais de inclusão no contexto escolar, reflexão críti"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-eletricidade-e-energia-amazonas.html",
+   "titulo_da_pagina": "Cursos gratuitos de eletricidade e energia no Amazonas",
+   "area": "Eletricidade e energia",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução a Arduino, o básico para começar",
+     "resumo": "UFRGS (Lúmina – cursos abertos) On-line · 20 horas · Inscrições abertas · Certificado gratuito Este é um curso introdutório para interessados em aprender mais sobre programação e eletrônica, no qual"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-educacao-e-trabalho-social-rio-grande-do-norte.html",
+   "titulo_da_pagina": "Cursos gratuitos de educação e trabalho social no Rio Grande do Norte",
+   "area": "Educação e trabalho social",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Microsoft Word 2016 - Básico",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 9 horas · Inscrições abertas · Certificado gratuito Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, q"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos e Diretrizes do SUS",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: Histórico e configuração do SUS; Implantação, atualidade e futuro do SUS. Ver os detal"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Produção Cultural",
+     "resumo": "UFRGS (Lúmina – cursos abertos) On-line · 12 horas · Inscrições abertas · Certificado gratuito Este curso de Produção Cultural procura oferecer aos estudantes conceitos básicos do campo de atuação de"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-artesanato-rondonia.html",
+   "titulo_da_pagina": "Cursos gratuitos de artesanato em Rondônia",
+   "area": "Artesanato",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fotografia de produto com celular",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 4 horas · Inscrições abertas · Certificado gratuito A fotografia de produtos com celular é uma maneira prática e econômica de elaborar boas imagens"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-logistica-e-estoque-piaui.html",
+   "titulo_da_pagina": "Cursos gratuitos de logística e estoque no Piauí",
+   "area": "Logística e estoque",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Piauí",
+     "titulo": "Operador de Computador integrado ao ensino médio (EJA/Proeja) – IFPI Campus Parnaíba",
+     "resumo": "Instituto Federal do Piauí (IFPI) Presencial em Parnaíba · até 3 anos · Inscrições até 11/01/2027 Para adultos que terminaram o ensino fundamental: estuda o ensino médio junto com a qualificação de O"
+    },
+    {
+     "grupo": "Presenciais no Piauí",
+     "titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Parnaíba",
+     "resumo": "Instituto Federal do Piauí (IFPI) Presencial em Parnaíba · até 3 anos · Inscrições até 11/01/2027 Para adultos que terminaram o ensino fundamental: estuda o ensino médio junto com o curso técnico em"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Microsoft Word 2016 - Básico",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 9 horas · Inscrições abertas · Certificado gratuito Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, q"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução à Gestão de Projetos",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 10 horas · Inscrições abertas · Certificado gratuito O que se conhece genericamente como “Gerenciamento de Projetos” é, na prática, um conjunto de regras"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-mineracao-maranhao.html",
+   "titulo_da_pagina": "Cursos gratuitos de mineração no Maranhão",
+   "area": "Mineração",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Maranhão",
+     "titulo": "Instalador de Sistemas Fotovoltaicos",
+     "resumo": "Senai Maranhão (Programa SENAI de Gratuidade Regimental) Presencial em Caxias · 216 horas · Inscrições até 22/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais no Maranhão",
+     "titulo": "Eletricista de Instalações Prediais",
+     "resumo": "Senai Maranhão (Programa SENAI de Gratuidade Regimental) Presencial em Caxias · 230 horas · Inscrições até 22/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFTM On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: Introdução e Fundamentos da Energia Fotovoltaica Residencial; Operação e Dimensionamen"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Economia Circular",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 10 horas · Inscrições abertas · Certificado gratuito Este curso trata da temática Economia Circular, que consiste numa nova forma de conceber sistem"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-eletronica-e-automacao-sao-paulo.html",
+   "titulo_da_pagina": "Cursos gratuitos de eletrônica e automação em São Paulo",
+   "area": "Eletrônica e automação",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em São Paulo",
+     "titulo": "NR 35 - segurança no trabalho em altura",
+     "resumo": "Senac São Paulo (Programa Senac de Gratuidade) Presencial em São Paulo · 16 horas · Inscrições até 11/01/2027 - NR 35: regulamentação aplicável ao trabalho em altura - Fazer a análise do risco de cad"
+    },
+    {
+     "grupo": "Presenciais em São Paulo",
+     "titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
+     "resumo": "SENAI São Paulo (Gratuidade Regimental) Presencial em São Caetano do Sul · 16 horas · Inscrições até 19/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em São Paulo",
+     "titulo": "Fundamentos de Inteligência Artificial Generativa - Google Cloud",
+     "resumo": "SENAI São Paulo (Gratuidade Regimental) Presencial em Mogi das Cruzes, Marília, São Paulo · 20 horas · Inscrições até 18/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em São Paulo",
+     "titulo": "Excel Básico com IA Generativa",
+     "resumo": "SENAI São Paulo (Gratuidade Regimental) Presencial em São Caetano do Sul, São Paulo, Mogi das Cruzes, Piracicaba, Bauru · 20 horas · Inscrições até 04/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFTM On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: Introdução e Fundamentos da Energia Fotovoltaica Residencial; Operação e Dimensionamen"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução à Análise de Dados - Microsoft Power BI",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 5 horas · Inscrições abertas · Certificado gratuito Neste curso, você conhecerá as principais atribuições de um analista de dados, suas habilidades, taref"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-agricultura-e-pecuaria-andira-pr.html",
+   "titulo_da_pagina": "Cursos gratuitos de agricultura e pecuária em Andirá (PR)",
+   "area": "Agricultura e pecuária",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Finanças pessoais e planejamento financeiro",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a relação entre finanças pessoais e educação financeira e qual o impacto das finanças pessoais"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-cozinha-gastronomia-e-bar-aracaju-se.html",
+   "titulo_da_pagina": "Cursos gratuitos de cozinha, gastronomia e bar em Aracaju (SE)",
+   "area": "Cozinha, gastronomia e bar",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Aracaju",
+     "titulo": "Preparação de Ovos de Páscoa",
+     "resumo": "Senac Sergipe (Programa Senac de Gratuidade) Presencial em Itabaiana, Nossa Senhora da Glória, Aracaju · 16 horas · Inscrições até 03/01/2027 Este curso tem como objetivo produzir ovos de Páscoa util"
+    },
+    {
+     "grupo": "Presenciais em Aracaju",
+     "titulo": "Gestão de Pequenos Negócios",
+     "resumo": "Senac Sergipe (Programa Senac de Gratuidade) Presencial em Aracaju · 160 horas · Inscrições até 03/01/2027 Este curso tem como objetivo dar subsídios aos alunos para o planejamento de ações como o pr"
+    },
+    {
+     "grupo": "Presenciais em Aracaju",
+     "titulo": "Aproveitamento integral dos alimentos",
+     "resumo": "Senac Sergipe (Programa Senac de Gratuidade) Presencial em Aracaju · 24 horas · Inscrições até 03/01/2027 Este curso objetiva desenvolver habilidades profissionais para a utilização de técnicas de ap"
+    },
+    {
+     "grupo": "Presenciais em Aracaju",
+     "titulo": "Pizzas e Calzones - Técnicas de Preparo",
+     "resumo": "Senac Sergipe (Programa Senac de Gratuidade) Presencial em Aracaju · 32 horas · Inscrições até 03/01/2027 Desenvolver técnicas de preparo de pizzas e calzones, aplicando boas práticas de manipulação"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Finanças pessoais e planejamento financeiro",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a relação entre finanças pessoais e educação financeira e qual o impacto das finanças pessoais"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-turismo-hotelaria-e-eventos-distrito-federal.html",
+   "titulo_da_pagina": "Cursos gratuitos de turismo, hotelaria e eventos no Distrito Federal",
+   "area": "Turismo, hotelaria e eventos",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Distrito Federal",
+     "titulo": "A Arte de se Comunicar e de Vender Mais",
+     "resumo": "Senac Distrito Federal (Programa Senac de Gratuidade) Presencial em Brasília · 30 horas · Inscrições até 10/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais no Distrito Federal",
+     "titulo": "Gestão de Empreendimentos Gastronômicos",
+     "resumo": "Senac Distrito Federal (Programa Senac de Gratuidade) Presencial em Brasília · 40 horas · Inscrições até 10/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais no Distrito Federal",
+     "titulo": "Técnicas Avançadas de Word, Excel e Powerpoint",
+     "resumo": "Senac Distrito Federal (Programa Senac de Gratuidade) Presencial em Brasília · 60 horas · Inscrições até 10/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais no Distrito Federal",
+     "titulo": "Tráfego Pago Como Anunciar no Instagram e Facebook",
+     "resumo": "Senac Distrito Federal (Programa Senac de Gratuidade) Presencial em Brasília · 24 horas · Inscrições até 10/01/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Cardápios Sustentáveis na Alimentação Escolar",
+     "resumo": "UFRGS (Lúmina – cursos abertos) On-line · 20 horas · Inscrições abertas · Certificado gratuito Cardápios da alimentação escolar segundo as recomendações do Programa Nacional de Alimentação Escolar (P"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Microsoft Word 2016 - Básico",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 9 horas · Inscrições abertas · Certificado gratuito Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, q"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-mecanica-e-manutencao-roraima.html",
+   "titulo_da_pagina": "Cursos gratuitos de mecânica e manutenção em Roraima",
+   "area": "Mecânica e manutenção",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Roraima",
+     "titulo": "Técnico em Segurança do Trabalho",
+     "resumo": "Senac Roraima (Programa Senac de Gratuidade) Presencial em Boa Vista · Inscrições até 28/12/2026 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em Roraima",
+     "titulo": "Informática Básica e Avançada",
+     "resumo": "Senac Roraima (Programa Senac de Gratuidade) Presencial em São Luiz · Inscrições até 28/12/2026 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em Roraima",
+     "titulo": "Operador de Computador",
+     "resumo": "Senac Roraima (Programa Senac de Gratuidade) Presencial em Boa Vista · Inscrições até 28/12/2026 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais em Roraima",
+     "titulo": "Aplicativos Básico em Informática: MS Office",
+     "resumo": "Senac Roraima (Programa Senac de Gratuidade) Presencial em Boa Vista · Inscrições até 28/12/2026 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos Básicos de Energia Fotovoltaica Residencial",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFTM On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: Introdução e Fundamentos da Energia Fotovoltaica Residencial; Operação e Dimensionamen"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-programacao-dados-e-sistemas-presidente-prudente-sp.html",
+   "titulo_da_pagina": "Cursos gratuitos de programação, dados e sistemas em Presidente Prudente (SP)",
+   "area": "Programação, dados e sistemas",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Presidente Prudente",
+     "titulo": "Ensino Médio Técnico em Multimídia",
+     "resumo": "Senac São Paulo (Programa Senac de Gratuidade) Presencial em São Paulo, Bauru, Guarulhos, Jundiaí, Limeira, Pindamonhangaba e outras cidades · 3000 horas · Inscrições até 25/01/2027 Você vai estudar"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fotografia de produto com celular",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 4 horas · Inscrições abertas · Certificado gratuito A fotografia de produtos com celular é uma maneira prática e econômica de elaborar boas imagens"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Hardware do Computador",
+     "resumo": "Cisco Networking Academy (Cisco) On-line · 6 horas · Inscrições abertas · Certificado gratuito Fundamentos do Hardware do Computador explora os fundamentos de computadores e dispositivos móveis, os c"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-recursos-humanos-santa-catarina.html",
+   "titulo_da_pagina": "Cursos gratuitos de recursos humanos em Santa Catarina",
+   "area": "Recursos humanos",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Gestão da Qualidade em Processos",
+     "resumo": "Senac Santa Catarina (Programa Senac de Gratuidade) Presencial em Jaraguá do Sul · 20 horas · Inscrições abertas O profissional que domina as Ferramentas da Qualidade é capaz de identificar falhas, p"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Inclusão Digital Rural - Iniciação à Informática",
+     "resumo": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais) Presencial em Vidal Ramos, Laguna, São João Batista, Bom Jesus do Oeste, Presidente Getúlio, São João do Sul e outras cidades · 16"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Inteligência Artificial em Educação e Aprendizagem",
+     "resumo": "Senac Santa Catarina (Programa Senac de Gratuidade) Presencial em Palhoça · 32 horas · Inscrições abertas Descubra como a Inteligência Artificial pode revolucionar a educação e posicionar você à fren"
+    },
+    {
+     "grupo": "Presenciais em Santa Catarina",
+     "titulo": "Plantando para o Futuro - Introdução à Educação Financeira - Acolhimento",
+     "resumo": "Senar Santa Catarina (Sistema Faesc/Senar, com os sindicatos rurais) Presencial em Três Barras, São Francisco do Sul, Joinville, Araquari · 8 horas · Inscrições abertas Ver os detalhes e como se insc"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Introdução à Gestão de Projetos",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 10 horas · Inscrições abertas · Certificado gratuito O que se conhece genericamente como “Gerenciamento de Projetos” é, na prática, um conjunto de regras"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Microsoft Word 2016 - Básico",
+     "resumo": "Fundação Bradesco (Escola Virtual) On-line · 9 horas · Inscrições abertas · Certificado gratuito Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, q"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Inclusão Escolar: Desafiando nossas Preconcepções",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a problematização dos modelos médicos e sociais de inclusão no contexto escolar, reflexão críti"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-panificacao-confeitaria-e-alimentos-umuarama-pr.html",
+   "titulo_da_pagina": "Cursos gratuitos de panificação, confeitaria e alimentos em Umuarama (PR)",
+   "area": "Panificação, confeitaria e alimentos",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Finanças pessoais e planejamento financeiro",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a relação entre finanças pessoais e educação financeira e qual o impacto das finanças pessoais"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-beleza-e-estetica-cambara-pr.html",
+   "titulo_da_pagina": "Cursos gratuitos de beleza e estética em Cambará (PR)",
+   "area": "Beleza e estética",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais em Cambará",
+     "titulo": "Apresentação, Comunicação e Atendimento",
+     "resumo": "Senac Paraná (Programa Senac de Gratuidade) Presencial em Cambará · 15 horas · Inscrições até 04/02/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Fundamentos do Engajamento do Cliente",
+     "resumo": "IBM SkillsBuild (IBM) On-line · 10 a 40 horas · Inscrições abertas · Certificado gratuito Uma das áreas de trabalho mais promissoras e com alta demanda é o atendimento e suporte ao cliente em TI. Esp"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Finanças pessoais e planejamento financeiro",
+     "resumo": "PUCRS Online (PUCRS) On-line · 10 horas-aula · Inscrições abertas · Certificado gratuito O curso aborda a relação entre finanças pessoais e educação financeira e qual o impacto das finanças pessoais"
+    }
+   ]
+  },
+  {
+   "pagina": "https://estudardegraca.com.br/area-pesca-e-aquicultura-parana.html",
+   "titulo_da_pagina": "Cursos gratuitos de pesca e aquicultura no Paraná",
+   "area": "Pesca e aquicultura",
+   "cursos_em_para_se_destacar": [
+    {
+     "grupo": "Presenciais no Paraná",
+     "titulo": "Atitude Empreendedora",
+     "resumo": "Senac Paraná (Programa Senac de Gratuidade) Presencial em São Mateus do Sul · 40 horas · Inscrições até 02/03/2027 Ver os detalhes e como se inscrever"
+    },
+    {
+     "grupo": "Presenciais no Paraná",
+     "titulo": "Inflamáveis e Combustíveis | NR 20 | Básico",
+     "resumo": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais) Presencial em Jaguariaíva · 4 horas · Inscrições abertas · Produtores rurais, Trabalhadores rurais Você realiza atividades com produtos inflamáve"
+    },
+    {
+     "grupo": "Presenciais no Paraná",
+     "titulo": "Fevereiro 2027 - Moinho Anaconda",
+     "resumo": "Prefeitura de Curitiba (Secretaria Municipal de Segurança Alimentar e Nutricional) Presencial em Curitiba · 9 horas (Horário.: 8h30 às 12h30) · Inscrições até 31/01/2027 📍 CONFIRA A PROGRAMAÇÃO COMPL"
+    },
+    {
+     "grupo": "Presenciais no Paraná",
+     "titulo": "Emissão de Nota Fiscal Eletrônica",
+     "resumo": "SENAR Paraná (Sistema FAEP, com os sindicatos rurais) Presencial em Florestópolis, Porecatu · 8 horas · Inscrições abertas · Produtores rurais, Trabalhadores rurais Neste curso, você aprenderá a emit"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Será que sou empreendedor?",
+     "resumo": "Sebrae (cursos online) On-line · 2 horas · Inscrições abertas · Certificado gratuito Você diria que todo empresário é empreendedor? E todo empreendedor é empresário? Ver os detalhes e como se inscrev"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "EPI e EPC",
+     "resumo": "Aprenda Mais (MEC, Rede Federal) — IFRS On-line · 20 horas · Inscrições abertas · Certificado gratuito Conteúdo: conceitos, história e equipamentos de proteção coletiva; equipamentos, INM e EPIs; sin"
+    },
+    {
+     "grupo": "On-line, de qualquer lugar",
+     "titulo": "Boas práticas de higiene na fabricação de alimentos",
+     "resumo": "UFSCar (Portal de Cursos Abertos – PoCA) On-line · 6 horas · Inscrições abertas · Certificado gratuito Este curso busca apresentar os principais tópicos sobre segurança na produção de alimentos de mo"
+    }
+   ]
+  }
+ ]
+}

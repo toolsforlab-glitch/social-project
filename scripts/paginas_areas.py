@@ -462,16 +462,10 @@ def inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca):
     print(f"Bloco de áreas nas páginas de cidade: {feitas}.")
 
 
-# «Depois deste curso» na página de cada curso (pedido do responsável, 25/12/2026). Em prévia só nestas páginas,
-# escolhidas para cobrir os casos (curto, qualificação, técnico, várias cidades, etapa seguinte vazia, sem duração);
-# com a lista vazia, vale para todos os cursos.
-PREVIA_CURSOS = {
-    "curso-esmaltacao-em-gel-c-1d541fc7.html", "curso-manicure-e-pedicure-c-eb046089.html",
-    "curso-tecnico-em-podologia-c-bbfc0ae1.html", "curso-tecnico-em-podologia-belem-psa-sectet-2027-01-c-ef0e8ba1.html",
-    "curso-maquiagem-c-73dfca6e.html", "curso-piscicultura-sistemas-de-cultivo-c-67b96b51.html",
-    "curso-auxiliar-administrativo-c-90035789.html", "curso-costureiro-c-3b70e98d.html",
-    "curso-cuidador-de-idoso-c-05fd07fd.html", "curso-maquiagem-produtos-c-977d210e.html",
-}
+# «Depois deste curso» na página de cada curso (pedido do responsável, 25/12/2026). Com a lista vazia, vale para
+# todos os cursos; com nomes de ficheiros, só para eles (prévia).
+PREVIA_CURSOS = set()  # vazio: todos os cursos (o responsável aprovou levar a todos em 25/12/2026). A prévia de
+# 10 páginas está no histórico do git; para voltar a ela, ponha os nomes dos ficheiros aqui.
 ORDEM_DEGRAUS = [d[0] for d in DEGRAUS[:3]]
 # especialização técnica pede o curso técnico antes: não é sugestão de qualificação para quem está começando
 POS_TECNICO = re.compile(r"especializa[cç][aã]o t[eé]cnica|p[oó]s[- ]t[eé]cnic", re.I)

@@ -1,5 +1,5 @@
 """Páginas de área profissional (regra M37; decisões do responsável de 24/12/2026). Em PRÉVIA: as páginas são gravadas
-com «noindex», fora do sitemap e sem links a partir do resto do site, até o responsável aprovar os casos.
+no sitemap e indexáveis desde 24/12/2026 (pedido do responsável); as páginas de cidade levam a elas.
 
 - Uma página por assunto e estado (todas, para os três casos: completo, mediano e escasso) e uma por assunto e cidade
   com 3 cursos presenciais ou mais na área. Um curso conta no assunto principal e no «Assunto também».
@@ -188,7 +188,6 @@ def gerar(cursos, areas, cfg, montar, docs):
 
     def gravar(ficheiro, titulo, descricao, conteudo):
         pagina = montar(conteudo, html.escape(titulo), descricao, ficheiro)
-        pagina = pagina.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)  # prévia (M37)
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as fh:
             fh.write(pagina)
         gravados.append(ficheiro)

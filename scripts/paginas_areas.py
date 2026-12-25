@@ -138,6 +138,11 @@ TEMA_LATERAL = {
                                                        r"panifica|confeit|bolo|p[aã]es", re.I),
     "Cozinha, gastronomia e bar": re.compile(r"cozinh|boas pr[aá]ticas|manipula|gastronom|card[aá]pio|alimentos seguros", re.I),
     "Transporte e condução": re.compile(r"condu[cç]|dire[cç][aã]o defensiva|motorista|transporte", re.I),
+    # a auditoria achou «Fotografia de produto» em caixa, programação e comércio exterior, e «Diretrizes do SUS» em
+    # treinamento: como laterais, design só vale para divulgar, e saúde só para primeiros socorros e cuidados
+    "Design, fotografia e comunicação": re.compile(r"redes sociais|marketing digital|divulga|instagram|whatsapp|"
+                                                   r"identidade visual|design gr[aá]fico|interface|\bUX\b", re.I),
+    "Saúde e cuidado de pessoas": re.compile(r"primeiros socorros|socorr|ergonomia|sa[uú]de do trabalhador|cuidados? b[aá]sicos", re.I),
 }
 BASICO = re.compile(r"b[aá]sic|introdu|\binicia[cç]|fundamentos|primeiros passos|essencia", re.I)
 

@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270215-1151037920@cursos-gratuitos
-DTSTAMP:20270215T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+UID:20270216-1151037920@cursos-gratuitos
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
 SUMMARY:Último dia de inscrição: Cuidador de Idoso
 DESCRIPTION:Senac Araçatuba\, Araçatuba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-cuidador-de-idoso#turma-9900398436
 URL:https://www.sp.senac.br/cursos-livres/curso-de-cuidador-de-idoso#turma-9900398436

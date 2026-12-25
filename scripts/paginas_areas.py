@@ -91,7 +91,17 @@ SEG_TRABALHO = re.compile(r"seguran[cç]a (do|no) trabalho|\bNR[- ]?\d|preven[c�
 # cursos feitos para um público próprio (servidores, professores) não servem de lateral para quem trabalha na área
 PUBLICO_PROPRIO = re.compile(r"servi[cç]o p[uú]blico|setor p[uú]blico|administra[cç][aã]o p[uú]blica|servidor|"
                              r"na escola|docente|doc[eê]ncia|professor|educa[cç][aã]o infantil", re.I)
-BASICO = re.compile(r"b[aá]sic|introdu|inicia|fundamentos|primeiros passos|essencia", re.I)
+# dentro de cada área lateral, os temas que mais servem a quem trabalha noutra profissão vêm antes
+PREFERIDOS = {
+    EMP: re.compile(r"\bMEI\b|microempreend|empreend|abrir (o |um |seu )?neg[oó]cio|pequeno neg", re.I),
+    FIN: re.compile(r"finan[cç]as (pessoais|para empreend)|fluxo de caixa|precifica|pre[cç]o de venda|custos|dinheiro|"
+                    r"controle financeiro", re.I),
+    V: re.compile(r"atendimento|vendas?\b|vender|cliente", re.I),
+    DES: re.compile(r"redes sociais|marketing digital|divulga|fotografia|instagram|whatsapp", re.I),
+    INF: re.compile(r"inform[aá]tica b[aá]sica|computador|internet|excel|word|digital", re.I),
+    SEG: re.compile(r"primeiros socorros|\bNR[- ]?\d|EPI|preven[cç]", re.I),
+}
+BASICO = re.compile(r"b[aá]sic|introdu|\binicia[cç]|fundamentos|primeiros passos|essencia", re.I)
 
 
 def ordenar_laterais(lista, laterais, areas, n):
@@ -113,7 +123,9 @@ def ordenar_laterais(lista, laterais, areas, n):
                 grupos[l].append(c)
                 break
     for l in grupos:
-        grupos[l].sort(key=lambda c: (c.get("certificado") != "gratuito", not BASICO.search(c.get("titulo") or ""),
+        pref = PREFERIDOS.get(l)
+        grupos[l].sort(key=lambda c: (not (pref and pref.search(c.get("titulo") or "")), c.get("certificado") != "gratuito",
+                                      not BASICO.search(c.get("titulo") or ""),
                                       ca.horas(c.get("duracao")) or 999, (c.get("titulo") or "").lower()))
     vistos, out = set(), []
     while len(out) < n and any(grupos.values()):

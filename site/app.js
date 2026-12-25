@@ -2245,7 +2245,7 @@
         return { tirar: t[0], txt: t[1], n: agrupar(base.filter(function (c) { return passaBusca(c, t[2]); })).length };
       }).filter(function (x) { return x.n > 0; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 3);
       caixa.hidden = false;
-      caixa.innerHTML = '<p class="sem-resultado-titulo">Nenhum curso com essas opções.</p>' + (opcoes.length
+      caixa.innerHTML = '<p class="sem-resultado-titulo">Nenhum curso tem todas essas opções juntas.</p>' + (opcoes.length
         ? '<p class="discreto">Toque para tirar um filtro:</p><ul class="sem-resultado-lista">' + opcoes.map(function (x) {
             return '<li><button type="button" class="filtro-ativo" data-tirar="' + esc(x.tirar) + '">' + esc(x.txt) + ": " +
               (x.n === 1 ? "1 resultado" : mil(x.n) + " resultados") + "</button></li>";
@@ -2404,7 +2404,7 @@
       // sem resultado, o botão do painel não manda fechar: «Mudar as opções» volta ao topo dos filtros, e o painel diz
       // que filtro tirar para achar cursos (pedido do responsável, 25/12/2026)
       if (botaoVer) {
-        botaoVer.textContent = res.length ? "Ver " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") : "Mudar as opções";
+        botaoVer.textContent = res.length ? "Ver " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") : "Sem resultados: mudar as opções";
         botaoVer.setAttribute("data-vazio", res.length ? "" : "1");
       }
       medirBusca(texto.value, res.length);

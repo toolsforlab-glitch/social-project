@@ -478,8 +478,6 @@ def gerar(cursos, areas, cfg, montar, docs):
                    f"{titulo}: presenciais por etapa, on-line, outras cidades perto e cursos que ajudam a se destacar.",
                    cab + corpo)
     inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca)
-    for c in ativos:
-        c.pop("_degrau", None)
     # páginas nacionais de cada área: on-line para todo o Brasil e o caminho para os presenciais de cada estado
     # (pedido do responsável, 25/12/2026: «fecham o buraco de quem não tem curso perto»)
     def conta_uf(a2, uf2):
@@ -581,6 +579,8 @@ def gerar(cursos, areas, cfg, montar, docs):
             REDIRECIONADAS.append(antigo)
     print(f"Páginas nacionais de área: 32; páginas antigas de tema levadas às áreas: {len(REDIRECIONADAS)}.")
     inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca)
+    for c in ativos:
+        c.pop("_degrau", None)
     with open(REGISTO, "w", encoding="utf-8") as f:
         json.dump(registo, f, ensure_ascii=False, indent=1, sort_keys=True)
     return gravados

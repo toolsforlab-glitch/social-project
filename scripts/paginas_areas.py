@@ -28,8 +28,101 @@ DEGRAUS = [("Para começar ou aperfeiçoar", "1", "Cursos de menos de 160 horas"
            ("Curso técnico", "3", "Nível médio, com nome do catálogo do MEC"),
            ("Duração não informada", "", "A página da instituição não informa a carga horária")]
 # o que ajuda quem trabalha em qualquer área (bloco «Para se destacar»)
-LATERAIS = ["Vendas, atendimento e comércio", "Empreendedorismo e pequenos negócios", "Finanças, contabilidade e crédito",
-            "Informática básica e escritório digital", "Design, fotografia e comunicação"]
+# «Para se destacar»: para cada área, as áreas laterais da mais útil para a menos útil (regra M37 (9), aprovada pelo
+# responsável em 24/12/2026). Critério, por esta ordem de peso: (1) o que a profissão exige por lei (NRs do Ministério
+# do Trabalho, Anvisa); (2) como as pessoas trabalham na área (por conta própria: negócio, vendas e dinheiro primeiro;
+# com carteira: informática e atendimento primeiro); (3) a formação complementar do Catálogo Nacional de Cursos
+# Técnicos (MEC) e as competências pessoais da CBO. A fonte de cada lista está no segundo elemento.
+V, EMP, FIN, INF, DES = ("Vendas, atendimento e comércio", "Empreendedorismo e pequenos negócios",
+                         "Finanças, contabilidade e crédito", "Informática básica e escritório digital",
+                         "Design, fotografia e comunicação")
+SEG, ADM, SAU, EDU = ("Segurança do trabalho e vigilância", "Administração e escritório", "Saúde e cuidado de pessoas",
+                      "Educação e trabalho social")
+LATERAIS_POR_AREA = {
+    "Beleza e estética": ([EMP, V, FIN, DES], "trabalho por conta própria (salão, atendimento em casa)"),
+    "Saúde e cuidado de pessoas": ([SEG, EDU, INF, ADM], "NR-32 (segurança em serviços de saúde); CBO de cuidadores"),
+    "Meio ambiente": ([SEG, INF, "Agricultura e pecuária", ADM], "CNCT, eixo Ambiente e Saúde"),
+    "Eletricidade e energia": ([SEG, "Eletrônica e automação", EMP, INF], "NR-10 (eletricidade); muitos autônomos"),
+    "Mecânica e manutenção": ([SEG, "Eletricidade e energia", EMP, INF], "NR-12 (máquinas); oficinas próprias"),
+    "Eletrônica e automação": ([SEG, "Eletricidade e energia", "Programação, dados e sistemas", INF], "NR-10 e NR-12; CNCT"),
+    "Educação e trabalho social": ([INF, SAU, "Música, artes e cultura", ADM], "CBO de educadores sociais"),
+    "Administração e escritório": ([INF, FIN, "Recursos humanos", V], "CNCT, eixo Gestão e Negócios; trabalho com carteira"),
+    "Vendas, atendimento e comércio": ([INF, DES, FIN, EMP], "CBO de vendedores; CNCT"),
+    "Empreendedorismo e pequenos negócios": ([FIN, V, DES, INF], "trabalho por conta própria"),
+    "Finanças, contabilidade e crédito": ([INF, ADM, EMP, V], "CNCT, eixo Gestão e Negócios"),
+    "Logística e estoque": ([INF, "Transporte e condução", SEG, ADM], "NR-11 (movimentação de cargas); trabalho com carteira"),
+    "Recursos humanos": ([ADM, INF, EDU, FIN], "CNCT, eixo Gestão e Negócios"),
+    "Informática básica e escritório digital": ([ADM, "Programação, dados e sistemas", V, DES], "trabalho com carteira; CNCT"),
+    "Programação, dados e sistemas": ([DES, "Redes, suporte e manutenção de computadores", EMP, ADM], "CNCT, eixo Informação e Comunicação"),
+    "Redes, suporte e manutenção de computadores": (["Programação, dados e sistemas", "Eletrônica e automação", V, EMP], "CNCT; muitos autônomos"),
+    "Construção civil e reformas": ([SEG, "Eletricidade e energia", EMP, FIN], "NR-18 (obras) e NR-35 (altura); muitos autônomos"),
+    "Transporte e condução": ([SEG, "Logística e estoque", "Mecânica e manutenção", V], "CTB e NRs; CBO de motoristas"),
+    "Panificação, confeitaria e alimentos": ([EMP, V, FIN, DES], "Anvisa (boas práticas); trabalho por conta própria"),
+    "Artesanato": ([EMP, V, DES, FIN], "trabalho por conta própria"),
+    "Design, fotografia e comunicação": ([INF, EMP, V, "Música, artes e cultura"], "trabalho por conta própria; CNCT"),
+    "Música, artes e cultura": ([EMP, DES, EDU, FIN], "trabalho por conta própria"),
+    "Costura e moda": ([EMP, V, FIN, DES], "trabalho por conta própria (costura em casa)"),
+    "Indústria e produção": ([SEG, "Mecânica e manutenção", "Logística e estoque", INF], "NR-12 (máquinas); trabalho com carteira"),
+    "Jardinagem e paisagismo": ([EMP, "Agricultura e pecuária", SEG, V], "trabalho por conta própria; NR-31"),
+    "Cuidados com animais": ([EMP, V, FIN, "Agricultura e pecuária"], "trabalho por conta própria (banho e tosa)"),
+    "Agricultura e pecuária": ([EMP, FIN, SEG, "Mecânica e manutenção"], "NR-31 (trabalho rural); agricultura familiar"),
+    "Pesca e aquicultura": ([EMP, SEG, "Panificação, confeitaria e alimentos", FIN], "NR-30 e NR-31; pesca artesanal"),
+    "Mineração": ([SEG, "Mecânica e manutenção", "Eletricidade e energia", "Meio ambiente"], "NR-22 (mineração)"),
+    "Segurança do trabalho e vigilância": ([SAU, INF, ADM, "Transporte e condução"], "CBO de vigilantes (primeiros socorros)"),
+    "Cozinha, gastronomia e bar": (["Panificação, confeitaria e alimentos", EMP, V, FIN], "Anvisa (boas práticas); CNCT"),
+    "Turismo, hotelaria e eventos": ([V, "Cozinha, gastronomia e bar", INF, DES], "CNCT, eixo Turismo, Hospitalidade e Lazer"),
+}
+LATERAIS = sorted({x for v, _ in LATERAIS_POR_AREA.values() for x in v})
+# o que cada área lateral ensina, para a frase do bloco
+FRASE_LATERAL = {
+    V: "atender bem e vender", EMP: "ter o próprio negócio", FIN: "cuidar do dinheiro", INF: "usar o computador",
+    DES: "divulgar o trabalho", SEG: "trabalhar com segurança", ADM: "organizar o trabalho",
+    SAU: "cuidar de pessoas e dar os primeiros socorros", EDU: "ensinar e lidar com pessoas",
+    "Agricultura e pecuária": "cuidar da terra e dos animais", "Eletrônica e automação": "lidar com equipamentos eletrônicos",
+    "Eletricidade e energia": "fazer instalações elétricas", "Mecânica e manutenção": "consertar máquinas",
+    "Música, artes e cultura": "trabalhar com arte", "Recursos humanos": "lidar com equipes",
+    "Programação, dados e sistemas": "programar", "Redes, suporte e manutenção de computadores": "cuidar de computadores e redes",
+    "Transporte e condução": "transportar pessoas e cargas", "Logística e estoque": "controlar estoque e entregas",
+    "Panificação, confeitaria e alimentos": "preparar e vender alimentos", "Meio ambiente": "cuidar do meio ambiente",
+    "Cozinha, gastronomia e bar": "cozinhar",
+}
+SEG_TRABALHO = re.compile(r"seguran[cç]a (do|no) trabalho|\bNR[- ]?\d|preven[cç]|primeiros socorros|\bEPI|acidente|"
+                          r"brigad|inc[eê]ndio|sa[uú]de e seguran", re.I)
+BASICO = re.compile(r"b[aá]sic|introdu|inicia|fundamentos|primeiros passos|essencia", re.I)
+
+
+def ordenar_laterais(lista, laterais, areas, n):
+    """Um curso de cada área lateral, na ordem da área, antes de repetir alguma; dentro da mesma área lateral,
+    certificado gratuito primeiro, depois os de nível básico, depois os mais curtos (regra M37 (9))."""
+    import classificar_areas as ca
+    grupos = {l: [] for l in laterais}
+    for c in lista:
+        meus = assuntos_do(c, areas)
+        for l in laterais:
+            if l in meus:
+                # a área «Segurança do trabalho e vigilância» junta vigilante e segurança do trabalho; como lateral
+                # só conta a segurança do trabalho (NRs, prevenção, primeiros socorros)
+                if l == SEG and not SEG_TRABALHO.search(c.get("titulo") or ""):
+                    continue
+                grupos[l].append(c)
+                break
+    for l in grupos:
+        grupos[l].sort(key=lambda c: (c.get("certificado") != "gratuito", not BASICO.search(c.get("titulo") or ""),
+                                      ca.horas(c.get("duracao")) or 999, (c.get("titulo") or "").lower()))
+    vistos, out = set(), []
+    while len(out) < n and any(grupos.values()):
+        for l in laterais:
+            while grupos[l]:
+                c = grupos[l].pop(0)
+                k = re.sub(r"\W+", " ", (c.get("titulo") or "").lower()).strip()[:30]
+                if k in vistos:
+                    continue
+                vistos.add(k)
+                out.append(c)
+                break
+            if len(out) >= n:
+                break
+    return out
 FORA = "Não é formação profissional"
 
 
@@ -112,6 +205,11 @@ def melhores_online(lista, n=MAX_ONLINE):
     return out
 
 
+def frase_laterais(laterais):
+    f = [FRASE_LATERAL[l] for l in laterais[:3] if l in FRASE_LATERAL]
+    return ", ".join(f[:-1]) + " e " + f[-1] if len(f) > 1 else (f[0] if f else "")
+
+
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "paginas_areas.json")
 
 
@@ -159,10 +257,11 @@ def gerar(cursos, areas, cfg, montar, docs):
              'Estudar de Graça, não da instituição. Antes de se inscrever, confira os requisitos na página oficial.</p>\n')
 
     def destacar(a, uf, cidade, ja):
+        laterais = LATERAIS_POR_AREA.get(a, ([V, EMP, FIN, INF], ""))[0]
         lat_pres = [c for c in presenciais if c.get("local") == uf and id(c) not in ja and not janela.so_por_abrir(c, hoje)
-                    and set(assuntos_do(c, areas)) & set(LATERAIS) and a not in assuntos_do(c, areas)
+                    and set(assuntos_do(c, areas)) & set(laterais) and a not in assuntos_do(c, areas)
                     and (not cidade or cidade in (pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c)))]
-        lat_on = [c for c in online if set(assuntos_do(c, areas)) & set(LATERAIS) and a not in assuntos_do(c, areas)
+        lat_on = [c for c in online if set(assuntos_do(c, areas)) & set(laterais) and a not in assuntos_do(c, areas)
                   and c.get("certificado") == "gratuito" and not janela.so_por_abrir(c, hoje)]
         if not lat_pres and not lat_on:
             return ""
@@ -172,11 +271,11 @@ def gerar(cursos, areas, cfg, montar, docs):
         # escada chega até a estrela, tracejada (estilo.css)
         out = ('<section class="degrau destacar">\n<h2><span class="degrau-num degrau-estrela" aria-hidden="true"></span> '
                f"Para se destacar na área</h2>\n<p>Cursos de outras áreas que ajudam quem trabalha com "
-               f"{e(a.lower())}: atender bem, vender, divulgar e cuidar do dinheiro do próprio negócio.</p>\n")
+               f"{e(a.lower())}: {e(frase_laterais(laterais))}.</p>\n")
         if lat_pres:
-            out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in melhores_online(lat_pres, 4))
+            out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in ordenar_laterais(lat_pres, laterais, areas, 4))
         if lat_on:
-            out += "<h3>On-line, de qualquer lugar</h3>\n" + ul(item(c, hoje, "online") for c in melhores_online(lat_on, 3))
+            out += "<h3>On-line, de qualquer lugar</h3>\n" + ul(item(c, hoje, "online") for c in ordenar_laterais(lat_on, laterais, areas, 3))
         return out + "</section>\n"
 
     def bloco_online(a):

@@ -132,7 +132,8 @@ Cursos:
 Responda só com JSON entre <json></json>: [{{"id": "...", "assunto": "...", "area": "...", "pagina": false, "duvida": false}}]"""
 
 TECNICO = re.compile(r"^\s*(curso\s+)?t[ée]cnico\s+(em|de)\b|\bcurso\s+t[ée]cnico\b|\bt[ée]cnico\s+de\s+n[íi]vel\s+m[ée]dio\b"
-                     r"|\bt[ée]cnico\s+(integrado|concomitante|subsequente)\b|\bhabilita[çc][ãa]o\s+t[ée]cnica\b", re.I)
+                     r"|\bt[ée]cnico\s+(integrado|concomitante|subsequente)\b|\bhabilita[çc][ãa]o\s+t[ée]cnica\b"
+                     r"|\bensino\s+m[ée]dio\s+t[ée]cnico\b|\bt[ée]cnico\b.*\bintegrado\s+ao\s+ensino\s+m[ée]dio\b", re.I)
 NAO_TECNICO = re.compile(r"\bt[ée]cnicas?\b", re.I)
 
 

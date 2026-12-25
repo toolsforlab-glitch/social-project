@@ -40,37 +40,54 @@ SEG, ADM, SAU, EDU = ("Segurança do trabalho e vigilância", "Administração e
                       "Educação e trabalho social")
 LATERAIS_POR_AREA = {
     "Beleza e estética": ([EMP, V, FIN, DES], "trabalho por conta própria (salão, atendimento em casa)"),
-    "Saúde e cuidado de pessoas": ([SEG, EDU, INF, ADM], "NR-32 (segurança em serviços de saúde); CBO de cuidadores"),
+    "Saúde e cuidado de pessoas": (["Segurança do trabalho e vigilância", "Informática básica e escritório digital", "Administração e escritório", "Educação e trabalho social"],
+        "ChatGPT, 25/12/2026: NR-32, item 32.1, para serviços de saúde, com aplicação conforme o ambiente de trabalho: | CNCT, Técnico em Cu"),
     "Meio ambiente": ([SEG, INF, "Agricultura e pecuária", ADM], "CNCT, eixo Ambiente e Saúde"),
-    "Eletricidade e energia": ([SEG, "Eletrônica e automação", EMP, INF], "NR-10 (eletricidade); muitos autônomos"),
+    "Eletricidade e energia": (["Segurança do trabalho e vigilância", "Empreendedorismo e pequenos negócios", "Eletrônica e automação", "Informática básica e escritório digital"],
+        "ChatGPT, 25/12/2026: NR-10, instalações e serviços em eletricidade: | CNCT, Técnico em Eletrotécnica, perfil de projeto e execução "),
     "Mecânica e manutenção": ([SEG, "Eletricidade e energia", EMP, INF], "NR-12 (máquinas); oficinas próprias"),
     "Eletrônica e automação": ([SEG, "Eletricidade e energia", "Programação, dados e sistemas", INF], "NR-10 e NR-12; CNCT"),
-    "Educação e trabalho social": ([INF, SAU, "Música, artes e cultura", ADM], "CBO de educadores sociais"),
-    "Administração e escritório": ([INF, FIN, "Recursos humanos", V], "CNCT, eixo Gestão e Negócios; trabalho com carteira"),
+    "Educação e trabalho social": (["Saúde e cuidado de pessoas", "Informática básica e escritório digital", "Administração e escritório", "Música, artes e cultura"],
+        "ChatGPT, 25/12/2026: Lei 13.722/2018, art. 1º, para os estabelecimentos abrangidos: | CBO 5153-05, Educador Social"),
+    "Administração e escritório": (["Informática básica e escritório digital", "Vendas, atendimento e comércio", "Finanças, contabilidade e crédito", "Recursos humanos"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Administração e Técnico em Secretariado, perfis de rotinas administrativas, documentos e aten"),
     "Vendas, atendimento e comércio": ([INF, DES, FIN, EMP], "CBO de vendedores; CNCT"),
     "Empreendedorismo e pequenos negócios": ([FIN, V, DES, INF], "trabalho por conta própria"),
     "Finanças, contabilidade e crédito": ([INF, ADM, EMP, V], "CNCT, eixo Gestão e Negócios"),
-    "Logística e estoque": ([INF, "Transporte e condução", SEG, ADM], "NR-11 (movimentação de cargas); trabalho com carteira"),
-    "Recursos humanos": ([ADM, INF, EDU, FIN], "CNCT, eixo Gestão e Negócios"),
-    "Informática básica e escritório digital": ([ADM, "Programação, dados e sistemas", V, DES], "trabalho com carteira; CNCT"),
-    "Programação, dados e sistemas": ([DES, "Redes, suporte e manutenção de computadores", EMP, ADM], "CNCT, eixo Informação e Comunicação"),
-    "Redes, suporte e manutenção de computadores": (["Programação, dados e sistemas", "Eletrônica e automação", V, EMP], "CNCT; muitos autônomos"),
+    "Logística e estoque": (["Segurança do trabalho e vigilância", "Informática básica e escritório digital", "Transporte e condução", "Administração e escritório"],
+        "ChatGPT, 25/12/2026: NR-11, transporte, movimentação, armazenagem e manuseio de materiais, inclusive treinamento específico para op"),
+    "Recursos humanos": (["Informática básica e escritório digital", "Administração e escritório", "Finanças, contabilidade e crédito", "Educação e trabalho social"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Recursos Humanos, perfis de rotinas de pessoal e desenvolvimento de pessoas"),
+    "Informática básica e escritório digital": (["Administração e escritório", "Vendas, atendimento e comércio", "Design, fotografia e comunicação", "Programação, dados e sistemas"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Administração e Técnico em Secretariado, perfis de documentação e atendimento"),
+    "Programação, dados e sistemas": (["Redes, suporte e manutenção de computadores", "Design, fotografia e comunicação", "Administração e escritório", "Empreendedorismo e pequenos negócios"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Desenvolvimento de Sistemas, Técnico em Informática para Internet e Técnico em Redes de Compu"),
+    "Redes, suporte e manutenção de computadores": (["Vendas, atendimento e comércio", "Eletrônica e automação", "Programação, dados e sistemas", "Empreendedorismo e pequenos negócios"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Manutenção e Suporte em Informática e Técnico em Redes de Computadores: | CBO, família 3172, "),
     "Construção civil e reformas": ([SEG, "Eletricidade e energia", EMP, FIN], "NR-18 (obras) e NR-35 (altura); muitos autônomos"),
     "Transporte e condução": ([SEG, "Logística e estoque", "Mecânica e manutenção", V], "CTB e NRs; CBO de motoristas"),
-    "Panificação, confeitaria e alimentos": ([EMP, V, FIN, DES], "Anvisa (boas práticas); trabalho por conta própria"),
+    "Panificação, confeitaria e alimentos": (["Cozinha, gastronomia e bar", "Empreendedorismo e pequenos negócios", "Vendas, atendimento e comércio", "Finanças, contabilidade e crédito"],
+        "ChatGPT, 25/12/2026: Anvisa, RDC 216/2004, item 4.6.7, para serviços de alimentação: | RDC 275/2002, boas práticas em produtores e "),
     "Artesanato": ([EMP, V, DES, FIN], "trabalho por conta própria"),
-    "Design, fotografia e comunicação": ([INF, EMP, V, "Música, artes e cultura"], "trabalho por conta própria; CNCT"),
+    "Design, fotografia e comunicação": (["Empreendedorismo e pequenos negócios", "Vendas, atendimento e comércio", "Finanças, contabilidade e crédito", "Informática básica e escritório digital"],
+        "ChatGPT, 25/12/2026: IBGE, PNAD Contínua 2024, trabalho por conta própria no setor cultural: | CNCT, perfis de Técnico em Design Gr"),
     "Música, artes e cultura": ([EMP, DES, EDU, FIN], "trabalho por conta própria"),
     "Costura e moda": ([EMP, V, FIN, DES], "trabalho por conta própria (costura em casa)"),
     "Indústria e produção": ([SEG, "Mecânica e manutenção", "Logística e estoque", INF], "NR-12 (máquinas); trabalho com carteira"),
-    "Jardinagem e paisagismo": ([EMP, "Agricultura e pecuária", SEG, V], "trabalho por conta própria; NR-31"),
-    "Cuidados com animais": ([EMP, V, FIN, "Agricultura e pecuária"], "trabalho por conta própria (banho e tosa)"),
-    "Agricultura e pecuária": ([EMP, FIN, SEG, "Mecânica e manutenção"], "NR-31 (trabalho rural); agricultura familiar"),
-    "Pesca e aquicultura": ([EMP, SEG, "Panificação, confeitaria e alimentos", FIN], "NR-30 e NR-31; pesca artesanal"),
+    "Jardinagem e paisagismo": (["Segurança do trabalho e vigilância", "Empreendedorismo e pequenos negócios", "Vendas, atendimento e comércio", "Agricultura e pecuária"],
+        "ChatGPT, 25/12/2026: A NR-31, item 31.2.1, é setorial e cabe às atividades rurais abrangidas, sem aplicação geral à jardinagem urba"),
+    "Cuidados com animais": (["Empreendedorismo e pequenos negócios", "Vendas, atendimento e comércio", "Finanças, contabilidade e crédito", "Segurança do trabalho e vigilância"],
+        "ChatGPT, 25/12/2026: CBO, família 5193, serviços veterinários, de higiene e estética de animais domésticos: | NR-6 para proteção in"),
+    "Agricultura e pecuária": (["Segurança do trabalho e vigilância", "Empreendedorismo e pequenos negócios", "Finanças, contabilidade e crédito", "Mecânica e manutenção"],
+        "ChatGPT, 25/12/2026: NR-31, itens 31.2 e 31.12: | Censo Agropecuário 2017, IBGE, agricultura familiar"),
+    "Pesca e aquicultura": (["Segurança do trabalho e vigilância", "Panificação, confeitaria e alimentos", "Empreendedorismo e pequenos negócios", "Finanças, contabilidade e crédito"],
+        "ChatGPT, 25/12/2026: NR-30, Anexo I, para o trabalho a bordo de embarcações de pesca comercial abrangidas: | NR-31, item 31.2.1, pa"),
     "Mineração": ([SEG, "Mecânica e manutenção", "Eletricidade e energia", "Meio ambiente"], "NR-22 (mineração)"),
-    "Segurança do trabalho e vigilância": ([SAU, INF, ADM, "Transporte e condução"], "CBO de vigilantes (primeiros socorros)"),
+    "Segurança do trabalho e vigilância": (["Saúde e cuidado de pessoas", "Informática básica e escritório digital", "Administração e escritório", "Recursos humanos"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Segurança do Trabalho, e CBO, família 5173: | A habilitação de vigilante segue a Lei 14.967/2"),
     "Cozinha, gastronomia e bar": (["Panificação, confeitaria e alimentos", EMP, V, FIN], "Anvisa (boas práticas); CNCT"),
-    "Turismo, hotelaria e eventos": ([V, "Cozinha, gastronomia e bar", INF, DES], "CNCT, eixo Turismo, Hospitalidade e Lazer"),
+    "Turismo, hotelaria e eventos": (["Vendas, atendimento e comércio", "Informática básica e escritório digital", "Design, fotografia e comunicação", "Cozinha, gastronomia e bar"],
+        "ChatGPT, 25/12/2026: CNCT, Técnico em Guia de Turismo, Técnico em Hospedagem e Técnico em Eventos"),
 }
 LATERAIS = sorted({x for v, _ in LATERAIS_POR_AREA.values() for x in v})
 # o que cada área lateral ensina, para a frase do bloco
@@ -94,12 +111,33 @@ PUBLICO_PROPRIO = re.compile(r"servi[cç]o p[uú]blico|setor p[uú]blico|adminis
 # dentro de cada área lateral, os temas que mais servem a quem trabalha noutra profissão vêm antes
 PREFERIDOS = {
     EMP: re.compile(r"\bMEI\b|microempreend|empreend|abrir (o |um |seu )?neg[oó]cio|pequeno neg", re.I),
-    FIN: re.compile(r"finan[cç]as (pessoais|para empreend)|fluxo de caixa|precifica|pre[cç]o de venda|custos|dinheiro|"
-                    r"controle financeiro", re.I),
-    V: re.compile(r"atendimento|vendas?\b|vender|cliente", re.I),
+    FIN: re.compile(r"fluxo de caixa|precifica|pre[cç]o|custos|controle financeiro|nota fiscal|finan[cç]as (para|do|da) "
+                    r"(empreend|neg[oó]cio|empresa)|\bMEI\b", re.I),
+    V: re.compile(r"atendimento (ao|a) (cliente|p[uú]blico)|vendas?\b|vender|t[eé]cnicas de venda", re.I),
     DES: re.compile(r"redes sociais|marketing digital|divulga|fotografia|instagram|whatsapp", re.I),
     INF: re.compile(r"inform[aá]tica b[aá]sica|computador|internet|excel|word|digital", re.I),
     SEG: re.compile(r"primeiros socorros|\bNR[- ]?\d|EPI|preven[cç]", re.I),
+}
+# laterais são complementos curtos: fora formações longas de outra profissão (auditoria do ChatGPT, 25/12/2026)
+LONGA = re.compile(r"t[eé]cnico em|integrado|proeja|\beja\b|ensino m[eé]dio|subsequente|concomitante|gradua[cç]|"
+                   r"especializa[cç]", re.I)
+# fichas que juntam vários cursos ou anunciam uma programação, não um curso
+AGREGADA = re.compile(r"^cursos (gratuitos|e oficinas|livres)|programa .* de gratuidade|^(janeiro|fevereiro|mar[cç]o|abril|"
+                      r"maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b.*\d{4}|^agenda|^programa[cç][aã]o", re.I)
+# genéricos que a auditoria achou pouco úteis: vão para o fim da fila da sua área lateral
+GENERICOS = re.compile(r"finan[cç]as pessoais|ser[aá] que sou empreendedor|engajamento do cliente|atitude empreendedora", re.I)
+# áreas laterais técnicas: o curso só entra se o tema bater com o que a lateral ensina (melhor vazio que forçado)
+TEMA_LATERAL = {
+    "Eletricidade e energia": re.compile(r"eletricista|instala[cç][aã]o el[eé]trica|instala[cç][oõ]es el[eé]tricas|NR[- ]?10|"
+                                         r"comandos el[eé]tricos|eletricidade b[aá]sica", re.I),
+    "Mecânica e manutenção": re.compile(r"manuten[cç]|mec[aâ]nic|lubrifica|soldag|hidr[aá]ulic|pneum", re.I),
+    "Meio ambiente": re.compile(r"res[ií]duo|ambient|reciclag|licenciamento|recupera[cç][aã]o de [aá]reas|[aá]gua", re.I),
+    "Agricultura e pecuária": re.compile(r"solo|plant|irriga|horta|cultivo|aduba|mudas|jardin", re.I),
+    "Eletrônica e automação": re.compile(r"eletr[oô]nic|automa[cç]|arduino|\bCLP\b|sensor", re.I),
+    "Panificação, confeitaria e alimentos": re.compile(r"boas pr[aá]ticas|manipula[cç][aã]o|manipulador|higiene|alimentos seguros|"
+                                                       r"panifica|confeit|bolo|p[aã]es", re.I),
+    "Cozinha, gastronomia e bar": re.compile(r"cozinh|boas pr[aá]ticas|manipula|gastronom|card[aá]pio|alimentos seguros", re.I),
+    "Transporte e condução": re.compile(r"condu[cç]|dire[cç][aã]o defensiva|motorista|transporte", re.I),
 }
 BASICO = re.compile(r"b[aá]sic|introdu|\binicia[cç]|fundamentos|primeiros passos|essencia", re.I)
 
@@ -112,7 +150,10 @@ def ordenar_laterais(lista, laterais, areas, n):
     for c in lista:
         # só o assunto principal: o «Assunto também» puxava cursos de outra profissão (Bartender em beleza)
         meus = [(areas.get(c.get("id")) or {}).get("assunto")]
-        if PUBLICO_PROPRIO.search(c.get("titulo") or ""):
+        tit = c.get("titulo") or ""
+        if PUBLICO_PROPRIO.search(tit) or LONGA.search(tit) or AGREGADA.search(tit):
+            continue
+        if (ca.horas(c.get("duracao")) or 0) >= 160:
             continue
         for l in laterais:
             if l in meus:
@@ -120,11 +161,14 @@ def ordenar_laterais(lista, laterais, areas, n):
                 # só conta a segurança do trabalho (NRs, prevenção, primeiros socorros)
                 if l == SEG and not SEG_TRABALHO.search(c.get("titulo") or ""):
                     continue
+                if l in TEMA_LATERAL and not TEMA_LATERAL[l].search(c.get("titulo") or ""):
+                    continue
                 grupos[l].append(c)
                 break
     for l in grupos:
         pref = PREFERIDOS.get(l)
-        grupos[l].sort(key=lambda c: (not (pref and pref.search(c.get("titulo") or "")), c.get("certificado") != "gratuito",
+        grupos[l].sort(key=lambda c: (bool(GENERICOS.search(c.get("titulo") or "")),
+                                      not (pref and pref.search(c.get("titulo") or "")), c.get("certificado") != "gratuito",
                                       not BASICO.search(c.get("titulo") or ""),
                                       ca.horas(c.get("duracao")) or 999, (c.get("titulo") or "").lower()))
     vistos, out = set(), []
@@ -223,6 +267,17 @@ def melhores_online(lista, n=MAX_ONLINE):
     return out
 
 
+def frase_dos_cartoes(cursos, areas, laterais):
+    """A frase do «Para se destacar» diz o que os cartões mostrados ensinam (auditoria do ChatGPT: a frase dizia
+    «trabalhar com segurança» e os cartões eram de finanças)."""
+    vistas = []
+    for c in cursos:
+        a = (areas.get(c.get("id")) or {}).get("assunto")
+        if a in FRASE_LATERAL and a not in vistas:
+            vistas.append(a)
+    return frase_laterais(vistas or laterais)
+
+
 def frase_laterais(laterais):
     f = [FRASE_LATERAL[l] for l in laterais[:3] if l in FRASE_LATERAL]
     return ", ".join(f[:-1]) + " e " + f[-1] if len(f) > 1 else (f[0] if f else "")
@@ -252,6 +307,9 @@ def gerar(cursos, areas, cfg, montar, docs):
     ativos = [c for c in cursos if c.get("id") in areas]
     for c in ativos:
         c["_degrau"] = (areas[c["id"]].get("degrau") or "Duração não informada")
+        # ensino médio técnico e técnico integrado são curso técnico, mesmo com o Degrau antigo da planilha
+        if ca.TECNICO.search(c.get("titulo") or "") and c["_degrau"] != "Curso técnico":
+            c["_degrau"] = "Curso técnico"
     presenciais = [c for c in ativos if not pl.online_nacional(c) and c.get("local") in estados]
     online = [c for c in ativos if pl.online_nacional(c)]
     por_area_uf, por_area_cid = {}, {}
@@ -291,7 +349,7 @@ def gerar(cursos, areas, cfg, montar, docs):
         # escada chega até a estrela, tracejada (estilo.css)
         out = ('<section class="degrau destacar">\n<h2><span class="degrau-num degrau-estrela" aria-hidden="true"></span> '
                f"Para se destacar na área</h2>\n<p>Cursos de outras áreas que ajudam quem trabalha com "
-               f"{e(a.lower())}: {e(frase_laterais(laterais))}.</p>\n")
+               f"{e(a.lower())}: {e(frase_dos_cartoes(lat_pres + lat_on, areas, laterais))}.</p>\n")
         if lat_pres:
             out += f"<h3>Presenciais{onde_txt}</h3>\n" + ul(item(c, hoje, uf) for c in lat_pres)
         if lat_on:
@@ -487,6 +545,7 @@ def sugestao_segura(x, a, areas, degrau_alvo):
 
 
 def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca):
+    import familias_cursos as fc
     """Bloco «Depois deste curso»: a escada da área com «Você está aqui» no degrau do curso e, no degrau seguinte,
     até 2 cursos abertos no estado (os da cidade da primeira turma primeiro). No curso técnico, o último degrau, mostra
     «Para se destacar». Sem duração, só o link da trilha. Curso fora das áreas profissionais e curso on-line para
@@ -530,7 +589,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
         lat = ordenar_laterais(lat, laterais, areas, 2)
         destaque = ('<div class="depois-passo destacar"><span class="degrau-num degrau-estrela" aria-hidden="true"></span>'
                     '<p class="depois-nome">Para se destacar</p><p class="meta">'
-                    f'Para {e(frase_laterais(laterais))}. On-line, com certificado gratuito:</p>'
+                    f'Para {e(frase_dos_cartoes(lat, areas, laterais))}. On-line, com certificado gratuito:</p>'
                     '<ul class="depois-lista">' + "".join(sugestao(x) for x in lat) + "</ul></div>") if lat else ""
         if d not in ORDEM_DEGRAUS:
             bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '
@@ -556,13 +615,15 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                 if j == i + 1:
                     cls, rotulo = " proximo", "O próximo passo"
                 elif j > i + 1:
-                    rotulo = f"Para depois da {DEGRAUS[j - 1][0].lower()}"
+                    rotulo = "Para ir além"  # «Para depois da …» soava como pré-requisito (auditoria do ChatGPT)
                 else:
                     rotulo = "Para aperfeiçoar"
                 vistos, cand = {chave(c)}, []
                 todos = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
                          and not janela.so_por_abrir(x, hoje)]
-                pres = [x for x in todos if sugestao_segura(x, a, areas, nome)]
+                # mesma família de cursos pelo título (familias_cursos.py): a área do MEC é larga demais
+                pres = [x for x in todos if sugestao_segura(x, a, areas, nome)
+                        and fc.mesma_familia(c.get("titulo"), x.get("titulo"))]
                 filtrados[0] += len(todos) - len(pres)
                 pres.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []), pl.prazo_do_curso(x, hoje) or "9999"))
                 for x in pres:
@@ -570,24 +631,27 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                         vistos.add(chave(x))
                         cand.append(x)
                 if cand:
-                    na_cidade = cid0 and cid0 in (pl.cidades_do_curso(cand[0], hoje) or [])
-                    txt = e(rotulo) + (f", em {e(cid0)}:" if na_cidade else
-                                       f", em outras cidades {e(pl.de(estados[uf]))}:" if cid0 else
-                                       f" {e(pl.em(estados[uf]))}:")
+                    # o lugar no título da etapa só quando todos os cartões mostrados são dessa cidade; senão, cada
+                    # cartão diz a sua (auditoria do ChatGPT: «em Araranguá» com um cartão de outra cidade)
+                    todos_na_cidade = cid0 and all(cid0 in (pl.cidades_do_curso(x, hoje) or []) for x in cand[:2])
+                    txt = e(rotulo) + (f", em {e(cid0)}:" if todos_na_cidade else ":")
                     extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     if len(cand) > 2:
                         extra += f'<p class="meta"><a href="{trilha}">Ver os {len(cand)} cursos desta etapa</a></p>'
                 else:
                     on = [x for x in online if sugestao_segura(x, a, areas, nome) and x.get("_degrau") == nome
                           and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")
-                          and chave(x) != chave(c)][:2]
-                    txt = (f"{e(rotulo)}. " if j == i + 1 else "") + \
-                          f"Nenhum curso presencial aberto nesta etapa {e(pl.em(estados[uf]))} agora."
+                          and chave(x) != chave(c) and fc.mesma_familia(c.get("titulo"), x.get("titulo"))][:2]
+                    # sem «O próximo passo» antes de uma etapa vazia; «no estado de …» para não confundir com a capital
+                    txt = f"Nenhum curso presencial aberto nesta etapa no estado {e(pl.de(estados[uf]))} agora."
                     if on:
                         txt += " On-line, de qualquer lugar:"
                         extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
                 if extra:
                     cls += " com-cursos"
+                    if nome == "Curso técnico":
+                        extra += ('<p class="meta">Confira os requisitos de cada curso técnico: costumam pedir uma '
+                                  'escolaridade mínima.</p>')
                 passos.append(f'<div class="depois-passo{cls}"><span class="degrau-num">{num}</span><p class="depois-nome">'
                               f'{e(nome)}</p><p class="meta">{txt}</p>{extra}</div>')
             if destaque:

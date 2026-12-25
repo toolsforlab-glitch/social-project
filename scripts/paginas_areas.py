@@ -526,54 +526,54 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
             i = ORDEM_DEGRAUS.index(d)
 
             passos = []
+            chave = lambda x: re.sub(r"\W+", " ", (x.get("titulo") or "").lower()).strip()
             for j, (nome, num, sub) in enumerate(DEGRAUS[:3]):
-                cls, extra, txt = "", "", e(sub) + "."
+                # Uma regra para todas as etapas que não são a do curso (revisão de 25/12/2026, pedido do
+                # responsável): até 2 cartões de cursos presenciais abertos no estado, os da cidade da primeira turma
+                # primeiro, sem repetir este curso nem títulos; «Ver os N» quando há mais; sem presenciais, até 2
+                # on-line da mesma etapa; sem nenhum, a frase diz isso. Bolinha azul-escura = há cartões (ou é a etapa
+                # do próprio curso); cinza = nenhum curso.
+                cls, extra = "", ""
                 if j == i:
-                    cls, txt = " aqui", e(sub) + ", como este."
-                    nome_h = f'{e(nome)} <span class="aqui-tag">Você está aqui</span>'
-                else:
-                    nome_h = e(nome)
-                if j > i + 1:
-                    # degraus depois do próximo: quantos há, com um exemplo (pedido do responsável, 25/12/2026)
-                    mais = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome
-                            and not janela.so_por_abrir(x, hoje)]
-                    na_cid = [x for x in mais if cid0 and cid0 in (pl.cidades_do_curso(x, hoje) or [])]
-                    base, onde_m = (na_cid, f"em {cid0}") if na_cid else (mais, pl.em(estados[uf]))
-                    if base:
-                        # em cartões, como o próximo passo (pedido do responsável, 25/12/2026)
-                        base.sort(key=lambda x: pl.prazo_do_curso(x, hoje) or "9999")
-                        n = len(base)
-                        txt = f"Para depois da {e(DEGRAUS[j - 1][0].lower())}, {e(onde_m)}:"
-                        extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in base[:2]) + "</ul>"
-                        if n > 2:
-                            extra += f'<p class="meta"><a href="{trilha}">Ver os {n} cursos desta etapa</a></p>'
-
-                    else:
-                        txt = f"Nenhum curso aberto nesta etapa {e(pl.em(estados[uf]))} agora."
+                    passos.append(f'<div class="depois-passo aqui com-cursos"><span class="degrau-num">{num}</span>'
+                                  f'<p class="depois-nome">{e(nome)} <span class="aqui-tag">Você está aqui</span></p>'
+                                  f'<p class="meta">{e(sub)}, como este.</p></div>')
+                    continue
                 if j == i + 1:
-                    cls = " proximo"
-                    cand = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
-                            and not janela.so_por_abrir(x, hoje)]
-                    cand.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []),
-                                             pl.prazo_do_curso(x, hoje) or "9999"))
-                    if cand:
-                        na_cidade = cid0 and cid0 in (pl.cidades_do_curso(cand[0], hoje) or [])
-                        txt = "O próximo passo" + (f", em {e(cid0)}:" if na_cidade else
-                                                  f", em outras cidades {e(pl.de(estados[uf]))}:" if cid0 else
-                                                  f" {e(pl.em(estados[uf]))}:")
-                        extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
-                    else:
-                        on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome
-                              and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")][:2]
-                        txt = f"O próximo passo. Nenhum curso presencial aberto nesta etapa {e(pl.em(estados[uf]))} agora."
-                        if on:
-                            txt += " On-line, de qualquer lugar:"
-                            extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
-                # bolinha azul-escura = etapa com cursos (ou a do próprio curso); cinza = sem cursos agora
-                if j == i or "depois-lista" in extra:
+                    cls, rotulo = " proximo", "O próximo passo"
+                elif j > i + 1:
+                    rotulo = f"Para depois da {DEGRAUS[j - 1][0].lower()}"
+                else:
+                    rotulo = "Para aperfeiçoar"
+                vistos, cand = {chave(c)}, []
+                pres = [x for x in por_area_uf.get((a, uf), []) if x.get("_degrau") == nome and x is not c
+                        and not janela.so_por_abrir(x, hoje)]
+                pres.sort(key=lambda x: (cid0 not in (pl.cidades_do_curso(x, hoje) or []), pl.prazo_do_curso(x, hoje) or "9999"))
+                for x in pres:
+                    if chave(x) not in vistos:
+                        vistos.add(chave(x))
+                        cand.append(x)
+                if cand:
+                    na_cidade = cid0 and cid0 in (pl.cidades_do_curso(cand[0], hoje) or [])
+                    txt = e(rotulo) + (f", em {e(cid0)}:" if na_cidade else
+                                       f", em outras cidades {e(pl.de(estados[uf]))}:" if cid0 else
+                                       f" {e(pl.em(estados[uf]))}:")
+                    extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
+                    if len(cand) > 2:
+                        extra += f'<p class="meta"><a href="{trilha}">Ver os {len(cand)} cursos desta etapa</a></p>'
+                else:
+                    on = [x for x in online if a in assuntos_do(x, areas) and x.get("_degrau") == nome
+                          and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")
+                          and chave(x) != chave(c)][:2]
+                    txt = (f"{e(rotulo)}. " if j == i + 1 else "") + \
+                          f"Nenhum curso presencial aberto nesta etapa {e(pl.em(estados[uf]))} agora."
+                    if on:
+                        txt += " On-line, de qualquer lugar:"
+                        extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in on) + "</ul>"
+                if extra:
                     cls += " com-cursos"
                 passos.append(f'<div class="depois-passo{cls}"><span class="degrau-num">{num}</span><p class="depois-nome">'
-                              f'{nome_h}</p><p class="meta">{txt}</p>{extra}</div>')
+                              f'{e(nome)}</p><p class="meta">{txt}</p>{extra}</div>')
             if destaque:
                 passos.append(destaque)
             bloco = (f'<section class="depois-curso"><h2>Depois deste curso</h2>\n<p>Este curso faz parte da trilha de '

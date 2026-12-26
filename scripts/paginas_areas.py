@@ -126,8 +126,12 @@ PREFERIDOS = {
 LONGA = re.compile(r"t[eé]cnico em|integrado|proeja|\beja\b|ensino m[eé]dio|subsequente|concomitante|gradua[cç]|"
                    r"especializa[cç]", re.I)
 # fichas que juntam vários cursos ou anunciam uma programação, não um curso
-AGREGADA = re.compile(r"^cursos (gratuitos|e oficinas|livres)|programa .* de gratuidade|^(janeiro|fevereiro|mar[cç]o|abril|"
-                      r"maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b.*\d{4}|^agenda|^programa[cç][aã]o", re.I)
+# 26/12/2026 (auditoria): «^programação» tirava os cursos de programação (Python, Java…); agora só a agenda
+# («Programação de cursos…»). Qualquer título que começa por «Cursos» é uma ficha de vários cursos.
+AGREGADA = re.compile(r"^cursos\b|programa .* de gratuidade|^(janeiro|fevereiro|mar[cç]o|abril|"
+                      r"maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b.*\d{4}|^agenda|"
+                      r"^programa[cç][aã]o\s+(de|do|da)\s+(cursos|oficinas|atividades|eventos|janeiro|fevereiro|mar[cç]o|"
+                      r"abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)", re.I)
 # genéricos que a auditoria achou pouco úteis: vão para o fim da fila da sua área lateral
 GENERICOS = re.compile(r"finan[cç]as pessoais|ser[aá] que sou empreendedor|engajamento do cliente|atitude empreendedora", re.I)
 # áreas laterais técnicas: o curso só entra se o tema bater com o que a lateral ensina (melhor vazio que forçado)
@@ -218,34 +222,50 @@ def item(c, hoje, onde):
 def item_longe(km, cidade_curso, base_cidade, c, hoje, uf, por_terra=True):
     pagina = pl.FICHEIRO_CURSO.get(c.get("id"))
     p = pl.prazo_do_curso(c, hoje)
-    factos = [x for x in [str(c.get("duracao") or ""), f"Inscrições até {pl.data_br(p)}" if p else "Inscrições abertas"] if x]
+    factos = [x for x in [str(c.get("duracao") or ""), pl.rotulo_inscricao(c, p)] if x]
     nome = f'<a href="{pagina}">{e(c.get("titulo"))}</a>' if pagina else e(c.get("titulo"))
-    return (f'<li class="curso"><h3>{nome}</h3>\n<p class="meta"><strong>Em {e(cidade_curso)}, a {round(km)} km de '
-            f'{e(base_cidade)}</strong></p>\n<p class="meta">{e(c.get("entidade"))} · {e(" · ".join(factos))}</p></li>')
+    return (f'<li class="curso"><h3>{nome}</h3>\n<p class="meta"><strong>{e(pl.onde_e_distancia(cidade_curso, km, base_cidade))}'
+            f'</strong></p>\n<p class="meta">{e(c.get("entidade"))} · {e(" · ".join(factos))}</p></li>')
 
 
 def bloco_degraus(lista, hoje, onde, agrupar_cidade=False, separar=False):
     """Degraus só com cursos de inscrições abertas; os que só têm turmas por abrir vão para «abrem em breve» (regra
     da auditoria automática: nenhum curso por abrir na lista de abertos)."""
+    import classificar_areas as ca
     futuros = [c for c in lista if janela.so_por_abrir(c, hoje)]
     lista = [c for c in lista if not janela.so_por_abrir(c, hoje)]
+    # fichas que juntam vários cursos (Fundação Paulistana, «Cursos técnicos a distância…») não são um degrau: saem
+    # das etapas e ficam numa linha no fim (pedido do responsável, 26/12/2026, depois da auditoria do ChatGPT)
+    agregadas = [c for c in lista if AGREGADA.search(c.get("titulo") or "")]
+    lista = [c for c in lista if not AGREGADA.search(c.get("titulo") or "")]
     partes = []
     por_degrau = {}
     for c in lista:
         por_degrau.setdefault(c["_degrau"], []).append(c)
+    # as três etapas vazias: uma frase só, para as alternativas subirem (auditoria de 26/12/2026)
+    todas_vazias = not any(por_degrau.get(nome) for nome, num, _ in DEGRAUS if num)
+    if todas_vazias:
+        partes.append('<p class="meta etapas-vazias">Nenhum curso nas etapas, do curso curto ao técnico, com inscrições '
+                      'abertas agora.</p>\n')
     for nome, num, sub in DEGRAUS:
         v = por_degrau.get(nome, [])
         # cada etapa numa seção; as três ligadas por uma linha vertical, como uma escada (pedido do responsável,
         # 24/12/2026: a borda do último curso colava no título da etapa seguinte e parecia uma régua solta)
         rotulo = (f'<span class="degrau-num">{num}</span> ' if num else "") + e(nome)
+        ancora = f' id="etapa-{num or "sem-duracao"}"'
         if not v:
-            if num:
-                partes.append(f'<section class="degrau etapa-vazia"><h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. '
+            if num and not todas_vazias:
+                partes.append(f'<section class="degrau etapa-vazia"{ancora}><h3>{rotulo}</h3>\n<p class="meta">{e(sub)}. '
                               f'Nenhum curso nesta etapa agora.</p></section>\n')
             continue
-        v = sorted(v, key=lambda c: (pl.prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))
+        # do mais curto ao mais longo também dentro da etapa (auditoria de 26/12/2026: Corte Masculino, 60 h, vinha
+        # antes de Design de Sobrancelhas, 40 h); sem carga horária, no fim da etapa
+        v = sorted(v, key=lambda c: (ca.horas(c.get("duracao")) or 99999, pl.prazo_do_curso(c, hoje) or "9999",
+                                     (c.get("titulo") or "").lower()))
         classe = "degrau" if num else "degrau sem-num"
-        partes.append(f'<section class="{classe}"><h3>{rotulo} ({len(v)})</h3>\n<p class="meta">{e(sub)}.</p>\n')
+        nota_datas = (" Inclui curso curto pelo período informado, sem carga horária publicada."
+                      if num == "1" and any(ca.horas(c.get("duracao")) is None for c in v) else "")
+        partes.append(f'<section class="{classe}"{ancora}><h3>{rotulo} ({len(v)})</h3>\n<p class="meta">{e(sub)}.{nota_datas}</p>\n')
         if not agrupar_cidade or len(v) <= 10:
             partes.append(ul(item(c, hoje, onde) for c in v) + "</section>\n")
             continue
@@ -259,10 +279,18 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False, separar=False):
                 partes.append(f"<details><summary>Ver mais {len(g) - POR_CIDADE} cursos em {e(cid)}</summary>\n"
                               + ul(item(c, hoje, onde) for c in g[POR_CIDADE:]) + "</details>\n")
         partes.append("</section>\n")
+    fim = ""
+    if agregadas:
+        def lig(c):
+            pag = pl.FICHEIRO_CURSO.get(c.get("id"))
+            return f'<li><a href="{pag}">{e(c.get("titulo"))}</a></li>' if pag else f"<li>{e(c.get('titulo'))}</li>"
+        fim = ('<section class="programas"><h2>Programas com várias ofertas nesta área</h2>\n'
+               '<p class="meta">Cada um reúne vários cursos: na página, veja quais estão abertos.</p>\n'
+               f'<ul>{"".join(lig(c) for c in agregadas)}</ul></section>\n')
     # separar=True devolve (etapas, «abrem em breve»): a página põe o «abrem em breve» por último (M37, ordem)
     if separar:
-        return "".join(partes), pl.secao_em_breve(futuros, onde)
-    return "".join(partes) + pl.secao_em_breve(futuros, onde)
+        return "".join(partes), pl.secao_em_breve(futuros, onde) + fim
+    return "".join(partes) + pl.secao_em_breve(futuros, onde) + fim
 
 
 def melhores_online(lista, n=MAX_ONLINE):
@@ -496,7 +524,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                 if outras:
                     vista = [x for x in outras if x[0] <= RAIO_VISTA] or outras[:3]
                     resto = outras[len(vista):]
-                    corpo += (f"<h2 id=\"perto\">Em outras cidades {e(pl.de(estados[uf]))}, da mais perto à mais longe</h2>\n"
+                    lugares = "regiões" if uf == "BR-DF" else "cidades"  # o DF não tem municípios (auditoria 26/12)
+                    corpo += (f"<h2 id=\"perto\">Em outras {lugares} {e(pl.de(estados[uf]))}, da mais perto à mais longe</h2>\n"
                               f'<p class="meta">Distâncias em linha reta a partir de {e(cidade)}: o caminho de verdade, '
                               f'por estrada ou de barco, costuma ser maior.</p>\n'
                               + ul(item_longe(km, c2, cidade, c, hoje, uf) for km, c2, c in vista[:12]))
@@ -696,7 +725,7 @@ def inserir_nos_estados(docs, por_area_uf, estados, hoje, ca):
         with open(caminho, encoding="utf-8") as f:
             texto = f.read()
         texto = re.sub(r'<section class="por-area">.*?</section>\n', "", texto, flags=re.S)
-        if MARCA_CIDADE not in texto:
+        if MARCA_CIDADE not in texto and "</h1>" not in texto:
             continue
         areas_uf.sort(key=lambda x: (-x[1], x[0]))
         def li(a, n):
@@ -713,7 +742,12 @@ def inserir_nos_estados(docs, por_area_uf, estados, hoje, ca):
             bloco += (f'<details><summary>Ver mais {len(resto)} área{"s" if len(resto) > 1 else ""}</summary>\n'
                       f'<ul class="areas-lista">\n{"".join(li(a, n) for a, n in resto)}</ul></details>\n')
         bloco += "</section>\n"
-        texto = texto.replace(MARCA_CIDADE, bloco + MARCA_CIDADE, 1)
+        # logo depois do título (pedido do responsável, 26/12/2026): o parágrafo longo com as cidades empurrava o
+        # bloco para baixo da primeira tela no celular
+        if re.search(r"</h1>\s*", texto):
+            texto = re.sub(r"(</h1>\s*)", lambda m: m.group(1) + bloco, texto, count=1)
+        else:
+            texto = texto.replace(MARCA_CIDADE, bloco + MARCA_CIDADE, 1)
         with open(caminho, "w", encoding="utf-8") as f:
             f.write(texto)
         feitas += 1
@@ -792,7 +826,8 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
             if centro and not pl.online_nacional(x) and cid0 not in cid:
                 p_ = perto(x)
                 if p_:
-                    onde = f"em {p_[1]}, a {round(p_[0])} km de {cid0}"
+                    onde = pl.onde_e_distancia(p_[1], p_[0], cid0)
+                    onde = onde[:1].lower() + onde[1:]
             partes = [re.sub(r"\s*\(.*$", "", x.get("entidade") or ""), (x.get("duracao") or "").strip(), onde]
             nome = f'<a href="{pag}">{e(x.get("titulo"))}</a>' if pag else e(x.get("titulo"))
             return f'<li>{nome}<span>{e(" · ".join(p for p in partes if p))}</span></li>'
@@ -825,7 +860,9 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                 if j == i:
                     passos.append(f'<div class="depois-passo aqui com-cursos"><span class="degrau-num">{num}</span>'
                                   f'<p class="depois-nome">{e(nome)} <span class="aqui-tag">Você está aqui</span></p>'
-                                  f'<p class="meta">{e(sub)}, como este.</p></div>')
+                                  + (f'<p class="meta">Curso curto pelo período informado; a carga horária não foi publicada.</p></div>'
+                                     if num == "1" and ca.horas(c.get("duracao")) is None
+                                     else f'<p class="meta">{e(sub)}, como este.</p></div>'))
                     continue
                 if j == i + 1:
                     cls, rotulo = " proximo", "O próximo passo"
@@ -855,10 +892,12 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     # cartão diz a sua (auditoria do ChatGPT: «em Araranguá» com um cartão de outra cidade)
                     todos_na_cidade = cid0 and all(cid0 in (pl.cidades_do_curso(x, hoje) or []) for x in cand[:2])
                     txt = e(rotulo) + (f", em {e(cid0)}:" if todos_na_cidade else
-                                       f", a até {RAIO_VISTA} km de {e(cid0)} (em linha reta):" if centro else ":")
+                                       f", a até {RAIO_VISTA} km de {e(cid0)} (em linha reta; por estrada costuma ser mais):"
+                                       if centro else ":")
                     extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     if len(cand) > 2:
-                        extra += f'<p class="meta"><a href="{trilha}">Ver os {len(cand)} cursos desta etapa</a></p>'
+                        # 26/12/2026 (auditoria): «Ver os N» levava a uma página com mais cursos que N (sem os 150 km)
+                        extra += f'<p class="meta"><a href="{trilha}#etapa-{num}">Ver esta etapa na página da área</a></p>'
                 else:
                     on = [x for x in online if sugestao_segura(x, a, areas, nome) and x.get("_degrau") == nome
                           and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")

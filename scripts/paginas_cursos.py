@@ -66,6 +66,9 @@ def situacao_texto(c, hoje):
     if c.get("so_futuro") or (c.get("situacao") == "Por abrir" and c.get("abertura")) or janela.abre_depois(c, hoje):
         ab = c.get("abertura") or next((t.get("abertura") for t in c.get("turmas") or [] if t.get("abertura")), "")
         return f"Inscrições abrem em {data_br(ab)}" if ab else "Inscrições ainda não abriram"
+    import paginas_lugar as pl
+    if pl.so_lista_espera(c):  # 26/12/2026 (auditoria): a vaga depende de chamada
+        return f"Inscrição em lista de espera até {data_br(min(prazos))}" if prazos else "Inscrição em lista de espera"
     if prazos:
         return f"Inscrições abertas até {data_br(min(prazos))}"
     return "Inscrições abertas"

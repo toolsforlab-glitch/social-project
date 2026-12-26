@@ -146,7 +146,7 @@ def item_html(c, hoje, onde, cidades):
     p = prazo_do_curso(c, hoje)
     ab = janela.abre_depois(c, hoje)
     factos.append(f"Inscrições a partir de {data_br(ab)}" + (f", até {data_br(p)}" if p else "") if ab
-                  else f"Inscrições até {data_br(p)}" if p else "Inscrições abertas")
+                  else rotulo_inscricao(c, p))
     cert = c.get("certificado")
     if cert == "gratuito":
         factos.append("Certificado gratuito")
@@ -169,6 +169,29 @@ def item_html(c, hoje, onde, cidades):
 
 
 # Cidades perto (30/11/2026, decisão do responsável): numa página de cidade com menos de MIN_CURSOS_CIDADE cursos,
+def onde_e_distancia(outra, km, cidade):
+    """«Em Videira, a 44 km de Campos Novos». Sem quilômetros quando as duas cidades têm as mesmas coordenadas no
+    cadastro (as regiões do Distrito Federal têm todas as de Brasília: «a 0 km», auditoria de 26/12/2026)."""
+    if km < 1 and outra != cidade:
+        return f"Em {outra}"
+    return f"Em {outra}, a {round(km)} km de {cidade}"
+
+
+def so_lista_espera(c):
+    """A inscrição aberta é só para a lista de espera: o título diz, ou todas as turmas abertas dizem (auditoria de
+    26/12/2026: o cartão dizia «Inscrições abertas» e a ficha, «inscrição na lista de espera»)."""
+    if re.search(r"lista de espera", c.get("titulo") or "", re.I):
+        return True
+    ts = [t for t in c.get("turmas") or [] if not t.get("por_abrir")]
+    return bool(ts) and all(re.search(r"lista de espera", t.get("info") or "", re.I) for t in ts)
+
+
+def rotulo_inscricao(c, p):
+    if so_lista_espera(c):
+        return f"Lista de espera até {data_br(p)}" if p else "Inscrição em lista de espera"
+    return f"Inscrições até {data_br(p)}" if p else "Inscrições abertas"
+
+
 # uma secção à parte mostra até 6 cursos de outras cidades do mesmo estado a até 50 km em linha reta, sempre com a
 # cidade e a distância escritas e o aviso de que NÃO são na cidade da página. A contagem e o título da página só
 # contam os cursos da própria cidade. Coordenadas dos municípios do IBGE em conteudo/municipios.json.
@@ -253,9 +276,9 @@ def item_perto_html(km, outra, cidade, c, hoje, uf):
     ancora = "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))
     destino = pagina or f"cursos.html?onde={e(uf)}#{ancora}"
     titulo = f'<a href="{destino}">{e(c.get("titulo") or "")}</a>'
-    factos = [x for x in [str(c.get("duracao") or ""), f"Inscrições até {data_br(p)}" if p else "Inscrições abertas"] if x]
+    factos = [x for x in [str(c.get("duracao") or ""), rotulo_inscricao(c, p)] if x]
     return (f'<li class="curso"><h3>{titulo}</h3>\n'
-            f'<p class="meta"><strong>Em {e(outra)}, a {round(km)} km de {e(cidade)}</strong></p>\n'
+            f'<p class="meta"><strong>{e(onde_e_distancia(outra, km, cidade))}</strong></p>\n'
             f'<p class="meta">{e(c.get("entidade") or "")} · {e(" · ".join(factos))}</p></li>')
 
 

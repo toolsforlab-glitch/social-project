@@ -717,7 +717,8 @@
     var govbr = /gov\.br/i.test(conta);
     var extra = d.nota ? " " + esc(d.nota) : "";
     var umaConta = /^conta\b/i.test(conta) ? "uma " + conta : "uma conta em " + conta;
-    var precisaConta = conta && d.tipo !== "acesso" ? " Para se inscrever, é preciso entrar com " + esc(umaConta) + "." +
+    // 26/12/2026 (auditoria): se a nota da fonte já fala da conta, não repetir a frase (igual a cartao_curso.py)
+    var precisaConta = conta && d.tipo !== "acesso" && !/\bconta\b|cadastr/i.test(d.nota || "") ? " Para se inscrever, é preciso entrar com " + esc(umaConta) + "." +
       (govbr && !jaTemGuiaGovbr ? ' Veja como criar a conta e subir de nível em <a href="antes.html#govbr">Antes de se inscrever</a>.' : "") : "";
     switch (d.tipo) {
       case "curso":

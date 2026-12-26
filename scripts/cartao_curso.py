@@ -159,7 +159,9 @@ def destino_botao(d, em_turma, inscricao=""):
     conta = d.get("conta") or ""
     extra = " " + e(d["nota"]) if d.get("nota") else ""
     uma = "uma " + conta if re.match(r"conta\b", conta, re.I) else "uma conta em " + conta
-    precisa = f" Para se inscrever, é preciso entrar com {e(uma)}." if conta and d.get("tipo") != "acesso" else ""
+    # 26/12/2026 (auditoria): se a nota da fonte já fala da conta («entre ou crie conta…»), não repetir a frase
+    precisa = (f" Para se inscrever, é preciso entrar com {e(uma)}." if conta and d.get("tipo") != "acesso"
+               and not re.search(r"\bconta\b|cadastr", d.get("nota") or "", re.I) else "")
     tipo = d.get("tipo")
     if tipo == "curso":
         return ("Ver esta turma e se inscrever" if em_turma else "Ver o curso e se inscrever"), (precisa + extra).strip()

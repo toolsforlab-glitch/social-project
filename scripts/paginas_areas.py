@@ -133,7 +133,16 @@ AGREGADA = re.compile(r"^cursos\b|programa .* de gratuidade|^(janeiro|fevereiro|
                       r"^programa[cç][aã]o\s+(de|do|da)\s+(cursos|oficinas|atividades|eventos|janeiro|fevereiro|mar[cç]o|"
                       r"abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)", re.I)
 # genéricos que a auditoria achou pouco úteis: vão para o fim da fila da sua área lateral
-GENERICOS = re.compile(r"finan[cç]as pessoais|ser[aá] que sou empreendedor|engajamento do cliente|atitude empreendedora", re.I)
+# 26/12/2026 (auditoria das páginas de área): temas especializados que apareciam primeiro como complemento de outra
+# profissão (Análise de Balanços para MEI, Power BI em suporte, Visual Merchandising em escritório…) também vão para o fim
+GENERICOS = re.compile(r"finan[cç]as pessoais|ser[aá] que sou empreendedor|engajamento do cliente|atitude empreendedora|"
+                       r"an[aá]lise de balan[cç]os|visual merchandising|power bi|an[aá]lise de dados|gest[aã]o de projetos|"
+                       r"modelos de neg[oó]cio para moda|design de intera[cç][aã]o|\bux\b|contas a pagar|tesouraria|"
+                       r"planejamento e gest[aã]o empresarial|avaliando as vendas", re.I)
+# segurança do trabalho como complemento de saúde: só o que vale nos serviços de saúde (NR-32, EPI, primeiros
+# socorros), não NR-35 (altura) nem NR-33 (auditoria de 26/12/2026)
+SEG_POR_AREA = {"Saúde e cuidado de pessoas": re.compile(r"NR[- ]?(32|6)\b|primeiros socorros|biosseg|ergonom|\bEPI\b|"
+                                                          r"preven[cç][aã]o de (acidentes|infec)", re.I)}
 # áreas laterais técnicas: o curso só entra se o tema bater com o que a lateral ensina (melhor vazio que forçado)
 TEMA_LATERAL = {
     "Eletricidade e energia": re.compile(r"eletricista|instala[cç][aã]o el[eé]trica|instala[cç][oõ]es el[eé]tricas|NR[- ]?10|"
@@ -155,7 +164,7 @@ TEMA_LATERAL = {
 BASICO = re.compile(r"b[aá]sic|introdu|\binicia[cç]|fundamentos|primeiros passos|essencia", re.I)
 
 
-def ordenar_laterais(lista, laterais, areas, n):
+def ordenar_laterais(lista, laterais, areas, n, area=None):
     """Um curso de cada área lateral, na ordem da área, antes de repetir alguma; dentro da mesma área lateral,
     certificado gratuito primeiro, depois os de nível básico, depois os mais curtos (regra M37 (9))."""
     import classificar_areas as ca
@@ -173,6 +182,8 @@ def ordenar_laterais(lista, laterais, areas, n):
                 # a área «Segurança do trabalho e vigilância» junta vigilante e segurança do trabalho; como lateral
                 # só conta a segurança do trabalho (NRs, prevenção, primeiros socorros)
                 if l == SEG and not SEG_TRABALHO.search(c.get("titulo") or ""):
+                    continue
+                if l == SEG and area in SEG_POR_AREA and not SEG_POR_AREA[area].search(c.get("titulo") or ""):
                     continue
                 if l in TEMA_LATERAL and not TEMA_LATERAL[l].search(c.get("titulo") or ""):
                     continue
@@ -406,8 +417,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                     and (not cidade or cidade in (pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c)))]
         lat_on = [c for c in online if set(assuntos_do(c, areas)) & set(laterais) and a not in assuntos_do(c, areas)
                   and c.get("certificado") == "gratuito" and not janela.so_por_abrir(c, hoje)]
-        lat_pres = ordenar_laterais(lat_pres, laterais, areas, 4)
-        lat_on = ordenar_laterais(lat_on, laterais, areas, 3)
+        lat_pres = ordenar_laterais(lat_pres, laterais, areas, 4, a)
+        lat_on = ordenar_laterais(lat_on, laterais, areas, 3, a)
         if not lat_pres and not lat_on:
             return ""
         onde_txt = f" em {e(cidade)}" if cidade else (f" {e(pl.em(estados[uf]))}" if uf in estados else "")
@@ -836,7 +847,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
         laterais = LATERAIS_POR_AREA.get(a, ([V, EMP, FIN, INF], ""))[0]
         lat = [x for x in online if set(assuntos_do(x, areas)) & set(laterais) and a not in assuntos_do(x, areas)
                and x.get("certificado") == "gratuito" and not janela.so_por_abrir(x, hoje)]
-        lat = ordenar_laterais(lat, laterais, areas, 2)
+        lat = ordenar_laterais(lat, laterais, areas, 2, a)
         destaque = ('<div class="depois-passo destacar"><span class="degrau-num degrau-estrela" aria-hidden="true"></span>'
                     '<p class="depois-nome">Para se destacar</p><p class="meta">'
                     f'Para {e(frase_dos_cartoes(lat, areas, laterais))}. On-line, com certificado gratuito:</p>'

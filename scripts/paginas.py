@@ -177,6 +177,12 @@ def ler_destino(texto):
 # link sem sessão iniciada. REGRA: uma fonte nova de turmas só entra com a sua linha nesta tabela; sem ela,
 # construir_site.py avisa e o site mostra só «Ver na página oficial».
 DESTINOS_FONTES = [
+    # SENAI Amazonas (26/12/2026, auditoria, conferido no navegador): a chamada pública tem uma página; a lista dos
+    # cursos fica na planilha anexa e a inscrição é por formulário on-line (item 1.4)
+    (r"^https://fieam\.org\.br/senai/wp-content/uploads/.+Chamada-Publica", {
+        "tipo": "pdf", "forcar": True,
+        "nota": "É a chamada pública, de uma página: a lista dos cursos fica na planilha anexa, citada no texto. A "
+                "inscrição é pelo formulário on-line indicado no item 1.4, no período da inscrição."}),
     # Centec Academy: o link de inscrição da turma abre primeiro a página de acesso (CPF e senha) - 20/11/2026
     (r"^https://academy\.centec\.org\.br/", {
         "tipo": "acesso", "conta": "Centec Academy",
@@ -239,7 +245,10 @@ DESTINOS_FONTES = [
                                  "“Inscreva-se”."}),
     # Editais do Senac e do SENAI (MA, AC, PI): o link abre o PDF do edital
     (r"\.pdf($|[?#])", {
-        "tipo": "pdf", "nota": "Os cursos, as datas e as vagas estão na tabela do anexo, perto do fim."}),
+        # 26/12/2026 (auditoria): «na tabela do anexo, perto do fim» muitas vezes não era verdade (o curso estava na
+        # página 3, na 46, ou o edital tinha uma página só); o site diz só o que vale para todos os PDFs
+        "tipo": "pdf", "nota": "Procure o nome do curso no documento: no celular, use a busca do leitor de PDF (a lupa "
+                               "ou «Localizar»)."}),
     # Senac Ceará: página da própria turma, com o botão «matricule-se»
     (r"^https://psg\.ce\.senac\.br/oportunidade/", {
         "tipo": "curso", "nota": "Na página da turma, use o botão “matricule-se” e entregue os documentos na "
@@ -255,14 +264,15 @@ DESTINOS_FONTES = [
     (r"^https://www\.ev\.org\.br/(cursos|trilhas-de-conhecimento)/", {
         "tipo": "curso", "conta": "Escola Virtual da Fundação Bradesco",
         "nota": "Na página do curso, clique em “Quero me matricular”. É preciso entrar ou criar uma conta na Escola "
-                "Virtual da Fundação Bradesco (nome, telefone e e-mail). O curso não tem data para começar: você "
+                "Virtual da Fundação Bradesco (o cadastro pede nome, CPF, data de nascimento, telefone e e-mail). O curso não tem data para começar: você "
                 "estuda no seu ritmo."}),
-    # Sebrae: página própria do curso na loja, com "Gratuito" e o botão "Inscreva-se agora" (visto no navegador,
-    # 22/11/2026; o botão é desenhado por JavaScript). A loja pode abrir na versão do estado (ex.: sp.loja.sebrae.com.br).
+    # Sebrae: página própria do curso na loja. 26/12/2026 (auditoria, conferido no navegador): o preço aparece como
+    # R$ 0,00 e o botão é «Comprar» (antes era «Inscreva-se agora»). A loja pode abrir na versão do estado.
     (r"^https://loja\.sebrae\.com\.br/[a-z0-9-]+-(?:\d{9,}|a0[a-z0-9]{14,})/?$", {
         "tipo": "curso", "conta": "conta Sebrae",
-        "nota": "Na página do curso (aparece “Gratuito”), clique em “Inscreva-se agora”. A página pode abrir na loja "
-                "do Sebrae do seu estado: é o mesmo curso."}),
+        "nota": "Na página do curso, o preço aparece como R$ 0,00. Clique em “Comprar”: é assim que a loja do Sebrae "
+                "faz a inscrição gratuita, sem pagar nada. A página pode abrir na loja do Sebrae do seu estado: é o "
+                "mesmo curso."}),
     # Senac Pará, Bahia e Tocantins (27/11/2026): o link da turma abre a página da seleção (PA) ou a lista de vagas (BA,
     # TO), como descrevem senac_pa.py, senac_ba.py e senac_to.py; não há página só da turma
     (r"^https://www\.pa\.senac\.br/psg/selecao/detalhar/", {
@@ -341,7 +351,8 @@ DESTINOS_FONTES = [
     # Senac São Paulo, bolsas integrais lidas no Chrome turma a turma (senac_sp_navegador.py, 1/12/2026)
     (r"^https://www\.sp\.senac\.br/", {
         "tipo": "curso", "nome": "Senac São Paulo",
-        "nota": "Na página do curso, escolha a unidade e a turma e clique em «Bolsa de estudo». As bolsas abrem às 12h "
+        # 26/12/2026 (auditoria, conferido na página oficial de bolsas): o botão é «Inscrever para bolsa de estudo»
+        "nota": "Na página do curso, escolha a unidade e a turma e clique em «Inscrever para bolsa de estudo». As bolsas abrem às 12h "
                 "do primeiro dia de inscrição e são preenchidas por ordem de inscrição: inscreva-se cedo."}),
     # SENAI-SP, cursos livres gratuitos lidos no Chrome turma a turma (senai_sp_navegador.py, 2/12/2026)
     (r"^https://www\.sp\.senai\.br/curso/", {
@@ -349,6 +360,21 @@ DESTINOS_FONTES = [
         "nota": "Na página do curso, clique em «Ver unidades», escolha a escola da sua cidade e clique em «Ver turmas». "
                 "As turmas gratuitas têm a marca «BOLSA». Em muitas, a matrícula é presencial na secretaria da escola, "
                 "por ordem de chegada, enquanto houver vagas."}),
+    # 26/12/2026 (auditoria do ChatGPT): fontes em que o tipo gravado na planilha estava errado; «forcar» faz a
+    # tabela valer também sobre a coluna «Destino do link»
+    (r"^https://(www\.)?cursofussp\.sp\.gov\.br/", {
+        "tipo": "acesso", "conta": "site do Fundo Social de SP", "forcar": True,
+        "nota": "Informe o CPF e a data de nascimento, resolva o código de segurança e aceite o “Termo de Uso”. Depois, "
+                "procure a turma deste curso."}),
+    (r"^https://fortaleza-link-unico\.onrender\.com/", {
+        "tipo": "lista", "nome": "Prefeitura de Fortaleza", "forcar": True,
+        "nota": "Abra o curso, escolha a turma do seu bairro e toque em “QUERO ME INSCREVER”."}),
+    (r"^https://ingresso\.ifbaiano\.edu\.br/concursos/", {
+        "tipo": "pagina", "forcar": True,
+        "nota": "Veja os cursos e, em “Inscrições”, confira como, onde e até quando se inscrever."}),
+    (r"^https://www\.sesipr\.org\.br/eja-gratuidade/", {
+        "tipo": "pagina", "forcar": True,
+        "nota": "A pré-inscrição é pelo formulário de “Fale conosco”, na mesma página."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),
@@ -362,6 +388,8 @@ def destino_fixo(link, procurar=""):
             r = {"tipo": d["tipo"], "conta": d.get("conta", ""), "nota": d.get("nota", ""), "procurar": "", "frase": ""}
             if d.get("nome"):
                 r["nome"] = d["nome"]  # nome curto da fonte, para o botão «Conferir na página do …»
+            if d.get("forcar"):
+                r["forcar"] = True
             if d["tipo"] in ("lista", "inicio"):
                 r["procurar"] = procurar
             return r

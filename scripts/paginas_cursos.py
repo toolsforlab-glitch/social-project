@@ -130,7 +130,7 @@ def como_inscrever_html(c, hoje=""):
         # 6/12/2026: a página do curso no catálogo da entidade não fala da gratuidade nem das turmas do edital
         # (decisão do responsável: o link tem de prometer o que a nossa página diz), por isso o botão leva ao edital
         partes.append(f"<p>As vagas gratuitas, as turmas e a forma de inscrição estão no edital oficial. No PDF, procure "
-                      f"«{e(c.get('titulo'))}» na tabela de vagas, perto do fim.</p>")
+                      f"«{e(c.get('titulo'))}» (no celular, com a busca do leitor de PDF).</p>")  # 26/12/2026: sem «perto do fim»
     elif nota:
         partes.append(f"<p>{e(nota)}</p>")
     elif procurar and destino.get("tipo") == "lista":

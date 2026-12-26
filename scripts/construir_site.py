@@ -151,7 +151,10 @@ def lista(valor):
 
 
 def passos(valor):
-    linhas = [l.strip() for l in str(valor or "").splitlines() if l.strip()]
+    # 26/12/2026 (auditoria): no Senac SP o botão se chama «Inscrever para bolsa de estudo»; os textos antigos da planilha
+    # diziam «Bolsa de estudo»
+    valor = str(valor or "").replace("Clique em «Bolsa de estudo»", "Clique em «Inscrever para bolsa de estudo»")
+    linhas = [l.strip() for l in valor.splitlines() if l.strip()]
     return [l.split(". ", 1)[1] if l[:2].rstrip(".").isdigit() and ". " in l else l for l in linhas]
 
 
@@ -167,10 +170,19 @@ def turmas_do_cartao_geral(r, dias=7):
     return (n, quando.isoformat()) if n > 1 and 0 <= (hoje - quando).days <= dias else (None, "")
 
 
+def sem_forcar(d):
+    if d:
+        d.pop("forcar", None)
+    return d
+
+
 def destino_do_curso(r):
     """Para onde leva o botão do curso: coluna «Destino do link» (verificar.py) ou a tabela das fontes."""
     url = (r.get("Página do curso") or "").strip() or r["Link"]
     d = ler_destino(r.get("Destino do link"))
+    forcado = destino_fixo(url, r.get("Título", ""))
+    if forcado and forcado.pop("forcar", False):
+        return forcado
     # 21/12/2026 (pedido do responsável): «Destino do link» = pdf, mas o botão leva a uma página (notícia oficial, página do
     # processo seletivo), não a um documento. O botão não promete PDF: «Ver na página oficial».
     if d["tipo"] == "pdf" and not re.search(r"\.pdf($|[?#])|/documents/d/|/download|drive\.google\.com|docs\.google\.com|/files/|"
@@ -235,7 +247,7 @@ def exportar_turmas(base, unidades, municipios):
             "documentos": t.get("Documentos", ""), "local_texto": t.get("Local na fonte", ""),
             "titulo_fonte": t.get("Título na fonte", ""),
             # para onde leva o botão da turma (tabela DESTINOS_FONTES em paginas.py)
-            "destino": destino_fixo(t["Link da turma"].strip(), t.get("Título na fonte", "")),
+            "destino": sem_forcar(destino_fixo(t["Link da turma"].strip(), t.get("Título na fonte", ""))),
             "telefone": "" if (t.get("Modo de inscrição") or "").strip() else t.get("Mais informações", ""),
             # como se faz a inscrição: a coluna "Modo de inscrição" decide quando está preenchida; senão, pelo link
             "inscricao": (("online" if t["Modo de inscrição"].strip() == "online" else "presencial")

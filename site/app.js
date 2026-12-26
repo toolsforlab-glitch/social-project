@@ -725,7 +725,7 @@
         return { rotulo: emTurma ? "Ver esta turma e se inscrever" : "Ver o curso e se inscrever", nota: (precisaConta + extra).trim() };
       case "acesso":
         return { rotulo: "Entrar no " + (conta || "site") + " e se inscrever",
-                 nota: "O botão abre a página de acesso" + (conta ? " do " + esc(conta) : "") + ", não o curso. Entre com a sua conta." +
+                 nota: "O botão abre a página de acesso" + (conta ? " do " + esc(conta) : "") + ", não o curso." + (d.nota && !/\bconta\b/i.test(d.nota) ? "" : " Entre com a sua conta.") +
                        (d.nota ? extra : " Se ainda não tem conta, é preciso criar uma nessa página. Depois de entrar, clique outra vez no botão.") };
       case "lista":
         // turma presencial sem página própria (ex.: Centec): a inscrição é na unidade e o botão serve só para conferir

@@ -189,7 +189,7 @@ def main():
                           "Turma a turma desde 1/12/2026 (pedido do responsável: cobrir Guarulhos e o resto do estado)."
                           + (f" Texto do curso pede «{vinculo.group(0)}»: decide uma pessoa." if vinculo else "")),
                 "Como me inscrever": ("1. Abra a página do curso e escolha a unidade e a turma.\n"
-                                      "2. Clique em «Bolsa de estudo» e faça a inscrição no site do Senac.\n"
+                                      "2. Clique em «Inscrever para bolsa de estudo» e faça a inscrição no site do Senac.\n"
                                       "3. As bolsas são por ordem de inscrição: inscreva-se cedo."),
                 "Nota da verificação": f"{hoje}: curso criado a partir das turmas do Senac SP, lidas no Chrome a {dia}.",
                 **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto" if situacao == "Aberta" else "Por confirmar",

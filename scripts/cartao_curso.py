@@ -167,7 +167,8 @@ def destino_botao(d, em_turma, inscricao=""):
         return ("Ver esta turma e se inscrever" if em_turma else "Ver o curso e se inscrever"), (precisa + extra).strip()
     if tipo == "acesso":
         return (f"Entrar no {conta or 'site'} e se inscrever",
-                f"O botão abre a página de acesso{(' do ' + e(conta)) if conta else ''}, não o curso. Entre com a sua conta."
+                f"O botão abre a página de acesso{(' do ' + e(conta)) if conta else ''}, não o curso."
+                + ("" if d.get("nota") and not re.search(r"\bconta\b", d["nota"], re.I) else " Entre com a sua conta.")
                 + (extra if d.get("nota") else " Se ainda não tem conta, é preciso criar uma nessa página. Depois de entrar, "
                    "clique outra vez no botão."))
     if tipo == "lista":

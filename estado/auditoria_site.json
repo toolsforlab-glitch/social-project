@@ -6,6 +6,9 @@
   "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
    "C-8423f120 Cursos online e gratuitos do Qualifica SP têm form → https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/",
    "C-b1198bf3 Confira os cursos com inscrições para estudar no I → https://www.ifb.edu.br/estude-no-ifb/noticias/49512-confira-os-cursos-com-inscricoes-para-"
+  ],
+  "números do dia diferentes": [
+   "{\"cursos.json\": 3615, \"resumo-busca.json\": 3511, \"llms.txt\": 3511}"
   ]
  },
  "avisos": {

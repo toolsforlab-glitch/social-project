@@ -393,6 +393,9 @@
   // A mesma regra está em construir_site.py (gravar_resumo_busca) e em paginas_lugar.py (ofertas).
   function ofertasAbertas(c) {
     if ((c.turmas || []).length && !opcoesAbertas(c)) return 0;
+    // curso cuja inscrição ainda não abriu não é «inscrição aberta» (auditoria dos números, 26/12/2026: o mapa contava 645
+    // em São Paulo e a página do estado, que já os tira, 607); a busca mostra-o à parte, em «abrem em breve»
+    if (!(c.turmas || []).length && porAbrir(c)) return 0;
     if (c.modalidade === "online" || c.local === "BR-DF") return 1;
     return Math.max(1, cidadesDe(c).length);
   }
@@ -1342,7 +1345,7 @@
     function horas(c) { var m = /(\d+(?:[.,]\d+)?)\s*(h\b|h\/|horas?)/i.exec(c.duracao || ""); return m ? parseFloat(m[1].replace(",", ".")) : null; }
     carregar("dados/cursos-web.json").then(function (d) {
       var todos = semFuturos(d.cursos).filter(function (c) {
-        return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c);
+        return (c.turmas || []).length ? turmasAtuais(c).length > 0 : janelaCurso(c) && !porAbrir(c);  // só abertos (26/12/2026)
       });
       // Oportunidades: curso por cidade (ofertasAbertas, 12/12/2026). É a mesma conta da
       // entrada da busca (resumo-busca.json, construir_site.py/gravar_resumo_busca). On-line é todo curso on-line, também
@@ -3007,7 +3010,7 @@
             r.cursos.toLocaleString("pt-BR") + " cursos e oficinas: " + r.oportunidades_presenciais.toLocaleString("pt-BR") + " presenciais, em " +
             r.cidades.toLocaleString("pt-BR") + " cidades, e " + r.oportunidades_online.toLocaleString("pt-BR") + " on-line" +
             (r.online_brasil && r.online_brasil < r.oportunidades_online ? ", " + r.online_brasil.toLocaleString("pt-BR") + " deles para todo o Brasil" : "") + ". " +
-            r.oportunidades_certificado.toLocaleString("pt-BR") + " dão certificado gratuito."
+            r.oportunidades_certificado.toLocaleString("pt-BR") + " oportunidades dão certificado gratuito."
             : "<strong>" + r.cursos.toLocaleString("pt-BR") + " cursos e oficinas gratuitos</strong> com inscrições abertas: " +
             r.presenciais.toLocaleString("pt-BR") + " presenciais, com turmas em " + r.cidades.toLocaleString("pt-BR") + " cidades, e " +
             r.online.toLocaleString("pt-BR") + " on-line. " + r.certificado_gratuito.toLocaleString("pt-BR") + " deles dão certificado gratuito.";

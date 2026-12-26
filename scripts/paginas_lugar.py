@@ -641,7 +641,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
             conteudo = cab + SEM_CURSOS.format(o_que="gratuitos deste tema", onde="hoje") + "\n" + rodape
         else:
             partes = [cab + f"<p>{contagem(hoje_br, len(do_tema))} "
-                      f"com inscrições abertas neste tema: {len(on)} on-line e {sum(len(v) for v in pres.values())} presenciais "
+                      f"com inscrições abertas neste tema: {num(len(on))} on-line e {num(sum(len(v) for v in pres.values()))} presenciais "
                       f"em {plural(len(pres), 'estado', 'estados')}.{frase_instituicoes(do_tema)}</p>"]
             if on:
                 partes.append(f"<h2>On-line, de qualquer lugar ({len(on)})</h2>"

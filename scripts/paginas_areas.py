@@ -445,6 +445,8 @@ def gerar(cursos, areas, cfg, montar, docs):
                 "do curso se funciona no celular.</p>\n" + ul(item(c, hoje, "online") for c in v) + mais)
 
     def gravar(ficheiro, titulo, descricao, conteudo):
+        # a data da lista, como nas outras páginas (auditoria dos números, 26/12/2026: as páginas de área não tinham)
+        conteudo += f'<p class="meta">Lista atualizada em {hoje[8:10]}/{hoje[5:7]}/{hoje[:4]}.</p>\n'
         pagina = montar(conteudo, html.escape(titulo), descricao, ficheiro)
         with open(os.path.join(docs, ficheiro), "w", encoding="utf-8") as fh:
             fh.write(pagina)
@@ -702,10 +704,14 @@ def inserir_nas_cidades(docs, por_area_cid, estados, hoje, ca):
             pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla}.html"
             if not os.path.exists(os.path.join(docs, pag)):
                 pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html"
-            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s" if n > 1 else ""}</span></li>\n'
+            # «presencial» junto do número (auditoria dos números, 26/12/2026: «53 cursos» não dizia que recorte era)
+            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s presenciais" if n > 1 else " presencial"}</span></li>\n'
         vis = "".join(li(a, n) for a, n in areas_cid[:MOSTRAR_AREAS])
         resto = areas_cid[MOSTRAR_AREAS:]
-        bloco = (f'<section class="por-area"><h2>Cursos por área profissional em {e(cidade)}</h2>\n'
+        # cidade com o nome do estado (São Paulo, Rio de Janeiro): «na cidade de …», para não repetir o título da página do
+        # estado (auditoria dos números, 26/12/2026)
+        onde_cid = f"na cidade de {e(cidade)}" if cidade == estados.get(uf) else f"em {e(cidade)}"
+        bloco = (f'<section class="por-area"><h2>Cursos por área profissional {onde_cid}</h2>\n'
                  '<p class="meta">Em cada área, do curso curto ao técnico, com cursos on-line para completar.</p>\n'
                  f'<ul class="areas-lista">\n{vis}</ul>\n')
         if resto:
@@ -743,7 +749,8 @@ def inserir_nos_estados(docs, por_area_uf, estados, hoje, ca):
             pag = f"{PREFIXO}{pl.slug(a)}-{pl.slug(nome_uf)}.html"
             if not os.path.exists(os.path.join(docs, pag)):
                 pag = f"{PREFIXO}{pl.slug(a)}-online.html"
-            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s" if n > 1 else ""}</span></li>\n'
+            # «presencial» junto do número (auditoria dos números, 26/12/2026: «53 cursos» não dizia que recorte era)
+            return f'<li><a href="{pag}">{e(a)}</a> <span>{n} curso{"s presenciais" if n > 1 else " presencial"}</span></li>\n'
         vis = "".join(li(a, n) for a, n in areas_uf[:MOSTRAR_AREAS])
         resto = areas_uf[MOSTRAR_AREAS:]
         bloco = (f'<section class="por-area"><h2>Cursos por área profissional {e(pl.em(nome_uf))}</h2>\n'

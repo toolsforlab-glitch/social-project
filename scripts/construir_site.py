@@ -542,7 +542,8 @@ def _resumo_busca(cursos, h):
             return opcoes(c) > 0
         ab = str(c.get("abertura") or "")
         if ab and ab > h:
-            return (datetime.date.fromisoformat(ab[:10]) - datetime.date.fromisoformat(h)).days <= 60  # DIAS_POR_ABRIR
+            # ainda não abriu: não conta como «inscrições abertas» (auditoria dos números, 26/12/2026; igual a app.js)
+            return False
         fim = str(c.get("inscricoes_ate") or "") or "9999-12-31"
         return fim >= h
 

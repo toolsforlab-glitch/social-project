@@ -383,7 +383,7 @@ DESTINOS_FONTES = [
     # Seduc PI (26/12/2026, auditoria): a matrícula pede primeiro o município e a escola
     (r"^https://seduc\.pi\.gov\.br/ofertas/", {
         "tipo": "lista", "nome": "Seduc PI",
-        "nota": "A página de matrícula pede primeiro o município e a escola: escolha os dois e confira se a escola oferece o curso."}),
+        "nota": "Antes de mostrar a lista, a página pede o município e a escola: escolha os dois e confira se a escola oferece o curso."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

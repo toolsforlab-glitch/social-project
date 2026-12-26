@@ -190,8 +190,8 @@ def main():
                 "Notas": ("SENAI-SP, cursos livres gratuitos (Gratuidade Regimental), lidos no Chrome (o pedido das turmas recusa "
                           "o GitHub). Turma a turma desde 2/12/2026 (pedido do responsável: cobrir Guarulhos e o resto do estado)."
                           + (f" Requisito da turma pede «{vinculo.group(0)}»: decide uma pessoa." if vinculo else "")),
-                "Como me inscrever": ("1. Abra a página do curso e clique em «Ver unidades».\n"
-                                      "2. Na escola da sua cidade, clique em «Ver turmas» e escolha uma turma com «BOLSA».\n"
+                "Como me inscrever": ("1. Abra a página do curso e procure a escola da sua cidade.\n"
+                                      "2. Clique em «Ver turmas» e escolha uma turma com «BOLSA».\n"
                                       "3. Siga o que a turma indica: em muitas, a matrícula é presencial na secretaria da escola, "
                                       "até acabarem as vagas, com RG, CPF, comprovante de escolaridade e de endereço."),
                 "Nota da verificação": f"{hoje}: curso criado a partir das turmas do SENAI-SP, lidas no Chrome a {dia}.",

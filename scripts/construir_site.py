@@ -153,7 +153,10 @@ def lista(valor):
 def passos(valor):
     # 26/12/2026 (auditoria): no Senac SP o botão se chama «Inscrever para bolsa de estudo»; os textos antigos da planilha
     # diziam «Bolsa de estudo»
-    valor = str(valor or "").replace("Clique em «Bolsa de estudo»", "Clique em «Inscrever para bolsa de estudo»")
+    valor = (str(valor or "").replace("Clique em «Bolsa de estudo»", "Clique em «Inscrever para bolsa de estudo»")
+             # SENAI-SP: a página já lista as escolas, sem «Ver unidades» (auditoria 26/12/2026)
+             .replace("1. Abra a página do curso e clique em «Ver unidades».\n2. Na escola da sua cidade, clique em «Ver turmas»",
+                      "1. Abra a página do curso e procure a escola da sua cidade.\n2. Clique em «Ver turmas»"))
     linhas = [l.strip() for l in valor.splitlines() if l.strip()]
     return [l.split(". ", 1)[1] if l[:2].rstrip(".").isdigit() and ". " in l else l for l in linhas]
 

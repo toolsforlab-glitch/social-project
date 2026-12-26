@@ -317,8 +317,11 @@ DESTINOS_FONTES = [
     # senar_pr.py
     (r"^https://portal\.sc\.senac\.br/curso/", {
         "tipo": "curso", "nome": "Senac Santa Catarina",
-        "nota": "Na página do curso, procure a turma da sua cidade e use o botão «Registrar Interesse» (nome, e-mail e "
-                "telefone), ou fale com a unidade."}),
+        # 26/12/2026 (auditoria; conferido no navegador e nas perguntas frequentes do PSG): a turma mostra «Curso
+        # Gratuito», as vagas e «Registrar Interesse»; a matrícula é combinada com a unidade
+        "nota": "Na página do curso, veja a turma da sua cidade (as vagas disponíveis estão nela). Para se inscrever, fale "
+                "com a unidade do Senac, como pedem as perguntas frequentes do programa, ou use «Registrar Interesse» na "
+                "turma, com nome, e-mail e telefone, para a unidade entrar em contato."}),
     (r"^https://www\.senacrs\.com\.br/hotsite/psg/", {
         "tipo": "lista", "nome": "Senac RS",
         "nota": "Na consulta de vagas, procure o nome do curso e a unidade. O botão «Inscreva-se» leva ao sistema de "
@@ -357,9 +360,11 @@ DESTINOS_FONTES = [
     # SENAI-SP, cursos livres gratuitos lidos no Chrome turma a turma (senai_sp_navegador.py, 2/12/2026)
     (r"^https://www\.sp\.senai\.br/curso/", {
         "tipo": "curso", "nome": "SENAI-SP",
-        "nota": "Na página do curso, clique em «Ver unidades», escolha a escola da sua cidade e clique em «Ver turmas». "
-                "As turmas gratuitas têm a marca «BOLSA». Em muitas, a matrícula é presencial na secretaria da escola, "
-                "por ordem de chegada, enquanto houver vagas."}),
+        # 26/12/2026 (auditoria, conferido no navegador): a página já lista as escolas, sem «Ver unidades»; a turma
+        # gratuita tem «BOLSA» e o botão «Reserve sua vaga»
+        "nota": "Na página do curso, procure a escola da sua cidade e clique em «Ver turmas». As turmas gratuitas têm a "
+                "marca «BOLSA» e o botão «Reserve sua vaga». Quando a turma tem a marca «Inscrição presencial», a "
+                "matrícula é na secretaria da escola, por ordem de chegada, enquanto houver vagas."}),
     # 26/12/2026 (auditoria do ChatGPT): fontes em que o tipo gravado na planilha estava errado; «forcar» faz a
     # tabela valer também sobre a coluna «Destino do link»
     (r"^https://(www\.)?cursofussp\.sp\.gov\.br/", {
@@ -375,6 +380,10 @@ DESTINOS_FONTES = [
     (r"^https://www\.sesipr\.org\.br/eja-gratuidade/", {
         "tipo": "pagina", "forcar": True,
         "nota": "A pré-inscrição é pelo formulário de “Fale conosco”, na mesma página."}),
+    # Seduc PI (26/12/2026, auditoria): a matrícula pede primeiro o município e a escola
+    (r"^https://seduc\.pi\.gov\.br/ofertas/", {
+        "tipo": "lista", "nome": "Seduc PI",
+        "nota": "A página de matrícula pede primeiro o município e a escola: escolha os dois e confira se a escola oferece o curso."}),
     (r"^https://ma\.senac\.br/editais_psg/", {
         "tipo": "curso", "nota": "É a página do edital deste curso: em “Quer participar?” está o botão “Inscrição” e "
                                  "em “Documentos” está o edital completo."}),

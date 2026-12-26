@@ -1845,10 +1845,14 @@
         factos.push('<span class="atencao">Inscrições abrem em ' + esc(dataBonita(abreEm)) + "</span>");
         if (turmasBreve.length > 1) factos.push(turmasBreve.length + " turmas a abrir");
       } else if (temTurmas) {
-        factos.push('<span class="bom">' + (turmasJa.length === 1 ? "1 turma com inscrições abertas" : turmasJa.length + " turmas com inscrições abertas") + "</span>");
+        // 26/12/2026 (auditoria): turmas cheias, só com lista de espera, não são «inscrições abertas» (igual a so_lista_espera)
+        var espera = turmasJa.every(function (t) { return /lista de espera/i.test(t.info || ""); });
+        factos.push(espera ? '<span class="atencao">' + (turmasJa.length === 1 ? "1 turma com lista de espera" : turmasJa.length + " turmas com lista de espera") + "</span>"
+                           : '<span class="bom">' + (turmasJa.length === 1 ? "1 turma com inscrições abertas" : turmasJa.length + " turmas com inscrições abertas") + "</span>");
         if (turmasBreve.length) factos.push(turmasBreve.length === 1 ? "e 1 a abrir em breve" : "e " + turmasBreve.length + " a abrir em breve");
       } else {
         if (porAbrir(c)) factos.push('<span class="atencao">Inscrições abrem em ' + esc(dataBonita(c.abertura)) + (c.inscricoes_ate ? " e vão até " + esc(dataBonita(c.inscricoes_ate)) : "") + "</span>");
+        else if (/lista de espera/i.test(c.titulo || "")) factos.push('<span class="atencao">Inscrição em lista de espera' + (c.inscricoes_ate ? " até " + esc(dataBonita(c.inscricoes_ate)) : "") + "</span>");
         else if (c.inscricoes_ate && !breve) factos.push('<span class="atencao">Inscrições até ' + esc(dataBonita(c.inscricoes_ate)) + "</span>");
         else if (c.data_por_confirmar) factos.push('<span class="atencao">Confirme a data na página oficial</span>');
         if (c.situacao === "Por confirmar") factos.push('<span class="atencao">Inscrições por confirmar</span>');

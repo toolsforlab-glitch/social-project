@@ -776,3 +776,8 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 .depois-lista a { font-weight: 700; }
 .depois-lista span { color: var(--tinta-suave); font-size: .95rem; }
 .depois-link a { font-weight: 700; }
+
+/* páginas de área: fichas com vários cursos fora das etapas e frase única quando as etapas estão vazias (26/12/2026) */
+.programas { margin-top: 2rem; }
+.programas ul { padding-left: 1.2rem; }
+.etapas-vazias { margin: .5rem 0 1rem; }

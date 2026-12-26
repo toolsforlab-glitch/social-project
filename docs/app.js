@@ -610,7 +610,7 @@
     }
     if (comBotao) {
       var b = destinoBotao(t.destino, true, t.inscricao);
-      if (b.nota) l.push('<span class="guia-link">' + b.nota + "</span>");
+      if (b.nota) l.push(guiaHtml(b.nota, "span"));
       l.push('<a class="botao acao" href="' + esc(t.link) + '" rel="noopener">' + esc(b.rotulo) + "</a>");
     }
     if (comBotao && tituloCurso) l.push(lembrarHtml(tituloCurso, t.prazo, t.link, [t.unidade, t.cidade].filter(Boolean).join(", ")));
@@ -750,6 +750,12 @@
       default:
         return { rotulo: inscricao === "online" ? "Fazer a inscrição on-line" : emTurma ? "Ver na página oficial" : "Procurar este curso na página oficial", nota: "" };
     }
+  }
+
+  // A instrução do botão, sempre logo antes dele, com título próprio (25/12/2026; igual a guia_html em cartao_curso.py)
+  function guiaHtml(nota, tag) {
+    tag = tag || "p";
+    return nota ? "<" + tag + ' class="guia-link"><span class="guia-titulo">Ao clicar no botão</span> ' + nota + "</" + tag + ">" : "";
   }
 
   // Nota do destino em texto simples (para a ficha impressa e o texto do WhatsApp)
@@ -1927,7 +1933,7 @@
                        // curso «por abrir»: a inscrição ainda não abriu, o botão só serve para ver a página oficial
                        if (porAbrir(c)) b = { rotulo: "Ver a página oficial",
                                               nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };
-                       return (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
+                       return guiaHtml(b.nota) +
                          '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
@@ -2093,7 +2099,7 @@
         requisitosHtml(requisitosDe(c, null)) + antesHtml(c) +
         (c.como_me_inscrever && c.como_me_inscrever.length ? '<details class="passos"><summary>Como se inscrever</summary><ol>' +
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
-        (b.nota ? '<p class="guia-link">' + b.nota + "</p>" : "") +
+        guiaHtml(b.nota) +
         '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" +
         lembrarHtml((titulos.length <= 3 ? titulos.join(", ") : mil(titulos.length) + " cursos") + " (" + (c.entidade || "") + ")", c.inscricoes_ate, c.url, comuns(function (x) { return x.cidade || ""; }), porAbrir(c) ? c.abertura : "", true) +
         '<p class="verificado">' + (verif ? 'Verificado em <time datetime="' + esc(verif.slice(0, 10)) + '">' + esc(verif.slice(8, 10) + "/" + verif.slice(5, 7) + "/" + verif.slice(0, 4)) + "</time>. " : "") +

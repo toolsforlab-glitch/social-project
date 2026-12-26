@@ -298,6 +298,10 @@ def bloco_degraus(lista, hoje, onde, agrupar_cidade=False, separar=False):
         fim = ('<section class="programas"><h2>Programas com várias ofertas nesta área</h2>\n'
                '<p class="meta">Cada um reúne vários cursos: na página, veja quais estão abertos.</p>\n'
                f'<ul>{"".join(lig(c) for c in agregadas)}</ul></section>\n')
+        # revisão de 26/12/2026: quando o programa é tudo o que há no lugar (Costura no Acre), ele vem primeiro, no
+        # lugar da frase das etapas vazias, e não no fim da página
+        if todas_vazias and not por_degrau.get("Duração não informada"):
+            partes, fim = [fim.replace("<h2>", "<h3>").replace("</h2>", "</h3>")], ""
     # separar=True devolve (etapas, «abrem em breve»): a página põe o «abrem em breve» por último (M37, ordem)
     if separar:
         return "".join(partes), pl.secao_em_breve(futuros, onde) + fim
@@ -915,7 +919,13 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
                     extra = '<ul class="depois-lista">' + "".join(sugestao(x) for x in cand[:2]) + "</ul>"
                     if len(cand) > 2:
                         # 26/12/2026 (auditoria): «Ver os N» levava a uma página com mais cursos que N (sem os 150 km)
-                        extra += f'<p class="meta"><a href="{trilha}#etapa-{num}">Ver esta etapa na página da área</a></p>'
+                        # revisão de 26/12/2026: os cartões vêm de até 150 km, e a página da cidade pode ter esta etapa
+                        # vazia (22 links assim); só vai à página da cidade quando todos os cursos são dela
+                        so_cidade = cid0 and all(cid0 in (pl.cidades_do_curso(x, hoje) or []) for x in cand)
+                        alvo = trilha if so_cidade else f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html"
+                        onde_alvo = f"de {cid0}" if so_cidade and alvo == trilha and "-" + uf[3:].lower() + ".html" in alvo else pl.de(estados[uf])
+                        extra += (f'<p class="meta"><a href="{alvo}#etapa-{num}">Ver esta etapa na página da área '
+                                  f'{e(onde_alvo)}</a></p>')
                 else:
                     on = [x for x in online if sugestao_segura(x, a, areas, nome) and x.get("_degrau") == nome
                           and not janela.so_por_abrir(x, hoje) and not PUBLICO_PROPRIO.search(x.get("titulo") or "")

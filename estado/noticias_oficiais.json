@@ -687,7 +687,7 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-26",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
@@ -723,22 +723,106 @@
   },
   "Prefeitura de Porto Velho": {
    "desde": "2026-12-23",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-26",
    "erro": "URLError",
    "link": "https://www.portovelho.ro.gov.br/noticias"
-  },
-  "Prefeitura de Campo Grande – CGNotícias": {
-   "desde": "2026-12-25",
-   "ultima": "2026-12-25",
-   "erro": "URLError",
-   "link": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias"
   },
   "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
    "desde": "2026-12-25",
    "ultima": "2026-12-25",
    "erro": "URLError",
    "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
+  },
+  "Governo do Ceará – Cagece Capacita": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "HTTPError",
+   "link": "https://www.ce.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Rondônia – IDEP": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://rondonia.ro.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Pernambuco – SEDEPE (Qualifica PE)": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.sedepe.pe.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás (portal goias.gov.br)": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Anápolis (inclui Sine Anápolis)": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.anapolis.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Senador Canedo": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.senadorcanedo.go.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Mato Grosso do Sul – Agência de Notícias": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://agenciadenoticias.ms.gov.br/wp-json/wp/v2/posts"
+  },
+  "Funtrab – Fundação do Trabalho de MS": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.funtrab.ms.gov.br/wp-json/wp/v2/posts"
+  },
+  "Utramig – Fundação de Educação para o Trabalho de MG": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "JSONDecodeError",
+   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
+  },
+  "FAETEC – Fundação de Apoio à Escola Técnica (RJ) – publicações": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.faetec.rj.gov.br/inicial-faetec/publicacoes/"
+  },
+  "Prefeitura de Nova Iguaçu": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "JSONDecodeError",
+   "link": "https://www.novaiguacu.rj.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de São João de Meriti – notícias": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "TimeoutError",
+   "link": "https://meriti.rj.gov.br/noticias/"
+  },
+  "Prefeitura de Salvador (portal salvador.ba.gov.br)": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.salvador.ba.gov.br/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de São Vicente – notícias": {
+   "desde": "2026-12-26",
+   "ultima": "2026-12-26",
+   "erro": "URLError",
+   "link": "https://www.saovicente.sp.gov.br/noticias"
   }
  },
- "proxima_fonte": 0
+ "proxima_fonte": 66
 }

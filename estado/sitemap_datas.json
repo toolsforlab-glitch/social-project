@@ -76,7 +76,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-carmo-do-cajuru-mg.html": [
-"17d4bdae203d2bf8",
+"40fb912ea0f291b5",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-castanhal-pa.html": [
@@ -88,7 +88,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-curitiba-pr.html": [
-"44bf773a4dbe5576",
+"7b33dcb3291c7b5b",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-distrito-federal.html": [
@@ -116,11 +116,15 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-itabaiana-se.html": [
-"9f257cb13b48d520",
+"1acaad45897be62e",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-jaboticabal-sp.html": [
 "cfe5c475b81a1326",
+"2026-12-26"
+],
+"area-administracao-e-escritorio-lages-sc.html": [
+"22570d855dd781fa",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-limeira-sp.html": [
@@ -152,11 +156,11 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-nossa-senhora-da-gloria-se.html": [
-"d8cef5c15bb4cc8c",
+"bc34b035616c1ea7",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-online.html": [
-"6bd07117f73806c8",
+"019362f1eac5ab35",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-osasco-sp.html": [
@@ -172,7 +176,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-palmeiras-de-goias-go.html": [
-"5b9c04995eef2de9",
+"b2d421c35063d8c9",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-para.html": [
@@ -184,7 +188,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-paraiso-do-norte-pr.html": [
-"6941633166d20a29",
+"f60da2fdc5d9863a",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-parana.html": [
@@ -236,7 +240,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-santa-catarina.html": [
-"61ed05d70b4f82dc",
+"27b9da6821e9ad21",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-santarem-pa.html": [
@@ -248,7 +252,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-sao-bento-do-sul-sc.html": [
-"2ee694509bc5c79f",
+"433d128e4d5f6579",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-sao-caetano-do-sul-sp.html": [
@@ -264,7 +268,7 @@
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-sao-paulo.html": [
-"13e2f2b09bae4afc",
+"0dbf0255e923c605",
 "2026-12-26"
 ],
 "area-administracao-e-escritorio-sergipe.html": [
@@ -295,6 +299,10 @@
 "32439d1a89acd5fe",
 "2026-12-26"
 ],
+"area-administracao-e-escritorio-videira-sc.html": [
+"a453d01bd98b9585",
+"2026-12-26"
+],
 "area-administracao-e-escritorio-votuporanga-sp.html": [
 "48df0695e63055de",
 "2026-12-26"
@@ -316,19 +324,19 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-andira-pr.html": [
-"e44ee0c67bd0ea68",
+"34aad32b5107f752",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-araquari-sc.html": [
-"660f20e6b23edde3",
+"6a52b7aa96c5ab94",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-ararangua-sc.html": [
-"766c0f285abc6fd1",
+"601b0d56f706fb65",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-arinos-mg.html": [
-"024a0b80ca278fb9",
+"9e1cd26db2c5df0d",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-bahia.html": [
@@ -336,19 +344,19 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-boa-esperanca-mg.html": [
-"f752cd8ea73444af",
+"16275063e3396161",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-bom-sucesso-pr.html": [
-"581f9a6c99bc4f78",
+"102874707b99c6fa",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-bueno-brandao-mg.html": [
-"274fd2076a2801cd",
+"942bbbdd27a91a5b",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-carmo-da-mata-mg.html": [
-"9b4368b6e6285ccf",
+"36e3ef2d385e8a3c",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-ceara.html": [
@@ -368,39 +376,39 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-guiricema-mg.html": [
-"e4958524b7a8ba1f",
+"d1ae4c687ca01420",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-ibia-mg.html": [
-"de2eb54c32f6f876",
+"72f77652efea5661",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-jaguariaiva-pr.html": [
-"6ac52de7f5ff750f",
+"33fda0afd2036260",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-jandaia-do-sul-pr.html": [
-"e04e77fa8310ef8f",
+"3cfc11708ffc93be",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-januaria-mg.html": [
-"178b9a034021dadf",
+"592cebb1d76d3a6f",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-joinville-sc.html": [
-"46394cfe786c01ce",
+"a151a38008539947",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-lages-sc.html": [
-"1e6a04cca1cbec5c",
+"c1ba107253f02457",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-lajinha-mg.html": [
-"3e570dcad2467257",
+"0ce9eb097d203182",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-londrina-pr.html": [
-"ee2d35c566793f46",
+"fa1fdff49d0563ff",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-maranhao.html": [
@@ -408,7 +416,7 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-maringa-pr.html": [
-"c2ea4c99f3adf9db",
+"ad23700d8d91d0cc",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-mato-grosso-do-sul.html": [
@@ -424,11 +432,11 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-monte-castelo-sc.html": [
-"8095c611ff248564",
+"1903d4c003e4d5e6",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-nova-cantu-pr.html": [
-"90f1e12d13fdfc05",
+"e50f2cb19e79f63f",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-online.html": [
@@ -440,7 +448,7 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-palhoca-sc.html": [
-"d3ac15f45d854924",
+"1c5ed6e9d9d23d37",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-para.html": [
@@ -452,7 +460,7 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-paraiso-do-norte-pr.html": [
-"11b30bba36a4a954",
+"f1e48a2c55ecbf25",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-parana.html": [
@@ -460,11 +468,11 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-paranavai-pr.html": [
-"870c695230d4365a",
+"4da0d19d7c33265f",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-patrocinio-mg.html": [
-"b9005b7c5139c14d",
+"8223f71871da998d",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-pernambuco.html": [
@@ -476,15 +484,15 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-pirajuba-mg.html": [
-"b46f5b6a584ab936",
+"c56ec4fa034c85db",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-porto-alegre-rs.html": [
-"2f27678bd6df6960",
+"377c46daa47b84be",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-ribeirao-do-pinhal-pr.html": [
-"318134b2fd9f5933",
+"0fdf96eec7ce84ba",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-rio-de-janeiro.html": [
@@ -512,23 +520,23 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-santo-antonio-do-amparo-mg.html": [
-"8060798dc75a958c",
+"fe8a3c9ecadf8caf",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-sao-bento-do-sul-sc.html": [
-"f045612841df31b9",
+"d96bb14e7f8d8fdc",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-sao-borja-rs.html": [
-"66808da3986bd60e",
+"fa029c4bf65a5b39",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-sao-joaquim-sc.html": [
-"added17a7b99fe10",
+"131058cf5d2b187b",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-sao-jose-sc.html": [
-"ac4f839e452f2276",
+"0f427b376d54552a",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-sao-paulo-sp.html": [
@@ -548,19 +556,19 @@
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-tres-marias-mg.html": [
-"c5af8b1c16612d2f",
+"ee4f6a55d758e848",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-tres-pontas-mg.html": [
-"12aa93c8b74ab3ff",
+"4babaac517fae273",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-uberlandia-mg.html": [
-"e89dfe6728d88340",
+"bcddc45a5f2bbc5c",
 "2026-12-26"
 ],
 "area-agricultura-e-pecuaria-unai-mg.html": [
-"98860f7464fd5408",
+"6221135ec2446838",
 "2026-12-26"
 ],
 "area-artesanato-acre.html": [
@@ -584,7 +592,7 @@
 "2026-12-26"
 ],
 "area-artesanato-canoinhas-sc.html": [
-"c8de1ca7a96cf67b",
+"d88a8d7465ddaaea",
 "2026-12-26"
 ],
 "area-artesanato-ceara.html": [
@@ -604,7 +612,7 @@
 "2026-12-26"
 ],
 "area-artesanato-mafra-sc.html": [
-"0fe714da5f0de025",
+"875b32315043bc19",
 "2026-12-26"
 ],
 "area-artesanato-maranhao.html": [
@@ -668,7 +676,7 @@
 "2026-12-26"
 ],
 "area-artesanato-santa-catarina.html": [
-"1ce15e9b04003d76",
+"73636291858a52db",
 "2026-12-26"
 ],
 "area-artesanato-sao-paulo-sp.html": [
@@ -700,7 +708,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-alexania-go.html": [
-"b0302aec7af524b9",
+"37e38116d7aed098",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-amapa.html": [
@@ -716,11 +724,11 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-anapolis-go.html": [
-"c0a1b7b5f7f5a213",
+"9cdb71cb8795d20b",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-aparecida-de-goiania-go.html": [
-"422b0b95347ffa54",
+"abf07e3698d2e2df",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-aracaju-se.html": [
@@ -756,7 +764,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-caiaponia-go.html": [
-"5d69c395f832fc98",
+"010a9720600d4cc4",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-cajazeiras-pb.html": [
@@ -764,15 +772,15 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-caldas-novas-go.html": [
-"8f61342f17101cf1",
+"12a855f140daaafc",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-cambara-pr.html": [
-"0cf940a3f00e58b8",
+"7b0c402210840987",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-campina-grande-pb.html": [
-"6c58be2a3a077b33",
+"ceb9da6673cc67c2",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-campinas-sp.html": [
@@ -780,7 +788,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-catalao-go.html": [
-"dbf72adfde5342da",
+"81da6437ccf08b26",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-catanduva-sp.html": [
@@ -792,15 +800,15 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-ceres-go.html": [
-"8f80be1d54b1cf01",
+"f66ded7fc5760f51",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-cristalina-go.html": [
-"8ba5b212b6150943",
+"1266d44138efcd77",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-curitiba-pr.html": [
-"3c60a43507de9196",
+"a8cbb1e83dc42a75",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-diadema-sp.html": [
@@ -812,7 +820,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-doverlandia-go.html": [
-"fe76aba254f650c4",
+"b691565cbfd12d19",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-espirito-santo.html": [
@@ -820,27 +828,27 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-faina-go.html": [
-"d69ad14be05fd5f2",
+"c8b6e38ec325bd5c",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-formosa-go.html": [
-"42f24cde8b4f387e",
+"918a33e76e4afd7b",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-fortaleza-ce.html": [
-"5e78aea416378699",
+"4de6b29cafad59a7",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-goianesia-go.html": [
-"dbe6c95fb8a3b938",
+"631e35753d876e57",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-goiania-go.html": [
-"5ceb4d23607ab37c",
+"2048cc03e6fe7b15",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-goias-go.html": [
-"fb8adc1512f794d6",
+"6e700d1ea8ff2c20",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-goias.html": [
@@ -848,7 +856,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-goiatuba-go.html": [
-"ac829ceaf978efed",
+"60a04307f32dfa19",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-guaratingueta-sp.html": [
@@ -868,7 +876,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-itabaiana-se.html": [
-"c2e2449ff87240ff",
+"f12733f0cc807a41",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-itapetininga-sp.html": [
@@ -880,11 +888,11 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-itumbiara-go.html": [
-"b58695dc45133b50",
+"6cae764754844e8a",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-ivaipora-pr.html": [
-"1380535c6f4def1c",
+"c2738fc8cb36d987",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-joao-pessoa-pb.html": [
@@ -904,7 +912,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-londrina-pr.html": [
-"ab2aa2c07e053f4f",
+"3cb9c84b507c9786",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-maceio-al.html": [
@@ -928,7 +936,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-medianeira-pr.html": [
-"d3d02d6b59d34014",
+"bcda70e91ad5ef42",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-minas-gerais.html": [
@@ -936,7 +944,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-mineiros-go.html": [
-"5bd7f088e2d9677d",
+"49d672a7e1a649ae",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-mogi-guacu-sp.html": [
@@ -944,23 +952,23 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-morrinhos-go.html": [
-"d461ecba4d88ae5c",
+"0c3a8fd354cc1244",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-neropolis-go.html": [
-"6394442983f92295",
+"8536cfeb92908953",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-nossa-senhora-da-gloria-se.html": [
-"70e1f169ccc3316d",
+"832a16d52fa99fc6",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-novo-gama-go.html": [
-"54df5a885190e931",
+"01e579e6e41ca527",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-online.html": [
-"cd01f27f60604736",
+"af2c547484744d9b",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-osasco-sp.html": [
@@ -976,7 +984,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-palmeiras-de-goias-go.html": [
-"8b55a8318064f2b6",
+"3665629ea9513eb9",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-para.html": [
@@ -1008,11 +1016,11 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-ponta-grossa-pr.html": [
-"a7587402ecd9faa4",
+"84caacb017efebe6",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-porto-alegre-rs.html": [
-"142bec5146c1ee7e",
+"9605a8322b528044",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-presidente-prudente-sp.html": [
@@ -1052,11 +1060,11 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-santa-catarina.html": [
-"93dedb7153df4e71",
+"ef6c34da2778af25",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-santa-helena-de-goias-go.html": [
-"1d4738e54a50ea5e",
+"5e143261caac5413",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-santo-andre-sp.html": [
@@ -1080,7 +1088,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-sao-mateus-do-sul-pr.html": [
-"9e459eda9d04a2f5",
+"4643e89b122e3b01",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-sao-paulo-sp.html": [
@@ -1096,7 +1104,7 @@
 "2026-12-26"
 ],
 "area-beleza-e-estetica-sobral-ce.html": [
-"5a2008a4beb007ce",
+"73330cb5afb49497",
 "2026-12-26"
 ],
 "area-beleza-e-estetica-taboao-da-serra-sp.html": [
@@ -1164,7 +1172,7 @@
 "2026-12-26"
 ],
 "area-construcao-civil-e-reformas-macae-rj.html": [
-"35176740377545ab",
+"b9de79863067b2fe",
 "2026-12-26"
 ],
 "area-construcao-civil-e-reformas-manaus-am.html": [
@@ -1260,7 +1268,7 @@
 "2026-12-26"
 ],
 "area-construcao-civil-e-reformas-sao-pedro-da-aldeia-rj.html": [
-"87c7503d60bf3a8d",
+"41404ac056bba2f1",
 "2026-12-26"
 ],
 "area-construcao-civil-e-reformas-sergipe.html": [
@@ -1308,15 +1316,15 @@
 "2026-12-26"
 ],
 "area-costura-e-moda-brusque-sc.html": [
-"6509841cd7c1f4ba",
+"2365ad4aea6235ab",
 "2026-12-26"
 ],
 "area-costura-e-moda-canoinhas-sc.html": [
-"01c9bde07b744e5b",
+"0445c0eacde095b5",
 "2026-12-26"
 ],
 "area-costura-e-moda-catalao-go.html": [
-"54766b801146df2e",
+"0eeb81039b86297b",
 "2026-12-26"
 ],
 "area-costura-e-moda-ceara.html": [
@@ -1348,7 +1356,7 @@
 "2026-12-26"
 ],
 "area-costura-e-moda-mafra-sc.html": [
-"5c331067ede0c634",
+"cf8bebd986ac35cf",
 "2026-12-26"
 ],
 "area-costura-e-moda-manaus-am.html": [
@@ -1380,7 +1388,7 @@
 "2026-12-26"
 ],
 "area-costura-e-moda-online.html": [
-"23651ad69c20c6c5",
+"85e763664cb892aa",
 "2026-12-26"
 ],
 "area-costura-e-moda-ourinhos-sp.html": [
@@ -1432,11 +1440,11 @@
 "2026-12-26"
 ],
 "area-costura-e-moda-salto-do-jacui-rs.html": [
-"e64cddbfa5333643",
+"1baf6874f1ba6122",
 "2026-12-26"
 ],
 "area-costura-e-moda-santa-catarina.html": [
-"b22ceb6324134d32",
+"01201532414d82d4",
 "2026-12-26"
 ],
 "area-costura-e-moda-santos-sp.html": [
@@ -1480,7 +1488,7 @@
 "2026-12-26"
 ],
 "area-costura-e-moda-uruana-go.html": [
-"3f1bc10d7e2117ed",
+"ec3212f70f2e3daa",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-acre.html": [
@@ -1488,7 +1496,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-aguas-de-sao-pedro-sp.html": [
-"25e470ca91705e93",
+"7f44debfc3265f4a",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-alagoas.html": [
@@ -1512,7 +1520,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-bebedouro-sp.html": [
-"6203c4455906ee1b",
+"31713b3eb064f624",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-boa-vista-rr.html": [
@@ -1524,15 +1532,15 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-caiaponia-go.html": [
-"79b5f956bcf2b237",
+"8a037ca5ee7ce881",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-campinas-sp.html": [
-"77e1f10a22d265db",
+"3a6896660a670885",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-campo-largo-pr.html": [
-"efbcb81f20bd33f8",
+"281c6d70b9ef35aa",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-ceara.html": [
@@ -1540,7 +1548,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-curitiba-pr.html": [
-"8d72aff116c1a490",
+"4e8c06a8682736d3",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-distrito-federal.html": [
@@ -1556,7 +1564,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-guarulhos-sp.html": [
-"93eca90731bb30c8",
+"035cfff7c1538988",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-gurupi-to.html": [
@@ -1568,11 +1576,11 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-limeira-sp.html": [
-"c6aa08c713669507",
+"6012fe1b1dd0adfe",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-londrina-pr.html": [
-"08a97843afbf47e1",
+"fa276d621f825e94",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-manaus-am.html": [
@@ -1584,7 +1592,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-marilia-sp.html": [
-"ce1923fba515479a",
+"601bd90377fd2284",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-mato-grosso-do-sul.html": [
@@ -1600,23 +1608,23 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-mogi-guacu-sp.html": [
-"fd8b90dc7af83d3a",
+"f186b5be63b37586",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-nova-cantu-pr.html": [
-"1e50e38085b2f455",
+"4bdc0ca71fbbf63f",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-online.html": [
-"fb0371b565225580",
+"d5587f6155d0465a",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-osasco-sp.html": [
-"6a5db9e0a0229011",
+"742d750d72d08973",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-ourinhos-sp.html": [
-"27df48dce0c5cca1",
+"ab649c868e0b3be5",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-palmas-to.html": [
@@ -1644,19 +1652,19 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-pindamonhangaba-sp.html": [
-"a028612f367edb4f",
+"40b05bf9b92ef667",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-presidente-prudente-sp.html": [
-"57e7133b7a2c7e24",
+"cd0712f2bccb83c9",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-rialma-go.html": [
-"241feb335b750972",
+"bd146a1f3f7e87ca",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-ribeirao-preto-sp.html": [
-"ca36724e53ab23c6",
+"88c36e4cc20935a5",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-rio-de-janeiro.html": [
@@ -1680,35 +1688,35 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-salto-sp.html": [
-"4a30ea4cdc67dc3b",
+"c6fd703afd875ea9",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-santa-catarina.html": [
-"5e8164b720bb0725",
+"e9221bed09dc179b",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-santa-helena-de-goias-go.html": [
-"efdee076ab4eb43e",
+"69c6f996e52d08f2",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sao-bernardo-do-campo-sp.html": [
-"954ef85064d4e2b8",
+"74552561aa0ddfa6",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sao-carlos-sp.html": [
-"eebb82a654551cb6",
+"1b11bf985b1f3b3e",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sao-jose-do-rio-preto-sp.html": [
-"f91615e45a976a8a",
+"28cad38e820a57aa",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sao-paulo-sp.html": [
-"a0e8280a158f1d0b",
+"82a8e6ddc4dc0483",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sao-paulo.html": [
-"545416ab1a7d4690",
+"b4754344573ea2e3",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sergipe.html": [
@@ -1716,15 +1724,15 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-sorocaba-sp.html": [
-"3aad643a99dd1841",
+"b1d3fd9c71662cb8",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-taboao-da-serra-sp.html": [
-"261222504d4a524e",
+"011cc526f6b3680c",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-taubate-sp.html": [
-"c9968a9519940be9",
+"7487b1d6861df764",
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-tocantins.html": [
@@ -1732,7 +1740,7 @@
 "2026-12-26"
 ],
 "area-cozinha-gastronomia-e-bar-uniao-da-vitoria-pr.html": [
-"4caa30d4b53014a1",
+"3c3a7b664b979011",
 "2026-12-26"
 ],
 "area-cuidados-com-animais-acre.html": [
@@ -1832,7 +1840,7 @@
 "2026-12-26"
 ],
 "area-cuidados-com-animais-santa-catarina.html": [
-"24f6953e4491232a",
+"d4a79c6f50b1a1ce",
 "2026-12-26"
 ],
 "area-cuidados-com-animais-sao-paulo.html": [
@@ -1895,6 +1903,10 @@
 "85652471d844dc05",
 "2026-12-26"
 ],
+"area-design-fotografia-e-comunicacao-brusque-sc.html": [
+"01a576c04fd5282a",
+"2026-12-26"
+],
 "area-design-fotografia-e-comunicacao-campinas-sp.html": [
 "39d751cf87834573",
 "2026-12-26"
@@ -1928,7 +1940,7 @@
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-guaratingueta-sp.html": [
-"3a49ba151c4206cf",
+"2a3fe4cff8af9c6f",
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-guarulhos-sp.html": [
@@ -2012,7 +2024,7 @@
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-piracicaba-sp.html": [
-"cebf3b77777b414e",
+"385ca7a958215f88",
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-presidente-prudente-sp.html": [
@@ -2056,7 +2068,7 @@
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-santa-catarina.html": [
-"fec749f8f95bd89a",
+"ff95ebb097f143c7",
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-santo-andre-sp.html": [
@@ -2092,11 +2104,11 @@
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-sao-paulo-sp.html": [
-"b3d6bff05b485984",
+"33cff5dee27f7ecb",
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-sao-paulo.html": [
-"90d4c4a4fd1d7a02",
+"70551ef52a3d20da",
 "2026-12-26"
 ],
 "area-design-fotografia-e-comunicacao-sergipe.html": [
@@ -2180,7 +2192,7 @@
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-online.html": [
-"db3a2013c7cf771c",
+"c2dd60e78dc7b873",
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-para.html": [
@@ -2224,7 +2236,7 @@
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-santa-catarina.html": [
-"abccea177687ecc7",
+"20f580d4e7ee5ece",
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-sao-paulo-sp.html": [
@@ -2232,7 +2244,7 @@
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-sao-paulo.html": [
-"efcbe8d5587bebc1",
+"c024e604b4b4c713",
 "2026-12-26"
 ],
 "area-educacao-e-trabalho-social-sergipe.html": [
@@ -2288,7 +2300,7 @@
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-itaperuna-rj.html": [
-"9f3f58243fbe8fea",
+"6c9c63d010a1dd61",
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-manaus-am.html": [
@@ -2336,11 +2348,11 @@
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-porto-alegre-rs.html": [
-"1fd413a2bff6bce8",
+"9eac692c2f724699",
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-rio-de-janeiro-rj.html": [
-"4f217ea14739f6c6",
+"0e1140f7cdc3d80a",
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-rio-de-janeiro.html": [
@@ -2364,7 +2376,7 @@
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-santa-catarina.html": [
-"b9e44be9b1bc3531",
+"fb51e585dfcbaf2b",
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-sao-caetano-do-sul-sp.html": [
@@ -2380,7 +2392,7 @@
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-sao-pedro-da-aldeia-rj.html": [
-"02a6dcf396172eba",
+"e089e005d04b7ccd",
 "2026-12-26"
 ],
 "area-eletricidade-e-energia-sergipe.html": [
@@ -2496,15 +2508,15 @@
 "2026-12-26"
 ],
 "area-eletronica-e-automacao-santa-catarina.html": [
-"c0aac01c56b2cd5a",
+"da863035a3efdaa4",
 "2026-12-26"
 ],
 "area-eletronica-e-automacao-sao-paulo-sp.html": [
-"d48b26b574b1c824",
+"1753f5d3669f5f7e",
 "2026-12-26"
 ],
 "area-eletronica-e-automacao-sao-paulo.html": [
-"e09fb3eb2d07f33f",
+"d1841d90a1617dfa",
 "2026-12-26"
 ],
 "area-eletronica-e-automacao-sergipe.html": [
@@ -2640,7 +2652,7 @@
 "2026-12-26"
 ],
 "area-empreendedorismo-e-pequenos-negocios-santa-catarina.html": [
-"39f11375a8f0bcdd",
+"d677a06f49405006",
 "2026-12-26"
 ],
 "area-empreendedorismo-e-pequenos-negocios-sao-paulo-sp.html": [
@@ -2760,7 +2772,7 @@
 "2026-12-26"
 ],
 "area-financas-contabilidade-e-credito-santa-catarina.html": [
-"b582aa151ea1ae0a",
+"85918e87b4551dfd",
 "2026-12-26"
 ],
 "area-financas-contabilidade-e-credito-santo-andre-sp.html": [
@@ -2768,11 +2780,11 @@
 "2026-12-26"
 ],
 "area-financas-contabilidade-e-credito-sao-paulo-sp.html": [
-"d61b939bb76cb63f",
+"27b186c0b9e2bd12",
 "2026-12-26"
 ],
 "area-financas-contabilidade-e-credito-sao-paulo.html": [
-"b70dd68fa7d2b380",
+"99fc3712256373d8",
 "2026-12-26"
 ],
 "area-financas-contabilidade-e-credito-sergipe.html": [
@@ -2848,7 +2860,7 @@
 "2026-12-26"
 ],
 "area-industria-e-producao-niteroi-rj.html": [
-"fe17d5d050ff536b",
+"5156e8f8df3f2e24",
 "2026-12-26"
 ],
 "area-industria-e-producao-online.html": [
@@ -2900,7 +2912,7 @@
 "2026-12-26"
 ],
 "area-industria-e-producao-santa-catarina.html": [
-"822453a86e77dc82",
+"d70ff790ee32d60b",
 "2026-12-26"
 ],
 "area-industria-e-producao-santarem-pa.html": [
@@ -2976,19 +2988,19 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-caiaponia-go.html": [
-"20c4afeec65e4e72",
+"31492471bbc88db0",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-campo-mourao-pr.html": [
-"8f463434ecb1b838",
+"0697f8828d597156",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-campos-lindos-go.html": [
-"388a35cd88acd526",
+"e1755962d9512d28",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-catalao-go.html": [
-"d44750f7aa8157ec",
+"d51090947812436a",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-ceara.html": [
@@ -2996,7 +3008,7 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-curitiba-pr.html": [
-"f9f5c25f27d67489",
+"813f99d9ecc4a304",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-distrito-federal.html": [
@@ -3008,11 +3020,11 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-goianesia-go.html": [
-"2dd9cf5cdbf8a0f1",
+"b349309b43b2bda8",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-goiania-go.html": [
-"ae4db8fa84125b8d",
+"d1be022ba7ba2c92",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-goias.html": [
@@ -3032,7 +3044,7 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-marilia-sp.html": [
-"67141c4824a8910c",
+"6232438b3a800721",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-mato-grosso-do-sul.html": [
@@ -3048,7 +3060,7 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-niquelandia-go.html": [
-"cc21ea798dbd7764",
+"7059fedd2d8e2f7b",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-nossa-senhora-da-gloria-se.html": [
@@ -3056,11 +3068,11 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-online.html": [
-"5ed348e75e74e42f",
+"ab3c200070609c24",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-ourinhos-sp.html": [
-"608eacae781fe162",
+"ef8354d403baae38",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-palmas-to.html": [
@@ -3092,19 +3104,19 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-piranhas-go.html": [
-"ffd9b22a8f9ba06b",
+"41becc9f6e490a30",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-pires-do-rio-go.html": [
-"8c6a416bc36e9be0",
+"99cc370268716493",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-porangatu-go.html": [
-"33a2820597991e6b",
+"35e1ff9a1a61a000",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-porteirao-go.html": [
-"b27de0cfd9ffba52",
+"3d0353eb59b9eee6",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-rio-de-janeiro.html": [
@@ -3128,15 +3140,15 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-santa-catarina.html": [
-"553f9831ebe7e07f",
+"13fcac50f87e6621",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-santa-helena-de-goias-go.html": [
-"1f1e0be6998d9236",
+"9e35b78648729bc2",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-sao-caetano-do-sul-sp.html": [
-"f20d6558bf9f8736",
+"3ae4ea1fdeee0003",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-sao-paulo-sp.html": [
@@ -3156,7 +3168,7 @@
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-taubate-sp.html": [
-"2fbabb5def1e7d70",
+"54bf13c59f98a85a",
 "2026-12-26"
 ],
 "area-informatica-basica-e-escritorio-digital-tocantins.html": [
@@ -3264,7 +3276,7 @@
 "2026-12-26"
 ],
 "area-jardinagem-e-paisagismo-santa-catarina.html": [
-"a1b5a5e6980c4ef7",
+"30a9e99db919bdc1",
 "2026-12-26"
 ],
 "area-jardinagem-e-paisagismo-sao-paulo-sp.html": [
@@ -3392,7 +3404,7 @@
 "2026-12-26"
 ],
 "area-logistica-e-estoque-santa-catarina.html": [
-"e916fcfdf4b8b3eb",
+"ae12ffd0154a00b6",
 "2026-12-26"
 ],
 "area-logistica-e-estoque-santarem-pa.html": [
@@ -3504,7 +3516,7 @@
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-nova-iguacu-rj.html": [
-"3af6dd2501c28e0d",
+"0ad8bca2dc742a9a",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-online.html": [
@@ -3532,15 +3544,15 @@
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-porto-alegre-rs.html": [
-"f806d515c0f0c5e2",
+"12ae84e155f114d5",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-resende-rj.html": [
-"754f26adba9f6059",
+"ddda77b948b0be93",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-rio-de-janeiro-rj.html": [
-"792141c282a6a7f0",
+"e5d3f09db3be4d44",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-rio-de-janeiro.html": [
@@ -3576,7 +3588,7 @@
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-sao-pedro-da-aldeia-rj.html": [
-"79792dc4d8f76144",
+"dfab2242197fdd80",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-sergipe.html": [
@@ -3584,7 +3596,7 @@
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-sertaozinho-sp.html": [
-"868c4b6bf23d94bf",
+"64dffb45480b7c88",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-taguatinga-df.html": [
@@ -3596,11 +3608,11 @@
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-tres-rios-rj.html": [
-"80f785d2ac6be15a",
+"c0892c806d81cc19",
 "2026-12-26"
 ],
 "area-mecanica-e-manutencao-volta-redonda-rj.html": [
-"9313949f09b38cea",
+"ab0ab81880b08df6",
 "2026-12-26"
 ],
 "area-meio-ambiente-acre.html": [
@@ -3660,7 +3672,11 @@
 "2026-12-26"
 ],
 "area-meio-ambiente-online.html": [
-"c15c7df04d8e6cc5",
+"23de7c3c7ee72653",
+"2026-12-26"
+],
+"area-meio-ambiente-palhoca-sc.html": [
+"fcab194a86f7f3b8",
 "2026-12-26"
 ],
 "area-meio-ambiente-para.html": [
@@ -3708,7 +3724,7 @@
 "2026-12-26"
 ],
 "area-meio-ambiente-santa-catarina.html": [
-"86c1bb9f0dfce071",
+"d0337394d9497d80",
 "2026-12-26"
 ],
 "area-meio-ambiente-santarem-pa.html": [
@@ -3956,7 +3972,7 @@
 "2026-12-26"
 ],
 "area-musica-artes-e-cultura-santa-catarina.html": [
-"8f1d7616dd1454af",
+"71c53298604bfbe9",
 "2026-12-26"
 ],
 "area-musica-artes-e-cultura-sao-bernardo-do-campo-sp.html": [
@@ -4000,7 +4016,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-arapongas-pr.html": [
-"48843c267bc7db33",
+"5a8655e24dfc402d",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-bahia.html": [
@@ -4012,7 +4028,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-bela-vista-do-paraiso-pr.html": [
-"e9abae2aa3843869",
+"49d30460f56d2c7a",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-brasilia-df.html": [
@@ -4020,15 +4036,15 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-caiaponia-go.html": [
-"7e7334f54a1bf1af",
+"dcd8dd3c0bcfcd0a",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-campo-largo-pr.html": [
-"d2cdc48002d40bae",
+"c2fa9a370b9e0c95",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-castro-pr.html": [
-"9a6917ed70c909bc",
+"96c0789a47d8bac5",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-ceara.html": [
@@ -4036,7 +4052,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-curitiba-pr.html": [
-"8719cb62ab3dd321",
+"43a315c857772c1b",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-diadema-sp.html": [
@@ -4048,7 +4064,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-espera-feliz-mg.html": [
-"af81c9b884fd10bc",
+"676069f92a102d8b",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-espirito-santo.html": [
@@ -4056,7 +4072,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-francisco-beltrao-pr.html": [
-"4e7be705c28242fd",
+"a75d440a59d90071",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-gama-df.html": [
@@ -4064,11 +4080,11 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-goianesia-go.html": [
-"8f8ca35d45fda192",
+"2e1a406b446b508f",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-goiania-go.html": [
-"7ce90ab1e8008c74",
+"442f66b9febf6c21",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-goias.html": [
@@ -4076,7 +4092,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-goiatuba-go.html": [
-"8e5b6953d44f7718",
+"87d098c97a28b6e0",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-guarulhos-sp.html": [
@@ -4088,7 +4104,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-ivaipora-pr.html": [
-"b44220b0d32b079a",
+"d922b996baa5c281",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-limeira-sp.html": [
@@ -4096,7 +4112,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-londrina-pr.html": [
-"5e69cd03bd386703",
+"a74631143a507b0e",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-manaus-am.html": [
@@ -4116,7 +4132,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-medianeira-pr.html": [
-"842acbefeb247f0c",
+"db3a6b535850a137",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-minas-gerais.html": [
@@ -4148,7 +4164,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-passos-maia-sc.html": [
-"17211f085f0451eb",
+"c94f6698fc9b0702",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-pernambuco.html": [
@@ -4160,15 +4176,15 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-porangatu-go.html": [
-"bdee35ff9071b477",
+"243cb2246db65666",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-porto-alegre-rs.html": [
-"27bb1073d4367c67",
+"9ccfa58539581ebf",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-prudentopolis-pr.html": [
-"9f5acc2701f5c281",
+"11f74be5b2944fde",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-ribeirao-preto-sp.html": [
@@ -4200,11 +4216,11 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-santa-catarina.html": [
-"110e6fa9f3fd8015",
+"4e743f7e7a316acf",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-santa-helena-de-goias-go.html": [
-"e4ce3375b7707382",
+"c872e8caadaec202",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-sao-paulo-sp.html": [
@@ -4220,7 +4236,7 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-senador-canedo-go.html": [
-"9da964bc081a2048",
+"223d5dd23b330d01",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-sergipe.html": [
@@ -4244,19 +4260,19 @@
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-tres-marias-mg.html": [
-"50aba303e11e886c",
+"6eba6b08c1b9906f",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-umuarama-pr.html": [
-"bddf11e500efc2f2",
+"4fcae2c549120b74",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-uniao-da-vitoria-pr.html": [
-"0f650d4e064a973d",
+"d46d5edcfb9b3894",
 "2026-12-26"
 ],
 "area-panificacao-confeitaria-e-alimentos-vargem-bonita-sc.html": [
-"6b2050dec4df8f82",
+"7dd5b9062c302f25",
 "2026-12-26"
 ],
 "area-pesca-e-aquicultura-acre.html": [
@@ -4523,8 +4539,12 @@
 "72ea07891d0eeba6",
 "2026-12-26"
 ],
+"area-programacao-dados-e-sistemas-salto-sp.html": [
+"691896782f988835",
+"2026-12-26"
+],
 "area-programacao-dados-e-sistemas-santa-catarina.html": [
-"66fa5620761144ea",
+"ac4373ec298a049b",
 "2026-12-26"
 ],
 "area-programacao-dados-e-sistemas-sao-caetano-do-sul-sp.html": [
@@ -4540,7 +4560,7 @@
 "2026-12-26"
 ],
 "area-programacao-dados-e-sistemas-sao-paulo.html": [
-"d7eb1753a8c410c7",
+"75a41130d36b514c",
 "2026-12-26"
 ],
 "area-programacao-dados-e-sistemas-sergipe.html": [
@@ -4624,7 +4644,7 @@
 "2026-12-26"
 ],
 "area-recursos-humanos-online.html": [
-"7f4e6ca6802ce38c",
+"8879b1c3a1f55374",
 "2026-12-26"
 ],
 "area-recursos-humanos-para.html": [
@@ -4636,7 +4656,7 @@
 "2026-12-26"
 ],
 "area-recursos-humanos-paraiso-do-norte-pr.html": [
-"53fe24318b81fbe8",
+"7d61cf3b8ef6b5f3",
 "2026-12-26"
 ],
 "area-recursos-humanos-parana.html": [
@@ -4672,7 +4692,7 @@
 "2026-12-26"
 ],
 "area-recursos-humanos-santa-catarina.html": [
-"13d1688e6c0b86ca",
+"25b3924cbc386e97",
 "2026-12-26"
 ],
 "area-recursos-humanos-santo-andre-sp.html": [
@@ -4808,7 +4828,7 @@
 "2026-12-26"
 ],
 "area-redes-suporte-e-manutencao-de-computadores-santa-catarina.html": [
-"4e87e183174fa40c",
+"ee637f84b7f41ab0",
 "2026-12-26"
 ],
 "area-redes-suporte-e-manutencao-de-computadores-sao-caetano-do-sul-sp.html": [
@@ -4860,15 +4880,15 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-americana-sp.html": [
-"92cb898605aefbc2",
+"f821d3b6b9821435",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-aracatuba-sp.html": [
-"c6717f4fb63f51ee",
+"8ec293c87727c539",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-araraquara-sp.html": [
-"f1351293ed1de430",
+"5bdca8f6ad881d59",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-bahia.html": [
@@ -4876,7 +4896,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-barcarena-pa.html": [
-"65b21a29cfa275b0",
+"156a29d8ec1a60f4",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-barras-pi.html": [
@@ -4884,15 +4904,15 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-bauru-sp.html": [
-"2d1c6bf4925755fc",
+"37a1ee489e74010e",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-bebedouro-sp.html": [
-"2c16fe3f25494433",
+"679d7cb3f963da8a",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-belem-pa.html": [
-"092f946513082491",
+"115d71cebb940cf8",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-boa-vista-rr.html": [
@@ -4900,7 +4920,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-botucatu-sp.html": [
-"cf591de1c6340911",
+"7c299871eccb973b",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-brasilia-df.html": [
@@ -4908,7 +4928,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-campinas-sp.html": [
-"ae770d2f85e86023",
+"694feb4cd86a6135",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-campo-maior-pi.html": [
@@ -4916,7 +4936,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-catanduva-sp.html": [
-"dd7ead708dde1b93",
+"d112c1ae67c53b99",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-ceara.html": [
@@ -4924,11 +4944,11 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-curitiba-pr.html": [
-"fe18303acac39c0e",
+"6b6235c94aa45c3e",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-diadema-sp.html": [
-"1c21ebd6380f0307",
+"6abeb17488cae82b",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-distrito-federal.html": [
@@ -4940,11 +4960,11 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-foz-do-iguacu-pr.html": [
-"dffd0dd96370f697",
+"0a34e6af5c973fb5",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-franca-sp.html": [
-"52c727b3622e9a39",
+"010e995520a1d62c",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-goias.html": [
@@ -4952,23 +4972,23 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-guaratingueta-sp.html": [
-"4705855fc18da75e",
+"51310a75cca05721",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-guarulhos-sp.html": [
-"205896ce0fa847db",
+"1b90324791b9e363",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-itapetininga-sp.html": [
-"45c55272cae5cfe0",
+"060dab59326e41e2",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-jundiai-sp.html": [
-"432b72e377996fb0",
+"991655396aceba98",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-limeira-sp.html": [
-"4af42cd9ceb02dbe",
+"b988be1ee2d28eb9",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-maranhao.html": [
@@ -4976,7 +4996,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-marilia-sp.html": [
-"787f0a0e9dd8cec8",
+"d7173b43e8eb6d9c",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-mato-grosso-do-sul.html": [
@@ -4992,11 +5012,11 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-mogi-guacu-sp.html": [
-"fbdffb4b5856e240",
+"978ac69b4056410f",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-monte-alegre-pa.html": [
-"afcf464dabb0cb26",
+"038a2fbbaa2ab605",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-nossa-senhora-da-gloria-se.html": [
@@ -5008,15 +5028,15 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-online.html": [
-"8fc45bc3dc5d5ffb",
+"fa44a0f165ef87a0",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-osasco-sp.html": [
-"51ad21f1694fd1ff",
+"36b9a2cd99c89ec7",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-ourinhos-sp.html": [
-"3b24477f7cb3f53e",
+"088e07e27074cfaa",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-para.html": [
@@ -5060,11 +5080,11 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-pindamonhangaba-sp.html": [
-"62bf65948bc63d35",
+"7525aaa66e98425d",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-piracicaba-sp.html": [
-"eb64cef99b13c2b8",
+"f9b6cb269402bb52",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-piracuruca-pi.html": [
@@ -5076,15 +5096,15 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-presidente-prudente-sp.html": [
-"191c510d89304bcb",
+"0b05e103d8018bc6",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-registro-sp.html": [
-"825b3791deca19d7",
+"6d7d2470f077590c",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-ribeirao-preto-sp.html": [
-"2ce351775b7625ab",
+"5a3dfe3435d87e06",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-rio-de-janeiro.html": [
@@ -5108,55 +5128,55 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-salto-sp.html": [
-"073c476bd41b768f",
+"e299144330c93ed1",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-salvaterra-pa.html": [
-"dfc43b2d9ce7f3a0",
+"f156e92305a9dae5",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-santa-catarina.html": [
-"e61ab0fdcdf70325",
+"09279c20bbc40619",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-santo-andre-sp.html": [
-"41f5448544df6809",
+"ff98f262125be5b0",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-santos-sp.html": [
-"0f53f9a6463a64ee",
+"9840b2f4d9359f1f",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-bernardo-do-campo-sp.html": [
-"5b97db532138292e",
+"7f77ac5162ef8ceb",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-carlos-sp.html": [
-"bd21137fb1146793",
+"05adc64f24021ced",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-jose-do-rio-preto-sp.html": [
-"367ffe2baebd96b0",
+"e54492644528bcbf",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-jose-dos-campos-sp.html": [
-"8dd2c6099c64f5d7",
+"283474801680d62e",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-jose-dos-pinhais-pr.html": [
-"e76b60a748447784",
+"4e036251a0de9fce",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-mateus-do-sul-pr.html": [
-"0da4cbbe3b5b76d4",
+"356160a9f0fc0ee2",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-paulo-sp.html": [
-"a95f7e6ba8599c9c",
+"c3ae04b25f3c77fb",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-paulo.html": [
-"2a4de823ea4edd8c",
+"ca24092cf3736975",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-sao-raimundo-nonato-pi.html": [
@@ -5168,11 +5188,11 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-taboao-da-serra-sp.html": [
-"f8aa9078f7ffb071",
+"deb2bb717ec755b9",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-taubate-sp.html": [
-"884b2dc7d4249963",
+"de9f135f5c491628",
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-teresina-pi.html": [
@@ -5188,7 +5208,7 @@
 "2026-12-26"
 ],
 "area-saude-e-cuidado-de-pessoas-votuporanga-sp.html": [
-"58f16deda3107efa",
+"8c02f7bede7464df",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-acre.html": [
@@ -5232,11 +5252,11 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-jacarezinho-pr.html": [
-"0dedecc51e233cfe",
+"d19a28e91c300973",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-jaguariaiva-pr.html": [
-"c7f264f5bd8943fc",
+"bce4d3731e06c6cd",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-limeira-sp.html": [
@@ -5256,7 +5276,7 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-maringa-pr.html": [
-"35a52ceac2ae4269",
+"297aa4080ee55a75",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-mato-grosso-do-sul.html": [
@@ -5272,11 +5292,11 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-nova-londrina-pr.html": [
-"d849b6681fb298ef",
+"9f5f7b7b52119bac",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-online.html": [
-"40f15d580020e375",
+"2e7f36a135e3893e",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-para.html": [
@@ -5296,7 +5316,7 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-paraiso-do-norte-pr.html": [
-"4366b8a1dacc6ad4",
+"c02a2d728a4cfa86",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-parana.html": [
@@ -5312,7 +5332,7 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-ponta-grossa-pr.html": [
-"825c967829b84d9e",
+"b7c8b2f9b40f7521",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-rio-de-janeiro.html": [
@@ -5336,11 +5356,11 @@
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-santa-catarina.html": [
-"ce0d0214c1297035",
+"03aa1a830da5a590",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-santa-mariana-pr.html": [
-"a77a027113bf2d1b",
+"fa6832cc4e265c02",
 "2026-12-26"
 ],
 "area-seguranca-do-trabalho-e-vigilancia-sao-paulo-sp.html": [
@@ -5400,7 +5420,7 @@
 "2026-12-26"
 ],
 "area-transporte-e-conducao-joao-pinheiro-mg.html": [
-"48f3774152f4444f",
+"52bdbc1c706fc56d",
 "2026-12-26"
 ],
 "area-transporte-e-conducao-manaus-am.html": [
@@ -5468,7 +5488,7 @@
 "2026-12-26"
 ],
 "area-transporte-e-conducao-santa-catarina.html": [
-"ca7ac14b1a31a65e",
+"6d73e552e162365f",
 "2026-12-26"
 ],
 "area-transporte-e-conducao-sao-paulo.html": [
@@ -5560,7 +5580,7 @@
 "2026-12-26"
 ],
 "area-turismo-hotelaria-e-eventos-online.html": [
-"8d5d55d90dc09b86",
+"0039d309acf248aa",
 "2026-12-26"
 ],
 "area-turismo-hotelaria-e-eventos-para.html": [
@@ -5608,7 +5628,7 @@
 "2026-12-26"
 ],
 "area-turismo-hotelaria-e-eventos-santa-catarina.html": [
-"3d162158b1a268b4",
+"7e8a3c4d6309c7ac",
 "2026-12-26"
 ],
 "area-turismo-hotelaria-e-eventos-sao-paulo-sp.html": [
@@ -5675,6 +5695,10 @@
 "0af5eae898c2aafb",
 "2026-12-26"
 ],
+"area-vendas-atendimento-e-comercio-brusque-sc.html": [
+"9ea0d5f0fd88dc56",
+"2026-12-26"
+],
 "area-vendas-atendimento-e-comercio-campinas-sp.html": [
 "a3b163cc02ed0334",
 "2026-12-26"
@@ -5692,11 +5716,15 @@
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-doverlandia-go.html": [
-"d862a9e762f9e896",
+"912f06e4211bd246",
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-espirito-santo.html": [
 "a6a5f5efc542611c",
+"2026-12-26"
+],
+"area-vendas-atendimento-e-comercio-florianopolis-sc.html": [
+"436481a89485cabc",
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-goias.html": [
@@ -5736,7 +5764,7 @@
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-online.html": [
-"cf8229902fe3c3ac",
+"9ffd6016dc1fbc37",
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-osasco-sp.html": [
@@ -5804,7 +5832,7 @@
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-santa-catarina.html": [
-"df344a9f10c92bbd",
+"954d73e29a9b22c1",
 "2026-12-26"
 ],
 "area-vendas-atendimento-e-comercio-santo-andre-sp.html": [
@@ -5996,7 +6024,7 @@
 "2026-12-26"
 ],
 "curso-acoes-de-educacao-em-saude-na-farmacia-c-6d6da2b0.html": [
-"1a7219aa6b7f3c71",
+"ec6719b1186348a9",
 "2026-12-26"
 ],
 "curso-acougueiro-c-9e5bd4d4.html": [
@@ -6104,15 +6132,15 @@
 "2026-12-26"
 ],
 "curso-administracao-rural-administracao-de-conflitos-c-83035c1a.html": [
-"253ae4754c39f580",
-"2026-12-25"
+"6761617d07c7c194",
+"2026-12-26"
 ],
 "curso-administracao-rural-e-busca-por-resultados-c-b806b0f3.html": [
 "b1745e399f7417fe",
 "2026-12-22"
 ],
 "curso-administracao-rural-inteligencia-emocional-c-d881b4d3.html": [
-"ff856664bf08f27c",
+"5ead3b5b06be70a2",
 "2026-12-26"
 ],
 "curso-administracao-rural-legislacao-ambiental-c-074c7689.html": [
@@ -6132,7 +6160,7 @@
 "2026-12-22"
 ],
 "curso-administracao-rural-trabalho-em-equipe-c-1cdbfc60.html": [
-"cb2c54cbcf663314",
+"5ffd490cf41917bb",
 "2026-12-26"
 ],
 "curso-administrador-de-banco-de-dados-c-10b91f92.html": [
@@ -6196,8 +6224,8 @@
 "2026-12-22"
 ],
 "curso-afiacao-de-ferramentas-c-b10911b6.html": [
-"f85b760499fe8636",
-"2026-12-25"
+"92a4476ab638cebd",
+"2026-12-26"
 ],
 "curso-after-effects-cc-finalizacao-e-efeitos-para-video-c-8aca9947.html": [
 "aea052a832f49e3c",
@@ -6220,8 +6248,8 @@
 "2026-12-26"
 ],
 "curso-agente-comunitario-de-transformacao-socioambiental-ifsc-gasp-c-7abdd463.html": [
-"b41a6db60f54e12a",
-"2026-12-25"
+"a836282bb0f27e8e",
+"2026-12-26"
 ],
 "curso-agente-de-aeroporto-c-51ae45c6.html": [
 "fa275114fd396e98",
@@ -6248,7 +6276,7 @@
 "2026-12-22"
 ],
 "curso-agente-de-informacoes-turisticas-c-c03f0447.html": [
-"3fff806e16d63ccb",
+"fbe47031c2dee6b8",
 "2026-12-26"
 ],
 "curso-agente-de-limpeza-e-conservacao-c-126facb3.html": [
@@ -6548,7 +6576,7 @@
 "2026-12-22"
 ],
 "curso-analista-de-credito-c-be3781a9.html": [
-"c5fd6efda528f3a0",
+"54e452df64306698",
 "2026-12-26"
 ],
 "curso-analista-de-dados-c-1bd3bfa1.html": [
@@ -6576,7 +6604,7 @@
 "2026-12-26"
 ],
 "curso-animador-digital-3d-c-358cf9e0.html": [
-"aa133c70e62e68e3",
+"0a51855085fb431b",
 "2026-12-26"
 ],
 "curso-animais-peconhentos-e-venenosos-c-045a3c9f.html": [
@@ -6612,8 +6640,8 @@
 "2026-12-22"
 ],
 "curso-apicultura-criacao-de-abelha-rainha-c-c100199c.html": [
-"78baa233a9cfa356",
-"2026-12-25"
+"2cda71ab3230ec64",
+"2026-12-26"
 ],
 "curso-apicultura-gestao-e-planejamento-do-apiario-modulo-vi-c-c96e6534.html": [
 "ce35c314151217d6",
@@ -6632,12 +6660,12 @@
 "2026-12-25"
 ],
 "curso-apicultura-manejo-de-colmeia-c-ce8cb4d3.html": [
-"68d64b20d9ba0980",
-"2026-12-25"
+"9d5a0e02409f38f5",
+"2026-12-26"
 ],
 "curso-apicultura-meliponicultura-c-b5377924.html": [
-"0a04f3b5013a570f",
-"2026-12-25"
+"b5f99d7b85bacc4a",
+"2026-12-26"
 ],
 "curso-apicultura-polen-propolis-e-cera-alveolada-c-0ef2933c.html": [
 "c37b8e8b5b090bf7",
@@ -6656,8 +6684,8 @@
 "2026-12-22"
 ],
 "curso-apicultura-producao-de-propolis-c-dbb52d09.html": [
-"2bf934b803df7d14",
-"2026-12-25"
+"db08b37eac10a17d",
+"2026-12-26"
 ],
 "curso-apicultura-producao-de-propolis-modulo-v-c-1f65f86a.html": [
 "de8b339176ea92b5",
@@ -6684,8 +6712,8 @@
 "2026-12-25"
 ],
 "curso-aplicacao-de-inteligencia-artificial-para-negocios-c-27de3eb0.html": [
-"43ad12a38d918cf5",
-"2026-12-25"
+"ffb81478395f9a83",
+"2026-12-26"
 ],
 "curso-aplicacao-de-inteligencia-artificial-para-negocios-c-b2318b66.html": [
 "48e72b59a1310833",
@@ -6804,7 +6832,7 @@
 "2026-12-22"
 ],
 "curso-aproveitamento-integral-de-alimentos-c-33d65f63.html": [
-"d71f5ea628dde725",
+"818569143921a5ae",
 "2026-12-26"
 ],
 "curso-aproveitamento-integral-de-alimentos-c-d6f84947.html": [
@@ -6940,7 +6968,7 @@
 "2026-12-23"
 ],
 "curso-artesanato-com-pintura-c-446ed283.html": [
-"01c06c30402bef6b",
+"f63f6902fe4fc01e",
 "2026-12-26"
 ],
 "curso-artesanato-com-produtos-apicolas-c-6f8f2631.html": [
@@ -6960,15 +6988,15 @@
 "2026-12-22"
 ],
 "curso-artesanato-de-bordado-c-2c222651.html": [
-"769dc7a03f6caa90",
+"504a0c7e53dbc46f",
 "2026-12-26"
 ],
 "curso-artesanato-de-costura-em-tecidos-c-518c3db5.html": [
-"567c87d670afc336",
+"1a5502dee0ee41ed",
 "2026-12-26"
 ],
 "curso-artesanato-de-croche-e-trico-c-6348c556.html": [
-"1fea7cae842bb131",
+"346ac5920935827a",
 "2026-12-26"
 ],
 "curso-artesanato-e-decoracao-natalina-c-6236b011.html": [
@@ -7004,7 +7032,7 @@
 "2026-12-22"
 ],
 "curso-artesanato-em-couro-c-a97ef295.html": [
-"aae9445fc949c611",
+"f2a07c972d2be426",
 "2026-12-26"
 ],
 "curso-artesanato-em-couro-confeccao-de-pecas-e-artefatos-de-forma-c-839570b8.html": [
@@ -7052,7 +7080,7 @@
 "2026-12-22"
 ],
 "curso-artesanato-em-tear-com-la-de-ovelha-c-ed7829c2.html": [
-"6f7188ad4f24879f",
+"d4faf64fe64a337f",
 "2026-12-26"
 ],
 "curso-artesanato-introducao-a-costura-e-transformacao-das-pecas-do-c-6be44cc3.html": [
@@ -7092,7 +7120,7 @@
 "2026-12-26"
 ],
 "curso-artesao-em-bordado-a-mao-c-8950b16e.html": [
-"b467edbc0b7cbbeb",
+"8732ae098a125c42",
 "2026-12-26"
 ],
 "curso-arvores-frutiferas-tratos-culturais-colheita-e-pos-colheita-c-65a426c7.html": [
@@ -7136,7 +7164,7 @@
 "2026-12-25"
 ],
 "curso-assistencia-de-enfermagem-em-saude-mental-c-477efe90.html": [
-"cea4d0f4a169ba96",
+"bb2139cb8313de0b",
 "2026-12-26"
 ],
 "curso-assistencia-de-enfermagem-materno-infantil-c-849ee036.html": [
@@ -7144,7 +7172,7 @@
 "2026-12-22"
 ],
 "curso-assistencia-de-enfermagem-na-saude-materno-infantil-e-humani-c-296fb36b.html": [
-"1b1fc1e34b15758e",
+"558a899df909bceb",
 "2026-12-26"
 ],
 "curso-assistencia-de-enfermagem-oncologica-c-5ff487a3.html": [
@@ -7176,7 +7204,7 @@
 "2026-12-26"
 ],
 "curso-assistente-administrativo-c-162610d6.html": [
-"58d0cf8836ebecb0",
+"ccbdf6167d8b13fb",
 "2026-12-26"
 ],
 "curso-assistente-administrativo-c-1e78a592.html": [
@@ -7208,8 +7236,8 @@
 "2026-12-26"
 ],
 "curso-assistente-administrativo-c-9345fcc3.html": [
-"b1fe18b3a24ec01b",
-"2026-12-25"
+"0512750eb75077e7",
+"2026-12-26"
 ],
 "curso-assistente-administrativo-c-9e3cf3e8.html": [
 "b5e2e148d2afb4b5",
@@ -7220,8 +7248,8 @@
 "2026-12-26"
 ],
 "curso-assistente-administrativo-c-e29593ca.html": [
-"524f58d445ed638a",
-"2026-12-25"
+"0bc7ff844ba27ef9",
+"2026-12-26"
 ],
 "curso-assistente-administrativo-c-f332cfe0.html": [
 "dffe95ba6cb2cee5",
@@ -7352,8 +7380,8 @@
 "2026-12-26"
 ],
 "curso-assistente-de-logistica-c-1624efeb.html": [
-"270b43a82b82bc74",
-"2026-12-25"
+"92678ef90fb6e575",
+"2026-12-26"
 ],
 "curso-assistente-de-logistica-c-443c565d.html": [
 "97a48f035a9b0a99",
@@ -7400,8 +7428,8 @@
 "2026-12-25"
 ],
 "curso-assistente-de-marketing-e-vendas-c-16e20ef3.html": [
-"0963faabb3d5da56",
-"2026-12-25"
+"835600a913ae8f2e",
+"2026-12-26"
 ],
 "curso-assistente-de-marketing-e-vendas-c-25aa806f.html": [
 "b1617ab529c71c28",
@@ -7484,8 +7512,8 @@
 "2026-12-26"
 ],
 "curso-assistente-de-recursos-humanos-c-1106ba77.html": [
-"e93b232df1508473",
-"2026-12-25"
+"42a795645a817c3d",
+"2026-12-26"
 ],
 "curso-assistente-de-recursos-humanos-c-2a9bd5c1.html": [
 "0c4106fe175aab53",
@@ -7524,7 +7552,7 @@
 "2026-12-26"
 ],
 "curso-assistente-de-recursos-humanos-c-ed953a00.html": [
-"9fefc1c11f98e81e",
+"6c8254ab5c58469a",
 "2026-12-26"
 ],
 "curso-assistente-de-recursos-humanos-senai-df-gratuidade-regimenta-c-9f594720.html": [
@@ -7684,7 +7712,7 @@
 "2026-12-25"
 ],
 "curso-atendente-de-farmacia-c-e757b991.html": [
-"0dfcc2267d96f7ae",
+"fedb828ce1b14d58",
 "2026-12-26"
 ],
 "curso-atendente-de-lojas-de-roupas-e-calcados-c-565c64d0.html": [
@@ -7820,8 +7848,8 @@
 "2026-12-26"
 ],
 "curso-auriculoterapia-c-bf7cd11f.html": [
-"0d1a4d8bbc82ca12",
-"2026-12-25"
+"ecd4c6abf8fd70a7",
+"2026-12-26"
 ],
 "curso-auriculoterapia-integrada-c-e1ed5d95.html": [
 "00f0b643e036fe16",
@@ -7980,7 +8008,7 @@
 "2026-12-26"
 ],
 "curso-auxiliar-de-cozinha-c-e7b71d34.html": [
-"b83d58f420551baf",
+"09452a816ece41c0",
 "2026-12-26"
 ],
 "curso-auxiliar-de-cozinha-programa-trajetorias-2027-senac-rs-porto-c-a214fdb9.html": [
@@ -8032,8 +8060,8 @@
 "2026-12-26"
 ],
 "curso-auxiliar-de-nutricao-e-dietetica-c-ef96942b.html": [
-"03534c6e53baa8ba",
-"2026-12-25"
+"041cb9620b59a8a7",
+"2026-12-26"
 ],
 "curso-auxiliar-de-padaria-e-confeitaria-c-b179a138.html": [
 "56eab0d1ac4bbd44",
@@ -8076,7 +8104,7 @@
 "2026-12-19"
 ],
 "curso-auxiliar-em-saude-bucal-c-56536e97.html": [
-"e3ab4d60f4e46467",
+"01f9919eb4a416ad",
 "2026-12-26"
 ],
 "curso-auxiliar-em-saude-bucal-c-871e5624.html": [
@@ -8264,7 +8292,7 @@
 "2026-12-26"
 ],
 "curso-barista-c-be186ee8.html": [
-"895a14319e6869f4",
+"c928aeddad53b85c",
 "2026-12-26"
 ],
 "curso-barista-c-d37f3c3c.html": [
@@ -8392,8 +8420,8 @@
 "2026-12-26"
 ],
 "curso-beneficiamento-e-conservacao-de-pescado-c-76709ee1.html": [
-"8a9e06991a14e214",
-"2026-12-25"
+"7c83d887c73fe70c",
+"2026-12-26"
 ],
 "curso-big-data-basico-c-7c1d2085.html": [
 "61d0d2f3ee61177a",
@@ -8476,7 +8504,7 @@
 "2026-12-25"
 ],
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-79041bf1.html": [
-"71be05404cf54f0a",
+"dbf0c54c3d44b1ae",
 "2026-12-26"
 ],
 "curso-boas-praticas-de-seguranca-na-navegacao-web-c-c6a323c8.html": [
@@ -8568,7 +8596,7 @@
 "2026-12-26"
 ],
 "curso-bordado-com-patchcolagem-c-bcd002aa.html": [
-"b1d7873aee7fcad4",
+"e470be0b1ca139bd",
 "2026-12-26"
 ],
 "curso-bordado-livre-c-6918ff03.html": [
@@ -8804,8 +8832,8 @@
 "2026-12-26"
 ],
 "curso-cabeleireiro-c-92f4f71c.html": [
-"98016e9de1c10a5b",
-"2026-12-25"
+"2b32d1deba168194",
+"2026-12-26"
 ],
 "curso-cabeleireiro-c-9d6a06ae.html": [
 "d537ee43ddec477d",
@@ -8928,7 +8956,7 @@
 "2026-12-26"
 ],
 "curso-calculos-e-seguranca-na-administracao-de-medicamentos-c-fab387a3.html": [
-"2d6e4deb78156693",
+"348db6bef36baa7d",
 "2026-12-26"
 ],
 "curso-calculos-utilizados-na-dispensacao-e-controle-de-estoque-de-c-6632d666.html": [
@@ -9012,12 +9040,12 @@
 "2026-12-25"
 ],
 "curso-capatazia-na-bovinocultura-manejo-sanitario-c-245e75ff.html": [
-"5225d14e816dbec3",
-"2026-12-25"
+"7fe0f52110e23d92",
+"2026-12-26"
 ],
 "curso-capatazia-na-bovinocultura-pratica-em-saude-animal-c-634b21f1.html": [
-"b477b97fa0051f9b",
-"2026-12-25"
+"f5f6c70f5914b997",
+"2026-12-26"
 ],
 "curso-captacao-de-recursos-descomplica-c-86f27800.html": [
 "2876c2e44e8c0f2a",
@@ -9092,12 +9120,12 @@
 "2026-12-22"
 ],
 "curso-casqueamento-e-ferrageamento-de-equideos-c-1f793cce.html": [
-"c0aa32ca78330b02",
-"2026-12-25"
+"984bd31df0cfc48f",
+"2026-12-26"
 ],
 "curso-casqueamento-em-bovinos-c-1034a7f5.html": [
-"b69226b45c259acb",
-"2026-12-25"
+"cd844542e9ba59b7",
+"2026-12-26"
 ],
 "curso-ccna-v7-introduction-to-networks-c-2b60622e.html": [
 "972ea1a2a12a045d",
@@ -9272,7 +9300,7 @@
 "2026-12-22"
 ],
 "curso-colaboracao-trabalho-em-equipe-c-2c4b8fe8.html": [
-"bc09e95f12a37f52",
+"7389439ec6dd018b",
 "2026-12-26"
 ],
 "curso-coleta-de-exames-laboratoriais-c-e702f666.html": [
@@ -9336,8 +9364,8 @@
 "2026-12-25"
 ],
 "curso-colheitadeiras-automotrizes-operacao-e-manutencao-c-dd218ab4.html": [
-"57fb8bab282c7c97",
-"2026-12-25"
+"0f3d55ad8f4cef87",
+"2026-12-26"
 ],
 "curso-colorimetria-avancada-c-4a0904ed.html": [
 "f30677bcf22d2824",
@@ -9380,8 +9408,8 @@
 "2026-12-22"
 ],
 "curso-comercializacao-na-propriedade-rural-c-b2517dda.html": [
-"8fd411ae6db983b7",
-"2026-12-25"
+"2cf1747b92a05da6",
+"2026-12-26"
 ],
 "curso-comercio-eletronico-c-28822c44.html": [
 "bce6bc2deb8a7595",
@@ -9652,8 +9680,8 @@
 "2026-12-22"
 ],
 "curso-compostagem-c-227f5155.html": [
-"269a737a8c327cbf",
-"2026-12-25"
+"c749bfceb9b8efa4",
+"2026-12-26"
 ],
 "curso-compostagem-humus-e-substratos-c-c5bd08cf.html": [
 "4775dd73638c3277",
@@ -9748,8 +9776,8 @@
 "2026-12-25"
 ],
 "curso-comunicacao-expressao-oral-e-corporal-c-cb103e3a.html": [
-"66c15cee66bf36cf",
-"2026-12-25"
+"557e3b9d0745f41c",
+"2026-12-26"
 ],
 "curso-comunicacao-integrada-nas-organizacoes-c-5b50fe01.html": [
 "dc4337caa0200e2b",
@@ -9824,8 +9852,8 @@
 "2026-12-22"
 ],
 "curso-condutor-ambiental-local-c-cf92b266.html": [
-"3e9d3979bf3a5ab5",
-"2026-12-25"
+"53828ef7bcddda7c",
+"2026-12-26"
 ],
 "curso-condutor-de-turismo-de-aventura-c-6824ceda.html": [
 "f1664c8db1903132",
@@ -9880,7 +9908,7 @@
 "2026-12-23"
 ],
 "curso-confeitaria-c-e3a2ce95.html": [
-"9d6ad90637296a0f",
+"64c319a8701307bd",
 "2026-12-26"
 ],
 "curso-confeitaria-classica-c-ad575a64.html": [
@@ -10028,11 +10056,11 @@
 "2026-12-22"
 ],
 "curso-conservacao-do-solo-c-b645b5de.html": [
-"18f0b0389fe53cb3",
-"2026-12-25"
+"30aecb4371ff9148",
+"2026-12-26"
 ],
 "curso-conservas-de-frutas-hortalicas-e-temperos-c-18324e6a.html": [
-"3e287b4cc0c7f1a8",
+"2b1d80b30c6c94f8",
 "2026-12-26"
 ],
 "curso-conservas-molhos-e-temperos-c-3adf630a.html": [
@@ -10092,7 +10120,7 @@
 "2026-12-26"
 ],
 "curso-consultoria-em-imagem-e-estilo-c-d209081e.html": [
-"22adc217f5ef59f0",
+"c05cd33f4d9330ca",
 "2026-12-26"
 ],
 "curso-contabilidade-empresarial-c-c3bfbbae.html": [
@@ -10116,7 +10144,7 @@
 "2026-12-26"
 ],
 "curso-contratacao-correta-e-segura-de-mao-de-obra-na-propriedade-r-c-e3a5219b.html": [
-"5beaf0bb6aeb0139",
+"3cfbd42da6a03c7d",
 "2026-12-26"
 ],
 "curso-controlador-e-programador-da-producao-c-f3e776b6.html": [
@@ -10144,8 +10172,8 @@
 "2026-12-26"
 ],
 "curso-controle-agroecologico-de-pragas-e-doencas-c-753bcdfb.html": [
-"8ff2befc136763bc",
-"2026-12-25"
+"8f6dcb8a834a65ec",
+"2026-12-26"
 ],
 "curso-controle-alternativo-de-pragas-e-doencas-c-895b07d4.html": [
 "7b6c42d85e95cc6e",
@@ -10216,8 +10244,8 @@
 "2026-12-26"
 ],
 "curso-controle-de-qualidade-no-transporte-do-leite-c-36ba4747.html": [
-"8ae3b9b45aa556df",
-"2026-12-25"
+"d2f77847e62ddc2b",
+"2026-12-26"
 ],
 "curso-controle-de-riscos-e-sinistros-c-970d49dc.html": [
 "5475bcc1b9cdbc9f",
@@ -10424,7 +10452,7 @@
 "2026-12-26"
 ],
 "curso-costureiro-c-4c9d9a52.html": [
-"a34c10558aca899d",
+"0464b12095ecbd9f",
 "2026-12-26"
 ],
 "curso-costureiro-c-5e97b4a5.html": [
@@ -10576,7 +10604,7 @@
 "2026-12-22"
 ],
 "curso-criacao-de-ilustracoes-vetoriais-c-3daebba9.html": [
-"658a04ce223e697d",
+"c750f1580ca0f7d4",
 "2026-12-26"
 ],
 "curso-criacao-de-midias-para-redes-sociais-c-a9a75039.html": [
@@ -10656,8 +10684,8 @@
 "2026-12-25"
 ],
 "curso-criatividade-pensamento-convergente-e-divergente-c-3a0647bb.html": [
-"784a7f8b11097b0a",
-"2026-12-25"
+"70b949f2df399f52",
+"2026-12-26"
 ],
 "curso-crie-um-site-simples-usando-html-css-e-javascript-c-568bc05e.html": [
 "60b3d98793b652fa",
@@ -10680,7 +10708,7 @@
 "2026-12-22"
 ],
 "curso-cuidador-de-idoso-c-05fd07fd.html": [
-"a31adba871a9038b",
+"19f874ef035f6cd9",
 "2026-12-26"
 ],
 "curso-cuidador-de-idoso-c-1aff820e.html": [
@@ -10696,7 +10724,7 @@
 "2026-12-26"
 ],
 "curso-cuidador-de-idoso-c-6daeaeb0.html": [
-"9e2b7e1a2f7f2948",
+"cecb66de0ac7c2ee",
 "2026-12-26"
 ],
 "curso-cuidador-de-idoso-c-c14f3693.html": [
@@ -10724,7 +10752,7 @@
 "2026-12-25"
 ],
 "curso-cuidador-de-idosos-e-pcd-c-82eddfef.html": [
-"64336a16df58b24a",
+"0161820f48f543bd",
 "2026-12-26"
 ],
 "curso-cuidador-infantil-c-1caf86d0.html": [
@@ -10740,7 +10768,7 @@
 "2026-12-25"
 ],
 "curso-cuidador-infantil-c-8e1311b0.html": [
-"7c8c64818df40949",
+"615f6a74ef141730",
 "2026-12-26"
 ],
 "curso-cuidador-infantil-c-bfb8f806.html": [
@@ -10800,7 +10828,7 @@
 "2026-12-26"
 ],
 "curso-culinaria-de-peixes-e-frutos-do-mar-c-d91a838d.html": [
-"179adbcde2edefa6",
+"0662a18b48a66592",
 "2026-12-26"
 ],
 "curso-culinaria-descomplicada-para-iniciantes-c-0ad41034.html": [
@@ -10884,8 +10912,8 @@
 "2026-12-22"
 ],
 "curso-cultivo-de-plantas-medicinais-c-f3e44f71.html": [
-"1a726ce65d08e798",
-"2026-12-25"
+"39c076370f3e421e",
+"2026-12-26"
 ],
 "curso-cultivo-do-cacau-em-sistemas-sustentaveis-c-a343b823.html": [
 "aca34158b7f55eb9",
@@ -10912,8 +10940,8 @@
 "2026-12-25"
 ],
 "curso-cultivo-protegido-de-hortalicas-c-36bcf7cf.html": [
-"e1dfe5ab8c272885",
-"2026-12-25"
+"0b3bbcb7d4cfcc22",
+"2026-12-26"
 ],
 "curso-cultivos-florestais-ferramentas-manuais-c-a50d5a10.html": [
 "9d86b4eeb4da7417",
@@ -11044,7 +11072,7 @@
 "2026-12-26"
 ],
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-lag-c-6f6246fe.html": [
-"a509ca8228431f70",
+"de4c99bb5672dd05",
 "2026-12-26"
 ],
 "curso-cursos-gratuitos-de-qualificacao-da-fundacao-bradesco-em-mac-c-f9daa43c.html": [
@@ -11212,8 +11240,8 @@
 "2026-12-22"
 ],
 "curso-cursos-tecnicos-subsequentes-gratuitos-da-rede-estadual-de-s-c-9e021015.html": [
-"3f1043878dd74f17",
-"2026-12-25"
+"0f44b8967026f90e",
+"2026-12-26"
 ],
 "curso-customer-success-c-c6c590cb.html": [
 "6da15fab45e2678b",
@@ -11364,7 +11392,7 @@
 "2026-12-26"
 ],
 "curso-depilador-c-7f13115a.html": [
-"9746db4c814ecc4d",
+"b9690fd354a68b75",
 "2026-12-26"
 ],
 "curso-depilador-c-fbbe78e8.html": [
@@ -11376,7 +11404,7 @@
 "2026-12-26"
 ],
 "curso-derivados-de-leite-c-a0cf43a4.html": [
-"5e3b0cc9e1598ac6",
+"fb8db5d5c257b2f6",
 "2026-12-26"
 ],
 "curso-derivados-do-leite-basico-c-9a121c41.html": [
@@ -11612,7 +11640,7 @@
 "2026-12-25"
 ],
 "curso-desenvolvimento-gerencial-c-f3e3af58.html": [
-"ecc275a7f39aa358",
+"7af4bdbc96395bd7",
 "2026-12-26"
 ],
 "curso-desenvolvimento-pessoal-e-interpessoal-c-14291a38.html": [
@@ -11768,7 +11796,7 @@
 "2026-12-26"
 ],
 "curso-design-thinking-c-d5a4f407.html": [
-"ff9d885902a326fe",
+"8ba4d6dc9ca6189a",
 "2026-12-26"
 ],
 "curso-design-thinking-melhore-seus-resultados-nas-midias-sociais-c-1fc204d0.html": [
@@ -11872,8 +11900,8 @@
 "2026-12-26"
 ],
 "curso-digital-skills-inteligencia-artificial-e-chatgpt-c-fdcc1eac.html": [
-"ee50f0e2b63550cd",
-"2026-12-25"
+"357ec4cd740048e8",
+"2026-12-26"
 ],
 "curso-dimensionamento-de-instalacoes-eletricas-prediais-senai-df-g-c-c32a33c9.html": [
 "22b12d6cfca14d05",
@@ -12080,8 +12108,8 @@
 "2026-12-25"
 ],
 "curso-doma-racional-de-equideos-c-0d1a61c3.html": [
-"ddc25e51d2b22b6d",
-"2026-12-25"
+"7063709e9d87ccd8",
+"2026-12-26"
 ],
 "curso-dominando-banco-de-dados-c-7848daa4.html": [
 "1354d1614f4853a5",
@@ -12136,8 +12164,8 @@
 "2026-12-25"
 ],
 "curso-drone-pilotagem-e-operacao-modalidade-presencial-c-ce16dd1e.html": [
-"6ba5e68aa95b8c2b",
-"2026-12-25"
+"c5f2e25d668ab528",
+"2026-12-26"
 ],
 "curso-drones-e-impressoras-3d-operacao-e-manutencao-c-c47cf7d2.html": [
 "ddb991c2d946fe50",
@@ -12264,7 +12292,7 @@
 "2026-12-26"
 ],
 "curso-editor-de-projeto-visual-grafico-c-92a2f90a.html": [
-"cdd92813487e5c0d",
+"f90f55f020efd427",
 "2026-12-26"
 ],
 "curso-editor-de-video-c-592b39dd.html": [
@@ -12296,8 +12324,8 @@
 "2026-12-22"
 ],
 "curso-educacao-ambiental-c-4d796aad.html": [
-"38497157718e84e9",
-"2026-12-25"
+"5e17fa497acaa2b9",
+"2026-12-26"
 ],
 "curso-educacao-climatica-para-educadores-c-2672459c.html": [
 "3d3222597738ddf1",
@@ -12448,8 +12476,8 @@
 "2026-12-22"
 ],
 "curso-elaboracao-de-drinques-e-coqueteis-c-0c2fd721.html": [
-"581b2793dbdc07e9",
-"2026-12-25"
+"44d440b85e97fef4",
+"2026-12-26"
 ],
 "curso-elaboracao-de-laudos-ocupacionais-c-332d2881.html": [
 "16ea76d93a89bd89",
@@ -12468,7 +12496,7 @@
 "2026-12-26"
 ],
 "curso-elaboracao-de-roteiros-turisticos-receptivos-c-81b2b68a.html": [
-"ad77c75260b90412",
+"5328ff22ee5a7fc1",
 "2026-12-26"
 ],
 "curso-elementos-de-paisagem-e-processos-ecologicos-do-bioma-cerrad-c-446ae1cd.html": [
@@ -12668,15 +12696,15 @@
 "2026-12-26"
 ],
 "curso-emissao-de-guias-de-transito-animal-e-gta-e-de-origem-de-pro-c-1d626bcf.html": [
-"2ba375d068fbaadc",
-"2026-12-25"
+"9fb57c96b1372fe5",
+"2026-12-26"
 ],
 "curso-emissao-de-nota-fiscal-eletronica-c-e997a011.html": [
 "c0adb16caf247137",
 "2026-12-26"
 ],
 "curso-emissao-de-nota-fiscal-eletronica-do-produtor-rural-c-4bb249a0.html": [
-"0a5e035fed8176fd",
+"271425eaf6d8cca4",
 "2026-12-26"
 ],
 "curso-emissor-nf-e-sebrae-c-224279db.html": [
@@ -12776,8 +12804,8 @@
 "2026-12-22"
 ],
 "curso-empreendedorismo-rural-c-a076201b.html": [
-"4803f3ae31a8247d",
-"2026-12-25"
+"d082416917ccf4e1",
+"2026-12-26"
 ],
 "curso-empreender-com-as-redes-sociais-c-beaf15ff.html": [
 "d5cd57287f1c50ae",
@@ -12800,8 +12828,8 @@
 "2026-12-25"
 ],
 "curso-empresas-rurais-primeiros-socorros-trabalhadores-em-servicos-c-9837518f.html": [
-"2c9cbf5ef4e4ec47",
-"2026-12-25"
+"b8c6dd8cc86c0915",
+"2026-12-26"
 ],
 "curso-encadernacao-manual-criativa-c-92e457f5.html": [
 "d7f47f702e23455d",
@@ -12852,8 +12880,8 @@
 "2026-12-22"
 ],
 "curso-engenharia-de-prompts-na-comunicacao-com-ia-c-f925f7cf.html": [
-"33ae92067a3727b5",
-"2026-12-25"
+"a8b79d55ac419440",
+"2026-12-26"
 ],
 "curso-ensaios-fisico-quimicos-aplicados-a-insumos-farmaceuticos-c-0067d8cd.html": [
 "e87d6ab1a20679c9",
@@ -12872,7 +12900,7 @@
 "2026-12-26"
 ],
 "curso-ensino-medio-tecnico-em-gerencia-em-saude-c-05cfb46b.html": [
-"66ea4a2f809ba9ed",
+"706311f0fc72b5f1",
 "2026-12-26"
 ],
 "curso-ensino-medio-tecnico-em-informatica-c-c8327377.html": [
@@ -12924,8 +12952,8 @@
 "2026-12-22"
 ],
 "curso-equideocultura-doma-racional-c-6a8ed95a.html": [
-"b231ed46d097bd8c",
-"2026-12-25"
+"ab29116378cbc3b0",
+"2026-12-26"
 ],
 "curso-equideocultura-manejo-de-potros-c-f0a1b480.html": [
 "50a2d993d837cf3a",
@@ -12936,8 +12964,8 @@
 "2026-12-22"
 ],
 "curso-equideocultura-redeas-c-8d7f2bf9.html": [
-"9e5bf968574cb5d0",
-"2026-12-25"
+"da1306e0c81d8a57",
+"2026-12-26"
 ],
 "curso-equideos-aparacao-de-cascos-e-ferrageamento-c-10b7c838.html": [
 "0a616df78d5f445b",
@@ -13192,11 +13220,11 @@
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-auxiliar-de-enfermagem-do-trabalho-c-8728b863.html": [
-"22f8e6fe910fba3e",
+"a2152868506d6e52",
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-enfermagem-do-trabalho-c-468b1010.html": [
-"7a625aed4d5af9e1",
+"194e52641cff73db",
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-enfermagem-do-trabalho-c-ef4204be.html": [
@@ -13204,7 +13232,7 @@
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-enfermagem-em-neonatologia-e-pedia-c-012f247b.html": [
-"ff0022ce69d025ff",
+"772a0330c9a529a0",
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-enfermagem-em-unidade-de-terapia-i-c-af5d0b4d.html": [
@@ -13212,7 +13240,7 @@
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-enfermagem-em-urgencia-e-emergenci-c-02543acd.html": [
-"352929b0e77a016b",
+"a34b26f30abf1546",
 "2026-12-26"
 ],
 "curso-especializacao-tecnica-em-higiene-ocupacional-c-1a973f6d.html": [
@@ -13348,7 +13376,7 @@
 "2026-12-26"
 ],
 "curso-estrategias-de-visual-merchandising-c-668b39e5.html": [
-"da0382749049d3ee",
+"e565a9e21c665089",
 "2026-12-26"
 ],
 "curso-estrategias-para-a-elaboracao-do-programa-de-gerenciamento-d-c-f25da588.html": [
@@ -13528,8 +13556,8 @@
 "2026-12-26"
 ],
 "curso-excelencia-em-vendas-c-e20d1c31.html": [
-"468a9de69a7288d1",
-"2026-12-25"
+"91c60782c222c255",
+"2026-12-26"
 ],
 "curso-excelencia-no-atendimento-e-relacoes-humanas-c-4533155a.html": [
 "53d58e126947eb29",
@@ -13612,8 +13640,8 @@
 "2026-12-24"
 ],
 "curso-fabricacao-de-pizzas-artesanais-c-ebe370bf.html": [
-"cb074a7684cd6547",
-"2026-12-25"
+"11ca6b39d589537b",
+"2026-12-26"
 ],
 "curso-fabricacao-de-queijos-c-6c037f94.html": [
 "c414cd003d819213",
@@ -13724,7 +13752,7 @@
 "2026-12-26"
 ],
 "curso-ferramentas-de-gestao-de-saude-e-seguranca-do-trabalho-c-6be7c786.html": [
-"3d43a4dd76f81ebf",
+"7a861893f5e7d892",
 "2026-12-26"
 ],
 "curso-ferramentas-de-gestao-qualidade-modulo-inovacao-c-ecc50e46.html": [
@@ -13868,8 +13896,8 @@
 "2026-12-19"
 ],
 "curso-floricultura-producao-de-flores-e-plantas-ornamentais-c-ca7d20d6.html": [
-"36a4a44607a7d74e",
-"2026-12-25"
+"dc8f9ebe6e365df8",
+"2026-12-26"
 ],
 "curso-florista-c-650dbb92.html": [
 "c7aa73ea1e52ab4d",
@@ -13900,7 +13928,7 @@
 "2026-12-26"
 ],
 "curso-fluxo-de-caixa-da-atividade-rural-c-89e3bf63.html": [
-"9b7401e468b9dabc",
+"8808f05003d4f36f",
 "2026-12-26"
 ],
 "curso-fluxo-de-caixa-microempreendedor-individual-c-2546d7a0.html": [
@@ -13984,7 +14012,7 @@
 "2026-12-26"
 ],
 "curso-formacao-de-garcom-c-bddaa8c3.html": [
-"50edb25f5f444668",
+"43214f0b9094392c",
 "2026-12-26"
 ],
 "curso-formacao-de-multiplicadores-da-serie-eu-e-meu-dinheiro-c-4f9b7988.html": [
@@ -13992,8 +14020,8 @@
 "2026-12-25"
 ],
 "curso-formacao-de-operadores-de-empilhadeira-nr-11-e-nr-12-c-d2133212.html": [
-"42711078792c5e54",
-"2026-12-25"
+"fac8fe12b27b0348",
+"2026-12-26"
 ],
 "curso-formacao-de-profissionais-de-apoio-para-estudantes-com-trans-c-5a3cbcb3.html": [
 "926cd7c827396872",
@@ -14212,8 +14240,8 @@
 "2026-12-22"
 ],
 "curso-fruticultura-basica-c-3ad88b22.html": [
-"d85188e9ac91d5aa",
-"2026-12-25"
+"1e34ccab75c75e80",
+"2026-12-26"
 ],
 "curso-fruticultura-basica-controle-alternativo-de-pragas-e-doencas-c-59ffb1ac.html": [
 "c56963e2253e9d61",
@@ -14240,12 +14268,12 @@
 "2026-12-25"
 ],
 "curso-fruticultura-implantacao-do-pomar-c-abcf02d3.html": [
-"ef3fa9bc758e519d",
-"2026-12-25"
+"c4f6b28de63da24c",
+"2026-12-26"
 ],
 "curso-fruticultura-manejo-do-pomar-c-9f96127b.html": [
-"c2685f037f2ddfb0",
-"2026-12-25"
+"22e181aebb9aa32e",
+"2026-12-26"
 ],
 "curso-fruticultura-producao-de-mudas-c-bd006360.html": [
 "1e258a6e09165a31",
@@ -14444,7 +14472,7 @@
 "2026-12-26"
 ],
 "curso-games-2d-criando-seu-primeiro-jogo-c-7c413a53.html": [
-"63caa9c4c490c184",
+"2f6bcb0f165538cb",
 "2026-12-26"
 ],
 "curso-games-acessiveis-para-educacao-c-17a3a7b7.html": [
@@ -14632,7 +14660,7 @@
 "2026-12-26"
 ],
 "curso-gestao-da-qualidade-em-processos-c-382e0b76.html": [
-"cd74e99117b150fa",
+"20305889aba46fd3",
 "2026-12-26"
 ],
 "curso-gestao-da-qualidade-em-processos-c-492d9b7b.html": [
@@ -14956,15 +14984,15 @@
 "2026-12-22"
 ],
 "curso-guasqueiro-confeccao-de-pecas-em-couro-etapa-3-c-24df596a.html": [
-"a9e3b2fde7f698e1",
+"978ecf318ba8ae39",
 "2026-12-26"
 ],
 "curso-guasqueiro-preparacao-do-couro-etapa-1-c-f89e7eef.html": [
-"b3cd40b1208880bb",
+"5936c12c95dc21c1",
 "2026-12-26"
 ],
 "curso-guasqueiro-recortes-e-tipos-de-couros-etapa-2-c-7813db5f.html": [
-"a3939fb3bcdedd59",
+"65699616b7f8a7e6",
 "2026-12-26"
 ],
 "curso-guasqueiro-trabalhar-o-couro-c-7bf2a7fb.html": [
@@ -15132,7 +15160,7 @@
 "2026-12-19"
 ],
 "curso-humanizacao-e-excelencia-no-atendimento-em-servicos-de-saude-c-fdb4d5ee.html": [
-"0bee68babb87e699",
+"ff90e932dea8fe41",
 "2026-12-26"
 ],
 "curso-ia-como-ferramenta-de-aprendizagem-e-pesquisa-c-eb3c6c93.html": [
@@ -15176,8 +15204,8 @@
 "2026-12-26"
 ],
 "curso-ia-para-previsao-e-analise-de-dados-c-7c87c6fd.html": [
-"e331bf91b377d632",
-"2026-12-25"
+"ae97dc6a6e769a64",
+"2026-12-26"
 ],
 "curso-ia-para-seu-novo-emprego-c-24152039.html": [
 "8b7ffd3fee92bf50",
@@ -15332,15 +15360,15 @@
 "2026-12-26"
 ],
 "curso-inclusao-digital-rural-informatica-basica-1-c-9e69ba3d.html": [
-"5e3d0419a367256b",
+"aaee9836dc98b12e",
 "2026-12-26"
 ],
 "curso-inclusao-digital-rural-informatica-basica-2-c-1f28624b.html": [
-"f6f62c9b409f29f6",
+"e9daed672d0405a2",
 "2026-12-26"
 ],
 "curso-inclusao-digital-rural-iniciacao-a-informatica-c-7962401b.html": [
-"483145c569ea64d9",
+"2604d764ae6b873c",
 "2026-12-26"
 ],
 "curso-inclusao-digital-rural-windows-kit-movel-c-e7879dec.html": [
@@ -15476,8 +15504,8 @@
 "2026-12-26"
 ],
 "curso-informatica-basica-e-midias-sociais-c-474f05ae.html": [
-"ad055d959a6fe31f",
-"2026-12-25"
+"abb908ef186db02a",
+"2026-12-26"
 ],
 "curso-informatica-basica-excel-inicial-c-82d07e71.html": [
 "387b4aa5b3559d7a",
@@ -15492,7 +15520,7 @@
 "2026-12-26"
 ],
 "curso-informatica-basica-ifsc-criciuma-c-341b0bec.html": [
-"cfb461bbc66bdda5",
+"88bfa0decf6272b3",
 "2026-12-26"
 ],
 "curso-informatica-basica-no-sesc-ler-goiana-bolsas-do-pcg-2027-c-a2626942.html": [
@@ -15536,8 +15564,8 @@
 "2026-12-22"
 ],
 "curso-informatica-essencial-c-80224b67.html": [
-"11816256a4af0a73",
-"2026-12-25"
+"909178debe401834",
+"2026-12-26"
 ],
 "curso-informatica-essencial-windows-e-office-c-cc01eda7.html": [
 "e3e0b85ab1df941c",
@@ -15652,7 +15680,7 @@
 "2026-12-22"
 ],
 "curso-ingles-basico-c-0476d718.html": [
-"7839021e68899cf9",
+"4f1f2dbf520fd6f3",
 "2026-12-26"
 ],
 "curso-ingles-basico-c-31551982.html": [
@@ -15832,8 +15860,8 @@
 "2026-12-25"
 ],
 "curso-inseminacao-artificial-em-bovinos-c-fc60bb01.html": [
-"afdaf711e444399a",
-"2026-12-25"
+"fe29fba55c75da59",
+"2026-12-26"
 ],
 "curso-inseminacao-artificial-em-tempo-fixo-c-e75dfaeb.html": [
 "2e497053990f7d22",
@@ -15920,7 +15948,7 @@
 "2026-12-22"
 ],
 "curso-instalacao-e-manutencao-de-redes-eletricas-c-36a38a14.html": [
-"6158f58365047044",
+"c905b05de1e9fd92",
 "2026-12-26"
 ],
 "curso-instalacao-e-manutencao-de-split-ar-condicionado-mds-sul-c-37c7f802.html": [
@@ -15928,7 +15956,7 @@
 "2026-12-23"
 ],
 "curso-instalacao-eletrica-predial-ifsc-criciuma-c-15f25ca8.html": [
-"5f978df41cdc3192",
+"33a4de11e3082b1a",
 "2026-12-26"
 ],
 "curso-instalacoes-eletricas-industriais-c-9eaf94b5.html": [
@@ -15976,7 +16004,7 @@
 "2026-12-25"
 ],
 "curso-instalador-de-sistemas-fotovoltaicos-ifsc-ararangua-c-32160efb.html": [
-"b69ea18be02e22ea",
+"4be438a729eac3bf",
 "2026-12-26"
 ],
 "curso-instalador-de-sistemas-fotovoltaicos-predial-c-3e6755ab.html": [
@@ -16100,8 +16128,8 @@
 "2026-12-22"
 ],
 "curso-inteligencia-artificial-em-educacao-e-aprendizagem-c-704328ec.html": [
-"724f186cec4f47ec",
-"2026-12-25"
+"a2054daa125dd514",
+"2026-12-26"
 ],
 "curso-inteligencia-artificial-generativa-c-79321995.html": [
 "61b66a20b003d6ed",
@@ -16552,8 +16580,8 @@
 "2026-12-26"
 ],
 "curso-irrigacao-aplicacoes-manejo-e-fertirrigacao-c-d07a026f.html": [
-"73799eced554acdb",
-"2026-12-25"
+"1669d5f3ff1c705c",
+"2026-12-26"
 ],
 "curso-irrigacao-automonitoramento-do-uso-do-recurso-hidrico-na-irr-c-5d51f1df.html": [
 "ee2b5660aa66f79c",
@@ -16632,8 +16660,8 @@
 "2026-12-26"
 ],
 "curso-jardineiro-c-654ef3c6.html": [
-"f4273fa0b99f86e3",
-"2026-12-25"
+"74a80c686eb27efc",
+"2026-12-26"
 ],
 "curso-jardineiro-conducao-manutencao-e-reforma-c-50ace374.html": [
 "d3302c9c94671f47",
@@ -16760,8 +16788,8 @@
 "2026-12-25"
 ],
 "curso-leitura-e-interpretacao-de-desenho-tecnico-e-metrologia-indu-c-abf9161f.html": [
-"dd53e49611c73709",
-"2026-12-25"
+"55dd54052efcb835",
+"2026-12-26"
 ],
 "curso-leitura-e-interpretacao-de-desenhos-e-projetos-de-obras-civi-c-ba6dc24d.html": [
 "b6dcb8e0cd7adf9c",
@@ -16820,8 +16848,8 @@
 "2026-12-25"
 ],
 "curso-libras-basico-c-92cc6ef9.html": [
-"e6e0e537b98105e3",
-"2026-12-25"
+"8d0fd18cca88c9ec",
+"2026-12-26"
 ],
 "curso-libras-basico-e-ingles-basico-modulo-1-centro-de-idiomas-do-c-6aadd0ee.html": [
 "7e0b7a38e5599994",
@@ -16844,8 +16872,8 @@
 "2026-12-25"
 ],
 "curso-libras-intermediario-c-528569c7.html": [
-"44a336e27d2631f9",
-"2026-12-24"
+"2e86bca11ddd6337",
+"2026-12-26"
 ],
 "curso-libras-intermediario-programa-trajetorias-2027-senac-rs-port-c-ed8cd501.html": [
 "7ce888407dda550e",
@@ -17064,8 +17092,8 @@
 "2026-12-26"
 ],
 "curso-logica-de-programacao-c-2449a672.html": [
-"379dac744789821c",
-"2026-12-25"
+"cc086e3ce1d5d7f1",
+"2026-12-26"
 ],
 "curso-logica-de-programacao-c-3e55506b.html": [
 "e73d9dad8adf49be",
@@ -17180,8 +17208,8 @@
 "2026-12-22"
 ],
 "curso-manejo-de-gado-leiteiro-c-24c8b854.html": [
-"74965ebe0084e634",
-"2026-12-25"
+"91f4f5983750f8ad",
+"2026-12-26"
 ],
 "curso-manejo-de-pastagens-c-8cc7af7e.html": [
 "154a7b128e2b2aee",
@@ -17248,8 +17276,8 @@
 "2026-12-26"
 ],
 "curso-manicure-e-pedicure-c-43ec796c.html": [
-"0cdaed1b521cf48a",
-"2026-12-25"
+"8d870cc5b514510f",
+"2026-12-26"
 ],
 "curso-manicure-e-pedicure-c-53c499da.html": [
 "06b9263c1801e559",
@@ -17304,7 +17332,7 @@
 "2026-12-26"
 ],
 "curso-manipulacao-de-capsulas-em-farmacias-c-f5aeb77a.html": [
-"ddb927551dd0b642",
+"a9ec0211bb59a2b5",
 "2026-12-26"
 ],
 "curso-manipulacao-de-formulas-veterinarias-para-caes-e-gatos-c-33eaaa82.html": [
@@ -17472,12 +17500,12 @@
 "2026-12-23"
 ],
 "curso-manutencao-preventiva-preditiva-e-analise-de-falhas-c-3fec93df.html": [
-"af5ce277764bb524",
-"2026-12-25"
+"b4f2019db0198f83",
+"2026-12-26"
 ],
 "curso-manutencao-preventiva-preditiva-e-analise-de-falhas-c-b736f5e5.html": [
-"efc11df96cb2e73f",
-"2026-12-25"
+"c92f9b9ce39600dd",
+"2026-12-26"
 ],
 "curso-mapas-conceituais-na-representacao-e-construcao-de-conhecime-c-f114b565.html": [
 "7e26df435b9a6a38",
@@ -17724,8 +17752,8 @@
 "2026-12-26"
 ],
 "curso-marketing-nas-redes-sociais-c-9cd93ab5.html": [
-"7a3c6d1bd9d58b26",
-"2026-12-25"
+"ab09ce668351f72d",
+"2026-12-26"
 ],
 "curso-marketing-para-produtores-rurais-c-8c53436e.html": [
 "e4fe8245b63b3585",
@@ -17736,7 +17764,7 @@
 "2026-12-22"
 ],
 "curso-marketing-turistico-c-a9ded071.html": [
-"8bb0f88d42ebdf2b",
+"2c9d5eb21c9c30e0",
 "2026-12-26"
 ],
 "curso-marketplace-para-produtores-rurais-c-cb7dac2b.html": [
@@ -17808,7 +17836,7 @@
 "2026-12-26"
 ],
 "curso-massagista-c-a6af4946.html": [
-"8f194c06dab5d277",
+"ac9734e4575d09b6",
 "2026-12-26"
 ],
 "curso-massagista-c-fffe9418.html": [
@@ -17932,7 +17960,7 @@
 "2026-12-22"
 ],
 "curso-maturidade-digital-c-5c7171fc.html": [
-"56aab59ef8ec2c63",
+"a32b58191c95a611",
 "2026-12-26"
 ],
 "curso-me-poupe-invista-com-nathalia-arcuri-c-1e9996fb.html": [
@@ -18012,8 +18040,8 @@
 "2026-12-22"
 ],
 "curso-mecanico-de-freios-suspensao-e-direcao-de-veiculos-leves-ifs-c-88fbbc8b.html": [
-"99de2ec6421c7c88",
-"2026-12-25"
+"68f553deffa8b37c",
+"2026-12-26"
 ],
 "curso-mecanico-de-freios-suspensao-e-direcao-veiculos-leves-c-50c3c154.html": [
 "ef7f72c17a285195",
@@ -18204,8 +18232,8 @@
 "2026-12-26"
 ],
 "curso-mestre-de-obras-ifsc-criciuma-c-8b8c836d.html": [
-"d29a07144d81f856",
-"2026-12-25"
+"8bf8dac9b22c594d",
+"2026-12-26"
 ],
 "curso-mestre-padeiro-c-3903135a.html": [
 "915475be58df7b78",
@@ -18416,7 +18444,7 @@
 "2026-12-25"
 ],
 "curso-modelagem-basica-ifsc-gaspar-c-a0e14fd1.html": [
-"83b6672bc0121f8a",
+"bb9cdb64a890dc08",
 "2026-12-26"
 ],
 "curso-modelagem-bim-para-instalacoes-eletricas-c-7daf0a5a.html": [
@@ -18496,7 +18524,7 @@
 "2026-12-22"
 ],
 "curso-modelista-c-b33e6587.html": [
-"b2ca5956c35005d2",
+"6040081e1b747ad0",
 "2026-12-26"
 ],
 "curso-modelista-c-bdfe4f79.html": [
@@ -18628,7 +18656,7 @@
 "2026-12-26"
 ],
 "curso-montador-e-reparador-de-computador-c-f4b64251.html": [
-"b5afa8b02ef58a4c",
+"bf884d0173282f34",
 "2026-12-26"
 ],
 "curso-montador-e-reparador-de-computadores-c-a6384955.html": [
@@ -18704,8 +18732,8 @@
 "2026-12-25"
 ],
 "curso-motosserra-operacao-e-manutencao-no-corte-de-arvores-c-f6908f1b.html": [
-"1452d8246dcc2619",
-"2026-12-25"
+"eddb99d48a2359ee",
+"2026-12-26"
 ],
 "curso-moulage-basica-c-b0ebea36.html": [
 "0bbf66941aa081f7",
@@ -18740,12 +18768,12 @@
 "2026-12-22"
 ],
 "curso-mulheres-do-agro-inteligencia-emocional-c-921cada1.html": [
-"681f3fb4d41ddcbe",
-"2026-12-25"
+"6f391738ec5c2b26",
+"2026-12-26"
 ],
 "curso-mulheres-do-agro-relacoes-humanas-c-20875869.html": [
-"f168e71fb42c467d",
-"2026-12-25"
+"af10a326be20c7cb",
+"2026-12-26"
 ],
 "curso-mulheres-na-lideranca-potencialize-suas-habilidades-e-impuls-c-459e7376.html": [
 "cd860976eaba1a9e",
@@ -18848,8 +18876,8 @@
 "2026-12-25"
 ],
 "curso-nocoes-de-amarracao-de-cargas-no-transporte-rodoviario-c-47089253.html": [
-"e5e3fde9d12a7874",
-"2026-12-25"
+"4ab7b759e76991e7",
+"2026-12-26"
 ],
 "curso-nocoes-de-atendimento-humanizado-em-saude-c-41cc40d4.html": [
 "2265e83e24150890",
@@ -18928,8 +18956,8 @@
 "2026-12-22"
 ],
 "curso-nr-1-e-gestao-de-riscos-psicossociais-nas-organizacoes-c-0eb7ad7e.html": [
-"f07922c33e04d7a4",
-"2026-12-25"
+"e8049c6d976c90cf",
+"2026-12-26"
 ],
 "curso-nr-10-complementar-seguranca-no-sistema-eletrico-de-potencia-c-d4480876.html": [
 "adf3f75fc2cfba47",
@@ -19096,8 +19124,8 @@
 "2026-12-26"
 ],
 "curso-olericultura-basica-c-e461d945.html": [
-"7f5ca47e4470f9bc",
-"2026-12-25"
+"f700f3cc21096cd4",
+"2026-12-26"
 ],
 "curso-olericultura-basica-compostagem-c-3438bea8.html": [
 "8d37a3668b18a619",
@@ -19140,8 +19168,8 @@
 "2026-12-25"
 ],
 "curso-olericultura-organica-c-5a6976fa.html": [
-"f791300cec284fba",
-"2026-12-25"
+"ca5709686e573870",
+"2026-12-26"
 ],
 "curso-olericultura-planejamento-de-producao-c-0e50778d.html": [
 "44b7a5b6e1dc5288",
@@ -19292,8 +19320,8 @@
 "2026-12-22"
 ],
 "curso-operacao-e-manutencao-de-rocadeiras-c-508423e4.html": [
-"d31b5fac3aa53a40",
-"2026-12-25"
+"999ba6d8edef2b28",
+"2026-12-26"
 ],
 "curso-operacao-e-manutencao-de-rocadora-lateral-c-bd824911.html": [
 "ad594110cd57c4d5",
@@ -19396,7 +19424,7 @@
 "2026-12-26"
 ],
 "curso-operador-de-computador-c-c7f7df81.html": [
-"f495abb6d407987c",
+"086d8a221ccc3f78",
 "2026-12-26"
 ],
 "curso-operador-de-computador-c-c8b094f0.html": [
@@ -19572,19 +19600,19 @@
 "2026-12-25"
 ],
 "curso-oratoria-para-lideres-c-dd3ee458.html": [
-"33ac065f9bb73544",
+"abf86ebf4301edef",
 "2026-12-26"
 ],
 "curso-organizacao-da-propriedade-rural-programa-5s-c-e169b081.html": [
-"3c729bbc5329ada0",
-"2026-12-25"
+"f7566315456b4eec",
+"2026-12-26"
 ],
 "curso-organizacao-de-eventos-de-funeral-c-67cd6972.html": [
 "1b486c1eb8c40823",
 "2026-12-26"
 ],
 "curso-organizacao-de-eventos-ifsc-urupema-c-1536d533.html": [
-"9601ec915653c9d3",
+"7a4891d354bb4c62",
 "2026-12-26"
 ],
 "curso-organizacao-de-shows-c-a1209d85.html": [
@@ -19872,7 +19900,7 @@
 "2026-12-25"
 ],
 "curso-pensamento-critico-analise-critica-e-resolucao-de-problemas-c-110943b1.html": [
-"172b7070f92049e4",
+"275ad5e91c81d50b",
 "2026-12-26"
 ],
 "curso-penteados-c-88be2173.html": [
@@ -19920,7 +19948,7 @@
 "2026-12-19"
 ],
 "curso-pescador-profissional-especializado-pep-ifsc-itajai-c-3a8bc716.html": [
-"655a4a1c22085862",
+"0d666cde1e710096",
 "2026-12-26"
 ],
 "curso-pesquisa-de-mercado-c-e30aab50.html": [
@@ -20008,12 +20036,12 @@
 "2026-12-22"
 ],
 "curso-piscicultura-manejo-reproducao-alevinagem-e-engorda-c-fa27500a.html": [
-"04d69c2cac75475e",
+"0908c264e9f38873",
 "2026-12-26"
 ],
 "curso-piscicultura-producao-intensiva-sanidade-e-gestao-sustentave-c-87337d3f.html": [
-"045a68fde4b779d8",
-"2026-12-25"
+"f9fcb8fcc28c2757",
+"2026-12-26"
 ],
 "curso-piscicultura-qualidade-da-agua-c-8dd9d2ec.html": [
 "f48690c8e39da4af",
@@ -20040,7 +20068,7 @@
 "2026-12-22"
 ],
 "curso-pizzaiolo-c-23a58fdc.html": [
-"5719602d30bcb1f8",
+"3002f29223770c65",
 "2026-12-26"
 ],
 "curso-pizzaiolo-c-6b570cda.html": [
@@ -20196,8 +20224,8 @@
 "2026-12-26"
 ],
 "curso-plano-de-negocios-da-propriedade-rural-c-d971d33b.html": [
-"6b4062d34dc15d2b",
-"2026-12-25"
+"f0a732d23bf02bf6",
+"2026-12-26"
 ],
 "curso-plano-de-negocios-na-pratica-c-12e0f3b5.html": [
 "da7f9ec214386d04",
@@ -20216,11 +20244,11 @@
 "2026-12-22"
 ],
 "curso-plantando-para-o-futuro-horta-no-acolhimento-c-232182eb.html": [
-"b50cefe6d038df71",
-"2026-12-25"
+"a4950f396dd9997c",
+"2026-12-26"
 ],
 "curso-plantando-para-o-futuro-introducao-a-educacao-financeira-aco-c-d349d15e.html": [
-"623e2fbbc529e69f",
+"5ee677cb1d6f813a",
 "2026-12-26"
 ],
 "curso-plantas-de-cobertura-para-conservacao-do-solo-c-0b0c0554.html": [
@@ -20556,7 +20584,7 @@
 "2026-12-22"
 ],
 "curso-preparacao-de-bolos-e-tortas-contemporaneas-c-ca2480c6.html": [
-"56fc0758e9b90fe3",
+"d00475be13f2efbd",
 "2026-12-26"
 ],
 "curso-preparacao-de-ovos-de-pascoa-c-484b8a61.html": [
@@ -20688,7 +20716,7 @@
 "2026-12-22"
 ],
 "curso-prevencao-de-acidentes-e-doencas-relacionadas-ao-trabalho-ru-c-257f64e6.html": [
-"1e652ce604310bf1",
+"9da6a723662e7824",
 "2026-12-26"
 ],
 "curso-prevencao-de-acidentes-e-melhoria-da-qualidade-de-vida-c-c46c1cfb.html": [
@@ -20704,8 +20732,8 @@
 "2026-12-19"
 ],
 "curso-prevencao-de-doencas-cronicas-c-190cd6f9.html": [
-"dcdd21bf0146d92f",
-"2026-12-25"
+"8e50a8704e3dfe23",
+"2026-12-26"
 ],
 "curso-prevencao-de-saude-no-campo-modulo-x-c-969880d1.html": [
 "b27d074e1e740353",
@@ -20752,7 +20780,7 @@
 "2026-12-22"
 ],
 "curso-primeiros-socorros-c-3d4a07de.html": [
-"e3d9b61ea3ae4296",
+"b6095482e2252814",
 "2026-12-26"
 ],
 "curso-primeiros-socorros-c-3e4ee467.html": [
@@ -20772,11 +20800,11 @@
 "2026-12-22"
 ],
 "curso-primeiros-socorros-lei-no-13-722-lei-lucas-c-c789c6b3.html": [
-"dc710cc9bacaa739",
+"4d6a68c081c0171f",
 "2026-12-26"
 ],
 "curso-primeiros-socorros-trabalhadores-em-servicos-de-promocao-e-a-c-ff6e6371.html": [
-"a6431f61573cf6b8",
+"f4ee5c9b8fb01dbc",
 "2026-12-26"
 ],
 "curso-principios-da-etica-na-era-da-inteligencia-artificial-c-339975a3.html": [
@@ -20812,7 +20840,7 @@
 "2026-12-25"
 ],
 "curso-procedimentos-de-enfermagem-e-protocolos-de-aplicabilidade-n-c-c1a06901.html": [
-"8b7a8b509f78e22b",
+"67c93bd583248f2b",
 "2026-12-26"
 ],
 "curso-processamento-agroindustrial-de-cachaca-c-9424417a.html": [
@@ -20944,19 +20972,19 @@
 "2026-12-22"
 ],
 "curso-processamento-de-carne-de-frango-c-24ff44e7.html": [
-"77843c8bc9162fcd",
+"2ec2b37677a8c1ae",
 "2026-12-26"
 ],
 "curso-processamento-de-carne-ovina-c-b5a52514.html": [
-"65e95d35a82d0b84",
+"0904fac84216891f",
 "2026-12-26"
 ],
 "curso-processamento-de-carne-suina-c-4b41c5a1.html": [
-"b226ed05a2a7db9a",
+"aa2757664ec33da8",
 "2026-12-26"
 ],
 "curso-processamento-de-carnes-maturadas-e-defumadas-de-suinos-aves-c-387bc7dd.html": [
-"50f173361095b414",
+"278eaacab2cf9b7a",
 "2026-12-26"
 ],
 "curso-processamento-de-frutas-c-a695c575.html": [
@@ -21052,11 +21080,11 @@
 "2026-12-26"
 ],
 "curso-producao-caseira-de-massas-para-congelamento-c-f4d0d36d.html": [
-"85807bb39af61160",
+"ceb2de64d3730c4a",
 "2026-12-26"
 ],
 "curso-producao-caseira-de-paes-e-biscoitos-c-26d99cb9.html": [
-"7cdca3f0f5b8953e",
+"67b087985ebcace6",
 "2026-12-26"
 ],
 "curso-producao-cinematografica-digital-camera-luz-e-som-c-82e5bad6.html": [
@@ -21140,8 +21168,8 @@
 "2026-12-22"
 ],
 "curso-producao-de-frangos-e-ovos-caipiras-c-2d728bf7.html": [
-"b1042ef5c4441359",
-"2026-12-25"
+"adf1f950f54ddb8b",
+"2026-12-26"
 ],
 "curso-producao-de-geleia-real-e-rainha-c-e34645b6.html": [
 "d545efb173718ed5",
@@ -21180,8 +21208,8 @@
 "2026-12-22"
 ],
 "curso-producao-de-mudas-nativas-c-47f2bd57.html": [
-"d5874aa7150e1653",
-"2026-12-25"
+"92bb08c9907d6bf9",
+"2026-12-26"
 ],
 "curso-producao-de-musica-eletronica-c-1f8e22d8.html": [
 "ed72db9217a1e333",
@@ -21372,8 +21400,8 @@
 "2026-12-25"
 ],
 "curso-programa-de-aperfeicoamento-gerencial-c-1b6fab15.html": [
-"dd91f12117948728",
-"2026-12-25"
+"894f1f5703c5a332",
+"2026-12-26"
 ],
 "curso-programa-de-desenvolvimento-de-empreendedores-c-a3778bab.html": [
 "56d3ef8872514715",
@@ -21388,11 +21416,11 @@
 "2026-12-26"
 ],
 "curso-programa-especial-mulheres-em-campo-c-0541b23f.html": [
-"a2a4a91627f177e0",
+"a4b9c13c6626831f",
 "2026-12-26"
 ],
 "curso-programa-especial-negocio-certo-rural-c-1cdb9862.html": [
-"37a9228b6cd89bfd",
+"ef9a74c2632fefd7",
 "2026-12-26"
 ],
 "curso-programa-join-cubo-capacitacao-para-empreendedores-turma-202-c-b299a1c1.html": [
@@ -21444,7 +21472,7 @@
 "2026-12-26"
 ],
 "curso-programacao-em-java-c-24bc2a69.html": [
-"7862d9fde2c6f115",
+"c98f371df49b8023",
 "2026-12-26"
 ],
 "curso-programacao-em-python-c-57d9fa41.html": [
@@ -21540,8 +21568,8 @@
 "2026-12-25"
 ],
 "curso-programador-web-c-ebdc2c0f.html": [
-"146bc87ee8e66b76",
-"2026-12-25"
+"459552c4614c9afb",
+"2026-12-26"
 ],
 "curso-programador-web-em-tecnologias-front-end-c-687c4268.html": [
 "b724f65c349010ee",
@@ -21556,7 +21584,7 @@
 "2026-12-22"
 ],
 "curso-projetista-de-moveis-c-dac8b724.html": [
-"c6990fc6e8c122ad",
+"5efcd83502c1cde7",
 "2026-12-26"
 ],
 "curso-projetista-moveleiro-senai-df-gratuidade-regimental-edital-0-c-4f13b4af.html": [
@@ -21604,7 +21632,7 @@
 "2026-12-22"
 ],
 "curso-promocao-da-saude-intestinal-estrategias-nutricionais-c-c6f58901.html": [
-"ad33a1c0e641f620",
+"50c9fd9bdc072a9f",
 "2026-12-26"
 ],
 "curso-promocao-da-saude-mental-de-jovens-indigenas-c-f01e3b5a.html": [
@@ -21616,8 +21644,8 @@
 "2026-12-25"
 ],
 "curso-promotor-de-vendas-c-e662ce05.html": [
-"ca830854a60eb26a",
-"2026-12-25"
+"4e552b796ed21f02",
+"2026-12-26"
 ],
 "curso-prospeccao-de-clientes-identifique-seus-clientes-potenciais-c-8797eb26.html": [
 "9109db276842ba30",
@@ -21708,16 +21736,16 @@
 "2026-12-19"
 ],
 "curso-qualidade-de-vida-na-melhor-idade-c-5155b753.html": [
-"a97d81f14b4a71f9",
-"2026-12-25"
+"23477d4d7b4edfa8",
+"2026-12-26"
 ],
 "curso-qualidade-do-leite-c-39349cad.html": [
 "aa1a6196aeaff6a1",
 "2026-12-25"
 ],
 "curso-qualidade-do-leite-c-b6237535.html": [
-"a87dbb6fcabe6c12",
-"2026-12-25"
+"07a6e7c0a1324e68",
+"2026-12-26"
 ],
 "curso-qualidade-e-eficiencia-na-coleta-de-sangue-c-1e4ac0e3.html": [
 "4b5b8142692894a9",
@@ -21740,8 +21768,8 @@
 "2026-12-22"
 ],
 "curso-qualidade-no-atendimento-ao-turista-c-a7069441.html": [
-"e02770d755b57d0c",
-"2026-12-25"
+"0f669dcf7c392d78",
+"2026-12-26"
 ],
 "curso-qualificacao-de-equipes-da-aps-acolhimento-e-aconselhamento-c-bbc2a0c2.html": [
 "1a812bcf4edeffb1",
@@ -21932,8 +21960,8 @@
 "2026-12-26"
 ],
 "curso-recepcionista-em-servicos-de-saude-c-a9a8225c.html": [
-"3fd822f30c9e9503",
-"2026-12-25"
+"762f47f19d0df579",
+"2026-12-26"
 ],
 "curso-recepcionista-em-servicos-de-saude-c-ac20a9d9.html": [
 "fb0244e77c470d14",
@@ -21948,7 +21976,7 @@
 "2026-12-26"
 ],
 "curso-recreador-c-54215c63.html": [
-"55b95b061b70603e",
+"32ee436cb135e07b",
 "2026-12-26"
 ],
 "curso-recria-intensiva-a-pasto-c-33b2b08a.html": [
@@ -22004,16 +22032,16 @@
 "2026-12-22"
 ],
 "curso-redeas-c-5d63e27a.html": [
-"c671839a4b83859b",
-"2026-12-25"
+"952aa76d070d10bd",
+"2026-12-26"
 ],
 "curso-redes-de-computadores-implantacao-de-redes-locais-c-e001df9e.html": [
 "dcd1aae0762cf826",
 "2026-12-26"
 ],
 "curso-redes-eletricas-diagnosticos-energeticos-das-propriedades-ru-c-37b3ad68.html": [
-"0b925fa8d7c390e8",
-"2026-12-25"
+"ce98859baa514358",
+"2026-12-26"
 ],
 "curso-redes-sociais-conceitos-e-organizacao-c-fae0bee9.html": [
 "c33c5cfaf2109204",
@@ -22228,7 +22256,7 @@
 "2026-12-26"
 ],
 "curso-salgadeiro-c-2cbac2e3.html": [
-"6e40ccc0cc379f78",
+"ced0d07d11ce7496",
 "2026-12-26"
 ],
 "curso-salgadeiro-c-51c1b235.html": [
@@ -22252,7 +22280,7 @@
 "2026-12-26"
 ],
 "curso-salgadeiro-c-f17a4b3e.html": [
-"49d34e450014cc99",
+"f94359931a69d3e8",
 "2026-12-26"
 ],
 "curso-salgadeiro-c-f60d1479.html": [
@@ -22276,8 +22304,8 @@
 "2026-12-26"
 ],
 "curso-saneamento-basico-no-meio-rural-c-9505b627.html": [
-"794d7fccfd97ee74",
-"2026-12-25"
+"9f261a971b00995a",
+"2026-12-26"
 ],
 "curso-saneamento-basico-no-meio-rural-fossa-septica-biodigestora-c-8d94b63e.html": [
 "3c331498dd077e29",
@@ -22344,7 +22372,7 @@
 "2026-12-19"
 ],
 "curso-saude-mental-cuidado-interprofissional-na-atencao-psicossoci-c-fa666b06.html": [
-"ad5c99bdb431d61c",
+"e60ee5d2f3289579",
 "2026-12-26"
 ],
 "curso-saude-mental-no-ambiente-de-trabalho-c-576e2f02.html": [
@@ -22440,15 +22468,15 @@
 "2026-12-25"
 ],
 "curso-seguranca-e-saude-no-trabalho-com-agrotoxicos-nr-31-c-0812c4a8.html": [
-"33d28c02423b7fcb",
-"2026-12-25"
+"2755bc323d2a9ef0",
+"2026-12-26"
 ],
 "curso-seguranca-em-maquinas-e-equipamentos-nr12-fundamentos-basico-c-2d1dd95a.html": [
 "32479df5787faadb",
 "2026-12-25"
 ],
 "curso-seguranca-em-servicos-de-eletricidade-nr-10-ifsc-ararangua-c-8da43bb6.html": [
-"4fe0450b6c33c20b",
+"a2e25c91a6b928f8",
 "2026-12-26"
 ],
 "curso-seguranca-espaco-confinado-supervisor-c-00be72f0.html": [
@@ -22716,8 +22744,8 @@
 "2026-12-26"
 ],
 "curso-simulacao-realistica-diretrizes-para-o-suporte-basico-de-vid-c-7602aacb.html": [
-"7812f443b5eeaf1f",
-"2026-12-25"
+"26959f75a99b02a2",
+"2026-12-26"
 ],
 "curso-sinaleiro-amarrador-senai-betim-noite-programa-autonomia-e-r-c-d97f8217.html": [
 "eed3d6d5f5333e7e",
@@ -22876,8 +22904,8 @@
 "2026-12-22"
 ],
 "curso-soldador-arco-eletrico-com-eletrodo-revestido-c-c4b35dcc.html": [
-"8c9b4e9b8961b4d0",
-"2026-12-25"
+"07f4e8429142f885",
+"2026-12-26"
 ],
 "curso-soldador-de-aco-carbono-eletrodo-revestido-4g-c-9dfb95e5.html": [
 "eaa05395b3d297ee",
@@ -22904,12 +22932,12 @@
 "2026-12-22"
 ],
 "curso-soldador-eletrodo-revestido-mig-mag-e-tig-c-04b8ed6c.html": [
-"13e114e5ab46c742",
-"2026-12-25"
+"cb4f15156085ec03",
+"2026-12-26"
 ],
 "curso-soldador-eletrodo-revestido-mig-mag-e-tig-c-385ce7f6.html": [
-"f7a3c1224a8b5fad",
-"2026-12-25"
+"fb4ce1888a694410",
+"2026-12-26"
 ],
 "curso-soldador-eletrodo-revestido-senai-df-gratuidade-regimental-e-c-dea713bb.html": [
 "0834808cb092c59b",
@@ -23044,8 +23072,8 @@
 "2026-12-22"
 ],
 "curso-talento-pessoal-desenvolvendo-habilidades-para-o-futuro-c-792d3e89.html": [
-"5e2c12e41718ffaf",
-"2026-12-25"
+"a92d7f2fd18c5a5a",
+"2026-12-26"
 ],
 "curso-tanque-escavado-c-1fe6ba77.html": [
 "1ae8cfed333e0ab3",
@@ -23116,8 +23144,8 @@
 "2026-12-26"
 ],
 "curso-tecnicas-de-atendimento-em-bares-e-restaurantes-c-069a14ae.html": [
-"14deed507c8110fe",
-"2026-12-25"
+"d4b793b656f17926",
+"2026-12-26"
 ],
 "curso-tecnicas-de-barbearia-c-2e8474e2.html": [
 "bbb6594012fe1cc9",
@@ -23528,8 +23556,8 @@
 "2026-12-22"
 ],
 "curso-tecnico-em-administracao-c-23191d22.html": [
-"9ac9c53e3b3db6bb",
-"2026-12-25"
+"82e247cdd07014fe",
+"2026-12-26"
 ],
 "curso-tecnico-em-administracao-c-2d462e9a.html": [
 "4bc8e8601882a8d2",
@@ -23552,8 +23580,8 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-administracao-c-93a46c18.html": [
-"100bf3419793b2f8",
-"2026-12-25"
+"161d7f354dcd5b00",
+"2026-12-26"
 ],
 "curso-tecnico-em-administracao-c-a38ab106.html": [
 "9dae2b32cad639e2",
@@ -23664,19 +23692,19 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-administracao-subsequente-ifc-fraiburgo-2027-1-c-78e929b1.html": [
-"600c4c544e20080e",
-"2026-12-25"
+"3e9ed201b78e658d",
+"2026-12-26"
 ],
 "curso-tecnico-em-administracao-subsequente-ifc-sao-francisco-do-su-c-e8307619.html": [
-"a3dd001468b6f69a",
-"2026-12-25"
+"5a50ec37ccb2ac61",
+"2026-12-26"
 ],
 "curso-tecnico-em-administracao-subsequente-para-quem-ja-terminou-o-c-0bc92d3f.html": [
-"1dea9fd187dd3192",
+"f39279b3cb048bb9",
 "2026-12-26"
 ],
 "curso-tecnico-em-administracao-subsequente-para-quem-ja-terminou-o-c-d149a1d6.html": [
-"206c3ba3b2b5c3eb",
+"ab437e928581e318",
 "2026-12-26"
 ],
 "curso-tecnico-em-administracao-tailandia-psa-sectet-2027-01-c-b8667469.html": [
@@ -23724,8 +23752,8 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-agrimensura-subsequente-ifc-araquari-2027-1-c-b087fd25.html": [
-"8cc367d94ee57337",
-"2026-12-25"
+"21b7fdd41b5596ee",
+"2026-12-26"
 ],
 "curso-tecnico-em-agroecologia-cameta-psa-sectet-2027-01-c-557d5d24.html": [
 "6e11d1e87f4c8d73",
@@ -23884,15 +23912,15 @@
 "2026-12-22"
 ],
 "curso-tecnico-em-automacao-industrial-concomitante-para-quem-esta-c-ff3c38b3.html": [
-"458115de0d9d51ec",
-"2026-12-25"
+"5ba0f3d3de38b5a1",
+"2026-12-26"
 ],
 "curso-tecnico-em-automacao-industrial-subsequente-ifc-luzerna-2027-c-e699a5e7.html": [
-"ace36f6f466d00a9",
-"2026-12-25"
+"7ff5be659885158d",
+"2026-12-26"
 ],
 "curso-tecnico-em-automacao-industrial-subsequente-para-quem-ja-ter-c-ff741607.html": [
-"d51171f04adb509e",
+"27eea6d868296491",
 "2026-12-26"
 ],
 "curso-tecnico-em-biblioteconomia-belem-psa-sectet-2027-01-c-1ed83c15.html": [
@@ -23956,8 +23984,8 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-comercio-subsequente-para-quem-ja-terminou-o-ensi-c-f7319a50.html": [
-"1eb02bec64828cc2",
-"2026-12-25"
+"c1d0a04289f44e40",
+"2026-12-26"
 ],
 "curso-tecnico-em-computacao-grafica-belem-psa-sectet-2027-01-c-5a3f18ba.html": [
 "fbea9ab735dc9d10",
@@ -24000,8 +24028,8 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-defesa-civil-subsequente-ifc-camboriu-2027-1-c-65d26137.html": [
-"469d70288875706d",
-"2026-12-25"
+"0ca932aba58c78e9",
+"2026-12-26"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-altamira-psa-sectet-2-c-b0ac8ac0.html": [
 "64fad42ffb4fb59a",
@@ -24028,8 +24056,8 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-concomitante-para-que-c-086c801c.html": [
-"d3b2436e9bb6896d",
-"2026-12-25"
+"0f09504a7712ef5f",
+"2026-12-26"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-marituba-psa-sectet-2-c-f63a85d0.html": [
 "a9b53b2cefaff10b",
@@ -24040,12 +24068,12 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-subsequente-ifc-luzer-c-f31c2b81.html": [
-"8905f914177391df",
-"2026-12-25"
+"cf0a5764b84976a2",
+"2026-12-26"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-subsequente-para-quem-c-d1151b1f.html": [
-"03806251605d3ff4",
-"2026-12-25"
+"cfc7c1c1bb9c2e8d",
+"2026-12-26"
 ],
 "curso-tecnico-em-desenvolvimento-de-sistemas-xinguara-psa-sectet-2-c-d90578f2.html": [
 "82e41f24fc7e7494",
@@ -24108,16 +24136,16 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-edificacoes-subsequente-ifc-fraiburgo-2027-1-c-24458f0e.html": [
-"0c8ae70162f734f3",
-"2026-12-25"
+"bf3568a54c96cf26",
+"2026-12-26"
 ],
 "curso-tecnico-em-edificacoes-subsequente-para-quem-ja-terminou-o-e-c-399ab740.html": [
-"56511383a4877d3b",
-"2026-12-25"
+"ea2ca7b4ec0cd207",
+"2026-12-26"
 ],
 "curso-tecnico-em-eletroeletronica-subsequente-para-quem-ja-termino-c-767c9aa7.html": [
-"cecda1f03403b415",
-"2026-12-25"
+"2f1ebcbea8ca5108",
+"2026-12-26"
 ],
 "curso-tecnico-em-eletromecanica-c-f35120dc.html": [
 "e73d7d395942148b",
@@ -24156,15 +24184,15 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-eletrotecnica-subsequente-ifc-videira-2027-1-c-bf092f82.html": [
-"42c7c9d81e106b99",
-"2026-12-25"
+"f447392a71681ed5",
+"2026-12-26"
 ],
 "curso-tecnico-em-eletrotecnica-subsequente-para-quem-ja-terminou-o-c-205f96b2.html": [
-"59a308a1e66854f5",
-"2026-12-25"
+"899c70bfec68b175",
+"2026-12-26"
 ],
 "curso-tecnico-em-eletrotecnica-subsequente-para-quem-ja-terminou-o-c-fb3e5448.html": [
-"6ee8e7f8d804e06a",
+"6dd8c8c08b86d3df",
 "2026-12-26"
 ],
 "curso-tecnico-em-enfermagem-abaetetuba-psa-sectet-2027-01-c-e6cba205.html": [
@@ -24196,7 +24224,7 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-enfermagem-c-7a4d4716.html": [
-"08ce914f51f3864b",
+"e6326c422a0acfc5",
 "2026-12-26"
 ],
 "curso-tecnico-em-enfermagem-c-c7f8e598.html": [
@@ -24520,12 +24548,12 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-informatica-concomitante-para-quem-esta-no-ensino-c-8b89643c.html": [
-"e1f048e297a4e28f",
-"2026-12-25"
+"af6981eff4b42008",
+"2026-12-26"
 ],
 "curso-tecnico-em-informatica-concomitante-para-quem-esta-no-ensino-c-dfa43b70.html": [
-"1cbb4ee3b7d1a2b8",
-"2026-12-25"
+"d19f2bd7af5131bf",
+"2026-12-26"
 ],
 "curso-tecnico-em-informatica-curuca-psa-sectet-2027-01-c-1c493893.html": [
 "bb7850eaded8da9a",
@@ -24612,12 +24640,12 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-informatica-subsequente-ifc-campos-novos-2027-1-c-b5cc8284.html": [
-"baf524bd927d6fad",
-"2026-12-25"
+"7717c48cff4973d3",
+"2026-12-26"
 ],
 "curso-tecnico-em-informatica-subsequente-ifc-mafra-2027-1-c-0bccf04b.html": [
-"63372035fe775a4d",
-"2026-12-25"
+"9ff14cca890675fd",
+"2026-12-26"
 ],
 "curso-tecnico-em-informatica-tailandia-psa-sectet-2027-01-c-71d5e46c.html": [
 "612eaec2f0e698a4",
@@ -24776,7 +24804,7 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-marketing-c-31089672.html": [
-"0ad659b30fe1eeae",
+"2d68b11a308ba2be",
 "2026-12-26"
 ],
 "curso-tecnico-em-marketing-c-4f8d27d0.html": [
@@ -24804,7 +24832,7 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-massoterapia-c-fb969f8b.html": [
-"7018a4348a444f16",
+"1305214d4f9f33de",
 "2026-12-26"
 ],
 "curso-tecnico-em-mecanica-belem-psa-sectet-2027-01-c-5a81ffce.html": [
@@ -24816,36 +24844,36 @@
 "2026-12-22"
 ],
 "curso-tecnico-em-mecanica-concomitante-para-quem-esta-no-ensino-me-c-273e7a5a.html": [
-"634477d632e9300c",
-"2026-12-25"
+"e811a37801a6c431",
+"2026-12-26"
 ],
 "curso-tecnico-em-mecanica-concomitante-para-quem-esta-no-ensino-me-c-f76b750a.html": [
-"7cce01d12db4f95b",
-"2026-12-25"
+"9e47adae59857595",
+"2026-12-26"
 ],
 "curso-tecnico-em-mecanica-integrado-ao-ensino-medio-eja-ifsp-campu-c-8a085759.html": [
 "7b845294350fc5c3",
 "2026-12-25"
 ],
 "curso-tecnico-em-mecanica-subsequente-ifc-blumenau-2027-1-c-2e891508.html": [
-"809470fe92b913a2",
-"2026-12-25"
+"c1840b67e4d5858c",
+"2026-12-26"
 ],
 "curso-tecnico-em-mecanica-subsequente-ifc-luzerna-2027-1-c-4e9106e3.html": [
-"b96df06f83756c27",
-"2026-12-25"
+"1b6526f208cc5f04",
+"2026-12-26"
 ],
 "curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-355a67af.html": [
-"ea2959cf5df1da4c",
+"04240ccd6713c57d",
 "2026-12-26"
 ],
 "curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-37bd4e69.html": [
-"14806c7337df8eb5",
-"2026-12-25"
+"32bf9c8cd3afa948",
+"2026-12-26"
 ],
 "curso-tecnico-em-mecanica-subsequente-para-quem-ja-terminou-o-ensi-c-448e6dae.html": [
-"821446338d73e308",
-"2026-12-25"
+"154049bd2d596057",
+"2026-12-26"
 ],
 "curso-tecnico-em-meio-ambiente-ananindeua-psa-sectet-2027-01-c-da8d02df.html": [
 "c8dfcc0e9ab14a68",
@@ -25108,7 +25136,7 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-publicidade-c-dbb03816.html": [
-"0ce2bdd0406b3b53",
+"1242676b758e7aaf",
 "2026-12-26"
 ],
 "curso-tecnico-em-publicidade-c-eab92c42.html": [
@@ -25132,8 +25160,8 @@
 "2026-12-22"
 ],
 "curso-tecnico-em-quimica-subsequente-para-quem-ja-terminou-o-ensin-c-f6b0cf0e.html": [
-"c759fa0d0d5865f0",
-"2026-12-25"
+"ce55c745cc255fce",
+"2026-12-26"
 ],
 "curso-tecnico-em-radiologia-c-50e3aac1.html": [
 "7d709bf14f4dc597",
@@ -25168,8 +25196,8 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-recursos-humanos-c-51ebfb33.html": [
-"d4de739963467780",
-"2026-12-25"
+"cb4f59cbc59d0acc",
+"2026-12-26"
 ],
 "curso-tecnico-em-recursos-humanos-c-6d1725b8.html": [
 "66fcf1a078d64f2e",
@@ -25192,7 +25220,7 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-recursos-humanos-subsequente-para-quem-ja-termino-c-35d65f64.html": [
-"bbbdf8f3d509b83e",
+"4d37f8dbb7f79160",
 "2026-12-26"
 ],
 "curso-tecnico-em-redes-de-computadores-belem-psa-sectet-2027-01-c-82474bdb.html": [
@@ -25344,8 +25372,8 @@
 "2026-12-22"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-c-843e4382.html": [
-"1c58cab86176af9f",
-"2026-12-25"
+"94abcac10a4fd569",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-c-ca8d7432.html": [
 "a965f77ba2554819",
@@ -25372,8 +25400,8 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-concomitante-para-quem-esta-c-a8376e3b.html": [
-"c6eabffbff705913",
-"2026-12-25"
+"deb89036481f35a9",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-integrado-ao-ensino-medio-e-c-a6beaa4b.html": [
 "4ac6d2e033d24bb5",
@@ -25408,23 +25436,23 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-subsequente-ifc-camboriu-20-c-94ddf466.html": [
-"63278a72156d29ab",
-"2026-12-25"
+"37c8c6fa44d322bc",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-subsequente-ifc-fraiburgo-2-c-dc8b45b2.html": [
-"750a0f28932b5859",
-"2026-12-25"
+"ba6eeea1cce641b5",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-subsequente-ifc-luzerna-202-c-be18f711.html": [
-"1787e0943622c9f7",
-"2026-12-25"
+"96851c206b4314ab",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-subsequente-ifc-videira-202-c-778c935d.html": [
-"22dd2039d639bf53",
-"2026-12-25"
+"4d4a81f48a1fe672",
+"2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-subsequente-para-quem-ja-te-c-fcf29f88.html": [
-"99a96d704d4833dd",
+"df2258be4941060c",
 "2026-12-26"
 ],
 "curso-tecnico-em-seguranca-do-trabalho-tailandia-psa-sectet-2027-0-c-39a03ac8.html": [
@@ -25480,7 +25508,7 @@
 "2026-12-25"
 ],
 "curso-tecnico-em-vendas-c-80b52b03.html": [
-"d24208a02bd621f1",
+"733f4f7492d3ae62",
 "2026-12-26"
 ],
 "curso-tecnico-em-vendas-com-ensino-medio-eja-rede-estadual-do-piau-c-f3ae9680.html": [
@@ -25504,7 +25532,7 @@
 "2026-12-26"
 ],
 "curso-tecnico-em-vestuario-subsequente-para-quem-ja-terminou-o-ens-c-62553f0f.html": [
-"b82eebc837ae9e91",
+"d577daf6a1a3bd3e",
 "2026-12-26"
 ],
 "curso-tecnico-em-veterinaria-belem-psa-sectet-2027-01-c-69a52165.html": [
@@ -25936,7 +25964,7 @@
 "2026-12-26"
 ],
 "curso-torneiro-mecanico-ifsc-ararangua-c-dc27d816.html": [
-"ed79803d35fe7382",
+"1155d0f647750c14",
 "2026-12-26"
 ],
 "curso-torneiro-mecanico-senai-df-gratuidade-regimental-edital-01-2-c-b33e304e.html": [
@@ -26132,8 +26160,8 @@
 "2026-12-26"
 ],
 "curso-transporte-de-animais-vivos-legislacao-seguranca-e-bem-estar-c-79f7ef07.html": [
-"f2c53f229228851c",
-"2026-12-25"
+"4a7424db5f734056",
+"2026-12-26"
 ],
 "curso-transporte-de-cargas-indivisiveis-c-6e3ce3ab.html": [
 "fa3b8a3760c238e1",
@@ -26168,8 +26196,8 @@
 "2026-12-25"
 ],
 "curso-tratores-e-implementos-agricolas-operacao-e-manutencao-c-7a16c8ea.html": [
-"c0d207c11457ab32",
-"2026-12-25"
+"967e41b2c29850ed",
+"2026-12-26"
 ],
 "curso-tratorista-manutencao-de-tratores-c-5ebf200f.html": [
 "4efcf20a961802a9",
@@ -26264,8 +26292,8 @@
 "2026-12-26"
 ],
 "curso-turismo-rural-acolhida-no-meio-rural-c-491b3684.html": [
-"9dc0e37ffec6c504",
-"2026-12-25"
+"5cf3e27978c238c6",
+"2026-12-26"
 ],
 "curso-turismo-rural-consolidacao-do-programa-modulo-x-c-17aab464.html": [
 "1bac663ec1533138",
@@ -26280,7 +26308,7 @@
 "2026-12-22"
 ],
 "curso-turismo-rural-identificacao-e-selecao-de-oportunidades-de-ne-c-57e30a9f.html": [
-"a8426555027593e1",
+"1a78fbbe011f0fae",
 "2026-12-26"
 ],
 "curso-turismo-rural-o-que-e-e-por-onde-comecar-c-4ce6a93e.html": [
@@ -26292,11 +26320,11 @@
 "2026-12-22"
 ],
 "curso-turismo-rural-planejamento-e-implantacao-de-negocios-c-ede829c4.html": [
-"fbd2c27bcfbe347e",
-"2026-12-25"
+"c1e425bd1d5b51a2",
+"2026-12-26"
 ],
 "curso-turismo-rural-produtos-artesanais-como-recursos-turisticos-c-e72b2d1b.html": [
-"691c423b02d7e6b2",
+"f4b39c0c3784c846",
 "2026-12-26"
 ],
 "curso-turismo-rural-recepcao-c-8a86c7b9.html": [
@@ -26304,8 +26332,8 @@
 "2026-12-22"
 ],
 "curso-turismo-rural-valorizacao-e-atratividade-da-gastronomia-loca-c-199d6ded.html": [
-"1bd1920ea6c65349",
-"2026-12-25"
+"afb5645981d2e69f",
+"2026-12-26"
 ],
 "curso-uma-introducao-a-trigonometria-c-df26267d.html": [
 "f92553c3be17f81c",
@@ -26692,8 +26720,8 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-arabuta-sc.html": [
-"16f46ea944861629",
-"2026-12-25"
+"1aa5e8bb00f64849",
+"2026-12-26"
 ],
 "cursos-gratuitos-aracaju-se.html": [
 "ed843e318d704b3b",
@@ -26960,7 +26988,7 @@
 "2026-12-23"
 ],
 "cursos-gratuitos-brusque-sc.html": [
-"447bb54fd7ba33de",
+"7d129eaabe9c2798",
 "2026-12-26"
 ],
 "cursos-gratuitos-bueno-brandao-mg.html": [
@@ -26996,7 +27024,7 @@
 "2026-12-25"
 ],
 "cursos-gratuitos-cacador-sc.html": [
-"ee9b745b56e0bdf2",
+"34c9df0b34ac4bee",
 "2026-12-26"
 ],
 "cursos-gratuitos-cachoeira-alta-go.html": [
@@ -27340,7 +27368,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-concordia-sc.html": [
-"29e07e52c1dbbf4a",
+"af1cb85a1211ba58",
 "2026-12-26"
 ],
 "cursos-gratuitos-conego-marinho-mg.html": [
@@ -27372,7 +27400,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-correia-pinto-sc.html": [
-"d260e3c00ef595af",
+"f41575a26c31c9e0",
 "2026-12-26"
 ],
 "cursos-gratuitos-corumba-ms.html": [
@@ -27384,7 +27412,7 @@
 "2026-12-22"
 ],
 "cursos-gratuitos-criciuma-sc.html": [
-"46e75b8eee4d06bb",
+"66f0d41bc79ee505",
 "2026-12-26"
 ],
 "cursos-gratuitos-cristalina-go.html": [
@@ -27576,7 +27604,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-florianopolis-sc.html": [
-"7f21fd67f563d7c9",
+"a62be16da32e657a",
 "2026-12-26"
 ],
 "cursos-gratuitos-florida-paulista-sp.html": [
@@ -27860,7 +27888,7 @@
 "2026-12-19"
 ],
 "cursos-gratuitos-ipumirim-sc.html": [
-"f3765967d9f7b366",
+"df9ee12354decff0",
 "2026-12-26"
 ],
 "cursos-gratuitos-irati-pr.html": [
@@ -28008,7 +28036,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-jaragua-do-sul-sc.html": [
-"708aa620bf6e41d2",
+"926792a518e7c8c6",
 "2026-12-26"
 ],
 "cursos-gratuitos-jequeri-mg.html": [
@@ -28024,7 +28052,7 @@
 "2026-12-19"
 ],
 "cursos-gratuitos-joacaba-sc.html": [
-"95c40a49d7062cfa",
+"2eeef890dc366d53",
 "2026-12-26"
 ],
 "cursos-gratuitos-joao-pessoa-pb.html": [
@@ -28084,7 +28112,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-lages-sc.html": [
-"ed44af740e01d874",
+"45f1b00cda98a4a6",
 "2026-12-26"
 ],
 "cursos-gratuitos-lagoa-formosa-mg.html": [
@@ -28156,8 +28184,8 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-luzerna-sc.html": [
-"acb0c5268a3e21fc",
-"2026-12-25"
+"07f86865df79b40f",
+"2026-12-26"
 ],
 "cursos-gratuitos-macae-rj.html": [
 "2ccb1c601f10ff12",
@@ -28180,7 +28208,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-mafra-sc.html": [
-"e90a38c83d2a173b",
+"b0c0a1e81c4c85d9",
 "2026-12-26"
 ],
 "cursos-gratuitos-mambore-pr.html": [
@@ -28492,7 +28520,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-palhoca-sc.html": [
-"7de0045c6d678695",
+"247d26fefe845074",
 "2026-12-26"
 ],
 "cursos-gratuitos-palmas-pr.html": [
@@ -28596,8 +28624,8 @@
 "2026-12-22"
 ],
 "cursos-gratuitos-para-conseguir-emprego-santa-catarina.html": [
-"7c385ac63dc1194f",
-"2026-12-25"
+"e4b5b3367f54a35d",
+"2026-12-26"
 ],
 "cursos-gratuitos-para-conseguir-emprego-sao-paulo.html": [
 "6db0e726b050bdf2",
@@ -28612,7 +28640,7 @@
 "2026-12-25"
 ],
 "cursos-gratuitos-para-conseguir-emprego.html": [
-"39d755d9f6bb20a4",
+"340ba6c31df9b25f",
 "2026-12-26"
 ],
 "cursos-gratuitos-para.html": [
@@ -29056,7 +29084,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-santa-catarina.html": [
-"279ed94171e79666",
+"ddf11d2c84400292",
 "2026-12-26"
 ],
 "cursos-gratuitos-santa-cruz-de-monte-castelo-pr.html": [
@@ -29280,15 +29308,15 @@
 "2026-12-19"
 ],
 "cursos-gratuitos-sao-miguel-do-oeste-sc.html": [
-"3cd88c3c4bc3a6af",
+"3641f8f5fb736174",
 "2026-12-26"
 ],
 "cursos-gratuitos-sao-paulo-sp.html": [
-"fbe1efcfb576c907",
+"d95e86431458172a",
 "2026-12-26"
 ],
 "cursos-gratuitos-sao-paulo.html": [
-"04be8c0baf96463a",
+"79745532cc4c4bda",
 "2026-12-26"
 ],
 "cursos-gratuitos-sao-pedro-da-aldeia-rj.html": [
@@ -29488,7 +29516,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-tubarao-sc.html": [
-"b56e248b176886dd",
+"ccb0ebc07e66b9a8",
 "2026-12-26"
 ],
 "cursos-gratuitos-tuneiras-do-oeste-pr.html": [
@@ -29608,7 +29636,7 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-videira-sc.html": [
-"9a1c6a9bf85e84fd",
+"81c689c70cf1b03b",
 "2026-12-26"
 ],
 "cursos-gratuitos-vigia-pa.html": [
@@ -29644,11 +29672,11 @@
 "2026-12-26"
 ],
 "cursos-gratuitos-xanxere-sc.html": [
-"0000fe98cc0485d5",
+"1d4ec2e9507c3647",
 "2026-12-26"
 ],
 "cursos-gratuitos-xaxim-sc.html": [
-"f7fb51b96aa4f6fa",
+"3230c0aa017d46b3",
 "2026-12-26"
 ],
 "cursos-gratuitos-xinguara-pa.html": [
@@ -29656,7 +29684,7 @@
 "2026-12-26"
 ],
 "cursos-por-lugar.html": [
-"e4a58a5f9fc5ad1a",
+"9cbe9cfd23b45639",
 "2026-12-26"
 ],
 "cursos-profissionalizantes-gratuitos-acre.html": [
@@ -29748,11 +29776,11 @@
 "2026-12-25"
 ],
 "cursos-profissionalizantes-gratuitos-santa-catarina.html": [
-"020cc3e4f4154711",
+"5dc69f136a7c2ca5",
 "2026-12-26"
 ],
 "cursos-profissionalizantes-gratuitos-sao-paulo.html": [
-"2a6d3164015898f4",
+"6280faf9400b5cf8",
 "2026-12-26"
 ],
 "cursos-profissionalizantes-gratuitos-sergipe.html": [
@@ -29764,7 +29792,7 @@
 "2026-12-25"
 ],
 "cursos-profissionalizantes-gratuitos.html": [
-"7913a5dab23ea56c",
+"a338425b4bb2f7c3",
 "2026-12-26"
 ],
 "eja-gratuita-terminar-a-escola-amapa.html": [
@@ -29820,8 +29848,8 @@
 "2026-12-19"
 ],
 "feeds.html": [
-"5be71eb2a04ef498",
-"2026-12-25"
+"9707bb8964de45e9",
+"2026-12-26"
 ],
 "guia-ajuda-para-estudar.html": [
 "4199abede03bf250",
@@ -29864,7 +29892,7 @@
 "2026-12-19"
 ],
 "index.html": [
-"9c87f365b05190a9",
+"eddce4f7420e8d47",
 "2026-12-26"
 ],
 "informacoes.html": [

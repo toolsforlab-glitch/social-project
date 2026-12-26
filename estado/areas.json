@@ -1,38 +1,44 @@
 {
- "data": "2026-12-25",
- "classificados": 18,
+ "data": "2026-12-26",
+ "classificados": 11,
  "contagem": {
-  "Não é formação profissional": 5,
-  "Administração e escritório": 5,
-  "Vendas, atendimento e comércio": 3,
-  "Redes, suporte e manutenção de computadores": 2,
-  "Informática básica e escritório digital": 2,
-  "Artesanato": 1
+  "Educação e trabalho social": 1,
+  "Finanças, contabilidade e crédito": 1,
+  "Saúde e cuidado de pessoas": 2,
+  "Eletrônica e automação": 1,
+  "Design, fotografia e comunicação": 3,
+  "Cozinha, gastronomia e bar": 1,
+  "Administração e escritório": 1,
+  "Programação, dados e sistemas": 1
  },
  "duvidas": [
   {
-   "id": "C-963c0bbb",
-   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Caravelas"
+   "id": "C-e7e931af",
+   "titulo": "Agente de Projetos Sociais"
   },
   {
-   "id": "C-864c3751",
-   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Itanhém"
+   "id": "C-4ed213cf",
+   "titulo": "Antroposofia Aplicada à Saúde"
   },
   {
-   "id": "C-ba9c4f9a",
-   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Ibirataia"
+   "id": "C-e895c966",
+   "titulo": "Automação Residencial com Assistente Virtual"
   },
   {
-   "id": "C-5a0fcefb",
-   "titulo": "Técnico em Secretaria Escolar (EaD, subsequente) – IF Baiano, polo Gandu"
+   "id": "C-35382910",
+   "titulo": "Experiências Imersivas e Gestão em Mídias Digitais"
   },
   {
-   "id": "C-6c22ab9c",
-   "titulo": "Trampolim está com 500 vagas abertas em cursos profissionalizantes gratuitos"
+   "id": "C-ff8a5d62",
+   "titulo": "Personal Organizer: mudanças"
   },
   {
-   "id": "C-c76d7e08",
-   "titulo": "Prefeitura de Aracaju promove inclusão e valoriza a criatividade com oficina de artes no Ciras"
+   "id": "C-457966ea",
+   "titulo": "Promob: criação de projetos 3D"
+  },
+  {
+   "id": "C-32c1ec91",
+   "titulo": "UX Design de Produtos Digitais"
   }
  ]
 }

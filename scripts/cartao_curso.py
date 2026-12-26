@@ -190,6 +190,12 @@ def destino_botao(d, em_turma, inscricao=""):
             else "Procurar este curso na página oficial"), ""
 
 
+def guia_html(nota, tag="p"):
+    """A instrução do botão, sempre logo antes dele, com título próprio (pedido do responsável, 25/12/2026: colada no
+    «Mais detalhes da turma» parecia ser o conteúdo dele)."""
+    return (f'<{tag} class="guia-link"><span class="guia-titulo">Ao clicar no botão</span> {nota}</{tag}>' if nota else "")
+
+
 def sem_ancora(u):
     return str(u or "").split("#")[0]
 
@@ -250,8 +256,8 @@ def turma_html(t, c, omitir=()):
                       + (f" <span>({e(rot)})</span>" if rot else "") + "</summary>" + "<br>".join(det) + "</details>")
     if str(t.get("link") or "").startswith("http"):
         rotulo, nota = destino_botao(t.get("destino"), True, t.get("inscricao"))
-        if nota and "nota" not in omitir:
-            linhas.append(f'<span class="guia-link">{nota}</span>')
+        if nota:
+            linhas.append(guia_html(nota, "span"))
         linhas.append(f'<a class="botao acao" href="{e(t["link"])}" rel="noopener">{e(rotulo)}</a>')
     s = "<br>".join(linhas)
     s = re.sub(r'<br>(<details|<div class="requisitos")', r"\1", s)
@@ -275,11 +281,7 @@ def blocos_comuns(turmas, c):
     if docs[0] and all(d == docs[0] for d in docs):
         omitir.append("documentos")
         partes.append(levar_html(docs[0]))
-    notas = [destino_botao(t.get("destino"), True, t.get("inscricao"))[1] if str(t.get("link") or "").startswith("http") else ""
-             for t in turmas]
-    if notas[0] and all(n == notas[0] for n in notas):
-        omitir.append("nota")
-        partes.append(f'<p class="guia-link">{notas[0]}</p>')
+    # a instrução do botão não vem para cá: fica em cada turma, logo antes do botão (25/12/2026)
     if not partes:
         return (), ""
     return tuple(omitir), ('<div class="turmas-comum"><p class="onde-titulo">Para todas as turmas</p>' + "".join(partes) + "</div>")
@@ -418,7 +420,7 @@ def cartao(c, turmas, cidades, lugar):
         if c.get("abertura") and (c.get("situacao") == "Por abrir" or janela.abre_depois(c, janela.hoje())):
             rotulo, nota = "Ver a página oficial", f"A inscrição ainda não abriu. Volte a partir de {e(data_bonita(c['abertura']))}."
         if str(c.get("url") or "").startswith("http"):
-            corpo.append((f'<p class="guia-link">{nota}</p>' if nota else "")
+            corpo.append(guia_html(nota)
                          + f'<a class="botao acao" href="{e(c["url"])}" rel="noopener">{e(rotulo)}</a>')
     else:
         # 8/12/2026 (auditoria): turmas só por abrir não são «com inscrições abertas»

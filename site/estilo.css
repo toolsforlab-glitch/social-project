@@ -267,6 +267,9 @@ a.lembrar { display: table; margin-top: .6rem; font-size: 1rem; }  /* 1rem desde
 .lembrar-aviso { font-size: 1rem; color: var(--tinta-suave); margin: .3rem 0 0; }
 
 .turmas .guia-link { display: block; margin-top: .4rem; font-size: .95rem; color: var(--tinta-suave); }
+/* instrução do botão: bloco próprio, separado do «Mais detalhes da turma», logo antes do botão (25/12/2026) */
+.guia-link { margin-top: .9rem !important; padding-top: .6rem; border-top: 1px solid var(--linha, #dfe3ec); }
+.guia-titulo { display: block; font-weight: 700; color: var(--tinta); margin-bottom: .15rem; }
 .curso > .guia-link { font-size: .95rem; color: var(--tinta-suave); margin: .75rem 0 .25rem; }
 .curso { transition: box-shadow .8s ease, background-color .8s ease; }
 .curso.destacado { box-shadow: 0 0 0 4px var(--anil-claro); background-color: var(--anil-claro); border-radius: var(--raio); }

@@ -2399,8 +2399,24 @@
         resumo = nOpcoes.toLocaleString("pt-BR") + " oportunidades com inscrições abertas" +
           (o && o !== "online" ? " presenciais" : "") + " (em " + (nQuadros === 1 ? "1 resultado" : nQuadros.toLocaleString("pt-BR") + " resultados") + ")";
       }
-      var nBreve = res.filter(soAbreEmBreve).length;
-      if (nBreve && !nVizinhos) {
+      // sem cidade escolhida (estado ou Brasil): os cursos cuja inscrição ainda não abriu vêm ditos à parte, como já
+      // acontecia com a cidade (revisão de 26/12/2026, aprovado pelo responsável: «2 cursos presenciais» no Acre, um
+      // deles a abrir em 04/01). Só a frase da contagem muda; a lista e a ordem ficam iguais.
+      if (!cidade.value && res.length) {
+        var nFut = res.filter(function (c) { return !(c.turmas || []).length && porAbrir(c); }).length;
+        if (nFut && nFut < res.length && resumo.indexOf("oportunidades") < 0) {
+          var nAb = res.length - nFut;
+          resumo = (nAb === 1 ? "1 curso" : mil(nAb) + " cursos") + (o && o !== "online" ? (nAb === 1 ? " presencial" : " presenciais") : "") +
+            " com inscrições abertas e " + (nFut === 1 ? "1 com inscrições a abrir" : mil(nFut) + " com inscrições a abrir") +
+            " nos próximos " + DIAS_POR_ABRIR + " dias" + (emQuadros ? " (" + emQuadros.replace(/^ em /, "") + ")" : "");
+        } else if (nFut && nFut < res.length) {
+          resumo += " e " + (nFut === 1 ? "1 curso com inscrições a abrir" : mil(nFut) + " cursos com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";
+        } else if (nFut) {
+          resumo = (nFut === 1 ? "1 curso com inscrições a abrir" : mil(nFut) + " cursos com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";
+        }
+      }
+      var nBreve = res.filter(function (c) { return soAbreEmBreve(c) || (!(c.turmas || []).length && porAbrir(c)); }).length;
+      if (cidade.value && nBreve && !nVizinhos) {
         var nAgora = res.length - nBreve;
         resumo = (nAgora === 1 ? "1 curso com inscrições abertas" : mil(nAgora) + " cursos com inscrições abertas") + " em " + cidade.value +
           " e " + (nBreve === 1 ? "1 com inscrições a abrir" : mil(nBreve) + " com inscrições a abrir") + " nos próximos " + DIAS_POR_ABRIR + " dias";

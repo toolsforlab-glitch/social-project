@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
 - Revisão das vigias (27/12/2026)
 - Fontes nunca vistas: 7 vigias novos (27/12/2026)
 - Saber Virtual, do CIEE (27/12/2026)
@@ -61,6 +62,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+
+## SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
+
+Decisões do responsável depois da revisão das vigias. (1) Criado à mão o curso C-2f2cd49b, «Carpinteiro de Obras» (SENAI Bahia com a Acelen; mulheres de São Francisco do Conde, Madre de Deus e Candeias; 160 horas; «Por abrir», inscrições de 11 a 17/01/2027; vaga por análise de documentos e ordem de inscrição), a partir da página oficial lida no Chrome, com segunda leitura das frases. Falta confirmar no edital (PDF não aberto) o local das aulas e o certificado. (2) A lista de processos seletivos do SENAI Bahia passa a ser lida na tarefa semanal do Chrome (passo 3c: só avisa e guarda os links em `estado/senai_ba_paginas.json`; não cria cursos). As três páginas que já existiam a 27/12 foram postas no estado. A vigia do GitHub fica, para o caso de o site voltar a responder.
 
 ## Revisão das vigias (27/12/2026)
 

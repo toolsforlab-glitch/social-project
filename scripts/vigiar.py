@@ -89,7 +89,8 @@ VIGIAS = [
      # ser um tipo próprio (/wp-json/wp/v2/processo_seletivo, páginas em /parceria-com-empresas/…) e a busca antiga
      # nas páginas devolvia uma lista vazia (no GitHub, erro), sem aviso. A página antiga do link dá 404.
      # Ensaio de 27/12: mesmo no endereço novo, o site recusa o GitHub (HTTPError); no Chrome abre. Enquanto for
-     # assim, esta vigia não lê nada: fica por decidir passar a leitura para a tarefa semanal do Chrome.
+     # assim, esta vigia não lê nada. Decisão do responsável (27/12/2026): a lista passa a ser lida também na tarefa
+     # semanal do Chrome (passo 3c), que compara com estado/senai_ba_paginas.json e avisa das páginas novas.
      "wp": ["https://www.senaibahia.com.br/wp-json/wp/v2/processo_seletivo?orderby=modified"
             "&per_page=30&_fields=link,title,modified"],
      "estado": "estado/senai_ba_paginas.json", "dias": 30,

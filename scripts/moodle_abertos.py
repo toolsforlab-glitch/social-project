@@ -156,10 +156,49 @@ ILB_FRASE_CERT = ("Ao concluir o curso com média superior a 70 (setenta) pontos
 _ILB_TURMA = re.compile(r"\s*[-–]\s*turma\s*\d+\s*$", re.I)
 
 
+ILB_COPIA = "estado/navegador/ilb_saberes.json"
+ILB_VALIDADE = 14  # dias em que a cópia lida no navegador ainda vale
+
+
 def ler_ilb():
+    """Lê a plataforma diretamente; se ela não abrir a partir do GitHub (27/12/2026: esgota o tempo), usa a cópia lida
+    no Chrome do responsável (`estado/navegador/ilb_saberes.json`) enquanto tiver até 14 dias. Cópia mais velha: erro
+    (fica a pendência para reler no navegador e nada muda)."""
+    try:
+        return _ler_ilb_direto()
+    except Exception as e:  # noqa: BLE001
+        copia = ler_json(ILB_COPIA, None)
+        if not copia:
+            raise
+        from datetime import date
+        idade = (date.fromisoformat(hoje_iso()) - date.fromisoformat(copia["lido_em"])).days
+        if idade > ILB_VALIDADE:
+            raise ValueError(f"o site não abriu ({e}) e a cópia lida no navegador tem {idade} dias: reler no Chrome") from e
+        print(f"  · Saberes (ILB): o site não abriu ({e}); uso a cópia lida no navegador a {copia['lido_em']}.")
+    ok = bool(copia.get("frase_gratuito") and copia.get("frase_publico")) and gratuidade_explicita(ILB_FRASE)
+    vistos, cursos = set(), []
+    for of in copia.get("ofertas", []):
+        if not re.search(r"matr[ií]culas\s+abertas", of.get("nome", ""), re.I):
+            continue
+        url_oferta = f"{ILB_SITE}/course/index.php?categoryid={of['categoria']}"
+        for x in of.get("cursos", []):
+            titulo = _ILB_TURMA.sub("", x["nome"]).strip()
+            chave = "ilb|" + normal(titulo)
+            if chave in vistos or len(titulo) < 3:
+                continue
+            vistos.add(chave)
+            cursos.append({"chave": chave, "id": x["id"], "titulo": titulo, "url": f"{ILB_SITE}/course/info.php?id={x['id']}",
+                           "area": "", "horas": x.get("horas", ""), "descricao": x.get("objetivo", "")[:500],
+                           "prazo": x.get("prazo", ""), "requisitos": "", "publico": "", "gratis": ok,
+                           "certificado_existe": bool(copia.get("frase_certificado")), "oferta": of["nome"],
+                           "url_oferta": url_oferta, "copia": copia["lido_em"]})
+    return ok, cursos
+
+
+def _ler_ilb_direto():
     """(frases conferidas, [cursos]) da oferta com «Matrículas Abertas» dos cursos sem tutoria do ILB. Entre ofertas a
     lista vem vazia (e os cursos passam a «Encerrado»); se a página das ofertas não for reconhecida, levanta erro."""
-    inicio = texto_de_html(baixar(ILB_SITE + "/", timeout=90))
+    inicio = texto_de_html(baixar(ILB_SITE + "/", timeout=40))
     ok = (citacao_valida(ILB_FRASE, inicio) and gratuidade_explicita(ILB_FRASE)
           and citacao_valida(ILB_FRASE_PUBLICO, inicio))
     cert = citacao_valida(ILB_FRASE_CERT, inicio)
@@ -187,6 +226,8 @@ def ler_ilb():
 
 def detalhes_ilb(c):
     """Preenche objetivo, carga horária e duração a partir da página «Sumário» do curso (pública)."""
+    if c.get("copia"):  # já vem preenchido da cópia lida no navegador
+        return c
     texto = texto_de_html(baixar(c["url"], timeout=60))
     m = re.search(r"Objetivo\s+(.*?)\s+Informações Gerais", texto, re.S)
     c["descricao"] = (m.group(1).strip() if m else "")[:500]
@@ -244,9 +285,11 @@ def provas(fonte, c, frase_info=""):
             ev.append(f"certificado: «{CPS_FRASE_CERT}» ({CPS_SITE}/; não diz se tem custo)")
         return " | ".join(ev)[:1500], "gratuito, situação"
     if fonte == "ilb":
-        ev = [f"gratuito: «{ILB_FRASE}» ({ILB_SITE}/; Perguntas Frequentes da página oficial, conferida por código)",
+        como = (f"lida no navegador por Claude a {c['copia']}; o site não abre a partir do GitHub" if c.get("copia")
+                else "conferida por código a cada leitura")
+        ev = [f"gratuito: «{ILB_FRASE}» ({ILB_SITE}/; Perguntas Frequentes da página oficial, {como})",
               f"situação: «{c.get('oferta', '')}» — o curso está na lista dessa oferta ({c.get('url_oferta', '')}; "
-              f"conferida por código a cada leitura) e «{ILB_FRASE_PUBLICO}» ({ILB_SITE}/)"]
+              f"{como}) e «{ILB_FRASE_PUBLICO}» ({ILB_SITE}/)"]
         if c.get("certificado_existe"):
             ev.append(f"certificado: «{ILB_FRASE_CERT}» ({ILB_SITE}/; não diz se tem custo)")
         return " | ".join(ev)[:1500], "gratuito, situação"
@@ -380,7 +423,8 @@ def main():
                 "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": cfgf["origem"],
                 "Notas": cfgf["notas"], "Como me inscrever": cfgf["como"], **VERIFICACAO_INICIAL,
                 "Nota da verificação": f"{hoje}: publicado automaticamente: curso da {cfgf['nome']}; gratuidade e lista de "
-                                       f"cursos disponíveis conferidas por código.",
+                                       f"cursos disponíveis " + (f"lidas no navegador a {c['copia']} (o site não abre a "
+                                       f"partir do GitHub)." if c.get("copia") else "conferidas por código."),
                 "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Evidência": evid,
                 "Campos comprovados": comp, "Página do curso": c["url"]}
             publicados.append(linha)

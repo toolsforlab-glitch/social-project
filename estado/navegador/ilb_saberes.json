@@ -1,0 +1,267 @@
+{
+ "_sobre": "Cópia do que a plataforma Saberes (ILB, Senado Federal) mostra, lida no Chrome do responsável, porque o site não abre a partir do GitHub (esgota o tempo). moodle_abertos.py usa esta cópia quando a leitura direta falha. Para atualizar: abrir saberes.senado.leg.br, conferir as três frases das Perguntas Frequentes, a oferta com «Matrículas Abertas» e o Sumário de cada curso, e regravar este arquivo com a data.",
+ "lido_em": "2026-12-27",
+ "frase_gratuito": true,
+ "frase_publico": true,
+ "frase_certificado": true,
+ "ofertas": [
+  {
+   "categoria": "387",
+   "nome": "Cursos sem tutoria - 2ª oferta de 2026 - Matrículas Abertas",
+   "cursos": [
+    {
+     "id": "3554",
+     "nome": "Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (Parceria STJ/ILB) - Turma 2",
+     "horas": "24",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3574",
+     "nome": "Assédio Moral e Sexual no Trabalho - Turma 2",
+     "horas": "6",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Debater abertamente sobre Assédio Moral e Sexual no Trabalho visa melhorar as condições de trabalho e as relações entra os trabalhadores, melhorando, assim a qualidade de vida dos indivíduos e a sua produtividade. Tornar o ambiente de trabalho livre de qualquer prática ofensiva é a meta principal."
+    },
+    {
+     "id": "3556",
+     "nome": "Cerimonial no Ambiente Legislativo - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3557",
+     "nome": "Cidadania e Democracia na Escola - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3558",
+     "nome": "Conhecendo o Novo Acordo Ortográfico - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Apresentar ao aluno o contexto histórico e as regras do Novo Acordo Ortográfico da Língua Portuguesa."
+    },
+    {
+     "id": "3560",
+     "nome": "Desenvolvimento de Equipes - Turma 2",
+     "horas": "10",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Refletir, com base na administração do tempo e da comunicação eficaz, sobre o desenvolvimento de uma equipe produtiva."
+    },
+    {
+     "id": "3591",
+     "nome": "Dialogando sobre a Lei Maria da Penha - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Geral Contribuir para a redução da cultura da violência doméstica e familiar que atinge as mulheres, por meio do estudo, reflexão e diálogo sobre a Lei Maria da Penha, uma das principais ferramentas legislativas de atuação na assistência, prevenção e erradicação desse fenômeno social complexo e multifacetado que subtrai os direitos das mulheres a uma vida plena e sem violência."
+    },
+    {
+     "id": "3561",
+     "nome": "Direito Administrativo para Gerentes no Setor Público - Turma 2",
+     "horas": "35",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Proporcionar a gestores(as) e servidores(as) públicos(as) conhecimento teórico e prático em Direito Administrativo e Gestão Pública, de modo a fortalecer a segurança jurídica, a eficiência administrativa e a transparência institucional, contribuindo para a melhoria da governança no Senado Federal, no serviço público em geral e na relação com a sociedade."
+    },
+    {
+     "id": "3564",
+     "nome": "Doutrina Política: Liberalismo - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Definir, analisar e discutir o significado das principais correntes de pensamento que inspiram e orientam os partidos políticos de maior expressão - em termos de influência, voto e acesso ao poder - no mundo atual."
+    },
+    {
+     "id": "3562",
+     "nome": "Doutrina Política: Novas Esquerdas - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Definir, analisar e discutir o significado das principais correntes de pensamento que inspiram e orientam os partidos políticos de maior expressão - em termos de influência, voto e acesso ao poder - no mundo atual."
+    },
+    {
+     "id": "3565",
+     "nome": "Doutrina Política: Social-Democracia - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Definir, analisar e discutir o significado das principais correntes de pensamento que inspiram e orientam os partidos políticos de maior expressão - em termos de influência, voto e acesso ao poder - no mundo atual."
+    },
+    {
+     "id": "3566",
+     "nome": "Doutrina Política: Socialismo - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Definir, analisar e discutir o significado das principais correntes de pensamento que inspiram e orientam os partidos políticos de maior expressão - em termos de influência, voto e acesso ao poder - no mundo atual."
+    },
+    {
+     "id": "3567",
+     "nome": "Estado e Organizações da Sociedade Civil: MROSC - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Interpretar o novo regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil."
+    },
+    {
+     "id": "3569",
+     "nome": "Estatuto da Igualdade Racial - Turma 2",
+     "horas": "6",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Familiarizar o estudante aos conceitos e ao texto legal do Estatuto da Igualdade Racial."
+    },
+    {
+     "id": "3570",
+     "nome": "Ética e Administração Pública - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Conceituar ética e cidadania e propor uma reflexão sobre a importância dos temas para o indivíduo, o cidadão e a Administração Pública."
+    },
+    {
+     "id": "3573",
+     "nome": "Excelência no Atendimento - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Apresentar informações gerais a respeito do atendimento ao público sob a ótica da qualidade e da excelência."
+    },
+    {
+     "id": "3571",
+     "nome": "Fundamentos da Integração Regional: O Mercosul - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Instruir os alunos sobre os fundamentos de processos de integração regional em geral, com especial ênfase no Mercosul e no papel a ser desempenhado pelos Congressos Nacionais no contexto da conformação deste bloco econômico."
+    },
+    {
+     "id": "3572",
+     "nome": "Gestão Estratégica com foco na Administração Pública - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Apresentar os principais elementos da gestão estratégica na administração pública."
+    },
+    {
+     "id": "3555",
+     "nome": "Introdução ao Controle Interno - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3559",
+     "nome": "Introdução ao Direito Constitucional - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Apresentar os diversos segmentos do Direito Constitucional através da interpretação dos dispositivos constitucionais."
+    },
+    {
+     "id": "3563",
+     "nome": "Introdução ao Direito do Consumidor (Parceria ILB/ANATEL) - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Tornar acessíveis aos participantes os elementos essenciais ao direito do consumidor, à luz da Constituição Federal e do Código de Defesa do Consumidor."
+    },
+    {
+     "id": "3578",
+     "nome": "Introdução ao Orçamento Público - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Proporcionar conhecimentos básicos, na modalidade a distância, para o entendimento do processo orçamentário no âmbito das Unidades da Federação e contribuir para o desempenho das atividades relacionadas a essa matéria no setor público."
+    },
+    {
+     "id": "3568",
+     "nome": "Lei de Acesso à Informação (Parceria ILB/UFMG) - Turma 2",
+     "horas": "12",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "O curso visa capacitar os agentes públicos de órgãos da administração direta e indireta para atendimento das novas obrigações e diretrizes trazidas na Lei n.º 12.527/11."
+    },
+    {
+     "id": "3579",
+     "nome": "Licitação e Contratos Administrativos: Um olhar para a Lei 14.133, de 2021 - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Capacitar servidores públicos para realizarem contratações públicas sob a égide da Lei nº 14.133, de 2021 - Nova Lei de Licitações, de forma que sejam observados os novos regramentos e que todos os requisitos sejam cumpridos, bem como capacitar demais interessados no tema."
+    },
+    {
+     "id": "3589",
+     "nome": "Mediação do Ensino e da Aprendizagem On-line - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3580",
+     "nome": "O Poder Legislativo - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "O objetivo principal do curso é apresentar o fundamental papel do Poder Legislativo, no âmbito federal, na construção da moderna democracia. Além disso, tem como propósito traçar as principais características do Parlamento no decorrer da história política brasileira, demonstrando suas peculiaridades em cada época."
+    },
+    {
+     "id": "3581",
+     "nome": "O Poder Legislativo Municipal no Brasil - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Contribuir na orientação dos vereadores de todo o País na missão de exercer o poder legislativo nos municípios, bem como informar aos cidadãos sobre as funções da vereança."
+    },
+    {
+     "id": "3582",
+     "nome": "Orçamento Público Avançado - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "O objetivo do curso é oferecer condições suficientes para o aluno aprofundar os conhecimentos em Orçamento Público, no âmbito das Unidades da Federação, fornecendo o instrumental necessário para que compreenda as práticas orçamentárias em todas as fases do processo, desde sua concepção até sua execução viabilizando o desempenho das atividades relacionadas a essa matéria, no setor público."
+    },
+    {
+     "id": "3584",
+     "nome": "Ouvidoria na Administração Pública (Parceria ILB/CGU) - Turma 2",
+     "horas": "20",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Contribuir para a formação de profissionais da área e demais interessados quanto aos fundamentos da Ouvidoria Pública e aspectos básicos relacionados à sua atuação."
+    },
+    {
+     "id": "3553",
+     "nome": "Ouvidoria no Ambiente Legislativo Municipal - Turma 2",
+     "horas": "35",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": ""
+    },
+    {
+     "id": "3583",
+     "nome": "Política Contemporânea - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Concebido com o objetivo de apresentar as instituições políticas democráticas, sua evolução e funcionamento, no Brasil e no mundo."
+    },
+    {
+     "id": "3585",
+     "nome": "Processo Legislativo Federal - Turma 2",
+     "horas": "45",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "O curso, dividido em três módulos, compreendendo um total de 20 unidades, tem por objetivo proporcionar, a todos os interessados, noções sobre os Regimentos Internos do Senado Federal e do Congresso Nacional, de forma a orientar e esclarecer sobre tramitação de proposições nessas instâncias legislativas."
+    },
+    {
+     "id": "3586",
+     "nome": "Processo Legislativo Regimental (Parceria ILB/TV Justiça) - Turma 2",
+     "horas": "25",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Entender o passo a passo da criação de leis no Congresso Nacional; as regras que norteiam e orientam todo processo legislativo na Câmara dos Deputados e no Senado Federal. E também no Congresso Nacional, com base nos regimentos de cada casa e do regimento comum e da Constituição Federal."
+    },
+    {
+     "id": "3587",
+     "nome": "Racismo Estrutural e Práticas Antirracistas (Parceria ILB/UniPalmares) - Turma 2",
+     "horas": "30",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Mobilizar instituições públicas, privadas, cidadãs e cidadãos em geral para a conscientização de ações antirracistas e suas interfaces de gênero e raça, por meio do conhecimento e contextualização do racismo estrutural, em todos os setores da sociedade; propiciando aos participantes a reflexão sobre o tema, o autoconhecimento e a adoção de uma postura ativa no combate ao racismo."
+    },
+    {
+     "id": "3588",
+     "nome": "Relações Internacionais: Teoria e História - Turma 2",
+     "horas": "60",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Instruir os alunos em aspectos de relações internacionais que lhes permitam a eficiente aplicação em suas atividades de assessoria parlamentar ou governamental."
+    },
+    {
+     "id": "3590",
+     "nome": "Transparência Legislativa - Turma 2",
+     "horas": "40",
+     "prazo": "mínima de 15 dias e máxima de 60 dias",
+     "objetivo": "Capacitar o aluno a avaliar a aderência de órgãos públicos à legislação brasileira sobre transparência, especialmente os órgãos do Poder Legislativo."
+    }
+   ]
+  }
+ ]
+}

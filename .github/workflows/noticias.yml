@@ -323,7 +323,7 @@ jobs:
         timeout-minutes: 20
         run: cd scripts && python3 ifrs_moodle.py || echo 'Moodle do IFRS não lido'
 
-      - name: Cursos on-line abertos do MOOC do Centro Paula Souza, da Plataforma +IFMG e do Saberes do Senado (prova por código)
+      - name: Cursos on-line abertos do MOOC do Centro Paula Souza, da Plataforma +IFMG, do Saberes do Senado e do Saber Virtual do CIEE (prova por código)
         if: ${{ always() }}
         timeout-minutes: 15
         run: cd scripts && python3 moodle_abertos.py || echo 'MOOC CPS / +IFMG / Saberes não lidos'

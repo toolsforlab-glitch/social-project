@@ -1,4 +1,4 @@
-"""Cursos on-line abertos de três plataformas Moodle públicas, com prova por código (desde 28/11/2026).
+"""Cursos on-line abertos de três plataformas Moodle públicas e do Saber Virtual do CIEE, com prova por código (desde 28/11/2026).
 
 - **MOOC do Centro Paula Souza** (cursosmooc.cps.sp.gov.br; o endereço antigo mooc.cps.sp.gov.br dá 404 desde a
   mudança para o «novo ambiente virtual», ligado na página da SEAD). A página inicial diz «Qualquer pessoa pode
@@ -26,6 +26,12 @@
   A página «Sumário» de cada curso (course/info.php?id=N, pública) dá o objetivo, a carga horária e a duração. Ficam
   fora os cursos com tutoria (têm seleção) e as áreas só para servidores. O certificado é emitido automaticamente com
   média superior a 70 pontos; as páginas não dizem, com essas palavras, que o certificado é gratuito: «desconhecido».
+- **Saber Virtual, do CIEE** (desde 27/12/2026, decisão do responsável: entra, com aviso). Não é um Moodle, mas segue
+  o mesmo caminho. O catálogo oficial (página montada por um programa, hospedada pelo CIEE) diz «100% Gratuito com
+  Certificado» e traz a lista dos cursos com título, trilha, horas, dias, descrição, competências, nível e a página de
+  cada um (sabervirtual.ciee.org.br/course/N/about). A plataforma é pensada para estudantes e o cadastro do CIEE pede
+  «informações pessoais e escolares»: cada curso leva esse aviso no cartão («Aviso no site»). Certificado: «gratuito»,
+  pela frase do catálogo.
 
 Um curso que sai da lista da plataforma (ou deixa de dizer «Curso gratuito: Sim») passa a «Encerrado». O Claude só
 escolhe os cursos que servem ao público do site e as necessidades de cada um; os já avaliados ficam em
@@ -238,6 +244,55 @@ def detalhes_ilb(c):
     return c
 
 
+# ------------------------------------------------------------------ Saber Virtual (CIEE)
+CIEE_SITE = "https://sabervirtual.ciee.org.br"
+CIEE_PORTAL = "https://portal.ciee.org.br/quero-me-preparar/saber-virtual/"
+CIEE_CATALOGO = "https://ciee-comunicacao.s3.dualstack.sa-east-1.amazonaws.com/Catalogos/saber-virtual/"
+CIEE_FRASE = "100% Gratuito com Certificado"  # no topo do catálogo oficial
+CIEE_FRASE_PORTAL = ("Nossa plataforma tem mais de 50 cursos gratuitos e 100% online, para você acessar de onde quiser.")
+CIEE_AVISO = ("O Saber Virtual é pensado para estudantes: o cadastro do CIEE pede as suas informações pessoais e "
+              "escolares. A página não diz se quem não estuda consegue se cadastrar.")
+
+
+def ler_ciee():
+    """(frase conferida, [cursos]) do catálogo oficial do Saber Virtual. O catálogo é uma página montada por um
+    programa (assets/index-….js) que traz dentro a lista dos cursos: título, trilha, horas, dias, descrição,
+    competências, nível e o endereço da página do curso (sabervirtual.ciee.org.br/course/N/about). Lê-se esse
+    programa; se o formato mudar e vierem menos de 20 cursos, levanta erro (pendência; nada muda)."""
+    indice = baixar(CIEE_CATALOGO + "index.html", timeout=60).decode("utf-8", "replace")
+    m = re.search(r'src="\.?/?(assets/index-[^"]+\.js)"', indice)
+    if not m:
+        raise ValueError("o catálogo do CIEE já não aponta para o programa com a lista de cursos")
+    js = baixar(CIEE_CATALOGO + m.group(1), timeout=90).decode("utf-8", "replace")
+    ok = CIEE_FRASE in js and gratuidade_explicita(CIEE_FRASE)
+    trilhas = dict(re.findall(r"id:`(trilha-\d+)`,number:\d+,name:`([^`]*)`", js))
+    campo = lambda bloco, nome: (re.search(nome + r":`([^`]*)`", bloco) or [None, ""])[1]  # noqa: E731
+    vistos, cursos = set(), []
+    for bloco in js.split("{id:`")[1:]:
+        bloco = bloco[:6000]
+        url = re.search(r"url:`(https://sabervirtual\.ciee\.org\.br/course/(\d+)/about)`", bloco)
+        if not url or "trailId:" not in bloco[:400] or bloco.find("url:`") > bloco.find("{id:`") > 0:
+            continue
+        titulo = _tx(campo(bloco, "title"))
+        chave = "ciee|" + url.group(2)
+        if chave in vistos or len(titulo) < 3:
+            continue
+        vistos.add(chave)
+        horas = re.search(r"hours:([\d.]+)", bloco)
+        dias = re.search(r"days:(\d+)", bloco)
+        comp = re.search(r"skills:\[([^\]]*)\]", bloco)
+        cursos.append({"chave": chave, "id": url.group(2), "titulo": titulo, "url": url.group(1),
+                       "area": trilhas.get(campo(bloco, "trailId"), ""),
+                       "horas": str(int(float(horas.group(1)))) if horas else "",
+                       "dias": dias.group(1) if dias else "", "descricao": _tx(campo(bloco, "description"))[:500],
+                       "requisitos": "", "gratis": ok, "nivel": campo(bloco, "level"),
+                       "publico": "nível " + campo(bloco, "level") + ("; competências: " + comp.group(1).replace("`", "")
+                                                                      if comp else "")})
+    if len(cursos) < 20:
+        raise ValueError(f"só {len(cursos)} cursos lidos do catálogo do CIEE: o formato deve ter mudado")
+    return ok, cursos
+
+
 # ------------------------------------------------------------------ comum
 FONTES = {
     "cps": {"entidade": "Centro Paula Souza (Cursos livres MOOC, Governo de SP)", "origem": "mooc_cps",
@@ -269,6 +324,17 @@ FONTES = {
                       "dois cursos ao mesmo tempo. O prazo para concluir é de 60 dias a contar da matrícula. As páginas "
                       "oficiais dizem que os cursos são sem custo e que o certificado é emitido automaticamente; não "
                       "dizem, com essas palavras, que o certificado é gratuito.")},
+    "ciee": {"entidade": "CIEE – Centro de Integração Empresa-Escola (Saber Virtual)", "origem": "ciee_saber",
+             "nome": "Saber Virtual (CIEE)",
+             "como": ("1. Abra a página do curso e clique em \"Login/acesso\".\n"
+                      "2. Entre com o seu CPF e a senha do cadastro do CIEE. Se ainda não tem cadastro, clique em "
+                      "\"Cadastre-se\": o CIEE pede as suas informações pessoais e escolares.\n"
+                      "3. Faça o curso no seu ritmo, dentro do prazo que a página indica.\n"
+                      "4. Ao concluir, baixe o certificado na própria plataforma."),
+             "notas": ("Curso on-line do Saber Virtual, a plataforma de cursos do CIEE (Centro de Integração "
+                       "Empresa-Escola), pensada para estudantes que se preparam para o mundo do trabalho. O catálogo "
+                       "oficial diz «100% Gratuito com Certificado». Entra-se com o cadastro do CIEE, que pede "
+                       "informações pessoais e escolares.")},
 }
 
 
@@ -284,6 +350,13 @@ def provas(fonte, c, frase_info=""):
         if c.get("certificado_existe"):
             ev.append(f"certificado: «{CPS_FRASE_CERT}» ({CPS_SITE}/; não diz se tem custo)")
         return " | ".join(ev)[:1500], "gratuito, situação"
+    if fonte == "ciee":
+        ev = [f"gratuito: «{CIEE_FRASE}» (catálogo oficial do Saber Virtual, {CIEE_CATALOGO}index.html; conferida por "
+              f"código a cada leitura) e «{CIEE_FRASE_PORTAL}» ({CIEE_PORTAL}; lida no navegador por Claude a 27/12/2026)",
+              f"situação: o curso está na lista do catálogo oficial (conferida por código a cada leitura), com a página "
+              f"{c['url']}",
+              f"certificado: «{CIEE_FRASE}» (mesmo catálogo)"]
+        return " | ".join(ev)[:1500], "gratuito, situação, certificado"
     if fonte == "ilb":
         como = (f"lida no navegador por Claude a {c['copia']}; o site não abre a partir do GitHub" if c.get("copia")
                 else "conferida por código a cada leitura")
@@ -308,10 +381,10 @@ def main():
     cfg = carregar_config(base) if base else None
     hoje = hoje_iso()
     lidos = {}
-    sitios = {"cps": CPS_SITE, "ifmg": IFMG_SITE, "ilb": ILB_SITE}
-    for fonte, ler in (("cps", ler_cps), ("ifmg", ler_ifmg), ("ilb", ler_ilb)):
+    sitios = {"cps": CPS_SITE, "ifmg": IFMG_SITE, "ilb": ILB_SITE, "ciee": CIEE_PORTAL}
+    for fonte, ler in (("cps", ler_cps), ("ifmg", ler_ifmg), ("ilb", ler_ilb), ("ciee", ler_ciee)):
         try:
-            if fonte in ("cps", "ilb"):
+            if fonte in ("cps", "ilb", "ciee"):
                 ok, cursos = ler()
                 if not ok:
                     print(f"  ! {FONTES[fonte]['nome']}: a frase da gratuidade não foi encontrada; nada muda.")
@@ -349,7 +422,7 @@ def main():
     por_id = {r.get("ID"): r for r in linhas}
     titulos_online = {normal(r.get("Título")) for r in linhas
                       if r.get("Modalidade") == "online" and r.get("Estado") == "Publicado"
-                      and r.get("Origem") not in ("mooc_cps", "mais_ifmg", "ilb_saberes")}
+                      and r.get("Origem") not in ("mooc_cps", "mais_ifmg", "ilb_saberes", "ciee_saber")}
     estado = ler_json(ESTADO, {"avaliados": {}})
     alteracoes, historico, publicados, custo = [], [], [], 0.0
     for fonte, cursos in lidos.items():
@@ -427,6 +500,12 @@ def main():
                                        f"partir do GitHub)." if c.get("copia") else "conferidas por código."),
                 "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Evidência": evid,
                 "Campos comprovados": comp, "Página do curso": c["url"]}
+            if fonte == "ciee":
+                linha.update({"Certificado": "gratuito", "Aviso no site": CIEE_AVISO,
+                              "Destino do link": "curso | conta: cadastro do CIEE"})
+                if c.get("dias") and horas:
+                    linha["Duração"] = f"{horas.group(0)} horas"
+                    linha["Notas"] = cfgf["notas"] + f" Prazo para concluir, segundo o catálogo: {c['dias']} dias."
             publicados.append(linha)
             historico.append(registo_historico(linha, f"Catálogo {cfgf['nome']}", "Publicado", linha, c["url"]))
             print(f"  + {c['titulo'][:60]} | {c['horas']} | {', '.join(nec)}")

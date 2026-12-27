@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T20:29",
+ "atualizado": "2026-12-27T20:42",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -529182,8 +529182,8 @@
    "data_por_confirmar": false,
    "fim_evento": "",
    "so_futuro": false,
-   "situacao": "Por confirmar",
-   "abertura": "",
+   "situacao": "Por abrir",
+   "abertura": "2027-01-11",
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
@@ -529202,22 +529202,22 @@
    "antes": [],
    "idade_minima": 18,
    "idade_maxima": null,
-   "escolaridade": "",
-   "renda": "",
+   "escolaridade": "Ensino Médio completo",
+   "renda": "Renda familiar por pessoa de até 1 salário mínimo",
    "cadunico": "",
    "turnos": [
     "Tarde"
    ],
    "internet": "",
-   "ajuda": "",
-   "documentos": "",
+   "ajuda": "Bolsa-auxílio para transporte e lanche (a página diz que as selecionadas «poderão receber»); é preciso conta corrente ou chave PIX no próprio CPF.",
+   "documentos": "Documento oficial com foto, CPF (caso não conste no documento), comprovante de conclusão do Ensino Médio, comprovante de residência atualizado (ou contrato de locação vigente, em nome da candidata ou de familiar de 1º grau com comprovação de vínculo) e declaração de renda familiar mensal per capita de até 1 salário mínimo devidamente preenchida e assinada (Anexo I do edital).",
    "etiquetas": [
     {
      "texto": "Só para mulheres",
      "frase": "destinado exclusivamente a mulheres residentes nos municípios de São Francisco do Conde, Madre de Deus e Candeias, na Bahia"
     }
    ],
-   "ajuda_rotulo": "",
+   "ajuda_rotulo": "Bolsa ou ajuda de custo e ajuda de transporte e lanche ou alimentação (com condições)",
    "vagas": "ordem",
    "acessibilidade": [],
    "turmas_abertas": null,

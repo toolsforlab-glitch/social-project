@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-27T07:59:34-03:00",
+ "atualizado": "2026-12-27T10:38:40-03:00",
  "nota": "Contador próprio, sem cookies (desde 12/12/2026). parte_no_ga = (ja_aceitavam + aceitaram) / visitas.",
  "sete_dias": {
-  "visitas": 810,
-  "ja_aceitavam": 780,
+  "visitas": 825,
+  "ja_aceitavam": 795,
   "ja_recusavam": 30,
   "sem_resposta": 0,
   "aceitaram": 0,
   "recusaram": 0,
-  "paginas_de_curso": 791,
-  "cliques_inscricao": 274,
-  "parte_no_ga": 0.963
+  "paginas_de_curso": 802,
+  "cliques_inscricao": 278,
+  "parte_no_ga": 0.964
  },
  "dias": [
   {
@@ -171,15 +171,15 @@
   },
   {
    "dia": "2026-12-27",
-   "visitas": 19,
-   "ja_aceitavam": 16,
+   "visitas": 34,
+   "ja_aceitavam": 31,
    "ja_recusavam": 3,
    "sem_resposta": 0,
    "aceitaram": 0,
    "recusaram": 0,
-   "paginas_de_curso": 10,
-   "cliques_inscricao": 4,
-   "parte_no_ga": 0.842
+   "paginas_de_curso": 21,
+   "cliques_inscricao": 8,
+   "parte_no_ga": 0.912
   }
  ]
 }

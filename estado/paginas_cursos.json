@@ -13087,6 +13087,24 @@
 "titulo": "Carpinteiro De Estruturas De Telhado",
 "ultimo": "2026-12-16"
 },
+"curso-carpinteiro-de-obras-c-2f2cd49b.html": {
+"cidades": [
+"São Francisco do Conde",
+"Madre de Deus",
+"Candeias"
+],
+"desde": "2026-12-27",
+"entidade": "SENAI Bahia (parceria com a Acelen)",
+"id": "C-2f2cd49b",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Carpinteiro de Obras",
+"ultimo": "2026-12-27"
+},
 "curso-carpinteiro-de-obras-c-963479ed.html": {
 "cidades": [
 "Rio de Janeiro"

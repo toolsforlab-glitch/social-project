@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T20:07",
+ "atualizado": "2026-12-27T20:29",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -529143,6 +529143,82 @@
    "etiquetas": [],
    "ajuda_rotulo": "",
    "vagas": "",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-2f2cd49b",
+   "titulo": "Carpinteiro de Obras",
+   "entidade": "SENAI Bahia (parceria com a Acelen)",
+   "url": "https://www.senaibahia.com.br/parceria-com-empresas/acelen/",
+   "pagina_propria": true,
+   "local": "BR-BA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "procurar": "",
+    "conta": "",
+    "frase": "",
+    "nota": ""
+   },
+   "pais": "BR",
+   "regiao": "Bahia",
+   "cidade": "São Francisco do Conde, Madre de Deus, Candeias",
+   "descricao": "Em resumo: curso presencial de 160 horas para formar carpinteiras de obras, só para mulheres que moram em São Francisco do Conde, Madre de Deus ou Candeias. As aulas são à tarde, de segunda a sexta-feira, 4 horas por dia.",
+   "descricao_origem": "resumo",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "destinado exclusivamente a mulheres residentes nos municípios de São Francisco do Conde, Madre de Deus e Candeias, na Bahia",
+   "requisitos": "Ser do sexo feminino, ter no mínimo 18 anos completos na data da inscrição, ter concluído o Ensino Médio, comprovar renda familiar mensal per capita de até 1 salário mínimo (Anexo I do edital), residir em São Francisco do Conde, Madre de Deus ou Candeias (BA) e ter disponibilidade no turno vespertino, de segunda a sexta-feira (4h/dia).",
+   "indicado_para": "",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "2027-01-17",
+   "data_por_confirmar": false,
+   "fim_evento": "",
+   "so_futuro": false,
+   "situacao": "Por confirmar",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [],
+   "verificado_em": "2026-12-27",
+   "inicio": "2027-02-22",
+   "duracao": "160 horas",
+   "matricula": "",
+   "primeiro_visto": "2026-12-27",
+   "como_me_inscrever": [
+    "A partir das 15h de 11 de janeiro de 2027, entre na página do processo seletivo no site do SENAI Bahia e leia o edital.",
+    "Preencha o formulário on-line, informe um e-mail válido e envie todos os documentos pedidos, até as 23h de 17 de janeiro de 2027.",
+    "Aguarde a análise dos documentos. As vagas são preenchidas por ordem de inscrição, entre quem cumpre os requisitos.",
+    "O resultado sai em 21 de janeiro de 2027. As convocadas recebem um e-mail (veja também a caixa de spam) e fazem a matrícula de 22 a 26 de janeiro de 2027."
+   ],
+   "antes": [],
+   "idade_minima": 18,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "",
+   "cadunico": "",
+   "turnos": [
+    "Tarde"
+   ],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [
+    {
+     "texto": "Só para mulheres",
+     "frase": "destinado exclusivamente a mulheres residentes nos municípios de São Francisco do Conde, Madre de Deus e Candeias, na Bahia"
+    }
+   ],
+   "ajuda_rotulo": "",
+   "vagas": "ordem",
    "acessibilidade": [],
    "turmas_abertas": null,
    "turmas_contadas_em": "",

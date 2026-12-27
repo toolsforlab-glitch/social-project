@@ -262,6 +262,18 @@ VIGIAS = [
                   "/detalhes-turma?codigo=…), enquanto está aberto."},
     # Ifac (seleções em andamento): não abre a partir do GitHub (URLError, 9/12/2026); passou para as fontes do navegador
     # (fontes_navegador.json), lidas na tarefa diária no Chrome.
+    # Faetec (RJ), cursos FIC presenciais por sorteio (27/12/2026, plano de cobertura): a página «Educação
+    # Profissionalizante» fala do edital em vigor («cursos FIC presencial 2026.2», já encerrado). Quando sair o edital
+    # de 2027.1 (em 2026 saiu a 8 de janeiro), a frase muda: é a altura de ler o quadro de vagas (Anexo IV, PDF) e
+    # criar um curso por linha e por unidade. A oferta vista em novembro tinha entrevista (ficou fora); o FIC por
+    # sorteio público, sem taxa, entra com aviso do sorteio. O Processo Seletivo 2027 dos técnicos tem taxa e prova: fora.
+    {"nome": "Faetec (RJ), cursos FIC presenciais por sorteio",
+     "url": "https://www.faetec.rj.gov.br/inicial-faetec/educacao-profissionalizante/",
+     "fechado": "FIC presencial 2026.2",
+     "verificar": "A Faetec trocou o edital dos cursos FIC na página «Educação Profissionalizante»: abrir a página do edital "
+                  "novo (em 2026 era /edital-fic-2026-2/), conferir que é por sorteio e sem taxa, e pedir ao Claude o leitor "
+                  "do quadro de vagas (Anexo IV), um curso por linha e por unidade. Ver também o edital dos cursos a "
+                  "distância (ead.faetec.rj.gov.br), que em 2026 foi por ordem de pré-inscrição e aberto a todo o Brasil."},
     {"nome": "Senac Minas (Programa Senac de Gratuidade)", "senac_mg": True,
      "link": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
      "verificar": "Apareceram cursos do Programa Senac de Gratuidade no Senac Minas: abrir a busca com o filtro PSG no Chrome, "

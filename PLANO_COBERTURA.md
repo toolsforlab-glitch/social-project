@@ -51,5 +51,22 @@ Feito por pesquisa na web (notícias de 2026) e pelo que o repositório já regi
 
 Ainda por diagnosticar nestes quatro estados: Senar (RJ, BA, PE), programas dos governos da Bahia e de Pernambuco, e as capitais e cidades grandes sem cursos.
 
-**O que esta ronda ensinou:** parte dos zeros da matriz não é falta de fonte. É oferta fechada pela época ou curso que as regras deixam de fora (nota do Enem, mensalidade, indicação por empresa). Os buracos de verdade achados até aqui são três: Faetec, Senac MG (PSG) e Senac PE.
+**O que esta ronda ensinou (corrigido no mesmo dia, depois de conferir o repositório e as páginas oficiais):** quase tudo já tinha sido visto. Dos três «buracos» da primeira leitura, nenhum era fonte nova:
 
+- **Faetec:** já é lida todos os dias pelas notícias (`noticias_oficiais.py`) e uma oferta com entrevista ficou fora em novembro. O edital FIC em vigor é o 2026.2, encerrado; o de 2027.1 ainda não saiu (em 2026 saiu a 8 de janeiro). O Processo Seletivo 2027 dos técnicos tem taxa (R$ 20 ou R$ 58) e prova: fora. Feito a 27/12: vigia própria em `vigiar.py`, que avisa quando a página trocar de edital, para se montar o leitor do quadro de vagas.
+- **Senac MG:** já tem vigia pela API da busca de cursos. Conferido no Chrome a 27/12: a busca com o filtro do PSG dá zero cursos em todo o estado, e o site não tem nenhuma página com a programação gratuita de janeiro que a imprensa noticiou (inscrição presencial na unidade). Sem página oficial, não entra (as notícias são só pistas).
+- **Senac PE:** já tem vigia (PSGNet). Fica como está até abrir processo.
+
+## O que nunca foi visto de verdade
+
+Procura feita a 27/12/2026 em todo o repositório (rotinas, histórico, regras, leitores, vigias e fontes do navegador). Senac e SENAI já foram vistos nos 27 estados, e as 26 capitais e todas as cidades grandes com poucos cursos também. O que nunca aparece:
+
+- **Senar** de Alagoas, Amapá, Ceará, Distrito Federal, Paraíba, Rio de Janeiro e Rio Grande do Norte.
+- **SEST SENAT**, em nenhum estado. A conferir primeiro se cabe nas regras: os cursos gratuitos são, em regra, para trabalhadores do transporte e dependentes (curso ligado a vínculo de trabalho fica fora).
+- **Programas e instituições nunca citados:** CIEE (cursos on-line gratuitos), IFNMG, UTFPR, Cefet, Fábricas de Cultura (SP), Instituto Proa, e os programas de qualificação do Distrito Federal (RenovaDF e semelhantes).
+
+## Onde está, então, o que falta
+
+1. **Na época.** A maior parte dos zeros deve encher-se em janeiro e fevereiro. A matriz guarda uma fotografia por semana: no fim de janeiro, o que continuar a zero com leitor ou vigia montados passa a problema a investigar.
+2. **Na profundidade, não na largura.** Várias fontes grandes estão no site como um cartão geral (Senac RJ: um cartão para 45 cursos em 11 cidades; Fundação Bradesco: um cartão por escola) ou só pelas notícias. A matriz conta fichas, por isso subestima estes casos. Passar de cartão geral a turma a turma é o que mais acrescenta.
+3. **Nas vigias que nunca dispararam.** Rever em janeiro as vigias de `vigiar.py` uma a uma: a página ainda é a certa? A frase de «fechado» ainda existe?

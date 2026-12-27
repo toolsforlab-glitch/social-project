@@ -456,12 +456,12 @@
    "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
   },
   {
-   "data": "2026-12-26",
+   "data": "2026-12-29",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12)."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12)."
   },
   {
    "data": "2026-12-17",
@@ -493,7 +493,7 @@
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-27: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -806,8 +806,16 @@
    "titulo": "Qualifica SP Empreenda (SDE-SP): separar os 10 cursos on-line do cartão C-8423f120 (M8) e levar o botão ao portal (M34)",
    "tarefa": "O cartão C-8423f120 (notícia da Agência SP de 18/12/2026, https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/) junta 10 cursos on-line ao vivo de 30 horas (inscrições até 03/01/2027, moradores de SP a partir de 16 anos). A 24/12 a modalidade foi corrigida para online. Ler no Chrome o portal www.qualificasp.sp.gov.br (sem entrar com conta) e, se mostrar os cursos e a inscrição, criar um curso por linha com a página de cada um (M8, M34) e pôr o cartão geral em Oculto. Data-limite: 03/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-27: o portal www.qualificasp.sp.gov.br mostra só o programa «Qualifica SP – Empreenda» com «Inscreva-se», sem a lista dos cursos; os 10 cursos foram criados um por linha a partir da notícia (C-5c826370, C-479ef08b, C-002d3c11, C-395b7ed8, C-cac25cc0, C-1c5678ac, C-c053bf89, C-c9f1c541, C-961e2a7f, C-7ede6416; Publicado), com o botão para o portal (M34); C-8423f120 ficou Oculto (M8).",
    "notas": "2026-12-24: criado pela tarefa diária (pendência «curso presencial sem cidade», linha 240)."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
+   "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json)."
   }
  ]
 }

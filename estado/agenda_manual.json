@@ -816,6 +816,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json)."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Varredura do Brasil: retomar o plano de cobertura (PLANO_COBERTURA.md, seção «Guardado para janeiro»)",
+   "tarefa": "Com as ofertas reabertas, seguir os 8 pontos da seção «Guardado para janeiro» de PLANO_COBERTURA.md: comparar estado/MATRIZ_COBERTURA.md com a fotografia de 27/12/2026; leitor do quadro de vagas da Faetec (FIC 2027.1) quando a vigia avisar; passar fontes de cartão geral a turma a turma (a começar pelo Senac RJ); rever as vigias de vigiar.py uma a uma; Senar de AL, AP, CE, DF, PB, RJ e RN e «Senar i»; confirmar CIEE Saber Virtual e a plataforma a distância do SEST SENAT nas páginas oficiais; ver IFNMG, UTFPR, Cefet, Instituto Proa e programas do DF; ver se o Senac MG passou a publicar a programação do PSG. Um estado ou fonte de cada vez, com teste da rotina e relatório curto.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-27: criado a pedido do responsável («deixa guardados os demais para fazermos em janeiro»)."
   }
  ]
 }

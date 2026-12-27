@@ -63,10 +63,31 @@ Procura feita a 27/12/2026 em todo o repositório (rotinas, histórico, regras, 
 
 - **Senar** de Alagoas, Amapá, Ceará, Distrito Federal, Paraíba, Rio de Janeiro e Rio Grande do Norte.
 - **SEST SENAT**, em nenhum estado. A conferir primeiro se cabe nas regras: os cursos gratuitos são, em regra, para trabalhadores do transporte e dependentes (curso ligado a vínculo de trabalho fica fora).
-- **Programas e instituições nunca citados:** CIEE (cursos on-line gratuitos), IFNMG, UTFPR, Cefet, Fábricas de Cultura (SP), Instituto Proa, e os programas de qualificação do Distrito Federal (RenovaDF e semelhantes).
+- **Programas e instituições nunca citados:** CIEE (cursos on-line gratuitos), IFNMG, UTFPR, Cefet, Instituto Proa, e os programas de qualificação do Distrito Federal (RenovaDF e semelhantes). (As Fábricas de Cultura de SP já estavam na agenda, a 28/12.)
 
 ## Onde está, então, o que falta
 
 1. **Na época.** A maior parte dos zeros deve encher-se em janeiro e fevereiro. A matriz guarda uma fotografia por semana: no fim de janeiro, o que continuar a zero com leitor ou vigia montados passa a problema a investigar.
 2. **Na profundidade, não na largura.** Várias fontes grandes estão no site como um cartão geral (Senac RJ: um cartão para 45 cursos em 11 cidades; Fundação Bradesco: um cartão por escola) ou só pelas notícias. A matriz conta fichas, por isso subestima estes casos. Passar de cartão geral a turma a turma é o que mais acrescenta.
 3. **Nas vigias que nunca dispararam.** Rever em janeiro as vigias de `vigiar.py` uma a uma: a página ainda é a certa? A frase de «fechado» ainda existe?
+
+## Feito a 27/12/2026 (o que não dependia da época)
+
+- **Medidas de cobertura na matriz** (`estado/MATRIZ_COBERTURA.md`): estados, municípios e população com cursos presenciais abertos, com comparação semanal. Ponto de partida: 27 de 27 estados; 1.044 de 5.570 municípios (18,7%); pelo menos 45,6% da população em município com algum curso e 33,7% em município com três ou mais.
+- **SEST SENAT** (pesquisa na web, a confirmar na página oficial): os cursos presenciais são gratuitos para trabalhadores do transporte e dependentes, com cadastro da empresa em dia; isso é vínculo de trabalho e fica fora. A plataforma de cursos a distância (ead.sestsenat.org.br) aparece em notícias ora como gratuita para toda a população, ora como paga para quem não é do transporte: só entra se a página oficial disser hoje que é gratuita para todos.
+- **CIEE Saber Virtual** (pesquisa na web, a confirmar): cursos on-line gratuitos com certificado, com cadastro no CIEE por CPF. Bom candidato. Conferir na página oficial a frase da gratuidade, se o certificado é gratuito e se quem não é estudante pode se cadastrar.
+- **Senar dos sete estados:** a pesquisa só achou o Senar Ceará, que tem plataforma própria de cursos a distância (desde 2021). Agenda presencial de cada regional: ver nas páginas, em janeiro. Pista nova: «Senar i», centro de inovação em Salvador, com cursos híbridos gratuitos de abrangência nacional.
+
+## Guardado para janeiro (a partir da segunda semana, com as ofertas reabertas)
+
+1. **Comparar a matriz** com a fotografia de 27/12: o que continuar a zero com leitor ou vigia montados passa a problema a investigar.
+2. **Faetec:** quando a vigia avisar do edital FIC de 2027.1 (por volta de 8 de janeiro), montar o leitor do quadro de vagas (Anexo IV), um curso por linha e por unidade; ver também o edital dos cursos a distância.
+3. **De cartão geral a turma a turma:** Senac RJ (um cartão para dezenas de cursos em 11 cidades) e as outras fontes que estão como cartão geral ou só pelas notícias; fazer primeiro a lista delas.
+4. **Rever as vigias de `vigiar.py` uma a uma:** a página ainda é a certa? A frase de «fechado» ainda existe? Dispararam quando deviam?
+5. **Senar** de AL, AP, CE, DF, PB, RJ e RN: abrir o site de cada regional e ver se há agenda pública de cursos; e o «Senar i».
+6. **Confirmar nas páginas oficiais:** CIEE Saber Virtual e a plataforma a distância do SEST SENAT.
+7. **Nunca citados, por ver:** IFNMG, UTFPR, Cefet, Instituto Proa, programas de qualificação do Distrito Federal.
+8. **Senac MG:** ver se o site passa a ter página com a programação gratuita do PSG (hoje só a imprensa a publica).
+
+Para depois da varredura do Brasil (decisões de 27/12/2026): cursos em português de fora do Brasil (NAU), cursos em português da OPS e da FAO, e cursos só em espanhol (Capacítate para el Empleo), com filtro próprio desligado por padrão.
+

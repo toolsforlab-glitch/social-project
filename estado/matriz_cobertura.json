@@ -1,6 +1,17 @@
 {
  "atualizado": "2026-12-27",
  "alvo_por_100_mil": 2.2,
+ "medidas": {
+  "estados_com_curso": 27,
+  "municipios_com_curso": 1044,
+  "municipios_com_3_ou_mais": 388,
+  "municipios_do_brasil": 5570,
+  "maiores_municipios_vistos": 300,
+  "maiores_com_curso": 188,
+  "populacao_minima_com_curso_pct": 45.6,
+  "populacao_minima_com_3_ou_mais_pct": 33.7,
+  "municipios_menores_com_curso": 856
+ },
  "estados": [
   {
    "uf": "SP",
@@ -466,6 +477,17 @@
     "RR": 45,
     "SE": 81,
     "TO": 49
+   },
+   "medidas": {
+    "estados_com_curso": 27,
+    "municipios_com_curso": 1044,
+    "municipios_com_3_ou_mais": 388,
+    "municipios_do_brasil": 5570,
+    "maiores_municipios_vistos": 300,
+    "maiores_com_curso": 188,
+    "populacao_minima_com_curso_pct": 45.6,
+    "populacao_minima_com_3_ou_mais_pct": 33.7,
+    "municipios_menores_com_curso": 856
    }
   }
  ]

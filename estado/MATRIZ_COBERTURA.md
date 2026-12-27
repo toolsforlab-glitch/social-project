@@ -4,6 +4,22 @@ Refeita sozinha a cada geração do site (`cobertura.py`). Atualizada em 27/12/2
 
 Fichas presenciais abertas por estado e por tipo de fonte. «Faltam» é quanto falta para o estado chegar a 2,2 fichas por 100 mil habitantes: serve para ordenar o trabalho, não para prometer números.
 
+## Quanto do país está coberto
+
+Só cursos presenciais com inscrições abertas (os on-line valem para todo o Brasil e não entram aqui).
+
+| Medida | Hoje |
+|---|---|
+| Estados com pelo menos um curso | 27 de 27 |
+| Municípios com pelo menos um curso | 1.044 de 5.570 (18,7%) |
+| Municípios com três cursos ou mais | 388 |
+| População em município com pelo menos um curso | pelo menos 45,6% |
+| População em município com três cursos ou mais | pelo menos 33,7% |
+
+A população é um mínimo: conta só os 300 maiores municípios, dos quais 188 têm curso. Há mais 856 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
+
+## Por estado e por tipo de fonte
+
 | Estado | Habitantes (milhões) | Fichas | Por 100 mil | Senac | SENAI | Senar | Governo do estado | Prefeituras | Institutos federais | Outros | Faltam |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | SP | 44,4 | 513 | 1,2 | 275 | 117 | 1 | 28 | 75 | 11 | 6 | 464 |

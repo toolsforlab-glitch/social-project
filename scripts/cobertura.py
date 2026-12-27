@@ -127,7 +127,24 @@ def tipo_fonte(entidade):
     return "Outros"
 
 
-def gravar_matriz(cursos, hoje):
+def medidas(conta, pop_mun, pop_uf):
+    """As quatro medidas de cobertura (27/12/2026): estados, municípios e população com cursos presenciais abertos.
+    A população só é conhecida para os 300 maiores municípios: dos outros municípios com curso sabe-se quantos são,
+    não quantas pessoas têm; por isso a população é um mínimo («pelo menos»)."""
+    brasil = sum(pop_uf.values())
+    com1 = {k for k, n in conta.items() if n >= 1}
+    com3 = {k for k, n in conta.items() if n >= 3}
+    g1 = [m for m in pop_mun if (m["uf"], norm(m["cidade"])) in com1]
+    g3 = [m for m in pop_mun if (m["uf"], norm(m["cidade"])) in com3]
+    return {"estados_com_curso": len({uf for uf, _ in com1}), "municipios_com_curso": len(com1),
+            "municipios_com_3_ou_mais": len(com3), "municipios_do_brasil": 5570,
+            "maiores_municipios_vistos": len(pop_mun), "maiores_com_curso": len(g1),
+            "populacao_minima_com_curso_pct": round(sum(m["populacao"] for m in g1) / brasil * 100, 1),
+            "populacao_minima_com_3_ou_mais_pct": round(sum(m["populacao"] for m in g3) / brasil * 100, 1),
+            "municipios_menores_com_curso": len(com1) - len(g1)}
+
+
+def gravar_matriz(cursos, hoje, med=None):
     """Matriz estado × tipo de fonte (fichas presenciais abertas), com uma fotografia por semana para comparar."""
     try:
         pop = populacao_uf()
@@ -156,10 +173,10 @@ def gravar_matriz(cursos, hoje):
     fotos = [f for f in antes.get("fotografias", []) if f.get("dia") != hoje]
     semana = datetime.date.fromisoformat(hoje).isocalendar()[:2]
     if not any(datetime.date.fromisoformat(f["dia"]).isocalendar()[:2] == semana for f in fotos):
-        fotos.append({"dia": hoje, "fichas": {x["uf"]: x["fichas"] for x in linhas}})
+        fotos.append({"dia": hoje, "fichas": {x["uf"]: x["fichas"] for x in linhas}, "medidas": med or {}})
     fotos = fotos[-26:]
     with open(MATRIZ, "w", encoding="utf-8") as f:
-        json.dump({"atualizado": hoje, "alvo_por_100_mil": ALVO, "estados": linhas, "fotografias": fotos}, f,
+        json.dump({"atualizado": hoje, "alvo_por_100_mil": ALVO, "medidas": med or {}, "estados": linhas, "fotografias": fotos}, f,
                   ensure_ascii=False, indent=1)
     ref = next((f for f in reversed(fotos) if f["dia"] < hoje), None)
     br = lambda n: f"{n:,}".replace(",", ".")  # noqa: E731
@@ -170,6 +187,29 @@ def gravar_matriz(cursos, hoje):
           + (f" «Mudou» compara com {ref['dia'][8:]}/{ref['dia'][5:7]}." if ref else ""), "",
           "| Estado | Habitantes (milhões) | Fichas | Por 100 mil | " + " | ".join(TIPOS) + " | Faltam |" + (" Mudou |" if ref else ""),
           "|---|---|---|---|" + "---|" * len(TIPOS) + "---|" + ("---|" if ref else "")]
+    if med:
+        v = lambda n: str(n).replace(".", ",")  # noqa: E731
+        antes_med = (ref or {}).get("medidas") or {}
+        def mudou(chave, sufixo=""):
+            if chave not in antes_med:
+                return ""
+            d = round(med[chave] - antes_med[chave], 1)
+            return f" ({'+' if d > 0 else ''}{v(d)}{sufixo} desde {ref['dia'][8:]}/{ref['dia'][5:7]})"
+        md[6:6] = ["## Quanto do país está coberto", "",
+                   "Só cursos presenciais com inscrições abertas (os on-line valem para todo o Brasil e não entram aqui).", "",
+                   "| Medida | Hoje |", "|---|---|",
+                   f"| Estados com pelo menos um curso | {med['estados_com_curso']} de 27 |",
+                   f"| Municípios com pelo menos um curso | {br(med['municipios_com_curso'])} de 5.570 "
+                   f"({v(round(med['municipios_com_curso'] / 55.7, 1))}%){mudou('municipios_com_curso')} |",
+                   f"| Municípios com três cursos ou mais | {br(med['municipios_com_3_ou_mais'])}{mudou('municipios_com_3_ou_mais')} |",
+                   f"| População em município com pelo menos um curso | pelo menos {v(med['populacao_minima_com_curso_pct'])}%"
+                   f"{mudou('populacao_minima_com_curso_pct', ' pontos')} |",
+                   f"| População em município com três cursos ou mais | pelo menos {v(med['populacao_minima_com_3_ou_mais_pct'])}%"
+                   f"{mudou('populacao_minima_com_3_ou_mais_pct', ' pontos')} |", "",
+                   f"A população é um mínimo: conta só os {med['maiores_municipios_vistos']} maiores municípios, dos quais "
+                   f"{med['maiores_com_curso']} têm curso. Há mais {br(med['municipios_menores_com_curso'])} municípios menores com "
+                   "curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).", "",
+                   "## Por estado e por tipo de fonte", ""]
     for x in linhas:
         dif = ""
         if ref:
@@ -206,7 +246,7 @@ def main():
             cursos_df += 1
     gravar_onde(pop, conta, hoje, cursos_df)
     try:
-        gravar_matriz(cursos, hoje)
+        gravar_matriz(cursos, hoje, medidas(conta, pop, populacao_uf()))
     except Exception as e:  # noqa: BLE001
         print(f"Matriz: falhou ({type(e).__name__}: {e}); o resto segue.")
     tabela = []

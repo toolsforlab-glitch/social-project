@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270315-965675070@cursos-gratuitos
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Último dia de inscrição: Básico em Cervejas: degustação\, harmonização e serviço
+DESCRIPTION:Senac Bebedouro\, Bebedouro. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-basico-em-cervejas-degustacao-harmonizacao-e-servico-presencial-ead#turma-9900394052
+URL:https://www.sp.senac.br/cursos-livres/curso-de-basico-em-cervejas-degustacao-harmonizacao-e-servico-presencial-ead#turma-9900394052
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Básico em Cervejas: degustação\, harmonização e serviço
+END:VALARM
+END:VEVENT
+END:VCALENDAR

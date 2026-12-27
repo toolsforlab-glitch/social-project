@@ -1,13 +1,13 @@
 {
  "data": "2026-12-26",
- "paginas": 7526,
- "cursos_abertos": 3636,
+ "paginas": 7530,
+ "cursos_abertos": 3640,
  "graves": {
   "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
    "C-b1198bf3 Confira os cursos com inscrições para estudar no I → https://www.ifb.edu.br/estude-no-ifb/noticias/49512-confira-os-cursos-com-inscricoes-para-"
   ],
   "números do dia diferentes": [
-   "{\"cursos.json\": 3636, \"resumo-busca.json\": 3532, \"llms.txt\": 3532}"
+   "{\"cursos.json\": 3640, \"resumo-busca.json\": 3536, \"llms.txt\": 3536}"
   ]
  },
  "avisos": {
@@ -68,7 +68,7 @@
    "area-redes-suporte-e-manutencao-de-computadores-tocantins.html: «equipa» em «…ores: vender bem, programar e lidar com equipamentos eletrônicos. presenciais no…»"
   ],
   "títulos repetidos": [
-   "61 títulos em 563 páginas"
+   "61 títulos em 566 páginas"
   ]
  }
 }

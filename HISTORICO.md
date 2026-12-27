@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Revisão das vigias (27/12/2026)
 - Fontes nunca vistas: 7 vigias novos (27/12/2026)
 - Saber Virtual, do CIEE (27/12/2026)
 - Rodadas do ChatGPT de 25/11/2026
@@ -59,6 +60,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 - 4/12/2026: Senac RJ no Chrome, Firjan SENAI, divulgação nos portais e housekeeping
 
 
+
+
+## Revisão das vigias (27/12/2026)
+
+Ponto 4 do «Guardado para janeiro», antecipado a pedido do responsável. Ensaio de `vigiar.py` no GitHub e conferência no Chrome das que falhavam ou vigiavam uma frase. Achados: (1) **IFRN**: o portal de processos seletivos mudou de desenho e a vigia não lia nada («nenhum edital lido») desde pelo menos 24/12; padrão corrigido (botão «Ver edital»), 152 editais lidos, nenhum de FIC, EJA ou subsequente tinha ficado por ver. (2) **SENAI Bahia**: o site foi refeito em meados de dezembro; a busca antiga devolvia lista vazia e a página do link dá 404. Endereço novo posto na vigia (`/wp-json/wp/v2/processo_seletivo`), mas o site recusa o GitHub; no Chrome abre. Lá estavam 3 processos: Carpinteiro de Obras (Acelen; mulheres de São Francisco do Conde, Madre de Deus e Candeias; inscrições de 11 a 17/01/2027; análise de documentos por ordem de inscrição), Operador(a) de Máquinas Florestais (Veracel, Eunápolis; tem prova on-line e entrevista, fora pela E3) e Caminhos para o Futuro (já encerrado). (3) **Programa Vencer (RO)**: «ENCERRADAS» aparece 4 vezes e continuaria na página com uma edição nova ao lado; a vigia passou a disparar também com «inscrições abertas». (4) **IFPB (editais)**: lê 20 editais, todos de servidores e professores (0 passam no filtro), e em alguns dias a página não abre do GitHub; os cursos do IFPB para estudantes vêm por outra fonte (Portal do Estudante, notícias oficiais). Conferidas e certas: Senac PE, Senac RN, SENAI PR, Faetec, Senac AP, Senac MG, Escolas do Futuro de Goiás, IFRO, IFCE, PBH e as vigias por notícias.
 
 ## Fontes nunca vistas: 7 vigias novos (27/12/2026)
 

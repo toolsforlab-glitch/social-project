@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-1289938781@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Formalização: MEI na Prática
+DESCRIPTION:On-line. Inscreva-se até hoje. Confirme na página oficial: https://www.qualificasp.sp.gov.br/
+URL:https://www.qualificasp.sp.gov.br/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formalização: MEI na Prática
+END:VALARM
+END:VEVENT
+END:VCALENDAR

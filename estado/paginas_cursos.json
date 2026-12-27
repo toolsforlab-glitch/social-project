@@ -168,7 +168,7 @@
 "emprego"
 ],
 "titulo": "A Arte de se Comunicar e de Vender Mais",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-a-arte-de-se-comunicar-e-de-vender-mais-c-8513d880.html": {
 "cidades": [
@@ -577,7 +577,7 @@
 "emprego"
 ],
 "titulo": "Açougueiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-acredita-no-primeiro-passo-eletricista-instalador-predial-e-c-427c6221.html": {
 "cidades": [
@@ -766,7 +766,7 @@
 "emprego"
 ],
 "titulo": "Administração de Contas a Pagar, Contas a Receber e Tesouraria",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-administracao-de-contas-a-pagar-receber-e-tesouraria-c-88821dd2.html": {
 "cidades": [
@@ -1376,7 +1376,7 @@
 "emprego"
 ],
 "titulo": "Adobe Rush: Edição de Vídeos para Mídias Sociais",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-adubacao-foliar-c-bbc87693.html": {
 "cidades": [],
@@ -5294,7 +5294,7 @@
 "emprego"
 ],
 "titulo": "Assistente Administrativo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-assistente-administrativo-c-11efc0f1.html": {
 "cidades": [],
@@ -5670,7 +5670,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Contabilidade",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-assistente-de-contabilidade-c-fcc5648f.html": {
 "cidades": [
@@ -6776,7 +6776,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-assistente-de-recursos-humanos-c-ed953a00.html": {
 "cidades": [
@@ -6955,7 +6955,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Tecnologias da Informação",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-assistente-de-tecnologias-da-informacao-c-4379d7f8.html": {
 "cidades": [
@@ -7540,6 +7540,19 @@
 ],
 "titulo": "Atendimento ao Cliente e Fidelização",
 "ultimo": "2026-12-26"
+},
+"curso-atendimento-ao-cliente-e-fidelizacao-c-cac25cc0.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-cac25cc0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Atendimento ao Cliente e Fidelização",
+"ultimo": "2026-12-27"
 },
 "curso-atendimento-ao-cliente-nos-servicos-de-saude-c-49abf649.html": {
 "cidades": [
@@ -9440,7 +9453,7 @@
 "emprego"
 ],
 "titulo": "Barbeiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-barbeiro-c-37d5a1d9.html": {
 "cidades": [
@@ -9709,7 +9722,7 @@
 "emprego"
 ],
 "titulo": "Barista",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-barista-c-2ca84601.html": {
 "cidades": [
@@ -9788,7 +9801,7 @@
 "emprego"
 ],
 "titulo": "Bartender",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-bartender-c-94a9aa02.html": {
 "cidades": [
@@ -11803,7 +11816,7 @@
 "emprego"
 ],
 "titulo": "Cabeleireiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-cabeleireiro-c-50b5f5d6.html": {
 "cidades": [
@@ -12333,7 +12346,7 @@
 "emprego"
 ],
 "titulo": "Cake Design - Aperfeiçoamento",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-cake-design-c-4525834c.html": {
 "cidades": [
@@ -12494,7 +12507,7 @@
 "emprego"
 ],
 "titulo": "Camareira(O) em Meios de Hospedagem",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-camareira-o-em-meios-de-hospedagem-c-e39b1cb6.html": {
 "cidades": [
@@ -13295,7 +13308,7 @@
 "emprego"
 ],
 "titulo": "Chatgpt na Prática",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-chocolataria-tecnicas-e-preparos-c-cf4e236b.html": {
 "cidades": [
@@ -14445,6 +14458,19 @@
 "titulo": "Como elaborar um plano de negócio",
 "ultimo": "2026-12-26"
 },
+"curso-como-entrar-em-marketplaces-c-1c5678ac.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-1c5678ac",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Como Entrar em Marketplaces",
+"ultimo": "2026-12-27"
+},
 "curso-como-entrar-em-marketplaces-c-dac58646.html": {
 "cidades": [],
 "desde": "2026-12-02",
@@ -14944,6 +14970,19 @@
 ],
 "titulo": "Como vender pelo Whatsapp",
 "ultimo": "2026-12-26"
+},
+"curso-como-vender-pelo-whatsapp-c-c053bf89.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-c053bf89",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Como Vender pelo WhatsApp",
+"ultimo": "2026-12-27"
 },
 "curso-competencias-digitais-perspectivas-para-profissionais-e-orga-c-941a72e6.html": {
 "cidades": [],
@@ -16321,7 +16360,7 @@
 "emprego"
 ],
 "titulo": "Confeiteiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-confeiteiro-c-9cd7d9df.html": {
 "cidades": [
@@ -17130,6 +17169,19 @@
 ],
 "titulo": "Controle da movimentação financeira",
 "ultimo": "2026-12-26"
+},
+"curso-controle-de-caixa-simplificado-c-002d3c11.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-002d3c11",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Controle de Caixa Simplificado",
+"ultimo": "2026-12-27"
 },
 "curso-controle-de-caixa-simplificado-c-7d190f1f.html": {
 "cidades": [],
@@ -18264,7 +18316,7 @@
 "emprego"
 ],
 "titulo": "Costureiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-costureiro-c-9a9ad971.html": {
 "cidades": [
@@ -18666,7 +18718,7 @@
 "emprego"
 ],
 "titulo": "Cozinheiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-cozinheiro-c-af937dce.html": {
 "cidades": [
@@ -19285,7 +19337,7 @@
 "emprego"
 ],
 "titulo": "Cuidador de Idoso",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-cuidador-de-idoso-c-6daeaeb0.html": {
 "cidades": [
@@ -23130,7 +23182,7 @@
 "emprego"
 ],
 "titulo": "Design Avançado de Sobrancelhas",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-design-biofilico-ambientes-integrados-a-natureza-c-1c0e2bb8.html": {
 "cidades": [
@@ -23327,7 +23379,7 @@
 "emprego"
 ],
 "titulo": "Design de Sobrancelhas",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-design-de-sobrancelhas-c-38e57c21.html": {
 "cidades": [
@@ -24979,7 +25031,7 @@
 "emprego"
 ],
 "titulo": "Drenagem Linfática Corporal no Pós - Operatório Imediato",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-drenagem-linfatica-manual-c-2feaafab.html": {
 "cidades": [
@@ -27524,6 +27576,19 @@
 "titulo": "Empreendedorismo e Marketing de Bairro",
 "ultimo": "2026-12-26"
 },
+"curso-empreendedorismo-e-marketing-de-bairro-c-479ef08b.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-479ef08b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Empreendedorismo e Marketing de Bairro",
+"ultimo": "2026-12-27"
+},
 "curso-empreendedorismo-e-marketing-para-fotografos-c-fe0e60a9.html": {
 "cidades": [
 "Sorocaba"
@@ -27589,6 +27654,19 @@
 ],
 "titulo": "Empreendedorismo em Estética e Beleza",
 "ultimo": "2026-12-26"
+},
+"curso-empreendedorismo-em-estetica-e-beleza-c-5c826370.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-5c826370",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Empreendedorismo em Estética e Beleza",
+"ultimo": "2026-12-27"
 },
 "curso-empreendedorismo-em-produtora-de-audio-e-video-c-dbb79453.html": {
 "cidades": [
@@ -29670,7 +29748,7 @@
 "emprego"
 ],
 "titulo": "Estilista de Moda",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-estilista-de-moda-c-98327728.html": {
 "cidades": [
@@ -32648,7 +32726,7 @@
 "emprego"
 ],
 "titulo": "Formação - Programação em Python",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-formacao-programacao-em-python-c-8de6dae9.html": {
 "cidades": [
@@ -32696,6 +32774,19 @@
 ],
 "titulo": "Formalização da propriedade rural: por onde começar?",
 "ultimo": "2026-12-26"
+},
+"curso-formalizacao-mei-na-pratica-c-c9f1c541.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-c9f1c541",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Formalização: MEI na Prática",
+"ultimo": "2026-12-27"
 },
 "curso-formalizacao-mei-na-pratica-c-e629fbcf.html": {
 "cidades": [],
@@ -32884,7 +32975,7 @@
 "emprego"
 ],
 "titulo": "Fotografia de Publicidade",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-fotografia-digital-c-a13ef388.html": {
 "cidades": [
@@ -32929,7 +33020,7 @@
 "emprego"
 ],
 "titulo": "Fotografia e Filmagem com Drone",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-fotografia-ensaio-composicao-e-linguagem-c-731e541f.html": {
 "cidades": [
@@ -33121,7 +33212,7 @@
 "emprego"
 ],
 "titulo": "Fotógrafo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-fpc-modulo-classificador-e-degustador-de-cafe-c-80c1bdc0.html": {
 "cidades": [
@@ -35023,6 +35114,19 @@
 "titulo": "Gestão de Custos e Formação de Preços",
 "ultimo": "2026-12-25"
 },
+"curso-gestao-de-custos-e-precificacao-c-961e2a7f.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-961e2a7f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Gestão de Custos e Precificação",
+"ultimo": "2026-12-27"
+},
 "curso-gestao-de-custos-e-precificacao-c-f83e03e5.html": {
 "cidades": [],
 "desde": "2026-12-02",
@@ -35066,7 +35170,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Empreendimentos Gastronômicos",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-gestao-de-energia-e-eficiencia-energetica-para-pequenas-e-me-c-1ef4857f.html": {
 "cidades": [
@@ -35131,6 +35235,19 @@
 ],
 "titulo": "Gestão de Escritórios de Arquitetura e Design de Interiores",
 "ultimo": "2026-12-01"
+},
+"curso-gestao-de-estoque-c-395b7ed8.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-395b7ed8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Gestão de Estoque",
+"ultimo": "2026-12-27"
 },
 "curso-gestao-de-estoque-c-51b9c260.html": {
 "cidades": [],
@@ -38598,7 +38715,7 @@
 "emprego"
 ],
 "titulo": "Informática Windows e Office Fundamental",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-informatica-windows-office-internet-e-midias-digitais-c-d3988c6b.html": {
 "cidades": [
@@ -45032,7 +45149,7 @@
 "emprego"
 ],
 "titulo": "Manicure e Pedicure",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-manicure-e-pedicure-c-6afd6c80.html": {
 "cidades": [
@@ -45988,7 +46105,7 @@
 "emprego"
 ],
 "titulo": "Maquiador",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-maquiador-c-2ad3fa5f.html": {
 "cidades": [
@@ -47134,7 +47251,7 @@
 "emprego"
 ],
 "titulo": "Massagem Modeladora",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-massagem-relaxante-c-b027c86f.html": {
 "cidades": [
@@ -49839,7 +49956,7 @@
 "emprego"
 ],
 "titulo": "Modelista",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-modelista-c-22ce7daf.html": {
 "cidades": [
@@ -49968,6 +50085,19 @@
 ],
 "titulo": "Modelo de Negócio Simplicado Canvas",
 "ultimo": "2026-12-26"
+},
+"curso-modelo-de-negocio-simplificado-canvas-c-7ede6416.html": {
+"cidades": [],
+"desde": "2026-12-26",
+"entidade": "Agência SP (Governo do Estado de São Paulo)",
+"id": "C-7ede6416",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"negocio"
+],
+"titulo": "Modelo de Negócio Simplificado (Canvas)",
+"ultimo": "2026-12-27"
 },
 "curso-modelos-de-negocio-em-comunicacao-digital-c-078997fb.html": {
 "cidades": [],
@@ -54228,7 +54358,7 @@
 "emprego"
 ],
 "titulo": "Oratória Experience - Comunique - Se com Alta Performance",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-oratoria-para-lideres-c-ce775eda.html": {
 "cidades": [
@@ -54244,7 +54374,7 @@
 "emprego"
 ],
 "titulo": "Oratória para Líderes",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-oratoria-para-lideres-c-dd3ee458.html": {
 "cidades": [
@@ -54787,7 +54917,7 @@
 "emprego"
 ],
 "titulo": "Padeiro",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-padeiro-de-paes-caseiros-c-14369c6e.html": {
 "cidades": [
@@ -55742,7 +55872,7 @@
 "emprego"
 ],
 "titulo": "Photoshop para Mídias Sociais",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-photoshop-tratamento-de-imagem-c-185aeff1.html": {
 "cidades": [
@@ -56143,7 +56273,7 @@
 "emprego"
 ],
 "titulo": "Pizzaiolo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-pizzaiolo-c-791fcf81.html": {
 "cidades": [
@@ -56593,7 +56723,7 @@
 "emprego"
 ],
 "titulo": "Planejamento Financeiro para o Comércio",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-planejamento-para-fazer-acontecer-ferramentas-parte-i-c-d5bc1aeb.html": {
 "cidades": [],
@@ -60709,7 +60839,7 @@
 "emprego"
 ],
 "titulo": "Produção de Podcast em Vídeo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-producao-de-polen-c-8bd81061.html": {
 "cidades": [
@@ -67625,7 +67755,7 @@
 "emprego"
 ],
 "titulo": "Sommelier: cachaças",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-sommelier-vinhos-c-d48d20ff.html": {
 "cidades": [
@@ -67641,7 +67771,7 @@
 "emprego"
 ],
 "titulo": "Sommelier: vinhos",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-spa-dos-pes-c-34532e9f.html": {
 "cidades": [
@@ -67794,7 +67924,7 @@
 "emprego"
 ],
 "titulo": "Storytelling para Marcas e Produtos",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-styling-de-moda-para-midias-digitais-c-a87eeb5f.html": {
 "cidades": [
@@ -67941,7 +68071,7 @@
 "emprego"
 ],
 "titulo": "Sushiman",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-sustentabilidade-ambiental-social-e-economica-c-261077a0.html": {
 "cidades": [],
@@ -68178,7 +68308,7 @@
 "emprego"
 ],
 "titulo": "Técnicas Avançadas de Word, Excel e Powerpoint",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnicas-basicas-de-canto-para-expressao-musical-c-d35beccd.html": {
 "cidades": [
@@ -68405,7 +68535,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Costura e Acabamento",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnicas-de-costura-e-acabamentos-de-pecas-do-vestuario-c-086e936f.html": {
 "cidades": [
@@ -69796,7 +69926,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Pizzaiolo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnicas-para-vitrinismo-c-fb1d5397.html": {
 "cidades": [
@@ -70054,7 +70184,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Administração",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-administracao-c-93a46c18.html": {
 "cidades": [
@@ -71324,7 +71454,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Análises Clínicas",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-analises-clinicas-c-a3714218.html": {
 "cidades": [
@@ -71891,7 +72021,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Confeitaria",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-contabilidade-com-ensino-medio-eja-rede-estadual-c-64afffda.html": {
 "cidades": [
@@ -72084,7 +72214,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Desenvolvimento de Sistemas",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-desenvolvimento-de-sistemas-c-89a8b775.html": {
 "cidades": [
@@ -72298,7 +72428,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Design de Interiores",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-design-de-interiores-redencao-psa-sectet-2027-01-c-8ccd636d.html": {
 "cidades": [
@@ -72857,7 +72987,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Enfermagem",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-enfermagem-c-7a4d4716.html": {
 "cidades": [
@@ -73160,7 +73290,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Estética",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-estetica-c-a47f5799.html": {
 "cidades": [
@@ -73433,7 +73563,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Farmácia",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-farmacia-com-ensino-medio-eja-rede-estadual-do-pi-c-9f7d6a20.html": {
 "cidades": [
@@ -73567,7 +73697,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Finanças",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-financas-c-44649a0d.html": {
 "cidades": [
@@ -73690,7 +73820,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Gastronomia",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-gastronomia-c-7f030e05.html": {
 "cidades": [
@@ -73928,7 +74058,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Hemoterapia",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-hospedagem-breves-psa-sectet-2027-01-c-54afdd3e.html": {
 "cidades": [
@@ -74168,7 +74298,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Informática",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-informatica-c-70cf8d8f.html": {
 "cidades": [
@@ -76375,7 +76505,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Nutrição e Dietética",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-nutricao-e-dietetica-cameta-psa-sectet-2027-01-c-eebd7f5f.html": {
 "cidades": [
@@ -76552,7 +76682,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Podologia",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-podologia-c-9a64025e.html": {
 "cidades": [
@@ -76658,7 +76788,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Prevenção e Combate a Incêndio",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-processos-fotograficos-c-62209a8d.html": {
 "cidades": [
@@ -76690,7 +76820,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Produção Cultural",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-producao-de-audio-e-video-c-908ad720.html": {
 "cidades": [
@@ -76706,7 +76836,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Produção de Áudio e Vídeo",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-producao-de-audio-e-video-integrado-ao-ensino-med-c-36c2aba2.html": {
 "cidades": [
@@ -76849,7 +76979,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Publicidade",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-qualidade-integrado-ao-ensino-medio-eja-ifsp-camp-c-b74552f7.html": {
 "cidades": [
@@ -76945,7 +77075,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Radiologia",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-radiologia-c-e5c218bc.html": {
 "cidades": [
@@ -77325,7 +77455,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Saúde Bucal",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-secretaria-escolar-ananindeua-psa-sectet-2027-01-c-62f50756.html": {
 "cidades": [
@@ -77575,7 +77705,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Secretariado",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-secretariado-curuca-psa-sectet-2027-01-c-aaf2fe84.html": {
 "cidades": [
@@ -77763,7 +77893,7 @@
 "emprego"
 ],
 "titulo": "Técnico em Segurança do Trabalho",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-tecnico-em-seguranca-do-trabalho-c-45c3b39e.html": {
 "cidades": [
@@ -80800,7 +80930,7 @@
 "emprego"
 ],
 "titulo": "Tráfego Pago Como Anunciar no Instagram e Facebook",
-"ultimo": "2026-12-25"
+"ultimo": "2026-12-26"
 },
 "curso-trajes-juninos-tecnicas-de-acabamento-e-ornamentacao-senai-d-c-0d7de4fe.html": {
 "cidades": [

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270302-494784765@cursos-gratuitos
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Último dia de inscrição: Confeiteiro
+DESCRIPTION:Senac Ponta Grossa - Estação Saudade\, Ponta Grossa. Inscreva-se até hoje. Confirme na página oficial: https://www.pr.senac.br/cursos/?uep=50&tc=202700006
+URL:https://www.pr.senac.br/cursos/?uep=50&tc=202700006
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Confeiteiro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

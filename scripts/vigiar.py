@@ -55,7 +55,9 @@ VIGIAS = [
     {"nome": "Programa Vencer (Governo de Rondônia, SEAS)",
      "url": "https://rondoniasocial.ro.gov.br/vencer/",
      # 15/12/2026: desde 01/12 a página diz «INSCRIÇÕES ENCERRADAS» (3.ª edição fechada); quando sair, abriu outra.
-     "fechado": "ENCERRADAS",
+     # 27/12/2026 (revisão das vigias): «ENCERRADAS» aparece 4 vezes e continuaria na página se abrisse uma edição
+     # nova ao lado da 3.ª; agora a vigia também dispara se aparecer «INSCRIÇÕES ABERTAS».
+     "fechado": "INSCRIÇÕES ENCERRADAS", "fechado_re": r"\A(?![\s\S]*INSCRI\S{1,20}ES\s+ABERTAS)[\s\S]*ENCERRADAS",
      "verificar": "A página do Programa Vencer mudou as datas (nova edição ou reabertura): leia o edital novo e atualize "
                   "ou crie o curso (Edital nº 6/2026/SEAS-CODS era o da 3ª edição)."},
     # SENAI Rio Grande do Norte: desde 26/11/2026 tem leitor próprio (senai_rn.py), já não é vigiado.
@@ -149,7 +151,10 @@ VIGIAS = [
                   "Ler o PDF e criar os cursos com inscrições abertas (requisitos copiados do informativo; OSC pelos critérios F2)."},
     {"nome": "IFRN (portal de processos seletivos)",
      "itens": ["https://processoseletivo.ifrn.edu.br/"], "estado": "estado/ifrn_editais.json",
-     "item": r"<h3><a href='([^']+)'>([^<]+)</a></h3>",
+     # 27/12/2026 (revisão das vigias): o portal mudou de desenho e o título deixou de ter link (o padrão antigo,
+     # <h3><a href='…'>, não lia nada desde pelo menos 24/12: «nenhum edital lido»). O link e o título vêm agora
+     # do botão «Ver edital». Conferido: os editais de FIC, EJA e subsequente do portal já estavam todos no estado.
+     "item": r'<a href="(/edital/visualizar/\d+/)" class="public-edital-acao" aria-label="Ver edital ([^"]+)"',
      "incluir": r"\bFIC\b|Forma[çc][ãa]o Inicial|Subsequente|\bEJA\b|Proeja|Qualifica",
      "excluir": r"P[óo]s-Gradua|Mestrado|Doutorado|Especializa|Licenciatura|Superior|Gradua[çc][ãa]o|BOLSISTA|ESTAGI|servidores|funcion[áa]rios|privação de liberdade|PROFESSOR|COORDENA|TUTOR|ASSISTENTE|CADASTRO RESERVA|DOCENTE|HETEROIDENTIFICA|RELATOS",
      "link": "https://processoseletivo.ifrn.edu.br/",

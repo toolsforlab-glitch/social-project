@@ -85,12 +85,13 @@ VIGIAS = [
     # página nova (que não estava na leitura anterior) abre uma pendência para se criar o curso a partir da página e do
     # edital. Os cursos técnicos com bolsa ficam fora (a bolsa exige nota do ENEM; regra: cursos com prova ficam fora).
     {"nome": "SENAI Bahia (processos seletivos de cursos gratuitos)",
-     "wp": ["https://www.senaibahia.com.br/wp-json/wp/v2/pages?search=processo%20seletivo&orderby=modified"
-            "&per_page=30&_fields=link,title,modified",
-            "https://www.senaibahia.com.br/wp-json/wp/v2/pages?search=gratuit&orderby=modified"
+     # 27/12/2026 (revisão das vigias): o site foi refeito em meados de dezembro; os processos seletivos passaram a
+     # ser um tipo próprio (/wp-json/wp/v2/processo_seletivo, páginas em /parceria-com-empresas/…) e a busca antiga
+     # nas páginas devolvia uma lista vazia (no GitHub, erro), sem aviso. A página antiga do link dá 404.
+     "wp": ["https://www.senaibahia.com.br/wp-json/wp/v2/processo_seletivo?orderby=modified"
             "&per_page=30&_fields=link,title,modified"],
      "estado": "estado/senai_ba_paginas.json", "dias": 30,
-     "link": "https://www.senaibahia.com.br/cursos-gratuitos-parceria-com-empresas/",
+     "link": "https://www.senaibahia.com.br/curso/cursos-gratuitos/",
      "verificar": "O SENAI Bahia publicou a página de um processo seletivo novo. Abra a página e o edital: entra se o "
                   "curso for gratuito (escrito), a seleção não tiver prova (ordem de inscrição, sorteio ou análise de "
                   "documentos) e as inscrições estiverem abertas. Peça ao Claude para criar o curso."},

@@ -146,7 +146,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `indexnow.py` | Site |  | Avisa os buscadores (Bing, Yandex, Seznam, Naver e outros que usam o IndexNow) das páginas que mudaram na última publicação do site (1/12/2026, preparação para o… |
 | `mapa_rotinas.py` | Semana |  | Mapa das rotinas, gerado a partir do próprio repositório (housekeeping de 2/12/2026, pedido do responsável). |
 | `matricula_edital.py` | Cursos do dia |  | Data de matrícula tirada do edital, para o site mostrar «Se for aprovado: matrícula de … a …» (25/11/2026). |
-| `moodle_abertos.py` | Cursos do dia | sim | Cursos on-line abertos de duas plataformas Moodle públicas, com prova por código (desde 28/11/2026). |
+| `moodle_abertos.py` | Cursos do dia | sim | Cursos on-line abertos de três plataformas Moodle públicas (MOOC do Centro Paula Souza, +IFMG e Saberes do Senado, este desde 27/12/2026), com prova por código (desde 28/11/2026). |
 | `noticias_oficiais.py` | Cursos do dia |  | Notícias oficiais de cursos gratuitos das prefeituras e governos (23/11/2026), sem Claude. |
 | `oxetech.py` | Cursos do dia |  | Turmas presenciais do OxeTech Lab (Governo de Alagoas, Secretaria da Ciência, Tecnologia e Inovação), lidas da lista pública do site oficial, sem Claude. |
 | `parceiros.py` | Cursos do dia, Semana | sim | Propostas de cursos enviadas por organizações parceiras. |

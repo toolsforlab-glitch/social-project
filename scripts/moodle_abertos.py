@@ -1,4 +1,4 @@
-"""Cursos on-line abertos de duas plataformas Moodle públicas, com prova por código (desde 28/11/2026).
+"""Cursos on-line abertos de três plataformas Moodle públicas, com prova por código (desde 28/11/2026).
 
 - **MOOC do Centro Paula Souza** (cursosmooc.cps.sp.gov.br; o endereço antigo mooc.cps.sp.gov.br dá 404 desde a
   mudança para o «novo ambiente virtual», ligado na página da SEAD). A página inicial diz «Qualquer pessoa pode
@@ -15,6 +15,17 @@
   turmas com tutoria e datas («turma 2026», «2026.1»), os cursos com teste de entrada e as áreas ProGestores e
   Formação para EaD (para servidores e professores). O certificado de conclusão existe, mas as páginas oficiais não
   dizem se é gratuito: fica «desconhecido».
+
+- **Saberes, do Instituto Legislativo Brasileiro (ILB, Senado Federal)** (saberes.senado.leg.br; desde 27/12/2026, pedido
+  do responsável). As «Perguntas Frequentes» da página inicial dizem «Todos os cursos oferecidos pelo ILB, na modalidade
+  a distância, com e sem tutoria, são sem custo para os alunos.» e «Nos cursos EaD sem tutoria, podem se matricular
+  servidores dos legislativos federal, estadual, municipal e distrital, dos órgãos conveniados e o público em geral.»
+  (as duas conferidas por código a cada leitura). Os cursos sem tutoria abrem por ofertas (duas por ano); só se lê a
+  oferta com «Matrículas Abertas» no nome. A cada oferta o curso ganha um número novo na plataforma: por isso a chave
+  é o título (sem «- Turma N») e o link é atualizado. Entre ofertas, os cursos ficam «Encerrado» e reabrem sozinhos.
+  A página «Sumário» de cada curso (course/info.php?id=N, pública) dá o objetivo, a carga horária e a duração. Ficam
+  fora os cursos com tutoria (têm seleção) e as áreas só para servidores. O certificado é emitido automaticamente com
+  média superior a 70 pontos; as páginas não dizem, com essas palavras, que o certificado é gratuito: «desconhecido».
 
 Um curso que sai da lista da plataforma (ou deixa de dizer «Curso gratuito: Sim») passa a «Encerrado». O Claude só
 escolhe os cursos que servem ao público do site e as necessidades de cada um; os já avaliados ficam em
@@ -134,6 +145,58 @@ def confere_info_ifmg(c):
     return m.group(0) if m else ""
 
 
+# ------------------------------------------------------------------ Saberes (ILB, Senado Federal)
+ILB_SITE = "https://saberes.senado.leg.br"
+ILB_CATEGORIA = ILB_SITE + "/course/index.php?categoryid=134"  # «Cursos sem tutoria» (as ofertas ficam dentro)
+ILB_FRASE = "Todos os cursos oferecidos pelo ILB, na modalidade a distância, com e sem tutoria, são sem custo para os alunos."
+ILB_FRASE_PUBLICO = ("Nos cursos EaD sem tutoria, podem se matricular servidores dos legislativos federal, estadual, "
+                     "municipal e distrital, dos órgãos conveniados e o público em geral.")
+ILB_FRASE_CERT = ("Ao concluir o curso com média superior a 70 (setenta) pontos e decorridos 15 (quinze) dias da "
+                  "matrícula no curso, seu certificado é emitido automaticamente.")
+_ILB_TURMA = re.compile(r"\s*[-–]\s*turma\s*\d+\s*$", re.I)
+
+
+def ler_ilb():
+    """(frases conferidas, [cursos]) da oferta com «Matrículas Abertas» dos cursos sem tutoria do ILB. Entre ofertas a
+    lista vem vazia (e os cursos passam a «Encerrado»); se a página das ofertas não for reconhecida, levanta erro."""
+    inicio = texto_de_html(baixar(ILB_SITE + "/", timeout=90))
+    ok = (citacao_valida(ILB_FRASE, inicio) and gratuidade_explicita(ILB_FRASE)
+          and citacao_valida(ILB_FRASE_PUBLICO, inicio))
+    cert = citacao_valida(ILB_FRASE_CERT, inicio)
+    pag = baixar(ILB_CATEGORIA, timeout=90).decode("utf-8", "replace")
+    ofertas = re.findall(r'<a href="[^"]*categoryid=(\d+)"[^>]*>([^<]*oferta[^<]*)</a>', pag, re.I)
+    if not ofertas:
+        raise ValueError("a página dos cursos sem tutoria não mostra nenhuma oferta")
+    vistos, cursos = set(), []
+    for cat, nome_oferta in ofertas:
+        if not re.search(r"matr[ií]culas\s+abertas", _tx(nome_oferta), re.I):
+            continue
+        url_oferta = f"{ILB_SITE}/course/index.php?categoryid={cat}"
+        lista = baixar(url_oferta, timeout=90).decode("utf-8", "replace")
+        for cid, nome in re.findall(r'<a class="propertiesTextColor" href="[^"]*/course/view\.php\?id=(\d+)">([^<]+)</a>', lista):
+            titulo = _ILB_TURMA.sub("", _tx(nome)).strip()
+            chave = "ilb|" + normal(titulo)
+            if chave in vistos or len(titulo) < 3:
+                continue
+            vistos.add(chave)
+            cursos.append({"chave": chave, "id": cid, "titulo": titulo, "url": f"{ILB_SITE}/course/info.php?id={cid}",
+                           "area": "", "horas": "", "descricao": "", "requisitos": "", "publico": "", "gratis": ok,
+                           "certificado_existe": cert, "oferta": _tx(nome_oferta), "url_oferta": url_oferta})
+    return ok, cursos
+
+
+def detalhes_ilb(c):
+    """Preenche objetivo, carga horária e duração a partir da página «Sumário» do curso (pública)."""
+    texto = texto_de_html(baixar(c["url"], timeout=60))
+    m = re.search(r"Objetivo\s+(.*?)\s+Informações Gerais", texto, re.S)
+    c["descricao"] = (m.group(1).strip() if m else "")[:500]
+    m = re.search(r"Carga horária:\s*(\d+)\s*horas?", texto, re.I)
+    c["horas"] = m.group(1) if m else ""
+    m = re.search(r"Duração:\s*(mínima de \d+ dias e máxima de \d+ dias)", texto, re.I)
+    c["prazo"] = m.group(1) if m else ""
+    return c
+
+
 # ------------------------------------------------------------------ comum
 FONTES = {
     "cps": {"entidade": "Centro Paula Souza (Cursos livres MOOC, Governo de SP)", "origem": "mooc_cps",
@@ -152,6 +215,19 @@ FONTES = {
                       "4. Ao concluir, emita o certificado de conclusão na plataforma."),
              "notas": ("Curso FIC on-line do IFMG, sem processo seletivo: começa no momento da inscrição. "
                        "O curso oferece certificado de conclusão; as páginas oficiais não dizem se tem custo.")},
+    "ilb": {"entidade": "Senado Federal (Instituto Legislativo Brasileiro, plataforma Saberes)", "origem": "ilb_saberes",
+            "nome": "Saberes (ILB, Senado Federal)",
+            "como": ("1. Abra a página do curso e clique em \"Inscreva-se\". Se ainda não tem conta na plataforma Saberes, "
+                     "clique em \"Cadastre-se\", preencha os dados e confirme o cadastro pelo e-mail que receber.\n"
+                     "2. Entre na plataforma com o seu CPF e a senha e faça a matrícula no curso.\n"
+                     "3. Estude no seu ritmo: o curso não tem tutor e deve ser concluído em até 60 dias a contar da matrícula.\n"
+                     "4. Faça a avaliação final. Com média superior a 70 pontos, o certificado é emitido pela plataforma "
+                     "a partir de 15 dias depois da matrícula."),
+            "notas": ("Curso on-line sem tutoria do Instituto Legislativo Brasileiro (Senado Federal), aberto ao público em "
+                      "geral. As matrículas abrem por ofertas ao longo do ano. Cada pessoa pode estar matriculada em até "
+                      "dois cursos ao mesmo tempo. O prazo para concluir é de 60 dias a contar da matrícula. As páginas "
+                      "oficiais dizem que os cursos são sem custo e que o certificado é emitido automaticamente; não "
+                      "dizem, com essas palavras, que o certificado é gratuito.")},
 }
 
 
@@ -167,6 +243,13 @@ def provas(fonte, c, frase_info=""):
         if c.get("certificado_existe"):
             ev.append(f"certificado: «{CPS_FRASE_CERT}» ({CPS_SITE}/; não diz se tem custo)")
         return " | ".join(ev)[:1500], "gratuito, situação"
+    if fonte == "ilb":
+        ev = [f"gratuito: «{ILB_FRASE}» ({ILB_SITE}/; Perguntas Frequentes da página oficial, conferida por código)",
+              f"situação: «{c.get('oferta', '')}» — o curso está na lista dessa oferta ({c.get('url_oferta', '')}; "
+              f"conferida por código a cada leitura) e «{ILB_FRASE_PUBLICO}» ({ILB_SITE}/)"]
+        if c.get("certificado_existe"):
+            ev.append(f"certificado: «{ILB_FRASE_CERT}» ({ILB_SITE}/; não diz se tem custo)")
+        return " | ".join(ev)[:1500], "gratuito, situação"
     ev = [f"gratuito: «Curso gratuito: Sim» e «{frase_info}» ({c['url']}; campos oficiais do curso, conferidos por código)",
           f"situação: «{IFMG_FRASE_SEM_SELECAO}» ({IFMG_GOVBR}; carta de serviços do IFMG, lida no navegador por Claude "
           f"a 28/11/2026; o gov.br não abre a partir do GitHub) e o curso está nos «Cursos disponíveis» da plataforma "
@@ -177,25 +260,26 @@ def provas(fonte, c, frase_info=""):
 
 
 def main():
-    seco = bool(os.environ.get("SECO"))
+    seco = bool(os.environ.get("SECO") or os.environ.get("ENSAIO_PLANILHA"))
     base = None if seco else Base()
     cfg = carregar_config(base) if base else None
     hoje = hoje_iso()
     lidos = {}
-    for fonte, ler in (("cps", ler_cps), ("ifmg", ler_ifmg)):
+    sitios = {"cps": CPS_SITE, "ifmg": IFMG_SITE, "ilb": ILB_SITE}
+    for fonte, ler in (("cps", ler_cps), ("ifmg", ler_ifmg), ("ilb", ler_ilb)):
         try:
-            if fonte == "cps":
+            if fonte in ("cps", "ilb"):
                 ok, cursos = ler()
                 if not ok:
-                    print("  ! MOOC CPS: a frase da gratuidade não foi encontrada; nada muda.")
+                    print(f"  ! {FONTES[fonte]['nome']}: a frase da gratuidade não foi encontrada; nada muda.")
                     if base:
-                        registar_pendencia(base, "MOOC do Centro Paula Souza: a frase «sem custo» saiu da página inicial; nada mudou.",
-                                           "Se os cursos continuam gratuitos e se a plataforma mudou de endereço.", CPS_SITE,
+                        registar_pendencia(base, f"{FONTES[fonte]['nome']}: a frase «sem custo» saiu da página inicial; nada mudou.",
+                                           "Se os cursos continuam gratuitos e se a plataforma mudou de endereço.", sitios[fonte],
                                            origem="moodle_abertos.py")
                     continue
             else:
                 cursos = ler()
-            if not cursos:
+            if not cursos and fonte != "ilb":  # no ILB a lista vazia é normal entre duas ofertas
                 raise ValueError("lista de cursos vazia")
             lidos[fonte] = cursos
             print(f"{FONTES[fonte]['nome']}: {len(cursos)} cursos na lista; gratuitos: {sum(c['gratis'] for c in cursos)}; "
@@ -205,8 +289,14 @@ def main():
             if base:
                 registar_pendencia(base, f"{FONTES[fonte]['nome']}: a plataforma não abriu ou a lista de cursos não foi lida.",
                                    "Se a plataforma abre no seu navegador e se mudou de endereço.",
-                                   CPS_SITE if fonte == "cps" else IFMG_SITE, origem="moodle_abertos.py")
+                                   sitios[fonte], origem="moodle_abertos.py")
     if seco:
+        for c in lidos.get("ilb", [])[:3]:
+            try:
+                detalhes_ilb(c)
+                print(f"  · ilb sumário {c['id']}: {c['horas']} h | {c.get('prazo', '')} | {c['descricao'][:90]}")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! ilb sumário {c['id']}: {e}")
         for fonte, cursos in lidos.items():
             for c in cursos[:200]:
                 print(f"  · {fonte} {c['id']} | {c['titulo'][:60]} | {c['area']} | {c['horas']} | grátis={c['gratis']} | "
@@ -216,7 +306,7 @@ def main():
     por_id = {r.get("ID"): r for r in linhas}
     titulos_online = {normal(r.get("Título")) for r in linhas
                       if r.get("Modalidade") == "online" and r.get("Estado") == "Publicado"
-                      and r.get("Origem") not in ("mooc_cps", "mais_ifmg")}
+                      and r.get("Origem") not in ("mooc_cps", "mais_ifmg", "ilb_saberes")}
     estado = ler_json(ESTADO, {"avaliados": {}})
     alteracoes, historico, publicados, custo = [], [], [], 0.0
     for fonte, cursos in lidos.items():
@@ -227,14 +317,28 @@ def main():
             if r.get("Origem") != cfgf["origem"] or r.get("Estado") == "Oculto" or (r.get("Revisto por pessoa") or "").strip():
                 continue
             situacao = "Aberto" if r.get("ID") in atuais else "Encerrado"
+            muda = {}
             if situacao != r.get("Situação das inscrições"):
-                alteracoes.append((r["_linha"], {"Situação das inscrições": situacao, "Última verificação": hoje}))
-                print(f"  = {r.get('Título', '')[:60]} | {situacao}")
+                muda["Situação das inscrições"] = situacao
+            if fonte == "ilb" and r.get("ID") in atuais and atuais[r["ID"]]["url"] != r.get("Link"):
+                atual = atuais[r["ID"]]  # oferta nova: o curso tem outro número na plataforma
+                evid, _ = provas(fonte, atual)
+                muda.update({"Link": atual["url"], "Página do curso": atual["url"], "Evidência": evid})
+            if muda:
+                alteracoes.append((r["_linha"], {**muda, "Última verificação": hoje}))
+                print(f"  = {r.get('Título', '')[:60]} | {situacao}{' | link da nova oferta' if 'Link' in muda else ''}")
         # 2. cursos novos: o Claude escolhe os úteis
         novos = [c for k, c in atuais.items() if k not in por_id and k not in estado["avaliados"]
                  and not c.get("fora") and normal(c["titulo"]) not in titulos_online]
         if not novos:
             continue
+        if fonte == "ilb":
+            for c in novos:
+                try:
+                    detalhes_ilb(c)
+                    time.sleep(1)
+                except Exception as e:  # noqa: BLE001
+                    print(f"  ! sumário {c['id']}: {e}")
         escolha = {}
         for ini in range(0, len(novos), 80):
             lote = novos[ini:ini + 80]

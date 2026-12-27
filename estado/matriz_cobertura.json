@@ -1,0 +1,472 @@
+{
+ "atualizado": "2026-12-27",
+ "alvo_por_100_mil": 2.2,
+ "estados": [
+  {
+   "uf": "SP",
+   "populacao": 44411238,
+   "fichas": 513,
+   "por_100_mil": 1.2,
+   "faltam": 464,
+   "tipos": {
+    "Senac": 275,
+    "SENAI": 117,
+    "Senar": 1,
+    "Governo do estado": 28,
+    "Prefeituras": 75,
+    "Institutos federais": 11,
+    "Outros": 6
+   }
+  },
+  {
+   "uf": "MG",
+   "populacao": 20539989,
+   "fichas": 171,
+   "por_100_mil": 0.8,
+   "faltam": 281,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 164,
+    "Governo do estado": 0,
+    "Prefeituras": 5,
+    "Institutos federais": 0,
+    "Outros": 2
+   }
+  },
+  {
+   "uf": "BA",
+   "populacao": 14141626,
+   "fichas": 39,
+   "por_100_mil": 0.3,
+   "faltam": 272,
+   "tipos": {
+    "Senac": 3,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 36
+   }
+  },
+  {
+   "uf": "RJ",
+   "populacao": 16055174,
+   "fichas": 86,
+   "por_100_mil": 0.5,
+   "faltam": 267,
+   "tipos": {
+    "Senac": 2,
+    "SENAI": 81,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 2,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "PE",
+   "populacao": 9058931,
+   "fichas": 8,
+   "por_100_mil": 0.1,
+   "faltam": 191,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 1,
+    "Institutos federais": 0,
+    "Outros": 6
+   }
+  },
+  {
+   "uf": "RS",
+   "populacao": 10882965,
+   "fichas": 78,
+   "por_100_mil": 0.7,
+   "faltam": 161,
+   "tipos": {
+    "Senac": 14,
+    "SENAI": 0,
+    "Senar": 58,
+    "Governo do estado": 1,
+    "Prefeituras": 0,
+    "Institutos federais": 1,
+    "Outros": 4
+   }
+  },
+  {
+   "uf": "CE",
+   "populacao": 8794957,
+   "fichas": 41,
+   "por_100_mil": 0.5,
+   "faltam": 152,
+   "tipos": {
+    "Senac": 19,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 1,
+    "Prefeituras": 11,
+    "Institutos federais": 0,
+    "Outros": 10
+   }
+  },
+  {
+   "uf": "MA",
+   "populacao": 6776699,
+   "fichas": 7,
+   "por_100_mil": 0.1,
+   "faltam": 142,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 5,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 2
+   }
+  },
+  {
+   "uf": "AM",
+   "populacao": 3941613,
+   "fichas": 2,
+   "por_100_mil": 0.1,
+   "faltam": 85,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "MT",
+   "populacao": 3658649,
+   "fichas": 3,
+   "por_100_mil": 0.1,
+   "faltam": 77,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 1,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "RN",
+   "populacao": 3302729,
+   "fichas": 2,
+   "por_100_mil": 0.1,
+   "faltam": 71,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 1,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "AL",
+   "populacao": 3127683,
+   "fichas": 3,
+   "por_100_mil": 0.1,
+   "faltam": 66,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 1,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 2
+   }
+  },
+  {
+   "uf": "ES",
+   "populacao": 3833712,
+   "fichas": 26,
+   "por_100_mil": 0.7,
+   "faltam": 58,
+   "tipos": {
+    "Senac": 23,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 3
+   }
+  },
+  {
+   "uf": "PB",
+   "populacao": 3974687,
+   "fichas": 33,
+   "por_100_mil": 0.8,
+   "faltam": 54,
+   "tipos": {
+    "Senac": 32,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "PI",
+   "populacao": 3271199,
+   "fichas": 18,
+   "por_100_mil": 0.6,
+   "faltam": 54,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 16,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "MS",
+   "populacao": 2757013,
+   "fichas": 11,
+   "por_100_mil": 0.4,
+   "faltam": 50,
+   "tipos": {
+    "Senac": 3,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 8,
+    "Outros": 0
+   }
+  },
+  {
+   "uf": "GO",
+   "populacao": 7056495,
+   "fichas": 122,
+   "por_100_mil": 1.7,
+   "faltam": 33,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 120,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 2
+   }
+  },
+  {
+   "uf": "RO",
+   "populacao": 1581196,
+   "fichas": 3,
+   "por_100_mil": 0.2,
+   "faltam": 32,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 1,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "AC",
+   "populacao": 830018,
+   "fichas": 1,
+   "por_100_mil": 0.1,
+   "faltam": 17,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "AP",
+   "populacao": 733759,
+   "fichas": 1,
+   "por_100_mil": 0.1,
+   "faltam": 15,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "SC",
+   "populacao": 7610361,
+   "fichas": 152,
+   "por_100_mil": 2.0,
+   "faltam": 15,
+   "tipos": {
+    "Senac": 26,
+    "SENAI": 0,
+    "Senar": 80,
+    "Governo do estado": 0,
+    "Prefeituras": 1,
+    "Institutos federais": 44,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "DF",
+   "populacao": 2817381,
+   "fichas": 162,
+   "por_100_mil": 5.8,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 70,
+    "SENAI": 80,
+    "Senar": 0,
+    "Governo do estado": 4,
+    "Prefeituras": 0,
+    "Institutos federais": 7,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "PA",
+   "populacao": 8120131,
+   "fichas": 340,
+   "por_100_mil": 4.2,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 17,
+    "SENAI": 91,
+    "Senar": 0,
+    "Governo do estado": 228,
+    "Prefeituras": 0,
+    "Institutos federais": 2,
+    "Outros": 2
+   }
+  },
+  {
+   "uf": "PR",
+   "populacao": 11444380,
+   "fichas": 266,
+   "por_100_mil": 2.3,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 138,
+    "SENAI": 36,
+    "Senar": 83,
+    "Governo do estado": 1,
+    "Prefeituras": 2,
+    "Institutos federais": 3,
+    "Outros": 3
+   }
+  },
+  {
+   "uf": "RR",
+   "populacao": 636707,
+   "fichas": 45,
+   "por_100_mil": 7.1,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 44,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "SE",
+   "populacao": 2210004,
+   "fichas": 81,
+   "por_100_mil": 3.7,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 74,
+    "SENAI": 6,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "TO",
+   "populacao": 1511460,
+   "fichas": 49,
+   "por_100_mil": 3.2,
+   "faltam": 0,
+   "tipos": {
+    "Senac": 46,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 3,
+    "Outros": 0
+   }
+  }
+ ],
+ "fotografias": [
+  {
+   "dia": "2026-12-27",
+   "fichas": {
+    "SP": 513,
+    "MG": 171,
+    "BA": 39,
+    "RJ": 86,
+    "PE": 8,
+    "RS": 78,
+    "CE": 41,
+    "MA": 7,
+    "AM": 2,
+    "MT": 3,
+    "RN": 2,
+    "AL": 3,
+    "ES": 26,
+    "PB": 33,
+    "PI": 18,
+    "MS": 11,
+    "GO": 122,
+    "RO": 3,
+    "AC": 1,
+    "AP": 1,
+    "SC": 152,
+    "DF": 162,
+    "PA": 340,
+    "PR": 266,
+    "RR": 45,
+    "SE": 81,
+    "TO": 49
+   }
+  }
+ ]
+}

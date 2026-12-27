@@ -9,6 +9,10 @@ tinha avisado. Este script corre depois de cada geração do site (site.yml) e:
 3. grava estado/cobertura.json e abre (ou atualiza) uma pendência com as cidades entre as 100 maiores que têm menos de
    LIMIAR cursos presenciais — a pendência aparece no relatório da tarefa diária do trabalho manual.
 Os cursos on-line para todo o Brasil não contam aqui (servem a todos, mas a falha que se quer ver é a presencial).
+4. (27/12/2026, plano de cobertura do Brasil) grava a matriz estado × tipo de fonte em estado/matriz_cobertura.json e,
+   para ler, em estado/MATRIZ_COBERTURA.md: fichas presenciais abertas por estado, por 100 mil habitantes, por tipo de
+   fonte (Senac, SENAI, Senar, governo do estado, prefeituras, institutos federais, outros) e quantas faltam para o
+   estado chegar ao ALVO por 100 mil. Guarda uma fotografia por semana para comparar.
 """
 import datetime
 import json
@@ -108,6 +112,80 @@ def gravar_onde(pop, conta, hoje, cursos_df=0):
     print(f"Onde: {len(estados)} estados e {sum(1 for c in capitais if c['populacao'])} capitais com população.")
 
 
+MATRIZ = os.path.join(RAIZ, "estado", "matriz_cobertura.json")
+MATRIZ_MD = os.path.join(RAIZ, "estado", "MATRIZ_COBERTURA.md")
+ALVO = 2.2  # meta de trabalho: fichas presenciais abertas por 100 mil habitantes (PR e SC estão perto disso; PA, DF e RR acima)
+TIPOS = ["Senac", "SENAI", "Senar", "Governo do estado", "Prefeituras", "Institutos federais", "Outros"]
+
+
+def tipo_fonte(entidade):
+    e = norm(entidade)
+    for chave, tipo in (("senac", "Senac"), ("senai", "SENAI"), ("senar", "Senar"), ("instituto federal", "Institutos federais"),
+                        ("prefeitura", "Prefeituras"), ("governo", "Governo do estado"), ("secretaria", "Governo do estado")):
+        if chave in e:
+            return tipo
+    return "Outros"
+
+
+def gravar_matriz(cursos, hoje):
+    """Matriz estado × tipo de fonte (fichas presenciais abertas), com uma fotografia por semana para comparar."""
+    try:
+        pop = populacao_uf()
+    except Exception as e:  # noqa: BLE001
+        print(f"Matriz: não consegui ler a população dos estados ({type(e).__name__}).")
+        return
+    m = {uf: dict.fromkeys(TIPOS, 0) for uf in pop}
+    for c in cursos:
+        if paginas_lugar.janela.so_por_abrir(c, paginas_lugar.janela.hoje()) or paginas_lugar.online_nacional(c) \
+                or not str(c.get("local", "")).startswith("BR-"):
+            continue
+        uf = c["local"][3:5]
+        if uf in m:
+            m[uf][tipo_fonte(c.get("entidade", ""))] += 1
+    linhas = []
+    for uf, p in pop.items():
+        total = sum(m[uf].values())
+        linhas.append({"uf": uf, "populacao": p, "fichas": total, "por_100_mil": round(total / p * 1e5, 1),
+                       "faltam": max(0, round(ALVO * p / 1e5 - total)), "tipos": m[uf]})
+    linhas.sort(key=lambda x: -x["faltam"])
+    antes = {}
+    try:
+        antes = json.load(open(MATRIZ, encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    fotos = [f for f in antes.get("fotografias", []) if f.get("dia") != hoje]
+    semana = datetime.date.fromisoformat(hoje).isocalendar()[:2]
+    if not any(datetime.date.fromisoformat(f["dia"]).isocalendar()[:2] == semana for f in fotos):
+        fotos.append({"dia": hoje, "fichas": {x["uf"]: x["fichas"] for x in linhas}})
+    fotos = fotos[-26:]
+    with open(MATRIZ, "w", encoding="utf-8") as f:
+        json.dump({"atualizado": hoje, "alvo_por_100_mil": ALVO, "estados": linhas, "fotografias": fotos}, f,
+                  ensure_ascii=False, indent=1)
+    ref = next((f for f in reversed(fotos) if f["dia"] < hoje), None)
+    br = lambda n: f"{n:,}".replace(",", ".")  # noqa: E731
+    md = ["# Matriz de cobertura do Brasil", "",
+          f"Refeita sozinha a cada geração do site (`cobertura.py`). Atualizada em {hoje[8:]}/{hoje[5:7]}/{hoje[:4]}.", "",
+          "Fichas presenciais abertas por estado e por tipo de fonte. «Faltam» é quanto falta para o estado chegar a "
+          f"{str(ALVO).replace('.', ',')} fichas por 100 mil habitantes: serve para ordenar o trabalho, não para prometer números."
+          + (f" «Mudou» compara com {ref['dia'][8:]}/{ref['dia'][5:7]}." if ref else ""), "",
+          "| Estado | Habitantes (milhões) | Fichas | Por 100 mil | " + " | ".join(TIPOS) + " | Faltam |" + (" Mudou |" if ref else ""),
+          "|---|---|---|---|" + "---|" * len(TIPOS) + "---|" + ("---|" if ref else "")]
+    for x in linhas:
+        dif = ""
+        if ref:
+            d = x["fichas"] - ref["fichas"].get(x["uf"], 0)
+            dif = f" {'+' if d > 0 else ''}{d} |"
+        md.append(f"| {x['uf']} | {str(round(x['populacao'] / 1e6, 1)).replace('.', ',')} | {br(x['fichas'])} | "
+                  f"{str(x['por_100_mil']).replace('.', ',')} | " + " | ".join(str(x["tipos"][t]) for t in TIPOS)
+                  + f" | {x['faltam']} |" + dif)
+    md += ["", f"Total: {br(sum(x['fichas'] for x in linhas))} fichas presenciais; faltam cerca de "
+               f"{br(sum(x['faltam'] for x in linhas))} para todos os estados chegarem ao alvo.",
+           "", "O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.", ""]
+    with open(MATRIZ_MD, "w", encoding="utf-8") as f:
+        f.write("\n".join(md))
+    print(f"Matriz: {sum(x['fichas'] for x in linhas)} fichas presenciais; faltam cerca de {sum(x['faltam'] for x in linhas)} para o alvo.")
+
+
 def main():
     try:
         pop = populacao()
@@ -127,6 +205,10 @@ def main():
         if uf == "DF" and cidades:  # Brasília = o DF inteiro: cada curso conta uma vez, mesmo com turmas em várias regiões
             cursos_df += 1
     gravar_onde(pop, conta, hoje, cursos_df)
+    try:
+        gravar_matriz(cursos, hoje)
+    except Exception as e:  # noqa: BLE001
+        print(f"Matriz: falhou ({type(e).__name__}: {e}); o resto segue.")
     tabela = []
     for i, m in enumerate(pop[:TOP], 1):
         n = conta.get((m["uf"], norm(m["cidade"])), 0)

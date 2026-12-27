@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 200
+   "cursos_presenciais": 219
   },
   {
    "posicao": 2,
@@ -91,14 +91,14 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 10
+   "cursos_presenciais": 12
   },
   {
    "posicao": 14,
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 10
   },
   {
    "posicao": 15,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 22,
@@ -175,14 +175,14 @@
    "cidade": "Santo André",
    "uf": "SP",
    "populacao": 748919,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 13
   },
   {
    "posicao": 26,
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 11
   },
   {
    "posicao": 27,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 8
   },
   {
    "posicao": 40,
@@ -315,7 +315,7 @@
    "cidade": "São José do Rio Preto",
    "uf": "SP",
    "populacao": 480393,
-   "cursos_presenciais": 16
+   "cursos_presenciais": 17
   },
   {
    "posicao": 46,
@@ -357,7 +357,7 @@
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 4
+   "cursos_presenciais": 5
   },
   {
    "posicao": 52,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 15
+   "cursos_presenciais": 16
   },
   {
    "posicao": 57,
@@ -462,7 +462,7 @@
    "cidade": "Bauru",
    "uf": "SP",
    "populacao": 379146,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 67,
@@ -504,7 +504,7 @@
    "cidade": "Ponta Grossa",
    "uf": "PR",
    "populacao": 358371,
-   "cursos_presenciais": 18
+   "cursos_presenciais": 25
   },
   {
    "posicao": 73,

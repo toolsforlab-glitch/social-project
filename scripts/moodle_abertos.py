@@ -188,7 +188,7 @@ def ler_ilb():
                 continue
             vistos.add(chave)
             cursos.append({"chave": chave, "id": x["id"], "titulo": titulo, "url": f"{ILB_SITE}/course/info.php?id={x['id']}",
-                           "area": "", "horas": x.get("horas", ""), "descricao": x.get("objetivo", "")[:500],
+                           "area": "", "horas": x.get("horas", ""), "descricao": re.sub(r"^Geral\s+", "", x.get("objetivo", ""))[:500],
                            "prazo": x.get("prazo", ""), "requisitos": "", "publico": "", "gratis": ok,
                            "certificado_existe": bool(copia.get("frase_certificado")), "oferta": of["nome"],
                            "url_oferta": url_oferta, "copia": copia["lido_em"]})
@@ -230,10 +230,10 @@ def detalhes_ilb(c):
         return c
     texto = texto_de_html(baixar(c["url"], timeout=60))
     m = re.search(r"Objetivo\s+(.*?)\s+Informações Gerais", texto, re.S)
-    c["descricao"] = (m.group(1).strip() if m else "")[:500]
-    m = re.search(r"Carga horária:\s*(\d+)\s*horas?", texto, re.I)
-    c["horas"] = m.group(1) if m else ""
-    m = re.search(r"Duração:\s*(mínima de \d+ dias e máxima de \d+ dias)", texto, re.I)
+    c["descricao"] = re.sub(r"^Geral\s+", "", m.group(1).strip() if m else "")[:500]
+    m = re.search(r"Carga\s+horária\s*:\s*(\d+)\s*h", texto, re.I)  # a página põe por vezes espaço antes dos dois pontos
+    c["horas"] = str(int(m.group(1))) if m else ""
+    m = re.search(r"Duração\s*:\s*(mínima de \d+ dias e máxima de \d+ dias)", texto, re.I)
     c["prazo"] = m.group(1) if m else ""
     return c
 

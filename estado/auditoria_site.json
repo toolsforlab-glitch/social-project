@@ -1,6 +1,6 @@
 {
- "data": "2026-12-26",
- "paginas": 7530,
+ "data": "2026-12-27",
+ "paginas": 7535,
  "cursos_abertos": 3640,
  "graves": {
   "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
@@ -11,6 +11,9 @@
   ]
  },
  "avisos": {
+  "nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)": [
+   "cursos.json"
+  ],
   "palavra de Portugal num texto do site": [
    "area-eletricidade-e-energia-acre.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
    "area-eletricidade-e-energia-alagoas.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
@@ -54,7 +57,7 @@
    "area-redes-suporte-e-manutencao-de-computadores-pernambuco.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
    "area-redes-suporte-e-manutencao-de-computadores-piaui.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
    "area-redes-suporte-e-manutencao-de-computadores-presidente-prudente-sp.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
-   "area-redes-suporte-e-manutencao-de-computadores-ribeirao-preto-sp.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
+   "area-redes-suporte-e-manutencao-de-computadores-ribeirao-preto-sp.html: «equipa» em «…ores: programar, vender bem e lidar com equipamentos eletrônicos. presenciais em…»",
    "area-redes-suporte-e-manutencao-de-computadores-rio-de-janeiro.html: «equipa» em «…ores: programar, vender bem e lidar com equipamentos eletrônicos. presenciais no…»",
    "area-redes-suporte-e-manutencao-de-computadores-rio-grande-do-norte.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
    "area-redes-suporte-e-manutencao-de-computadores-rio-grande-do-sul.html: «equipa» em «…ores: vender bem, programar e lidar com equipamentos eletrônicos. presenciais no…»",
@@ -68,7 +71,7 @@
    "area-redes-suporte-e-manutencao-de-computadores-tocantins.html: «equipa» em «…ores: vender bem, programar e lidar com equipamentos eletrônicos. presenciais no…»"
   ],
   "títulos repetidos": [
-   "61 títulos em 566 páginas"
+   "61 títulos em 569 páginas"
   ]
  }
 }

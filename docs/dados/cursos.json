@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T23:54",
+ "atualizado": "2026-12-27T00:10",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -134,7 +134,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -176,7 +176,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -207,7 +207,7 @@
      "o_que_levar": ""
     }
    ],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "2026-11-03",
    "duracao": "",
    "matricula": "",
@@ -376,7 +376,7 @@
      "telefone": "88(99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -384,7 +384,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -473,7 +473,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -481,7 +481,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -570,7 +570,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -578,7 +578,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -677,7 +677,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -685,7 +685,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -784,7 +784,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -792,7 +792,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -893,7 +893,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -901,7 +901,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -1002,7 +1002,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -1010,7 +1010,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -52712,9 +52712,9 @@
    "ajuda_rotulo": "",
    "vagas": "ordem",
    "acessibilidade": [],
-   "turmas_abertas": 60,
-   "turmas_contadas_em": "2026-12-19",
-   "turmas_unidade": "cursos por unidade"
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
   },
   {
    "id": "C-b0d81ba7",
@@ -342228,7 +342228,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -342271,7 +342271,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -342279,7 +342279,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -360520,7 +360520,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -360562,7 +360562,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -360570,7 +360570,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -360670,7 +360670,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -360678,7 +360678,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -364629,7 +364629,7 @@
      "telefone": "3066-7000",
      "inscricao": "online",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -364637,7 +364637,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "40h/aula",
    "matricula": "",
@@ -399019,7 +399019,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -399027,7 +399027,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -399126,7 +399126,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     },
@@ -399168,7 +399168,7 @@
      "telefone": "",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -399176,7 +399176,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -399275,7 +399275,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -399283,7 +399283,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -399382,7 +399382,7 @@
      "telefone": "(88) 99962-6531",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -399390,7 +399390,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -437207,7 +437207,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -437215,7 +437215,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -437304,7 +437304,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -437312,7 +437312,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -437401,7 +437401,7 @@
      "telefone": "(88) 3566-8790",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -437409,7 +437409,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -477128,7 +477128,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -477136,7 +477136,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -477236,7 +477236,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -477244,7 +477244,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -477343,7 +477343,7 @@
      "telefone": "(88)99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -477351,7 +477351,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -477451,7 +477451,7 @@
      "telefone": "(88) 99205-8252",
      "inscricao": "pagina",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -477459,7 +477459,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "",
    "matricula": "",
@@ -504502,7 +504502,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504510,7 +504510,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "20h/aula",
    "matricula": "",
@@ -504611,7 +504611,7 @@
      "telefone": "3066-7000",
      "inscricao": "presencial",
      "info": "",
-     "verificado_em": "2026-12-26",
+     "verificado_em": "2026-12-27",
      "reserva": "",
      "regra_vagas": ""
     }
@@ -504619,7 +504619,7 @@
    "em_revisao": false,
    "aviso": "",
    "onde_inscrever": [],
-   "verificado_em": "2026-12-26",
+   "verificado_em": "2026-12-27",
    "inicio": "",
    "duracao": "20h/aula",
    "matricula": "",

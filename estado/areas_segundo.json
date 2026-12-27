@@ -1,111 +1,93 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "ensaio": false,
  "contagem": {
   "novo": 0,
-  "tambem": 0
+  "tambem": 10
  },
  "cursos": [
   {
-   "id": "C-7c5ea763",
-   "titulo": "AutoCad",
-   "assunto": "Construção civil e reformas",
+   "id": "C-5c826370",
+   "titulo": "Empreendedorismo em Estética e Beleza",
+   "assunto": "Beleza e estética",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-479ef08b",
+   "titulo": "Empreendedorismo e Marketing de Bairro",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-002d3c11",
+   "titulo": "Controle de Caixa Simplificado",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Finanças, contabilidade e crédito"
+  },
+  {
+   "id": "C-395b7ed8",
+   "titulo": "Gestão de Estoque",
+   "assunto": "Logística e estoque",
+   "Assunto também": "Administração e escritório"
+  },
+  {
+   "id": "C-cac25cc0",
+   "titulo": "Atendimento ao Cliente e Fidelização",
+   "assunto": "Vendas, atendimento e comércio",
    "Assunto também": "—"
   },
   {
-   "id": "C-00984208",
-   "titulo": "Reciclador",
-   "assunto": "Meio ambiente",
-   "Assunto também": "—"
+   "id": "C-1c5678ac",
+   "titulo": "Como Entrar em Marketplaces",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Informática básica e escritório digital"
   },
   {
-   "id": "C-046f6193",
-   "titulo": "Pulverizador Costal",
-   "assunto": "Agricultura e pecuária",
-   "Assunto também": "—"
+   "id": "C-c053bf89",
+   "titulo": "Como Vender pelo WhatsApp",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Informática básica e escritório digital"
   },
   {
-   "id": "C-2d1a8b77",
-   "titulo": "Operador de aeronaves não tripuladas / AP Drone de Asa Rotativa – Mapeamento e interpretação agronômica de imagens",
-   "assunto": "Agricultura e pecuária",
-   "Assunto também": "—"
+   "id": "C-c9f1c541",
+   "titulo": "Formalização: MEI na Prática",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Administração e escritório"
   },
   {
-   "id": "C-111820ca",
-   "titulo": "3ds Max: introdução e modelagem",
-   "assunto": "Design, fotografia e comunicação",
-   "Assunto também": "—"
+   "id": "C-961e2a7f",
+   "titulo": "Gestão de Custos e Precificação",
+   "assunto": "Empreendedorismo e pequenos negócios",
+   "Assunto também": "Finanças, contabilidade e crédito"
   },
   {
-   "id": "C-b299a1c1",
-   "titulo": "Programa Join.Cubo: capacitação para empreendedores (turma 2027/1)",
+   "id": "C-7ede6416",
+   "titulo": "Modelo de Negócio Simplificado (Canvas)",
    "assunto": "Empreendedorismo e pequenos negócios",
    "Assunto também": "—"
   },
   {
-   "id": "C-e7e931af",
-   "titulo": "Agente de Projetos Sociais",
-   "assunto": "Educação e trabalho social",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-be3781a9",
-   "titulo": "Analista de Crédito",
-   "assunto": "Finanças, contabilidade e crédito",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-4ed213cf",
-   "titulo": "Antroposofia Aplicada à Saúde",
-   "assunto": "Saúde e cuidado de pessoas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-e895c966",
-   "titulo": "Automação Residencial com Assistente Virtual",
+   "id": "C-881affc2",
+   "titulo": "Inversores",
    "assunto": "Eletrônica e automação",
    "Assunto também": "—"
   },
   {
-   "id": "C-3daebba9",
-   "titulo": "Criação de Ilustrações Vetoriais",
-   "assunto": "Design, fotografia e comunicação",
-   "Assunto também": "—"
+   "id": "C-b58a2d88",
+   "titulo": "Mundo do Trabalho: letramento digital",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "Educação e trabalho social"
   },
   {
-   "id": "C-05cfb46b",
-   "titulo": "Ensino Médio Técnico em Gerência em Saúde",
-   "assunto": "Saúde e cuidado de pessoas",
-   "Assunto também": "—"
+   "id": "C-d7f85ac1",
+   "titulo": "Desenvolvimento de Equipes",
+   "assunto": "Recursos humanos",
+   "Assunto também": "Administração e escritório"
   },
   {
-   "id": "C-35382910",
-   "titulo": "Experiências Imersivas e Gestão em Mídias Digitais",
-   "assunto": "Design, fotografia e comunicação",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-bddaa8c3",
-   "titulo": "Formação de Garçom",
-   "assunto": "Cozinha, gastronomia e bar",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-ff8a5d62",
-   "titulo": "Personal Organizer: mudanças",
-   "assunto": "Administração e escritório",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-457966ea",
-   "titulo": "Promob: criação de projetos 3D",
-   "assunto": "Design, fotografia e comunicação",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-32c1ec91",
-   "titulo": "UX Design de Produtos Digitais",
-   "assunto": "Programação, dados e sistemas",
+   "id": "C-d9aceeec",
+   "titulo": "Excelência no Atendimento",
+   "assunto": "Vendas, atendimento e comércio",
    "Assunto também": "—"
   }
  ]

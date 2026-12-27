@@ -1,44 +1,44 @@
 {
- "data": "2026-12-26",
- "classificados": 11,
+ "data": "2026-12-27",
+ "classificados": 22,
  "contagem": {
-  "Educação e trabalho social": 1,
-  "Finanças, contabilidade e crédito": 1,
-  "Saúde e cuidado de pessoas": 2,
+  "Beleza e estética": 1,
+  "Vendas, atendimento e comércio": 5,
+  "Empreendedorismo e pequenos negócios": 4,
+  "Logística e estoque": 1,
   "Eletrônica e automação": 1,
-  "Design, fotografia e comunicação": 3,
-  "Cozinha, gastronomia e bar": 1,
-  "Administração e escritório": 1,
-  "Programação, dados e sistemas": 1
+  "Informática básica e escritório digital": 1,
+  "Não é formação profissional": 8,
+  "Recursos humanos": 1
  },
  "duvidas": [
   {
-   "id": "C-e7e931af",
-   "titulo": "Agente de Projetos Sociais"
+   "id": "C-5c826370",
+   "titulo": "Empreendedorismo em Estética e Beleza"
   },
   {
-   "id": "C-4ed213cf",
-   "titulo": "Antroposofia Aplicada à Saúde"
+   "id": "C-479ef08b",
+   "titulo": "Empreendedorismo e Marketing de Bairro"
   },
   {
-   "id": "C-e895c966",
-   "titulo": "Automação Residencial com Assistente Virtual"
+   "id": "C-1c5678ac",
+   "titulo": "Como Entrar em Marketplaces"
   },
   {
-   "id": "C-35382910",
-   "titulo": "Experiências Imersivas e Gestão em Mídias Digitais"
+   "id": "C-c053bf89",
+   "titulo": "Como Vender pelo WhatsApp"
   },
   {
-   "id": "C-ff8a5d62",
-   "titulo": "Personal Organizer: mudanças"
+   "id": "C-961e2a7f",
+   "titulo": "Gestão de Custos e Precificação"
   },
   {
-   "id": "C-457966ea",
-   "titulo": "Promob: criação de projetos 3D"
+   "id": "C-881affc2",
+   "titulo": "Inversores"
   },
   {
-   "id": "C-32c1ec91",
-   "titulo": "UX Design de Produtos Digitais"
+   "id": "C-d7f85ac1",
+   "titulo": "Desenvolvimento de Equipes"
   }
  ]
 }

@@ -92,3 +92,23 @@ Procura feita a 27/12/2026 em todo o repositório (rotinas, histórico, regras, 
 Para depois da varredura do Brasil (decisões de 27/12/2026): cursos em português de fora do Brasil (NAU), cursos em português da OPS e da FAO, e cursos só em espanhol (Capacítate para el Empleo), com filtro próprio desligado por padrão.
 
 **CIEE Saber Virtual: incluído a 27/12/2026.** 58 cursos on-line publicados (de 62 no catálogo), com aviso de que o cadastro pede dados escolares. Lido todos os dias por `moodle_abertos.py`. Sai do ponto 6 de janeiro; fica só a plataforma a distância do SEST SENAT por confirmar.
+
+## O que nunca tinha sido visto: conferido a 27/12/2026 (noite)
+
+Pedido do responsável («faz tudo»). Páginas oficiais abertas no Chrome; nenhuma tinha inscrições abertas. Nenhum curso novo entrou; ficaram 7 vigias em `vigiar.py`.
+
+| Fonte | O que a página mostra | O que ficou |
+|---|---|---|
+| SEST SENAT, a distância | «Cursos a distância para trabalhadores do transporte, suas famílias e a comunidade.»; ambiente de cursos em manutenção (plataforma nova) | Vigia da frase de manutenção |
+| Instituto PROA, Plataforma PROA | On-line, 100 horas, «Gratuito do início ao fim», 17 a 22 anos, escola pública, 12 estados; inscrições de 2026 encerradas; exige «ter sido aprovado no processo seletivo» (não diz como é) | Vigia da frase «encerradas»; conferir a E3 quando abrir |
+| Instituto PROA, PROPROFISSÃO | Grande São Paulo; banca de seleção e desafio em vídeo | Fora (E3) |
+| Senar Amapá | «Agenda de dezembro» na página inicial, vazia | Vigia da agenda |
+| Senar Rio | Agenda por turma (município, datas, local, sindicato), parada em fevereiro de 2026 | Vigia da primeira data |
+| Senar Alagoas, Ceará, Paraíba, Rio Grande do Norte | Só o catálogo (portfólio) de cursos, sem turmas nem datas; inscrição pelo sindicato rural | Não entram: sem prova de inscrição aberta (E7). Nada a vigiar |
+| Senar Distrito Federal | senardf.org.br e fapedf.org.br com erro de certificado | Não abertos (regra: não contornar avisos de certificado) |
+| IFNMG | Editais por campus e por ano, sem lista única | Vigia por notícias (pista, F4) |
+| UTFPR | Página de extensão sem lista de cursos abertos | Vigia por notícias |
+| Cefet (MG e RJ) | Páginas não abertas | Vigia por notícias |
+| Programas do DF (QualificaDF, QualificaDF Móvel, RenovaDF) | Sem inscrições abertas; o QualificaDF Móvel volta em 2027 | Já estavam cobertos: a Agência Brasília é lida todos os dias (`noticias_oficiais.py`) |
+
+Para janeiro saem os pontos do Senar, do SEST SENAT, do IFNMG, da UTFPR, do Cefet, do PROA e do DF: passam a depender das vigias.

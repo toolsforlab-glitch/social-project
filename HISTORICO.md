@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Fontes nunca vistas: 7 vigias novos (27/12/2026)
 - Saber Virtual, do CIEE (27/12/2026)
 - Rodadas do ChatGPT de 25/11/2026
 - Cursos de cidades perto (30/11/2026)
@@ -57,6 +58,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 - Catalogação de fontes (29/11/2026)
 - 4/12/2026: Senac RJ no Chrome, Firjan SENAI, divulgação nos portais e housekeeping
 
+
+
+## Fontes nunca vistas: 7 vigias novos (27/12/2026)
+
+Pedido do responsável («faz tudo»), no plano de cobertura. Páginas oficiais abertas no Chrome (VPN no Brasil); nenhuma tinha inscrições abertas e nenhum curso novo entrou. Vigias novos em `vigiar.py`: SEST SENAT a distância (ambiente de cursos em manutenção), Instituto PROA (Plataforma PROA, inscrições de 2026 encerradas; falta saber como é o «processo seletivo», E3), Senar Amapá (agenda do mês vazia; campo novo `fechado_re`, expressão em vez de frase), Senar Rio (agenda parada em fevereiro de 2026), e IFNMG, UTFPR e Cefet por notícias (pistas, F4; títulos de graduação, pós e vestibular ficam fora). Fora: PROPROFISSÃO do PROA (banca de seleção, E3); Senar de AL, CE, PB e RN (só catálogo, sem turmas, E7). Não abertos: os dois sites do Senar DF (erro de certificado). Os programas do DF já eram cobertos pela Agência Brasília. Ensaio no GitHub: as 7 vigias abriram as páginas. Tabela completa em PLANO_COBERTURA.md.
 
 ## Saber Virtual, do CIEE (27/12/2026)
 

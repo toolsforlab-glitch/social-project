@@ -315,7 +315,7 @@ VIGIAS = [
     # IFNMG, páginas por ano). Ficam por notícias: são só pistas (F4); o curso só entra com a página oficial.
     {"nome": "IFNMG (cursos FIC e de extensão para a comunidade)",
      "rss": "https://news.google.com/rss/search?q=%22IFNMG%22+cursos+gratuitos+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-     "titulo": r"ifnmg.*(?:curso|vagas|inscri)|(?:curso|vagas|inscri).*ifnmg", "dias": 10,
+     "titulo": r"^(?!.*(?:gradua|especializa|mestrado|doutorado|vestibular|concurso|professor|sisu)).*(?:ifnmg.*(?:curso|vagas|inscri)|(?:curso|vagas|inscri).*ifnmg)", "dias": 10,
      "link": "https://www.ifnmg.edu.br/editais-ifnmg",
      "resumo": "notícias recentes de cursos ou inscrições",
      "verificar": "Há notícia de curso ou inscrições no IFNMG. Procure o edital oficial (ifnmg.edu.br, editais do campus "
@@ -323,14 +323,14 @@ VIGIAS = [
                   "para criar o curso."},
     {"nome": "UTFPR (cursos gratuitos para a comunidade)",
      "rss": "https://news.google.com/rss/search?q=%22UTFPR%22+curso+gratuito+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-     "titulo": r"utfpr.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*utfpr", "dias": 10,
+     "titulo": r"^(?!.*(?:gradua|especializa|mestrado|doutorado|vestibular|concurso|professor|sisu)).*(?:utfpr.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*utfpr)", "dias": 10,
      "link": "https://www.utfpr.edu.br/extensao/editais",
      "resumo": "notícias recentes de cursos gratuitos",
      "verificar": "Há notícia de curso gratuito na UTFPR. Procure a página oficial (utfpr.edu.br): entra se for "
                   "gratuito, aberto à comunidade, sem prova e com inscrições abertas. Graduação e pós ficam fora (E11)."},
     {"nome": "Cefet (MG e RJ, cursos gratuitos para a comunidade)",
      "rss": "https://news.google.com/rss/search?q=%22Cefet%22+curso+gratuito+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-     "titulo": r"cefet.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*cefet", "dias": 10,
+     "titulo": r"^(?!.*(?:gradua|especializa|mestrado|doutorado|vestibular|concurso|professor|sisu)).*(?:cefet.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*cefet)", "dias": 10,
      "link": "https://www.cefetmg.br/",
      "resumo": "notícias recentes de cursos gratuitos",
      "verificar": "Há notícia de curso gratuito no Cefet-MG ou no Cefet/RJ. Procure a página oficial: entra se for "

@@ -278,6 +278,64 @@ VIGIAS = [
      "link": "https://mg.senac.br/web/guest/buscar-cursos#/?tipoDeGratuidade=2",
      "verificar": "Apareceram cursos do Programa Senac de Gratuidade no Senac Minas: abrir a busca com o filtro PSG no Chrome, "
                   "ver as turmas («Veja Turmas Disponíveis») e pedir ao Claude o leitor senac_mg.py (API anotada em fontes_navegador.json)."},
+    # Varredura do que nunca tinha sido visto (27/12/2026, pedido do responsável; ver PLANO_COBERTURA.md). Páginas
+    # abertas no Chrome nesse dia; nenhuma tinha inscrições abertas. Cada vigia avisa quando a página mudar.
+    # SEST SENAT, educação a distância: «Cursos a distância para trabalhadores do transporte, suas famílias e a
+    # comunidade.»; o ambiente de cursos estava em manutenção (plataforma nova), só com certificados.
+    {"nome": "SEST SENAT (cursos a distância)",
+     "url": "https://ead.sestsenat.org.br/",
+     "fechado": "O ambiente de cursos está temporariamente em manutenção",
+     "verificar": "O EaD do SEST SENAT já não diz que o ambiente de cursos está em manutenção: abrir a página, ver se os "
+                  "cursos são gratuitos e abertos à comunidade (frase explícita) e se o cadastro aceita quem não é do "
+                  "transporte; se sim, peça ao Claude para montar o leitor."},
+    # Instituto PROA, Plataforma PROA (curso on-line gratuito de 100 horas, 17 a 22 anos, escola pública, 12 estados).
+    # As inscrições de 2026 estavam encerradas (só lista de interesse para 2027). A página diz que é preciso «ter sido
+    # aprovado no processo seletivo da Plataforma PROA»: falta saber se há prova (E3). O PROPROFISSÃO (Grande São Paulo)
+    # fica fora: tem banca de seleção e desafio em vídeo (E3).
+    {"nome": "Instituto PROA (Plataforma PROA, curso on-line para jovens)",
+     "url": "https://conteudo.proa.org.br/plataforma-2027-pre-inscricao",
+     "fechado": "AS INSCRIÇÕES DA PLATAFORMA PROA 2026 ESTÃO ENCERRADAS",
+     "verificar": "A página de inscrição da Plataforma PROA mudou (provavelmente abriu a turma de 2027): abrir "
+                  "proa.org.br/plataformaproa/ e ver o que é o «processo seletivo». Entra se não tiver prova, redação "
+                  "nem entrevista (E3); requisitos: 17 a 22 anos, escola pública, morar num dos 12 estados."},
+    # Senar Amapá: a página inicial tem a «Agenda de <mês>» (atividade/curso, município, início/fim), vazia a 27/12.
+    {"nome": "Senar Amapá (agenda de cursos do mês)",
+     "url": "https://www.senar-ap.org.br/",
+     "fechado": "agenda de cursos vazia", "fechado_re": r'class="agenda_cursos_content">\s*</div>',
+     "verificar": "A agenda do mês do Senar AP tem cursos: peça ao Claude para ler a agenda (curso, município, datas) "
+                  "e montar o leitor, pela regra I10 (cursos para quem trabalha no campo)."},
+    # Senar Rio: a agenda (senar-rio.com.br/evento-agendado/) tem município, datas, local e sindicato por turma, mas a
+    # 27/12/2026 só mostrava turmas de fevereiro de 2026 (a primeira, 02/02/26). Quando essa data sair, foi atualizada.
+    {"nome": "Senar Rio (agenda de treinamentos)",
+     "url": "https://www.senar-rio.com.br/evento-agendado/",
+     "fechado": "02/02/26",
+     "verificar": "A agenda do Senar Rio foi atualizada (já não começa em 02/02/26): peça ao Claude para montar o leitor "
+                  "das turmas (município, datas, local, sindicato), pela regra I10."},
+    # IFNMG, UTFPR e Cefet (MG e RJ): não têm uma lista única de cursos para a comunidade (editais por campus; no
+    # IFNMG, páginas por ano). Ficam por notícias: são só pistas (F4); o curso só entra com a página oficial.
+    {"nome": "IFNMG (cursos FIC e de extensão para a comunidade)",
+     "rss": "https://news.google.com/rss/search?q=%22IFNMG%22+cursos+gratuitos+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+     "titulo": r"ifnmg.*(?:curso|vagas|inscri)|(?:curso|vagas|inscri).*ifnmg", "dias": 10,
+     "link": "https://www.ifnmg.edu.br/editais-ifnmg",
+     "resumo": "notícias recentes de cursos ou inscrições",
+     "verificar": "Há notícia de curso ou inscrições no IFNMG. Procure o edital oficial (ifnmg.edu.br, editais do campus "
+                  "ou do CEAD): entra se for gratuito, sem prova nem notas e com inscrições abertas. Peça ao Claude "
+                  "para criar o curso."},
+    {"nome": "UTFPR (cursos gratuitos para a comunidade)",
+     "rss": "https://news.google.com/rss/search?q=%22UTFPR%22+curso+gratuito+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+     "titulo": r"utfpr.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*utfpr", "dias": 10,
+     "link": "https://www.utfpr.edu.br/extensao/editais",
+     "resumo": "notícias recentes de cursos gratuitos",
+     "verificar": "Há notícia de curso gratuito na UTFPR. Procure a página oficial (utfpr.edu.br): entra se for "
+                  "gratuito, aberto à comunidade, sem prova e com inscrições abertas. Graduação e pós ficam fora (E11)."},
+    {"nome": "Cefet (MG e RJ, cursos gratuitos para a comunidade)",
+     "rss": "https://news.google.com/rss/search?q=%22Cefet%22+curso+gratuito+inscri%C3%A7%C3%B5es&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+     "titulo": r"cefet.*(?:curso|vagas|oficina).*(?:gratuit|comunidade)|(?:curso|vagas|oficina).*gratuit.*cefet", "dias": 10,
+     "link": "https://www.cefetmg.br/",
+     "resumo": "notícias recentes de cursos gratuitos",
+     "verificar": "Há notícia de curso gratuito no Cefet-MG ou no Cefet/RJ. Procure a página oficial: entra se for "
+                  "gratuito, aberto à comunidade, sem prova e com inscrições abertas. Técnicos por prova, graduação e "
+                  "pós ficam fora (E3, E11)."},
 ]
 
 # EJA (Educação de Jovens e Adultos) na varredura dos estados (pedido do responsável, 25/11/2026). A matrícula na
@@ -624,7 +682,8 @@ def main():
             registar_pendencia(base, f"{v['nome']}: apareceram {n} turmas.", v["verificar"], v["link"] + "#psg",
                                origem="vigiar.py")
             continue
-        if v["fechado"].lower() in html.lower():
+        if (re.search(v["fechado_re"], html, flags=re.S | re.I) if v.get("fechado_re")
+                else v["fechado"].lower() in html.lower()):
             print(f"{v['nome']}: continua sem inscrições abertas.")
             continue
         print(f"{v['nome']}: a frase de «fechado» sumiu da página.")

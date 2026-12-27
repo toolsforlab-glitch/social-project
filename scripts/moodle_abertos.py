@@ -492,7 +492,7 @@ def main():
                 "Descrição": c["descricao"], "Origem da descrição": DESCRICAO_PAGINA if c["descricao"] else "",
                 "Necessidades": ", ".join(nec), "Perfis": "todos", "Condição de acesso": "",
                 "Requisitos": c.get("requisitos", "")[:300], "Certificado": "desconhecido",
-                "Inscrições até": "", "Início": "", "Duração": f"{horas.group(0)} horas" if horas else "",
+                "Inscrições até": "", "Início": "", "Duração": (f"{horas.group(0)} hora" + ("" if horas.group(0) == "1" else "s")) if horas else "",
                 "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": cfgf["origem"],
                 "Notas": cfgf["notas"], "Como me inscrever": cfgf["como"], **VERIFICACAO_INICIAL,
                 "Nota da verificação": f"{hoje}: publicado automaticamente: curso da {cfgf['nome']}; gratuidade e lista de "
@@ -503,8 +503,7 @@ def main():
             if fonte == "ciee":
                 linha.update({"Certificado": "gratuito", "Aviso no site": CIEE_AVISO,
                               "Destino do link": "curso | conta: cadastro do CIEE"})
-                if c.get("dias") and horas:
-                    linha["Duração"] = f"{horas.group(0)} horas"
+                if c.get("dias"):
                     linha["Notas"] = cfgf["notas"] + f" Prazo para concluir, segundo o catálogo: {c['dias']} dias."
             publicados.append(linha)
             historico.append(registo_historico(linha, f"Catálogo {cfgf['nome']}", "Publicado", linha, c["url"]))

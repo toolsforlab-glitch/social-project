@@ -91,3 +91,4 @@ Procura feita a 27/12/2026 em todo o repositório (rotinas, histórico, regras, 
 
 Para depois da varredura do Brasil (decisões de 27/12/2026): cursos em português de fora do Brasil (NAU), cursos em português da OPS e da FAO, e cursos só em espanhol (Capacítate para el Empleo), com filtro próprio desligado por padrão.
 
+**CIEE Saber Virtual: incluído a 27/12/2026.** 58 cursos on-line publicados (de 62 no catálogo), com aviso de que o cadastro pede dados escolares. Lido todos os dias por `moodle_abertos.py`. Sai do ponto 6 de janeiro; fica só a plataforma a distância do SEST SENAT por confirmar.

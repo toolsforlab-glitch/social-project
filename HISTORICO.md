@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Saber Virtual, do CIEE (27/12/2026)
 - Rodadas do ChatGPT de 25/11/2026
 - Cursos de cidades perto (30/11/2026)
 - Senac Paraíba no leitor de editais (30/11/2026)
@@ -55,6 +56,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 - Revisão T15 antes do Sul e locais do Sul (28/11/2026)
 - Catalogação de fontes (29/11/2026)
 - 4/12/2026: Senac RJ no Chrome, Firjan SENAI, divulgação nos portais e housekeeping
+
+
+## Saber Virtual, do CIEE (27/12/2026)
+
+Decisão do responsável («Pode conferir e incluir»), no plano de cobertura do Brasil. O Saber Virtual é a plataforma de cursos on-line do CIEE. Prova de gratuidade: o catálogo oficial diz «100% Gratuito com Certificado» e a página do portal diz «Nossa plataforma tem mais de 50 cursos gratuitos e 100% online, para você acessar de onde quiser.». Leitor novo em `moodle_abertos.py` (`ler_ciee`): baixa o catálogo, acha o programa `assets/index-….js`, confere a frase e tira de lá cada curso (título, trilha, horas, dias, descrição, nível, página `sabervirtual.ciee.org.br/course/N/about`); com menos de 20 cursos lidos, dá erro e nada muda. Primeira leitura: 62 cursos na lista, o Claude escolheu 58 (ficaram de fora os que não servem ao público do site). Certificado: «gratuito», pela frase do catálogo. Limite conhecido: a plataforma é pensada para estudantes e o cadastro do CIEE começa pelo CPF e pede «informações pessoais e escolares»; não foi possível conferir se quem não estuda consegue se cadastrar (nada foi digitado). Por isso cada curso leva o aviso no cartão. Corrigido na mesma data: «1 hora» no singular.
 
 ## Rodadas do ChatGPT de 25/11/2026
 

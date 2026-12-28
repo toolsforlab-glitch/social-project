@@ -69,7 +69,9 @@ def populacao():
         if uf in SIGLAS:
             out.append({"cidade": cidade.strip(), "uf": uf, "populacao": int(r["V"])})
     out.sort(key=lambda x: -x["populacao"])
-    out = out[:300]
+    # todas as cidades com 100 mil habitantes ou mais (319 no Censo 2022): além da matriz de cobertura, que usa as
+    # TOP maiores, a lista serve ao piloto das páginas «perto de» (paginas_lugar.py, regra M38; 28/12/2026)
+    out = [x for x in out if x["populacao"] >= 100000]
     with open(POP, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     return out

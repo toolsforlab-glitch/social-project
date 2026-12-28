@@ -11,7 +11,7 @@
   ]
  },
  "avisos": {
-  "nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)": [
+  "nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)": [
    "cursos.json"
   ],
   "palavra de Portugal num texto do site": [

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-631436034@cursos-gratuitos
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Último dia de inscrição: Técnico em Administração integrado ao ensino médio – IFB Campus Gama
+DESCRIPTION:Gama. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/gama/49493-processo-seletivo-para-ingresso-no-curso-tecnico-em-administracao-edital
+URL:https://www.ifb.edu.br/gama/49493-processo-seletivo-para-ingresso-no-curso-tecnico-em-administracao-edital
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Administração integrado ao ensino médio – IFB Campus Gama
+END:VALARM
+END:VEVENT
+END:VCALENDAR

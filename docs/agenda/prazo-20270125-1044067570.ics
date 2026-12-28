@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270125-1044067570@cursos-gratuitos
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrição: Libras Intermediário
+DESCRIPTION:Sobradinho. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/planaltina/49508-edital-formacao-inicial-em-libras-basico-e-libras-intermediario
+URL:https://www.ifb.edu.br/planaltina/49508-edital-formacao-inicial-em-libras-basico-e-libras-intermediario
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Libras Intermediário
+END:VALARM
+END:VEVENT
+END:VCALENDAR

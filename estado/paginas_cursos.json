@@ -44268,6 +44268,21 @@
 "titulo": "Libras Avançado – Programa Trajetórias 2027 (Senac-RS), Porto Alegre",
 "ultimo": "2026-12-12"
 },
+"curso-libras-basico-c-72a40be9.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-27",
+"entidade": "Instituto Federal de Brasília (IFB) – Campus Planaltina",
+"id": "C-72a40be9",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"linguas"
+],
+"titulo": "Libras Básico",
+"ultimo": "2026-12-28"
+},
 "curso-libras-basico-c-92cc6ef9.html": {
 "cidades": [
 "Criciúma"
@@ -44375,6 +44390,21 @@
 ],
 "titulo": "Libras Intermediário",
 "ultimo": "2026-12-27"
+},
+"curso-libras-intermediario-c-8515045b.html": {
+"cidades": [
+"Sobradinho"
+],
+"desde": "2026-12-27",
+"entidade": "Instituto Federal de Brasília (IFB) – Campus Planaltina",
+"id": "C-8515045b",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"linguas"
+],
+"titulo": "Libras Intermediário",
+"ultimo": "2026-12-28"
 },
 "curso-libras-intermediario-programa-trajetorias-2027-senac-rs-port-c-ed8cd501.html": {
 "cidades": [
@@ -71661,6 +71691,22 @@
 ],
 "titulo": "Técnico em Administração integrado ao ensino médio (EJA/Proeja) – IFPI Campus Piripiri",
 "ultimo": "2026-12-21"
+},
+"curso-tecnico-em-administracao-integrado-ao-ensino-medio-ifb-campu-c-103470c4.html": {
+"cidades": [
+"Gama"
+],
+"desde": "2026-12-27",
+"entidade": "Instituto Federal de Brasília (IFB)",
+"id": "C-103470c4",
+"local": "BR-DF",
+"regiao": "Distrito Federal",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Administração integrado ao ensino médio – IFB Campus Gama",
+"ultimo": "2026-12-28"
 },
 "curso-tecnico-em-administracao-itaituba-psa-sectet-2027-01-c-4bb5b012.html": {
 "cidades": [

@@ -1,13 +1,10 @@
 {
  "data": "2026-12-27",
- "paginas": 7617,
- "cursos_abertos": 3736,
+ "paginas": 7621,
+ "cursos_abertos": 3738,
  "graves": {
-  "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
-   "C-b1198bf3 Confira os cursos com inscrições para estudar no I → https://www.ifb.edu.br/estude-no-ifb/noticias/49512-confira-os-cursos-com-inscricoes-para-"
-  ],
   "números do dia diferentes": [
-   "{\"cursos.json\": 3736, \"resumo-busca.json\": 3627, \"llms.txt\": 3627}"
+   "{\"cursos.json\": 3738, \"resumo-busca.json\": 3629, \"llms.txt\": 3629}"
   ]
  },
  "avisos": {

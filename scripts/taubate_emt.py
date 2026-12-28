@@ -150,11 +150,24 @@ def main():
     for r in linhas:
         por_chave.setdefault(chave(r.get("Título")), r)
     modelo = next((r for r in linhas if r.get("Como me inscrever") and r.get("Documentos pedidos")), None)
+    # unidades com endereço na aba Organizações («Escola do Trabalho – Estiva»): o curso aponta para as unidades das suas
+    # turmas abertas em «Onde se inscrever», e o site mostra o endereço e o telefone de cada uma (28/12/2026)
+    orgs = {}
+    if "Organizações" in base.abas():
+        for o in base.tabela("Organizações"):
+            if (o.get("Entidade responsável") or "").strip() == ENTIDADE and o.get("ID"):
+                orgs[chave((o.get("Nome") or "").split("–")[-1])] = o["ID"].strip()
+
+    def onde(ts):
+        ids = list(dict.fromkeys(orgs.get(chave(t["unidade"]), "") for t in sorted(ts, key=lambda t: (t["ini"], t["unidade"]))))
+        return ", ".join(ids) if ids and all(ids) else ""
     alteracoes, historico, novos = [], [], []
     for k, r in por_chave.items():
         ts = abertas.get(k)
         if ts:
             campos, prova = campos_do_curso(ts, hoje, texto)
+            if orgs:
+                campos["Onde se inscrever"] = onde(ts)
             campos.update({"Situação das inscrições": "Aberto", "Última verificação": hoje, "Verificar automaticamente": "FALSE",
                            "Nota da verificação": f"{hoje}: lido por taubate_emt.py: {len(ts)} turma(s) com matrícula aberta.",
                            "Evidência": evidencia_nova(r.get("Evidência"), prova), "Origem": r.get("Origem") or ORIGEM})
@@ -189,6 +202,7 @@ def main():
         gratis = next((p for p in (modelo.get("Evidência") or "").split(" | ") if p.startswith("gratuito:")), "")
         docs = [p for p in (modelo.get("Evidência") or "").split(" | ") if p.startswith("público, documentos:")]
         novo.update(campos)
+        novo["Onde se inscrever"] = onde(ts)
         novo.update({"ID": id_curso(LISTA, nome), "Estado": "Publicado", "Título": nome, "Necessidades": ", ".join(necessidades("", nome)),
                      "Certificado": "desconhecido", "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje,
                      "Origem": ORIGEM, "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",

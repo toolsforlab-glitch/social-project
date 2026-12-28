@@ -129,6 +129,17 @@ def main():
           f"{'conferido' if fiepa_ok else 'não'}; requisitos {'conferidos' if requisitos_ok else 'não'}; "
           f"{len(perfis)} perfis profissionais no edital.")
 
+    # unidades com endereço na aba Organizações (28/12/2026): o endereço vem escrito na página da unidade, em cada
+    # curso de inscrição presencial; o curso aponta para a unidade em «Onde se inscrever» e o site mostra o endereço
+    orgs = [o for o in (base.tabela("Organizações") if base and "Organizações" in base.abas() else [])
+            if (o.get("Entidade responsável") or "").strip() == "SENAI Pará" and o.get("ID")]
+
+    def org_de(pagina, cidade):
+        for o in orgs:
+            if urllib.parse.unquote(pagina) in urllib.parse.unquote(o.get("Fonte") or "") and _chave_nome(o.get("Município")) == _chave_nome(cidade):
+                return o["ID"].strip()
+        return ""
+
     lidos = {}  # chave -> dados do curso
     for u in unidades:
         try:
@@ -158,9 +169,17 @@ def main():
             if not nome or len(nome) > 150:
                 continue
             online = digital or turno.upper() == "EAD"
-            k = chave_curso(nome, "online" if online else cidade)
-            d = lidos.setdefault(k, {"nome": nome, "cidade": "" if online else cidade, "online": online,
-                                     "turnos": [], "unidades": [], "paginas": [], "modos": []})
+            # curso dado noutra cidade pela mesma unidade: «Presencial em Ourilândia Rua Kaiapó… Ourilândia do Norte – PA»
+            resto = seg[m.end():].split("Edital")[0]
+            cidade_curso = cidade
+            fora = re.match(r"\s*em\s+([A-ZÀ-Ú][A-Za-zÀ-ú ]{2,40}?)\s*(?=Rua|Av\b|Avenida|Rodovia|Tv\b|Travessa|Folha)", resto)
+            if fora and not online and not _chave_nome(cidade).startswith(_chave_nome(fora.group(1))[:8]):
+                inteiro = re.search(re.escape(fora.group(1).strip()) + r"[A-Za-zÀ-ú ]{0,30}?(?=\s*[–/-]\s*PA\b)", resto[fora.end():])
+                cidade_curso = (inteiro.group(0) if inteiro else fora.group(1)).strip()
+            k = chave_curso(nome, "online" if online else cidade_curso)
+            d = lidos.setdefault(k, {"nome": nome, "cidade": "" if online else cidade_curso, "online": online,
+                                     "turnos": [], "unidades": [], "paginas": [], "modos": [],
+                                     "onde": "" if online else org_de(u, cidade_curso)})
             if turno and turno.upper() != "EAD" and turno.lower() not in d["turnos"]:
                 d["turnos"].append(turno.lower())
             if modo not in d["modos"]:
@@ -172,7 +191,7 @@ def main():
     print(f"SENAI Pará: {len(lidos)} cursos diferentes nas páginas das unidades.")
     if seco:
         for d in list(lidos.values())[:60]:
-            print("  ·", d["nome"], "|", d["cidade"] or "online", "|", d["turnos"], "|", d["modos"], "|", d["unidades"])
+            print("  ·", d["nome"], "|", d["cidade"] or "online", "|", d["turnos"], "|", d["modos"], "|", d["unidades"], "|", d.get("onde"))
         print("  documentos:", documentos)
         return 0
 
@@ -206,6 +225,9 @@ def main():
             mud.update({"Descrição": perfil, "Origem da descrição": DESCRICAO_PAGINA,
                         "Evidência": (ev + f" | descrição: «Perfil Profissional» do curso no edital unificado ({edital})")[:1500]})
             print(f"  ~ descrição do edital: {r['Título'][:60]}")
+        onde = (lidos.get(cid) or {}).get("onde") or ""
+        if onde and (r.get("Onde se inscrever") or "").strip() != onde:
+            mud["Onde se inscrever"] = onde
         if mud:
             alteracoes.append((r["_linha"], mud))
     nota = (f"{hoje}: publicado automaticamente: curso listado na página oficial da unidade do SENAI Pará com o título "
@@ -246,7 +268,7 @@ def main():
             **VERIFICACAO_INICIAL, "Nota da verificação": nota,
             "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Evidência": evid[:1500],
             "Campos comprovados": ", ".join(x for x in ["gratuito", "situação", "renda" if renda else ""] if x),
-            "Página do curso": pagina, "Renda máxima": RENDA if renda else "",
+            "Página do curso": pagina, "Renda máxima": RENDA if renda else "", "Onde se inscrever": d.get("onde") or "",
         }
         novos.append(linha)
         historico.append(registo_historico(linha, "Catálogo SENAI Pará", "Publicado", linha, pagina))

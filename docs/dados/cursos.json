@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:20",
+ "atualizado": "2026-12-28T18:35",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -41805,7 +41805,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Altamira",
+     "municipio": "Altamira",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-altamira",
+     "bairro": "Premem",
+     "morada": "Av. Tancredo Neves, 2736",
+     "telefone": "",
+     "whatsapp": "(93) 99181-7914",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -41875,7 +41887,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Altamira",
+     "municipio": "Altamira",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-altamira",
+     "bairro": "Premem",
+     "morada": "Av. Tancredo Neves, 2736",
+     "telefone": "",
+     "whatsapp": "(93) 99181-7914",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -41945,7 +41969,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Altamira",
+     "municipio": "Altamira",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-altamira",
+     "bairro": "Premem",
+     "morada": "Av. Tancredo Neves, 2736",
+     "telefone": "",
+     "whatsapp": "(93) 99181-7914",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42015,7 +42051,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Altamira",
+     "municipio": "Altamira",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-altamira",
+     "bairro": "Premem",
+     "morada": "Av. Tancredo Neves, 2736",
+     "telefone": "",
+     "whatsapp": "(93) 99181-7914",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42085,7 +42133,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Altamira",
+     "municipio": "Altamira",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-altamira",
+     "bairro": "Premem",
+     "morada": "Av. Tancredo Neves, 2736",
+     "telefone": "",
+     "whatsapp": "(93) 99181-7914",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42155,7 +42215,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Belém – Cedam",
+     "municipio": "Belém",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-bel%C3%A9m-cedam",
+     "bairro": "Marco",
+     "morada": "Tv. Mauriti, Nº 3251 (Esquina com a Av. João Paulo II)",
+     "telefone": "(91) 3366-0861",
+     "whatsapp": "(91) 3366-0866",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42225,7 +42297,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Belém – Cedam",
+     "municipio": "Belém",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-bel%C3%A9m-cedam",
+     "bairro": "Marco",
+     "morada": "Tv. Mauriti, Nº 3251 (Esquina com a Av. João Paulo II)",
+     "telefone": "(91) 3366-0861",
+     "whatsapp": "(91) 3366-0866",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42295,7 +42379,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Belém – Cedam",
+     "municipio": "Belém",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-bel%C3%A9m-cedam",
+     "bairro": "Marco",
+     "morada": "Tv. Mauriti, Nº 3251 (Esquina com a Av. João Paulo II)",
+     "telefone": "(91) 3366-0861",
+     "whatsapp": "(91) 3366-0866",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -42365,7 +42461,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Belém – Cedam",
+     "municipio": "Belém",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-bel%C3%A9m-cedam",
+     "bairro": "Marco",
+     "morada": "Tv. Mauriti, Nº 3251 (Esquina com a Av. João Paulo II)",
+     "telefone": "(91) 3366-0861",
+     "whatsapp": "(91) 3366-0866",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -43905,7 +44013,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Canaã dos Carajás",
+     "municipio": "Canaã dos Carajás",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+     "bairro": "Maranhense",
+     "morada": "Avenida Liberdade, Nº 356",
+     "telefone": "",
+     "whatsapp": "(94)99203-3946",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-02",
    "inicio": "",
    "duracao": "",
@@ -43975,147 +44095,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "verificado_em": "2026-12-02",
-   "inicio": "",
-   "duracao": "",
-   "matricula": "",
-   "primeiro_visto": "2026-11-24",
-   "como_me_inscrever": [
-    "Abra a página da unidade no site do SENAI Pará.",
-    "A inscrição é presencial na unidade (o endereço está na página da unidade).",
-    "Tenha à mão: Documento de identificação oficial com foto; Cadastro de Pessoa Física (CPF); Comprovante de Escolaridade; Comprovante de Residência (conta de água, energia, telefone ou cartão); Se menor de idade: documento do responsável (documento oficial com foto, CPF, e-mail).",
-    "As vagas são preenchidas por ordem de inscrição: inscreva-se cedo."
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Canaã dos Carajás",
+     "municipio": "Canaã dos Carajás",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+     "bairro": "Maranhense",
+     "morada": "Avenida Liberdade, Nº 356",
+     "telefone": "",
+     "whatsapp": "(94)99203-3946",
+     "horario": "",
+     "o_que_levar": ""
+    }
    ],
-   "antes": [],
-   "idade_minima": null,
-   "idade_maxima": null,
-   "escolaridade": "",
-   "renda": "Renda familiar de até 1,5 salário mínimo por pessoa",
-   "cadunico": "",
-   "turnos": [],
-   "internet": "",
-   "ajuda": "",
-   "documentos": "",
-   "etiquetas": [],
-   "ajuda_rotulo": "",
-   "vagas": "ordem",
-   "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
-  },
-  {
-   "id": "C-8b83e8eb",
-   "titulo": "Pedreiro de Alvenaria",
-   "entidade": "SENAI Pará (Gratuidade Regimental)",
-   "url": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
-   "pagina_propria": true,
-   "local": "BR-PA",
-   "modalidade": "presencial",
-   "destino": {
-    "tipo": "curso",
-    "conta": "",
-    "nota": "",
-    "procurar": "",
-    "frase": ""
-   },
-   "fonte_url": "",
-   "pais": "BR",
-   "regiao": "Pará",
-   "cidade": "Canaã dos Carajás",
-   "descricao": "Desenvolver competências e habilidades especificas para executar os processos construtivos relativos às vedações verticais com segurança, qualidade e economia, seguindo as especificações, as normas e os prazos estabelecidos em projeto.",
-   "descricao_origem": "pagina",
-   "gratuidade_comprovada": true,
-   "necessidades": [
-    "profissao",
-    "emprego"
-   ],
-   "exclusivo_para": "",
-   "requisitos": "Ensino Fundamental completo; a partir de 14 anos; Renda familiar de até 1,5 salário mínimo por pessoa",
-   "indicado_para": "",
-   "certificado": "",
-   "certificado_comprovado": false,
-   "inscricoes_ate": "",
-   "data_por_confirmar": false,
-   "fim_evento": "",
-   "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "",
-   "turmas": [],
-   "em_revisao": false,
-   "aviso": "",
-   "onde_inscrever": [],
-   "verificado_em": "2026-12-02",
-   "inicio": "",
-   "duracao": "",
-   "matricula": "",
-   "primeiro_visto": "2026-11-24",
-   "como_me_inscrever": [
-    "Abra a página da unidade no site do SENAI Pará.",
-    "A inscrição é presencial na unidade (o endereço está na página da unidade).",
-    "Tenha à mão: Documento de identificação oficial com foto; Cadastro de Pessoa Física (CPF); Comprovante de Escolaridade; Comprovante de Residência (conta de água, energia, telefone ou cartão); Se menor de idade: documento do responsável (documento oficial com foto, CPF, e-mail).",
-    "As vagas são preenchidas por ordem de inscrição: inscreva-se cedo."
-   ],
-   "antes": [],
-   "idade_minima": null,
-   "idade_maxima": null,
-   "escolaridade": "",
-   "renda": "Renda familiar de até 1,5 salário mínimo por pessoa",
-   "cadunico": "",
-   "turnos": [],
-   "internet": "",
-   "ajuda": "",
-   "documentos": "",
-   "etiquetas": [],
-   "ajuda_rotulo": "",
-   "vagas": "ordem",
-   "acessibilidade": [],
-   "turmas_abertas": null,
-   "turmas_contadas_em": "",
-   "turmas_unidade": ""
-  },
-  {
-   "id": "C-0b0e27f9",
-   "titulo": "Metrologia Automotiva",
-   "entidade": "SENAI Pará (Gratuidade Regimental)",
-   "url": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
-   "pagina_propria": true,
-   "local": "BR-PA",
-   "modalidade": "presencial",
-   "destino": {
-    "tipo": "curso",
-    "conta": "",
-    "nota": "",
-    "procurar": "",
-    "frase": ""
-   },
-   "fonte_url": "",
-   "pais": "BR",
-   "regiao": "Pará",
-   "cidade": "Canaã dos Carajás",
-   "descricao": "Realizar medições, inspeções e verificações dimensionais em componentes automotivos, utilizando instrumentos de medição e controle de acordo com procedimentos técnicos, normas de segurança, tolerâncias e especificações do fabricante, assegurando a confiabilidade dos resultados e a conservação dos instrumentos utilizados de acordo com a segurança e meio ambiente.",
-   "descricao_origem": "pagina",
-   "gratuidade_comprovada": true,
-   "necessidades": [
-    "profissao",
-    "emprego"
-   ],
-   "exclusivo_para": "",
-   "requisitos": "Ensino Fundamental completo; a partir de 14 anos; Renda familiar de até 1,5 salário mínimo por pessoa",
-   "indicado_para": "",
-   "certificado": "",
-   "certificado_comprovado": false,
-   "inscricoes_ate": "",
-   "data_por_confirmar": false,
-   "fim_evento": "",
-   "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "",
-   "turmas": [],
-   "em_revisao": false,
-   "aviso": "",
-   "onde_inscrever": [],
    "verificado_em": "2026-12-02",
    "inicio": "",
    "duracao": "",
@@ -44185,7 +44177,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Castanhal",
+     "municipio": "Castanhal",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-castanhal",
+     "bairro": "Cristo Redentor",
+     "morada": "Rodovia BR-316, km 66, s/n",
+     "telefone": "(91) 4009-1512",
+     "whatsapp": "(91) 99178-0266",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -44256,7 +44260,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Castanhal",
+     "municipio": "Castanhal",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-castanhal",
+     "bairro": "Cristo Redentor",
+     "morada": "Rodovia BR-316, km 66, s/n",
+     "telefone": "(91) 4009-1512",
+     "whatsapp": "(91) 99178-0266",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -44326,7 +44342,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Castanhal",
+     "municipio": "Castanhal",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-castanhal",
+     "bairro": "Cristo Redentor",
+     "morada": "Rodovia BR-316, km 66, s/n",
+     "telefone": "(91) 4009-1512",
+     "whatsapp": "(91) 99178-0266",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -44396,7 +44424,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Castanhal",
+     "municipio": "Castanhal",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-castanhal",
+     "bairro": "Cristo Redentor",
+     "morada": "Rodovia BR-316, km 66, s/n",
+     "telefone": "(91) 4009-1512",
+     "whatsapp": "(91) 99178-0266",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -44466,7 +44506,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Castanhal",
+     "municipio": "Castanhal",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-castanhal",
+     "bairro": "Cristo Redentor",
+     "morada": "Rodovia BR-316, km 66, s/n",
+     "telefone": "(91) 4009-1512",
+     "whatsapp": "(91) 99178-0266",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45097,7 +45149,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45167,7 +45231,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45237,7 +45313,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45307,7 +45395,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45377,7 +45477,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45447,7 +45559,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45517,7 +45641,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45587,7 +45723,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45657,7 +45805,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45727,7 +45887,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -45797,7 +45969,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "SENAI Marabá",
+     "municipio": "Marabá",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-marab%C3%A1",
+     "bairro": "Nova Marabá",
+     "morada": "Folha 31, s/n",
+     "telefone": "",
+     "whatsapp": "(94) 99185-9037",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-11-24",
    "inicio": "",
    "duracao": "",
@@ -538721,6 +538905,170 @@
    ],
    "ajuda_rotulo": "",
    "vagas": "sorteio",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-c94955f0",
+   "titulo": "Pedreiro de Alvenaria",
+   "entidade": "SENAI Pará (Gratuidade Regimental)",
+   "url": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+   "pagina_propria": true,
+   "local": "BR-PA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "conta": "",
+    "nota": "",
+    "procurar": "",
+    "frase": ""
+   },
+   "fonte_url": "",
+   "pais": "BR",
+   "regiao": "Pará",
+   "cidade": "Ourilândia do Norte",
+   "descricao": "Desenvolver competências e habilidades especificas para executar os processos construtivos relativos às vedações verticais com segurança, qualidade e economia, seguindo as especificações, as normas e os prazos estabelecidos em projeto.",
+   "descricao_origem": "pagina",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "Ensino Fundamental completo; a partir de 14 anos; Renda familiar de até 1,5 salário mínimo por pessoa",
+   "indicado_para": "",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "fim_evento": "",
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [
+    {
+     "nome": "SENAI em Ourilândia do Norte",
+     "municipio": "Ourilândia do Norte",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+     "bairro": "Novo Horizonte",
+     "morada": "Rua Kaiapó, nº 0",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "verificado_em": "2026-12-28",
+   "inicio": "",
+   "duracao": "",
+   "matricula": "",
+   "primeiro_visto": "2026-12-28",
+   "como_me_inscrever": [
+    "Abra a página da unidade no site do SENAI Pará.",
+    "A inscrição é presencial na unidade (o endereço está na página da unidade).",
+    "Tenha à mão: Documento de identificação oficial com foto; Cadastro de Pessoa Física (CPF); Comprovante de Escolaridade; Comprovante de Residência (conta de água, energia, telefone ou cartão); Se menor de idade: documento do responsável (documento oficial com foto, CPF, e-mail).",
+    "As vagas são preenchidas por ordem de inscrição: inscreva-se cedo."
+   ],
+   "antes": [],
+   "idade_minima": null,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "Renda familiar de até 1,5 salário mínimo por pessoa",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "ordem",
+   "acessibilidade": [],
+   "turmas_abertas": null,
+   "turmas_contadas_em": "",
+   "turmas_unidade": ""
+  },
+  {
+   "id": "C-0334a7f1",
+   "titulo": "Metrologia Automotiva",
+   "entidade": "SENAI Pará (Gratuidade Regimental)",
+   "url": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+   "pagina_propria": true,
+   "local": "BR-PA",
+   "modalidade": "presencial",
+   "destino": {
+    "tipo": "curso",
+    "conta": "",
+    "nota": "",
+    "procurar": "",
+    "frase": ""
+   },
+   "fonte_url": "",
+   "pais": "BR",
+   "regiao": "Pará",
+   "cidade": "Ourilândia do Norte",
+   "descricao": "Realizar medições, inspeções e verificações dimensionais em componentes automotivos, utilizando instrumentos de medição e controle de acordo com procedimentos técnicos, normas de segurança, tolerâncias e especificações do fabricante, assegurando a confiabilidade dos resultados e a conservação dos instrumentos utilizados de acordo com a segurança e meio ambiente.",
+   "descricao_origem": "pagina",
+   "gratuidade_comprovada": true,
+   "necessidades": [
+    "profissao",
+    "emprego"
+   ],
+   "exclusivo_para": "",
+   "requisitos": "Ensino Fundamental completo; a partir de 14 anos; Renda familiar de até 1,5 salário mínimo por pessoa",
+   "indicado_para": "",
+   "certificado": "",
+   "certificado_comprovado": false,
+   "inscricoes_ate": "",
+   "data_por_confirmar": false,
+   "fim_evento": "",
+   "so_futuro": false,
+   "situacao": "Aberto",
+   "abertura": "",
+   "turmas": [],
+   "em_revisao": false,
+   "aviso": "",
+   "onde_inscrever": [
+    {
+     "nome": "SENAI em Ourilândia do Norte",
+     "municipio": "Ourilândia do Norte",
+     "site": "https://www.senaipa.org.br/escolas-1/senai-cana%C3%A3-dos-caraj%C3%A1s",
+     "bairro": "Novo Horizonte",
+     "morada": "Rua Kaiapó, nº 0",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "verificado_em": "2026-12-28",
+   "inicio": "",
+   "duracao": "",
+   "matricula": "",
+   "primeiro_visto": "2026-12-28",
+   "como_me_inscrever": [
+    "Abra a página da unidade no site do SENAI Pará.",
+    "A inscrição é presencial na unidade (o endereço está na página da unidade).",
+    "Tenha à mão: Documento de identificação oficial com foto; Cadastro de Pessoa Física (CPF); Comprovante de Escolaridade; Comprovante de Residência (conta de água, energia, telefone ou cartão); Se menor de idade: documento do responsável (documento oficial com foto, CPF, e-mail).",
+    "As vagas são preenchidas por ordem de inscrição: inscreva-se cedo."
+   ],
+   "antes": [],
+   "idade_minima": null,
+   "idade_maxima": null,
+   "escolaridade": "",
+   "renda": "Renda familiar de até 1,5 salário mínimo por pessoa",
+   "cadunico": "",
+   "turnos": [],
+   "internet": "",
+   "ajuda": "",
+   "documentos": "",
+   "etiquetas": [],
+   "ajuda_rotulo": "",
+   "vagas": "ordem",
    "acessibilidade": [],
    "turmas_abertas": null,
    "turmas_contadas_em": "",

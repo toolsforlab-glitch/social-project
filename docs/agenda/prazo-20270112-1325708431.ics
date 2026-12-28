@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-1325708431@cursos-gratuitos
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Último dia de inscrição: Canto de Coral para Pessoas Idosas
+DESCRIPTION:Ceilândia. Inscreva-se até hoje. Confirme na página oficial: https://www.ifb.edu.br/campus-ceilandia/49492-processo-seletivo-para-cursos-de-formacao-inicial-2027-1
+URL:https://www.ifb.edu.br/campus-ceilandia/49492-processo-seletivo-para-cursos-de-formacao-inicial-2027-1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Canto de Coral para Pessoas Idosas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -38,7 +38,10 @@
       if (!/matr[ií]culas\s+abertas/i.test(nome) || vistas.has(cat)) continue;
       vistas.add(cat);
       const lista = await (await fetch("/course/index.php?categoryid=" + cat)).text();
-      const achados = [...lista.matchAll(/<a class="propertiesTextColor" href="[^"]*\/course\/view\.php\?id=(\d+)">([^<]+)<\/a>/g)];
+      const todos = [...lista.matchAll(/<a class="propertiesTextColor" href="[^"]*\/course\/view\.php\?id=(\d+)">([^<]+)<\/a>/g)];
+      // cada curso aparece duas vezes na lista (28/12/2026: 72 ligações para 36 cursos); fica a primeira de cada id
+      const ids = new Set();
+      const achados = todos.filter(([, id]) => !ids.has(id) && ids.add(id));
       window.__ilb.total += achados.length;
       const cursos = [];
       for (const [, id, n] of achados) {

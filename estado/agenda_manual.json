@@ -84,164 +84,6 @@
    "notas": "2026-11-29: página do edital vista no Chrome com a VPN: sem retificação (última atualização a 26/11/2026); voltar a ver amanhã, dia em que abrem as inscrições."
   },
   {
-   "data": "2026-12-01",
-   "titulo": "API: limite mensal e cursos novos do Norte/Nordeste",
-   "tarefa": "O limite mensal de gastos da API da Anthropic recomeça hoje ($20 por mês). Conferir nos registos do noticias.yml de hoje que os passos que usam o Claude correram sem erros (senac_ma.py e afins, verificação, pesquisa semanal). Conferir os cursos «Novo» com Origem «notícia oficial» das fontes de 26/11 e 27/11 (Escolegis/ALE-RR, IDEP/Rondônia, Governo de Roraima, Prefeituras de Porto Velho, Palmas e Manaus): verificados e publicados, ou fora com motivo? Contar os cursos presenciais novos em MA, PE, AM, AC, PI, RO, RR e TO.",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-01: o noticias.yml de hoje (Cursos do dia, 09:42 UTC; a corrida das 03:57 foi cancelada) correu sem erros nos passos com o Claude (verificação de 8 cursos, 0,26 USD; Senac PB 0,20 USD; EV.G, Bradesco, FGV e Escola do Trabalhador responderam). A rotina semanal de hoje (05:28 UTC) usou o Claude (1,32 USD), mas falhou no push final por conflito com outro commit. Fontes de 26-27/11: Escola Barão de Parima (RR) Expirado; Escolegis 240 vagas (C-9de3e8ed) Oculto; cerimonialista da Câmara de Manaus (C-aecfdf2b) Novo, turma já começada; IDEP, Governo de RR, Porto Velho e Manaus sem notícias novas; Palmas não abriu no GitHub. Presenciais publicados (total; novos desde 26/11): MA 5 (2), PE 5 (1), AM 7 (1), AC 22 (10), PI 2 (2), RO 3 (3), RR 1 (1), TO 2 (2)."
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "Renovar a chave da API (expira a 15/12)",
-   "tarefa": "Lembrar o responsável: criar uma chave nova na consola da Anthropic e colá-la ele próprio no GitHub Secrets do repositório, com o mesmo nome do segredo atual. A chave nunca se cola no chat. Depois de ele avisar, correr o verificar.yml com um passo que use o Claude e confirmar nos registos que respondeu. Repetir o lembrete todos os dias até 15/12 ou até ele dizer que fez.",
-   "precisa_do_responsavel": true,
-   "feito": "2026-12-09",
-   "notas": "Feito a 9/12/2026: o responsável criou a «social-project-2» (até 31/12/2027) e atualizou o Secret ANTHROPIC_API_KEY; teste com um pedido mínimo à API respondeu (HTTP 200). Na mesma hora a chave da busca passou para o workspace «Busca do site» («busca-frase-3»)."
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "IFB: abrem os cursos EJA-EPT 2027",
-   "tarefa": "Hoje abrem as inscrições de ampla concorrência dos técnicos EJA-EPT 2027 do IFB (até 22/01/2027). Na aba Cursos estão linhas «Por abrir» (C-1735b440 Gama, C-e1f3a6b7 Taguatinga, C-f99a9c09 Brasília, C-36c2aba2 Recanto das Emas, C-5f74eef5 São Sebastião; C-c8f3c51e Samambaia abre a 21/12; C-719d7c89 Estrutural abre a 04/01/2027 se sobrarem vagas). Confirmar no Chrome a página https://www.ifb.edu.br/estude-no-ifb/noticias/49199-conheca-os-cursos-na-modalidade-eja-ept (o IFB pede CAPTCHA ao GitHub) e confirmar no site que as de hoje aparecem sem «Inscrições abrem em».",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-11: página do IFB conferida no Chrome: as 5 turmas que abriram hoje (Gama, Taguatinga, Brasília, Recanto das Emas, São Sebastião) já aparecem «Aberto» no site; prazo de 22/01/2027 acrescentado como data comprovada nas 7 linhas (Samambaia e Estrutural continuam «Por abrir», com itens próprios na agenda)."
-  },
-  {
-   "data": "2026-12-13",
-   "titulo": "EJA RS: abre a 2.ª chamada",
-   "tarefa": "Conferir no Chrome com a VPN se https://escola.rs.gov.br/matriculas já aceita inscrições na EJA (curso C-1ad03f17, «Por abrir» até 13/12) e se as datas (até 06/01/2027; efetivação 18 a 22/01) se mantêm; se mudaram, corrigir o curso (regra T14).",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-13: escola.rs.gov.br/matriculas, lida no Chrome, confirma «Abertura da 2ª chamada: as inscrições para ingresso, reingresso e transferência estarão disponíveis a partir do dia 13/12 às 8h.»; o prazo de 06/01/2027 não aparece nessa página (a página da EJA ainda mostra só a 1.ª fase) e mantém-se o da notícia oficial; C-1ad03f17 sem mudanças (passa a Aberto sozinho, M5)."
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "SENAI AM: Chamada Pública 2027",
-   "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-22: a Chamada Pública 01/2027 saiu (fieam.org.br/senai/chamada-publica/) e foi lida pelo leitor: 65 cursos na planilha, 64 no site. Os cursos estão como «misto» e sem cidade, por isso não contam em Manaus na cobertura.",
-   "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12. 2026-12-18: ainda não saiu (a página só tem a Chamada 03/2026, conferido no Chrome); remarcado para 22/12."
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "SENAI ES: gratuidade regimental 2027/1",
-   "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito."
-  },
-  {
-   "data": "2026-12-21",
-   "titulo": "IFB Samambaia: abre a EJA-EPT",
-   "tarefa": "Passar C-c8f3c51e (IFB Samambaia) a «Aberto» se a página do IFB o confirmar.",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-21: inscrições abertas; C-c8f3c51e com a situação «Aberto»."
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "IFB Estrutural: EJA-EPT (se sobrarem vagas)",
-   "tarefa": "Conferir se o IFB abriu C-719d7c89 (Estrutural) e atualizar a situação.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "EJA Amapá: abre a pré-matrícula",
-   "tarefa": "Pré-matrícula da EJA estadual do Amapá de 05/01 a 21/01/2027. O curso C-3faa52dd existe como «Por abrir». Conferir que https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos mostra as inscrições abertas, passar a «Aberto» e confirmar no site. Se a data mudou, atualizar com a frase nova.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "EJA da rede estadual de Goiás: matrícula nas escolas a partir de 05/01 (com as cidades)",
-   "tarefa": "O pedido de vaga on-line da Matrícula 2027/1 de Goiás fechou a 30/11/2026; a partir de 05/01/2027 a matrícula é feita direto nas escolas. Ver se a Seduc GO publica a página de matrícula da EJA 2027 (a de 2026 é https://goias.gov.br/educacao/?p=665231, com a «Relação das Unidades Escolares que oferecem Educação de Jovens e Adultos a Distância – EJATEC» e as unidades de Goiânia). Se houver, criar ou atualizar o curso da EJA de Goiás (C-fc3ce992) com as datas e com a coluna Cidade = os municípios dessas tabelas, lidos no Chrome (M14; os nomes têm de ser conferidos na página, não num resumo). Pendência de 29/11/2026: o curso estava sem cidade.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-06",
-   "titulo": "EJA Bahia 2027",
-   "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "EJA da Prefeitura do Rio 2027",
-   "tarefa": "Ver em matricula.rio e no site da SME do Rio se abriu a inscrição de alunos novos de 2027 na EJA (no ano passado de 14 a 16/01). Se sim, criar o resultado em «Terminar a escola» com as frases oficiais.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "SENAI Tocantins: vagas remanescentes 2027/1 (bolsas da gratuidade regimental)",
-   "tarefa": "O processo seletivo 2027/1 do SENAI Tocantins (cursos técnicos; 1.040 bolsas gratuitas da gratuidade regimental, matrícula por ordem, sem prova nem sorteio) teve matrículas de 19/10 a 19/11/2026 e aulas a 01/02/2027. Em janeiro de 2026 houve vagas remanescentes com bolsas. Procurar no site do SENAI Tocantins (FIETO) um edital de vagas remanescentes 2027/1; se houver, criar o curso com as frases do edital (gratuidade, critérios, cidades: Araguaína, Gurupi, Palmas, Taquaralto, Paraíso do Tocantins, Colinas, Xambioá, as que o edital disser). Achado na ronda de 29/11/2026 (notícia: conexaoto.com.br/2026/10/27/senai-tocantins-oferece-830-vagas-em-cursos-tecnicos).",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-12",
-   "titulo": "EJA do ES e de MG 2027",
-   "tarefa": "Ver no site da Sedu ES se abriu a matrícula de novos alunos da EJA 2027 (em 2025 foi a partir de 13/01, presencial na escola) e preparar o resultado da EJA de MG (vagas remanescentes de 21/01 a 03/02/2027, frase oficial da SEE-MG).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: a EJA Profissional do ES (C-f5d81058) já está no site como «Por abrir» em 20/01/2027; falta a EJA comum do ES."
-  },
-  {
-   "data": "2027-01-12",
-   "titulo": "UFPI: qualificação profissional 2027 (Teresina)",
-   "tarefa": "Em 2026 a UFPI abriu, de 26/01 a 06/02, 500 vagas em cursos gratuitos de qualificação em Teresina (Colégio Técnico de Teresina). Procurar o edital de 2027 no site oficial e criar os cursos pelas regras. Ver também se saiu nova etapa do Qualifica Turismo (pi.gov.br + Senac PI).",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-12",
-   "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)",
-   "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do HISTORICO.md).",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-26",
-   "titulo": "Cetam: primeiro edital de 2027 (Manaus)",
-   "tarefa": "Em 2026 o edital 001/2026 teve inscrições de 28 a 30/01. Conferir nos registos do noticias.yml a linha «Cetam: N editais na página; … recentes» e se apareceu um edital de 2027; confirmar que as turmas entraram «Por abrir»/«Aberto» (Origem «cetam») e aparecem no site. Se a página não abriu a partir do GitHub, usar o Chrome.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-02-01",
-   "titulo": "Seduc PI: Mulheres Mil",
-   "tarefa": "Em fevereiro costuma sair a chamada do Mulheres Mil da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome (recusa o GitHub) e, se houver chamada aberta, criar o curso.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-02-15",
-   "titulo": "IFFar e IFC: vagas que sobraram nos técnicos 2027",
-   "tarefa": "Em fevereiro de 2026 o IF Farroupilha abriu um processo seletivo simplificado para as vagas que sobraram nos técnicos subsequentes (edital 027/2026, de 20 a 27/02). Ver em iffar.edu.br/editais se saiu o de 2027 e criar os cursos (conferir a forma de seleção). Ver também se o IFC abriu a «chamada espontânea» do edital 87/2026.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-04-06",
-   "titulo": "Senar e-Tec 2027/2: técnicos gratuitos (EaD e presenciais, quase todos os estados)",
-   "tarefa": "O processo 2027/1 fechou a 24/11/2026 (etec.senar.org.br/processo-seletivo). Quando abrir o 2027/2 (em 2026 abriu a 07/04), ler o edital: se a classificação for por ordem de inscrição, sorteio ou só critérios sociais (prioridade a produtores rurais e familiares), os cursos entram, um por polo (cidade); se houver notas, prova ou análise de histórico, ficam fora (E3). Registar a decisão no HISTORICO.md.",
-   "precisa_do_responsavel": false,
-   "feito": false
-  },
-  {
-   "data": "2027-04-20",
-   "titulo": "IFSP 2027/2: isenção da taxa (regra E12)",
-   "tarefa": "Ver em processoseletivo.ifsp.edu.br se saiu o edital dos técnicos concomitantes/subsequentes 2027/2. Se sim, conferir o prazo do pedido de isenção da taxa e quem tem direito; enquanto o prazo estiver aberto, publicar com o aviso da taxa e de como pedir a isenção.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-05-03",
-   "titulo": "Seduc PI: Mais Formação, Mais Renda",
-   "tarefa": "Em maio costuma sair a chamada do Mais Formação, Mais Renda da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome e, se houver chamada aberta, criar o curso.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
    "data": "2026-11-30",
    "titulo": "Registar o site no Google Search Console e no Bing Webmaster Tools",
    "tarefa": "Lembrar o responsável (só ele pode, com a conta dele): 1) no Google Search Console, adicionar a propriedade com o prefixo https://toolsforlab-glitch.github.io/social-project/ e escolher a verificação por «Tag HTML»; 2) no Bing Webmaster Tools, importar do Search Console ou verificar também por tag. Ele passa no chat só o código da tag (é público, não é segredo); o Claude põe as tags em site/base.html e publica. Depois de verificado, ele envia em cada um o sitemap https://toolsforlab-glitch.github.io/social-project/sitemap.xml. O Bing alimenta a busca do ChatGPT. Repetir o lembrete no relatório até ele dizer que fez. Se o site mudar para domínio próprio, refazer com o domínio novo.",
@@ -264,18 +106,11 @@
    "feito": "2026-12-02: resolvido segundo o REGRAS.md (T24 e T25): domínio estudardegraca.com.br no Registro.br, DNS com GitHub Pages e Zoho, HTTPS e e-mail contato@ ativos."
   },
   {
-   "data": "2026-12-30",
-   "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
-   "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
-   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12."
-  },
-  {
-   "data": "2026-12-07",
-   "titulo": "Completar a aba «Divulgação» da planilha: secretaria estadual de educação e conselho estadual de educação de cada estado",
-   "tarefa": "Pedido do responsável (1/12/2026): uma lista de divulgação com 3 ou 4 entidades de educação por estado, nos 27 estados. Já estão as 26 seccionais da Undime (undime.org.br/seccionais), os conselhos estaduais de educação de BA, CE e GO e as secretarias estaduais de educação de AC, AP, AM, BA, ES, GO, MA, MT, PB, PI, PR, RJ, SC e TO (estas 13 últimas, de 1/12/2026, foram achadas em resultados de pesquisa que mostravam o e-mail na página oficial: abrir cada fonte, confirmar o e-mail e escrever «página aberta em <data>» nas Notas; se o e-mail não estiver lá, dizer no relatório e não apagar a linha). Faltam as secretarias de AL, CE, DF, MG, MS, PA, PE, RN, RO, RR, RS, SE e SP (MG não publica e-mail na página Fale conosco, só formulário) e os conselhos dos estados que faltam. Em cada dia, completar 4 estados que faltam (por ordem alfabética da UF): a secretaria estadual de educação (de preferência o e-mail da coordenação de EJA; senão o do gabinete ou do atendimento ao público) e o conselho estadual de educação; no DF, a secretaria de educação e o conselho de educação do DF. Regras: só e-mails institucionais que a própria entidade publica para atendimento (nada de e-mails com nome de pessoa, nada de formulários), sempre com o link da página onde o e-mail aparece, aberta no dia (não vale só o resumo da pesquisa); colunas UF | Entidade | Tipo | E-mail | Fonte | Conferido em (data de hoje) | 1.º envio, Resposta, Não quer receber vazios | Notas. Escrever na primeira linha vazia da aba, sem mexer nas linhas existentes. Quando não houver e-mail publicado, uma linha com E-mail vazio e a nota «não publica e-mail» (para não procurar de novo). Adiar a data um dia até todos os estados estarem completos; no fim, marcar feito e dizer no relatório quantas linhas tem a aba. Nenhum e-mail é enviado por esta tarefa (regra T9).",
+   "data": "2026-12-01",
+   "titulo": "API: limite mensal e cursos novos do Norte/Nordeste",
+   "tarefa": "O limite mensal de gastos da API da Anthropic recomeça hoje ($20 por mês). Conferir nos registos do noticias.yml de hoje que os passos que usam o Claude correram sem erros (senac_ma.py e afins, verificação, pesquisa semanal). Conferir os cursos «Novo» com Origem «notícia oficial» das fontes de 26/11 e 27/11 (Escolegis/ALE-RR, IDEP/Rondônia, Governo de Roraima, Prefeituras de Porto Velho, Palmas e Manaus): verificados e publicados, ou fora com motivo? Contar os cursos presenciais novos em MA, PE, AM, AC, PI, RO, RR e TO.",
    "precisa_do_responsavel": false,
-   "notas": "2026-12-02: conferidas as fontes de 1/12: confirmados AM (fonte trocada), BA, ES, GO, MA e SC; PI não tem o e-mail na página; AC, AP, MT, PB, PR, RJ e TO não abriram na leitura automática (conferir no Chrome). AC, AL, AM e AP: sem e-mail confirmado (sites do CEE e da Seduc AL recusaram a leitura automática; o Chrome ficou indisponível). Ainda não saiu: repetir amanhã com o Chrome. | 2026-12-03: conferidas no Chrome as secretarias de AP, MT, PB e RJ (e-mail na página; MT está em seduc.des.mt.gov.br, «Ambiente de DESENVOLVIMENTO»). AC e PR não confirmadas (fonte em PDF, não lida); TO não confirmada (a fonte sem parâmetros dá «Parâmetro inválido» e as páginas Contatos e Ouvidoria da Seduc-TO não mostram e-mail). Novas linhas: CEE-AL, CEE-AM, CEE-AP; Seduc-AL sem e-mail publicado («não publica e-mail»). Falta o CEE-AC (cee.ac.gov.br não carregou). Próximo dia: CEE-AC e a seguir BA, CE, DF, ES por ordem alfabética (secretarias de CE e DF e conselhos em falta). | 2026-12-04: conferidas no Chrome: Seduc-CE não publica e-mail institucional de atendimento (só setores internos e nomes de pessoas); SEEDF não publica e-mail (só telefones); CEDF só tem o e-mail das equivalências de estudos (não serve); novos e-mails: CEE-ES (cee.es@sedu.es.gov.br), CEE-MA (cee.ma@edu.ma.gov.br), CEE-MT (cee@edu.mt.gov.br). CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: CEE-AC e, por ordem, MG (secretaria só com formulário; CEE-MG), MS, PA, PE (secretarias e conselhos). | 2026-12-05: conferidas no Chrome: CEE-MG (cee@educacao.mg.gov.br); SEE-MG não publica e-mail (página no Portal MG só com telefone; o Fale conosco é formulário); SED-MS (Central de Matrículas, centraldematricula@edutec.sed.ms.gov.br; a EJA só tem telefone); CEE-MS (conselho.ceems@gmail.com, publicado pelo conselho); Seduc-PA (comunicacao@seduc.pa.gov.br); CEE-PA (faleconoscocee@cee.pa.gov.br); SEE-PE (ouvidoria@educacao.pe.gov.br); CEE-PE (ceepe@educacao.pe.gov.br). Linhas 60–63 e 70–73. CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: CEE-AC e, por ordem, os conselhos de PB, PI, PR e RJ; depois secretarias e conselhos de RN, RO, RR, RS, SC (conselho), SE, SP e TO (conselho). | 2026-12-06 (sessão de 5/12 à noite): conferidas no Chrome: CEE-PB (cee@cee.pb.gov.br), CEE-RJ (faleconoscoceerj@educacao.rj.gov.br), CEE-PR (cee-pr@educacao.pr.gov.br), SEEC-RN (gabseec@educar.rn.gov.br), Seduc-RO (seduc@seduc.ro.gov.br), CEE-RO (ceerondonia@seduc.ro.gov.br), SEED-RR (gabinete@educacao.rr.gov.br). Sem e-mail: CEE-RN (site não carrega), CEE-PI (erro de certificado, não contornado), CEE-RR (só o e-mail do gabinete da SEED). Linhas 74–83. CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: secretarias e conselhos de RS, SE e SP; conselhos de SC e TO; tentar de novo CEE-AC, CEE-RN e CEE-PI. | 2026-12-06 (tarefa diária): conferidas no Chrome: Seduc-RS (gabinetese@seduc.rs.gov.br), CEEd-RS (ceed@ceed.rs.gov.br), Seduc-SE (gabinetedosecretario@seduc.se.gov.br), CEE-SE (ceese@seduc.se.gov.br), CEE-SC (cee@sed.sc.gov.br). Sem e-mail: Seduc-SP (só Central de Atendimento, formulário) e CEE-SP (ceesp.sp.gov.br, só formulário). Linhas 85–91. CEE-TO: a página to.gov.br/cee não mostra e-mail. Falta: CEE-TO, CEE-AC, CEE-RN e CEE-PI (tentar de novo); depois marcar feito. | 2026-12-08: conferido no Chrome: CEE-TO (cee@seduc.to.gov.br, página «Fale Conosco» do CEE-TO; linha 84). CEE-AC (cee.ac.gov.br não carrega; linha 92 sem e-mail), CEE-RN (site não carrega) e CEE-PI (erro de certificado, não contornado) continuam sem e-mail confirmado depois de várias tentativas; ficam com E-mail vazio e a nota.",
-   "feito": "2026-12-08: aba completa nos 27 estados (91 linhas de dados, 92 com o cabeçalho); CEE-AC, CEE-RN e CEE-PI sem e-mail publicado que se consiga abrir."
+   "feito": "2026-12-01: o noticias.yml de hoje (Cursos do dia, 09:42 UTC; a corrida das 03:57 foi cancelada) correu sem erros nos passos com o Claude (verificação de 8 cursos, 0,26 USD; Senac PB 0,20 USD; EV.G, Bradesco, FGV e Escola do Trabalhador responderam). A rotina semanal de hoje (05:28 UTC) usou o Claude (1,32 USD), mas falhou no push final por conflito com outro commit. Fontes de 26-27/11: Escola Barão de Parima (RR) Expirado; Escolegis 240 vagas (C-9de3e8ed) Oculto; cerimonialista da Câmara de Manaus (C-aecfdf2b) Novo, turma já começada; IDEP, Governo de RR, Porto Velho e Manaus sem notícias novas; Palmas não abriu no GitHub. Presenciais publicados (total; novos desde 26/11): MA 5 (2), PE 5 (1), AM 7 (1), AC 22 (10), PI 2 (2), RO 3 (3), RR 1 (1), TO 2 (2)."
   },
   {
    "data": "2026-12-03",
@@ -283,38 +118,6 @@
    "tarefa": "Pedido do responsável (2/12/2026): cobrir MG. A busca de cursos do Senac em Minas (https://mg.senac.br/web/guest/buscar-cursos, filtro «Programa Senac de Gratuidade» = tipoDeGratuidade=2) lê a API /o/curso-aggregator-headless/v1.0/listar-cursos-inscricoes-abertas-v2, que abre a partir do GitHub mas devolve 0 cursos sem os parâmetros certos (sonda de 2/12/2026). No Chrome, com a VPN, abrir a busca com o filtro PSG, ler os pedidos de rede (read_network_requests, padrão «listar-cursos») e anotar em «notas» o endereço completo e os nomes dos campos de um curso (título, cidade, unidade, datas, vagas). Com isso, o Claude monta o leitor senac_mg.py numa sessão com o responsável. Não criar cursos à mão a partir desta busca.",
    "feito": "2026-12-02: feito no Chrome com o responsável: parâmetros anotados em fontes_navegador.json; PSG sem turmas abertas; Senac+ depende de indicação por instituição credenciada (decisão do responsável).",
    "notas": "",
-   "precisa_do_responsavel": false
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "FAETEC (RJ): editais de cursos FIC 2027.1 (presencial e a distância)",
-   "tarefa": "Em 2026 a FAETEC abriu o edital FIC a distância a 08/01 (inscrições de 12 a 25/01, ordem de inscrição, 15 mil vagas, aberto a todo o Brasil) e o FIC presencial em julho (sorteio, vagas em todo o estado do RJ). Ver em https://www.faetec.rj.gov.br/concursos-selecoes/ e nas publicações se saíram os editais 2027.1; criar os cursos que cumprem as regras (I8: sorteio ou ordem de inscrição entram). Se ainda não saíram, adiar uma semana (até 31/01).",
-   "feito": "",
-   "notas": "",
-   "precisa_do_responsavel": false
-  },
-  {
-   "data": "2027-01-07",
-   "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
-   "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
-   "feito": "",
-   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01. A página mg.senac.br/psg, lida no Chrome a 21/12, só explica o programa, sem turmas. 2026-12-22: a API continua com 0 cursos PSG nas 37 unidades (a mesma API responde para o Senac+, por isso está a funcionar); reposto em 07/01.",
-   "precisa_do_responsavel": false
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "Trilhas de Futuro (MG): vagas remanescentes da 7.ª edição",
-   "tarefa": "A 7.ª edição do Trilhas de Futuro (cursos técnicos gratuitos do Governo de Minas, com ajuda de custo, em 181 municípios) fechou as inscrições a 10/11/2026; as matrículas são de 3 a 21/12/2026 e as aulas começam em abril de 2027. Na 6.ª edição abriram vagas remanescentes no site do programa (www.trilhasdefuturo.mg.gov.br). Ver se abriram vagas remanescentes e como se preenchem: entram as vagas por ordem de inscrição ou sorteio (I8/I9); ficam fora as que exigem prova. Se ainda não abriram, adiar uma semana (até 15/03/2027).",
-   "feito": "",
-   "notas": "2026-12-02: criado na cobertura de MG (Contagem, Ribeirão das Neves, Juiz de Fora e Uberlândia têm 0 ou 1 curso presencial).",
-   "precisa_do_responsavel": false
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Analytics: marcar «chegada_partilhada» como evento principal",
-   "tarefa": "No Google Analytics da conta tools.for.lab (propriedade «Projeto Social - site»), em Administrador → Exibição de dados → Eventos → aba «Eventos recentes», ver se já aparece o evento chegada_partilhada (visitas que chegam por uma lista partilhada na página «Para quem encaminha»). Se aparecer, clicar na estrela para o marcar como evento principal (autorizado pelo responsável a 4/12/2026). Se ainda não aparecer, adiar uma semana (até 31/01/2027).",
-   "feito": "2026-12-06",
-   "notas": "2026-12-04: abrir_inscricao e encaminhar_botao já marcados como principais; este só pode ser marcado depois de acontecer pela primeira vez. | Marcado como evento principal a 6/12/2026, com autorização do responsável (Administrador → Exibição de dados → Eventos → Eventos recentes → estrela).",
    "precisa_do_responsavel": false
   },
   {
@@ -342,34 +145,35 @@
    "precisa_do_responsavel": false
   },
   {
-   "data": "2027-01-26",
-   "titulo": "Senac GO: Edital PSG 001/2027 (Goiânia e interior)",
-   "tarefa": "O Senac GO não tem lista de vagas: as turmas do PSG só aparecem no edital anual em PDF (Edital PSG 001/2026 de 23/01/2026, mais 9 aditivos; o 9.º, de 20/10/2026, era de turmas exclusivas da Associação Nação Jovem), sem datas de inscrição por turma (ingresso por ordem de inscrição, na unidade). Ver em https://www.go.senac.br/programa-senac-de-gratuidade/ se saiu o Edital 001/2027 e decidir com o responsável como tratar turmas sem data de inscrição (criar à mão com «Por confirmar», ou escrever um leitor dos PDFs como o do Senac MS).",
+   "data": "2026-12-07",
+   "titulo": "Completar a aba «Divulgação» da planilha: secretaria estadual de educação e conselho estadual de educação de cada estado",
+   "tarefa": "Pedido do responsável (1/12/2026): uma lista de divulgação com 3 ou 4 entidades de educação por estado, nos 27 estados. Já estão as 26 seccionais da Undime (undime.org.br/seccionais), os conselhos estaduais de educação de BA, CE e GO e as secretarias estaduais de educação de AC, AP, AM, BA, ES, GO, MA, MT, PB, PI, PR, RJ, SC e TO (estas 13 últimas, de 1/12/2026, foram achadas em resultados de pesquisa que mostravam o e-mail na página oficial: abrir cada fonte, confirmar o e-mail e escrever «página aberta em <data>» nas Notas; se o e-mail não estiver lá, dizer no relatório e não apagar a linha). Faltam as secretarias de AL, CE, DF, MG, MS, PA, PE, RN, RO, RR, RS, SE e SP (MG não publica e-mail na página Fale conosco, só formulário) e os conselhos dos estados que faltam. Em cada dia, completar 4 estados que faltam (por ordem alfabética da UF): a secretaria estadual de educação (de preferência o e-mail da coordenação de EJA; senão o do gabinete ou do atendimento ao público) e o conselho estadual de educação; no DF, a secretaria de educação e o conselho de educação do DF. Regras: só e-mails institucionais que a própria entidade publica para atendimento (nada de e-mails com nome de pessoa, nada de formulários), sempre com o link da página onde o e-mail aparece, aberta no dia (não vale só o resumo da pesquisa); colunas UF | Entidade | Tipo | E-mail | Fonte | Conferido em (data de hoje) | 1.º envio, Resposta, Não quer receber vazios | Notas. Escrever na primeira linha vazia da aba, sem mexer nas linhas existentes. Quando não houver e-mail publicado, uma linha com E-mail vazio e a nota «não publica e-mail» (para não procurar de novo). Adiar a data um dia até todos os estados estarem completos; no fim, marcar feito e dizer no relatório quantas linhas tem a aba. Nenhum e-mail é enviado por esta tarefa (regra T9).",
+   "precisa_do_responsavel": false,
+   "notas": "2026-12-02: conferidas as fontes de 1/12: confirmados AM (fonte trocada), BA, ES, GO, MA e SC; PI não tem o e-mail na página; AC, AP, MT, PB, PR, RJ e TO não abriram na leitura automática (conferir no Chrome). AC, AL, AM e AP: sem e-mail confirmado (sites do CEE e da Seduc AL recusaram a leitura automática; o Chrome ficou indisponível). Ainda não saiu: repetir amanhã com o Chrome. | 2026-12-03: conferidas no Chrome as secretarias de AP, MT, PB e RJ (e-mail na página; MT está em seduc.des.mt.gov.br, «Ambiente de DESENVOLVIMENTO»). AC e PR não confirmadas (fonte em PDF, não lida); TO não confirmada (a fonte sem parâmetros dá «Parâmetro inválido» e as páginas Contatos e Ouvidoria da Seduc-TO não mostram e-mail). Novas linhas: CEE-AL, CEE-AM, CEE-AP; Seduc-AL sem e-mail publicado («não publica e-mail»). Falta o CEE-AC (cee.ac.gov.br não carregou). Próximo dia: CEE-AC e a seguir BA, CE, DF, ES por ordem alfabética (secretarias de CE e DF e conselhos em falta). | 2026-12-04: conferidas no Chrome: Seduc-CE não publica e-mail institucional de atendimento (só setores internos e nomes de pessoas); SEEDF não publica e-mail (só telefones); CEDF só tem o e-mail das equivalências de estudos (não serve); novos e-mails: CEE-ES (cee.es@sedu.es.gov.br), CEE-MA (cee.ma@edu.ma.gov.br), CEE-MT (cee@edu.mt.gov.br). CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: CEE-AC e, por ordem, MG (secretaria só com formulário; CEE-MG), MS, PA, PE (secretarias e conselhos). | 2026-12-05: conferidas no Chrome: CEE-MG (cee@educacao.mg.gov.br); SEE-MG não publica e-mail (página no Portal MG só com telefone; o Fale conosco é formulário); SED-MS (Central de Matrículas, centraldematricula@edutec.sed.ms.gov.br; a EJA só tem telefone); CEE-MS (conselho.ceems@gmail.com, publicado pelo conselho); Seduc-PA (comunicacao@seduc.pa.gov.br); CEE-PA (faleconoscocee@cee.pa.gov.br); SEE-PE (ouvidoria@educacao.pe.gov.br); CEE-PE (ceepe@educacao.pe.gov.br). Linhas 60–63 e 70–73. CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: CEE-AC e, por ordem, os conselhos de PB, PI, PR e RJ; depois secretarias e conselhos de RN, RO, RR, RS, SC (conselho), SE, SP e TO (conselho). | 2026-12-06 (sessão de 5/12 à noite): conferidas no Chrome: CEE-PB (cee@cee.pb.gov.br), CEE-RJ (faleconoscoceerj@educacao.rj.gov.br), CEE-PR (cee-pr@educacao.pr.gov.br), SEEC-RN (gabseec@educar.rn.gov.br), Seduc-RO (seduc@seduc.ro.gov.br), CEE-RO (ceerondonia@seduc.ro.gov.br), SEED-RR (gabinete@educacao.rr.gov.br). Sem e-mail: CEE-RN (site não carrega), CEE-PI (erro de certificado, não contornado), CEE-RR (só o e-mail do gabinete da SEED). Linhas 74–83. CEE-AC: cee.ac.gov.br continua a não carregar. Próximo dia: secretarias e conselhos de RS, SE e SP; conselhos de SC e TO; tentar de novo CEE-AC, CEE-RN e CEE-PI. | 2026-12-06 (tarefa diária): conferidas no Chrome: Seduc-RS (gabinetese@seduc.rs.gov.br), CEEd-RS (ceed@ceed.rs.gov.br), Seduc-SE (gabinetedosecretario@seduc.se.gov.br), CEE-SE (ceese@seduc.se.gov.br), CEE-SC (cee@sed.sc.gov.br). Sem e-mail: Seduc-SP (só Central de Atendimento, formulário) e CEE-SP (ceesp.sp.gov.br, só formulário). Linhas 85–91. CEE-TO: a página to.gov.br/cee não mostra e-mail. Falta: CEE-TO, CEE-AC, CEE-RN e CEE-PI (tentar de novo); depois marcar feito. | 2026-12-08: conferido no Chrome: CEE-TO (cee@seduc.to.gov.br, página «Fale Conosco» do CEE-TO; linha 84). CEE-AC (cee.ac.gov.br não carrega; linha 92 sem e-mail), CEE-RN (site não carrega) e CEE-PI (erro de certificado, não contornado) continuam sem e-mail confirmado depois de várias tentativas; ficam com E-mail vazio e a nota.",
+   "feito": "2026-12-08: aba completa nos 27 estados (91 linhas de dados, 92 com o cabeçalho); CEE-AC, CEE-RN e CEE-PI sem e-mail publicado que se consiga abrir."
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Renovar a chave da API (expira a 15/12)",
+   "tarefa": "Lembrar o responsável: criar uma chave nova na consola da Anthropic e colá-la ele próprio no GitHub Secrets do repositório, com o mesmo nome do segredo atual. A chave nunca se cola no chat. Depois de ele avisar, correr o verificar.yml com um passo que use o Claude e confirmar nos registos que respondeu. Repetir o lembrete todos os dias até 15/12 ou até ele dizer que fez.",
    "precisa_do_responsavel": true,
-   "feito": ""
+   "feito": "2026-12-09",
+   "notas": "Feito a 9/12/2026: o responsável criou a «social-project-2» (até 31/12/2027) e atualizou o Secret ANTHROPIC_API_KEY; teste com um pedido mínimo à API respondeu (HTTP 200). Na mesma hora a chave da busca passou para o workspace «Busca do site» («busca-frase-3»)."
   },
   {
-   "data": "2027-01-28",
-   "titulo": "Senac DF: vagas remanescentes do 1.º trimestre de 2027",
-   "tarefa": "O cronograma da oferta de bolsas do Senac DF (1.º trimestre de 2027) abre vagas remanescentes a 01/02/2027 (encontro preparatório a 18 e 23/02). As turmas da oferta ficaram «Encerrada» depois de 10/01. Ver em https://www.df.senac.br/programa-de-bolsas/ (no Chrome, com IP do Brasil) se há lista de vagas remanescentes e até quando se inscreve; se houver, reabrir as turmas com essa data ou dizer ao responsável.",
+   "data": "2026-12-11",
+   "titulo": "IFB: abrem os cursos EJA-EPT 2027",
+   "tarefa": "Hoje abrem as inscrições de ampla concorrência dos técnicos EJA-EPT 2027 do IFB (até 22/01/2027). Na aba Cursos estão linhas «Por abrir» (C-1735b440 Gama, C-e1f3a6b7 Taguatinga, C-f99a9c09 Brasília, C-36c2aba2 Recanto das Emas, C-5f74eef5 São Sebastião; C-c8f3c51e Samambaia abre a 21/12; C-719d7c89 Estrutural abre a 04/01/2027 se sobrarem vagas). Confirmar no Chrome a página https://www.ifb.edu.br/estude-no-ifb/noticias/49199-conheca-os-cursos-na-modalidade-eja-ept (o IFB pede CAPTCHA ao GitHub) e confirmar no site que as de hoje aparecem sem «Inscrições abrem em».",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-19: o cronograma novo (PDF V.7) passa o início da convocação para vagas remanescentes para 28/01/2027."
+   "feito": "2026-12-11: página do IFB conferida no Chrome: as 5 turmas que abriram hoje (Gama, Taguatinga, Brasília, Recanto das Emas, São Sebastião) já aparecem «Aberto» no site; prazo de 22/01/2027 acrescentado como data comprovada nas 7 linhas (Samambaia e Estrutural continuam «Por abrir», com itens próprios na agenda)."
   },
   {
-   "data": "2027-02-10",
-   "titulo": "Senac DF: oferta de bolsas do 2.º trimestre de 2027",
-   "tarefa": "A oferta muda de trimestre em trimestre (a do 2.º trimestre de 2026 saiu a 11/02/2026). O passo 3b lê o link «Ver as ofertas (PDF)» da página https://www.df.senac.br/programa-de-bolsas/ todos os dias; confirmar no registo do verificar.yml (linhas «Senac DF:») que a nova oferta foi lida (cronograma novo e turmas novas). Se o PDF mudou de formato e o leitor não achou turmas, abrir pendência.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "IFCE Limoeiro do Norte: edital do Curso de Extensão Introdução ao Aprendizado de Máquina 2027.1",
-   "tarefa": "A página do processo (portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-de-extensao-introducao-ao-aprendizado-de-maquina-20271/) marca a publicação do edital a 11/12/2026 (11h às 21h) e as inscrições de 14/12/2026 (11h) a 14/01/2027. Ler o edital: entra se for gratuito, sem prova (sorteio, ordem de inscrição ou análise de documentos sem notas) e aberto ao público (regras I2, I5, E3, E4). Criar o curso pela seção 7 do REGRAS.md (Por abrir até 14/12, depois Aberto). Pendência de origem: linha 137 de «Pendências para verificar» (vigiar.py, 09/12/2026).",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-12: Edital 34/2026 lido no Chrome (gratuito, ordem de envio do formulário, inscrições de 14/12/2026 a 14/01/2027): criado C-3ac15281 (Publicado, «Por abrir»).",
-   "notas": "2026-12-09: o endereço antigo do IFCE redireciona para o portal novo (portal.ifce.edu.br); o edital ainda não saiu."
+   "data": "2026-12-11",
+   "titulo": "Analytics: marcar «chegada_partilhada» como evento principal",
+   "tarefa": "No Google Analytics da conta tools.for.lab (propriedade «Projeto Social - site»), em Administrador → Exibição de dados → Eventos → aba «Eventos recentes», ver se já aparece o evento chegada_partilhada (visitas que chegam por uma lista partilhada na página «Para quem encaminha»). Se aparecer, clicar na estrela para o marcar como evento principal (autorizado pelo responsável a 4/12/2026). Se ainda não aparecer, adiar uma semana (até 31/01/2027).",
+   "feito": "2026-12-06",
+   "notas": "2026-12-04: abrir_inscricao e encaminhar_botao já marcados como principais; este só pode ser marcado depois de acontecer pela primeira vez. | Marcado como evento principal a 6/12/2026, com autorização do responsável (Administrador → Exibição de dados → Eventos → Eventos recentes → estrela).",
+   "precisa_do_responsavel": false
   },
   {
    "data": "2026-12-11",
@@ -380,12 +184,19 @@
    "notas": "2026-12-10: criado pela tarefa diária; o edital saiu a 10/12 e não foi lido hoje."
   },
   {
-   "data": "2027-01-20",
-   "titulo": "Qualifica Paraná (SENAI PR, Escolas Móveis): 62 turmas com inscrições a partir de 27/01/2027",
-   "tarefa": "A lista pública (https://back-projetoseducacionais.azurewebsites.net/courses/details, lida pela página https://www.senaipr.org.br/qualifica-parana/) tinha a 12/12/2026 62 turmas em 30 cidades, com inscrições de 27/01/2027 a 05–18/03/2027. Ver se o leitor próprio já existe (pendência 163 de «Pendências para verificar»); se não existir, criar os cursos pela seção 7 do REGRAS.md (um por curso e cidade, M8), com «A página não diz como as vagas são preenchidas» em «O que falta confirmar» (I5).",
+   "data": "2026-12-12",
+   "titulo": "IFCE Limoeiro do Norte: edital do Curso de Extensão Introdução ao Aprendizado de Máquina 2027.1",
+   "tarefa": "A página do processo (portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-de-extensao-introducao-ao-aprendizado-de-maquina-20271/) marca a publicação do edital a 11/12/2026 (11h às 21h) e as inscrições de 14/12/2026 (11h) a 14/01/2027. Ler o edital: entra se for gratuito, sem prova (sorteio, ordem de inscrição ou análise de documentos sem notas) e aberto ao público (regras I2, I5, E3, E4). Criar o curso pela seção 7 do REGRAS.md (Por abrir até 14/12, depois Aberto). Pendência de origem: linha 137 de «Pendências para verificar» (vigiar.py, 09/12/2026).",
    "precisa_do_responsavel": false,
-   "feito": "2026-12-12: feito numa conversa: 36 cursos criados (um por curso e cidade, Publicado, inscrições até 26/01/2027, decisão do responsável sobre o botão «Cadastre-se agora»). Falta o leitor diário (turmas novas chegam pelo vigia).",
-   "notas": "2026-12-12: criado pela tarefa diária (pendência 163, vigiar.py)."
+   "feito": "2026-12-12: Edital 34/2026 lido no Chrome (gratuito, ordem de envio do formulário, inscrições de 14/12/2026 a 14/01/2027): criado C-3ac15281 (Publicado, «Por abrir»).",
+   "notas": "2026-12-09: o endereço antigo do IFCE redireciona para o portal novo (portal.ifce.edu.br); o edital ainda não saiu."
+  },
+  {
+   "data": "2026-12-13",
+   "titulo": "EJA RS: abre a 2.ª chamada",
+   "tarefa": "Conferir no Chrome com a VPN se https://escola.rs.gov.br/matriculas já aceita inscrições na EJA (curso C-1ad03f17, «Por abrir» até 13/12) e se as datas (até 06/01/2027; efetivação 18 a 22/01) se mantêm; se mudaram, corrigir o curso (regra T14).",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-13: escola.rs.gov.br/matriculas, lida no Chrome, confirma «Abertura da 2ª chamada: as inscrições para ingresso, reingresso e transferência estarão disponíveis a partir do dia 13/12 às 8h.»; o prazo de 06/01/2027 não aparece nessa página (a página da EJA ainda mostra só a 1.ª fase) e mantém-se o da notícia oficial; C-1ad03f17 sem mudanças (passa a Aberto sozinho, M5)."
   },
   {
    "data": "2026-12-15",
@@ -396,72 +207,12 @@
    "notas": "2026-12-12: criado pela tarefa diária (pendência 169, Agência Pará)."
   },
   {
-   "data": "2027-01-12",
-   "titulo": "SENAI Acre: cursos gratuitos novos para 2027 (Rio Branco e Cruzeiro do Sul)",
-   "tarefa": "Abrir https://senaiac.org.br/category/cursos/senai-hub-inovacao-e-tecnologia/, /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. Cada curso tem página com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO e «VALOR: GRATUIDADE»; a inscrição é presencial na unidade. A 13/12/2026 todos os cursos listados já tinham começado. Se houver cursos novos com início futuro, criá-los (um por curso e cidade, M8) e, se a página se mantiver estável, propor um leitor por código (as páginas abrem sem JavaScript; catalogada em fontes_navegador.json).",
-   "precisa_do_responsavel": false,
-   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Acre)."
-  },
-  {
-   "data": "2027-01-20",
-   "titulo": "Cetam (Amazonas): edital de cursos presenciais de qualificação em Manaus para 2027",
-   "tarefa": "Em 2026 o Edital 001/2026 (capital) teve inscrições de 28 a 30/01 em https://cursos.cetam.am.gov.br. Ver em https://www.cetam.am.gov.br/tudo-sobre-inscricoes/ se saiu o edital de 2027 e se o leitor cetam.py o apanha; se não apanhar, ver porquê.",
-   "precisa_do_responsavel": false,
-   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas)."
-  },
-  {
-   "data": "2027-05-17",
-   "titulo": "IFMS: cursos de idiomas EaD semipresencial, 2.º semestre de 2027 (Edital 080/2026)",
-   "tarefa": "O Edital 080/2026 do IFMS tem inscrições do 2.º semestre de 17/05 a 13/06/2027 (página: https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2 ; abre no Chrome sem VPN). Ver o quadro de cursos do 2.º semestre e criar os cursos Básico I por cidade (M8, M28), como os 20 de 13/12/2026; os do 1.º semestre já terão saído por prazo.",
-   "precisa_do_responsavel": false,
-   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Mato Grosso do Sul)."
-  },
-  {
-   "data": "2026-12-21",
-   "titulo": "Fortaleza – Programa Autonomia Econômica: turmas de janeiro (Rever)",
-   "tarefa": "Abrir o formulário on-line da notícia de 14/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas → «formulário on-line») e ver se já mostra as turmas de janeiro (Extensão de Cílios, Designer de Sobrancelhas e Social Media de 11 a 15/01; Inteligência Artificial de 18 a 22/01; Trancista de 25 a 29/01). Se mostrar, passar a Publicado as linhas C-28e0ee0a, C-5b119024, C-7386f17e, C-2b8ac367 e C-2dca71b7 (estão em Rever, postas pela tarefa e não por uma pessoa) com a frase do formulário; se não, adiar uma semana (até 11/01/2027).",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-21: o formulário já mostra turmas de janeiro: 6 cursos passados de Rever a Publicado (C-28e0ee0a, C-5b119024, C-7386f17e, C-2dca71b7, C-90035789, C-984cb6d9) e 4 criados (C-21cfe83b, C-82771589, C-0b597af3, C-172de1e5). Inteligência Artificial (C-2b8ac367) não está no formulário: item novo a 28/12."
-  },
-  {
    "data": "2026-12-15",
    "titulo": "Vila das Artes (Fortaleza): formações básicas em circo e dança 2027",
    "tarefa": "Ler no Chrome (leitor de PDF em JS, T18) os editais da Formação Básica em Circo (crianças de 7 a 9 anos, inscrições até 05/01/2027) e da Formação Básica em Dança (8 a 13 anos, até 20/01/2027), ligados na notícia de 11/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/vila-das-artes-oferta-mais-de-150-vagas-em-editais-de-selecao-no-mes-de-dezembro). Ver a forma de seleção (sorteio entra pela I5; teste, audição ou entrevista fica fora pela E3), a gratuidade e o certificado; criar os cursos que cumprirem as regras.",
    "precisa_do_responsavel": false,
    "feito": "2026-12-15: decisão do responsável, definitiva: o site é de formação e capacitação profissional do jovem aprendiz (14 anos) em diante; cursos só para crianças ficam fora (E15). Nada criado.",
    "notas": "2026-12-15: não criado. As duas formações são só para crianças (7 a 9 e 8 a 13 anos); os leitores do site deixam de fora cursos para crianças (Senac ES, guia de Curitiba), mas não há regra geral em REGRAS.md: pergunta ao responsável se cursos de arte para crianças entram. 2026-12-15 (tarefa diária): pergunta levada ao relatório (cursos de arte só para crianças entram?)."
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "EJA da rede estadual do Maranhão 2027: cidades (C-efd60d2c em Rever)",
-   "tarefa": "A matrícula da EJA estadual do Maranhão é de 04 a 15/01/2027, direto nos Centros de Ensino (Edital 018/2026 da Seduc-MA). O edital não lista as cidades nem as escolas com EJA. O responsável decide se o curso leva «Todo o estado do Maranhão» (M14); se disser que sim, ou se a Seduc-MA publicar a lista, preencher a Cidade e passar a Publicado.",
-   "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório. 2026-12-15 (conversa): o Claude recomendou manter em Rever, sem «Todo o estado», até haver lista de cidades; falta a resposta do responsável."
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "EJA do Acre: conferir a abertura da matrícula (C-63615286)",
-   "tarefa": "A matrícula de alunos novos da EJA estadual do Acre abre a 04/01/2027 (até 29/01). Conferir no Chrome em www.see.ac.gov.br se o pedido on-line (Rio Branco e Cruzeiro do Sul) está aberto e se há lista de escolas com EJA; atualizar o link e os passos.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "Qualifica Natal Turismo: turmas com inscrição aberta",
-   "tarefa": "A Prefeitura de Natal (Semtas, https://natal.rn.gov.br/semtas) anunciou 124 turmas gratuitas do Qualifica Natal Turismo até novembro de 2027. Ver no Chrome se há página oficial com turmas e inscrição aberta; criar os cursos que cumprirem as regras.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
-  },
-  {
-   "data": "2026-12-29",
-   "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
-   "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12)."
   },
   {
    "data": "2026-12-17",
@@ -472,20 +223,18 @@
    "notas": "2026-12-16: a leitura de 15/12 foi reposta e os resultados voltaram ao site. Corrigir o script está fora do que a tarefa diária pode alterar: precisa do sim do responsável. 2026-12-18: saiu o PDF V.7, com a mesma frase do prazo; lido no Chrome e não gravado. À espera do sim do responsável para corrigir o script."
   },
   {
-   "data": "2027-01-04",
-   "titulo": "Diadema: edital do 1.º ciclo de 2027 da Fundação Florestan Fernandes (37 cursos)",
-   "tarefa": "Abrir https://florestan.org.br/ no Chrome e ler o edital do 1.º ciclo de 2027 (inscrições de 4 a 24/01, matrícula presencial de 27/01 a 02/02 por ordem de chegada, aulas a 16/02). Completar os 37 cursos criados a 16/12/2026 (Entidade «Fundação Florestan Fernandes (Prefeitura de Diadema)») com dias, horário, turno, vagas, dia da matrícula e documentos pedidos; corrigir o que o edital mudar e ver se o certificado é gratuito.",
+   "data": "2026-12-21",
+   "titulo": "IFB Samambaia: abre a EJA-EPT",
+   "tarefa": "Passar C-c8f3c51e (IFB Samambaia) a «Aberto» se a página do IFB o confirmar.",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-16: cursos criados com a notícia da Prefeitura de Diadema (15/12/2026) e as páginas do site da Fundação."
+   "feito": "2026-12-21: inscrições abertas; C-c8f3c51e com a situação «Aberto»."
   },
   {
-   "data": "2027-03-12",
-   "titulo": "Diadema: novas turmas da Fundação Florestan Fernandes (inscrições de 12/03 a 04/04/2027)",
-   "tarefa": "A notícia da Prefeitura de Diadema de 15/12/2026 diz que, depois do primeiro grupo, abrem de 12/3 a 4/4 as inscrições para novas turmas de Tranças, Extensão de Cílios, Auxiliar Administrativo, Agente de Portaria e Informática Básica. Conferir em https://florestan.org.br/ e atualizar as linhas desses cursos (datas, situação).",
+   "data": "2026-12-21",
+   "titulo": "Fortaleza – Programa Autonomia Econômica: turmas de janeiro (Rever)",
+   "tarefa": "Abrir o formulário on-line da notícia de 14/12/2026 da Prefeitura de Fortaleza (https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas → «formulário on-line») e ver se já mostra as turmas de janeiro (Extensão de Cílios, Designer de Sobrancelhas e Social Media de 11 a 15/01; Inteligência Artificial de 18 a 22/01; Trancista de 25 a 29/01). Se mostrar, passar a Publicado as linhas C-28e0ee0a, C-5b119024, C-7386f17e, C-2b8ac367 e C-2dca71b7 (estão em Rever, postas pela tarefa e não por uma pessoa) com a frase do formulário; se não, adiar uma semana (até 11/01/2027).",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": ""
+   "feito": "2026-12-21: o formulário já mostra turmas de janeiro: 6 cursos passados de Rever a Publicado (C-28e0ee0a, C-5b119024, C-7386f17e, C-2dca71b7, C-90035789, C-984cb6d9) e 4 criados (C-21cfe83b, C-82771589, C-0b597af3, C-172de1e5). Inteligência Artificial (C-2b8ac367) não está no formulário: item novo a 28/12."
   },
   {
    "data": "2026-12-21",
@@ -503,137 +252,6 @@
    "feito": ""
   },
   {
-   "data": "2027-02-03",
-   "titulo": "EJA Profissional do ES: conferir se as escolas ainda aceitam matrículas",
-   "tarefa": "C-f5d81058 abre a 20/01/2027 (matrícula direto na escola) e não tem data de fim. Ver no site da Sedu se ainda há vagas depois do início das aulas (02/02/2027); se não houver frase que o diga, passar a Expirado.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "SEEDF (DF): separar por curso o edital técnico e de qualificação do 1.º semestre de 2027",
-   "tarefa": "C-eba6f1e5 é um cartão geral provisório (M8, exceção b). Ler no Chrome o edital e a retificação (https://www.agenciabrasilia.df.gov.br/documents/d/guest/17-12-edital-seedf-pdf e https://www.agenciabrasilia.df.gov.br/documents/d/guest/edital-ept-17dez-retificado-pdf) e criar um curso por linha, com a escola, o turno, as vagas, a idade e a escolaridade; inscrições de 11 a 17/01/2027, sorteio a 19/01. Ficam fora os cursos da Escola de Música com prova (E3). Depois passar C-eba6f1e5 a Oculto. Data-limite: 10/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
-   "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12."
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "Taubaté: reler as turmas das Escolas do Trabalho (57 cursos)",
-   "tarefa": "Abrir no Chrome https://emt.sigadep.com.br/proximas-turmas (a lista é viva: turmas, vagas que restam e «Matrículas abertas»). Para cada curso da Entidade «Escolas do Trabalho da Prefeitura de Taubaté»: sem nenhuma turma com «Matrículas abertas», passar a Expirado; se mudaram as turmas, corrigir a descrição, o início e a duração; cursos novos, criar. A página não dá prazo de inscrição, por isso os cursos não saem sozinhos. Repetir todas as semanas até 16/02/2027 (última turma a começar) ou até haver leitor automático (pendência aberta a 18/12/2026).",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-22: substituído pelo leitor automático taubate_emt.py, na rotina diária (pendência de 18/12).",
-   "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "Montes Claros (MG): curso de Libras da UFMG e Acredita no Primeiro Passo do IFNMG",
-   "tarefa": "(1) UFMG Campus Montes Claros (ICA, PRO-ICA): curso gratuito de Libras para a comunidade em 2027, pré-inscrição aberta, visto só em jornal (https://webterra.com.br/2026/12/09/ufmg-montes-claros-abre-inscricoes-para-curso-gratuito-de-libras-com-inicio-em-2027/); procurar a notícia oficial em https://www.ufmg.br/montesclaros/noticias/. (2) IFNMG: ver em https://portal.ifnmg.edu.br/programas-e-projetos-ceadi/programa-acredita-no-primeiro-passo e em https://fadetec.org.br/editais-2026/ se abriram editais de alunos para Cuidador de Idosos, Cuidador Infantil e Eletricista Fotovoltaico («A definir» a 18/12/2026) ou turmas novas de Pedreiro e Ar-Condicionado.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-12",
-   "titulo": "EJA municipal 2027 em cidades com poucos cursos (T27)",
-   "tarefa": "Ver nos sites das prefeituras se abriu a matrícula de novos alunos da EJA 2027: Franca (SP; em 2026 foi até 09/02), Cotia (SP; a notícia de 28/07/2026 só valia para o 2.º semestre), Praia Grande (SP; a de julho fechou a 17/07/2026), Vitória da Conquista (BA; novos alunos da rede de 20 a 22/01/2027, confirmar se inclui a EJA), Corumbá (MS; a rematrícula fechou a 18/12/2026 e as vagas que sobram vão para novos estudantes), Várzea Grande (MT) e Olinda (PE).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-17",
-   "titulo": "Paulista (PE): EJA, segunda janela da pré-matrícula",
-   "tarefa": "A pré-matrícula de novos alunos reabre de 17 a 30/01/2027, só para vagas remanescentes, em matricula.paulista.pe.gov.br (notícia oficial em C-17de6bba). Confirmar e reabrir o curso com o prazo 30/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-02-24",
-   "titulo": "IFSC: vagas que sobraram nos cursos de qualificação e idiomas de 2027/1",
-   "tarefa": "Os editais 30 a 33/DEING/2027-1 fecham a 04/02/2027 e a lista de aprovados da espera sai a 23/02/2027. Ver em https://www.ifsc.edu.br/editais-com-inscricoes-abertas a ligação «Inscreva-se nas vagas remanescentes» e criar os cursos que ainda aceitem inscrição sem prova nem teste de nivelamento. Nessa altura ver também se saíram vagas remanescentes dos técnicos (editais 27 e 28, fechados a 12/01/2027).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-02-01",
-   "titulo": "Pronatec Empreender: editais 2027 dos institutos federais (cursos com auxílio financeiro)",
-   "tarefa": "Em 2026 o IFAL e o IFPA (Santarém) abriram em fevereiro editais do Pronatec Empreender com auxílio financeiro para transporte e alimentação, pago ao estudante. Procurar os editais de 2027 nos institutos federais (busca: «Pronatec Empreender edital 2027 auxílio financeiro») e criar os cursos que entram por ordem de inscrição ou sorteio, com a frase da ajuda.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-19: criado na conversa (ronda de programas com ajuda de custo). Exemplo de 2026: https://www2.ifal.edu.br/o-ifal/extensao/editais/arquivos/2026/EDITALIFAL2026DISCENTESPRONATEC.pdf"
-  },
-  {
-   "data": "2027-02-15",
-   "titulo": "Guia «Ajuda para estudar»: Bolsa Estudo de Goiás em 2027?",
-   "tarefa": "A Lei nº 21.162/2021 de Goiás prevê o Bolsa Estudo só até dezembro de 2026. Ver em goias.gov.br/educacao se o programa continua em 2027 (lei ou decreto novo, valor e condições). Se continuar, acrescentar Goiás à seção «No seu estado» do guia (conteudo/guias_programas.json, id ajuda-para-estudar) com a fonte oficial; se não, nada a fazer.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-19: criado na conversa; Goiás ficou fora da seção por falta de prova para 2027."
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "Guia «Ajuda para estudar»: página oficial do EDUTEC (RJ)",
-   "tarefa": "O EDUTEC do Governo do RJ (R$ 400 por mês e R$ 1.000 ao concluir, para alunos de cursos técnicos do Senai, Senac e Faetec com a Seeduc) ficou fora do guia porque só havia notícias. Procurar a página oficial ou o decreto no Diário Oficial (Seeduc RJ). Achando, acrescentar o Rio de Janeiro à seção «No seu estado» com essa fonte; e ver se as páginas dos cursos técnicos do Senac RJ e da Faetec já dizem a ajuda (coluna «Ajuda de custo ou transporte»).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-19: criado na conversa; decisão do responsável de tirar o RJ até haver prova oficial."
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "Seduc PI: matrícula 2027 na EJA e nos técnicos da rede estadual (29 cursos)",
-   "tarefa": "A matrícula pública abriu a 28/12/2026 (Edital SEDUC-PI GSE nº 34/2026), sem data de fim. No Chrome (o site recusa o GitHub): ver em https://seduc.pi.gov.br/editais se saiu prazo final ou edital novo e reler a Lista de Oferta (https://seduc.pi.gov.br/ofertas/ano/2027, 12 ofertas por página, parâmetro page, cerca de 448 páginas; cada oferta traz escola, vagas, município, modalidade, curso, turno, módulo e «PROCESSO SELETIVO»). Contar as turmas do «MODULO I» com vagas em «ENSINO MEDIO TECNICO EJA» e «ENSINO SUBSEQUENTE» e corrigir cidades, vagas e turnos de C-cbd90929 (EJA geral), dos 18 técnicos com EJA e dos 10 subsequentes (Entidade «Secretaria de Estado da Educação do Piauí (Seduc PI)»). Curso sem vagas em nenhuma cidade passa a «Encerrado». Repetir a 11/02/2027, no início das aulas.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "Prezunic e Senac RJ: 92 vagas (açougue, padaria e confeitaria), inscrições até 15/01/2027",
-   "tarefa": "Decisão do responsável (19/12/2026): não escrever ao Senac RJ agora; tratar disto a 5/1/2027. Nesse dia: reabrir no Chrome o formulário oficial (https://relacionamento.rj.senac.br/forms/index.asp?id=17093) e o site do Senac RJ, e ver se já há texto oficial com a gratuidade, as datas e a forma de seleção (só jornais não bastam: E6/E7; com prova ou entrevista fica fora: E3). Se houver, criar os cursos (um por curso e cidade). Se não houver, preparar no mesmo dia um rascunho de e-mail ao Senac RJ para o responsável enviar (T9), porque as inscrições acabam a 15/01/2027. Pendência na linha «Pista (notícia): Prezunic e Senac RJ».",
-   "precisa_do_responsavel": true,
-   "feito": "2026-12-21: tirado da lista por decisão do responsável: só entra quando o site oficial do Senac RJ publicar a gratuidade, as datas e a forma de seleção; o projeto não escreve às instituições."
-  },
-  {
-   "data": "2027-01-16",
-   "titulo": "Rever as buscas sem resultado depois das mudanças de 19/12",
-   "tarefa": "No GA, evento busca_sem_resultado (cartões Termo da busca e Estado) de 20/12/2026 a 16/01/2027, comparado com 21/11 a 19/12/2026 (97 sem resultado em 277 buscas). Separar como a 19/12: filtro de estado ou on-line, abreviação ou erro de digitação, curso que falta. Só propor um motor de busca para o português (raiz das palavras, tolerância a erros) se os erros de palavra continuarem altos, e testado antes com as buscas reais (M26). Decisão do responsável, 19/12/2026: nada muda sem a opinião dele primeiro.",
-   "precisa_do_responsavel": false,
-   "feito": ""
-  },
-  {
-   "data": "2026-12-29",
-   "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
-   "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO. Conferido a 20/12/2026: os dois ainda não aparecem em «Eventos recentes» (ninguém os acionou ou o GA ainda não processou); tentar de novo a 22/12.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12."
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "Goiás: cursos de motos (MotoGP Social), ver se há mais inscrições",
-   "tarefa": "O Dia D de inscrições foi a 21/12/2026, em Goiânia (C-1c2817b3, C-73a9ac1e, C-2ea75f1b; https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/). Procurar em goias.gov.br (busca «motocicleta» em /wp-json/wp/v2/posts) e no Senai Goiás se abriram outra data ou vagas que sobraram. Se sim, atualizar as datas e tirar o aviso; se não, os três ficam Encerrados pela data.",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-22: sem nova data nem vagas remanescentes em goias.gov.br (a notícia de 19/12 continua só com o Dia D de 21/12; nenhuma notícia nova com «motocicleta»); os três ficam encerrados pela data.",
-   "notas": ""
-  },
-  {
-   "data": "2026-12-23",
-   "titulo": "IFCE Limoeiro do Norte: curso de cálculo de engrenagens (edital a 22/12)",
-   "tarefa": "Ler o edital em https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/ (publicação prevista para 22/12/2026, das 11h às 22h; inscrições de 28/12/2026 às 11h até 01/01/2027). Criar o curso se for aberto à comunidade, sem prova, notas nem exigência de ser estudante ou profissional da área (E3, E4). Há pendência de 20/12 do vigiar.py.",
-   "precisa_do_responsavel": false,
-   "feito": "2026-12-22: Edital 36/2026 lido no Chrome (gratuito, ordem de envio do formulário, 40 h, inscrições de 23/12/2026 a 14/01/2027, aulas de 20/01 a 23/06/2027): criado C-6643682d (Publicado, «Por abrir»), com aviso da hora de abertura (8h no edital, 11h na página).",
-   "notas": ""
-  },
-  {
    "data": "2026-12-21",
    "titulo": "UNA-SUS: cursos de iniciação à pesquisa clínica, decidir se entram (F10)",
    "tarefa": "Decisão do responsável. São 4 cursos on-line gratuitos da Fiocruz Brasília na UNA-SUS (Introdução à epidemiologia clínica, 20 h, e três partes de «Elaborando um protocolo de ensaio clínico randomizado», 10 h cada). Os quatro (https://www.unasus.gov.br/cursos/curso/47050, 47047, 47048 e 47049) têm matrícula até 14/06/2027, conferida no Chrome a 20/12/2026. Respondem à busca sem resultado «pesquisa clínica», mas o público é «Profissionais que trabalham com pesquisa e profissionais que desejam iniciar estudos e pesquisas no campo da pesquisa clínica», e a F10 deixa fora os cursos de pesquisa e os clínicos especializados. Se disser que sim, criar os quatro cursos; se disser que não, marcar como feito.",
@@ -642,11 +260,19 @@
    "notas": ""
   },
   {
-   "data": "2027-02-10",
-   "titulo": "Gerontologia e geriatria on-line do IPGG (SP): inscrições de 2027",
-   "tarefa": "Ver se abriu a edição de 2027 do curso gratuito de gerontologia e geriatria do Instituto Paulista de Geriatria e Gerontologia (100 horas, aulas ao vivo on-line, 1.000 vagas). Em 2026 as inscrições abriram em fevereiro e foram até 31/03, na página https://inscricaoeadses.saude.sp.gov.br/inscricao/gerontologiaegeriatria-2026. Conferir gratuidade, seleção, certificado e se aceita qualquer interessado. Responde às buscas sem resultado por «gerontologia».",
+   "data": "2026-12-22",
+   "titulo": "SENAI AM: Chamada Pública 2027",
+   "tarefa": "A Chamada Pública 01/2026 do SENAI AM saiu a 12/12/2025. Conferir nos registos de hoje do noticias.yml a linha «SENAI AM: Chamada Pública …» (senac_ma.py) e o vigia do SENAI AM. Se a chamada saiu e o leitor não achou o PDF, procurar o endereço no Chrome (Cloudflare na FIEAM) e acrescentá-lo a estado/senai_am_chamadas.json. Confirmar que as turmas aparecem no site.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-22: a Chamada Pública 01/2027 saiu (fieam.org.br/senai/chamada-publica/) e foi lida pelo leitor: 65 cursos na planilha, 64 no site. Os cursos estão como «misto» e sem cidade, por isso não contam em Manaus na cobertura.",
+   "notas": "2026-12-15: a página fieam.org.br/senai/chamada-publica/ ainda só tem a Chamada 03/2026 (conferido no Chrome); remarcado para 18/12. 2026-12-18: ainda não saiu (a página só tem a Chamada 03/2026, conferido no Chrome); remarcado para 22/12."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Goiás: cursos de motos (MotoGP Social), ver se há mais inscrições",
+   "tarefa": "O Dia D de inscrições foi a 21/12/2026, em Goiânia (C-1c2817b3, C-73a9ac1e, C-2ea75f1b; https://goias.gov.br/governo-oferece-320-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-manutencao-de-motocicletas/). Procurar em goias.gov.br (busca «motocicleta» em /wp-json/wp/v2/posts) e no Senai Goiás se abriram outra data ou vagas que sobraram. Se sim, atualizar as datas e tirar o aviso; se não, os três ficam Encerrados pela data.",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-22: sem nova data nem vagas remanescentes em goias.gov.br (a notícia de 19/12 continua só com o Dia D de 21/12; nenhuma notícia nova com «motocicleta»); os três ficam encerrados pela data.",
    "notas": ""
   },
   {
@@ -666,20 +292,68 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
-   "data": "2026-12-29",
-   "titulo": "Osasco: Praça da Cidadania (Fundo Social de São Paulo), cursos a partir de 11/01/2027",
-   "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12."
-  },
-  {
    "data": "2026-12-22",
    "titulo": "Rio Negro (PR): Qualifica Mulher Paraná, 5 cursos de 80 horas",
    "tarefa": "Aulas a partir de 11/01/2027, vistas só em notícias. Procurar no Chrome a página da Prefeitura de Rio Negro ou da Secretaria da Mulher do Paraná com os cursos, o prazo e a inscrição. Sem página oficial, fica fora (E6).",
    "precisa_do_responsavel": false,
    "feito": "2026-12-22: sem página oficial da Prefeitura de Rio Negro nem do Governo do Paraná com os cursos (só notícias); fica fora (E6).",
    "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "IFSC Itajaí: Pescador Profissional Especializado (C-3a8bc716), decidir se entra",
+   "tarefa": "Prazo 04/02/2027. O curso escolhe por sorteio (11/02), mas depois há um teste físico eliminatório (nadar 25 metros sem limite de tempo e flutuar 10 minutos, 15/02, em Penha). Decidir se o teste físico conta como prova (E3). Edital: https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-retificacao-pdf",
+   "precisa_do_responsavel": true,
+   "feito": "2026-12-22: decisão do responsável: o teste físico eliminatório, sem classificação, não conta como prova (E3). Curso publicado com aviso do teste e frases do edital conferidas.",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "IFCE Limoeiro do Norte: curso de cálculo de engrenagens (edital a 22/12)",
+   "tarefa": "Ler o edital em https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-curso-de-extensao-em-calculo-de-engrenagens/ (publicação prevista para 22/12/2026, das 11h às 22h; inscrições de 28/12/2026 às 11h até 01/01/2027). Criar o curso se for aberto à comunidade, sem prova, notas nem exigência de ser estudante ou profissional da área (E3, E4). Há pendência de 20/12 do vigiar.py.",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-22: Edital 36/2026 lido no Chrome (gratuito, ordem de envio do formulário, 40 h, inscrições de 23/12/2026 a 14/01/2027, aulas de 20/01 a 23/06/2027): criado C-6643682d (Publicado, «Por abrir»), com aviso da hora de abertura (8h no edital, 11h na página).",
+   "notas": ""
+  },
+  {
+   "data": "2026-12-24",
+   "titulo": "IF Baiano Prosel 2027: criar os técnicos subsequentes EaD de Itaberaba, Teixeira de Freitas e Ibirataia/Gandu/Uruçuca",
+   "tarefa": "A notícia do IF Baiano de 22/12/2026 (https://ifbaiano.edu.br/portal/prosel-2027-inscricoes-abertas-para-mais-de-25-mil-vagas-em-cursos-tecnicos-subsequentes/) dá seleção por ordem de inscrição. Ler no Chrome as páginas https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/, https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-teixeira-de-freitas-dezembro-2026/ e https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/ e criar um curso por linha (curso e polo, M8), com a frase da LDB (F6). Pendência de origem: linha 236.",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-24: criados 24 cursos, um por curso e polo (Publicado, inscrições até 08/01/2027): Edital 46/2026 (polos Iaçu e Milagres, 6), Edital 47/2026 (Alcobaça, Caravelas e Itanhém, 8) e Edital 15/2026 (Ibirataia e Gandu, 10); C-ca9473ad a C-2a59caff.",
+   "notas": ""
+  },
+  {
+   "data": "2026-12-26",
+   "titulo": "Qualifica SP Empreenda (SDE-SP): separar os 10 cursos on-line do cartão C-8423f120 (M8) e levar o botão ao portal (M34)",
+   "tarefa": "O cartão C-8423f120 (notícia da Agência SP de 18/12/2026, https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/) junta 10 cursos on-line ao vivo de 30 horas (inscrições até 03/01/2027, moradores de SP a partir de 16 anos). A 24/12 a modalidade foi corrigida para online. Ler no Chrome o portal www.qualificasp.sp.gov.br (sem entrar com conta) e, se mostrar os cursos e a inscrição, criar um curso por linha com a página de cada um (M8, M34) e pôr o cartão geral em Oculto. Data-limite: 03/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-27: o portal www.qualificasp.sp.gov.br mostra só o programa «Qualifica SP – Empreenda» com «Inscreva-se», sem a lista dos cursos; os 10 cursos foram criados um por linha a partir da notícia (C-5c826370, C-479ef08b, C-002d3c11, C-395b7ed8, C-cac25cc0, C-1c5678ac, C-c053bf89, C-c9f1c541, C-961e2a7f, C-7ede6416; Publicado), com o botão para o portal (M34); C-8423f120 ficou Oculto (M8).",
+   "notas": "2026-12-24: criado pela tarefa diária (pendência «curso presencial sem cidade», linha 240)."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "SENAI ES: gratuidade regimental 2027/1",
+   "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
+   "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Taubaté: reler as turmas das Escolas do Trabalho (57 cursos)",
+   "tarefa": "Abrir no Chrome https://emt.sigadep.com.br/proximas-turmas (a lista é viva: turmas, vagas que restam e «Matrículas abertas»). Para cada curso da Entidade «Escolas do Trabalho da Prefeitura de Taubaté»: sem nenhuma turma com «Matrículas abertas», passar a Expirado; se mudaram as turmas, corrigir a descrição, o início e a duração; cursos novos, criar. A página não dá prazo de inscrição, por isso os cursos não saem sozinhos. Repetir todas as semanas até 16/02/2027 (última turma a começar) ou até haver leitor automático (pendência aberta a 18/12/2026).",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-22: substituído pelo leitor automático taubate_emt.py, na rotina diária (pendência de 18/12).",
+   "notas": "2026-12-18: criado pela tarefa diária."
   },
   {
    "data": "2026-12-28",
@@ -698,12 +372,259 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
+   "data": "2026-12-28",
+   "titulo": "EJA de Macapá: botão direto ao sistema Escola Pública (M34)",
+   "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
+   "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json)."
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
+   "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12)."
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
+   "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO. Conferido a 20/12/2026: os dois ainda não aparecem em «Eventos recentes» (ninguém os acionou ou o GA ainda não processou); tentar de novo a 22/12.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12."
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Osasco: Praça da Cidadania (Fundo Social de São Paulo), cursos a partir de 11/01/2027",
+   "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12."
+  },
+  {
    "data": "2026-12-29",
    "titulo": "Campina Grande (PB): cursos de férias da Secti",
    "tarefa": "No ano passado as inscrições abriram a 29/12. Procurar no Chrome, no site da Prefeitura de Campina Grande, os cursos de férias gratuitos de janeiro de 2027 (carga horária de 4 horas ou mais, I11).",
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2026-12-30",
+   "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
+   "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
+   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "IFB Estrutural: EJA-EPT (se sobrarem vagas)",
+   "tarefa": "Conferir se o IFB abriu C-719d7c89 (Estrutural) e atualizar a situação.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "EJA da rede estadual do Maranhão 2027: cidades (C-efd60d2c em Rever)",
+   "tarefa": "A matrícula da EJA estadual do Maranhão é de 04 a 15/01/2027, direto nos Centros de Ensino (Edital 018/2026 da Seduc-MA). O edital não lista as cidades nem as escolas com EJA. O responsável decide se o curso leva «Todo o estado do Maranhão» (M14); se disser que sim, ou se a Seduc-MA publicar a lista, preencher a Cidade e passar a Publicado.",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório. 2026-12-15 (conversa): o Claude recomendou manter em Rever, sem «Todo o estado», até haver lista de cidades; falta a resposta do responsável."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Diadema: edital do 1.º ciclo de 2027 da Fundação Florestan Fernandes (37 cursos)",
+   "tarefa": "Abrir https://florestan.org.br/ no Chrome e ler o edital do 1.º ciclo de 2027 (inscrições de 4 a 24/01, matrícula presencial de 27/01 a 02/02 por ordem de chegada, aulas a 16/02). Completar os 37 cursos criados a 16/12/2026 (Entidade «Fundação Florestan Fernandes (Prefeitura de Diadema)») com dias, horário, turno, vagas, dia da matrícula e documentos pedidos; corrigir o que o edital mudar e ver se o certificado é gratuito.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-16: cursos criados com a notícia da Prefeitura de Diadema (15/12/2026) e as páginas do site da Fundação."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "SEEDF (DF): separar por curso o edital técnico e de qualificação do 1.º semestre de 2027",
+   "tarefa": "C-eba6f1e5 é um cartão geral provisório (M8, exceção b). Ler no Chrome o edital e a retificação (https://www.agenciabrasilia.df.gov.br/documents/d/guest/17-12-edital-seedf-pdf e https://www.agenciabrasilia.df.gov.br/documents/d/guest/edital-ept-17dez-retificado-pdf) e criar um curso por linha, com a escola, o turno, as vagas, a idade e a escolaridade; inscrições de 11 a 17/01/2027, sorteio a 19/01. Ficam fora os cursos da Escola de Música com prova (E3). Depois passar C-eba6f1e5 a Oculto. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "GA: eventos novos de 28/12 (abrir_outro_link e ver_caminho_area)",
+   "tarefa": "No Chrome, relatório de eventos do GA (28 dias): ver se abrir_outro_link e ver_caminho_area já apareceram e quantos cliques têm. O responsável autorizou a 28/12/2026 marcar abrir_outro_link como evento principal quando aparecer; para ver_caminho_area, perguntar antes. Contar ao responsável quantos cliques o link «Ver o caminho em …» do cartão teve na primeira semana, ao lado de abrir_inscricao. Atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» com os dois eventos e a saída de whatsapp_curso."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "EJA Amapá: abre a pré-matrícula",
+   "tarefa": "Pré-matrícula da EJA estadual do Amapá de 05/01 a 21/01/2027. O curso C-3faa52dd existe como «Por abrir». Conferir que https://escolapublica.ap.gov.br/govap/pre-matricula-jovens-e-adultos mostra as inscrições abertas, passar a «Aberto» e confirmar no site. Se a data mudou, atualizar com a frase nova.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "EJA da rede estadual de Goiás: matrícula nas escolas a partir de 05/01 (com as cidades)",
+   "tarefa": "O pedido de vaga on-line da Matrícula 2027/1 de Goiás fechou a 30/11/2026; a partir de 05/01/2027 a matrícula é feita direto nas escolas. Ver se a Seduc GO publica a página de matrícula da EJA 2027 (a de 2026 é https://goias.gov.br/educacao/?p=665231, com a «Relação das Unidades Escolares que oferecem Educação de Jovens e Adultos a Distância – EJATEC» e as unidades de Goiânia). Se houver, criar ou atualizar o curso da EJA de Goiás (C-fc3ce992) com as datas e com a coluna Cidade = os municípios dessas tabelas, lidos no Chrome (M14; os nomes têm de ser conferidos na página, não num resumo). Pendência de 29/11/2026: o curso estava sem cidade.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "FAETEC (RJ): editais de cursos FIC 2027.1 (presencial e a distância)",
+   "tarefa": "Em 2026 a FAETEC abriu o edital FIC a distância a 08/01 (inscrições de 12 a 25/01, ordem de inscrição, 15 mil vagas, aberto a todo o Brasil) e o FIC presencial em julho (sorteio, vagas em todo o estado do RJ). Ver em https://www.faetec.rj.gov.br/concursos-selecoes/ e nas publicações se saíram os editais 2027.1; criar os cursos que cumprem as regras (I8: sorteio ou ordem de inscrição entram). Se ainda não saíram, adiar uma semana (até 31/01).",
+   "feito": "",
+   "notas": "",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "EJA do Acre: conferir a abertura da matrícula (C-63615286)",
+   "tarefa": "A matrícula de alunos novos da EJA estadual do Acre abre a 04/01/2027 (até 29/01). Conferir no Chrome em www.see.ac.gov.br se o pedido on-line (Rio Branco e Cruzeiro do Sul) está aberto e se há lista de escolas com EJA; atualizar o link e os passos.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Montes Claros (MG): curso de Libras da UFMG e Acredita no Primeiro Passo do IFNMG",
+   "tarefa": "(1) UFMG Campus Montes Claros (ICA, PRO-ICA): curso gratuito de Libras para a comunidade em 2027, pré-inscrição aberta, visto só em jornal (https://webterra.com.br/2026/12/09/ufmg-montes-claros-abre-inscricoes-para-curso-gratuito-de-libras-com-inicio-em-2027/); procurar a notícia oficial em https://www.ufmg.br/montesclaros/noticias/. (2) IFNMG: ver em https://portal.ifnmg.edu.br/programas-e-projetos-ceadi/programa-acredita-no-primeiro-passo e em https://fadetec.org.br/editais-2026/ se abriram editais de alunos para Cuidador de Idosos, Cuidador Infantil e Eletricista Fotovoltaico («A definir» a 18/12/2026) ou turmas novas de Pedreiro e Ar-Condicionado.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Prezunic e Senac RJ: 92 vagas (açougue, padaria e confeitaria), inscrições até 15/01/2027",
+   "tarefa": "Decisão do responsável (19/12/2026): não escrever ao Senac RJ agora; tratar disto a 5/1/2027. Nesse dia: reabrir no Chrome o formulário oficial (https://relacionamento.rj.senac.br/forms/index.asp?id=17093) e o site do Senac RJ, e ver se já há texto oficial com a gratuidade, as datas e a forma de seleção (só jornais não bastam: E6/E7; com prova ou entrevista fica fora: E3). Se houver, criar os cursos (um por curso e cidade). Se não houver, preparar no mesmo dia um rascunho de e-mail ao Senac RJ para o responsável enviar (T9), porque as inscrições acabam a 15/01/2027. Pendência na linha «Pista (notícia): Prezunic e Senac RJ».",
+   "precisa_do_responsavel": true,
+   "feito": "2026-12-21: tirado da lista por decisão do responsável: só entra quando o site oficial do Senac RJ publicar a gratuidade, as datas e a forma de seleção; o projeto não escreve às instituições."
+  },
+  {
+   "data": "2027-01-06",
+   "titulo": "EJA Bahia 2027",
+   "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Senac MG: ver se o PSG abriu turmas e montar o leitor senac_mg.py",
+   "tarefa": "A 2/12/2026 o filtro PSG da busca do Senac em Minas não tinha cursos em nenhuma das 37 unidades. Com a API anotada em fontes_navegador.json (nota «Senac Minas»), contar os cursos PSG por unidade; se houver, abrir «Veja Turmas Disponíveis» de um curso no Chrome, anotar o pedido de rede das turmas e pedir ao Claude o leitor automático. Se não houver, adiar uma semana (até 15/02).",
+   "feito": "",
+   "notas": "2026-12-21: antecipado de 07/01: o jornal O Tempo (21/12) lista turmas PSG de janeiro em Belo Horizonte, Contagem e Betim, mas a API oficial continua com 0 cursos PSG nas 37 unidades. Ver no Chrome mg.senac.br/psg; se continuar a zero, repor em 07/01. A página mg.senac.br/psg, lida no Chrome a 21/12, só explica o programa, sem turmas. 2026-12-22: a API continua com 0 cursos PSG nas 37 unidades (a mesma API responde para o Senac+, por isso está a funcionar); reposto em 07/01.",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Aumento de alcance: portais locais, e-mails, influenciadores, grupos de apoio, canal do WhatsApp e Instagram",
+   "tarefa": "Decisão do responsável (23/12/2026): é tudo a mesma frente de aumento de alcance e fica junto, no mesmo dia (07/01/2027; ele pensou em antecipar para quando o uso do Claude renova, se disser «antecipa»). Tudo em rascunho: nada é enviado nem publicado sem o responsável (T28).\n(1) Portais locais: Pedido do responsável (22/12/2026), depois de ver visitas vindas de osaogoncalo.com.br. Varrer portais de notícias locais (jornais, rádios e sites de notícias da cidade) de cidades com até 100 mil habitantes onde o site tem cursos abertos, começando pelas que têm mais cursos. Para cada portal: nome, endereço, cidade, se já publica notícias de cursos gratuitos e o contato público (página de contato, e-mail ou WhatsApp de pauta). Entregar ao responsável uma planilha ou lista e um rascunho curto de mensagem por portal, com o link da página da cidade no site (ex.: cursos-gratuitos-<cidade>-<uf>.html). Só rascunhos: quem envia é o responsável. Notícias desses portais continuam sendo só pistas (F4).\n(2) E-mails e influenciadores: Decisão do responsável (19/12/2026): a divulgação por e-mail e a procura de influenciadores param no fim de ano e voltavam a 5/1/2027 (juntado a 07/01 a 23/12). Nesse dia: ver na aba Divulgação quem não respondeu aos envios de 12/12 e decidir se vale um lembrete curto, em rascunho (T28); retomar a lista de influenciadores. A Semas de Campina Grande (e-mail devolvido) fica de fora, por decisão do responsável.\n(3) Grupos e redes de apoio: Pedido do responsável (20/12/2026): em janeiro, contactar grupos, coletivos e instituições de acolhimento e orientação de pessoas em situação de risco e vulnerabilidade, como movimentos negros, organizações que atendem pessoas de baixa renda, coletivos e casas de acolhimento LGBTQIA+, redes de apoio e similares. Passos: (1) levantar entidades por estado, só com contato oficial publicado pela própria entidade (site, página oficial), e registrar na aba «Divulgação» da planilha, sem repetir quem já recebeu; (2) preparar rascunhos de e-mail ou mensagem com a página «Para quem encaminha», as fichas e os feeds RSS por estado e tema; (3) tudo fica em rascunho: nada é enviado sem o responsável. Respeitar «Não quer receber» e não pôr nomes de pessoas no repositório.\n(4) Canal do WhatsApp: Decisão do responsável (19/12/2026): começar em janeiro, quando a audiência voltar. Formato escolhido: canal do WhatsApp (seguidores ilimitados, números não aparecem), não comunidade. Passos: (1) o responsável cria o canal no celular (Atualizações › + › Criar canal; nome «Estudar de Graça», descrição curta, logo) e manda o link; (2) toda semana preparar o post com cursos novos e prazos acabando, links com ?de=canal, mostrar o texto e só publicar pelo WhatsApp Web no Chrome depois do «pode» dele, post a post; (3) link «Siga nosso canal no WhatsApp» no site, com a dica do sino, mostrando antes onde fica.\nFormato dos posts do canal (conversa de 23/12/2026): de 3 a 5 por semana, no máximo um por dia; um tema por post na primeira linha; 3 a 5 cursos com nome, onde, até quando e o link da página do curso; no fim o link da busca do estado. Sem emoji ou quase nenhum (decisão do responsável: «parece GenAI») e nenhuma palavra toda em maiúsculas.\n- Planejamento do canal (pedido do responsável, 23/12/2026, depois do plano do Instagram). Linha editorial igual à do Instagram e ajustada pelos mesmos sinais: segunda «Abriram esta semana», quarta um tema (área ou público), sexta «Terminam em breve»; no máximo um post por dia; uma vez por mês o aviso contra golpes e um explicativo (EJA, Encceja, pré-vestibular gratuito, Jovem Aprendiz) e as datas do ano. Formato: texto com 3 a 5 cursos (nome, onde, até quando, link da página do curso com ?de=canal) e, no fim, o link da busca do estado; a prévia do link já mostra a imagem do site, que gasta poucos dados; arte própria só de vez em quando. Alternar estados no texto, já que o canal é nacional; se crescer muito, pensar em canais por região. Fechar alguns posts com «Encaminhe para quem precisa», porque o canal cresce pelo encaminhamento.\n- Interesse das pessoas: visitas ao site com ?de=canal, reações por post e uma enquete por mês («Que tipo de curso você quer ver mais aqui?»); entra na revisão mensal da linha editorial.\n- Publicação: a API oficial não publica em canais e as ferramentas não oficiais violam as regras do WhatsApp; ficam de fora. Claude monta a semana e manda a prévia; com o OK do responsável, publica cada post no dia, pelo WhatsApp Web no navegador do computador dele, com a sessão já aberta (Claude não faz login). Se o computador estiver desligado, o post fica pronto no relatório para ele copiar e colar. Testar no celular, quando o canal existir, se o agendamento de mensagens do aplicativo funciona em canais; se funcionar, ele pode agendar a semana de uma vez.\n- Segurança: verificação em duas etapas no WhatsApp; nenhum outro admin por enquanto (o convite expõe o número de telefone); reações limitadas aos emojis padrão; descrição do canal com a frase «O Estudar de Graça nunca chama ninguém no privado primeiro, nunca cobra nada e nunca pede documentos. A inscrição é sempre feita no site oficial da instituição.» e o link do site; canal falso com o mesmo nome: denunciar no WhatsApp e avisar num post. Os seguidores não comentam no canal, então não há comentários a filtrar.\n- Divulgação do canal: link e QR code no site («Siga nosso canal no WhatsApp», com a dica do sino), na bio do Instagram, no último slide dos carrosséis e nas mensagens de divulgação aos portais e grupos de apoio.\n(5) Instagram e proteção contra golpes (conversa de 23/12/2026; o responsável pediu para considerar todas as medidas). Ordem: o Instagram só começa depois de o canal do WhatsApp estar rodando. Modelos das artes: artifact «Estudar de Graça – exemplos de posts e stories» (sem o friso de azulejos, que o responsável achou datado; sem emoji, sem palavras em maiúsculas).\n- Publicação: rotina no GitHub pela API oficial (Content Publishing): escolhe os cursos na planilha, gera as artes em JPEG a partir dos modelos, hospeda as imagens no site, escreve a legenda. Mantém a regra T28: monta a semana, manda a prévia e só publica depois do OK do responsável, salvo se ele liberar a publicação direta. Pendente a escolha dele: stories automáticos com «Link no perfil» (a API não põe adesivo de link) ou stories com adesivo postados por ele no celular.\n- Links: no post o link não é clicável; a bio leva à página do site com os cursos da semana; na legenda vai o endereço curto de cada curso, para copiar.\n- Respostas automáticas por mensagem (depois, quando chegarem comentários e mensagens): usar a mesma busca do site; responder só com até 3 links de cursos abertos do site, num molde fixo, com «confira os requisitos na página oficial»; nunca pedir nem guardar dados pessoais; para outros assuntos, resposta fixa de que só indica cursos; dentro da janela de 24 h da Meta; nunca puxar conversa. Precisa da liberação do responsável para este caso (T28) e de um resumo diário do que foi perguntado e respondido.\n- Comentários: o responsável liga «Palavras ocultas» (com lista própria) e, se preciso, «Limites». A rotina só esconde (nunca apaga) comentários ofensivos, golpes («me chama no direct», telefones, links suspeitos, cobrança de taxa) e dados pessoais expostos, e põe os escondidos no resumo diário. Também esconde ameaças, discurso de ódio e ataques a grupos; comentário de alguém que pareça em perigo ou em crise não é só escondido: vai destacado no topo do resumo para o responsável decidir. Apagar e bloquear ficam com o responsável.\n- Golpes em nome do projeto: frase fixa «O Estudar de Graça nunca chama ninguém no privado primeiro, nunca cobra nada e nunca pede documentos. A inscrição é sempre feita no site oficial da instituição.» na bio do Instagram, na descrição do canal do WhatsApp, num post fixado, de vez em quando no último slide dos carrosséis e na página Sobre do site, com a lista dos perfis oficiais (texto do site mostrado ao responsável antes de mudar). Perfil falso: denunciar no Instagram por falsidade e avisar os seguidores num post.\n- Conta (com o responsável): verificação em duas etapas desde o primeiro dia; opcional registrar uma ou duas variações óbvias do nome.\n- Selo Meta Verified para empresas (o responsável quer): exige tempo mínimo de conta comercial, atividade e dois fatores, por isso só depois de a conta postar por um tempo; no Brasil a assinatura é só pelo aplicativo; ver o preço na hora (em 2024 começava em R$ 53,90/mês); conferir que documento o aplicativo aceita se o projeto não tiver CNPJ. A compra é do responsável.\n- Stories com adesivo de link (decisão do responsável, 23/12/2026): carrossel e posts pela API; stories agendados por Claude uma vez por semana no Meta Business Suite (business.facebook.com), no navegador do computador do responsável, com a sessão dele já aberta (Claude não faz login), depois do OK na prévia. Precisa da conta ligada a uma Página do Facebook (o responsável cria). Testar com um story antes de virar rotina.\n- Linha editorial (pedido do responsável, 23/12/2026): Claude planeja e ajusta conforme o interesse manifestado pelas pessoas. Proposta inicial: segunda «Abriram esta semana», quarta um tema (área ou público: mulheres, jovens, 50+, PcD, EJA, informática, saúde etc.), sexta «Terminam em breve»; stories de um curso por dia; uma vez por mês o aviso contra golpes e um explicativo (EJA, Encceja, pré-vestibular gratuito, Jovem Aprendiz), além das datas do ano (Sisu, ProUni, Encceja); alternar estados para cobrir o país, não só capitais. Sinais de interesse: visitas ao site vindas de cada post (?de=instagram, ?de=canal), salvamentos, compartilhamentos e cliques nos stories (insights da API), cidades dos seguidores, perguntas nos comentários e mensagens, buscas sem resultado no site. Revisão mensal: mantém o que funciona, troca o tema mais fraco, relatório ao responsável; mudar as regras fixas (sem emoji, só o que a página diz, gratuidade comprovada) ou o Google Analytics exige o OK dele.\n- Respostas a comentários (decisão do responsável, 23/12/2026; libera este caso da regra T28): responder automaticamente só aos comentários que forem claramente perguntas sobre um tema ou uma região, com a página certa do site (cidade, estado ou tema), em molde fixo, a partir da busca do site e só com cursos abertos. Não responder a todos: elogios, conversas e o resto ficam sem resposta. Na dúvida, não responde e entra no resumo do fim do dia. A resposta é pública, no próprio comentário, com o endereço da página e «link na bio»; não mandar mensagem privada a quem comentou, para não contrariar o aviso contra golpes («nunca chamamos no privado primeiro»).",
+   "precisa_do_responsavel": true,
+   "feito": "",
+   "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "EJA da Prefeitura do Rio 2027",
+   "tarefa": "Ver em matricula.rio e no site da SME do Rio se abriu a inscrição de alunos novos de 2027 na EJA (no ano passado de 14 a 16/01). Se sim, criar o resultado em «Terminar a escola» com as frases oficiais.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "SENAI Tocantins: vagas remanescentes 2027/1 (bolsas da gratuidade regimental)",
+   "tarefa": "O processo seletivo 2027/1 do SENAI Tocantins (cursos técnicos; 1.040 bolsas gratuitas da gratuidade regimental, matrícula por ordem, sem prova nem sorteio) teve matrículas de 19/10 a 19/11/2026 e aulas a 01/02/2027. Em janeiro de 2026 houve vagas remanescentes com bolsas. Procurar no site do SENAI Tocantins (FIETO) um edital de vagas remanescentes 2027/1; se houver, criar o curso com as frases do edital (gratuidade, critérios, cidades: Araguaína, Gurupi, Palmas, Taquaralto, Paraíso do Tocantins, Colinas, Xambioá, as que o edital disser). Achado na ronda de 29/11/2026 (notícia: conexaoto.com.br/2026/10/27/senai-tocantins-oferece-830-vagas-em-cursos-tecnicos).",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Trilhas de Futuro (MG): vagas remanescentes da 7.ª edição",
+   "tarefa": "A 7.ª edição do Trilhas de Futuro (cursos técnicos gratuitos do Governo de Minas, com ajuda de custo, em 181 municípios) fechou as inscrições a 10/11/2026; as matrículas são de 3 a 21/12/2026 e as aulas começam em abril de 2027. Na 6.ª edição abriram vagas remanescentes no site do programa (www.trilhasdefuturo.mg.gov.br). Ver se abriram vagas remanescentes e como se preenchem: entram as vagas por ordem de inscrição ou sorteio (I8/I9); ficam fora as que exigem prova. Se ainda não abriram, adiar uma semana (até 15/03/2027).",
+   "feito": "",
+   "notas": "2026-12-02: criado na cobertura de MG (Contagem, Ribeirão das Neves, Juiz de Fora e Uberlândia têm 0 ou 1 curso presencial).",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Qualifica Natal Turismo: turmas com inscrição aberta",
+   "tarefa": "A Prefeitura de Natal (Semtas, https://natal.rn.gov.br/semtas) anunciou 124 turmas gratuitas do Qualifica Natal Turismo até novembro de 2027. Ver no Chrome se há página oficial com turmas e inscrição aberta; criar os cursos que cumprirem as regras.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Guia «Ajuda para estudar»: página oficial do EDUTEC (RJ)",
+   "tarefa": "O EDUTEC do Governo do RJ (R$ 400 por mês e R$ 1.000 ao concluir, para alunos de cursos técnicos do Senai, Senac e Faetec com a Seeduc) ficou fora do guia porque só havia notícias. Procurar a página oficial ou o decreto no Diário Oficial (Seeduc RJ). Achando, acrescentar o Rio de Janeiro à seção «No seu estado» com essa fonte; e ver se as páginas dos cursos técnicos do Senac RJ e da Faetec já dizem a ajuda (coluna «Ajuda de custo ou transporte»).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-19: criado na conversa; decisão do responsável de tirar o RJ até haver prova oficial."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Seduc PI: matrícula 2027 na EJA e nos técnicos da rede estadual (29 cursos)",
+   "tarefa": "A matrícula pública abriu a 28/12/2026 (Edital SEDUC-PI GSE nº 34/2026), sem data de fim. No Chrome (o site recusa o GitHub): ver em https://seduc.pi.gov.br/editais se saiu prazo final ou edital novo e reler a Lista de Oferta (https://seduc.pi.gov.br/ofertas/ano/2027, 12 ofertas por página, parâmetro page, cerca de 448 páginas; cada oferta traz escola, vagas, município, modalidade, curso, turno, módulo e «PROCESSO SELETIVO»). Contar as turmas do «MODULO I» com vagas em «ENSINO MEDIO TECNICO EJA» e «ENSINO SUBSEQUENTE» e corrigir cidades, vagas e turnos de C-cbd90929 (EJA geral), dos 18 técnicos com EJA e dos 10 subsequentes (Entidade «Secretaria de Estado da Educação do Piauí (Seduc PI)»). Curso sem vagas em nenhuma cidade passa a «Encerrado». Repetir a 11/02/2027, no início das aulas.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "SEEDF (DF): cursos técnicos e de qualificação 2027, botão direto ao portal (M34)",
+   "tarefa": "As inscrições abrem a 11/01/2027 «pelo site oficial da SEEDF» (C-eba6f1e5). Achar a página de inscrição no site da SEEDF, pôr em «Página do curso» com o destino certo e tirar o curso de NOTICIA_SEM_PORTAL (auditar_site.py).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Varredura do Brasil: retomar o plano de cobertura (PLANO_COBERTURA.md, seção «Guardado para janeiro»)",
+   "tarefa": "Com as ofertas reabertas, seguir os 8 pontos da seção «Guardado para janeiro» de PLANO_COBERTURA.md: comparar estado/MATRIZ_COBERTURA.md com a fotografia de 27/12/2026; leitor do quadro de vagas da Faetec (FIC 2027.1) quando a vigia avisar; passar fontes de cartão geral a turma a turma (a começar pelo Senac RJ); rever as vigias de vigiar.py uma a uma; Senar de AL, AP, CE, DF, PB, RJ e RN e «Senar i»; confirmar CIEE Saber Virtual e a plataforma a distância do SEST SENAT nas páginas oficiais; ver IFNMG, UTFPR, Cefet, Instituto Proa e programas do DF; ver se o Senac MG passou a publicar a programação do PSG. Um estado ou fonte de cada vez, com teste da rotina e relatório curto.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-27: criado a pedido do responsável («deixa guardados os demais para fazermos em janeiro»)."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "EJA do ES e de MG 2027",
+   "tarefa": "Ver no site da Sedu ES se abriu a matrícula de novos alunos da EJA 2027 (em 2025 foi a partir de 13/01, presencial na escola) e preparar o resultado da EJA de MG (vagas remanescentes de 21/01 a 03/02/2027, frase oficial da SEE-MG).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: a EJA Profissional do ES (C-f5d81058) já está no site como «Por abrir» em 20/01/2027; falta a EJA comum do ES."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "UFPI: qualificação profissional 2027 (Teresina)",
+   "tarefa": "Em 2026 a UFPI abriu, de 26/01 a 06/02, 500 vagas em cursos gratuitos de qualificação em Teresina (Colégio Técnico de Teresina). Procurar o edital de 2027 no site oficial e criar os cursos pelas regras. Ver também se saiu nova etapa do Qualifica Turismo (pi.gov.br + Senac PI).",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)",
+   "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do HISTORICO.md).",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "SENAI Acre: cursos gratuitos novos para 2027 (Rio Branco e Cruzeiro do Sul)",
+   "tarefa": "Abrir https://senaiac.org.br/category/cursos/senai-hub-inovacao-e-tecnologia/, /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. Cada curso tem página com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO e «VALOR: GRATUIDADE»; a inscrição é presencial na unidade. A 13/12/2026 todos os cursos listados já tinham começado. Se houver cursos novos com início futuro, criá-los (um por curso e cidade, M8) e, se a página se mantiver estável, propor um leitor por código (as páginas abrem sem JavaScript; catalogada em fontes_navegador.json).",
+   "precisa_do_responsavel": false,
+   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Acre)."
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "EJA municipal 2027 em cidades com poucos cursos (T27)",
+   "tarefa": "Ver nos sites das prefeituras se abriu a matrícula de novos alunos da EJA 2027: Franca (SP; em 2026 foi até 09/02), Cotia (SP; a notícia de 28/07/2026 só valia para o 2.º semestre), Praia Grande (SP; a de julho fechou a 17/07/2026), Vitória da Conquista (BA; novos alunos da rede de 20 a 22/01/2027, confirmar se inclui a EJA), Corumbá (MS; a rematrícula fechou a 18/12/2026 e as vagas que sobram vão para novos estudantes), Várzea Grande (MT) e Olinda (PE).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
   },
   {
    "data": "2027-01-12",
@@ -730,52 +651,12 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
-   "data": "2027-01-18",
-   "titulo": "SENAI-RN: técnicos gratuitos de 2027",
-   "tarefa": "No ano passado, 851 vagas abriram a 26/01. Ver no Chrome se saiu o edital de 2027 e como escolhe os alunos (E3).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
-  },
-  {
    "data": "2027-01-12",
    "titulo": "UFAM Manaus: Oficina de Produção Audiovisual",
    "tarefa": "25 vagas, inscrições até 13/02/2027, aulas de 15/03 a 07/05, vista só em notícias (a página em ufam.edu.br é de 2024). Procurar a página oficial de 2027. Sem ela, fica fora (E6).",
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-21: criado pela tarefa diária."
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "IFSC Itajaí: Pescador Profissional Especializado (C-3a8bc716), decidir se entra",
-   "tarefa": "Prazo 04/02/2027. O curso escolhe por sorteio (11/02), mas depois há um teste físico eliminatório (nadar 25 metros sem limite de tempo e flutuar 10 minutos, 15/02, em Penha). Decidir se o teste físico conta como prova (E3). Edital: https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-retificacao-pdf",
-   "precisa_do_responsavel": true,
-   "feito": "2026-12-22: decisão do responsável: o teste físico eliminatório, sem classificação, não conta como prova (E3). Curso publicado com aviso do teste e frases do edital conferidas.",
-   "notas": "2026-12-21: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-11",
-   "titulo": "SEEDF (DF): cursos técnicos e de qualificação 2027, botão direto ao portal (M34)",
-   "tarefa": "As inscrições abrem a 11/01/2027 «pelo site oficial da SEEDF» (C-eba6f1e5). Achar a página de inscrição no site da SEEDF, pôr em «Página do curso» com o destino certo e tirar o curso de NOTICIA_SEM_PORTAL (auditar_site.py).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "EJA de Macapá: botão direto ao sistema Escola Pública (M34)",
-   "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: regra M34 (botão direto ao portal)."
-  },
-  {
-   "data": "2027-01-19",
-   "titulo": "Títulos das páginas de curso (M35): efeito no Google",
-   "tarefa": "No Search Console (só leitura), comparar 28 dias antes e depois de 22/12/2026: posição média, aparições e cliques das páginas de curso, sobretudo as que ganharam a cidade no título. Contar ao responsável; se piorou, rever o padrão com ele antes de mudar.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-22: padrão novo aplicado a pedido do responsável."
   },
   {
    "data": "2027-01-12",
@@ -786,44 +667,168 @@
    "notas": "2026-12-23: varredura nacional feita; 2 cursos (UEL, Cecierj)."
   },
   {
-   "data": "2027-01-07",
-   "titulo": "Aumento de alcance: portais locais, e-mails, influenciadores, grupos de apoio, canal do WhatsApp e Instagram",
-   "tarefa": "Decisão do responsável (23/12/2026): é tudo a mesma frente de aumento de alcance e fica junto, no mesmo dia (07/01/2027; ele pensou em antecipar para quando o uso do Claude renova, se disser «antecipa»). Tudo em rascunho: nada é enviado nem publicado sem o responsável (T28).\n(1) Portais locais: Pedido do responsável (22/12/2026), depois de ver visitas vindas de osaogoncalo.com.br. Varrer portais de notícias locais (jornais, rádios e sites de notícias da cidade) de cidades com até 100 mil habitantes onde o site tem cursos abertos, começando pelas que têm mais cursos. Para cada portal: nome, endereço, cidade, se já publica notícias de cursos gratuitos e o contato público (página de contato, e-mail ou WhatsApp de pauta). Entregar ao responsável uma planilha ou lista e um rascunho curto de mensagem por portal, com o link da página da cidade no site (ex.: cursos-gratuitos-<cidade>-<uf>.html). Só rascunhos: quem envia é o responsável. Notícias desses portais continuam sendo só pistas (F4).\n(2) E-mails e influenciadores: Decisão do responsável (19/12/2026): a divulgação por e-mail e a procura de influenciadores param no fim de ano e voltavam a 5/1/2027 (juntado a 07/01 a 23/12). Nesse dia: ver na aba Divulgação quem não respondeu aos envios de 12/12 e decidir se vale um lembrete curto, em rascunho (T28); retomar a lista de influenciadores. A Semas de Campina Grande (e-mail devolvido) fica de fora, por decisão do responsável.\n(3) Grupos e redes de apoio: Pedido do responsável (20/12/2026): em janeiro, contactar grupos, coletivos e instituições de acolhimento e orientação de pessoas em situação de risco e vulnerabilidade, como movimentos negros, organizações que atendem pessoas de baixa renda, coletivos e casas de acolhimento LGBTQIA+, redes de apoio e similares. Passos: (1) levantar entidades por estado, só com contato oficial publicado pela própria entidade (site, página oficial), e registrar na aba «Divulgação» da planilha, sem repetir quem já recebeu; (2) preparar rascunhos de e-mail ou mensagem com a página «Para quem encaminha», as fichas e os feeds RSS por estado e tema; (3) tudo fica em rascunho: nada é enviado sem o responsável. Respeitar «Não quer receber» e não pôr nomes de pessoas no repositório.\n(4) Canal do WhatsApp: Decisão do responsável (19/12/2026): começar em janeiro, quando a audiência voltar. Formato escolhido: canal do WhatsApp (seguidores ilimitados, números não aparecem), não comunidade. Passos: (1) o responsável cria o canal no celular (Atualizações › + › Criar canal; nome «Estudar de Graça», descrição curta, logo) e manda o link; (2) toda semana preparar o post com cursos novos e prazos acabando, links com ?de=canal, mostrar o texto e só publicar pelo WhatsApp Web no Chrome depois do «pode» dele, post a post; (3) link «Siga nosso canal no WhatsApp» no site, com a dica do sino, mostrando antes onde fica.\nFormato dos posts do canal (conversa de 23/12/2026): de 3 a 5 por semana, no máximo um por dia; um tema por post na primeira linha; 3 a 5 cursos com nome, onde, até quando e o link da página do curso; no fim o link da busca do estado. Sem emoji ou quase nenhum (decisão do responsável: «parece GenAI») e nenhuma palavra toda em maiúsculas.\n- Planejamento do canal (pedido do responsável, 23/12/2026, depois do plano do Instagram). Linha editorial igual à do Instagram e ajustada pelos mesmos sinais: segunda «Abriram esta semana», quarta um tema (área ou público), sexta «Terminam em breve»; no máximo um post por dia; uma vez por mês o aviso contra golpes e um explicativo (EJA, Encceja, pré-vestibular gratuito, Jovem Aprendiz) e as datas do ano. Formato: texto com 3 a 5 cursos (nome, onde, até quando, link da página do curso com ?de=canal) e, no fim, o link da busca do estado; a prévia do link já mostra a imagem do site, que gasta poucos dados; arte própria só de vez em quando. Alternar estados no texto, já que o canal é nacional; se crescer muito, pensar em canais por região. Fechar alguns posts com «Encaminhe para quem precisa», porque o canal cresce pelo encaminhamento.\n- Interesse das pessoas: visitas ao site com ?de=canal, reações por post e uma enquete por mês («Que tipo de curso você quer ver mais aqui?»); entra na revisão mensal da linha editorial.\n- Publicação: a API oficial não publica em canais e as ferramentas não oficiais violam as regras do WhatsApp; ficam de fora. Claude monta a semana e manda a prévia; com o OK do responsável, publica cada post no dia, pelo WhatsApp Web no navegador do computador dele, com a sessão já aberta (Claude não faz login). Se o computador estiver desligado, o post fica pronto no relatório para ele copiar e colar. Testar no celular, quando o canal existir, se o agendamento de mensagens do aplicativo funciona em canais; se funcionar, ele pode agendar a semana de uma vez.\n- Segurança: verificação em duas etapas no WhatsApp; nenhum outro admin por enquanto (o convite expõe o número de telefone); reações limitadas aos emojis padrão; descrição do canal com a frase «O Estudar de Graça nunca chama ninguém no privado primeiro, nunca cobra nada e nunca pede documentos. A inscrição é sempre feita no site oficial da instituição.» e o link do site; canal falso com o mesmo nome: denunciar no WhatsApp e avisar num post. Os seguidores não comentam no canal, então não há comentários a filtrar.\n- Divulgação do canal: link e QR code no site («Siga nosso canal no WhatsApp», com a dica do sino), na bio do Instagram, no último slide dos carrosséis e nas mensagens de divulgação aos portais e grupos de apoio.\n(5) Instagram e proteção contra golpes (conversa de 23/12/2026; o responsável pediu para considerar todas as medidas). Ordem: o Instagram só começa depois de o canal do WhatsApp estar rodando. Modelos das artes: artifact «Estudar de Graça – exemplos de posts e stories» (sem o friso de azulejos, que o responsável achou datado; sem emoji, sem palavras em maiúsculas).\n- Publicação: rotina no GitHub pela API oficial (Content Publishing): escolhe os cursos na planilha, gera as artes em JPEG a partir dos modelos, hospeda as imagens no site, escreve a legenda. Mantém a regra T28: monta a semana, manda a prévia e só publica depois do OK do responsável, salvo se ele liberar a publicação direta. Pendente a escolha dele: stories automáticos com «Link no perfil» (a API não põe adesivo de link) ou stories com adesivo postados por ele no celular.\n- Links: no post o link não é clicável; a bio leva à página do site com os cursos da semana; na legenda vai o endereço curto de cada curso, para copiar.\n- Respostas automáticas por mensagem (depois, quando chegarem comentários e mensagens): usar a mesma busca do site; responder só com até 3 links de cursos abertos do site, num molde fixo, com «confira os requisitos na página oficial»; nunca pedir nem guardar dados pessoais; para outros assuntos, resposta fixa de que só indica cursos; dentro da janela de 24 h da Meta; nunca puxar conversa. Precisa da liberação do responsável para este caso (T28) e de um resumo diário do que foi perguntado e respondido.\n- Comentários: o responsável liga «Palavras ocultas» (com lista própria) e, se preciso, «Limites». A rotina só esconde (nunca apaga) comentários ofensivos, golpes («me chama no direct», telefones, links suspeitos, cobrança de taxa) e dados pessoais expostos, e põe os escondidos no resumo diário. Também esconde ameaças, discurso de ódio e ataques a grupos; comentário de alguém que pareça em perigo ou em crise não é só escondido: vai destacado no topo do resumo para o responsável decidir. Apagar e bloquear ficam com o responsável.\n- Golpes em nome do projeto: frase fixa «O Estudar de Graça nunca chama ninguém no privado primeiro, nunca cobra nada e nunca pede documentos. A inscrição é sempre feita no site oficial da instituição.» na bio do Instagram, na descrição do canal do WhatsApp, num post fixado, de vez em quando no último slide dos carrosséis e na página Sobre do site, com a lista dos perfis oficiais (texto do site mostrado ao responsável antes de mudar). Perfil falso: denunciar no Instagram por falsidade e avisar os seguidores num post.\n- Conta (com o responsável): verificação em duas etapas desde o primeiro dia; opcional registrar uma ou duas variações óbvias do nome.\n- Selo Meta Verified para empresas (o responsável quer): exige tempo mínimo de conta comercial, atividade e dois fatores, por isso só depois de a conta postar por um tempo; no Brasil a assinatura é só pelo aplicativo; ver o preço na hora (em 2024 começava em R$ 53,90/mês); conferir que documento o aplicativo aceita se o projeto não tiver CNPJ. A compra é do responsável.\n- Stories com adesivo de link (decisão do responsável, 23/12/2026): carrossel e posts pela API; stories agendados por Claude uma vez por semana no Meta Business Suite (business.facebook.com), no navegador do computador do responsável, com a sessão dele já aberta (Claude não faz login), depois do OK na prévia. Precisa da conta ligada a uma Página do Facebook (o responsável cria). Testar com um story antes de virar rotina.\n- Linha editorial (pedido do responsável, 23/12/2026): Claude planeja e ajusta conforme o interesse manifestado pelas pessoas. Proposta inicial: segunda «Abriram esta semana», quarta um tema (área ou público: mulheres, jovens, 50+, PcD, EJA, informática, saúde etc.), sexta «Terminam em breve»; stories de um curso por dia; uma vez por mês o aviso contra golpes e um explicativo (EJA, Encceja, pré-vestibular gratuito, Jovem Aprendiz), além das datas do ano (Sisu, ProUni, Encceja); alternar estados para cobrir o país, não só capitais. Sinais de interesse: visitas ao site vindas de cada post (?de=instagram, ?de=canal), salvamentos, compartilhamentos e cliques nos stories (insights da API), cidades dos seguidores, perguntas nos comentários e mensagens, buscas sem resultado no site. Revisão mensal: mantém o que funciona, troca o tema mais fraco, relatório ao responsável; mudar as regras fixas (sem emoji, só o que a página diz, gratuidade comprovada) ou o Google Analytics exige o OK dele.\n- Respostas a comentários (decisão do responsável, 23/12/2026; libera este caso da regra T28): responder automaticamente só aos comentários que forem claramente perguntas sobre um tema ou uma região, com a página certa do site (cidade, estado ou tema), em molde fixo, a partir da busca do site e só com cursos abertos. Não responder a todos: elogios, conversas e o resto ficam sem resposta. Na dúvida, não responde e entra no resumo do fim do dia. A resposta é pública, no próprio comentário, com o endereço da página e «link na bio»; não mandar mensagem privada a quem comentou, para não contrariar o aviso contra golpes («nunca chamamos no privado primeiro»).",
-   "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": "2026-12-22: osaogoncalo.com.br trouxe 3 visitas no dia (São Gonçalo tem mais de 100 mil habitantes, mas mostrou o caminho)."
+   "data": "2027-01-16",
+   "titulo": "Rever as buscas sem resultado depois das mudanças de 19/12",
+   "tarefa": "No GA, evento busca_sem_resultado (cartões Termo da busca e Estado) de 20/12/2026 a 16/01/2027, comparado com 21/11 a 19/12/2026 (97 sem resultado em 277 buscas). Separar como a 19/12: filtro de estado ou on-line, abreviação ou erro de digitação, curso que falta. Só propor um motor de busca para o português (raiz das palavras, tolerância a erros) se os erros de palavra continuarem altos, e testado antes com as buscas reais (M26). Decisão do responsável, 19/12/2026: nada muda sem a opinião dele primeiro.",
+   "precisa_do_responsavel": false,
+   "feito": ""
   },
   {
-   "data": "2026-12-24",
-   "titulo": "IF Baiano Prosel 2027: criar os técnicos subsequentes EaD de Itaberaba, Teixeira de Freitas e Ibirataia/Gandu/Uruçuca",
-   "tarefa": "A notícia do IF Baiano de 22/12/2026 (https://ifbaiano.edu.br/portal/prosel-2027-inscricoes-abertas-para-mais-de-25-mil-vagas-em-cursos-tecnicos-subsequentes/) dá seleção por ordem de inscrição. Ler no Chrome as páginas https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/, https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-teixeira-de-freitas-dezembro-2026/ e https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/ e criar um curso por linha (curso e polo, M8), com a frase da LDB (F6). Pendência de origem: linha 236.",
+   "data": "2027-01-17",
+   "titulo": "Paulista (PE): EJA, segunda janela da pré-matrícula",
+   "tarefa": "A pré-matrícula de novos alunos reabre de 17 a 30/01/2027, só para vagas remanescentes, em matricula.paulista.pe.gov.br (notícia oficial em C-17de6bba). Confirmar e reabrir o curso com o prazo 30/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": "2026-12-24: criados 24 cursos, um por curso e polo (Publicado, inscrições até 08/01/2027): Edital 46/2026 (polos Iaçu e Milagres, 6), Edital 47/2026 (Alcobaça, Caravelas e Itanhém, 8) e Edital 15/2026 (Ibirataia e Gandu, 10); C-ca9473ad a C-2a59caff.",
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-18",
+   "titulo": "SENAI-RN: técnicos gratuitos de 2027",
+   "tarefa": "No ano passado, 851 vagas abriram a 26/01. Ver no Chrome se saiu o edital de 2027 e como escolhe os alunos (E3).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-19",
+   "titulo": "Títulos das páginas de curso (M35): efeito no Google",
+   "tarefa": "No Search Console (só leitura), comparar 28 dias antes e depois de 22/12/2026: posição média, aparições e cliques das páginas de curso, sobretudo as que ganharam a cidade no título. Contar ao responsável; se piorou, rever o padrão com ele antes de mudar.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-22: padrão novo aplicado a pedido do responsável."
+  },
+  {
+   "data": "2027-01-20",
+   "titulo": "Qualifica Paraná (SENAI PR, Escolas Móveis): 62 turmas com inscrições a partir de 27/01/2027",
+   "tarefa": "A lista pública (https://back-projetoseducacionais.azurewebsites.net/courses/details, lida pela página https://www.senaipr.org.br/qualifica-parana/) tinha a 12/12/2026 62 turmas em 30 cidades, com inscrições de 27/01/2027 a 05–18/03/2027. Ver se o leitor próprio já existe (pendência 163 de «Pendências para verificar»); se não existir, criar os cursos pela seção 7 do REGRAS.md (um por curso e cidade, M8), com «A página não diz como as vagas são preenchidas» em «O que falta confirmar» (I5).",
+   "precisa_do_responsavel": false,
+   "feito": "2026-12-12: feito numa conversa: 36 cursos criados (um por curso e cidade, Publicado, inscrições até 26/01/2027, decisão do responsável sobre o botão «Cadastre-se agora»). Falta o leitor diário (turmas novas chegam pelo vigia).",
+   "notas": "2026-12-12: criado pela tarefa diária (pendência 163, vigiar.py)."
+  },
+  {
+   "data": "2027-01-20",
+   "titulo": "Cetam (Amazonas): edital de cursos presenciais de qualificação em Manaus para 2027",
+   "tarefa": "Em 2026 o Edital 001/2026 (capital) teve inscrições de 28 a 30/01 em https://cursos.cetam.am.gov.br. Ver em https://www.cetam.am.gov.br/tudo-sobre-inscricoes/ se saiu o edital de 2027 e se o leitor cetam.py o apanha; se não apanhar, ver porquê.",
+   "precisa_do_responsavel": false,
+   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas)."
+  },
+  {
+   "data": "2027-01-26",
+   "titulo": "Cetam: primeiro edital de 2027 (Manaus)",
+   "tarefa": "Em 2026 o edital 001/2026 teve inscrições de 28 a 30/01. Conferir nos registos do noticias.yml a linha «Cetam: N editais na página; … recentes» e se apareceu um edital de 2027; confirmar que as turmas entraram «Por abrir»/«Aberto» (Origem «cetam») e aparecem no site. Se a página não abriu a partir do GitHub, usar o Chrome.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-26",
+   "titulo": "Senac GO: Edital PSG 001/2027 (Goiânia e interior)",
+   "tarefa": "O Senac GO não tem lista de vagas: as turmas do PSG só aparecem no edital anual em PDF (Edital PSG 001/2026 de 23/01/2026, mais 9 aditivos; o 9.º, de 20/10/2026, era de turmas exclusivas da Associação Nação Jovem), sem datas de inscrição por turma (ingresso por ordem de inscrição, na unidade). Ver em https://www.go.senac.br/programa-senac-de-gratuidade/ se saiu o Edital 001/2027 e decidir com o responsável como tratar turmas sem data de inscrição (criar à mão com «Por confirmar», ou escrever um leitor dos PDFs como o do Senac MS).",
+   "precisa_do_responsavel": true,
+   "feito": ""
+  },
+  {
+   "data": "2027-01-28",
+   "titulo": "Senac DF: vagas remanescentes do 1.º trimestre de 2027",
+   "tarefa": "O cronograma da oferta de bolsas do Senac DF (1.º trimestre de 2027) abre vagas remanescentes a 01/02/2027 (encontro preparatório a 18 e 23/02). As turmas da oferta ficaram «Encerrada» depois de 10/01. Ver em https://www.df.senac.br/programa-de-bolsas/ (no Chrome, com IP do Brasil) se há lista de vagas remanescentes e até quando se inscreve; se houver, reabrir as turmas com essa data ou dizer ao responsável.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-19: o cronograma novo (PDF V.7) passa o início da convocação para vagas remanescentes para 28/01/2027."
+  },
+  {
+   "data": "2027-02-01",
+   "titulo": "Seduc PI: Mulheres Mil",
+   "tarefa": "Em fevereiro costuma sair a chamada do Mulheres Mil da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome (recusa o GitHub) e, se houver chamada aberta, criar o curso.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-02-01",
+   "titulo": "Pronatec Empreender: editais 2027 dos institutos federais (cursos com auxílio financeiro)",
+   "tarefa": "Em 2026 o IFAL e o IFPA (Santarém) abriram em fevereiro editais do Pronatec Empreender com auxílio financeiro para transporte e alimentação, pago ao estudante. Procurar os editais de 2027 nos institutos federais (busca: «Pronatec Empreender edital 2027 auxílio financeiro») e criar os cursos que entram por ordem de inscrição ou sorteio, com a frase da ajuda.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-19: criado na conversa (ronda de programas com ajuda de custo). Exemplo de 2026: https://www2.ifal.edu.br/o-ifal/extensao/editais/arquivos/2026/EDITALIFAL2026DISCENTESPRONATEC.pdf"
+  },
+  {
+   "data": "2027-02-03",
+   "titulo": "EJA Profissional do ES: conferir se as escolas ainda aceitam matrículas",
+   "tarefa": "C-f5d81058 abre a 20/01/2027 (matrícula direto na escola) e não tem data de fim. Ver no site da Sedu se ainda há vagas depois do início das aulas (02/02/2027); se não houver frase que o diga, passar a Expirado.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-02-10",
+   "titulo": "Senac DF: oferta de bolsas do 2.º trimestre de 2027",
+   "tarefa": "A oferta muda de trimestre em trimestre (a do 2.º trimestre de 2026 saiu a 11/02/2026). O passo 3b lê o link «Ver as ofertas (PDF)» da página https://www.df.senac.br/programa-de-bolsas/ todos os dias; confirmar no registo do verificar.yml (linhas «Senac DF:») que a nova oferta foi lida (cronograma novo e turmas novas). Se o PDF mudou de formato e o leitor não achou turmas, abrir pendência.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-02-10",
+   "titulo": "Gerontologia e geriatria on-line do IPGG (SP): inscrições de 2027",
+   "tarefa": "Ver se abriu a edição de 2027 do curso gratuito de gerontologia e geriatria do Instituto Paulista de Geriatria e Gerontologia (100 horas, aulas ao vivo on-line, 1.000 vagas). Em 2026 as inscrições abriram em fevereiro e foram até 31/03, na página https://inscricaoeadses.saude.sp.gov.br/inscricao/gerontologiaegeriatria-2026. Conferir gratuidade, seleção, certificado e se aceita qualquer interessado. Responde às buscas sem resultado por «gerontologia».",
+   "precisa_do_responsavel": false,
+   "feito": "",
    "notas": ""
   },
   {
-   "data": "2026-12-26",
-   "titulo": "Qualifica SP Empreenda (SDE-SP): separar os 10 cursos on-line do cartão C-8423f120 (M8) e levar o botão ao portal (M34)",
-   "tarefa": "O cartão C-8423f120 (notícia da Agência SP de 18/12/2026, https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/) junta 10 cursos on-line ao vivo de 30 horas (inscrições até 03/01/2027, moradores de SP a partir de 16 anos). A 24/12 a modalidade foi corrigida para online. Ler no Chrome o portal www.qualificasp.sp.gov.br (sem entrar com conta) e, se mostrar os cursos e a inscrição, criar um curso por linha com a página de cada um (M8, M34) e pôr o cartão geral em Oculto. Data-limite: 03/01/2027.",
+   "data": "2027-02-15",
+   "titulo": "IFFar e IFC: vagas que sobraram nos técnicos 2027",
+   "tarefa": "Em fevereiro de 2026 o IF Farroupilha abriu um processo seletivo simplificado para as vagas que sobraram nos técnicos subsequentes (edital 027/2026, de 20 a 27/02). Ver em iffar.edu.br/editais se saiu o de 2027 e criar os cursos (conferir a forma de seleção). Ver também se o IFC abriu a «chamada espontânea» do edital 87/2026.",
    "precisa_do_responsavel": false,
-   "feito": "2026-12-27: o portal www.qualificasp.sp.gov.br mostra só o programa «Qualifica SP – Empreenda» com «Inscreva-se», sem a lista dos cursos; os 10 cursos foram criados um por linha a partir da notícia (C-5c826370, C-479ef08b, C-002d3c11, C-395b7ed8, C-cac25cc0, C-1c5678ac, C-c053bf89, C-c9f1c541, C-961e2a7f, C-7ede6416; Publicado), com o botão para o portal (M34); C-8423f120 ficou Oculto (M8).",
-   "notas": "2026-12-24: criado pela tarefa diária (pendência «curso presencial sem cidade», linha 240)."
+   "feito": ""
   },
   {
-   "data": "2026-12-28",
-   "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
-   "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
+   "data": "2027-02-15",
+   "titulo": "Guia «Ajuda para estudar»: Bolsa Estudo de Goiás em 2027?",
+   "tarefa": "A Lei nº 21.162/2021 de Goiás prevê o Bolsa Estudo só até dezembro de 2026. Ver em goias.gov.br/educacao se o programa continua em 2027 (lei ou decreto novo, valor e condições). Se continuar, acrescentar Goiás à seção «No seu estado» do guia (conteudo/guias_programas.json, id ajuda-para-estudar) com a fonte oficial; se não, nada a fazer.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json)."
+   "notas": "2026-12-19: criado na conversa; Goiás ficou fora da seção por falta de prova para 2027."
   },
   {
-   "data": "2027-01-11",
-   "titulo": "Varredura do Brasil: retomar o plano de cobertura (PLANO_COBERTURA.md, seção «Guardado para janeiro»)",
-   "tarefa": "Com as ofertas reabertas, seguir os 8 pontos da seção «Guardado para janeiro» de PLANO_COBERTURA.md: comparar estado/MATRIZ_COBERTURA.md com a fotografia de 27/12/2026; leitor do quadro de vagas da Faetec (FIC 2027.1) quando a vigia avisar; passar fontes de cartão geral a turma a turma (a começar pelo Senac RJ); rever as vigias de vigiar.py uma a uma; Senar de AL, AP, CE, DF, PB, RJ e RN e «Senar i»; confirmar CIEE Saber Virtual e a plataforma a distância do SEST SENAT nas páginas oficiais; ver IFNMG, UTFPR, Cefet, Instituto Proa e programas do DF; ver se o Senac MG passou a publicar a programação do PSG. Um estado ou fonte de cada vez, com teste da rotina e relatório curto.",
+   "data": "2027-02-24",
+   "titulo": "IFSC: vagas que sobraram nos cursos de qualificação e idiomas de 2027/1",
+   "tarefa": "Os editais 30 a 33/DEING/2027-1 fecham a 04/02/2027 e a lista de aprovados da espera sai a 23/02/2027. Ver em https://www.ifsc.edu.br/editais-com-inscricoes-abertas a ligação «Inscreva-se nas vagas remanescentes» e criar os cursos que ainda aceitem inscrição sem prova nem teste de nivelamento. Nessa altura ver também se saíram vagas remanescentes dos técnicos (editais 27 e 28, fechados a 12/01/2027).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-27: criado a pedido do responsável («deixa guardados os demais para fazermos em janeiro»)."
+   "notas": "2026-12-18: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-03-12",
+   "titulo": "Diadema: novas turmas da Fundação Florestan Fernandes (inscrições de 12/03 a 04/04/2027)",
+   "tarefa": "A notícia da Prefeitura de Diadema de 15/12/2026 diz que, depois do primeiro grupo, abrem de 12/3 a 4/4 as inscrições para novas turmas de Tranças, Extensão de Cílios, Auxiliar Administrativo, Agente de Portaria e Informática Básica. Conferir em https://florestan.org.br/ e atualizar as linhas desses cursos (datas, situação).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": ""
+  },
+  {
+   "data": "2027-04-06",
+   "titulo": "Senar e-Tec 2027/2: técnicos gratuitos (EaD e presenciais, quase todos os estados)",
+   "tarefa": "O processo 2027/1 fechou a 24/11/2026 (etec.senar.org.br/processo-seletivo). Quando abrir o 2027/2 (em 2026 abriu a 07/04), ler o edital: se a classificação for por ordem de inscrição, sorteio ou só critérios sociais (prioridade a produtores rurais e familiares), os cursos entram, um por polo (cidade); se houver notas, prova ou análise de histórico, ficam fora (E3). Registar a decisão no HISTORICO.md.",
+   "precisa_do_responsavel": false,
+   "feito": false
+  },
+  {
+   "data": "2027-04-20",
+   "titulo": "IFSP 2027/2: isenção da taxa (regra E12)",
+   "tarefa": "Ver em processoseletivo.ifsp.edu.br se saiu o edital dos técnicos concomitantes/subsequentes 2027/2. Se sim, conferir o prazo do pedido de isenção da taxa e quem tem direito; enquanto o prazo estiver aberto, publicar com o aviso da taxa e de como pedir a isenção.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-05-03",
+   "titulo": "Seduc PI: Mais Formação, Mais Renda",
+   "tarefa": "Em maio costuma sair a chamada do Mais Formação, Mais Renda da Seduc PI. Conferir https://seduc.pi.gov.br/editais no Chrome e, se houver chamada aberta, criar o curso.",
+   "precisa_do_responsavel": false,
+   "feito": ""
+  },
+  {
+   "data": "2027-05-17",
+   "titulo": "IFMS: cursos de idiomas EaD semipresencial, 2.º semestre de 2027 (Edital 080/2026)",
+   "tarefa": "O Edital 080/2026 do IFMS tem inscrições do 2.º semestre de 17/05 a 13/06/2027 (página: https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2 ; abre no Chrome sem VPN). Ver o quadro de cursos do 2.º semestre e criar os cursos Básico I por cidade (M8, M28), como os 20 de 13/12/2026; os do 1.º semestre já terão saído por prazo.",
+   "precisa_do_responsavel": false,
+   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Mato Grosso do Sul)."
   }
  ]
 }

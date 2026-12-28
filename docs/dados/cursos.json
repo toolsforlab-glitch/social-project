@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:01",
+ "atualizado": "2026-12-28T20:11",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -69974,8 +69974,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Caçador",
+     "municipio": "Caçador",
+     "site": "https://www.ifsc.edu.br/web/campus-cacador",
+     "bairro": "Champagnat",
+     "morada": "Avenida Fahdo Thomé, 3000",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-11-28",
    "inicio": "2027-02-16",
    "duracao": "",
@@ -352825,8 +352837,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Joinville",
+     "municipio": "Joinville",
+     "site": "https://www.ifsc.edu.br/web/campus-joinville",
+     "bairro": "Costa e Silva",
+     "morada": "Rua Pavão, 1377",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 semestres",
@@ -487996,8 +488020,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "160 horas",
@@ -488137,8 +488173,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -488209,8 +488257,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "160 horas",
@@ -488281,8 +488341,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Gaspar",
+     "municipio": "Gaspar",
+     "site": "https://www.ifsc.edu.br/web/campus-gaspar",
+     "bairro": "Bela Vista",
+     "morada": "Rua Adriano Kormann, 510",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "160 horas",
@@ -488352,8 +488424,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Carlos",
+     "municipio": "São Carlos",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-carlos",
+     "bairro": "Jardim Alvorada",
+     "morada": "Rua Aloísio Stoffel, 1271",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -488423,8 +488507,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Lages",
+     "municipio": "Lages",
+     "site": "https://www.ifsc.edu.br/web/campus-lages",
+     "bairro": "São Francisco",
+     "morada": "Rua Heitor Vila Lobos, 222",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "160 horas",
@@ -488992,8 +489088,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Gaspar",
+     "municipio": "Gaspar",
+     "site": "https://www.ifsc.edu.br/web/campus-gaspar",
+     "bairro": "Bela Vista",
+     "morada": "Rua Adriano Kormann, 510",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "90 horas",
@@ -489133,8 +489241,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Urupema",
+     "municipio": "Urupema",
+     "site": "https://www.ifsc.edu.br/web/campus-urupema",
+     "bairro": "Centro",
+     "morada": "Rua do Conhecimento, nº 82",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "80 horas",
@@ -489205,8 +489325,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Urupema",
+     "municipio": "Urupema",
+     "site": "https://www.ifsc.edu.br/web/campus-urupema",
+     "bairro": "Centro",
+     "morada": "Rua do Conhecimento, nº 82",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "60 horas",
@@ -489276,8 +489408,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Urupema",
+     "municipio": "Urupema",
+     "site": "https://www.ifsc.edu.br/web/campus-urupema",
+     "bairro": "Centro",
+     "morada": "Rua do Conhecimento, nº 82",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "60 horas",
@@ -489347,8 +489491,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Canoinhas",
+     "municipio": "Canoinhas",
+     "site": "https://www.ifsc.edu.br/web/campus-canoinhas",
+     "bairro": "Campo da Água Verde",
+     "morada": "Avenida Expedicionários, 2150",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -489560,8 +489716,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Garopaba",
+     "municipio": "Garopaba",
+     "site": "https://www.ifsc.edu.br/web/campus-garopaba",
+     "bairro": "Campo D’Una",
+     "morada": "Rua Maria Aparecida Barbosa, 153",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "80 horas",
@@ -489632,8 +489800,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Gaspar",
+     "municipio": "Gaspar",
+     "site": "https://www.ifsc.edu.br/web/campus-gaspar",
+     "bairro": "Bela Vista",
+     "morada": "Rua Adriano Kormann, 510",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "60 horas",
@@ -489774,8 +489954,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Carlos",
+     "municipio": "São Carlos",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-carlos",
+     "bairro": "Jardim Alvorada",
+     "morada": "Rua Aloísio Stoffel, 1271",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "160 horas",
@@ -489845,8 +490037,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -489916,8 +490120,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -489987,8 +490203,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Miguel do Oeste",
+     "municipio": "São Miguel do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-miguel-do-oeste",
+     "bairro": "São Luiz",
+     "morada": "Rua 22 de Abril, 2440",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "40 horas",
@@ -490058,8 +490286,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Urupema",
+     "municipio": "Urupema",
+     "site": "https://www.ifsc.edu.br/web/campus-urupema",
+     "bairro": "Centro",
+     "morada": "Rua do Conhecimento, nº 82",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "60 horas",
@@ -490130,8 +490370,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490202,8 +490454,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490274,8 +490538,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Araranguá",
+     "municipio": "Araranguá",
+     "site": "https://www.ifsc.edu.br/web/campus-ararangua",
+     "bairro": "Aeroporto",
+     "morada": "Avenida XV de Novembro, 61",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 semestres",
@@ -490346,8 +490622,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Caçador",
+     "municipio": "Caçador",
+     "site": "https://www.ifsc.edu.br/web/campus-cacador",
+     "bairro": "Champagnat",
+     "morada": "Avenida Fahdo Thomé, 3000",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "2 semestres",
@@ -490418,8 +490706,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Chapecó",
+     "municipio": "Chapecó",
+     "site": "https://www.ifsc.edu.br/web/campus-chapeco",
+     "bairro": "Seminário",
+     "morada": "Av. Nereu Ramos, 3450D",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490490,8 +490790,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Chapecó",
+     "municipio": "Chapecó",
+     "site": "https://www.ifsc.edu.br/web/campus-chapeco",
+     "bairro": "Seminário",
+     "morada": "Av. Nereu Ramos, 3450D",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490562,8 +490874,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Chapecó",
+     "municipio": "Chapecó",
+     "site": "https://www.ifsc.edu.br/web/campus-chapeco",
+     "bairro": "Seminário",
+     "morada": "Av. Nereu Ramos, 3450D",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 semestres",
@@ -490634,8 +490958,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Criciúma",
+     "municipio": "Criciúma",
+     "site": "https://www.ifsc.edu.br/web/campus-criciuma",
+     "bairro": "Vila Rica",
+     "morada": "Rodovia SC 443, nº 845",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490706,8 +491042,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Criciúma",
+     "municipio": "Criciúma",
+     "site": "https://www.ifsc.edu.br/web/campus-criciuma",
+     "bairro": "Vila Rica",
+     "morada": "Rodovia SC 443, nº 845",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490848,8 +491196,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Lages",
+     "municipio": "Lages",
+     "site": "https://www.ifsc.edu.br/web/campus-lages",
+     "bairro": "São Francisco",
+     "morada": "Rua Heitor Vila Lobos, 222",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "2 semestres",
@@ -490920,8 +491280,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Lages",
+     "municipio": "Lages",
+     "site": "https://www.ifsc.edu.br/web/campus-lages",
+     "bairro": "São Francisco",
+     "morada": "Rua Heitor Vila Lobos, 222",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -490992,8 +491364,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Lages",
+     "municipio": "Lages",
+     "site": "https://www.ifsc.edu.br/web/campus-lages",
+     "bairro": "São Francisco",
+     "morada": "Rua Heitor Vila Lobos, 222",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -491064,8 +491448,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -491136,8 +491532,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -491208,8 +491616,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "4 semestres",
@@ -491280,8 +491700,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus São Lourenço do Oeste",
+     "municipio": "São Lourenço do Oeste",
+     "site": "https://www.ifsc.edu.br/web/campus-sao-lourenco-do-oeste",
+     "bairro": "Progresso",
+     "morada": "Rua Aderbal Ramos da Silva, 486",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "2 semestres",
@@ -520940,8 +521372,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "Depois do sorteio há um teste físico eliminatório: nadar 25 metros (sem limite de tempo) e ficar 10 minutos flutuando sem ajuda, no dia 15/02/2027, às 14h, em Penha (SC). Quem não passar no teste perde a vaga.",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Itajaí",
+     "municipio": "Itajaí",
+     "site": "https://www.ifsc.edu.br/web/campus-itajai",
+     "bairro": "Ressacada",
+     "morada": "Av. Abrahão João Francisco, 3899",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "770 horas",

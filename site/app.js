@@ -3600,6 +3600,11 @@
       if (a && a.classList.contains("botao") && curso) {
         medirLink(ev, a, "abrir_inscricao", { curso: nomeCurso, destino: destA }); return;
       }
+      // qualquer outro link para fora do site (28/12/2026, pedido do responsável: cliques para fora bem especificados).
+      // Antes só entravam no «click» automático do GA, que não diz que link era nem deixa separar por destino.
+      if (a && destA && destA !== location.hostname && /^https?:/i.test(a.href)) {
+        medirLink(ev, a, "abrir_outro_link", { destino: destA, texto: a.textContent.trim().slice(0, 60), curso: nomeCurso }); return;
+      }
       // os botões da página «Para quem encaminha» (imprimir, WhatsApp, link, ficha) são medidos em encaminhar(),
       // no evento «encaminhar_botao», com o município e o estado
     });

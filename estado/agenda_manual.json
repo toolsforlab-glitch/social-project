@@ -833,6 +833,11 @@
    "feito": false
   },
   {
+   "data": "2027-04-12",
+   "titulo": "Reler no Chrome a página «Contatos» do SENAI DF (endereço das quatro escolas)",
+   "tarefa": "A página https://www.sistemafibra.org.br/senai/institucional/contatos recusa o GitHub; os endereços das escolas do SENAI DF (unidades O-0071 a O-0074) valem pela cópia em estado/navegador/paginas/senai_df_contatos.txt, que expira 120 dias depois de 28/12/2026 (regra M39). Abrir a página no Chrome, gravar o texto de novo no mesmo ficheiro com a data nova na 1.ª linha («#LIDO|AAAA-MM-DD|endereço») e rodar verificar_organizacoes.py."
+  },
+  {
    "data": "2027-04-20",
    "titulo": "IFSP 2027/2: isenção da taxa (regra E12)",
    "tarefa": "Ver em processoseletivo.ifsp.edu.br se saiu o edital dos técnicos concomitantes/subsequentes 2027/2. Se sim, conferir o prazo do pedido de isenção da taxa e quem tem direito; enquanto o prazo estiver aberto, publicar com o aviso da taxa e de como pedir a isenção.",

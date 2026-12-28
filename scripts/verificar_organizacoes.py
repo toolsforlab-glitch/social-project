@@ -14,6 +14,7 @@ Regras (ver também o separador "Como usar"):
 - Uma unidade Nova é publicada sozinha quando a morada está comprovada na página oficial, não tinha
   "Mudança a rever" marcada e nenhum dado desapareceu. No site só aparecem os campos comprovados.
 """
+import datetime
 import os
 import re
 import sys
@@ -32,13 +33,39 @@ def fontes(r):
     return re.findall(r"https?://[^\s|,]+", r.get("Fonte") or "")
 
 
+PAGINAS_CHROME = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "navegador", "paginas")
+MAX_DIAS_CHROME = 120
+
+
+def copia_do_chrome(url):
+    """Texto de uma página oficial que recusa o GitHub, lida no Chrome e guardada em estado/navegador/paginas/
+    (1.ª linha «#LIDO|AAAA-MM-DD|endereço»; regra M39, 28/12/2026). Só vale até MAX_DIAS_CHROME dias: depois disso a
+    fonte volta a contar como falha, e a unidade vai para rever, até alguém reler a página no Chrome."""
+    if not os.path.isdir(PAGINAS_CHROME):
+        return ""
+    for nome in sorted(os.listdir(PAGINAS_CHROME)):
+        with open(os.path.join(PAGINAS_CHROME, nome), encoding="utf-8") as f:
+            cab, _, corpo = f.read().partition("\n")
+        p = cab.split("|")
+        if len(p) >= 3 and p[0] == "#LIDO" and p[2].strip().rstrip("/") == url.rstrip("/"):
+            dias = (datetime.date.fromisoformat(hoje_iso()) - datetime.date.fromisoformat(p[1])).days
+            if dias <= MAX_DIAS_CHROME:
+                return corpo
+            print(f"  ! cópia do Chrome de {url} tem {dias} dias: reler a página no Chrome.")
+    return ""
+
+
 def ler_fontes(urls):
     textos, falhas = [], []
     for u in urls:
         try:
             textos.append(texto_de_html(baixar(u, timeout=30)))
         except Exception as e:  # noqa: BLE001
-            falhas.append(f"{u} ({type(e).__name__})")
+            copia = copia_do_chrome(u)
+            if copia:
+                textos.append(copia)
+            else:
+                falhas.append(f"{u} ({type(e).__name__})")
     return textos, falhas
 
 

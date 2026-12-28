@@ -470,6 +470,13 @@ def data_br_curta(iso):
         return "hoje"
 
 
+# Sinais que chegam partidos de páginas antigas (Windows-1252 lido como Latin-1): no site apareciam como um
+# quadradinho no meio do texto (28/12/2026, Senar RS). Trocam-se pelo sinal certo; os outros sinais de controle saem.
+_SINAIS_PARTIDOS = {0x95: "•", 0x96: "–", 0x97: "–", 0x91: "‘", 0x92: "’", 0x93: "“", 0x94: "”", 0x85: "…",
+                    **{c: None for c in list(range(0, 9)) + [11, 12] + list(range(14, 32)) + [0x7f]
+                       + [c for c in range(0x80, 0xa0) if c not in (0x85, 0x91, 0x92, 0x93, 0x94, 0x95, 0x96, 0x97)]}}
+
+
 def gravar_resumo_busca(cursos, atualizado):
     """Números da entrada da busca (1/12/2026, pedido do responsável): quem abre a busca sem nada escolhido vê os
     passos e estes números, e a lista completa (cursos-web.json, vários MB) só é baixada quando a pessoa escolhe
@@ -858,6 +865,7 @@ def exportar_dados(base, cfg, atualizado=None):
     # (paginas_cursos.gerar; 15/12/2026, técnicos do SENAI MA com seleção por histórico continuavam com inscrições abertas)
     cfg["_cursos_ocultos"] = set()
     for r in base.tabela("Cursos"):
+        r = {k: (v.translate(_SINAIS_PARTIDOS) if isinstance(v, str) else v) for k, v in r.items()}
         if (r.get("Estado") or "").strip() == "Oculto" and r.get("ID"):
             cfg["_cursos_ocultos"].add(r["ID"].strip())
         if (visivel(r.get("Estado"), cfg) and (r.get("Situação das inscrições") or "").strip() != "Encerrado"

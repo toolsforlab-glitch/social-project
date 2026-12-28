@@ -1,94 +1,9 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-28",
  "ensaio": false,
  "contagem": {
   "novo": 0,
-  "tambem": 10
+  "tambem": 0
  },
- "cursos": [
-  {
-   "id": "C-5c826370",
-   "titulo": "Empreendedorismo em Estética e Beleza",
-   "assunto": "Beleza e estética",
-   "Assunto também": "Empreendedorismo e pequenos negócios"
-  },
-  {
-   "id": "C-479ef08b",
-   "titulo": "Empreendedorismo e Marketing de Bairro",
-   "assunto": "Vendas, atendimento e comércio",
-   "Assunto também": "Empreendedorismo e pequenos negócios"
-  },
-  {
-   "id": "C-002d3c11",
-   "titulo": "Controle de Caixa Simplificado",
-   "assunto": "Empreendedorismo e pequenos negócios",
-   "Assunto também": "Finanças, contabilidade e crédito"
-  },
-  {
-   "id": "C-395b7ed8",
-   "titulo": "Gestão de Estoque",
-   "assunto": "Logística e estoque",
-   "Assunto também": "Administração e escritório"
-  },
-  {
-   "id": "C-cac25cc0",
-   "titulo": "Atendimento ao Cliente e Fidelização",
-   "assunto": "Vendas, atendimento e comércio",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-1c5678ac",
-   "titulo": "Como Entrar em Marketplaces",
-   "assunto": "Vendas, atendimento e comércio",
-   "Assunto também": "Informática básica e escritório digital"
-  },
-  {
-   "id": "C-c053bf89",
-   "titulo": "Como Vender pelo WhatsApp",
-   "assunto": "Vendas, atendimento e comércio",
-   "Assunto também": "Informática básica e escritório digital"
-  },
-  {
-   "id": "C-c9f1c541",
-   "titulo": "Formalização: MEI na Prática",
-   "assunto": "Empreendedorismo e pequenos negócios",
-   "Assunto também": "Administração e escritório"
-  },
-  {
-   "id": "C-961e2a7f",
-   "titulo": "Gestão de Custos e Precificação",
-   "assunto": "Empreendedorismo e pequenos negócios",
-   "Assunto também": "Finanças, contabilidade e crédito"
-  },
-  {
-   "id": "C-7ede6416",
-   "titulo": "Modelo de Negócio Simplificado (Canvas)",
-   "assunto": "Empreendedorismo e pequenos negócios",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-881affc2",
-   "titulo": "Inversores",
-   "assunto": "Eletrônica e automação",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-b58a2d88",
-   "titulo": "Mundo do Trabalho: letramento digital",
-   "assunto": "Informática básica e escritório digital",
-   "Assunto também": "Educação e trabalho social"
-  },
-  {
-   "id": "C-d7f85ac1",
-   "titulo": "Desenvolvimento de Equipes",
-   "assunto": "Recursos humanos",
-   "Assunto também": "Administração e escritório"
-  },
-  {
-   "id": "C-d9aceeec",
-   "titulo": "Excelência no Atendimento",
-   "assunto": "Vendas, atendimento e comércio",
-   "Assunto também": "—"
-  }
- ]
+ "cursos": []
 }

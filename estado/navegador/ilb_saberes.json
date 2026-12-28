@@ -1,6 +1,6 @@
 {
- "_sobre": "Cópia do que a plataforma Saberes (ILB, Senado Federal) mostra, lida no Chrome do responsável, porque o site não abre a partir do GitHub (esgota o tempo). moodle_abertos.py usa esta cópia quando a leitura direta falha. Para atualizar: abrir saberes.senado.leg.br, conferir as três frases das Perguntas Frequentes, a oferta com «Matrículas Abertas» e o Sumário de cada curso, e regravar este arquivo com a data.",
- "lido_em": "2026-12-27",
+ "_sobre": "Cópia do que a plataforma Saberes (ILB, Senado Federal) mostra, lida no Chrome do responsável pelo extrator scripts/navegador/ilb_saberes.js (tarefa semanal do Chrome). moodle_abertos.py usa esta cópia quando a leitura direta a partir do GitHub falha.",
+ "lido_em": "2026-12-28",
  "frase_gratuito": true,
  "frase_publico": true,
  "frase_certificado": true,
@@ -56,7 +56,7 @@
      "nome": "Dialogando sobre a Lei Maria da Penha - Turma 2",
      "horas": "60",
      "prazo": "mínima de 15 dias e máxima de 60 dias",
-     "objetivo": "Geral Contribuir para a redução da cultura da violência doméstica e familiar que atinge as mulheres, por meio do estudo, reflexão e diálogo sobre a Lei Maria da Penha, uma das principais ferramentas legislativas de atuação na assistência, prevenção e erradicação desse fenômeno social complexo e multifacetado que subtrai os direitos das mulheres a uma vida plena e sem violência."
+     "objetivo": "Contribuir para a redução da cultura da violência doméstica e familiar que atinge as mulheres, por meio do estudo, reflexão e diálogo sobre a Lei Maria da Penha, uma das principais ferramentas legislativas de atuação na assistência, prevenção e erradicação desse fenômeno social complexo e multifacetado que subtrai os direitos das mulheres a uma vida plena e sem violência."
     },
     {
      "id": "3561",

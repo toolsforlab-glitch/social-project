@@ -228,6 +228,7 @@ jobs:
         run: |
           (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-writer-nogui antiword tesseract-ocr tesseract-ocr-por poppler-utils) > /dev/null 2>&1 || echo "conversores de Word/OCR não instalados"
           cd scripts && SENAC_MA_DIAGNOSTICO=/tmp/senac_ma python3 senac_ma.py
+          python3 senai_am_requisitos.py || echo "senai_am_requisitos.py falhou; segue"
 
 
       - name: Editais do Cetam (Amazonas; tabela lida por código, sem Claude)

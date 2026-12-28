@@ -38,7 +38,7 @@ TEC = re.compile(r"banco de dados|desenvolvedor|python|cloud|ciberné|hacker|lin
                  r"computadores", re.I)
 DIG = re.compile(r"computador com ia|photoshop|indesign|illustrator|adobe", re.I)
 NEG = re.compile(r"^gestão|produtividade|comprador|recursos humanos|metodologias", re.I)
-CAMPOS = ["Descrição", "Cidade", "Onde se inscrever", "Modalidade", "Turno", "Duração", "Idade mínima", "Escolaridade mínima", "Necessidades"]
+CAMPOS = ["Descrição", "Requisitos", "Cidade", "Onde se inscrever", "Modalidade", "Turno", "Duração", "Idade mínima", "Escolaridade mínima", "Necessidades"]
 
 
 def lista_e(xs):
@@ -106,11 +106,13 @@ def campos(c):
     tipo = "qualificação profissional" if c["tipo"].startswith("Qualifica") else "aperfeiçoamento profissional"
     texto = (f"Curso gratuito de {tipo} do SENAI DF para pessoas de baixa renda (Gratuidade Regimental, Edital 01/2027)"
              + (f", com {' ou '.join(cargas)} horas-aula" if cargas else "") + f". {desc} Turmas: {turmas_txt}."
-             + (" Nas turmas on-line, as aulas são pela internet, mas a matrícula é feita na escola do SENAI." if online else "")
-             + (f" Requisitos do curso, segundo o SENAI: {req}" if req else ""))
+             + (" Nas turmas on-line, as aulas são pela internet, mas a matrícula é feita na escola do SENAI." if online else ""))
+    # 28/12/2026: os requisitos de cada curso, como a lista do SENAI DF os escreve, vão para «Requisitos» (um por linha),
+    # em vez da frase geral «variam por curso» e de uma repetição no fim da descrição; assim a busca lê a escolaridade
+    reqs = REQUISITOS.split("\n")[0] + "".join("\n" + x.strip().rstrip(".") for x in re.split(r";|\.\s+(?=[A-ZÀ-Ú])", req) if x.strip()) if req else REQUISITOS
     nec = ["profissao", "emprego"] + (["tecnologia"] if TEC.search(nome) else []) + (["digital"] if DIG.search(nome) else []) \
         + (["negocio"] if NEG.search(nome) else [])
-    return {"Título": nome + SUFIXO, "Descrição": texto[:1500], "Cidade": lista_e(escolas),
+    return {"Título": nome + SUFIXO, "Descrição": texto[:1500], "Requisitos": reqs, "Cidade": lista_e(escolas),
             "Modalidade": "misto" if online else "presencial", "Turno": ", ".join(turnos),
             "Duração": f"{' ou '.join(cargas)} horas-aula" if cargas else "", "Idade mínima": idade(req),
             "Escolaridade mínima": escolaridade(req), "Necessidades": ", ".join(nec)}
@@ -184,7 +186,7 @@ def main():
             d[k] = ""
         d.update(f)
         d.update({"ID": ident, "Estado": "Publicado", "Primeiro visto": hoje, "Última verificação": hoje,
-                  "Destino do link": f"lista | procurar: «{c['nome']}»", "Requisitos": REQUISITOS, "Evidência": ev,
+                  "Destino do link": f"lista | procurar: «{c['nome']}»", "Evidência": ev,
                   "Origem da descrição": "Resumo",
                   "Notas": f"{hoje}: criado por senai_df_navegador.py a partir da lista do SENAI DF lida no Chrome; campos "
                            f"comuns copiados de {modelo['ID']}."})

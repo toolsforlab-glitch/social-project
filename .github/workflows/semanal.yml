@@ -127,6 +127,7 @@ jobs:
         run: |
           (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-writer-nogui antiword tesseract-ocr tesseract-ocr-por poppler-utils) > /dev/null 2>&1 || echo "conversores de Word não instalados"
           cd scripts && python3 senac_ma.py
+          python3 senai_am_requisitos.py || echo "senai_am_requisitos.py falhou; segue"
 
       - name: Links de apostas escondidos nos sites dos cursos (vigia, só abre pendências)
         if: ${{ always() }}

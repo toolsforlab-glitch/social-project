@@ -64,6 +64,7 @@ _PISO = re.compile(
     r"(?:(?:ter\s+)?conclu[íi]do(?:\s+o\s+ensino\s+m[ée]dio)?\s*,?\s*ou\s*,?\s*)?(?:deve\s*,?\s*)?(?:estar\s*,?\s*)?"
     r"(?:(?:pelo menos|no m[íi]nimo)\s*,?\s*(?:deve\s+)?(?:estar\s+)?cursando|cursando\s*,?\s*(?:pelo menos|no m[íi]nimo))\s*,?\s*"
     r"(?P<alvo>[^.;()]*)")
+_MINIMO = re.compile(r"(?:pelo menos|no m[íi]nimo)\s*,?\s*(?:o\s+)?ensino\s+(m[ée]dio|fundamental\s+(?:2|ii))\s+incompleto")
 _ORD = {"1": 1, "primeiro": 1, "2": 2, "segundo": 2, "3": 3, "terceiro": 3, "último": 3, "ultimo": 3}
 
 
@@ -93,6 +94,18 @@ def escolaridade(texto):
     t = re.sub(r"\b(n[ãa]o|sem)\s+(ter\s+|tenha[m]?\s+|possuir\s+|possua[m]?\s+)?(conclu[íi]do|concluiu|conclu[íi]ram|terminado|terminou|completado|completou)"
                r"\b[^;,.]*?(fundamental|m[ée]dio|superior)(\s+(completo|incompleto))?", " ", t)
     t = re.sub(r"\bn[ãa]o\s+(alfabetizad[oa]s?|sabe[m]?\s+ler)", " ", t)
+    # 28/12/2026 (aprovado pelo responsável, testado na base inteira):
+    # «idade igual ou superior a 18 anos» fala de idade, não de ensino superior (Senar EAD caía em «confira»)
+    t = re.sub(r"\bsuperior(?:es)?\s+a\s+\d+", " ", t)
+    # «ter concluído o Nível Fundamental» (SENAI São Paulo) é o mesmo que «ensino fundamental»
+    t = re.sub(r"\bn[íi]vel\s+(fundamental|m[ée]dio)\b", r"ensino \1", t)
+    # «ter, pelo menos, o ensino médio incompleto» (Senac São Paulo): piso claro, como o «pelo menos cursando» de 7/12.
+    # Médio incompleto = terminou o fundamental (4); fundamental 2 incompleto = terminou o 5.º ano (2). O fundamental 1
+    # incompleto e o «fundamental incompleto» sem número continuam «confira».
+    m = _MINIMO.search(t)
+    if m and not _PISO.search(t):
+        resto = _MINIMO.sub(" ; ", t)
+        return (4 if m.group(1).startswith("m") else 2) if escolaridade(resto) is None else "confira"
     pisos = []
     for m in list(_PISO.finditer(t)):
         nivel = _piso(m.group("alvo"), t[:m.start()])

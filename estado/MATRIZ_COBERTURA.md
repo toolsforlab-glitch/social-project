@@ -12,7 +12,7 @@ Só cursos presenciais com inscrições abertas (os on-line valem para todo o Br
 |---|---|
 | Estados com pelo menos um curso | 27 de 27 |
 | Municípios com pelo menos um curso | 1.249 de 5.570 (22,4%) (+205 desde 27/12) |
-| Municípios com três cursos ou mais | 409 (+21 desde 27/12) |
+| Municípios com três cursos ou mais | 408 (+20 desde 27/12) |
 | População em município com pelo menos um curso | pelo menos 45,6% (0,0 pontos desde 27/12) |
 | População em município com três cursos ou mais | pelo menos 33,8% (+0,1 pontos desde 27/12) |
 
@@ -42,14 +42,14 @@ A população é um mínimo: conta só os 300 maiores municípios, dos quais 188
 | PI | 3,3 | 47 | 1,4 | 1 | 0 | 0 | 29 | 0 | 16 | 1 | 25 | +29 |
 | AC | 0,8 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 17 | 0 |
 | AP | 0,7 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 15 | 0 |
-| SC | 7,6 | 152 | 2,0 | 26 | 0 | 80 | 0 | 1 | 44 | 1 | 15 | 0 |
 | DF | 2,8 | 162 | 5,8 | 70 | 80 | 0 | 0 | 0 | 11 | 1 | 0 | 0 |
 | PA | 8,1 | 340 | 4,2 | 17 | 91 | 0 | 228 | 0 | 2 | 2 | 0 | 0 |
 | PR | 11,4 | 266 | 2,3 | 138 | 36 | 83 | 1 | 2 | 3 | 3 | 0 | 0 |
 | RR | 0,6 | 45 | 7,1 | 44 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| SC | 7,6 | 173 | 2,3 | 47 | 0 | 80 | 0 | 1 | 44 | 1 | 0 | +21 |
 | SE | 2,2 | 81 | 3,7 | 74 | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | TO | 1,5 | 49 | 3,2 | 46 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 
-Total: 2.292 fichas presenciais; faltam cerca de 2.528 para todos os estados chegarem ao alvo.
+Total: 2.313 fichas presenciais; faltam cerca de 2.513 para todos os estados chegarem ao alvo.
 
 O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.

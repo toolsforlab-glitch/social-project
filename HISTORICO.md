@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
 - Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
 - SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
 - Revisão das vigias (27/12/2026)
@@ -65,6 +66,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+
+## Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
+
+Pedidos do responsável (pontas 2 e 3 da revisão). (1) O cartão C-b1198bf3 vinha de uma notícia do IFB com vários cursos (M8, M34). Lidas no Chrome a página do Campus Ceilândia e a Chamada Pública 6/2026 (PDF; texto com letras espaçadas, lido sem os espaços): «Os cursos oferecidos neste edital são gratuitos e não há cobrança de taxa de inscrição…» (item 2.2) e vagas por ordem de inscrição (itens 2.3 e 6.2). Criados 6 cursos, um por linha: Mercado Financeiro e de Capitais (a distância) e Iniciação Musical para Jovens e Adultos (abertos até 15/01/2027, por formulário); PlateadosTech+, Canto de Coral, Letramento em Libras II e III, para pessoas idosas («Por abrir», inscrição presencial a 11 e 12/01/2027). Libras básico I e Macroeconomia do Investimento ficaram fora: os formulários já estavam fechados. Falta separar Planaltina (Libras) e Gama (técnico integrado): pendência aberta; o cartão geral fica visível até lá. (2) `paginas.py`: destino dos links de turma do Senac Roraima (página do edital, uma linha por turma) e do SENAI Maranhão (página do edital na FIEMA), que davam o aviso «fontes sem destino conhecido».
 
 ## Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
 

@@ -150,6 +150,8 @@ def item_html(c, hoje, onde, cidades):
     cert = c.get("certificado")
     if cert == "gratuito":
         factos.append("Certificado gratuito")
+    elif cert == "sim":
+        factos.append("Dá certificado")
     elif cert == "sem certificado":
         factos.append("Sem certificado")
     if c.get("exclusivo_para"):

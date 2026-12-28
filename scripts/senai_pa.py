@@ -25,7 +25,7 @@ import re
 import sys
 import urllib.parse
 
-from base import (HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, hoje_iso,
+from base import (DESCRICAO_PAGINA, HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, hoje_iso,
                   registar_pendencia, registo_historico, texto_de_html)
 from comum import baixar
 from turmas import necessidades
@@ -63,6 +63,31 @@ def nome_e_turno(rotulo):
     return (m.group(1).strip(" -–"), m.group(2).strip()) if m else (r, "")
 
 
+_PARADAS = {"a", "o", "e", "de", "da", "do", "das", "dos", "para", "em", "na", "no", "com"}
+
+
+def _chave_nome(nome):
+    """Nome do curso sem acentos, pontuação e palavras de ligação, para casar a página da unidade com o edital
+    («Governaça, Social e Ambiental para a Sustentabilidade» = «Governança Social e Ambiental para Sustentabilidade»)."""
+    return " ".join(p for p in re.sub(r"[^a-z0-9]+", " ", sem_acentos(nome)).split() if p not in _PARADAS)
+
+
+def perfis_do_edital(texto):
+    """«Curso: X Modalidade: Y Perfil Profissional: Z», um bloco por curso no fim do edital unificado. Devolve
+    {chave do nome: (texto do perfil, frase exata)}. É a descrição do curso (28/12/2026, ronda do que falta nos cursos,
+    com OK do responsável): o texto da fonte, sem reescrita. Um perfil fora do tamanho esperado fica de fora."""
+    perfis = {}
+    t = re.sub(r"===\s*p[áa]gina\s*\d+\s*===", " ", texto or "")
+    t = re.sub(r"\s+", " ", t)
+    for m in re.finditer(r"Curso\s*:\s*(.+?)\s*Modalidade\s*:\s*(.+?)\s*Perfil\s*Profissional\s*:\s*(.+?)(?=\s*Curso\s*:|$)", t):
+        perfil = m.group(3).strip()
+        # o último bloco vem colado ao fim do edital («… meio ambiente. 7 . DAS DISPOSIÇÕES…»): corta-se aí
+        perfil = re.split(r"(?<=\.)\s+\d+\s*\.\s*\d*\s*[A-ZÁÉÍÓÚÇ]", perfil, maxsplit=1)[0].strip()
+        if 40 <= len(perfil) <= 700 and perfil.endswith("."):
+            perfis.setdefault(_chave_nome(m.group(1)), perfil)
+    return perfis
+
+
 def chave_curso(titulo, cidade):
     return "C-" + hashlib.sha1(f"senaipa|{sem_acentos(titulo)}|{sem_acentos(cidade)}".encode()).hexdigest()[:8]
 
@@ -96,11 +121,13 @@ def main():
         fiepa_ok = citacao_valida(FRASE_FIEPA, texto_de_html(baixar(FIEPA, timeout=60)))
     except Exception:  # noqa: BLE001
         fiepa_ok = False
+    perfis = perfis_do_edital(texto_edital)
     docs = re.search(r"1\.1 DOCUMENTOS NECESSÁRIOS: (.+?) Caso o curso exija", texto_edital)
     documentos = docs.group(1).strip(" ;") if docs else ""
     print(f"SENAI Pará: {len(unidades)} unidades; edital {'lido' if texto_edital else 'NÃO lido'}; ordem de inscrição "
           f"{'conferida' if ordem else 'não'}; renda {'conferida' if renda else 'não'}; comunicado da FIEPA "
-          f"{'conferido' if fiepa_ok else 'não'}; requisitos {'conferidos' if requisitos_ok else 'não'}.")
+          f"{'conferido' if fiepa_ok else 'não'}; requisitos {'conferidos' if requisitos_ok else 'não'}; "
+          f"{len(perfis)} perfis profissionais no edital.")
 
     lidos = {}  # chave -> dados do curso
     for u in unidades:
@@ -173,6 +200,12 @@ def main():
         if requisitos_ok and FRASE_REQUISITOS not in ev:
             ev = ev + " | " + prova_req
             mud.update({"Evidência": ev[:1500], "Requisitos": requisitos_curso})
+        # descrição: o «Perfil Profissional» do edital, quando o curso ainda não tem descrição (28/12/2026)
+        perfil = perfis.get(_chave_nome(r.get("Título") or ""))
+        if perfil and not (r.get("Descrição") or "").strip() and citacao_valida(perfil, texto_edital):
+            mud.update({"Descrição": perfil, "Origem da descrição": DESCRICAO_PAGINA,
+                        "Evidência": (ev + f" | descrição: «Perfil Profissional» do curso no edital unificado ({edital})")[:1500]})
+            print(f"  ~ descrição do edital: {r['Título'][:60]}")
         if mud:
             alteracoes.append((r["_linha"], mud))
     nota = (f"{hoje}: publicado automaticamente: curso listado na página oficial da unidade do SENAI Pará com o título "
@@ -193,7 +226,8 @@ def main():
         linha = {
             "ID": cid, "Estado": "Publicado", "Título": d["nome"][:200], "Entidade": ENTIDADE, "Link": pagina,
             "Local": "BR-PA", "Modalidade": "online" if d["online"] else "presencial", "País": "BR", "Região": "Pará",
-            "Cidade": d["cidade"], "Descrição": "", "Origem da descrição": "",
+            "Cidade": d["cidade"], "Descrição": perfis.get(_chave_nome(d["nome"]), ""),
+            "Origem da descrição": DESCRICAO_PAGINA if perfis.get(_chave_nome(d["nome"])) else "",
             "Necessidades": necessidades("", d["nome"]), "Perfis": "todos", "Condição de acesso": "",
             "Requisitos": requisitos_curso, "Certificado": "desconhecido", "Inscrições até": "", "Início": "",
             "Duração": "", "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje,

@@ -75,7 +75,8 @@ def situacao_texto(c, hoje):
 
 
 def certificado_texto(c):
-    return {"gratuito": "Certificado gratuito", "sem certificado": "Sem certificado"}.get(c.get("certificado"), "Não informado")
+    return {"gratuito": "Certificado gratuito", "sim": "Dá certificado (a página não diz se tem custo)",
+            "sem certificado": "Sem certificado"}.get(c.get("certificado"), "Não informado")
 
 
 def maiuscula(s):

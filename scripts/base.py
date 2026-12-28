@@ -559,6 +559,15 @@ def certificado_da_frase(valor, frase):
         return "gratuito"
     if valor == "pago" and re.search(r"\bpag[oa]\b|taxa|r\$|valor\s+de", frase, re.I):
         return "pago"
+    # «Dá certificado» (28/12/2026, decisão do responsável): a página confirma que o curso dá certificado, sem dizer
+    # se tem custo («Terei certificado? Sim. Após a aprovação no curso, você receberá seu certificado», Senac SP).
+    # A frase tem de afirmar o certificado do curso; uma negação na frase anula.
+    if valor == "sim" and not re.search(r"n[ãa]o\s+(h[áa]|emite|oferece|fornece|possui|d[áa]|geram?|ter[áa]|receber[áa])\b[^.]{0,40}certificad|"
+                                        r"sem\s+certificad", frase, re.I) and re.search(
+            r"(receber[áa]|recebe|ter[áa]\s+direito|tem\s+direito|far[áa]\s+jus|faz\s+jus|ser[áa]\s+(emitido|conferido|entregue)|"
+            r"[ée]\s+(emitido|conferido|entregue))\b[^.]{0,80}certificad|certificad\w*[^.]{0,60}(ser[áa]|[ée])\s+(emitido|conferido|entregue)",
+            frase, re.I):
+        return "sim"
     if valor == "sem certificado" and re.search(r"n[ãa]o\s+(h[áa]|emite|oferece|fornece|possui|d[áa]|geram?)\s+"
                                                  r"(direito\s+a\s+)?certificad|sem\s+certificad", frase, re.I):
         return "sem certificado"

@@ -11,7 +11,8 @@ página do site, e usa a API pública do próprio site (a mesma da página). O t
 
 Formato do ficheiro (uma linha por registo, campos separados por «|», linhas separadas por «¶» ou mudança de linha):
 - «#LIDO|AAAA-MM-DD»; «#GRATIS|<texto da página Bolsas de estudo>»; «#ORDEM|<texto à volta de «ordem de inscrição»>»;
-- «C|articleId|título|carga horária|tipo de curso|caminho da página do curso|«Posso fazer esse curso?»|o que vai aprender»;
+- «C|articleId|título|carga horária|tipo de curso|caminho da página do curso|«Posso fazer esse curso?»|o que vai aprender|
+  resposta a «Terei certificado?»» (este último campo desde 28/12/2026; lido do HTML da página do curso);
 - «T|articleId|código da turma|unidade|cidade|bairro|endereço|início|fim|horários|vagas de bolsa|abertura das bolsas|
   hora da abertura|data-limite da matrícula|local externo».
 O extrator só manda turmas que ainda não começaram e cujas bolsas abrem até 60 dias depois da leitura.
@@ -26,7 +27,8 @@ import os
 import re
 import sys
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim
+from base import (VERIFICACAO_INICIAL, Base, carregar_config, certificado_da_frase, citacao_valida,
+                  registar_pendencia, sim)
 from turmas import ABA, garantir_aba, hoje_ceara, id_curso, id_turma, necessidades
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -70,11 +72,22 @@ def ler():
         elif p[0] == "#ORDEM":
             ordem = "|".join(p[1:])
         elif p[0] == "C" and len(p) >= 8:
-            cursos[p[1]] = {"titulo": p[2], "carga": p[3], "tipo": p[4], "caminho": p[5], "posso": p[6], "aprender": p[7]}
+            cursos[p[1]] = {"titulo": p[2], "carga": p[3], "tipo": p[4], "caminho": p[5], "posso": p[6], "aprender": p[7],
+                            "cert": p[8] if len(p) > 8 else ""}
         elif p[0] == "T" and len(p) >= 15:
             turmas.append(dict(zip(["curso", "codigo", "unidade", "cidade", "bairro", "endereco", "ini", "fim", "horarios",
                                     "vagas", "abertura", "hora_abertura", "limite", "externo"], p[1:15])))
     return lido, gratis, ordem, cursos, turmas
+
+
+def tem_cert(c):
+    """«Terei certificado? Sim. Após a aprovação no curso, você receberá seu certificado…»: a página confirma o
+    certificado, sem dizer se tem custo. Vale «sim» («Dá certificado» no site; decisão do responsável de 28/12/2026)."""
+    return certificado_da_frase("sim", c.get("cert") or "") == "sim"
+
+
+def prova_cert(c, pagina, dia):
+    return f"certificado: «{c['cert']}» ({pagina}; «Terei certificado?», lido no Chrome a {dia})"
 
 
 def main():
@@ -182,7 +195,7 @@ def main():
                 "Origem da descrição": "página oficial (lida no Chrome)" if c["aprender"] else "",
                 "Necessidades": necessidades("", c["titulo"]), "Perfis": "todos", "Condição de acesso": "",
                 "Requisitos": requisitos[:1200], "Idade mínima": m_idade.group(1) if m_idade else "", "Renda máxima": "Renda familiar mensal de até 2 salários mínimos federais",
-                "Certificado": "desconhecido", "Inscrições até": "", "Início": "",
+                "Certificado": "sim" if tem_cert(c) else "desconhecido", "Inscrições até": "", "Início": "",
                 "Duração": f"{c['carga']} horas" if c["carga"] else "", "Link verificado": "SIM", "Primeiro visto": hoje,
                 "Última verificação": hoje, "Origem": "turmas",
                 "Notas": ("Senac SP, bolsas integrais do Programa Senac de Gratuidade, lidas no Chrome (o site recusa o GitHub). "
@@ -199,9 +212,11 @@ def main():
                     if gratuito else "",
                     f"seleção: «{FRASE_ORDEM}» ({PAGINA_GRATIS}; conferida por código)" if ordem else "",
                     f"renda: «{FRASE_GRATIS}» ({PAGINA_GRATIS})" if gratuito else "",
-                    f"idade: «{m_idade.group(0)}» ({pagina}; «Posso fazer esse curso?», lido no Chrome)" if m_idade else ""] if x)[:1500],
+                    f"idade: «{m_idade.group(0)}» ({pagina}; «Posso fazer esse curso?», lido no Chrome)" if m_idade else "",
+                    prova_cert(c, pagina, dia) if tem_cert(c) else ""] if x)[:1500],
                 "Campos comprovados": ",".join(x for x in ["gratuito" if gratuito else "", "renda" if gratuito else "",
-                                                           "idade" if m_idade else ""] if x),
+                                                           "idade" if m_idade else "",
+                                                           "certificado" if tem_cert(c) else ""] if x),
                 "Página do curso": pagina, "Destino do link": "curso",
                 "O que falta confirmar": "A página não diz se o certificado tem custo.",
                 "Mudança a rever": "TRUE" if vinculo else "FALSE",
@@ -235,6 +250,25 @@ def main():
         if pode_publicar(n):
             n["Estado"], n["Nota da verificação"] = "Publicado", nota
     alteracoes_cursos = []
+    # cursos já na base: quando a leitura traz a resposta a «Terei certificado?», o curso passa a «sim», com a frase
+    # na Evidência (28/12/2026). Nunca mexe num certificado já comprovado («gratuito», «sem certificado») nem num
+    # curso revisto por pessoa.
+    por_pagina = {SITE + c["caminho"]: c for c in cursos.values() if c.get("caminho")}
+    n_cert = 0
+    for r in linhas_cursos:
+        c = por_pagina.get((r.get("Página do curso") or r.get("Link") or "").strip())
+        comprovados = [x.strip() for x in (r.get("Campos comprovados") or "").split(",") if x.strip()]
+        if (not c or not tem_cert(c) or "certificado" in comprovados or (r.get("Revisto por pessoa") or "").strip()
+                or (r.get("Certificado") or "").strip().lower() in ("gratuito", "sem certificado", "pago")):
+            continue
+        pagina_c = SITE + c["caminho"]
+        alteracoes_cursos.append((r["_linha"], {
+            "Certificado": "sim",
+            "Evidência": " | ".join(x for x in [(r.get("Evidência") or "").strip(), prova_cert(c, pagina_c, dia)] if x)[:3000],
+            "Campos comprovados": ",".join(comprovados + ["certificado"])}))
+        n_cert += 1
+    if n_cert:
+        print(f"Senac SP: {n_cert} cursos passam a «Dá certificado» (resposta a «Terei certificado?» na página do curso).")
     for r in linhas_cursos:
         if r.get("Estado") == "Oculto" or (r.get("Revisto por pessoa") or "").strip():
             continue

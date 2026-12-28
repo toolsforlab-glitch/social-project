@@ -351,6 +351,8 @@ def cartao(c, turmas, cidades, lugar):
                        + (": " + sitio if sitio else "")))
     if c.get("certificado") == "gratuito":
         factos.append(("bom", "Certificado gratuito"))
+    elif c.get("certificado") == "sim":  # a página confirma o certificado, sem dizer se tem custo (28/12/2026)
+        factos.append(("bom", "Dá certificado"))
     if c.get("gratuidade_comprovada") is False:
         factos.append(("atencao", "Gratuidade por confirmar"))
     ja = [t for t in turmas if not t.get("por_abrir")]

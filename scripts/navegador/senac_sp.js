@@ -62,9 +62,19 @@ window.__senac = { fase: "a começar", feito: false, erro: "" };
       }
       if (!turmas.length) return;
       nT += turmas.length;
+      // «Terei certificado?» (28/12/2026): a resposta não vem na API, só no HTML da página do curso (fechada até se
+      // clicar na pergunta). Lê-se o texto entre essa pergunta e a seguinte. Se a página falhar, o campo vai vazio.
+      const caminho = String(d.url || c.url || "").replace(/^\/?/, "/").replace(/[?#].*$/, "");
+      let cert = "";
+      try {
+        const pg = new DOMParser().parseFromString(await fetch(caminho).then((r) => (r.ok ? r.text() : "")), "text/html");
+        pg.querySelectorAll("script,style").forEach((e) => e.remove());
+        const m = pg.body.textContent.replace(/\s+/g, " ").match(/Terei certificado\?\s*(.{0,400}?)\s*(Como me matricular\?|Como vou aprender\?|Quais materiais|Escolha a unidade|$)/);
+        cert = m ? m[1].trim() : "";
+      } catch (e) { cert = ""; }
       linhas.push(["C", c.articleId, d.title || c.title, c.cargaHorariaTotalFT || d.cargaHorariaTotalFT || "", d.tipoCursoNome || c.tipoCursoNome || "",
-        String(d.url || c.url || "").replace(/^\/?/, "/").replace(/[?#].*$/, ""), limpa(d.possoFazerEsseCurso).slice(0, 600),
-        limpa(d.oqueVouAprender || d.objetivoComercial).slice(0, 400)].map(limpa).join("|"));
+        caminho, limpa(d.possoFazerEsseCurso).slice(0, 600),
+        limpa(d.oqueVouAprender || d.objetivoComercial).slice(0, 400), limpa(cert).slice(0, 300)].map(limpa).join("|"));
       linhas.push(...turmas);
     };
     const fila = cursos.slice();

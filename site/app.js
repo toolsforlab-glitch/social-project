@@ -1834,6 +1834,9 @@
         factos.unshift('<span class="publico">' + esc(formato + (hf !== null ? " · " + String(hf).replace(".", ",") + " h" : "")) + "</span>");
       }
       if (c.certificado === "gratuito") factos.push(marca("bom", "Certificado gratuito", "marca:cert-gratuito"));
+      // «Dá certificado» (28/12/2026): a página confirma o certificado, mas não diz se tem custo; não entra no filtro
+      // «Certificado gratuito»
+      else if (c.certificado === "sim") factos.push('<span class="bom">Dá certificado</span>');
       // nos formatos curtos o cartão diz sempre se há certificado (regra I11)
       else if (formato) factos.push('<span class="atencao">' + (c.certificado === "sem certificado" ? "Sem certificado" : "Certificado não informado") + "</span>");
       // regra do projeto: gratuidade só com frase da página que diga que não há custo; sem ela, avisa-se

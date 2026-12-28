@@ -58,13 +58,14 @@ def copia_do_chrome(url):
 def ler_fontes(urls):
     textos, falhas = [], []
     for u in urls:
+        # a cópia do Chrome vale também quando a página abre no GitHub mas vem sem o conteúdo (portal do IFSC)
+        copia = copia_do_chrome(u)
+        if copia:
+            textos.append(copia)
         try:
             textos.append(texto_de_html(baixar(u, timeout=30)))
         except Exception as e:  # noqa: BLE001
-            copia = copia_do_chrome(u)
-            if copia:
-                textos.append(copia)
-            else:
+            if not copia:
                 falhas.append(f"{u} ({type(e).__name__})")
     return textos, falhas
 

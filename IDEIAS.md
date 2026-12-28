@@ -1,0 +1,24 @@
+# Ideias guardadas para amadurecer
+
+Ideias que o responsável pediu para guardar, sem decisão de fazer. Nada aqui é regra nem tarefa: quando uma ideia for decidida, passa para o REGRAS.md (e para o HISTORICO.md) e sai daqui. As ideias de fontes fora do Brasil estão no fim do PLANO_COBERTURA.md.
+
+## Filtro por período de disponibilidade (guardada a 28/12/2026)
+
+**De onde veio:** sugestão de uma pessoa pelo formulário «Sugestões e erros» do site, a 26/12/2026.
+
+**O que pede:** a pessoa diz em que períodos pode estudar (por exemplo, até maio e depois só de outubro a dezembro) e vê só os cursos que começam nesses períodos. Opcionalmente, também pelo fim do curso: terminar dentro do período ou poder passar dele.
+
+**O que os dados permitem (contagem de 28/12/2026):**
+- 5.679 turmas abertas, todas com data de início; 5.165 também com data de fim.
+- 2.319 cursos presenciais abertos ou por abrir; 1.754 têm início conhecido (no curso ou na turma) e 565 não têm.
+- 1.416 cursos on-line; só 30 têm data de início (a maioria é para fazer quando quiser).
+
+**Como o Claude faria, se for decidido:**
+- Botões de mês (os próximos 6), com mais de um selecionável, em vez de intervalos de datas: cobre o caso da sugestão e é mais fácil no celular.
+- Cursos on-line sem data aparecem sempre, com a indicação «comece quando quiser».
+- Presenciais sem data de início ficam num grupo à parte, «sem data de início informada», para não sumirem.
+- A data de fim fica para uma segunda etapa (opção «termina até»), porque nem toda turma a tem.
+
+**O que falta decidir:** se entra; se entra, onde fica na busca (mais um filtro pesa na tela); e se vale também para as páginas de área. Mexe na busca: o responsável quer a opinião do Claude antes de qualquer mudança no algoritmo.
+
+**Resposta a quem sugeriu:** não enviada. Se o responsável quiser, o Claude prepara um rascunho.

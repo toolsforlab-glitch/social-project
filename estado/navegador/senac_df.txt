@@ -1,4 +1,4 @@
-#LIDO|2026-12-27|https://www.df.senac.br|pdf=https://www.df.senac.br/wp-content/uploads/2026/12/OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-V.7.pdf
+#LIDO|2026-12-28|https://www.df.senac.br|pdf=https://www.df.senac.br/wp-content/uploads/2026/12/OFERTA-DE-BOLSAS-1o-TRIMESTRE-2027-V-.-9-1.pdf
 F|Programa de Bolsas
 F|O Programa de Bolsas do Senac-DF é uma iniciativa que existe para ajudar estudantes a terem acesso aos cursos da instituição. Com ele, é possível conseguir bolsas de até 100% de desconto em qualquer formação.
 F|Descontobolsas de até 100% em qualquer formaçãoBolsa integralrenda familiar de até 2 salários-mínimos por pessoaSeleçãopor ordem de inscrição, sem provas e sem taxasNovas ofertasa cada 3 meses, antes do início das turmas
@@ -43,8 +43,8 @@ F|Passe livre estudantilCursos com 200 horas ou mais dão direito à gratuidade 
 F|Cursos com 200 horas ou mais dão direito à gratuidade no transporte público (Lei Distrital nº 4.462/2010).
 F|Ofertas e editais As ofertas de cada trimestre e os editais do programa, dos mais recentes aos mais antigos.
 F|As ofertas de cada trimestre e os editais do programa, dos mais recentes aos mais antigos.
-F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 675 KB · publicado em 15/12/2026Abrir PDF
-F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 675 KB · publicado em 15/12/2026
+F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 674 KB · publicado em 15/12/2026Abrir PDF
+F|Oferta de Bolsas · 1º Trimestre · 2027PDF · 674 KB · publicado em 15/12/2026
 F|Oferta de Bolsas · 1º Trimestre · 2027
 F|Oferta de Bolsas · 3º Trimestre · 2026PDF · 513 KB · publicado em 15/05/2026Abrir PDF
 F|Oferta de Bolsas · 3º Trimestre · 2026PDF · 513 KB · publicado em 15/05/2026
@@ -115,9 +115,8 @@ L|CRONOGRAMA:
 L|Inscrições das Bolsas 17 de novembro de 2026 a 1 0 de janeiro de 202 7
 L|Análise e Ajuste de Documentação 17 de novembro de 2026 a 1 0 de janeiro de 202 7
 L|Encontro preparatório obrigatório (pré aula) 19 e 21 de janeiro de 2027 (horários a definir)
-L|Resultado das Bolsas no Sistema 2 5 de janeiro de 202 7 , às 12h
-L|Período de Matrículas 2 5 a 2 7 de janeiro de 2027
-L|Início da convocação para v agas r emanescentes 28 de janeiro de 2027
+L|Resultado e liberação de matrícula 19 e 21 de janeiro de 2027 (após encontro)
+L|Início da convocação para v agas r emanescentes 2 5 de janeiro de 2027
 L|BRAZLÂNDI A
 L|CEP Responsável: Jó Rufino e Carlos Aguiar - Taguatinga
 L|Endereço: Av. Veredinha S/N Área Especial nº 6 - Ao lado da Emater. CEP: 72720 - 660

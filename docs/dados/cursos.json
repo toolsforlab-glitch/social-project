@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:55",
+ "atualizado": "2026-12-28T00:02",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -103419,39 +103419,6 @@
      "por_abrir": false,
      "abertura": "",
      "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=1330#turma-maringa-2026-12-28",
-     "unidade": "sindicato rural",
-     "cidade": "Maringá",
-     "local": null,
-     "inicio": "2026-12-28",
-     "fim": "2026-12-29",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Maringá",
-     "titulo_fonte": "Prevenção e Combate aos Incêndios no Meio Rural | Reciclagem",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 28/12/2026 a 29/12/2026, em Maringá. Inscrição no sindicato rural: (44) 3220-1550 / (44) 99988-5052 · sindrural@sindrural.com.br.",
-     "verificado_em": "2026-12-27",
-     "reserva": "",
-     "regra_vagas": ""
-    },
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
      "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=1330#turma-maringa-2027-01-15",
      "unidade": "sindicato rural",
      "cidade": "Maringá",
@@ -108759,39 +108726,6 @@
      "por_abrir": false,
      "abertura": "",
      "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=127#turma-maringa-2026-12-28",
-     "unidade": "sindicato rural",
-     "cidade": "Maringá",
-     "local": null,
-     "inicio": "2026-12-28",
-     "fim": "2026-12-28",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Maringá",
-     "titulo_fonte": "Trabalho em Altura | NR 35",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 28/12/2026 a 28/12/2026, em Maringá. Inscrição no sindicato rural: (44) 3220-1550 / (44) 99988-5052 · sindrural@sindrural.com.br.",
-     "verificado_em": "2026-12-27",
-     "reserva": "",
-     "regra_vagas": ""
-    },
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
      "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=127#turma-cidade-gaucha-2026-12-30",
      "unidade": "sindicato rural",
      "cidade": "Cidade Gaúcha",
@@ -109588,39 +109522,6 @@
    "situacao": "Aberto",
    "abertura": "",
    "turmas": [
-    {
-     "por_abrir": false,
-     "abertura": "",
-     "situacao": "Aberta",
-     "link": "https://www.sistemafaep.org.br/cursos-busca/cursos-detalhes/?ETNumero=117#turma-cidade-gaucha-2026-12-28",
-     "unidade": "sindicato rural",
-     "cidade": "Cidade Gaúcha",
-     "local": null,
-     "inicio": "2026-12-28",
-     "fim": "2026-12-29",
-     "horario": "",
-     "dias": "",
-     "prazo": "",
-     "idade_minima": "18",
-     "escolaridade": "Ser alfabetizado",
-     "documentos": "",
-     "local_texto": "Cidade Gaúcha",
-     "titulo_fonte": "Trabalho em Espaço Confinado | NR 33 | Trabalhador e Vigia",
-     "destino": {
-      "tipo": "curso",
-      "conta": "",
-      "nota": "Na página do curso, veja «Próximos locais e turmas». A inscrição é feita no sindicato rural da cidade (telefone e e-mail estão na turma).",
-      "procurar": "",
-      "frase": "",
-      "nome": "Senar Paraná"
-     },
-     "telefone": "",
-     "inscricao": "presencial",
-     "info": "De 28/12/2026 a 29/12/2026, em Cidade Gaúcha. Inscrição no sindicato rural: (44) 3675-1245 / (44) 99172-7726 · srgaucha@gmail.com.",
-     "verificado_em": "2026-12-27",
-     "reserva": "",
-     "regra_vagas": ""
-    },
     {
      "por_abrir": false,
      "abertura": "",
@@ -417143,8 +417044,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417215,8 +417116,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Bioeconomia do Açaí – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIOECONOMIA DO AÇAÍ",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417286,8 +417187,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417358,8 +417259,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Estética – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ESTÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417429,8 +417330,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417502,8 +417403,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Abaetetuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417573,8 +417474,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Altamira (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417645,8 +417546,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agronegócio – Altamira (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRONEGÓCIO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417717,8 +417618,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Altamira (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417789,8 +417690,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Altamira (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417862,8 +417763,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Altamira (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -417935,8 +417836,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418007,8 +417908,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418080,8 +417981,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418153,8 +418054,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418225,8 +418126,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Recursos Humanos – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM RECURSOS HUMANOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418296,8 +418197,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Ananindeua (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418367,8 +418268,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Cuidador de Idosos – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM CUIDADOR DE IDOSOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418438,8 +418339,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Farmácia – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FARMÁCIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418510,8 +418411,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418583,8 +418484,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418655,8 +418556,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418727,8 +418628,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Portos – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM PORTOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418799,8 +418700,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Recursos Humanos – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM RECURSOS HUMANOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418871,8 +418772,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -418943,8 +418844,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Sistemas de Energia Renovável – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SISTEMAS DE ENERGIA RENOVÁVEL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419016,8 +418917,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Vigilância em Saúde – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VIGILÂNCIA EM SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419088,8 +418989,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Bioeconomia do Açaí – Barcarena (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIOECONOMIA DO AÇAÍ",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419159,8 +419060,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419231,8 +419132,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419304,8 +419205,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419376,8 +419277,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Recursos Humanos – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM RECURSOS HUMANOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419448,8 +419349,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419521,8 +419422,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419593,8 +419494,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419665,8 +419566,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Sistemas de Energia Renovável – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SISTEMAS DE ENERGIA RENOVÁVEL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419738,8 +419639,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Alimentos – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ALIMENTOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419810,8 +419711,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Apoio Escolar – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM APOIO ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419882,8 +419783,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Ciências de Dados – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM CIÊNCIAS DE DADOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -419955,8 +419856,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Design de Interiores – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESIGN DE INTERIORES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420027,8 +419928,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eventos – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EVENTOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420098,8 +419999,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Marketing – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MARKETING",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420170,8 +420071,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretariado – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIADO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420242,8 +420143,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretariado Escolar – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420314,8 +420215,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420386,8 +420287,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Farmácia – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FARMÁCIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420458,8 +420359,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Massoterapia – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MASSOTERAPIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420529,8 +420430,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Nutrição e Dietética – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM NUTRIÇÃO E DIETÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420601,8 +420502,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Podologia – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM PODOLOGIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420672,8 +420573,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420744,8 +420645,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Biblioteconomia – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIBLIOTECONOMIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420815,8 +420716,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Multimeios Didáticos – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MULTIMEIOS DIDÁTICOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420886,8 +420787,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -420957,8 +420858,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Automação Industrial – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AUTOMAÇÃO INDUSTRIAL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421030,8 +420931,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Computação Gráfica – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM COMPUTAÇÃO GRÁFICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421103,8 +421004,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Edificações – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EDIFICAÇÕES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421175,8 +421076,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eletrônica – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ELETRÔNICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421248,8 +421149,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eletrotécnica – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ELETROTÉCNICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421320,8 +421221,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Mecânica – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MECÂNICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421392,8 +421293,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Condomínio – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM CONDOMÍNIO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421463,8 +421364,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Finanças – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FINANÇAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421534,8 +421435,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Redes de Computadores – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM REDES DE COMPUTADORES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421607,8 +421508,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Serviços de Restaurante e Bar – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SERVIÇOS DE RESTAURANTE E BAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421678,8 +421579,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Transações Imobiliárias – Belém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM TRANSAÇÕES IMOBILIÁRIAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421749,8 +421650,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Benevides (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421821,8 +421722,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Edificações – Benevides (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EDIFICAÇÕES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421893,8 +421794,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Benevides (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -421966,8 +421867,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Benevides (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422038,8 +421939,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Benevides (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422110,8 +422011,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422182,8 +422083,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422253,8 +422154,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422325,8 +422226,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422396,8 +422297,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422467,8 +422368,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Bragança (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422538,8 +422439,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422609,8 +422510,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422681,8 +422582,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eventos – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EVENTOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422753,8 +422654,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Hospedagem – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM HOSPEDAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422824,8 +422725,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422897,8 +422798,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -422969,8 +422870,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Breves (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423041,8 +422942,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423113,8 +423014,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agroecologia – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROECOLOGIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423185,8 +423086,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Bioeconomia do Açaí – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIOECONOMIA DO AÇAÍ",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423256,8 +423157,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423329,8 +423230,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Nutrição e Dietética – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM NUTRIÇÃO E DIETÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423401,8 +423302,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Cametá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423472,8 +423373,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Capanema (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423544,8 +423445,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Capanema (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423617,8 +423518,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Recursos Humanos – Capanema (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM RECURSOS HUMANOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423688,8 +423589,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Capanema (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423759,8 +423660,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Artes Visuais – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ARTES VISUAIS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423831,8 +423732,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423904,8 +423805,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -423976,8 +423877,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Gastronomia – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM GASTRONOMIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424048,8 +423949,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Instrumento Musical – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INSTRUMENTO MUSICAL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424120,8 +424021,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Vigilância em Saúde – Castanhal (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VIGILÂNCIA EM SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424191,8 +424092,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agricultura – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRICULTURA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424263,8 +424164,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Análises Clínicas – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ANÁLISES CLÍNICAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424335,8 +424236,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424407,8 +424308,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Estética – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ESTÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424479,8 +424380,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Hospedagem – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM HOSPEDAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424550,8 +424451,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424623,8 +424524,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424695,8 +424596,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretariado – Curuçá (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIADO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424767,8 +424668,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Bioeconomia do Açaí – Igarapé-Miri (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIOECONOMIA DO AÇAÍ",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424838,8 +424739,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424910,8 +424811,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agronegócio – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRONEGÓCIO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -424982,8 +424883,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425055,8 +424956,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425126,8 +425027,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Manutenção e Suporte em Informática – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MANUTENÇÃO E SUPORTE EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425198,8 +425099,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425270,8 +425171,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425342,8 +425243,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Itaituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425414,8 +425315,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agroecologia – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROECOLOGIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425486,8 +425387,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agroindústria – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROINDÚSTRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425558,8 +425459,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Alimentos – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ALIMENTOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425630,8 +425531,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Florestas – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FLORESTAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425702,8 +425603,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425775,8 +425676,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Manutenção e Suporte em Informática – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MANUTENÇÃO E SUPORTE EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425848,8 +425749,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425920,8 +425821,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -425992,8 +425893,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426064,8 +425965,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426137,8 +426038,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Marituba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426209,8 +426110,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Bioeconomia do Açaí – Mocajuba (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIOECONOMIA DO AÇAÍ",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426280,8 +426181,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agente Comunitário de Saúde – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGENTE COMUNITÁRIO DE SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426352,8 +426253,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426424,8 +426325,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426496,8 +426397,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Farmácia – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FARMÁCIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426568,8 +426469,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Geoprocessamento – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM GEOPROCESSAMENTO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426639,8 +426540,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática para Internet – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA PARA INTERNET",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426712,8 +426613,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426785,8 +426686,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Manutenção e Suporte em Informática – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MANUTENÇÃO E SUPORTE EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426857,8 +426758,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Monte Alegre (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -426929,8 +426830,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agente Comunitário de Saúde – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGENTE COMUNITÁRIO DE SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427001,8 +426902,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427073,8 +426974,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427145,8 +427046,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427218,8 +427119,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427290,8 +427191,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Oriximiná (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427362,8 +427263,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agente Comunitário de Saúde – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGENTE COMUNITÁRIO DE SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427434,8 +427335,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427506,8 +427407,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Edificações – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EDIFICAÇÕES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427578,8 +427479,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Florestas – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FLORESTAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427650,8 +427551,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática para Internet – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA PARA INTERNET",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427723,8 +427624,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427795,8 +427696,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427867,8 +427768,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Mineração – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MINERAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -427939,8 +427840,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Nutrição e Dietética – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM NUTRIÇÃO E DIETÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428011,8 +427912,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Podologia – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM PODOLOGIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428083,8 +427984,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Redes de Computadores – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM REDES DE COMPUTADORES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428156,8 +428057,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Paragominas (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428227,8 +428128,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agroindústria – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROINDÚSTRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428299,8 +428200,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428371,8 +428272,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Apoio Escolar – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM APOIO ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428442,8 +428343,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Design de Interiores – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESIGN DE INTERIORES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428514,8 +428415,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Edificações – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM EDIFICAÇÕES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428586,8 +428487,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Redenção (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428658,8 +428559,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428730,8 +428631,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Estética – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ESTÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428802,8 +428703,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Farmácia – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FARMÁCIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428874,8 +428775,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Gastronomia – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM GASTRONOMIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -428945,8 +428846,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429018,8 +428919,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Nutrição e Dietética – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM NUTRIÇÃO E DIETÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429089,8 +428990,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429160,8 +429061,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Salvaterra (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429232,8 +429133,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429304,8 +429205,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429376,8 +429277,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Apoio Escolar – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM APOIO ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429447,8 +429348,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429518,8 +429419,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429591,8 +429492,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429662,8 +429563,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429733,8 +429634,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429805,8 +429706,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Veterinária – Santa Izabel do Pará (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM VETERINÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429877,8 +429778,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agronegócio – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRONEGÓCIO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -429948,8 +429849,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eletrotécnica – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ELETROTÉCNICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430019,8 +429920,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430090,8 +429991,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Estética – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ESTÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430161,8 +430062,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430233,8 +430134,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Recursos Humanos – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM RECURSOS HUMANOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430304,8 +430205,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Santana do Araguaia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430375,8 +430276,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430447,8 +430348,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430520,8 +430421,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Instrumentos Musicais – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INSTRUMENTO MUSICAL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430591,8 +430492,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430662,8 +430563,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agricultura – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRICULTURA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430734,8 +430635,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agroindústria – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROINDÚSTRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430806,8 +430707,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Gastronomia – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM GASTRONOMIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430877,8 +430778,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Guia de Turismo – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM GUIA DE TURISMO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -430948,8 +430849,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Logística – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM LOGÍSTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431020,8 +430921,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431092,8 +430993,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Redes de Computadores – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM REDES DE COMPUTADORES",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431165,8 +431066,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Santarém (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431237,8 +431138,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Soure (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431309,8 +431210,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agente Comunitário de Saúde – Soure (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGENTE COMUNITÁRIO DE SAÚDE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431380,8 +431281,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Alimentação Escolar – Soure (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ALIMENTAÇÃO ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431451,8 +431352,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Biblioteconomia – Soure (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM BIBLIOTECONOMIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431522,8 +431423,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Farmácia – Soure (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM FARMÁCIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431594,8 +431495,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agronegócio – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGRONEGÓCIO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431666,8 +431567,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431738,8 +431639,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Eletromecânica – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ELETROMECÂNICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431810,8 +431711,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431882,8 +431783,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -431955,8 +431856,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432027,8 +431928,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Sistemas de Energia Renovável – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SISTEMAS DE ENERGIA RENOVÁVEL",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432100,8 +432001,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Zootecnia – Tailândia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ZOOTECNIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432172,8 +432073,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432244,8 +432145,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Apoio Escolar – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM APOIO ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432315,8 +432216,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Cuidador de Idosos – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM CUIDADOR DE IDOSOS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432386,8 +432287,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Enfermagem – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ENFERMAGEM",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432457,8 +432358,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Informática – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM INFORMÁTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432530,8 +432431,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432602,8 +432503,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432673,8 +432574,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Vigia (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432745,8 +432646,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Administração – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ADMINISTRAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432817,8 +432718,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Agropecuária – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM AGROPECUÁRIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432889,8 +432790,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Desenvolvimento de Sistemas – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -432962,8 +432863,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Mineração – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MINERAÇÃO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433034,8 +432935,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Multimídia – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MULTIMÍDIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433107,8 +433008,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Nutrição e Dietética – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM NUTRIÇÃO E DIETÉTICA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433178,8 +433079,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Programação de Jogos Digitais – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM PROGRAMAÇÃO DE JOGOS DIGITAIS",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433251,8 +433152,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Secretaria Escolar – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SECRETARIA ESCOLAR",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433322,8 +433223,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Segurança do Trabalho – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM SEGURANÇA DO TRABALHO",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433393,8 +433294,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Zootecnia – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM ZOOTECNIA",
     "frase": "",
     "nome": "Sectet Pará"
    },
@@ -433465,8 +433366,8 @@
    "destino": {
     "tipo": "lista",
     "conta": "",
-    "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição».",
-    "procurar": "Técnico em Meio Ambiente – Xinguara (PSA Sectet 2027/01)",
+    "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição».",
+    "procurar": "TÉCNICO EM MEIO AMBIENTE",
     "frase": "",
     "nome": "Sectet Pará"
    },

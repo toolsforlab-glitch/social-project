@@ -5326,7 +5326,8 @@
 },
 "curso-assistencia-de-enfermagem-na-saude-materno-infantil-e-humani-c-296fb36b.html": {
 "cidades": [
-"São Paulo"
+"São Paulo",
+"Catanduva"
 ],
 "desde": "2026-12-02",
 "entidade": "Senac São Paulo (Programa Senac de Gratuidade)",
@@ -81936,12 +81937,12 @@
 },
 "curso-trabalho-em-altura-nr-35-c-b9595964.html": {
 "cidades": [
-"Maringá",
 "Cidade Gaúcha",
 "Umuarama",
 "Santa Mariana",
 "Ibaiti",
 "Candói",
+"Maringá",
 "Luiziana",
 "Leópolis",
 "Ponta Grossa",
@@ -81962,7 +81963,6 @@
 },
 "curso-trabalho-em-espaco-confinado-nr-33-trabalhador-e-vigia-c-43941529.html": {
 "cidades": [
-"Cidade Gaúcha",
 "Maringá",
 "Castro",
 "Ibaiti",

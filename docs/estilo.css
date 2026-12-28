@@ -748,10 +748,12 @@ main details[open] > summary::before { --ic: var(--i-menos); }
 .por-area { margin: 1.2rem 0 1.8rem; padding: 1rem 1.1rem; background: var(--anil-claro); border-radius: var(--raio); }
 .por-area > h2 { margin: 0 0 .2rem; font-size: 1.2rem; }
 .por-area > .meta { margin: 0 0 .5rem; }
-.areas-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0 1.2rem; }
-.areas-lista li { padding: .45rem 0; border-bottom: 1px solid var(--pedra); display: flex; justify-content: space-between; gap: .8rem; }
+/* 28/12/2026 (pedido do responsável: «olha essa bagunça»): o número vai por baixo do nome da área, em letra menor.
+   Antes ficava ao lado, o nome partia-se em duas linhas e as linhas das duas colunas ficavam desencontradas. */
+.areas-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 1.6rem; }
+.areas-lista li { padding: .55rem 0; border-bottom: 1px solid var(--pedra); }
 .areas-lista a { font-weight: 700; }
-.areas-lista span { color: var(--tinta-suave); flex: none; }
+.areas-lista span { display: block; color: var(--tinta-suave); font-size: .92rem; }
 .por-area details { margin-top: .4rem; }
 .por-area summary { font-weight: 700; color: var(--anil); cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 

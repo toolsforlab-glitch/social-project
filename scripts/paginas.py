@@ -370,8 +370,12 @@ DESTINOS_FONTES = [
                 "turma, com nome, e-mail e telefone, para a unidade entrar em contato."}),
     (r"^https://www\.senacrs\.com\.br/hotsite/psg/", {
         "tipo": "lista", "nome": "Senac RS",
-        "nota": "Na consulta de vagas, procure o nome do curso e a unidade. O botão «Inscreva-se» leva ao sistema de "
-                "inscrição do Senac RS, com o CPF; a seleção é pela ordem das inscrições."}),
+        # a «Consulta de Vagas» oficial é uma página muito pesada (41 MB, 10 s num computador; no celular, mais): fica
+        # um bom tempo em «Por favor, aguarde…». O portal não tem outra lista; por isso o aviso (28/12/2026, o
+        # responsável abriu e viu «meio travado»).
+        "nota": "A página do Senac RS é pesada e demora a abrir: espere sair o aviso «Por favor, aguarde…». Depois, "
+                "clique em «Inscrições abertas» e procure o nome do curso e a unidade. O botão «Inscreva-se» leva ao "
+                "sistema de inscrição do Senac RS, com o CPF; a seleção é pela ordem das inscrições."}),
     (r"^https://sistemafaesc\.com\.br/senar/agenda-de-treinamentos/", {
         "tipo": "lista", "nome": "Senar Santa Catarina",
         "nota": "Na agenda, escolha a região no mapa e procure o curso. A inscrição é feita no sindicato rural indicado "

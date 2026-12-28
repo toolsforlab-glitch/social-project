@@ -55,6 +55,13 @@ def br(d):
     return f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else ""
 
 
+def horas_do_titulo(nome):
+    """A agenda não diz a carga horária, mas alguns nomes de curso trazem-na («Retroescavadeira - 40H», «Defensivo
+    Agrícola Manual 20 horas»): é essa a duração (28/12/2026, ronda da duração, com OK do responsável)."""
+    m = re.search(r"(?<![àa]s )\b(\d{1,3})\s*(?:h|horas?)\s*$", (nome or "").strip(), flags=re.I)
+    return f"{m.group(1)} horas" if m else ""
+
+
 def titulo(s):
     """Os municípios vêm em maiúsculas: «SENADOR MODESTINO GONÇALVES» → «Senador Modestino Gonçalves»."""
     pequenas = {"de", "da", "do", "das", "dos", "e"}
@@ -194,7 +201,8 @@ def main():
                     "Link": url, "Local": "BR-MG", "Modalidade": "presencial", "País": "BR", "Região": "Minas Gerais",
                     "Cidade": "", "Descrição": "", "Origem da descrição": "",
                     "Necessidades": necessidades(t["area"], t["nome"]), "Perfis": "todos", "Condição de acesso": "",
-                    "Requisitos": "", "Certificado": "desconhecido", "Inscrições até": "", "Início": "", "Duração": "",
+                    "Requisitos": "", "Certificado": "desconhecido", "Inscrições até": "", "Início": "",
+                    "Duração": horas_do_titulo(t["nome"]),
                     "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje, "Origem": "turmas",
                     "Notas": (f"Agenda de Cursos Programados do SENAR Minas (área: {t['area']}). Regra I10 (cursos para quem "
                               "trabalha no campo, decisão do responsável de 28/11/2026)."),

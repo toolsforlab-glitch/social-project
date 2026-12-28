@@ -237,6 +237,20 @@ def duracao_legivel(d):
     return f"{d} horas" if re.fullmatch(r"\d+(?:[.,]\d+)?", d) else d
 
 
+def duracao_das_turmas(turmas):
+    """Curso sem «Duração», mas com a carga horária lida turma a turma (28/12/2026, ronda da duração, com OK do
+    responsável): se todas as turmas que vão para o site têm a mesma carga, é essa a duração do curso. Com cargas
+    diferentes (ex.: 240 e 360 horas) ou alguma turma sem carga legível, o curso fica sem duração."""
+    horas = set()
+    for t in turmas:
+        m = re.fullmatch(r"(\d{1,4})\s*(?:h|hs|horas?)?\.?", (t.get("carga") or "").strip().lower())
+        if m:
+            horas.add(int(m.group(1)))
+        elif (t.get("carga") or "").strip():
+            return ""
+    return f"{horas.pop()} horas" if len(horas) == 1 else ""
+
+
 def exportar_turmas(base, unidades, municipios):
     """Turmas por curso, lidas das páginas oficiais por turmas.py. Só saem as que não encerraram.
 
@@ -269,6 +283,7 @@ def exportar_turmas(base, unidades, municipios):
             "idade_minima": t.get("Idade mínima", ""), "escolaridade": t.get("Escolaridade", ""),
             "documentos": t.get("Documentos", ""), "local_texto": t.get("Local na fonte", ""),
             "titulo_fonte": t.get("Título na fonte", ""),
+            "carga": t.get("Carga horária", ""),  # só para duracao_das_turmas(); não vai para o site
             # para onde leva o botão da turma (tabela DESTINOS_FONTES em paginas.py)
             "destino": sem_forcar(destino_fixo(t["Link da turma"].strip(), t.get("Título na fonte", ""))),
             "telefone": "" if (t.get("Modo de inscrição") or "").strip() else t.get("Mais informações", ""),
@@ -949,7 +964,7 @@ def exportar_dados(base, cfg, atualizado=None):
                         else situacao_do_curso(r),
             # inscrição que abre numa data futura, comprovada no edital (regra de 25/11/2026): «Inscrições abrem em …»
             "abertura": abertura_do_curso(r),
-            "turmas": [{k: v for k, v in t.items() if k != "visivel"} for t in turmas],
+            "turmas": [{k: v for k, v in t.items() if k not in ("visivel", "carga")} for t in turmas],
             "em_revisao": sim(r.get("Mudança a rever")),
             # aviso público do responsável (ex.: data trocada no edital, regra T14). «O que falta confirmar» é nota interna
             # e não vai para o site; o que deve aparecer vai nesta coluna (8/12/2026, depois da auditoria)
@@ -959,7 +974,7 @@ def exportar_dados(base, cfg, atualizado=None):
             "verificado_em": next((v[:10] for v in ((r.get("Revisto por pessoa") or "").strip(),
                                                    (r.get("Última verificação") or "").strip() if r.get("Nota da verificação") else "")
                                    if re.match(r"\d{4}-\d{2}-\d{2}", v)), ""),
-            "inicio": r.get("Início", ""), "duracao": duracao_legivel(r.get("Duração", "")),
+            "inicio": r.get("Início", ""), "duracao": duracao_legivel(r.get("Duração", "")) or duracao_das_turmas(turmas),
             # data de matrícula do edital, só com prova (regra de 25/11/2026): «Se for aprovado: matrícula de … a …»
             "matricula": valor_comprovado(r, "Matrícula (como o edital diz)", "matrícula"),
             "primeiro_visto": r.get("Primeiro visto", ""), "como_me_inscrever": passos(r.get("Como me inscrever")),

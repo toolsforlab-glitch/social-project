@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "limiar": 3,
  "cidades": [
   {
@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 101
+   "cursos_presenciais": 97
   },
   {
    "posicao": 4,

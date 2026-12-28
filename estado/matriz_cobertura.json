@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
@@ -352,16 +352,16 @@
   {
    "uf": "DF",
    "populacao": 2817381,
-   "fichas": 162,
-   "por_100_mil": 5.8,
+   "fichas": 160,
+   "por_100_mil": 5.7,
    "faltam": 0,
    "tipos": {
     "Senac": 70,
     "SENAI": 80,
     "Senar": 0,
-    "Governo do estado": 4,
+    "Governo do estado": 0,
     "Prefeituras": 0,
-    "Institutos federais": 7,
+    "Institutos federais": 9,
     "Outros": 1
    }
   },
@@ -472,6 +472,49 @@
     "AP": 1,
     "SC": 152,
     "DF": 162,
+    "PA": 340,
+    "PR": 266,
+    "RR": 45,
+    "SE": 81,
+    "TO": 49
+   },
+   "medidas": {
+    "estados_com_curso": 27,
+    "municipios_com_curso": 1044,
+    "municipios_com_3_ou_mais": 388,
+    "municipios_do_brasil": 5570,
+    "maiores_municipios_vistos": 300,
+    "maiores_com_curso": 188,
+    "populacao_minima_com_curso_pct": 45.6,
+    "populacao_minima_com_3_ou_mais_pct": 33.7,
+    "municipios_menores_com_curso": 856
+   }
+  },
+  {
+   "dia": "2026-12-28",
+   "fichas": {
+    "SP": 513,
+    "MG": 171,
+    "BA": 39,
+    "RJ": 86,
+    "PE": 8,
+    "RS": 78,
+    "CE": 41,
+    "MA": 7,
+    "AM": 2,
+    "MT": 3,
+    "RN": 2,
+    "AL": 3,
+    "ES": 26,
+    "PB": 33,
+    "PI": 18,
+    "MS": 11,
+    "GO": 122,
+    "RO": 3,
+    "AC": 1,
+    "AP": 1,
+    "SC": 152,
+    "DF": 160,
     "PA": 340,
     "PR": 266,
     "RR": 45,

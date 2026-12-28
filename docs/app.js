@@ -714,16 +714,6 @@
 
   // Botão e nota a partir do destino do link (paginas.py: curso, acesso, lista, pdf, formulario, inicio, geral).
   // Regra do projeto: quem clica tem de saber que página vai abrir e o que fazer lá.
-  // link secundário para a fonte (notícia oficial ou edital) quando o botão leva a outra página (28/12/2026; igual a
-  // fonte_html, cartao_curso.py)
-  function fonteHtml(c) {
-    var u = String(c.fonte_url || "");
-    if (u.indexOf("http") !== 0) return "";
-    var pdf = /\.pdf($|[?#])|\/documents\/d\/|\/wp-content\/uploads\/|\/files\//i.test(u);
-    return '<p class="link-oficial fonte-oficial"><a href="' + esc(u) + '" rel="noopener">' +
-      (pdf ? "Ver o edital (PDF)" : "Ler a página oficial com as regras") + "</a></p>";
-  }
-
   function destinoBotao(d, emTurma, inscricao, jaTemGuiaGovbr) {
     d = d || {};
     var conta = d.conta || "";
@@ -1952,7 +1942,7 @@
                        if (porAbrir(c)) b = { rotulo: "Ver a página oficial",
                                               nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };
                        return guiaHtml(b.nota) +
-                         '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>" + fonteHtml(c);
+                         '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
         '<p class="partilhar">' + whatsappHtml(c) + "</p>" +

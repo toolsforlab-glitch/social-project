@@ -332,60 +332,12 @@
    "notas": "2026-12-24: criado pela tarefa diária (pendência «curso presencial sem cidade», linha 240)."
   },
   {
-   "data": "2027-01-04",
-   "titulo": "SENAI ES: gratuidade regimental 2027/1",
-   "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito. 2026-12-28: o leitor ainda não apanha o edital (filtro «COMUNICADO DE VAGAS» em comunicados() de senai_es.py sem mudança); continua com o responsável; remarcado para 04/01/2027."
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
-   "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027."
-  },
-  {
    "data": "2026-12-28",
    "titulo": "Taubaté: reler as turmas das Escolas do Trabalho (57 cursos)",
    "tarefa": "Abrir no Chrome https://emt.sigadep.com.br/proximas-turmas (a lista é viva: turmas, vagas que restam e «Matrículas abertas»). Para cada curso da Entidade «Escolas do Trabalho da Prefeitura de Taubaté»: sem nenhuma turma com «Matrículas abertas», passar a Expirado; se mudaram as turmas, corrigir a descrição, o início e a duração; cursos novos, criar. A página não dá prazo de inscrição, por isso os cursos não saem sozinhos. Repetir todas as semanas até 16/02/2027 (última turma a começar) ou até haver leitor automático (pendência aberta a 18/12/2026).",
    "precisa_do_responsavel": false,
    "feito": "2026-12-22: substituído pelo leitor automático taubate_emt.py, na rotina diária (pendência de 18/12).",
    "notas": "2026-12-18: criado pela tarefa diária."
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "Limeira: curso de mecânica de automóveis e motocicletas (C-de70deff, Rever)",
-   "tarefa": "A página https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas não diz o prazo nem as vagas (E7), por isso o curso está em Rever. Ver no Chrome se a Prefeitura já divulgou a data da aula inaugural, o prazo ou as vagas; se sim, publicar.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. Página lida no Chrome a 21/12: sem prazo nem vagas. 2026-12-28: página lida no Chrome: continua sem prazo nem vagas; nada novo na web; remarcado para 04/01/2027."
-  },
-  {
-   "data": "2027-01-04",
-   "titulo": "Fortaleza: Inteligência Artificial (C-2b8ac367, Rever)",
-   "tarefa": "A notícia da Prefeitura anuncia o curso, mas a 21/12 não estava no formulário https://fortaleza-link-unico.onrender.com/. Ver se já aparece; se até 11/01/2027 não aparecer, passar a Oculto.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-28: o formulário tem 10 cursos (Manicure, Designer de Sobrancelhas, Trancista, Marketing Digital, Recepcionista, Social Media, Extensão de Cílios, Assistente de Logística, Designer de Unhas, Auxiliar Administrativo), sem Inteligência Artificial; remarcado para 04/01/2027."
-  },
-  {
-   "data": "2027-01-05",
-   "titulo": "EJA de Macapá: botão direto ao sistema Escola Pública (M34)",
-   "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: regra M34 (botão direto ao portal). 2026-12-28: escolapublica.ap.gov.br só tem a pré-matrícula do ensino integral (15/12/2026 a 21/01/2027); a EJA ainda não aparece; remarcado para 05/01/2027 (junto com o item da EJA do Amapá)."
-  },
-  {
-   "data": "2027-01-02",
-   "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
-   "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json). 2026-12-28: grade de Vila Curuçá lida no Chrome com o leitor de PDF (cerca de 40 cursos e 66 turmas, várias só para crianças); as 7 unidades devem dar perto de 250 cursos: volume grande para a tarefa diária (T3: lista estruturada, vale um leitor). Levado ao responsável; remarcado para 02/01/2027."
   },
   {
    "data": "2026-12-29",
@@ -420,10 +372,58 @@
    "notas": "2026-12-21: criado pela tarefa diária."
   },
   {
+   "data": "2026-12-29",
+   "titulo": "IFPA Campus Rural de Marabá: FIC Auxiliar de Operação de Biodigestor (Energife), inscrições prorrogadas até 07/01/2027",
+   "tarefa": "A página https://prosel.ifpa.edu.br/fic-energife-auxiliar-de-operacao-de-biodigestor-maraba-rural (Edital 05/2026, 20 vagas, 160 horas, presencial, 18 anos e ensino médio completo, inscrição por formulário) diz «INSCRIÇÕES PRORROGADAS ATÉ 07 de janeiro de 2027», mas o início das aulas na página ainda é o de maio de 2026. Ler no Chrome a Retificação 04 (cronograma) e o edital (forma de preenchimento das vagas, E3) com o leitor de PDF; com datas e seleção sem prova, criar o curso (F6: IFPA, LDB art. 3.º, VI). Data-limite: 07/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-28: criado pela tarefa diária (Prosel do IFPA, «Outros programas»)."
+  },
+  {
    "data": "2026-12-30",
    "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
    "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
    "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12."
+  },
+  {
+   "data": "2027-01-02",
+   "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
+   "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json). 2026-12-28: grade de Vila Curuçá lida no Chrome com o leitor de PDF (cerca de 40 cursos e 66 turmas, várias só para crianças); as 7 unidades devem dar perto de 250 cursos: volume grande para a tarefa diária (T3: lista estruturada, vale um leitor). Levado ao responsável; remarcado para 02/01/2027."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "SENAI ES: gratuidade regimental 2027/1",
+   "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito. 2026-12-28: o leitor ainda não apanha o edital (filtro «COMUNICADO DE VAGAS» em comunicados() de senai_es.py sem mudança); continua com o responsável; remarcado para 04/01/2027."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Manaus: Empreendedoras em Movimento (ITEAM), achar a página oficial",
+   "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Limeira: curso de mecânica de automóveis e motocicletas (C-de70deff, Rever)",
+   "tarefa": "A página https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas não diz o prazo nem as vagas (E7), por isso o curso está em Rever. Ver no Chrome se a Prefeitura já divulgou a data da aula inaugural, o prazo ou as vagas; se sim, publicar.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária. Página lida no Chrome a 21/12: sem prazo nem vagas. 2026-12-28: página lida no Chrome: continua sem prazo nem vagas; nada novo na web; remarcado para 04/01/2027."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Fortaleza: Inteligência Artificial (C-2b8ac367, Rever)",
+   "tarefa": "A notícia da Prefeitura anuncia o curso, mas a 21/12 não estava no formulário https://fortaleza-link-unico.onrender.com/. Ver se já aparece; se até 11/01/2027 não aparecer, passar a Oculto.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-28: o formulário tem 10 cursos (Manicure, Designer de Sobrancelhas, Trancista, Marketing Digital, Recepcionista, Social Media, Extensão de Cílios, Assistente de Logística, Designer de Unhas, Auxiliar Administrativo), sem Inteligência Artificial; remarcado para 04/01/2027."
   },
   {
    "data": "2027-01-04",
@@ -459,6 +459,19 @@
    "data": "2027-01-04",
    "titulo": "GA: eventos novos de 28/12 (abrir_outro_link e ver_caminho_area)",
    "tarefa": "No Chrome, relatório de eventos do GA (28 dias): ver se abrir_outro_link e ver_caminho_area já apareceram e quantos cliques têm. O responsável autorizou a 28/12/2026 marcar abrir_outro_link como evento principal quando aparecer; para ver_caminho_area, perguntar antes. Contar ao responsável quantos cliques o link «Ver o caminho em …» do cartão teve na primeira semana, ao lado de abrir_inscricao. Atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» com os dois eventos e a saída de whatsapp_curso."
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Programa Trajetórias (Porto Alegre): a página voltou?",
+   "tarefa": "A 28/12/2026 a página https://prefeitura.poa.br/trajetorias respondia «Acesso negado» (403) e os 25 cursos do programa (linhas com esse Link na aba Cursos) ganharam um «Aviso no site». No Chrome, sem VPN ou com VPN do Brasil: abrir a página. Se voltou, apagar o aviso dos 25 cursos (coluna «Aviso no site») e conferir se as datas (4 a 25/01/2027) e o formulário do Senac-RS continuam iguais. Se continua fora do ar ou mudou de endereço, contar ao responsável e propor o novo destino do botão. Achar as linhas pelo Link, nunca pelo número (as linhas mudam)."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "EJA de Macapá: botão direto ao sistema Escola Pública (M34)",
+   "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-21: regra M34 (botão direto ao portal). 2026-12-28: escolapublica.ap.gov.br só tem a pré-matrícula do ensino integral (15/12/2026 a 21/01/2027); a EJA ainda não aparece; remarcado para 05/01/2027 (junto com o item da EJA do Amapá)."
   },
   {
    "data": "2027-01-05",
@@ -829,14 +842,6 @@
    "tarefa": "O Edital 080/2026 do IFMS tem inscrições do 2.º semestre de 17/05 a 13/06/2027 (página: https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2 ; abre no Chrome sem VPN). Ver o quadro de cursos do 2.º semestre e criar os cursos Básico I por cidade (M8, M28), como os 20 de 13/12/2026; os do 1.º semestre já terão saído por prazo.",
    "precisa_do_responsavel": false,
    "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Mato Grosso do Sul)."
-  },
-  {
-   "data": "2026-12-29",
-   "titulo": "IFPA Campus Rural de Marabá: FIC Auxiliar de Operação de Biodigestor (Energife), inscrições prorrogadas até 07/01/2027",
-   "tarefa": "A página https://prosel.ifpa.edu.br/fic-energife-auxiliar-de-operacao-de-biodigestor-maraba-rural (Edital 05/2026, 20 vagas, 160 horas, presencial, 18 anos e ensino médio completo, inscrição por formulário) diz «INSCRIÇÕES PRORROGADAS ATÉ 07 de janeiro de 2027», mas o início das aulas na página ainda é o de maio de 2026. Ler no Chrome a Retificação 04 (cronograma) e o edital (forma de preenchimento das vagas, E3) com o leitor de PDF; com datas e seleção sem prova, criar o curso (F6: IFPA, LDB art. 3.º, VI). Data-limite: 07/01/2027.",
-   "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-28: criado pela tarefa diária (Prosel do IFPA, «Outros programas»)."
   }
  ]
 }

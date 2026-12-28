@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Botões que caíam em portais «secos» e link da fonte por baixo do botão (28/12/2026)
 - Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
 - Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
 - SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
@@ -67,6 +68,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+
+## Botões que caíam em portais «secos» e link da fonte por baixo do botão (28/12/2026)
+
+Pedido do responsável ao ver a EJA de Fortaleza: o botão prometia «Ver o curso e se inscrever» e abria um campo de CPF. Varredura: dos 4.288 cursos visíveis, 372 têm «Página do curso» diferente do «Link»; 257 estavam com o destino `curso`. Abertos no Chrome os que não eram página de curso. Corrigidos em `DESTINOS_FONTES` (`paginas.py`), cada um com nota do que a pessoa encontra: Matrícula Online de Fortaleza (`acesso`: pede o CPF do aluno), Central de Vagas de Goiânia (`inicio`, clicar em «Solicitação de vagas – 2027»), Secretaria de Educação de Itaquaquecetuba (`inicio`, «Inscrição para Vaga Escolar»), Sesc Ler de Alagoas (`acesso`: só «Registrar» e «Login»), MEC Idiomas (`inicio`: apresentação e depois Gov.br), CadEJA do MEC (`inicio`; a matrícula é na escola) e o portal de matrícula da Sectet do Pará (228 cursos: `lista` já filtrada pela cidade, com «Fazer inscrição»). Na planilha: passo a passo de Fortaleza e de Itaquaquecetuba reescritos para bater com a tela; pré-vestibular da UEL passou a apontar para a página do processo de seleção (antes, a página inicial do SEBEC). Conferidos e sem mudança: São Luís (página da matrícula 2027, com conteúdo), IFSC, editais do Autonomia e Renda. Novo em todas as páginas de curso sem turmas: por baixo do botão, o link da fonte quando é outra página («Ler a página oficial com as regras» ou «Ver o edital (PDF)»). Regra: complemento da M34 em REGRAS.md.
 
 ## Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
 

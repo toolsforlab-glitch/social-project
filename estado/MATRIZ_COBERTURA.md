@@ -22,7 +22,7 @@ A população é um mínimo: conta só os 300 maiores municípios, dos quais 188
 
 | Estado | Habitantes (milhões) | Fichas | Por 100 mil | Senac | SENAI | Senar | Governo do estado | Prefeituras | Institutos federais | Outros | Faltam | Mudou |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SP | 44,4 | 513 | 1,2 | 275 | 117 | 1 | 28 | 75 | 11 | 6 | 464 | 0 |
+| SP | 44,4 | 511 | 1,2 | 275 | 115 | 1 | 28 | 75 | 11 | 6 | 466 | -2 |
 | MG | 20,5 | 171 | 0,8 | 0 | 0 | 164 | 0 | 5 | 0 | 2 | 281 | 0 |
 | BA | 14,1 | 39 | 0,3 | 3 | 0 | 0 | 0 | 0 | 0 | 36 | 272 | 0 |
 | RJ | 16,1 | 86 | 0,5 | 2 | 81 | 0 | 0 | 2 | 0 | 1 | 267 | 0 |
@@ -50,6 +50,6 @@ A população é um mínimo: conta só os 300 maiores municípios, dos quais 188
 | SE | 2,2 | 81 | 3,7 | 74 | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | TO | 1,5 | 49 | 3,2 | 46 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 
-Total: 2.313 fichas presenciais; faltam cerca de 2.513 para todos os estados chegarem ao alvo.
+Total: 2.311 fichas presenciais; faltam cerca de 2.515 para todos os estados chegarem ao alvo.
 
 O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.

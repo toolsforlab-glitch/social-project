@@ -16,12 +16,12 @@
   {
    "uf": "SP",
    "populacao": 44411238,
-   "fichas": 513,
+   "fichas": 511,
    "por_100_mil": 1.2,
-   "faltam": 464,
+   "faltam": 466,
    "tipos": {
     "Senac": 275,
-    "SENAI": 117,
+    "SENAI": 115,
     "Senar": 1,
     "Governo do estado": 28,
     "Prefeituras": 75,
@@ -493,7 +493,7 @@
   {
    "dia": "2026-12-28",
    "fichas": {
-    "SP": 513,
+    "SP": 511,
     "MG": 171,
     "BA": 39,
     "RJ": 86,

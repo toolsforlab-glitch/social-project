@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T19:20",
+ "atualizado": "2026-12-28T19:23",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -416439,8 +416439,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -416509,8 +416543,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -416579,8 +416658,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -416649,8 +416740,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "250 horas-aula",
@@ -416719,8 +416855,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "160 horas-aula",
@@ -416789,8 +416970,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "180 horas-aula",
@@ -416859,8 +417085,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -416929,8 +417200,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "166 horas-aula",
@@ -416999,8 +417315,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "160 horas-aula",
@@ -417070,8 +417398,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "160 horas-aula",
@@ -417140,8 +417513,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417210,8 +417595,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417281,8 +417678,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417351,8 +417771,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -417421,8 +417864,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417491,8 +417946,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "160 horas-aula",
@@ -417561,8 +418061,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417632,8 +418144,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "256 horas-aula",
@@ -417703,8 +418260,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "250 horas-aula",
@@ -417774,8 +418376,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417845,8 +418481,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "428 horas-aula",
@@ -417916,8 +418597,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -417986,8 +418701,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418056,8 +418805,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418126,8 +418909,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418196,8 +419013,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418266,8 +419095,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -418336,8 +419199,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418406,8 +419281,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "260 horas-aula",
@@ -418476,8 +419363,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418546,8 +419456,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418616,8 +419538,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418686,8 +419620,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -418756,8 +419702,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -418826,8 +419795,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "280 horas-aula",
@@ -418896,8 +419877,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -418966,8 +419970,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -419037,8 +420053,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "230 horas-aula",
@@ -419108,8 +420147,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "230 horas-aula",
@@ -419178,8 +420251,53 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "160 horas-aula",
@@ -419248,8 +420366,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "220 horas-aula",
@@ -419318,8 +420459,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -419388,8 +420541,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "200 horas-aula",
@@ -419458,8 +420623,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "240 horas-aula",
@@ -419529,8 +420706,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -419599,8 +420788,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "36 horas-aula",
@@ -419670,8 +420871,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "20 horas-aula",
@@ -419740,8 +420953,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -419810,8 +421035,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -419880,8 +421117,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -419951,8 +421200,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -420022,8 +421294,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -420092,8 +421387,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -420162,8 +421491,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "36 horas-aula",
@@ -420232,8 +421573,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -420302,8 +421655,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "20 horas-aula",
@@ -420372,8 +421748,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -420443,8 +421842,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "30 horas-aula",
@@ -420514,8 +421925,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -420585,8 +422008,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -420656,8 +422091,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "70 horas-aula",
@@ -420727,8 +422174,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "30 horas-aula",
@@ -420798,8 +422257,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "24 horas-aula",
@@ -420869,8 +422351,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "24 horas-aula",
@@ -420940,8 +422445,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "50 horas-aula",
@@ -421011,8 +422539,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "70 horas-aula",
@@ -421082,8 +422622,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -421152,8 +422715,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "8 horas-aula",
@@ -421223,8 +422809,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -421294,8 +422892,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -421365,8 +422986,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas-aula",
@@ -421435,8 +423068,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "12 horas-aula",
@@ -421505,8 +423161,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Sobradinho",
+     "municipio": "Sobradinho",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Quadra 13 Área Especial Nº 3 Lotes A/F",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 20h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "80 horas-aula",
@@ -421576,8 +423266,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -421646,8 +423348,42 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Brasília (Sesi/Senai SIG)",
+     "municipio": "Brasília (SIG)",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Setor de Indústrias Gráficas, Quadra 6, Lote 1.100",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 7h às 18h",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -421717,8 +423453,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "80 horas-aula",
@@ -421787,8 +423546,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "36 horas-aula",
@@ -421857,8 +423628,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",
@@ -421927,8 +423710,31 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Gama",
+     "municipio": "Gama",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial Entrequadras 2 e 8 Setor Sul",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "120 horas-aula",
@@ -421997,8 +423803,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "Senai Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.sistemafibra.org.br/senai/institucional/contatos",
+     "bairro": "",
+     "morada": "Área Especial nº 2 - Setor C Norte",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "Dias úteis, das 8h às 21h30",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas-aula",

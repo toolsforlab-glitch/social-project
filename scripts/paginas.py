@@ -273,6 +273,18 @@ DESTINOS_FONTES = [
         "nota": "Na página do curso, o preço aparece como R$ 0,00. Clique em “Comprar”: é assim que a loja do Sebrae "
                 "faz a inscrição gratuita, sem pagar nada. A página pode abrir na loja do Sebrae do seu estado: é o "
                 "mesmo curso."}),
+    # Senac Roraima e SENAI Maranhão (28/12/2026, aviso «fontes sem destino conhecido» do gerador): o link da turma abre a
+    # página do edital. No Senac RR (send.rr.senac.br/site/psg/curso_selecao/N) há uma linha por turma, com cidade,
+    # curso e período de inscrição (senac_rr.py). Na FIEMA (fiema.org.br/edital/N/…) a página tem o título, as datas e
+    # o edital em PDF (senac_ma.py).
+    (r"^https://send\.rr\.senac\.br/site/psg/curso_selecao/", {
+        "tipo": "lista", "nome": "Senac Roraima",
+        "nota": "Na página do edital, procure a sua cidade e o nome do curso: a linha da turma mostra o período de "
+                "inscrição."}),
+    (r"^https://www\.fiema\.org\.br/edital/", {
+        "tipo": "curso", "nome": "SENAI Maranhão",
+        "nota": "É a página do edital: os cursos, as vagas e a forma de inscrição estão no documento (PDF) que a "
+                "página traz."}),
     # Senac Pará, Bahia e Tocantins (27/11/2026): o link da turma abre a página da seleção (PA) ou a lista de vagas (BA,
     # TO), como descrevem senac_pa.py, senac_ba.py e senac_to.py; não há página só da turma
     (r"^https://www\.pa\.senac\.br/psg/selecao/detalhar/", {

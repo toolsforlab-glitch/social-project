@@ -426,7 +426,7 @@ def cartao(c, turmas, cidades, lugar):
                 if u.get("o_que_levar"):
                     ls.append("Leve: " + e(u["o_que_levar"]))
                 itens.append("<li>" + "<br>".join(ls) + "</li>")
-            corpo.append('<div class="onde"><p class="onde-titulo">Onde se inscrever</p><ul>' + "".join(itens) + "</ul></div>")
+            corpo.append('<div class="onde"><p class="onde-titulo">' + e(c.get("onde_titulo") or "Onde se inscrever") + '</p><ul>' + "".join(itens) + "</ul></div>")
         passos = [p for p in c.get("como_me_inscrever") or [] if p]
         if passos:
             corpo.append('<details class="passos" open><summary>Como se inscrever</summary><ol>'

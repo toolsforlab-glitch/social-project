@@ -38,7 +38,7 @@ TEC = re.compile(r"banco de dados|desenvolvedor|python|cloud|ciberné|hacker|lin
                  r"computadores", re.I)
 DIG = re.compile(r"computador com ia|photoshop|indesign|illustrator|adobe", re.I)
 NEG = re.compile(r"^gestão|produtividade|comprador|recursos humanos|metodologias", re.I)
-CAMPOS = ["Descrição", "Cidade", "Modalidade", "Turno", "Duração", "Idade mínima", "Escolaridade mínima", "Necessidades"]
+CAMPOS = ["Descrição", "Cidade", "Onde se inscrever", "Modalidade", "Turno", "Duração", "Idade mínima", "Escolaridade mínima", "Necessidades"]
 
 
 def lista_e(xs):
@@ -147,10 +147,20 @@ def main():
         print("SENAI DF: nenhum curso publicado para servir de modelo; nada feito.")
         return 0
     por_id = {r["ID"]: r for r in linhas}
+    # escolas com endereço na aba Organizações (regra M39, 28/12/2026): a inscrição é pela internet, por isso o campo vai
+    # com «aulas:» à frente e o site mostra «Onde são as aulas», com o endereço de cada escola que tem o curso
+    orgs = {(o.get("Município") or "").strip(): o["ID"].strip() for o in (base.tabela("Organizações") if "Organizações" in base.abas() else [])
+            if (o.get("Entidade responsável") or "").strip() == "SENAI Distrito Federal" and o.get("ID")}
+
+    def onde(c):
+        ids = list(dict.fromkeys(orgs.get(ESCOLA.get(esc, esc), "") for esc, _, _ in c["turmas"]))
+        return "aulas: " + ", ".join(ids) if ids and all(ids) else ""
     vistos, novos, alts = set(), [], []
     ev_base = (modelo.get("Evidência") or "").split(" | requisitos: «")[0]
     for c in lidos.values():
         f = campos(c)
+        if onde(c):
+            f["Onde se inscrever"] = onde(c)
         ident = id_curso(LINK, f["Título"])
         vistos.add(ident)
         ev = (ev_base + f" | requisitos: «{c['req']}» ({LINK})")[:2500] if c["req"] else ev_base

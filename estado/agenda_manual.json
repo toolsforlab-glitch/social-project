@@ -834,8 +834,8 @@
   },
   {
    "data": "2027-04-12",
-   "titulo": "Reler no Chrome a página «Contatos» do SENAI DF (endereço das quatro escolas)",
-   "tarefa": "A página https://www.sistemafibra.org.br/senai/institucional/contatos recusa o GitHub; os endereços das escolas do SENAI DF (unidades O-0071 a O-0074) valem pela cópia em estado/navegador/paginas/senai_df_contatos.txt, que expira 120 dias depois de 28/12/2026 (regra M39). Abrir a página no Chrome, gravar o texto de novo no mesmo ficheiro com a data nova na 1.ª linha («#LIDO|AAAA-MM-DD|endereço») e rodar verificar_organizacoes.py."
+   "titulo": "Reler no Chrome as páginas de endereço guardadas (SENAI DF e 15 câmpus do IFSC)",
+   "tarefa": "A página https://www.sistemafibra.org.br/senai/institucional/contatos recusa o GitHub; os endereços das escolas do SENAI DF (unidades O-0071 a O-0074) valem pela cópia em estado/navegador/paginas/senai_df_contatos.txt, que expira 120 dias depois de 28/12/2026 (regra M39). Abrir a página no Chrome, gravar o texto de novo no mesmo ficheiro com a data nova na 1.ª linha («#LIDO|AAAA-MM-DD|endereço») e rodar verificar_organizacoes.py. O mesmo vale para as 15 páginas de câmpus do IFSC (estado/navegador/paginas/ifsc_campus_*.txt; unidades O-0075 a O-0089): o portal do IFSC chega vazio ao GitHub, por isso o endereço vale pela cópia do Chrome."
   },
   {
    "data": "2027-04-20",

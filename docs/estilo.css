@@ -62,6 +62,10 @@ a:hover { color: var(--anil-escuro); }
 
 .dentro { max-width: var(--largura); margin: 0 auto; padding-left: 1.15rem; padding-right: 1.15rem; }
 main.dentro { padding-top: 2rem; padding-bottom: 3rem; }
+/* 28/12/2026: endereço comprido sem espaços (passo de inscrição, página de feeds) saía da tela no celular e a
+   página rolava de lado. Agora quebra dentro da caixa. */
+main { overflow-wrap: break-word; }
+main code { overflow-wrap: anywhere; }
 
 h1, h2, h3 { line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 .6rem; }
 /* título da página menor (8/12/2026, pedido do responsável: «está enorme»; era clamp(2rem, 6vw, 2.9rem)) */

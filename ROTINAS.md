@@ -174,6 +174,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senai_rn.py` | Cursos do dia |  | Vagas gratuitas regimentais do SENAI Rio Grande do Norte, lidas da lista «Oportunidades» e do edital, sem Claude (26/11/2026). |
 | `senai_ro.py` | Cursos do dia |  | SENAI Rondônia, Programa de Gratuidade Regimental (aprendizagem industrial), lido por código, sem Claude (27/11/2026). |
 | `senai_sc.py` | Cursos do dia |  | Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina, lidas por código, sem Claude (28/11/2026). |
+| `fontes_links.py` | Cursos do dia |  | Confere se o link da fonte (notícia ou edital mostrado por baixo do botão, M34) ainda abre; 404 ou 410 em dois dias seguidos tira o link da página e abre pendência (28/12/2026). Sem Claude. |
 | `senar_mg.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Minas, lidos da «Agenda de Cursos Programados» oficial, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `senar_play.py` | Cursos do dia |  | Cursos on-line gratuitos do Senar Play (EaD do Serviço Nacional de Aprendizagem Rural), sem Claude (28/11/2026). |
 | `senar_pr.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Paraná, lidos do catálogo oficial com as próximas turmas, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |

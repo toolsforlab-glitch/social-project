@@ -16,6 +16,7 @@ pendência em «Pendências para verificar» (a tarefa diária trata). Sem plani
 Uso: python3 auditar_site.py [pasta docs] [--sem-planilha]
 """
 import collections
+import datetime
 import json
 import os
 import re
@@ -38,7 +39,11 @@ CARTAO_GERAL_PERMITIDO = {
 # M34 (21/12/2026, pedido do responsável): o botão leva direto ao portal de inscrição; a notícia oficial só fica quando
 # não há onde se inscrever. Cada exceção com o motivo; ao abrir o portal, troca-se o destino e o curso sai daqui.
 NOTICIA = re.compile(r"/(noticias?|news|imprensa|blog|materias?)(/|$)|^https?://(www\.)?agencia[a-z]*\.|/\d{4}/\d{2}/\d{2}/", re.I)
+# Cursos cuja notícia da fonte foi conferida à mão (id: AAAA-MM-DD); ver o bloco «M34, complemento de 28/12/2026»
+FONTE_CONFERIDA = {}
+
 NOTICIA_SEM_PORTAL = {
+    "C-ad0359ea": "Pré-vestibular da UEL: a página do processo de seleção do SEBEC (com os links de inscrição e o edital) fica em /noticias/",
     "C-1735b440": "IFB Gama: cotas por inscrição presencial e ampla concorrência por envio de documentos, sem portal",
     "C-17e33791": "EJA de Boa Vista: matrícula pelo aplicativo e por telefone",
     "C-b08e2ad1": "Catálogo da UVPR (Paraná): a notícia não dá o endereço do catálogo",
@@ -104,6 +109,27 @@ def auditar(docs):
         u = c.get("url") or ""
         if NOTICIA.search(u) and not re.search(r"\.pdf($|[?#])", u, re.I) and c.get("id") not in NOTICIA_SEM_PORTAL:
             graves["botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)"].append(
+                f"{c.get('id')} {c.get('titulo', '')[:50]} → {u[:90]}")
+    # M34, complemento de 28/12/2026: a notícia (link da fonte, por baixo do botão) tem de ser a do ciclo em vigor.
+    # Cartão reaproveitado de um ciclo para o outro (aberto há 300 dias ou mais) ou com ano no título dois ou mais anos
+    # à frente do ano da notícia: alguém tem de conferir se a notícia ainda é a atual. Depois de conferida, o curso
+    # entra em FONTE_CONFERIDA com a data, e o aviso só volta 300 dias depois.
+    for c in dados:
+        u = str(c.get("fonte_url") or "")
+        if not u.startswith("http"):
+            continue
+        base_dia = max(str(c.get("primeiro_visto") or "")[:10], FONTE_CONFERIDA.get(c.get("id"), ""))
+        try:
+            idade = (datetime.date.fromisoformat(dia) - datetime.date.fromisoformat(base_dia)).days
+        except ValueError:
+            idade = 0
+        anos_url = [int(a) for a in re.findall(r"(?<!\d)(20[2-4]\d)(?!\d)", u)]
+        ano_titulo = [int(a) for a in re.findall(r"(?<!\d)(20[2-4]\d)(?!\d)", c.get("titulo") or "")]
+        if idade >= 300:
+            graves["notícia da fonte pode ser de um ciclo anterior (cartão aberto há 300 dias ou mais; conferir e pôr "
+                   "em FONTE_CONFERIDA, auditar_site.py)"].append(f"{c.get('id')} {c.get('titulo', '')[:50]} → {u[:90]}")
+        elif anos_url and ano_titulo and max(anos_url) <= max(ano_titulo) - 2:
+            graves["notícia da fonte com ano anterior ao do curso (M34: trocar o Link pela notícia do ciclo em vigor)"].append(
                 f"{c.get('id')} {c.get('titulo', '')[:50]} → {u[:90]}")
     if not any(c.get("turmas_abertas") for c in dados):
         # 28/12/2026: o aviso dizia «coluna da planilha renomeada?», mas também aparece quando nenhuma contagem tem

@@ -205,13 +205,24 @@ def destino_do_curso(r):
     return None
 
 
+_FONTES_QUEBRADAS = None
+
+
 def fonte_do_curso(r):
     """Link da fonte (coluna «Link») quando é outra página que não a do botão («Página do curso»); senão, vazio."""
     pagina, link = (r.get("Página do curso") or "").strip(), (r.get("Link") or "").strip()
     limpo = lambda u: re.sub(r"[#?].*$", "", u).rstrip("/").lower().replace("://www.", "://")  # noqa: E731
     if not pagina or not link.startswith("http") or limpo(pagina) == limpo(link):
         return ""
-    return link
+    # link que saiu do ar (404 ou 410 em dois dias seguidos, fontes_links.py): não se mostra
+    global _FONTES_QUEBRADAS
+    if _FONTES_QUEBRADAS is None:
+        try:
+            _FONTES_QUEBRADAS = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado",
+                                                                "fontes_links.json"), encoding="utf-8")).get("quebrados", []))
+        except (OSError, ValueError):
+            _FONTES_QUEBRADAS = set()
+    return "" if link in _FONTES_QUEBRADAS else link
 
 
 def abertura_da_turma(t):

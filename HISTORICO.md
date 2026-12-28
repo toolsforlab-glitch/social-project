@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- A notícia da fonte acompanha o botão: regra e duas guardas (28/12/2026)
 - Botões que caíam em portais «secos» e link da fonte por baixo do botão (28/12/2026)
 - Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
 - Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
@@ -69,6 +70,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+
+## A notícia da fonte acompanha o botão: regra e duas guardas (28/12/2026)
+
+Pedido do responsável («para não dar erro na próxima turma»). O «Link» (notícia ou edital) e a «Página do curso» (botão) são colunas separadas: num cartão reaproveitado de um ciclo para o outro, a notícia antiga ficaria por baixo do botão novo. (1) Regra: complemento (d) da M34, «o botão e a fonte trocam-se juntos». (2) `fontes_links.py`, novo, todos os dias no fluxo dos cursos do dia: abre os links da fonte dos cursos visíveis (34 endereços em 372 cursos a 28/12); 404 ou 410 em dois dias seguidos põe o endereço em `estado/fontes_links.json` («quebrados»), `construir_site.py` deixa de o mostrar e abre-se pendência; 403 e erros de rede não contam (recusas ao GitHub). (3) `auditar_site.py`: acusa o cartão com fonte aberto há 300 dias ou mais e a notícia com ano dois ou mais anos atrás do título; `FONTE_CONFERIDA` guarda os já conferidos. A página do processo de seleção do pré-vestibular da UEL entrou em `NOTICIA_SEM_PORTAL` (fica em /noticias/ mas é a página de inscrição).
 
 ## Botões que caíam em portais «secos» e link da fonte por baixo do botão (28/12/2026)
 

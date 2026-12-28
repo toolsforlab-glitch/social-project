@@ -184,14 +184,21 @@ VIGIAS = [
      "verificar": "Processo seletivo novo de curso para a comunidade no IFCE. Abra a página e o edital: entra se for "
                   "gratuito, sem prova (sorteio, ordem de inscrição ou análise de documentos) e com inscrições abertas. "
                   "Peça ao Claude para criar o curso."},
-    {"nome": "IFPB (editais)",
-     "itens": ["https://www.ifpb.edu.br/editais"], "estado": "estado/ifpb_editais.json",
-     "item": r'<a aria-labelledby="[^"]+" href="([^"]+)"></a><div class="card-inner"><div class="card-summary">(<h2 class="title"[^>]*>[^<]+</h2>(?:<p class="description">[^<]*</p>)?)',
-     "incluir": r"\bFIC\b|Forma[çc][ãa]o Inicial|Subsequente|\bEJA\b|Proeja|Mulheres Mil|qualifica|\bcursos?\b",
-     "excluir": r"P[óo]s-Gradua|Mestrado|Doutorado|Especializa|Licenciatura|Bacharelado|Superior|Gradua|Transferid|Diplomad|professor|educador|docente|servidor|bolsista|tutor|coordena|estagi|aux[íi]lio|afastamento|incuba|mentor|monitor|substitut|PSCT|vestibular|profissiona|artigo|PRPIPG|pesquisa",
-     "link": "https://www.ifpb.edu.br/editais",
-     "verificar": "Edital novo de curso para a comunidade no IFPB. Abra o edital: entra se for gratuito, sem prova "
-                  "(o PSCT usa notas e fica fora) e com inscrições abertas. Peça ao Claude para criar o curso."},
+    # IFPB. 28/12/2026 (revisão das vigias): a página ifpb.edu.br/editais só lista editais de servidores e professores
+    # (20 lidos, 0 passavam no filtro) e nunca avisaria de um curso. A vigia passa a olhar as edições dos processos
+    # seletivos de estudantes no Portal do Estudante: EJA-EPT/PROEJA (processo 7) e Ensino Profissional Marítimo
+    # (processo 12). PSCT (notas), SiSU, PSE, pós-graduação e bolsistas ficam fora. Estado novo: a primeira leitura só
+    # guarda as edições que já existem (as de EJA 2027.1 fecharam em novembro de 2026).
+    {"nome": "IFPB (processos seletivos de estudantes: EJA-EPT e Ensino Profissional Marítimo)",
+     "itens": ["https://estudante.ifpb.edu.br/processoseletivo/processo/7/",
+               "https://estudante.ifpb.edu.br/processoseletivo/processo/12/"],
+     "estado": "estado/ifpb_selecoes.json",
+     "item": r'<a href="(/processoseletivo/processo/(?:7|12)/edicao/\d+/)">([^<]+)</a>',
+     "incluir": r"EJA|PROEJA|EPM|Mar[íi]timo", "excluir": r"P[óo]s-Gradua|Especializa|Bolsista",
+     "link": "https://estudante.ifpb.edu.br/processoseletivo/",
+     "verificar": "Edição nova de processo seletivo de estudantes no IFPB (EJA-EPT ou Ensino Profissional Marítimo). "
+                  "Abra a edição e o edital: entra se for gratuito, sem prova nem notas (sorteio, ordem de inscrição "
+                  "ou análise de documentos) e com inscrições abertas. Peça ao Claude para criar o curso."},
     # IF Baiano: as aberturas de cursos FIC (muitas do Mulheres Mil, com bolsa) saem como notícias no WordPress do
     # portal, com inscrições de dois ou três dias (ex.: Ruy Barbosa, Operadora de Computador, 17 a 19/11/2026, ordem de
     # inscrição). Lê-se a lista pública de notícias com as palavras abaixo.

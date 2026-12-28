@@ -106,7 +106,12 @@ def auditar(docs):
             graves["botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)"].append(
                 f"{c.get('id')} {c.get('titulo', '')[:50]} → {u[:90]}")
     if not any(c.get("turmas_abertas") for c in dados):
-        avisos["nenhum curso com «Turmas abertas (cartão geral)» (coluna da planilha renomeada?)"].append("cursos.json")
+        # 28/12/2026: o aviso dizia «coluna da planilha renomeada?», mas também aparece quando nenhuma contagem tem
+        # menos de 7 dias (o site só mostra contagens recentes). Foi o caso: as contagens feitas à mão eram de 27/11 a
+        # 19/12 e a única automática (Senac RJ) parou a 13/12, porque a página do Senac RJ passou a dizer «Nenhuma
+        # turma disponível no momento» (o cartão está «Expirado», certo). O texto do aviso diz agora as duas causas.
+        avisos["nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ "
+               "em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)"].append("cursos.json")
 
     # links de entrada de cada página
     entrada = collections.Counter()

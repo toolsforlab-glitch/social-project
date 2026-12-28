@@ -1924,7 +1924,7 @@
           .filter(function (g) { return g[0].length; })  // turmas só por abrir não são «com inscrições abertas» (8/12/2026)
           .map(function (g) { return '<div class="onde turmas"><p class="onde-titulo">' + g[1] + '</p><ul>' +
             g[0].map(function (t) { return turmaHtml(t, true, c.titulo, c); }).join("") + "</ul></div>"; }).join("") :
-        c.onde_inscrever && c.onde_inscrever.length ? '<div class="onde"><p class="onde-titulo">Onde se inscrever</p><ul>' +
+        c.onde_inscrever && c.onde_inscrever.length ? '<div class="onde"><p class="onde-titulo">' + esc(c.onde_titulo || "Onde se inscrever") + '</p><ul>' +
           c.onde_inscrever.map(function (u) {
             var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
             var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");

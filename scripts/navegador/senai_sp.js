@@ -53,6 +53,25 @@ window.__senai = { fase: "a começar", feito: false, erro: "" };
       }
       if (!novos) break;
     }
+    // descrição de cada curso (28/12/2026): na lista vem cortada aos 90 caracteres; a página do curso
+    // (/curso/<slug>/<id>) tem o texto inteiro, no primeiro «p.card-text». Se a página falhar, o campo vai vazio.
+    const filaC = Object.values(cursos);
+    let nD = 0;
+    await Promise.all([0, 1, 2, 3].map(async () => {
+      while (filaC.length) {
+        const c = filaC.shift();
+        window.__senai.fase = "descrições: " + (++nD) + " de " + Object.keys(cursos).length;
+        let desc = "";
+        try {
+          const pg = await doc("/curso/" + c[3] + "/" + c[1]);
+          const p1 = pg.querySelector("p.card-text");
+          desc = p1 ? limpa(p1.textContent) : "";
+          if (/\.\.\.$/.test(desc)) desc = "";  // texto cortado não serve
+        } catch (e) { desc = ""; }
+        c.push(desc.slice(0, 900));
+        await espera(100);
+      }
+    }));
     Object.values(cursos).forEach((c) => linhas.push(c.map(limpa).join("|")));
     // 2. turmas de cada curso em cada escola (só presenciais; os a distância ficam de fora por agora)
     const fila = pares.filter((p) => !/dist[âa]ncia|online|ead/i.test(p.estrategia));

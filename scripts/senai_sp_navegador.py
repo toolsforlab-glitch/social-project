@@ -11,7 +11,8 @@ scripts/navegador/senai_sp.js corre no Chrome, numa página do site; o texto vai
 
 Formato do ficheiro (campos separados por «|», linhas separadas por «¶» ou mudança de linha):
 - «#LIDO|AAAA-MM-DD»; «#GRATIS|<texto das perguntas frequentes à volta de «cursos livres gratuitos»>»;
-- «C|cursoId|título|slug|carga horária|área|estratégia»;
+- «C|cursoId|título|slug|carga horária|área|estratégia|descrição» (a descrição desde 28/12/2026: o texto de
+  apresentação da página do curso);
 - «T|cursoId|escolaId|cidade da escola|bairro|endereço|cidade na turma|modalidade|vagas|início|fim|período|horário|
   bolsa (1/0)|rodapé (ex.: «BOLSA INSCRIÇÃO PRESENCIAL»)|observações|requisitos».
 O extrator só manda turmas presenciais que ainda não começaram.
@@ -28,7 +29,7 @@ import os
 import re
 import sys
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim
+from base import DESCRICAO_PAGINA, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim
 from turmas import ABA, garantir_aba, hoje_ceara, id_curso, id_turma, necessidades
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -70,7 +71,8 @@ def ler():
         elif p[0] == "#GRATIS":
             gratis = "|".join(p[1:])
         elif p[0] == "C" and len(p) >= 7:
-            cursos[p[1]] = {"titulo": p[2], "slug": p[3], "carga": p[4], "area": p[5], "estrategia": p[6]}
+            cursos[p[1]] = {"titulo": p[2], "slug": p[3], "carga": p[4], "area": p[5], "estrategia": p[6],
+                            "descricao": p[7] if len(p) > 7 else ""}
         elif p[0] == "T" and len(p) >= 17:
             turmas.append(dict(zip(["curso", "escola", "cidade_escola", "bairro", "endereco", "cidade_turma", "modo", "vagas",
                                     "ini", "fim", "periodo", "horario", "bolsa", "rodape", "obs", "requisitos"], p[1:17])))
@@ -80,6 +82,12 @@ def ler():
             if m:
                 t["bairro"], t["endereco"] = m.group(1).strip(), m.group(2).strip()
     return lido, gratis, cursos, turmas
+
+
+def descricao_de(c):
+    """Texto de apresentação da página do curso, como a fonte o escreve; fora do tamanho esperado, fica sem."""
+    d = re.sub(r"\s+", " ", c.get("descricao") or "").strip()
+    return d if 40 <= len(d) <= 900 else ""
 
 
 def main():
@@ -181,7 +189,8 @@ def main():
             novo = {
                 "ID": id_curso(pagina, c["titulo"]), "Estado": "Novo", "Título": c["titulo"][:200], "Entidade": ENTIDADE,
                 "Link": pagina, "Local": "BR-SP", "Modalidade": "presencial", "País": "BR", "Região": "São Paulo",
-                "Cidade": "", "Descrição": "", "Origem da descrição": "",
+                "Cidade": "", "Descrição": descricao_de(c),
+                "Origem da descrição": DESCRICAO_PAGINA if descricao_de(c) else "",
                 "Necessidades": necessidades("", c["titulo"]), "Perfis": "todos", "Condição de acesso": "",
                 "Requisitos": requisitos[:1200], "Idade mínima": m_idade.group(1) if m_idade else "", "Renda máxima": "",
                 "Certificado": "desconhecido", "Inscrições até": "", "Início": "",
@@ -239,11 +248,16 @@ def main():
         if pode_publicar(n):
             n["Estado"], n["Nota da verificação"] = "Publicado", nota
     alteracoes_cursos = []
+    por_pagina = {f"{SITE}/curso/{c['slug']}/{k}": c for k, c in cursos.items()}
     for r in linhas_cursos:
         if r.get("Estado") == "Oculto" or (r.get("Revisto por pessoa") or "").strip():
             continue
         n_abertas = por_curso.get(r["ID"].strip(), []).count("Aberta")
         campos = {}
+        # curso já na base sem descrição: entra o texto de apresentação da página do curso (28/12/2026)
+        c_pg = por_pagina.get((r.get("Link") or "").strip())
+        if c_pg and descricao_de(c_pg) and not (r.get("Descrição") or "").strip():
+            campos.update({"Descrição": descricao_de(c_pg), "Origem da descrição": DESCRICAO_PAGINA})
         if pode_publicar(r):
             campos.update({"Estado": "Publicado", "Nota da verificação": nota})
         nova = "Aberto" if n_abertas else "Encerrado"

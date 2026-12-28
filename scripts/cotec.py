@@ -20,7 +20,7 @@ import json
 import re
 import sys
 
-from base import HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, texto_de_html, frase_certificado_gratuito
+from base import DESCRICAO_PAGINA, HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, texto_de_html, frase_certificado_gratuito
 from comum import baixar
 from turmas import ABA, garantir_aba, hoje_ceara, id_curso, id_turma, necessidades, registo
 
@@ -106,6 +106,7 @@ def main():
     novas, alteracoes, historico, cursos_novos, vistos, lidos = [], [], [], [], set(), set()
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
     fora_tecnico, fora_ead, cidade_link = [], 0, {}
+    descricoes = {}  # página do curso -> texto de apresentação da página («siteText»), a descrição do curso (28/12/2026)
     for cid in ids:
         try:
             c = ler_curso(cid)
@@ -121,6 +122,9 @@ def main():
         lidos.add(url)
         if url in ocultos:
             continue
+        apresentacao = re.sub(r"\s+", " ", texto_de_html(str(c.get("siteText") or "").encode())).strip()
+        if 40 <= len(apresentacao) <= 900:
+            descricoes[url] = apresentacao
         nome = titulo_bonito(c.get("name") or "")
         categoria = (c.get("category") or "").upper()
         if c.get("hasEdital") or "TÉCNIC" in categoria or "SUPERIOR" in categoria:
@@ -188,7 +192,9 @@ def main():
                     novo = {
                         "ID": id_curso(url, nome), "Estado": "Novo", "Título": nome[:200], "Entidade": ENTIDADE,
                         "Link": url, "Local": "BR-GO", "Modalidade": "presencial", "País": "BR", "Região": "Goiás",
-                        "Cidade": "", "Descrição": "", "Origem da descrição": "", "Necessidades": necessidades("", nome),
+                        "Cidade": "", "Descrição": descricoes.get(url, ""),
+                        "Origem da descrição": DESCRICAO_PAGINA if descricoes.get(url) else "",
+                        "Necessidades": necessidades("", nome),
                         "Perfis": "todos", "Condição de acesso": "", "Requisitos": f"Idade mínima: {idade} anos" if idade else "",
                         "Certificado": "desconhecido", "Inscrições até": "", "Início": "",
                         "Duração": f"{carga} horas" if carga else "", "Link verificado": "SIM", "Primeiro visto": hoje,
@@ -261,6 +267,10 @@ def main():
             cid = ", ".join(sorted(abertas_por_curso.get(r["ID"].strip(), set())))
             if cid and cid != (r.get("Cidade") or ""):
                 campos["Cidade"] = cid
+        # curso já na base sem descrição: entra o texto de apresentação da página do curso (28/12/2026)
+        apresentacao = descricoes.get((r.get("Link") or "").strip())
+        if apresentacao and not (r.get("Descrição") or "").strip():
+            campos.update({"Descrição": apresentacao, "Origem da descrição": DESCRICAO_PAGINA})
         if campos:
             alteracoes_cursos.append((r["_linha"], campos))
     base.atualizar(ABA, alteracoes)

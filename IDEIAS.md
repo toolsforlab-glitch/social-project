@@ -22,3 +22,11 @@ Ideias que o responsável pediu para guardar, sem decisão de fazer. Nada aqui �
 **O que falta decidir:** se entra; se entra, onde fica na busca (mais um filtro pesa na tela); e se vale também para as páginas de área. Mexe na busca: o responsável quer a opinião do Claude antes de qualquer mudança no algoritmo.
 
 **Resposta a quem sugeriu:** o responsável já respondeu (28/12/2026).
+
+## Cursos em outras línguas (guardada a 28/12/2026)
+
+**Decisão do responsável:** fica guardada por enquanto («a lista de cursos em outras línguas fica guardado por enquanto»). Primeiro esgota-se o Brasil (ver `PLANO_COBERTURA.md`).
+
+**O que já está decidido:** a prova de gratuidade pode ser a frase equivalente em espanhol ou em inglês, quando a página oficial está nessa língua (27/12/2026).
+
+**O que falta decidir quando a ideia voltar:** se entram cursos cuja página e cujas aulas são só em língua estrangeira; como avisar no cartão a língua do curso; e se ganham um filtro próprio na busca (mexe na busca: o responsável quer a opinião do Claude antes).

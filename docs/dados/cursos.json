@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:12",
+ "atualizado": "2026-12-28T18:20",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -476109,7 +476109,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "40 horas",
@@ -476180,7 +476192,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-12",
    "duracao": "70 horas",
@@ -476251,7 +476275,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras II",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb2",
+     "bairro": "Centro",
+     "morada": "Rua Marechal Arthur da Costa e Silva 1555",
+     "telefone": "3131-6464",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 70 a 120 horas, conforme a turma",
@@ -476323,7 +476381,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "60 horas",
@@ -476395,7 +476465,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "30 horas",
@@ -476467,7 +476549,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-12",
    "duracao": "60 horas",
@@ -476538,7 +476632,52 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 60 a 160 horas, conforme a turma",
@@ -476610,7 +476749,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "110 horas",
@@ -476681,7 +476832,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-11",
    "duracao": "60 horas",
@@ -476752,7 +476915,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "70 horas",
@@ -476823,7 +476998,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "70 horas",
@@ -476894,7 +477081,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-16",
    "duracao": "140 horas",
@@ -476965,7 +477164,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "100 horas",
@@ -477037,7 +477270,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-16",
    "duracao": "40 horas",
@@ -477108,7 +477353,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras II",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb2",
+     "bairro": "Centro",
+     "morada": "Rua Marechal Arthur da Costa e Silva 1555",
+     "telefone": "3131-6464",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "28 horas",
@@ -477179,7 +477436,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "20 horas",
@@ -477250,7 +477519,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "70 horas",
@@ -477321,7 +477602,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "70 horas",
@@ -477392,7 +477685,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-11",
    "duracao": "40 horas",
@@ -477463,7 +477768,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-12",
    "duracao": "40 horas",
@@ -477534,7 +477851,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-03",
    "duracao": "60 horas",
@@ -477605,7 +477934,30 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 60 a 100 horas, conforme a turma",
@@ -477677,7 +478029,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-12",
    "duracao": "70 horas",
@@ -477748,7 +478112,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "70 horas",
@@ -477819,7 +478195,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-03",
    "duracao": "70 horas",
@@ -477890,7 +478278,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 70 a 80 horas, conforme a turma",
@@ -477963,7 +478385,74 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 60 a 70 horas, conforme a turma",
@@ -478036,7 +478525,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "30 horas",
@@ -478107,7 +478608,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "160 horas",
@@ -478179,7 +478714,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "120 horas",
@@ -478249,7 +478796,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "110 horas",
@@ -478320,7 +478879,30 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "60 horas",
@@ -478392,7 +478974,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras II",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb2",
+     "bairro": "Centro",
+     "morada": "Rua Marechal Arthur da Costa e Silva 1555",
+     "telefone": "3131-6464",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "40 horas",
@@ -478464,7 +479080,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "60 horas",
@@ -478536,7 +479164,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "20 horas",
@@ -478607,7 +479247,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "de 40 a 70 horas, conforme a turma",
@@ -478679,7 +479353,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "40 horas",
@@ -478750,7 +479436,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "120 horas",
@@ -478821,7 +479519,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-03",
    "duracao": "20 horas",
@@ -478892,7 +479602,52 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "60 horas",
@@ -478964,7 +479719,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Centro",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cen",
+     "bairro": "Centro",
+     "morada": "Rua Armando Salles de Oliveira 284",
+     "telefone": "3131-6460",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "50 horas",
@@ -479034,7 +479801,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras II",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb2",
+     "bairro": "Centro",
+     "morada": "Rua Marechal Arthur da Costa e Silva 1555",
+     "telefone": "3131-6464",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-11",
    "duracao": "40 horas",
@@ -479104,7 +479883,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-03",
    "duracao": "70 horas",
@@ -479175,7 +479966,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-11",
    "duracao": "160 horas",
@@ -479246,7 +480049,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-12",
    "duracao": "60 horas",
@@ -479317,7 +480132,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "70 horas",
@@ -479388,7 +480215,52 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "70 horas",
@@ -479460,7 +480332,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "80 horas",
@@ -479531,7 +480415,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "60 horas",
@@ -479603,7 +480499,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "80 horas",
@@ -479674,7 +480582,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-11",
    "duracao": "60 horas",
@@ -479745,7 +480665,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Estiva",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/est",
+     "bairro": "Estiva",
+     "morada": "Rua Edmundo Morewood 551",
+     "telefone": "3131-6461",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "de 40 a 70 horas, conforme a turma",
@@ -479818,7 +480772,41 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Alto do Cristo",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/cto",
+     "bairro": "Alto do Cristo",
+     "morada": "Praça do Cristo Redentor s/n",
+     "telefone": "3131-6457",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "70 horas",
@@ -479891,7 +480879,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Cecap",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ccp",
+     "bairro": "Cecap",
+     "morada": "Rua Firmo Mendes Castilho 750",
+     "telefone": "3131-6459",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-04",
    "duracao": "120 horas",
@@ -479962,7 +480962,30 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    },
+    {
+     "nome": "Escola do Trabalho – Sítio Santo Antônio",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/ssa",
+     "bairro": "Sítio Santo Antonio",
+     "morada": "Av. Dr. José Ortiz Patto 2557",
+     "telefone": "3131-6462",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-02",
    "duracao": "de 60 a 70 horas, conforme a turma",
@@ -480033,7 +481056,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Areão",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/are",
+     "bairro": "Areão",
+     "morada": "Av. Santa Cruz do Areão s/n",
+     "telefone": "3131-6458",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-01",
    "duracao": "70 horas",
@@ -480104,7 +481139,19 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
+   "onde_inscrever": [
+    {
+     "nome": "Escola do Trabalho – Jabuticabeiras I",
+     "municipio": "Taubaté",
+     "site": "https://emt.sigadep.com.br/unidades/jb1",
+     "bairro": "Jabuticabeiras",
+     "morada": "Av. Monte Castelo 15",
+     "telefone": "3131-6463",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
    "verificado_em": "2026-12-28",
    "inicio": "2027-02-03",
    "duracao": "60 horas",

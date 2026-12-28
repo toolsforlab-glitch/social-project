@@ -21,7 +21,7 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 97
+   "cursos_presenciais": 96
   },
   {
    "posicao": 4,
@@ -133,7 +133,7 @@
    "cidade": "Teresina",
    "uf": "PI",
    "populacao": 866300,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 25
   },
   {
    "posicao": 20,

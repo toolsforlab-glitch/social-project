@@ -11,12 +11,12 @@ Só cursos presenciais com inscrições abertas (os on-line valem para todo o Br
 | Medida | Hoje |
 |---|---|
 | Estados com pelo menos um curso | 27 de 27 |
-| Municípios com pelo menos um curso | 1.044 de 5.570 (18,7%) (0 desde 27/12) |
-| Municípios com três cursos ou mais | 388 (0 desde 27/12) |
+| Municípios com pelo menos um curso | 1.249 de 5.570 (22,4%) (+205 desde 27/12) |
+| Municípios com três cursos ou mais | 409 (+21 desde 27/12) |
 | População em município com pelo menos um curso | pelo menos 45,6% (0,0 pontos desde 27/12) |
-| População em município com três cursos ou mais | pelo menos 33,7% (0,0 pontos desde 27/12) |
+| População em município com três cursos ou mais | pelo menos 33,8% (+0,1 pontos desde 27/12) |
 
-A população é um mínimo: conta só os 300 maiores municípios, dos quais 188 têm curso. Há mais 856 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
+A população é um mínimo: conta só os 300 maiores municípios, dos quais 188 têm curso. Há mais 1.061 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
 
 ## Por estado e por tipo de fonte
 
@@ -36,20 +36,20 @@ A população é um mínimo: conta só os 300 maiores municípios, dos quais 188
 | AL | 3,1 | 3 | 0,1 | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 66 | 0 |
 | ES | 3,8 | 26 | 0,7 | 23 | 0 | 0 | 0 | 0 | 0 | 3 | 58 | 0 |
 | PB | 4,0 | 33 | 0,8 | 32 | 0 | 0 | 0 | 0 | 0 | 1 | 54 | 0 |
-| PI | 3,3 | 18 | 0,6 | 1 | 0 | 0 | 0 | 0 | 16 | 1 | 54 | 0 |
 | MS | 2,8 | 11 | 0,4 | 3 | 0 | 0 | 0 | 0 | 8 | 0 | 50 | 0 |
 | GO | 7,1 | 122 | 1,7 | 0 | 0 | 0 | 120 | 0 | 0 | 2 | 33 | 0 |
 | RO | 1,6 | 3 | 0,2 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 32 | 0 |
+| PI | 3,3 | 47 | 1,4 | 1 | 0 | 0 | 29 | 0 | 16 | 1 | 25 | +29 |
 | AC | 0,8 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 17 | 0 |
 | AP | 0,7 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 15 | 0 |
 | SC | 7,6 | 152 | 2,0 | 26 | 0 | 80 | 0 | 1 | 44 | 1 | 15 | 0 |
-| DF | 2,8 | 160 | 5,7 | 70 | 80 | 0 | 0 | 0 | 9 | 1 | 0 | -2 |
+| DF | 2,8 | 162 | 5,8 | 70 | 80 | 0 | 0 | 0 | 11 | 1 | 0 | 0 |
 | PA | 8,1 | 340 | 4,2 | 17 | 91 | 0 | 228 | 0 | 2 | 2 | 0 | 0 |
 | PR | 11,4 | 266 | 2,3 | 138 | 36 | 83 | 1 | 2 | 3 | 3 | 0 | 0 |
 | RR | 0,6 | 45 | 7,1 | 44 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | SE | 2,2 | 81 | 3,7 | 74 | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | TO | 1,5 | 49 | 3,2 | 46 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 
-Total: 2.261 fichas presenciais; faltam cerca de 2.557 para todos os estados chegarem ao alvo.
+Total: 2.292 fichas presenciais; faltam cerca de 2.528 para todos os estados chegarem ao alvo.
 
 O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.

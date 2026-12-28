@@ -3,14 +3,14 @@
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
-  "municipios_com_curso": 1044,
-  "municipios_com_3_ou_mais": 388,
+  "municipios_com_curso": 1249,
+  "municipios_com_3_ou_mais": 409,
   "municipios_do_brasil": 5570,
   "maiores_municipios_vistos": 300,
   "maiores_com_curso": 188,
   "populacao_minima_com_curso_pct": 45.6,
-  "populacao_minima_com_3_ou_mais_pct": 33.7,
-  "municipios_menores_com_curso": 856
+  "populacao_minima_com_3_ou_mais_pct": 33.8,
+  "municipios_menores_com_curso": 1061
  },
  "estados": [
   {
@@ -238,22 +238,6 @@
    }
   },
   {
-   "uf": "PI",
-   "populacao": 3271199,
-   "fichas": 18,
-   "por_100_mil": 0.6,
-   "faltam": 54,
-   "tipos": {
-    "Senac": 1,
-    "SENAI": 0,
-    "Senar": 0,
-    "Governo do estado": 0,
-    "Prefeituras": 0,
-    "Institutos federais": 16,
-    "Outros": 1
-   }
-  },
-  {
    "uf": "MS",
    "populacao": 2757013,
    "fichas": 11,
@@ -298,6 +282,22 @@
     "Governo do estado": 0,
     "Prefeituras": 0,
     "Institutos federais": 1,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "PI",
+   "populacao": 3271199,
+   "fichas": 47,
+   "por_100_mil": 1.4,
+   "faltam": 25,
+   "tipos": {
+    "Senac": 1,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 29,
+    "Prefeituras": 0,
+    "Institutos federais": 16,
     "Outros": 1
    }
   },
@@ -352,8 +352,8 @@
   {
    "uf": "DF",
    "populacao": 2817381,
-   "fichas": 160,
-   "por_100_mil": 5.7,
+   "fichas": 162,
+   "por_100_mil": 5.8,
    "faltam": 0,
    "tipos": {
     "Senac": 70,
@@ -361,7 +361,7 @@
     "Senar": 0,
     "Governo do estado": 0,
     "Prefeituras": 0,
-    "Institutos federais": 9,
+    "Institutos federais": 11,
     "Outros": 1
    }
   },
@@ -507,14 +507,14 @@
     "AL": 3,
     "ES": 26,
     "PB": 33,
-    "PI": 18,
     "MS": 11,
     "GO": 122,
     "RO": 3,
+    "PI": 47,
     "AC": 1,
     "AP": 1,
     "SC": 152,
-    "DF": 160,
+    "DF": 162,
     "PA": 340,
     "PR": 266,
     "RR": 45,
@@ -523,14 +523,14 @@
    },
    "medidas": {
     "estados_com_curso": 27,
-    "municipios_com_curso": 1044,
-    "municipios_com_3_ou_mais": 388,
+    "municipios_com_curso": 1249,
+    "municipios_com_3_ou_mais": 409,
     "municipios_do_brasil": 5570,
     "maiores_municipios_vistos": 300,
     "maiores_com_curso": 188,
     "populacao_minima_com_curso_pct": 45.6,
-    "populacao_minima_com_3_ou_mais_pct": 33.7,
-    "municipios_menores_com_curso": 856
+    "populacao_minima_com_3_ou_mais_pct": 33.8,
+    "municipios_menores_com_curso": 1061
    }
   }
  ]

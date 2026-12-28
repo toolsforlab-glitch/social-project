@@ -859,15 +859,38 @@ def gravar_coords_cidades(cursos):
         print("aviso: municipios.json não gravado:", e)
 
 
+def campus_do_curso(r, campi):
+    """IDs (um ou nenhum) do campus onde o curso é dado, quando a folha não diz a unidade: curso presencial de uma
+    instituição com campi na aba Organizações (papel «campus»), na cidade de um deles. Com dois campi na cidade, ou
+    quando o título fala de um campus de nome composto («Florianópolis-Continente»), só liga se o nome do campus
+    estiver no título; na dúvida não liga (regra M39, 28/12/2026)."""
+    if (r.get("Modalidade") or "").strip() == "online":
+        return []
+    ent, cidade, titulo = (r.get("Entidade") or "").strip(), (r.get("Cidade") or "").strip(), r.get("Título") or ""
+    cands = [c for c in campi if ent.startswith(c[0]) and c[1] == cidade and cidade]
+    if not cands:
+        return []
+    composto = re.search(re.escape(cidade) + r"\s?-\s?[A-ZÀ-Ú]", titulo + " " + ent)
+    if len(cands) > 1 or composto:
+        cands = [c for c in cands if re.search(re.escape(c[2]) + r"(?![\w-])", titulo + " " + ent)
+                 and not (composto and c[2] == cidade)]
+    return [cands[0][3]] if len(cands) == 1 else []
+
+
 def exportar_dados(base, cfg, atualizado=None):
     locais = {l["id"] for l in cfg["cursos"]["locais"]}
     piloto = cfg.get("territorio_piloto", "")
     pais_piloto = "BR" if piloto.startswith("BR") else "PT" if piloto == "PT" else ""
     # Unidades onde as pessoas se inscrevem (só as publicadas; o contacto interno nunca sai da folha)
     unidades = {}
+    campi = []  # unidades com o papel «campus»: ligam-se sozinhas aos cursos da mesma instituição e cidade (regra M39)
     if "Organizações" in base.abas():
         for o in base.tabela("Organizações"):
             if (o.get("Estado") or "").strip() == "Publicado" and o.get("ID"):
+                if "campus" in (o.get("Papéis") or "").lower() and (o.get("Entidade responsável") or "").strip():
+                    campi.append((o["Entidade responsável"].strip(), (o.get("Município") or "").strip(),
+                                  (o.get("Nome") or "").split("–")[-1].replace("Câmpus", "").replace("Campus", "").strip(),
+                                  o["ID"].strip()))
                 # cada dado só sai para o site se estiver comprovado na fonte ou revisto por uma pessoa
                 unidades[o["ID"].strip()] = {k: (o.get(c, "") if prova is None or comprovado(o, prova) else "")
                                              for k, c, prova in (
@@ -971,8 +994,10 @@ def exportar_dados(base, cfg, atualizado=None):
             "aviso": (r.get("Aviso no site") or "").strip(),
             # «aulas: O-0071, O-0072» = a inscrição é pela internet e as unidades são só o lugar das aulas e da matrícula:
             # o título do bloco muda para «Onde são as aulas», para bater com o que acontece (regra M39, 28/12/2026)
-            "onde_inscrever": [unidades[i] for i in lista(re.sub(r"^\s*aulas:", "", r.get("Onde se inscrever") or "")) if i in unidades],
-            "onde_titulo": "Onde são as aulas" if (r.get("Onde se inscrever") or "").strip().lower().startswith("aulas:") else "",
+            "onde_inscrever": [unidades[i] for i in lista(re.sub(r"^\s*aulas:", "", r.get("Onde se inscrever") or "")) if i in unidades]
+            or [unidades[i] for i in campus_do_curso(r, campi)],
+            "onde_titulo": "Onde são as aulas" if (r.get("Onde se inscrever") or "").strip().lower().startswith("aulas:")
+            or (not (r.get("Onde se inscrever") or "").strip() and campus_do_curso(r, campi)) else "",
             # só datas (AAAA-MM-DD): «Revisto por pessoa» pode ter texto
             "verificado_em": next((v[:10] for v in ((r.get("Revisto por pessoa") or "").strip(),
                                                    (r.get("Última verificação") or "").strip() if r.get("Nota da verificação") else "")

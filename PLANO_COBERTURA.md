@@ -88,6 +88,7 @@ Procura feita a 27/12/2026 em todo o repositório (rotinas, histórico, regras, 
 6. **Confirmar nas páginas oficiais:** CIEE Saber Virtual e a plataforma a distância do SEST SENAT.
 7. **Nunca citados, por ver:** IFNMG, UTFPR, Cefet, Instituto Proa, programas de qualificação do Distrito Federal.
 8. **Senac MG:** ver se o site passa a ter página com a programação gratuita do PSG (hoje só a imprensa a publica).
+9. **Duração (ronda de 28/12/2026):** leitor do edital em PDF de cada seleção do Senac Roraima e do Senac Pará (mesmo sistema «send»; as horas só estão na tabela do edital; 60 cursos em 28/12). Onde a tabela não for lida com segurança, o curso fica sem duração. Olhar também as seleções pequenas que ficaram por ver: IFTO, IFPA, IFES Aracruz, PBH, IFSC, IFPR, IFMG, SENAI Maranhão e Senar SC; e o IFMS, cujo site bloqueou o navegador (403 de segurança).
 
 Para depois da varredura do Brasil (decisões de 27/12/2026): cursos em português de fora do Brasil (NAU), cursos em português da OPS e da FAO, e cursos só em espanhol (Capacítate para el Empleo), com filtro próprio desligado por padrão.
 

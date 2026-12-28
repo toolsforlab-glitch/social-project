@@ -731,6 +731,11 @@
    "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas)."
   },
   {
+   "data": "2027-01-25",
+   "titulo": "Piloto das páginas «perto de» (M38): ver o Search Console e decidir se abre para mais cidades",
+   "tarefa": "A 28/12/2026 entraram no ar as páginas «Cursos e oficinas gratuitos perto de <cidade>» (regra M38): cerca de 97 cidades grandes sem cursos, mais as cidades com página antiga que estavam vazias. No Chrome, no Search Console (propriedade estudardegraca.com.br): ver se essas páginas foram indexadas, quantas impressões e cliques tiveram, e se há aviso de conteúdo duplicado ou de páginas de baixa qualidade; comparar com as páginas normais de cidade. No GA, ver visitas a essas páginas e se as pessoas clicam nos cursos das cidades vizinhas. Contar ao responsável e propor: abrir para mais cidades (por exemplo, as 1.000 maiores), manter, ou recuar. Não abrir para mais cidades sem o OK dele."
+  },
+  {
    "data": "2027-01-26",
    "titulo": "Cetam: primeiro edital de 2027 (Manaus)",
    "tarefa": "Em 2026 o edital 001/2026 teve inscrições de 28 a 30/01. Conferir nos registos do noticias.yml a linha «Cetam: N editais na página; … recentes» e se apareceu um edital de 2027; confirmar que as turmas entraram «Por abrir»/«Aberto» (Origem «cetam») e aparecem no site. Se a página não abriu a partir do GitHub, usar o Chrome.",

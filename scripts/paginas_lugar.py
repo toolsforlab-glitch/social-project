@@ -296,6 +296,138 @@ def secao_perto(uf, cidade, por_cidade, lista, hoje):
             + "\n</ul>\n</section>\n")
 
 
+# Página «perto de» (28/12/2026, ideia do responsável): uma cidade sem cursos presenciais abertos deixa de ter só o
+# aviso «não há cursos»; mostra os presenciais das cidades vizinhas até RAIO_LARGO_KM, com a cidade e a distância, os
+# mais perto primeiro, e alguns on-line. O título diz «perto de», nunca «em» (a página não promete cursos na cidade).
+# Quando a cidade volta a ter cursos, o mesmo endereço mostra a página normal. Em piloto: além das cidades que já
+# tiveram página, só as maiores do país (estado/populacao_municipios.json) ganham página nova.
+RAIO_LARGO_KM = 150
+MAX_FAIXA = 10
+MAX_POR_VIZINHA = 3
+MAX_ONLINE_PERTO = 5
+MAX_VIZINHAS = 12
+POPULACAO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "populacao_municipios.json")
+
+
+def cidades_piloto(estados):
+    """[(«BR-UF», cidade)] das maiores cidades do país, para o piloto das páginas «perto de»."""
+    try:
+        with open(POPULACAO, encoding="utf-8") as f:
+            return [("BR-" + x["uf"], x["cidade"]) for x in json.load(f) if "BR-" + x["uf"] in estados and x.get("cidade")]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
+def vizinhas_com_cursos(uf, cidade, por_cidade, raio=RAIO_LARGO_KM):
+    """[(km, uf da vizinha, vizinha, cursos)] das cidades com cursos presenciais a até «raio» km, de qualquer estado,
+    da mais perto para a mais longe."""
+    centro = coordenadas(uf, cidade)
+    if not centro:
+        return []
+    juntas = {}
+    for (u, outra), lista in por_cidade.items():
+        if not lista or (u == uf and _norm(outra) == _norm(cidade)):
+            continue
+        pos = coordenadas(u, outra)
+        if not pos:
+            continue
+        km = distancia_km(centro, pos)
+        if km <= raio:
+            chave = (u, slug(outra))
+            if chave not in juntas:
+                juntas[chave] = [km, u, outra, []]
+            juntas[chave][3].extend(c for c in lista if all(c is not y for y in juntas[chave][3]))
+    return sorted((tuple(v) for v in juntas.values()), key=lambda v: (v[0], v[2]))
+
+
+def pagina_perto(uf, cidade, por_cidade, online, hoje, hoje_br, ficheiro_cidade, estados):
+    """HTML do corpo de uma página de cidade sem cursos presenciais abertos, ou "" se não há nada a até
+    RAIO_LARGO_KM. Tudo fica em <section class="perto">, fora da lista de cursos dos dados estruturados."""
+    e = html.escape
+    e_cid, sigla = e(cidade), uf[3:]
+    vizinhas = vizinhas_com_cursos(uf, cidade, por_cidade)
+    if not vizinhas:
+        return ""
+    melhor = {}
+    for km, u, outra, lista in vizinhas:
+        for c in lista:
+            if id(c) not in melhor:
+                melhor[id(c)] = (km, u, outra, c)
+    itens = sorted(melhor.values(), key=lambda x: (x[0], prazo_do_curso(x[3], hoje) or "9999", (x[3].get("titulo") or "").lower()))
+
+    def item(km, u, outra, c):
+        onde = outra if u == uf else f"{outra} ({u[3:]})"
+        p = prazo_do_curso(c, hoje)
+        pagina = FICHEIRO_CURSO.get(c.get("id"))
+        ancora = "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))
+        destino = pagina or f"cursos.html?onde={e(u)}#{ancora}"
+        factos = [x for x in [str(c.get("duracao") or ""), rotulo_inscricao(c, p)] if x]
+        return (f'<li class="curso"><h3><a href="{destino}">{e(c.get("titulo") or "")}</a></h3>\n'
+                f'<p class="meta"><strong>{e(onde_e_distancia(onde, km, cidade))}</strong></p>\n'
+                f'<p class="meta">{e(c.get("entidade") or "")} · {e(" · ".join(factos))}</p></li>')
+
+    def faixa(titulo, escolhidos, total):
+        if not escolhidos:
+            return ""
+        resto = total - len(escolhidos)
+        return (f'<section class="perto">\n<h2>{titulo}</h2>\n<ul class="lista lista-estatica">\n'
+                + "\n".join(item(*x) for x in escolhidos) + "\n</ul>\n"
+                + (f'<p class="meta">E mais {plural(resto, "curso", "cursos")} nesta distância: veja as '
+                   f'cidades próximas, mais abaixo.</p>\n' if resto > 0 else "") + "</section>\n")
+
+    perto50 = [x for x in itens if x[0] <= RAIO_KM]
+    longe = [x for x in itens if x[0] > RAIO_KM]
+
+    def variados(lst):
+        """Até MAX_FAIXA cursos, no máximo MAX_POR_VIZINHA por cidade, para a lista não ficar toda numa cidade só."""
+        por_viz, fora = {}, []
+        for x in lst:
+            k = (x[1], slug(x[2]))
+            if por_viz.get(k, 0) < MAX_POR_VIZINHA:
+                por_viz[k] = por_viz.get(k, 0) + 1
+                fora.append(x)
+            if len(fora) == MAX_FAIXA:
+                break
+        return fora
+    partes = [
+        f'<p class="aviso"><strong>Na atualização de {hoje_br}, não havia cursos presenciais gratuitos com inscrições '
+        f'abertas em {e_cid}.</strong> Abaixo estão os mais próximos, em outras cidades, com a distância, e alguns '
+        f'cursos on-line, que podem ser feitos de {e_cid}. Esta página é atualizada todos os dias.</p>\n',
+        f'<p class="nota-pagina"><strong>Os cursos presenciais desta página não são em {e_cid}:</strong> é preciso ir até '
+        f'a cidade indicada em cada um. A distância é em linha reta; pela estrada é maior.</p>\n',
+        faixa(f"Mais perto: até {RAIO_KM} km de {e_cid}", variados(perto50), len(perto50)),
+        faixa(f"Um pouco mais longe: de {RAIO_KM} a {RAIO_LARGO_KM} km de {e_cid}", variados(longe), len(longe)),
+    ]
+    liga = []
+    for km, u, outra, lista in vizinhas[:MAX_VIZINHAS]:
+        f = ficheiro_cidade.get((u, outra)) or next((v for (uu, n), v in ficheiro_cidade.items()
+                                                     if uu == u and slug(n) == slug(outra)), "")
+        nome = e(outra if u == uf else f"{outra} ({u[3:]})")
+        liga.append((f'<a href="{f}">{nome}</a>' if f else nome)
+                    + f' (a {round(km)} km, {plural(len(lista), "curso", "cursos")})')
+    partes.append('<section class="perto">\n<h2>Cidades próximas com cursos presenciais</h2>\n<p>' + ", ".join(liga)
+                  + (f". Todos os cursos do estado: <a href=\"{PREFIXO}{slug(estados[uf])}.html\">cursos e oficinas "
+                     f"gratuitos {e(em(estados[uf]))}</a>" if uf in estados else "") + ".</p>\n</section>\n")
+    # os on-line mais recentes com certificado gratuito, um por instituição (para a lista não ficar toda numa só)
+    com_cert, vistas = [], set()
+    for c in sorted([c for c in online if c.get("certificado") == "gratuito"],
+                    key=lambda c: (c.get("primeiro_visto") or "", (c.get("titulo") or "").lower()), reverse=True):
+        if c.get("entidade") not in vistas:
+            vistas.add(c.get("entidade"))
+            com_cert.append(c)
+        if len(com_cert) == MAX_ONLINE_PERTO:
+            break
+    if com_cert:
+        partes.append(f'<section class="perto">\n<h2>On-line, para fazer de {e_cid}</h2>\n'
+                      '<p class="meta">Precisa de internet. Estes têm certificado gratuito.</p>\n<ul class="lista lista-estatica">\n'
+                      + "\n".join(
+                          f'<li class="curso"><h3><a href="{FICHEIRO_CURSO.get(c.get("id")) or PREFIXO + "online.html"}">'
+                          f'{e(c.get("titulo") or "")}</a></h3>\n<p class="meta">{e(c.get("entidade") or "")}'
+                          + (f' · {e(str(c["duracao"]))}' if c.get("duracao") else "") + "</p></li>" for c in com_cert)
+                      + f'\n</ul>\n<p><a href="{PREFIXO}online.html">Ver todos os {num(len(online))} cursos on-line gratuitos</a></p>\n</section>\n')
+    return "".join(partes)
+
+
 def cidades_futuras(c):
     """Cidades das turmas que ainda vão abrir (cursos so_futuro)."""
     return separar_cidades([t.get("cidade") for t in c.get("turmas") or [] if t.get("por_abrir")] + [c.get("cidade")])
@@ -493,6 +625,21 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         uf, cidade = k.split("|", 1)
         if uf in estados:
             cidades[(uf, cidade)] = list(por_slug.get((uf, slug(cidade)), []))
+    # piloto das páginas «perto de» (28/12/2026): as maiores cidades do país que ainda não têm página entram aqui,
+    # sem ir para o registo; só ficam se houver cursos presenciais a até RAIO_LARGO_KM (senão não há o que mostrar)
+    ja_tem = {(u, slug(n)) for u, n in cidades}
+    so_piloto = set()
+    for uf_p, cidade_p in cidades_piloto(estados):
+        if (uf_p, slug(cidade_p)) in ja_tem:
+            continue
+        lista_p = list(por_slug.get((uf_p, slug(cidade_p)), []))
+        if lista_p or vizinhas_com_cursos(uf_p, cidade_p, por_cidade):
+            cidades[(uf_p, cidade_p)] = lista_p
+            ja_tem.add((uf_p, slug(cidade_p)))
+            if not lista_p:
+                so_piloto.add((uf_p, cidade_p))
+    if so_piloto:
+        print(f"Páginas «perto de» (piloto): {len(so_piloto)} cidades grandes sem cursos presenciais ganham página.")
     # o mesmo lugar com e sem acento no registo («Sao Carlos» e «São Carlos», 29/11 e 2/12) dava o mesmo ficheiro duas
     # vezes no sitemap (Ahrefs, 5/12/2026): fica uma entrada, com o nome acentuado e os cursos das duas
     por_ficheiro = {}
@@ -596,6 +743,18 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                         + lista_html(lista, hoje, uf, chave_cidades, cabecalho=True) + "\n" + perto + rodape)
             titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"
         else:
+            corpo_perto = pagina_perto(uf, cidade, por_cidade, online, hoje, hoje_br, ficheiro_cidade, estados)
+            if corpo_perto:
+                # sem cursos na cidade, mas com cursos por perto: página «perto de» (28/12/2026)
+                info = perto[perto.find('<p class="info-cidade">'):] if '<p class="info-cidade">' in perto else ""
+                conteudo = (f"<h1>Cursos e oficinas gratuitos perto de {e_cid} ({sigla})</h1>\n" + corpo_perto + info + rodape)
+                titulo = f"Cursos e oficinas gratuitos perto de {cidade} ({sigla}) | {nome_site}"
+                conteudo = conteudo.replace(rodape, secao_em_breve([c for c in futuros if c.get("local") == uf and cidade in cidades_futuras(c)], uf) + rodape, 1)
+                gravar(ficheiro_cidade[(uf, cidade)], titulo,
+                       f"Hoje não há cursos presenciais gratuitos com inscrições abertas em {cidade} ({sigla}). Veja os mais "
+                       f"próximos, em outras cidades, com a distância, e cursos on-line gratuitos. Lista atualizada todo dia.",
+                       conteudo)
+                continue
             conteudo = (cab + SEM_CURSOS.format(o_que="presenciais gratuitos", onde=f"em {e_cid}") + f"\n<p>{veja}</p>\n"
                         + perto + rodape)
             titulo = f"Cursos e oficinas gratuitos em {cidade} ({sigla}) | {nome_site}"

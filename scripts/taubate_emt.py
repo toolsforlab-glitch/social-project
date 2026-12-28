@@ -26,6 +26,12 @@ ENTIDADE = "Escolas do Trabalho da Prefeitura de Taubaté"
 ORIGEM = "taubate_emt"
 FRASE_PAGINA = "Cursos gratuitos com datas, horários e vagas."
 TURNOS = ("Manhã", "Tarde", "Noite")
+# passos da inscrição quando o curso aponta para as unidades em «Onde se inscrever» (28/12/2026): o site mostra ali o
+# endereço e o telefone só das unidades com turma, em vez da lista das oito no texto
+PASSOS = ("1. Veja na descrição em que unidade há turma e confira na página oficial se ainda há vaga.\n"
+          "2. Vá a essa unidade para fazer a matrícula. O endereço e o telefone de cada unidade com turma estão em "
+          "«Onde se inscrever», aqui nesta página. O DDD dos telefones é 12.\n"
+          "3. Leve os documentos originais e, se o curso pedir, o certificado do curso anterior.")
 
 
 def limpo(s):
@@ -168,6 +174,8 @@ def main():
             campos, prova = campos_do_curso(ts, hoje, texto)
             if orgs:
                 campos["Onde se inscrever"] = onde(ts)
+                if campos["Onde se inscrever"]:
+                    campos["Como me inscrever"] = PASSOS
             campos.update({"Situação das inscrições": "Aberto", "Última verificação": hoje, "Verificar automaticamente": "FALSE",
                            "Nota da verificação": f"{hoje}: lido por taubate_emt.py: {len(ts)} turma(s) com matrícula aberta.",
                            "Evidência": evidencia_nova(r.get("Evidência"), prova), "Origem": r.get("Origem") or ORIGEM})
@@ -203,6 +211,8 @@ def main():
         docs = [p for p in (modelo.get("Evidência") or "").split(" | ") if p.startswith("público, documentos:")]
         novo.update(campos)
         novo["Onde se inscrever"] = onde(ts)
+        if novo["Onde se inscrever"]:
+            novo["Como me inscrever"] = PASSOS
         novo.update({"ID": id_curso(LISTA, nome), "Estado": "Publicado", "Título": nome, "Necessidades": ", ".join(necessidades("", nome)),
                      "Certificado": "desconhecido", "Link verificado": "SIM", "Primeiro visto": hoje, "Última verificação": hoje,
                      "Origem": ORIGEM, "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",

@@ -380,6 +380,11 @@
    "notas": "2026-12-28: criado pela tarefa diária (Prosel do IFPA, «Outros programas»)."
   },
   {
+   "data": "2026-12-29",
+   "titulo": "Conferir «Dá certificado» (Senac SP) e as descrições do SENAI-SP depois da leitura no Chrome",
+   "tarefa": "Depois da leitura diária do Senac SP e do SENAI-SP no Chrome e dos passos senac_sp_navegador.py e senai_sp_navegador.py: ver no registro quantos cursos do Senac SP passaram a «Dá certificado» (deviam ser quase todos os ~747) e quantos do SENAI-SP ganharam descrição (~115). Abrir um cartão de cada no site e conferir a etiqueta «Dá certificado» e o texto. Se o campo novo não veio no ficheiro (estado/navegador/senac_sp.txt com 9 campos na linha C; senai_sp.txt com 8), ver se a tarefa usou a versão nova dos extratores (scripts/navegador/senac_sp.js e senai_sp.js). Contar ao responsável. Conferir também se os cursos criados à mão a 27 e 28/12 (Carpinteiro de Obras, IFB) ganharam área e assunto."
+  },
+  {
    "data": "2026-12-30",
    "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
    "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",

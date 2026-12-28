@@ -331,8 +331,11 @@
       if (typeof r.destino === "number") r.destino = d.destinos[r.destino];
       return r;
     }
+    var cam = d.caminhos || { p: [], c: {} };
     d.cursos.forEach(function (c) {
       repor(c, d.padrao_curso);
+      var pc = cam.p[cam.c[c.id]];
+      if (pc) c.caminho = { url: pc[0], texto: pc[1] };
       (c.turmas || []).forEach(function (t) { repor(t, d.padrao_turma); });
     });
     return { atualizado: d.atualizado, cursos: d.cursos, estudo_livre: d.estudo_livre || [] };
@@ -539,13 +542,13 @@
     return '<div class="levar"><p class="levar-titulo">O que levar</p><ul>' + itens.map(function (x) {
       return '<li><label><input type="checkbox"> ' + esc(x.charAt(0).toUpperCase() + x.slice(1)) + "</label></li>"; }).join("") + "</ul></div>";
   }
-  // «Mandar para o meu WhatsApp» (1/12/2026): abre o WhatsApp com o texto pronto; a pessoa escolhe a quem mandar
-  // (pode ser a si mesma). Nada passa pelo site.
-  function whatsappHtml(c) {
-    var p = prazoProximo(c);
-    var txt = "Curso gratuito: " + c.titulo + (c.entidade ? " (" + c.entidade + ")" : "") +
-      (p ? ". Inscrições até " + dataBonita(p) : "") + ". Página oficial: " + c.url;
-    return '<a class="whatsapp-eu" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" rel="noopener"><img class="logo-whatsapp" src="whatsapp.svg" alt="" width="20" height="20">Mandar para o meu WhatsApp</a>';
+  // «Ver o caminho em … em …» (28/12/2026, pedido do responsável): link para a página da área (as etapas, do curso
+  // curto ao técnico) no fim do cartão da busca. Antes só se chegava a essas páginas vindo do Google. Ficou no lugar
+  // de «Mandar para o meu WhatsApp» (1/12 a 28/12/2026), tirado porque quase ninguém usava (1 clique em 28 dias).
+  function caminhoHtml(c) {
+    if (!c.caminho) return "";
+    return '<p class="caminho-area"><a href="' + esc(c.caminho.url) + '">Ver o caminho em ' + esc(c.caminho.texto) + "</a>" +
+      "<span>Do curso curto ao técnico: os outros cursos gratuitos desta área.</span></p>";
   }
   // «Ouvir» (1/12/2026): lê o cartão em voz alta com a voz do próprio aparelho (speechSynthesis); sem custo
   var VOZ = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
@@ -1945,7 +1948,7 @@
                          '<a class="botao acao" href="' + esc(c.url) + '" rel="noopener">' + esc(b.rotulo) + "</a>";
                      })()) +
         (!temTurmas ? lembrarHtml(c.titulo, c.inscricoes_ate, c.url, c.modalidade === "online" ? "On-line" : c.cidade, porAbrir(c) ? c.abertura : "") : "") +
-        '<p class="partilhar">' + whatsappHtml(c) + "</p>" +
+        caminhoHtml(c) +
         '<p class="verificado">' + (c.verificado_em ? 'Verificado em <time datetime="' + esc(c.verificado_em.slice(0, 10)) + '">' + esc(c.verificado_em.slice(8, 10) + "/" + c.verificado_em.slice(5, 7) + "/" + c.verificado_em.slice(0, 4)) + "</time>. " : "") +
         "Confirme sempre na página oficial antes de ir." + avisarErroHtml(c, true) + "</p></li>";
     }
@@ -3576,8 +3579,8 @@
       if (a && a.classList.contains("lembrar")) { medirLink(ev, a, "lembrete_prazo", { curso: nomeCurso }); return; }  // no iPhone abre /agenda/… na mesma aba
       if (a && /(^|\/)antes\.html#govbr$/.test(a.getAttribute("href") || "")) { medirLink(ev, a, "ver_passo_govbr", { curso: nomeCurso }); return; }
       if (a && /whatsapp\.com/i.test(a.href)) { medirLink(ev, a, "abrir_canal_whatsapp", {}); return; }
-      // «Mandar para o meu WhatsApp» no cartão: conta na meta «Indicar cursos» (10/12/2026)
-      if (a && a.classList.contains("whatsapp-eu")) { medirLink(ev, a, "indicar_cursos", { botao: "whatsapp_curso", curso: nomeCurso }); return; }
+      // link do cartão da busca para a página da área (28/12/2026)
+      if (a && a.closest(".caminho-area")) { medirLink(ev, a, "ver_caminho_area", { curso: nomeCurso, area: a.textContent.replace(/^Ver o caminho em /, "").slice(0, 80) }); return; }
       if (a && a.closest(".aviso") && /envie o curso/i.test(a.textContent)) { medirLink(ev, a, "abrir_formulario_parceiros", {}); return; }
       if (a && a.closest(".guia")) { var g = a.closest(".guia"); medirLink(ev, a, "abrir_fonte_guia", { guia: g.id }); return; }
       // cada caminho até o destino com o seu evento (pedido do responsável, 18/12/2026; todos viram eventos principais):

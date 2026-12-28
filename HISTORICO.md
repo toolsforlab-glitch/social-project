@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
 - SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
 - Revisão das vigias (27/12/2026)
 - Fontes nunca vistas: 7 vigias novos (27/12/2026)
@@ -63,6 +64,11 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+
+## Pontas soltas da revisão: aviso da auditoria, vigia do IFPB e cópia semanal do Saberes (28/12/2026)
+
+Pedidos do responsável. (1) **Aviso da auditoria «nenhum curso com Turmas abertas (cartão geral)»**: não era coluna renomeada. O site só mostra contagens com menos de 7 dias; as feitas à mão eram de 27/11 a 19/12 e a única automática (Senac RJ, PROPAG) parou a 13/12 porque a página do Senac RJ passou a dizer «Nenhuma turma disponível no momento» (o extrator dá erro sem lista e a tarefa diária não grava; o cartão C-65877a6d está «Expirado», certo). Quando houver turmas, a leitura volta sozinha. O texto do aviso em `auditar_site.py` passou a dizer as duas causas. (2) **Vigia do IFPB**: deixou a página de editais de servidores e passou às edições dos processos de estudantes no Portal do Estudante (EJA-EPT, processo 7, e Ensino Profissional Marítimo, processo 12); estado novo `estado/ifpb_selecoes.json` (o antigo `ifpb_editais.json`, vazio, foi apagado). (3) **Saberes (ILB)**: extrator novo `scripts/navegador/ilb_saberes.js`, testado no Chrome (36 cursos, três frases conferidas), e passo 3d na tarefa semanal do Chrome, que refaz `estado/navegador/ilb_saberes.json` todas as semanas. (4) Os dois cursos do CIEE só para aprendiz e estagiário ficam como estão, sem decisão.
 
 ## SENAI Bahia: Carpinteiro de Obras e leitura semanal no Chrome (27/12/2026)
 

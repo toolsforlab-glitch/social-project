@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270317-594191314@cursos-gratuitos
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Último dia de inscrição: Práticas Recreativas para Festas e Eventos
+DESCRIPTION:Senac Votuporanga\, Votuporanga. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-praticas-recreativas-para-festas-e-eventos#turma-9900399650
+URL:https://www.sp.senac.br/cursos-livres/curso-de-praticas-recreativas-para-festas-e-eventos#turma-9900399650
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Práticas Recreativas para Festas e Eventos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

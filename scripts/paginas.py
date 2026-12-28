@@ -299,7 +299,14 @@ DESTINOS_FONTES = [
     # botão «Fazer inscrição» em cada um; não é a página de um curso só.
     (r"^https://app\.proesc\.com/matricula_online_sectet/portal/cursos", {
         "tipo": "lista", "nome": "Sectet Pará", "forcar": True,
-        "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição»."}),
+        # O portal escreve «TÉCNICO EM ADMINISTRAÇÃO-EMI-26», e não o título do site («Técnico em Administração –
+        # Abaetetuba (PSA Sectet 2027/01)»): manda-se procurar só o nome do curso, em maiúsculas (28/12/2026, M34 b).
+        "cortar": r"\s+–\s.*$", "maiusculas": True,
+        # dois nomes que o edital escreve de um jeito e o portal de outro (conferido no portal a 28/12/2026)
+        "trocar": {"TÉCNICO EM INSTRUMENTOS MUSICAIS": "TÉCNICO EM INSTRUMENTO MUSICAL",
+                   "TÉCNICO EM SECRETARIADO ESCOLAR": "TÉCNICO EM SECRETARIA ESCOLAR"},
+        "nota": "A lista já abre na cidade do curso. O nome aparece seguido da forma do curso: EJATEC, EMI (integrado "
+                "ao ensino médio), PROEJA ou SUB/CONCOMITANTE. Na forma que quiser, clique em «Fazer inscrição»."}),
     # Senac Roraima e SENAI Maranhão (28/12/2026, aviso «fontes sem destino conhecido» do gerador): o link da turma abre a
     # página do edital. No Senac RR (send.rr.senac.br/site/psg/curso_selecao/N) há uma linha por turma, com cidade,
     # curso e período de inscrição (senac_rr.py). Na FIEMA (fiema.org.br/edital/N/…) a página tem o título, as datas e
@@ -441,5 +448,10 @@ def destino_fixo(link, procurar=""):
             if d["tipo"] in ("lista", "inicio"):
                 # «procurar» fixo na tabela: o que a pessoa deve clicar na página que abre (28/12/2026)
                 r["procurar"] = d.get("procurar") or procurar
+                if d.get("cortar") and not d.get("procurar"):
+                    r["procurar"] = re.sub(d["cortar"], "", r["procurar"]).strip()
+                if d.get("maiusculas") and not d.get("procurar"):
+                    r["procurar"] = r["procurar"].upper()
+                r["procurar"] = (d.get("trocar") or {}).get(r["procurar"], r["procurar"])
             return r
     return None

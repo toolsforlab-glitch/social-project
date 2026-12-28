@@ -6,6 +6,7 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 ## Índice
 
+- Pontas soltas: IFB Planaltina e Gama, aviso falso dos números do dia e nomes do portal da Sectet (28/12/2026)
 - A notícia da fonte acompanha o botão: regra e duas guardas (28/12/2026)
 - Botões que caíam em portais «secos» e link da fonte por baixo do botão (28/12/2026)
 - Cartão geral do IFB separado e destinos do Senac RR e do SENAI MA (28/12/2026)
@@ -71,6 +72,10 @@ Para achar uma fonte: procure pelo nome do script (ex.: `qualifica_pg.py`) ou da
 
 
 
+
+## Pontas soltas: IFB Planaltina e Gama, aviso falso dos números do dia e nomes do portal da Sectet (28/12/2026)
+
+Aprovado pelo responsável («Sim isso»). (1) IFB: lidos no Chrome os dois editais que faltavam do cartão geral C-b1198bf3. Criados Libras Básico (C-72a40be9) e Libras Intermediário (C-8515045b), do Campus Planaltina (Edital 80/2026: vagas por ordem de inscrição, até 25/01/2027 ou enquanto houver vaga, aulas em Sobradinho), e Técnico em Administração integrado ao ensino médio, Campus Gama (C-103470c4; Edital 42/2026: sorteio eletrônico, inscrição até 03/01/2027, regra I8). Os dois editais só dizem que a inscrição e as etapas são gratuitas; a gratuidade do curso fica provada pela LDB (regra F6, instituto federal), e isso está escrito em «O que falta confirmar». O cartão geral ficou «Oculto» e a pendência da linha 314 ficou anotada como resolvida. (2) Auditoria, grave «números do dia diferentes»: era aviso falso. Desde 26/12 a entrada da busca não conta os cursos «Por abrir» nem as turmas fora da janela, e a auditoria continuava a contar todos os cursos de `cursos.json`. Agora `auditar_site.py` conta com a mesma regra (`construir_site._resumo_busca`), para o dia em que o site foi montado e para os dois dias de reserva. (3) Sectet do Pará (228 cursos): o site mandava procurar o título do site («Técnico em Administração – Abaetetuba (PSA Sectet 2027/01)»), e o portal escreve «TÉCNICO EM ADMINISTRAÇÃO-EMI-26». Agora manda procurar só o nome do curso, em maiúsculas, e a nota explica as formas (EJATEC, EMI, PROEJA, SUB/CONCOMITANTE). Os 64 nomes foram comparados com a lista do portal: 62 batem; os outros dois («Instrumentos Musicais» e «Secretariado Escolar») foram acertados para o nome do portal. `paginas.py`: chaves novas «cortar», «maiusculas» e «trocar» em `DESTINOS_FONTES`.
 
 ## A notícia da fonte acompanha o botão: regra e duas guardas (28/12/2026)
 

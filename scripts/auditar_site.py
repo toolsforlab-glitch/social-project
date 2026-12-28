@@ -212,15 +212,26 @@ def auditar(docs):
                 graves["cidade de curso sem localização"].append(f"{local[3:]} «{nome}» em {c.get('id')} {c.get('titulo', '')[:50]}")
 
     # 6. números do dia
+    # Conta-se com a mesma regra da entrada da busca (construir_site._resumo_busca), para o dia em que o site foi
+    # montado: desde 26/12/2026 os cursos «Por abrir» e as turmas fora da janela não contam como «inscrições abertas»,
+    # e a contagem simples de cursos.json dava sempre um número maior (aviso falso, corrigido a 28/12/2026).
     abertos = sum(1 for c in dados if not c.get("so_futuro"))
     try:
-        resumo = json.load(open(os.path.join(docs, "dados", "resumo-busca.json"), encoding="utf-8")).get("cursos")
+        resumo_f = json.load(open(os.path.join(docs, "dados", "resumo-busca.json"), encoding="utf-8"))
     except (OSError, ValueError):
-        resumo = None
+        resumo_f = {}
+    resumo = resumo_f.get("cursos")
+    montado = str(resumo_f.get("atualizado") or "")[:10] or dia
+    import construir_site
+    contado = construir_site._resumo_busca(dados, montado).get("cursos")
     llms = re.search(r": ([\d.]+) cursos e oficinas", ler(os.path.join(docs, "llms.txt"))) if "llms.txt" in ficheiros else None
-    valores = {"cursos.json": abertos, "resumo-busca.json": resumo, "llms.txt": int(llms.group(1).replace(".", "")) if llms else None}
+    valores = {"cursos.json": contado, "resumo-busca.json": resumo, "llms.txt": int(llms.group(1).replace(".", "")) if llms else None}
     if len({v for v in valores.values() if v is not None}) > 1:
         graves["números do dia diferentes"].append(json.dumps(valores, ensure_ascii=False))
+    for d_seg, r_seg in (resumo_f.get("dias") or {}).items():
+        c_seg = construir_site._resumo_busca(dados, d_seg).get("cursos")
+        if c_seg != r_seg.get("cursos"):
+            graves["números do dia diferentes"].append(f"{d_seg}: cursos.json {c_seg}, resumo-busca.json {r_seg.get('cursos')}")
 
     # 7. JSON-LD e datas
     sitemap = dict(re.findall(r"<loc>https://estudardegraca\.com\.br/([^<]*)</loc><lastmod>([^<]+)</lastmod>",

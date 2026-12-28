@@ -21,4 +21,4 @@ Ideias que o responsável pediu para guardar, sem decisão de fazer. Nada aqui �
 
 **O que falta decidir:** se entra; se entra, onde fica na busca (mais um filtro pesa na tela); e se vale também para as páginas de área. Mexe na busca: o responsável quer a opinião do Claude antes de qualquer mudança no algoritmo.
 
-**Resposta a quem sugeriu:** não enviada. Se o responsável quiser, o Claude prepara um rascunho.
+**Resposta a quem sugeriu:** o responsável já respondeu (28/12/2026).

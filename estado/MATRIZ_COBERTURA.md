@@ -11,12 +11,12 @@ Só cursos presenciais com inscrições abertas (os on-line valem para todo o Br
 | Medida | Hoje |
 |---|---|
 | Estados com pelo menos um curso | 27 de 27 |
-| Municípios com pelo menos um curso | 1.249 de 5.570 (22,4%) (+205 desde 27/12) |
-| Municípios com três cursos ou mais | 408 (+20 desde 27/12) |
-| População em município com pelo menos um curso | pelo menos 45,6% (0,0 pontos desde 27/12) |
-| População em município com três cursos ou mais | pelo menos 33,8% (+0,1 pontos desde 27/12) |
+| Municípios com pelo menos um curso | 1.250 de 5.570 (22,4%) (+206 desde 27/12) |
+| Municípios com três cursos ou mais | 407 (+19 desde 27/12) |
+| População em município com pelo menos um curso | pelo menos 46,1% (+0,5 pontos desde 27/12) |
+| População em município com três cursos ou mais | pelo menos 34,2% (+0,5 pontos desde 27/12) |
 
-A população é um mínimo: conta só os 300 maiores municípios, dos quais 188 têm curso. Há mais 1.061 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
+A população é um mínimo: conta só os 319 maiores municípios, dos quais 199 têm curso. Há mais 1.051 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
 
 ## Por estado e por tipo de fonte
 

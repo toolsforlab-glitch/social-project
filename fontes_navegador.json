@@ -109,7 +109,7 @@
    "regiao": "Acre",
    "cidade": "Rio Branco",
    "entidade": "SESI Acre",
-   "nota": "A página diz «100% gratuito» mas não tem período de inscrição; procurar no site do SESI AC (notícias, comunicados) a frase oficial das inscrições abertas."
+   "nota": "A página diz «100% gratuito» mas não tem período de inscrição; procurar no site do SESI AC (notícias, comunicados) a frase oficial das inscrições abertas. 2026-12-28: a página dá «Página não encontrada» (sesiac.org.br): procurar o endereço novo da Nova EJA Profissionalizante."
   },
   {
    "nome": "Fundação Esperança – FÉ (Instagram)",
@@ -205,7 +205,7 @@
    "regiao": "Rio de Janeiro",
    "cidade": "",
    "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
-   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui. 2026-12-04: 11 turmas subsequentes novas com início a 07/12/2026 (Nova Friburgo, Marechal Floriano, Santo Antônio de Pádua, Três Rios, Santa Luzia): C-65877a6d reaberto com prazo 06/12."
+   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui. 2026-12-04: 11 turmas subsequentes novas com início a 07/12/2026 (Nova Friburgo, Marechal Floriano, Santo Antônio de Pádua, Três Rios, Santa Luzia): C-65877a6d reaberto com prazo 06/12. 2026-12-28: a página diz «Nenhuma turma disponível no momento» (atualizada a 10/12/2026); o extrator não achou «var DATA» e a leitura não foi gravada."
   },
   {
    "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",
@@ -390,7 +390,7 @@
    "regiao": "São Paulo",
    "cidade": "Guarulhos",
    "entidade": "Prefeitura de Guarulhos",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-04: /noticias dá 404; a lista de todas as notícias está em /index.php/todas-noticias (o GitHub continua sem acesso: tempo esgotado). 2026-12-12: /index.php/todas-noticias abriu no Chrome (redireciona para /todas-noticias): só oficina de feltro de um dia; nada a criar."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-04: /noticias dá 404; a lista de todas as notícias está em /index.php/todas-noticias (o GitHub continua sem acesso: tempo esgotado). 2026-12-12: /index.php/todas-noticias abriu no Chrome (redireciona para /todas-noticias): só oficina de feltro de um dia; nada a criar. 2026-12-28: lida no Chrome: Caminho da Capacitação (gastronomia e banho e tosa, 18 a 22/01/2027) já na base (C-8ec2bfca a C-c609c3d0)."
   },
   {
    "nome": "Prefeitura de São Bernardo do Campo (cursos gratuitos de qualificação)",
@@ -430,7 +430,7 @@
    "regiao": "Paraíba",
    "cidade": "João Pessoa",
    "entidade": "Prefeitura de João Pessoa",
-   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição. 2026-12-24: wp-json lido no Chrome (posts desde 04/12): nada de cursos com inscrição aberta (rematrículas do Centro da Pessoa Idosa, Escola do Consumidor sem turmas); nada a criar."
+   "nota": "Acrescentada a 2/12/2026 (cobertura do Nordeste): o site recusa o GitHub (403). No Chrome, abrir uma página do site e fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title (pedido da mesma origem; o site é WordPress). Procurar cursos gratuitos, qualificação, oficinas com inscrição aberta; criar o curso só com a página oficial de inscrição. 2026-12-24: wp-json lido no Chrome (posts desde 04/12): nada de cursos com inscrição aberta (rematrículas do Centro da Pessoa Idosa, Escola do Consumidor sem turmas); nada a criar. 2026-12-28: wp-json lido: notícia de 28/12 «Qualifica João Pessoa oferta quatro novos cursos gratuitos» (Secitec, 89 cursos on-line na plataforma Moodle ead.secitecjp.com.br, inscrições até preencher as vagas); aberta pendência de fonte nova para leitor automático."
   },
   {
    "nome": "Prefeitura do Jaboatão dos Guararapes (cursos com o SENAI, cursos para mulheres)",
@@ -480,7 +480,7 @@
    "regiao": "São Paulo",
    "cidade": "Franca",
    "entidade": "Prefeitura de Franca",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: rede inalcançável). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: não carregou no Chrome com IP do Brasil. 2026-12-21: voltou a abrir no Chrome com IP do Brasil; notícias lidas, sem cursos."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: rede inalcançável). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: não carregou no Chrome com IP do Brasil. 2026-12-21: voltou a abrir no Chrome com IP do Brasil; notícias lidas, sem cursos. 2026-12-28: não carregou no Chrome com IP do Brasil."
   },
   {
    "nome": "Prefeitura de Cariacica (cursos gratuitos de qualificação)",
@@ -490,7 +490,7 @@
    "regiao": "Espírito Santo",
    "cidade": "Cariacica",
    "entidade": "Prefeitura de Cariacica",
-   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: erro no Chrome com IP do Brasil. 2026-12-20: erro do servidor («template_noticias.php»). 2026-12-21: mesmo erro."
+   "nota": "Acrescentada a 4/12/2026 (cobertura das maiores cidades, regra T27; sonda a partir do GitHub: 403). Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui; se o site for WordPress, fazer fetch a /wp-json/wp/v2/posts?search=cursos&per_page=20&_fields=date,link,title a partir de uma página do próprio site). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2026-12-15: erro no Chrome com IP do Brasil. 2026-12-20: erro do servidor («template_noticias.php»). 2026-12-21: mesmo erro. 2026-12-28: mesmo erro do servidor («template_noticias.php»)."
   },
   {
    "nome": "Prefeitura de Vila Velha (cursos gratuitos de qualificação)",

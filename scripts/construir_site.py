@@ -205,6 +205,15 @@ def destino_do_curso(r):
     return None
 
 
+def fonte_do_curso(r):
+    """Link da fonte (coluna «Link») quando é outra página que não a do botão («Página do curso»); senão, vazio."""
+    pagina, link = (r.get("Página do curso") or "").strip(), (r.get("Link") or "").strip()
+    limpo = lambda u: re.sub(r"[#?].*$", "", u).rstrip("/").lower().replace("://www.", "://")  # noqa: E731
+    if not pagina or not link.startswith("http") or limpo(pagina) == limpo(link):
+        return ""
+    return link
+
+
 def abertura_da_turma(t):
     """Primeiro dia das inscrições (AAAA-MM-DD), quando está em «Mais informações» («Inscrições de dd/mm/aaaa a …»)."""
     m = re.search(r"Inscrições de (\d{2})/(\d{2})/(\d{4})", t.get("Mais informações") or "")
@@ -880,6 +889,9 @@ def exportar_dados(base, cfg, atualizado=None):
             "url": (r.get("Página do curso") or "").strip() or r["Link"],
             "pagina_propria": bool((r.get("Página do curso") or "").strip()), "local": r.get("Local", ""), "modalidade": r.get("Modalidade", ""),
             "destino": destino_do_curso(r),
+            # 28/12/2026 (pedido do responsável): quando o botão leva a um portal de inscrição, a página do site mostra
+            # também o link da fonte (notícia oficial ou edital), para a pessoa ler as regras antes de se inscrever
+            "fonte_url": fonte_do_curso(r),
             "pais": r.get("País", ""), "regiao": r.get("Região", ""), "cidade": r.get("Cidade", ""),
             "descricao": r.get("Descrição", ""), "descricao_origem": origem_descricao(r),
             # sem frase da página que diga que não há custo: o site mostra «Gratuidade por confirmar»

@@ -193,6 +193,16 @@ def destino_botao(d, em_turma, inscricao=""):
             else "Procurar este curso na página oficial"), ""
 
 
+def fonte_html(c):
+    """Link secundário para a fonte (notícia oficial ou edital) quando o botão leva a outra página (28/12/2026)."""
+    u = str(c.get("fonte_url") or "")
+    if not u.startswith("http"):
+        return ""
+    pdf = re.search(r"\.pdf($|[?#])|/documents/d/|/wp-content/uploads/|/files/", u, re.I)
+    return (f'<p class="link-oficial fonte-oficial"><a href="{e(u)}" rel="noopener">'
+            f'{"Ver o edital (PDF)" if pdf else "Ler a página oficial com as regras"}</a></p>')
+
+
 def guia_html(nota, tag="p"):
     """A instrução do botão, sempre logo antes dele, com título próprio (pedido do responsável, 25/12/2026: colada no
     «Mais detalhes da turma» parecia ser o conteúdo dele)."""
@@ -425,6 +435,7 @@ def cartao(c, turmas, cidades, lugar):
         if str(c.get("url") or "").startswith("http"):
             corpo.append(guia_html(nota)
                          + f'<a class="botao acao" href="{e(c["url"])}" rel="noopener">{e(rotulo)}</a>')
+            corpo.append(fonte_html(c))
     else:
         # 8/12/2026 (auditoria): turmas só por abrir não são «com inscrições abertas»
         abertas_ja = [t for t in turmas if not t.get("por_abrir")]

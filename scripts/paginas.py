@@ -273,6 +273,33 @@ DESTINOS_FONTES = [
         "nota": "Na página do curso, o preço aparece como R$ 0,00. Clique em “Comprar”: é assim que a loja do Sebrae "
                 "faz a inscrição gratuita, sem pagar nada. A página pode abrir na loja do Sebrae do seu estado: é o "
                 "mesmo curso."}),
+    # Portais de inscrição que não são a página do curso (28/12/2026, pedido do responsável depois da EJA de Fortaleza:
+    # «tem que bater com o que acontece ali após o clique»). Estavam com o destino «curso» e o botão prometia a página do
+    # curso; cada um foi aberto no Chrome nesse dia e a nota diz o que a pessoa encontra.
+    (r"^https://matriculaonline\.sme\.fortaleza\.ce\.gov\.br/", {
+        "tipo": "acesso", "conta": "Matrícula Online da Prefeitura de Fortaleza", "forcar": True,
+        "nota": "A página pede o CPF do aluno (sem CPF, pede o nome, a data de nascimento e o nome da mãe). Preencha e "
+                "clique em «Continuar» para seguir com o pedido de matrícula."}),
+    (r"^https://ematricula\.goiania\.pontoid\.com\.br/", {
+        "tipo": "inicio", "forcar": True, "procurar": "Solicitação de vagas – 2027",
+        "nota": "É a Central de Vagas da Prefeitura de Goiânia, com vários serviços na mesma página."}),
+    (r"^https://www\.semecti\.com\.br/?$", {
+        "tipo": "inicio", "forcar": True, "procurar": "Inscrição para Vaga Escolar",
+        "nota": "É o site da Secretaria Municipal de Educação de Itaquaquecetuba; a opção fica no menu do alto."}),
+    (r"^https://sescler\.sescalagoas\.com\.br/", {
+        "tipo": "acesso", "conta": "site do processo seletivo do Sesc Ler (Sesc Alagoas)", "forcar": True,
+        "nota": "A página só mostra dois botões: clique em «Registrar» para se cadastrar ou em «Login» se já tem cadastro."}),
+    (r"^https://mecidiomas\.mec\.gov\.br/", {
+        "tipo": "inicio", "forcar": True, "procurar": "Pular introdução",
+        "nota": "É a plataforma MEC Idiomas, que abre com uma apresentação. Depois, entre com a sua conta Gov.br."}),
+    (r"^https://cadeja\.mec\.gov\.br/", {
+        "tipo": "inicio", "forcar": True, "procurar": "Quero voltar a estudar",
+        "nota": "É o CadEJA, do MEC, onde a pessoa registra que quer voltar a estudar. A matrícula é feita na escola."}),
+    # Sectet Pará (228 cursos): o link abre o portal de matrícula já na cidade do curso, com a lista dos cursos e o
+    # botão «Fazer inscrição» em cada um; não é a página de um curso só.
+    (r"^https://app\.proesc\.com/matricula_online_sectet/portal/cursos", {
+        "tipo": "lista", "nome": "Sectet Pará", "forcar": True,
+        "nota": "A lista já abre na cidade do curso. No curso, clique em «Fazer inscrição»."}),
     # Senac Roraima e SENAI Maranhão (28/12/2026, aviso «fontes sem destino conhecido» do gerador): o link da turma abre a
     # página do edital. No Senac RR (send.rr.senac.br/site/psg/curso_selecao/N) há uma linha por turma, com cidade,
     # curso e período de inscrição (senac_rr.py). Na FIEMA (fiema.org.br/edital/N/…) a página tem o título, as datas e
@@ -412,6 +439,7 @@ def destino_fixo(link, procurar=""):
             if d.get("forcar"):
                 r["forcar"] = True
             if d["tipo"] in ("lista", "inicio"):
-                r["procurar"] = procurar
+                # «procurar» fixo na tabela: o que a pessoa deve clicar na página que abre (28/12/2026)
+                r["procurar"] = d.get("procurar") or procurar
             return r
     return None

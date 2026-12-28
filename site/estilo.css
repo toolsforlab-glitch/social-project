@@ -479,8 +479,12 @@ a.tel { white-space: nowrap; padding: .15rem 0; }
 .levar ul { list-style:none; padding-left:0; margin:.25rem 0; }
 .levar-titulo { font-weight:700; margin:.4rem 0 .1rem; }
 .levar label { cursor:pointer; }
-a.mapa, a.whatsapp-eu { white-space:nowrap; }
-.partilhar { margin:.5rem 0 0; font-size: 1rem; }  /* mesmo tamanho de «Ver outras turmas na página oficial» (9/12/2026) */
+a.mapa { white-space:nowrap; }
+/* link do cartão da busca para a página da área (28/12/2026; no lugar de «Mandar para o meu WhatsApp») */
+.caminho-area { margin: .9rem 0 .2rem; font-size: 1rem; }
+.caminho-area a { font-weight: 700; }
+.caminho-area span { display: block; color: var(--tinta-suave); font-size: .92rem; }
+@media print { .caminho-area { display: none; } }
 button.ouvir { font:inherit; font-size:.9rem; padding:.15rem .7rem; border:1px solid currentColor; border-radius:1rem; background:transparent; color:inherit; cursor:pointer; margin:.1rem 0 .3rem; }
 button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 

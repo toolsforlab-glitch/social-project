@@ -605,6 +605,25 @@ def _resumo_busca(cursos, h):
            "por_estado": por_estado, "terminam": terminam_em_breve(vis, h=h)}
 
 
+def juntar_caminhos(docs, caminhos):
+    """Acrescenta à versão leve dos cursos o link da página da área de cada curso (28/12/2026). As páginas de área só
+    são montadas depois de cursos-web.json, por isso o ficheiro é completado aqui: «caminhos» = {"p": [[página,
+    rótulo], …], "c": {id: número da página}}; o app.js/hidratar() põe em cada curso «caminho» = {url, texto}."""
+    caminho = os.path.join(docs, "dados", "cursos-web.json")
+    with open(caminho, encoding="utf-8") as f:
+        d = json.load(f)
+    paginas, indice, por_curso = [], {}, {}
+    for cid, par in sorted(caminhos.items()):
+        if par not in indice:
+            indice[par] = len(paginas)
+            paginas.append(list(par))
+        por_curso[cid] = indice[par]
+    d["caminhos"] = {"p": paginas, "c": por_curso}
+    with open(caminho, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Caminho da área no cartão da busca: {len(por_curso)} cursos, {len(paginas)} páginas.")
+
+
 def gravar_versao_web(cursos, atualizado, estudo_livre=()):
     """Versão leve de cursos.json para o navegador (30/11/2026; a busca demorava a carregar em celulares).
     O cursos.json completo continua para as rotinas. Aqui: sem espaços, sem os campos vazios mais comuns (o app.js
@@ -1149,6 +1168,7 @@ def main():
                  for r in base.tabela("Cursos") if r.get("ID") and (r.get("Assunto") or "").strip()}
         paginas_area = paginas_areas.gerar(cursos_site, areas, cfg, montar, docs)
         print(f"Páginas de área: {len(paginas_area)}.")
+        juntar_caminhos(docs, paginas_areas.CAMINHOS)
     except Exception as ex:  # noqa: BLE001  (as páginas de área nunca derrubam o site)
         print(f"AVISO: páginas de área não geradas ({type(ex).__name__}: {ex})")
     # guias em páginas próprias, também os da planilha que antes só o app.js mostrava (30/11/2026)

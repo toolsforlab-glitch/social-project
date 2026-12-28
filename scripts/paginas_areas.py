@@ -338,6 +338,9 @@ def frase_laterais(laterais):
     return ", ".join(f[:-1]) + " e " + f[-1] if len(f) > 1 else (f[0] if f else "")
 
 
+# id do curso -> (página da área, «beleza e estética em Maceió»): o cartão da busca mostra o link (28/12/2026, pedido do
+# responsável: «senão a pessoa só vê a trilha via busca Google»). Mesmas condições do bloco «Depois deste curso».
+CAMINHOS = {}
 REDIRECIONADAS = []  # páginas antigas de tema que agora levam às áreas (fora do sitemap)
 
 
@@ -827,6 +830,7 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
         onde_trilha = f"em {cid0}"
         if not trilha or not os.path.exists(os.path.join(docs, trilha)):
             trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])
+        CAMINHOS[c["id"]] = (trilha, f"{a.lower()} {onde_trilha}")
         link = (f'<p class="depois-link"><a href="{trilha}">Ver todos os cursos de {e(a.lower())} {e(onde_trilha)}</a></p>\n')
         d = c.get("_degrau")
         centro = pl.coordenadas(uf, cid0) if cid0 else None

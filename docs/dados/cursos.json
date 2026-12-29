@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T22:04",
+ "atualizado": "2026-12-28T22:13",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -416687,7 +416687,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -416884,7 +416888,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -417739,7 +417745,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -417821,7 +417829,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -417915,7 +417925,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418008,7 +418021,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418090,7 +418107,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418287,7 +418307,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418624,7 +418648,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418845,7 +418873,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -418949,7 +418981,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419053,7 +419089,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419157,7 +419197,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419239,7 +419283,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419343,7 +419390,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419425,7 +419475,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419507,7 +419560,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419600,7 +419655,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419682,7 +419740,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419764,7 +419825,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419846,7 +419910,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -419939,7 +420007,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420021,7 +420092,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420114,7 +420188,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420196,7 +420273,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420290,7 +420370,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420395,7 +420479,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420603,7 +420691,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420685,7 +420777,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420767,7 +420862,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -420849,7 +420946,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421014,7 +421113,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421179,7 +421280,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421261,7 +421364,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421343,7 +421448,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421437,7 +421544,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421531,7 +421641,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421635,7 +421749,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421717,7 +421835,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421799,7 +421919,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421892,7 +422015,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -421985,7 +422112,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -422494,7 +422625,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -422588,7 +422721,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -422682,7 +422818,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -422859,7 +422998,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -422952,7 +423094,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423129,7 +423275,11 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423212,7 +423362,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423305,7 +423457,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423409,7 +423564,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423492,7 +423650,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423596,7 +423756,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde",
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423690,7 +423853,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423772,7 +423938,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423854,7 +424022,9 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -423947,7 +424117,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -424029,7 +424202,10 @@
    "escolaridade": "",
    "renda": "1,5 salário mínimo por pessoa",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Manhã",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",

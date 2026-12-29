@@ -19,7 +19,7 @@ import os
 import re
 import sys
 
-from base import Base, carregar_config, registar_pendencia
+from base import Base, carregar_config, com_turno, registar_pendencia
 from cursos import id_curso
 from turmas import hoje_ceara
 
@@ -171,6 +171,7 @@ def main():
             if r.get("Estado") == "Oculto" or (r.get("Revisto por pessoa") or "").strip():
                 continue
             mud = {k: v for k, v in f.items() if k in CAMPOS and (r.get(k) or "") != v}
+            mud.update(com_turno(r, f.get("Turno") or ""))
             mud["Última verificação"] = hoje
             if (r.get("Situação das inscrições") or "") == "Encerrado" and (modelo.get("Inscrições até") or "") >= hoje:
                 mud["Situação das inscrições"] = modelo.get("Situação das inscrições") or "Aberto"
@@ -185,6 +186,7 @@ def main():
                   "Página mudou em", "Próxima verificação", "Revisto por pessoa", "Aviso no site"):
             d[k] = ""
         d.update(f)
+        d.update(com_turno(d, f.get("Turno") or ""))
         d.update({"ID": ident, "Estado": "Publicado", "Primeiro visto": hoje, "Última verificação": hoje,
                   "Destino do link": f"lista | procurar: «{c['nome']}»", "Evidência": ev,
                   "Origem da descrição": "Resumo",

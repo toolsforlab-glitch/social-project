@@ -17,6 +17,7 @@ Regras:
 - gratuidade conferida a cada leitura na página «Quem somos».
 """
 import json
+import collections
 import re
 import sys
 
@@ -106,6 +107,7 @@ def main():
     novas, alteracoes, historico, cursos_novos, vistos, lidos = [], [], [], [], set(), set()
     estado_final = {l: (t.get("Curso", ""), t.get("Situação", ""), t.get("Estado") == "Publicado") for l, t in existentes.items()}
     fora_tecnico, fora_ead, cidade_link = [], 0, {}
+    sem_descricao = collections.Counter()
     descricoes = {}  # página do curso -> texto de apresentação da página («siteText»), a descrição do curso (28/12/2026)
     for cid in ids:
         try:
@@ -123,6 +125,14 @@ def main():
         if url in ocultos:
             continue
         apresentacao = re.sub(r"\s+", " ", texto_de_html(str(c.get("siteText") or "").encode())).strip()
+        # texto mais longo do que cabe no cartão: ficam as frases inteiras do começo, tal como a página as escreve
+        # (29/12/2026; 37 cursos estavam sem descrição); texto vazio ou muito curto continua de fora
+        if len(apresentacao) > 900:
+            corte = apresentacao[:900].rfind(". ")
+            apresentacao = apresentacao[:corte + 1] if corte >= 120 else ""
+            sem_descricao["longa" if apresentacao else "longa sem frase inteira"] += 1
+        elif len(apresentacao) < 40:
+            sem_descricao["vazia ou curta"] += 1
         if 40 <= len(apresentacao) <= 900:
             descricoes[url] = apresentacao
         nome = titulo_bonito(c.get("name") or "")
@@ -222,6 +232,7 @@ def main():
                   + (f" | AUDITORIA: {'; '.join(problemas)}" if problemas else ""))
     if fora_tecnico:
         print(f"Cotec: fora (técnicos com edital, seleção por histórico ou notas, E3): {'; '.join(sorted(set(fora_tecnico)))}.")
+    print(f"Cotec: descrições: {len(descricoes)} lidas; casos à parte: {dict(sem_descricao)}.")
     if fora_ead:
         print(f"Cotec: {fora_ead} turmas a distância ficaram de fora.")
     listados = {f"{SITE}/curso/{i}" for i in ids}

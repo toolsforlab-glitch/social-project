@@ -22,7 +22,7 @@ import os
 import re
 import sys
 
-from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, registar_pendencia, sim, texto_de_html
+from base import VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, com_turno, registar_pendencia, sim, texto_de_html
 from comum import baixar
 from cursos import id_curso
 
@@ -165,7 +165,8 @@ def curso_novo(c, hoje, gratuito):
                                f"pelo botão «Cadastre-se agora» (decisão do responsável, 12/12/2026, I3).",
         **VERIFICACAO_INICIAL, "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE",
         "Evidência": " | ".join(e for e in evid if e), "Campos comprovados": ", ".join(
-            k for k, e in zip(["gratuito", "data", "idade", "vagas", "duração", "cidade"], evid) if e),
+            [k for k, e in zip(["gratuito", "data", "idade", "vagas", "duração", "cidade"], evid) if e]
+            + (["turno"] if c["turnos"] else [])),
         "O que falta confirmar": "A página não diz o prazo de inscrição nem como as vagas são preenchidas (só que a "
                                  "confirmação da seleção chega por e-mail e que pode haver convocação até 6 dias depois "
                                  "do início das aulas). O prazo usado é a véspera do início das aulas, pelo botão "
@@ -219,6 +220,7 @@ def main():
             sit = "Encerrado" if problemas else "Aberto"
             if sit != (r.get("Situação das inscrições") or ""):
                 campos["Situação das inscrições"] = sit
+            campos.update(com_turno(r, ", ".join(c["turnos"])))
             alteracoes.append((r["_linha"], campos))
             print(f"  · {c['nome'][:45]} | {c['cidade']} | {sit}")
         elif not problemas:

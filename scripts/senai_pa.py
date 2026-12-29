@@ -25,7 +25,7 @@ import re
 import sys
 import urllib.parse
 
-from base import (DESCRICAO_PAGINA, HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, hoje_iso,
+from base import (DESCRICAO_PAGINA, HISTORICO, VERIFICACAO_INICIAL, Base, carregar_config, citacao_valida, com_turno, hoje_iso,
                   registar_pendencia, registo_historico, texto_de_html)
 from comum import baixar
 from turmas import necessidades
@@ -90,6 +90,13 @@ def perfis_do_edital(texto):
 
 def chave_curso(titulo, cidade):
     return "C-" + hashlib.sha1(f"senaipa|{sem_acentos(titulo)}|{sem_acentos(cidade)}".encode()).hexdigest()[:8]
+
+
+def turno_do(d):
+    """«Manhã, Tarde, Noite» a partir dos turnos escritos na página da unidade («( Tarde)»); outros textos ficam de fora."""
+    vistos = [str(t).strip().lower() for t in d.get("turnos") or []]
+    return ", ".join(n for n, chaves in (("Manhã", ("manhã", "manha", "matutino")), ("Tarde", ("tarde", "vespertino")),
+                                         ("Noite", ("noite", "noturno"))) if any(v in chaves for v in vistos))
 
 
 def main():
@@ -225,6 +232,7 @@ def main():
             mud.update({"Descrição": perfil, "Origem da descrição": DESCRICAO_PAGINA,
                         "Evidência": (ev + f" | descrição: «Perfil Profissional» do curso no edital unificado ({edital})")[:1500]})
             print(f"  ~ descrição do edital: {r['Título'][:60]}")
+        mud.update(com_turno(r, turno_do(lidos.get(cid) or {})))
         onde = (lidos.get(cid) or {}).get("onde") or ""
         if onde and (r.get("Onde se inscrever") or "").strip() != onde:
             mud["Onde se inscrever"] = onde
@@ -267,7 +275,9 @@ def main():
                                   + ("4. As vagas são preenchidas por ordem de inscrição: inscreva-se cedo." if ordem else "")).strip(),
             **VERIFICACAO_INICIAL, "Nota da verificação": nota,
             "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Evidência": evid[:1500],
-            "Campos comprovados": ", ".join(x for x in ["gratuito", "situação", "renda" if renda else ""] if x),
+            "Campos comprovados": ", ".join(x for x in ["gratuito", "situação", "renda" if renda else "",
+                                                         "turno" if turno_do(d) else ""] if x),
+            "Turno": turno_do(d),
             "Página do curso": pagina, "Renda máxima": RENDA if renda else "", "Onde se inscrever": d.get("onde") or "",
         }
         novos.append(linha)

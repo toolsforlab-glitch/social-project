@@ -609,6 +609,20 @@ def gratuidade_comprovada(r):
     return any(gratuidade_explicita(f) for f in re.findall(r"«([^»]*)»", evidencia))
 
 
+def com_turno(r, turno):
+    """Campos para o turno aparecer no site (28/12/2026): a coluna «Turno» com o que a fonte diz e «turno» em «Campos
+    comprovados», sem tirar o que lá está. Devolve {} quando não há turno ou já está tudo certo."""
+    if not turno:
+        return {}
+    mud = {}
+    if (r.get("Turno") or "").strip() != turno:
+        mud["Turno"] = turno
+    comp = [x.strip() for x in (r.get("Campos comprovados") or "").split(",") if x.strip()]
+    if "turno" not in comp:
+        mud["Campos comprovados"] = ", ".join(comp + ["turno"])
+    return mud
+
+
 def comprovado(r, campo):
     """Um campo conta como comprovado se uma pessoa reviu o curso ou se a verificação guardou prova dele."""
     if (r.get("Revisto por pessoa") or "").strip():

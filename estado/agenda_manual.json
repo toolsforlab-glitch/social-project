@@ -242,7 +242,7 @@
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
    "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-27: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-28: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-27: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-28: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-29: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -340,49 +340,50 @@
    "notas": "2026-12-18: criado pela tarefa diária."
   },
   {
-   "data": "2026-12-29",
+   "data": "2026-12-31",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12)."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12). 2026-12-29: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12 e a pesquisa «EJATEC»: a mais recente é a de 21/12)."
   },
   {
-   "data": "2026-12-29",
+   "data": "2027-01-05",
    "titulo": "GA: marcar abrir_pagina_oficial e abrir_estudo_livre como eventos principais quando aparecerem",
    "tarefa": "Autorização do responsável (19/12/2026) para marcar estes dois eventos como principais. O GA só deixa marcar depois de receber o evento: no Chrome, GA › Administrador › Eventos › Eventos recentes, procurar os dois e clicar na estrela. Se ainda não aparecerem, adiar uma semana com nota. Depois de marcar, atualizar a planilha «Eventos_GA_Estudar_de_Graca.xlsx» (pasta Claude outputs) e o HISTORICO. Conferido a 20/12/2026: os dois ainda não aparecem em «Eventos recentes» (ninguém os acionou ou o GA ainda não processou); tentar de novo a 22/12.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12."
+   "notas": "2026-12-20: visto no GA (Eventos recentes): nenhum dos dois apareceu ainda nos últimos 28 dias. 2026-12-22: visto no GA (Eventos recentes, 28 dias): os dois ainda não aparecem; tentar de novo a 29/12. 2026-12-29: visto no GA (Eventos recentes, 28 dias): abrir_pagina_oficial já aparece; abrir_estudo_livre ainda não. A estrela não foi marcada pela tarefa agendada (mudança de definições da conta sem confirmação ao vivo); levado ao responsável no relatório."
   },
   {
-   "data": "2026-12-29",
+   "data": "2027-01-04",
    "titulo": "Osasco: Praça da Cidadania (Fundo Social de São Paulo), cursos a partir de 11/01/2027",
    "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12."
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12. 2026-12-29: pesquisa na web sem página oficial nova dos cursos de janeiro (só notícias antigas do Fundo Social e de outras cidades); inscrição continua pelo portal com CPF. Voltar a ver a 04/01/2027."
   },
   {
-   "data": "2026-12-29",
+   "data": "2026-12-31",
    "titulo": "Campina Grande (PB): cursos de férias da Secti",
    "tarefa": "No ano passado as inscrições abriram a 29/12. Procurar no Chrome, no site da Prefeitura de Campina Grande, os cursos de férias gratuitos de janeiro de 2027 (carga horária de 4 horas ou mais, I11).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-29: ainda não saiu (lidas no Chrome as notícias da Prefeitura desde 01/12 pela API do WordPress: «férias», «curso», «Secti»; só o projeto Vem Brincar, para crianças)."
   },
   {
    "data": "2026-12-29",
    "titulo": "IFPA Campus Rural de Marabá: FIC Auxiliar de Operação de Biodigestor (Energife), inscrições prorrogadas até 07/01/2027",
    "tarefa": "A página https://prosel.ifpa.edu.br/fic-energife-auxiliar-de-operacao-de-biodigestor-maraba-rural (Edital 05/2026, 20 vagas, 160 horas, presencial, 18 anos e ensino médio completo, inscrição por formulário) diz «INSCRIÇÕES PRORROGADAS ATÉ 07 de janeiro de 2027», mas o início das aulas na página ainda é o de maio de 2026. Ler no Chrome a Retificação 04 (cronograma) e o edital (forma de preenchimento das vagas, E3) com o leitor de PDF; com datas e seleção sem prova, criar o curso (F6: IFPA, LDB art. 3.º, VI). Data-limite: 07/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": "",
+   "feito": "2026-12-29: criado C-775c67d8 (Publicado): Errata 04 com inscrições até 07/01/2027 e início a 14/01/2027; seleção por ordem de inscrição (item 5.1 do edital); 160 h; 18 anos e ensino médio; «Aviso no site» sobre a data antiga da página.",
    "notas": "2026-12-28: criado pela tarefa diária (Prosel do IFPA, «Outros programas»)."
   },
   {
    "data": "2026-12-29",
    "titulo": "Conferir «Dá certificado» (Senac SP) e as descrições do SENAI-SP depois da leitura no Chrome",
-   "tarefa": "Depois da leitura diária do Senac SP e do SENAI-SP no Chrome e dos passos senac_sp_navegador.py e senai_sp_navegador.py: ver no registro quantos cursos do Senac SP passaram a «Dá certificado» (deviam ser quase todos os ~747) e quantos do SENAI-SP ganharam descrição (~115). Abrir um cartão de cada no site e conferir a etiqueta «Dá certificado» e o texto. Se o campo novo não veio no ficheiro (estado/navegador/senac_sp.txt com 9 campos na linha C; senai_sp.txt com 8), ver se a tarefa usou a versão nova dos extratores (scripts/navegador/senac_sp.js e senai_sp.js). Contar ao responsável. Conferir também se os cursos criados à mão a 27 e 28/12 (Carpinteiro de Obras, IFB) ganharam área e assunto."
+   "tarefa": "Depois da leitura diária do Senac SP e do SENAI-SP no Chrome e dos passos senac_sp_navegador.py e senai_sp_navegador.py: ver no registro quantos cursos do Senac SP passaram a «Dá certificado» (deviam ser quase todos os ~747) e quantos do SENAI-SP ganharam descrição (~115). Abrir um cartão de cada no site e conferir a etiqueta «Dá certificado» e o texto. Se o campo novo não veio no ficheiro (estado/navegador/senac_sp.txt com 9 campos na linha C; senai_sp.txt com 8), ver se a tarefa usou a versão nova dos extratores (scripts/navegador/senac_sp.js e senai_sp.js). Contar ao responsável. Conferir também se os cursos criados à mão a 27 e 28/12 (Carpinteiro de Obras, IFB) ganharam área e assunto.",
+   "feito": "2026-12-29: a leitura de 28/12 tinha vindo sem os campos novos (extrator antigo); a de hoje veio com 9 campos no Senac SP e 8 no SENAI-SP. Senac SP: «698 cursos passam a «Dá certificado»» (registo) e no cursos.json 692 de 742 cartões com certificado «sim». SENAI-SP: 370 de 380 cursos com descrição no ficheiro e os 116 cartões com descrição. Conferido no cursos.json, não cartão a cartão no site. Os cursos do IFB criados a 27-28/12 têm eixo e assunto; não há «Carpinteiro de Obras» do IFB na planilha."
   },
   {
    "data": "2026-12-30",
@@ -857,6 +858,14 @@
    "tarefa": "O Edital 080/2026 do IFMS tem inscrições do 2.º semestre de 17/05 a 13/06/2027 (página: https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2 ; abre no Chrome sem VPN). Ver o quadro de cursos do 2.º semestre e criar os cursos Básico I por cidade (M8, M28), como os 20 de 13/12/2026; os do 1.º semestre já terão saído por prazo.",
    "precisa_do_responsavel": false,
    "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Mato Grosso do Sul)."
+  },
+  {
+   "data": "2026-12-31",
+   "titulo": "IFRN: editais 65 e 66/2026 (FIC concomitantes, modalidade EJA), ver se saiu o PDF com as datas",
+   "tarefa": "As páginas https://processoseletivo.ifrn.edu.br/edital/visualizar/697/ (Edital 66/2026, FIC concomitante ao ensino médio, EJA: Mossoró, Natal-Central, São Paulo do Potengi) e https://processoseletivo.ifrn.edu.br/edital/visualizar/698/ (Edital 65/2026, FIC concomitante ao fundamental, EJA: Ceará-Mirim, Lajes, Natal-Zona Norte, Parnamirim, Pau dos Ferros, São Paulo do Potengi…) a 29/12/2026 só mostravam as ofertas, sem etapas nem PDF. Quando houver edital: inscrições, forma de seleção (E3; sorteio ou ordem de inscrição entram, I9 e I8) e criar um curso por campus e curso (M8). Pendências 253 e 254.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-29: criado pela tarefa diária."
   }
  ]
 }

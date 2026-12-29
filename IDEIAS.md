@@ -25,6 +25,16 @@ Ideias que o responsável pediu para guardar, sem decisão de fazer. Nada aqui �
 
 **Resposta a quem sugeriu:** o responsável já respondeu (28/12/2026).
 
+## Guardar cursos e ver se cabem juntos (guardada a 29/12/2026)
+
+**De onde veio:** ideia do responsável, ao decidir não fazer o filtro por período: só faria sentido com uma ferramenta em que a pessoa monta um plano ou calendário de estudos, «para ver encaixe» (se dois ou três cursos cabem juntos sem bater).
+
+**O que os dados permitem (contagem de 29/12/2026, 4.382 turmas abertas):** todas têm data de início; 3.868 têm data de fim; 2.788 têm horário das aulas; os dias da semana quase nunca vêm de forma que o site consiga ler. O calendário só teria conteúdo para uns três meses, porque as turmas são publicadas com pouca antecedência.
+
+**Opinião do Claude:** o site não pode afirmar que dois cursos cabem juntos sem saber os dias da semana (só promete o que a página diz). O que dá para fazer com honestidade: botão «Guardar este curso» e página «Meus cursos», guardada só no aparelho (sem contas), com início, fim, horário e prazo de inscrição lado a lado; onde faltar o dado, «confira os dias na instituição». Risco de pouco uso (o «Mandar para o meu WhatsApp» saiu a 28/12 por ninguém usar).
+
+**O que falta decidir:** se entra. Rever depois que o canal do WhatsApp e o Instagram mostrarem o que as pessoas pedem.
+
 ## Cursos em outras línguas (guardada a 28/12/2026)
 
 **Decisão do responsável:** fica guardada por enquanto («a lista de cursos em outras línguas fica guardado por enquanto»). Primeiro esgota-se o Brasil (ver `PLANO_COBERTURA.md`).

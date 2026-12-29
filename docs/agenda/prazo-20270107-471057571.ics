@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270107-471057571@cursos-gratuitos
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Último dia de inscrição: Auxiliar de Operação de Biodigestor
+DESCRIPTION:Marabá. Inscreva-se até hoje. Confirme na página oficial: https://prosel.ifpa.edu.br/fic-energife-auxiliar-de-operacao-de-biodigestor-maraba-rural
+URL:https://prosel.ifpa.edu.br/fic-energife-auxiliar-de-operacao-de-biodigestor-maraba-rural
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Auxiliar de Operação de Biodigestor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

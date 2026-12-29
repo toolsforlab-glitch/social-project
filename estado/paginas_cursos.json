@@ -9364,6 +9364,22 @@
 "titulo": "Auxiliar de Nutrição e Dietética",
 "ultimo": "2026-12-28"
 },
+"curso-auxiliar-de-operacao-de-biodigestor-c-775c67d8.html": {
+"cidades": [
+"Marabá"
+],
+"desde": "2026-12-29",
+"entidade": "Instituto Federal do Pará (IFPA) – Campus Rural de Marabá, Programa Energife",
+"id": "C-775c67d8",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Auxiliar de Operação de Biodigestor",
+"ultimo": "2026-12-29"
+},
 "curso-auxiliar-de-padaria-e-confeitaria-c-b179a138.html": {
 "assunto": "Panificação, confeitaria e alimentos",
 "cidades": [
@@ -21707,7 +21723,14 @@
 "ultimo": "2026-11-27"
 },
 "curso-cursos-eja-ept-do-iffar-terao-duracao-de-dois-anos-a-partir-c-4774b908.html": {
-"cidades": [],
+"cidades": [
+"Alegrete",
+"Jaguari",
+"Júlio de Castilhos",
+"Santa Rosa",
+"São Borja",
+"Uruguaiana"
+],
 "desde": "2026-12-29",
 "entidade": "Instituto Federal Farroupilha (IFFar)",
 "id": "C-4774b908",

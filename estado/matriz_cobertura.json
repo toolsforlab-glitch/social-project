@@ -3,25 +3,25 @@
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
-  "municipios_com_curso": 1250,
-  "municipios_com_3_ou_mais": 406,
+  "municipios_com_curso": 1251,
+  "municipios_com_3_ou_mais": 408,
   "municipios_do_brasil": 5570,
   "maiores_municipios_vistos": 319,
   "maiores_com_curso": 200,
   "populacao_minima_com_curso_pct": 46.2,
   "populacao_minima_com_3_ou_mais_pct": 34.0,
-  "municipios_menores_com_curso": 1050
+  "municipios_menores_com_curso": 1051
  },
  "estados": [
   {
    "uf": "SP",
    "populacao": 44411238,
-   "fichas": 511,
+   "fichas": 552,
    "por_100_mil": 1.2,
-   "faltam": 466,
+   "faltam": 425,
    "tipos": {
-    "Senac": 275,
-    "SENAI": 115,
+    "Senac": 315,
+    "SENAI": 116,
     "Senar": 1,
     "Governo do estado": 28,
     "Prefeituras": 75,
@@ -368,7 +368,7 @@
   {
    "uf": "PA",
    "populacao": 8120131,
-   "fichas": 340,
+   "fichas": 341,
    "por_100_mil": 4.2,
    "faltam": 0,
    "tipos": {
@@ -377,7 +377,7 @@
     "Senar": 0,
     "Governo do estado": 228,
     "Prefeituras": 0,
-    "Institutos federais": 2,
+    "Institutos federais": 3,
     "Outros": 2
    }
   },

@@ -1928,7 +1928,8 @@
           c.onde_inscrever.map(function (u) {
             var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
             var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");
-            if (morada) linhas.push(esc(morada) + mapaHtml(morada, c.local));
+            // endereço sem número («s/n»): o mapa procura também pelo nome da unidade, senão abre só a rua (29/12/2026)
+            if (morada) linhas.push(esc(morada) + mapaHtml((/\bs\/n\b/i.test(morada) ? u.nome + ", " : "") + morada, c.local));
             if (u.horario) linhas.push("Atendimento: " + esc(u.horario));
             var contactos = [u.telefone ? "Telefone " + telefones(u.telefone) : "", u.whatsapp ? "WhatsApp " + telefones(u.whatsapp, true) : ""].filter(Boolean);
             if (contactos.length) linhas.push(contactos.join(" · "));

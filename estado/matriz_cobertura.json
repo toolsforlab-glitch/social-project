@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
-  "municipios_com_curso": 1250,
-  "municipios_com_3_ou_mais": 407,
+  "municipios_com_curso": 1249,
+  "municipios_com_3_ou_mais": 406,
   "municipios_do_brasil": 5570,
   "maiores_municipios_vistos": 319,
-  "maiores_com_curso": 199,
-  "populacao_minima_com_curso_pct": 46.1,
-  "populacao_minima_com_3_ou_mais_pct": 34.2,
-  "municipios_menores_com_curso": 1051
+  "maiores_com_curso": 200,
+  "populacao_minima_com_curso_pct": 46.2,
+  "populacao_minima_com_3_ou_mais_pct": 34.0,
+  "municipios_menores_com_curso": 1049
  },
  "estados": [
   {

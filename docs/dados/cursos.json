@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T22:13",
+ "atualizado": "2026-12-28T22:22",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -443634,7 +443634,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -443706,7 +443708,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -443777,7 +443781,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -443848,7 +443855,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -443919,7 +443929,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -443990,7 +444003,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444061,7 +444077,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444132,7 +444151,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444203,7 +444225,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444274,7 +444299,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444345,7 +444372,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444416,7 +444445,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444487,7 +444519,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444558,7 +444593,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444629,7 +444667,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444700,7 +444741,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444771,7 +444815,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444842,7 +444889,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444913,7 +444963,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -444984,7 +445037,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -445056,7 +445112,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -445127,7 +445185,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -445198,7 +445258,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -445269,7 +445332,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457620,7 +457686,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457691,7 +457760,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457762,7 +457834,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457833,7 +457907,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457904,7 +457980,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -457975,7 +458054,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -458046,7 +458128,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -458117,7 +458202,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -458188,7 +458276,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -458259,7 +458350,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -458330,7 +458423,9 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",
@@ -473492,7 +473587,10 @@
    "escolaridade": "",
    "renda": "",
    "cadunico": "",
-   "turnos": [],
+   "turnos": [
+    "Noite",
+    "Tarde"
+   ],
    "internet": "",
    "ajuda": "",
    "documentos": "",

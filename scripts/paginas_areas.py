@@ -826,9 +826,11 @@ def inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, 
             continue
         cidades = list(pl.cidades_do_curso(c, hoje) or pl.cidades_futuras(c) or [])
         cid0 = cidades[0] if cidades else ""
+        # cidades com turma aberta e com turma por abrir: a busca mostra o curso em todas elas
+        todas_cidades = set(pl.cidades_do_curso(c, hoje) or []) | set(pl.cidades_futuras(c) or [])
         # 29/12/2026 (achado da auditoria): curso com turmas em várias cidades vai para a página do estado; a da primeira
         # cidade mandava quem procurou em Mogi Guaçu para a área de Taboão da Serra
-        trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(cid0)}-{uf[3:].lower()}.html" if cid0 and len(cidades) == 1 else ""
+        trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(cid0)}-{uf[3:].lower()}.html" if cid0 and len(todas_cidades) == 1 else ""
         onde_trilha = f"em {cid0}"
         if not trilha or not os.path.exists(os.path.join(docs, trilha)):
             trilha, onde_trilha = f"{PREFIXO}{pl.slug(a)}-{pl.slug(estados[uf])}.html", pl.em(estados[uf])

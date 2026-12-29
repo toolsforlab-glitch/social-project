@@ -206,10 +206,16 @@ def main():
     novos, custo = [], 0.0
     if novos_lidos:
         lista = "\n".join(f"{i} | {d['titulo'][:150]} | {d['descricao'][:200]}" for i, d in enumerate(novos_lidos, 1))
-        texto, uso = claude(cfg["modelo_cursos"], SISTEMA,
-                            f"Necessidades (id = o que é): {necessidades_para_claude()}.\n\nCursos (número | título | descrição):\n{lista}",
-                            max_tokens=5000)
-        custo += custo_estimado(uso, cfg["modelo_cursos"])
+        # 29/12/2026: se a API do Claude falhar (limite de uso, rede), os cursos novos ficam para a próxima leitura, mas
+        # o que já se apurou (atualizações e cursos que saíram do catálogo) é gravado na mesma
+        try:
+            texto, uso = claude(cfg["modelo_cursos"], SISTEMA,
+                                f"Necessidades (id = o que é): {necessidades_para_claude()}.\n\nCursos (número | título | descrição):\n{lista}",
+                                max_tokens=5000)
+            custo += custo_estimado(uso, cfg["modelo_cursos"])
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! escolha dos cursos novos não feita ({type(e).__name__}: {str(e)[:160]}); ficam para a próxima leitura.")
+            texto = ""
         escolha = {}
         for x in (extrair_json(texto) or []):
             if isinstance(x, dict) and str(x.get("n", "")).isdigit() and 1 <= int(x["n"]) <= len(novos_lidos):

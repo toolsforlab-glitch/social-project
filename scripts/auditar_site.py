@@ -27,7 +27,7 @@ import janela
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.join(AQUI, "..")
 PT_PT = ["secção", "secções", "ficheiro", "telemóvel", "ecrã", "utilizador", "noutro", "noutra", "contacto", "registo ",
-         "equipa", "palavra-passe", "descarregar", "até à ", "está a ", "estão a "]
+         "equipa ", "equipa,", "equipa.", "equipas", "palavra-passe", "descarregar", "até à ", "está a ", "estão a "]
 # M8 (12/12/2026): cartões gerais com a lista de cursos dentro que continuam permitidos, cada um com o motivo.
 ENTIDADES_CARTAO_GERAL = ["Fundação Bradesco"]  # catálogo por escola e lista de espera, sem turmas nem datas (10/12)
 CARTAO_GERAL_PERMITIDO = {

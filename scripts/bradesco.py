@@ -170,6 +170,37 @@ def main():
         print(f"  = {r['Título'][:55]} | {'Aberto' if d['aberto'] else 'sem botão'}"
               + (" | publicado" if campos.get("Estado") == "Publicado" else "")
               + (" | Mudança a rever marcada" if sim(r.get("Mudança a rever")) else ""))
+    # 1b. cursos da planilha que saíram do catálogo (29/12/2026, achado da auditoria: 16 cursos continuavam publicados
+    # com a página a dizer «Erro 404», porque o site devolve a página de erro com o código 200 e este leitor só olhava
+    # para o que está no catálogo). Abre-se a página de cada um: sem o botão de matrícula, ou com o aviso de página não
+    # encontrada, o curso passa a Encerrado e sai do site. Se mais de metade dos publicados sumisse de uma vez, é mais
+    # provável ser falha da leitura: só fica uma pendência e nada é encerrado.
+    no_catalogo = {chave(u) for u in urls}
+    fora = [r for k, r in por_chave.items() if k not in no_catalogo and r.get("Estado") == "Publicado"
+            and not (r.get("Revisto por pessoa") or "").strip() and (r.get("Situação das inscrições") or "") != "Encerrado"]
+    publicados = [r for r in por_chave.values() if r.get("Estado") == "Publicado"]
+    if fora and len(fora) > len(publicados) / 2:
+        registar_pendencia(base, f"Fundação Bradesco: {len(fora)} dos {len(publicados)} cursos publicados não estão no catálogo lido.",
+                           "Se o catálogo mudou de endereço ou se a leitura falhou; nenhum curso foi encerrado.",
+                           "https://www.ev.org.br/cursos", origem="bradesco.py")
+        fora = []
+    for r in fora:
+        link = (r.get("Página do curso") or r.get("Link") or "").strip()
+        try:
+            pagina = obter(link)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {link}: {e}")
+            continue
+        texto = texto_de_html(pagina.encode())
+        sumiu = bool(re.search(r"Erro 404|N[ãa]o Encontrado 404|p[áa]gina n[ãa]o foi encontrada", texto + " " + pagina[:3000], re.I))
+        if sumiu or not (botao and citacao_valida(botao, texto)):
+            motivo = "a página do curso diz «Erro 404»" if sumiu else f"a página já não tem o botão “{botao}”"
+            campos = {"Situação das inscrições": "Encerrado", "Estado": "Expirado", "Última verificação": hoje,
+                      "Verificar automaticamente": "FALSE",
+                      "Nota da verificação": f"{hoje}: saiu do catálogo da Escola Virtual e {motivo}; Encerrado."}
+            alteracoes.append((r["_linha"], campos))
+            historico.append(registo_historico(r, "Catálogo Fundação Bradesco", "Expirado", campos, link))
+            print(f"  - {r['Título'][:55]} | saiu do catálogo: {motivo}")
     # 2. cursos novos: o Claude escolhe os úteis para o público do site
     novos_lidos = [d for u, d in lidos.items() if chave(u) not in por_chave and d["aberto"] and d["titulo"]]
     novos, custo = [], 0.0

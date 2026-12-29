@@ -416,7 +416,8 @@ def cartao(c, turmas, cidades, lugar):
                 ls = [f"<strong>{e(u.get('nome'))}</strong>"]
                 morada = ", ".join(x for x in [u.get("morada"), u.get("bairro"), u.get("municipio")] if x)
                 if morada:
-                    ls.append(e(morada) + mapa_html(morada, c.get("local")))
+                    ls.append(e(morada) + mapa_html((f"{u.get('nome')}, " if re.search(r"\bs/n\b", morada, re.I) else "") + morada,
+                                                    c.get("local")))
                 if u.get("horario"):
                     ls.append("Atendimento: " + e(u["horario"]))
                 cont = [x for x in [f"Telefone {e(u['telefone'])}" if u.get("telefone") else "",

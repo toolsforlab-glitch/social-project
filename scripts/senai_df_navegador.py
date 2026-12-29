@@ -155,8 +155,11 @@ def main():
             if (o.get("Entidade responsável") or "").strip() == "SENAI Distrito Federal" and o.get("ID")}
 
     def onde(c):
-        ids = list(dict.fromkeys(orgs.get(ESCOLA.get(esc, esc), "") for esc, _, _ in c["turmas"]))
-        return "aulas: " + ", ".join(ids) if ids and all(ids) else ""
+        # 29/12/2026 (achado da auditoria): curso só com turmas on-line não tem aulas na escola, só a matrícula; aí o
+        # bloco chama-se «Onde é a matrícula». Com turmas presenciais, entram só as escolas que as têm.
+        presenciais = [t for t in c["turmas"] if t[1] != "Online"]
+        ids = list(dict.fromkeys(orgs.get(ESCOLA.get(esc, esc), "") for esc, _, _ in (presenciais or c["turmas"])))
+        return ("aulas: " if presenciais else "matricula: ") + ", ".join(ids) if ids and all(ids) else ""
     vistos, novos, alts = set(), [], []
     ev_base = (modelo.get("Evidência") or "").split(" | requisitos: «")[0]
     for c in lidos.values():

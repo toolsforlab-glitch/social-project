@@ -994,9 +994,10 @@ def exportar_dados(base, cfg, atualizado=None):
             "aviso": (r.get("Aviso no site") or "").strip(),
             # «aulas: O-0071, O-0072» = a inscrição é pela internet e as unidades são só o lugar das aulas e da matrícula:
             # o título do bloco muda para «Onde são as aulas», para bater com o que acontece (regra M39, 28/12/2026)
-            "onde_inscrever": [unidades[i] for i in lista(re.sub(r"^\s*aulas:", "", r.get("Onde se inscrever") or "")) if i in unidades]
+            "onde_inscrever": [unidades[i] for i in lista(re.sub(r"^\s*(aulas|matricula):", "", r.get("Onde se inscrever") or "")) if i in unidades]
             or [unidades[i] for i in campus_do_curso(r, campi)],
-            "onde_titulo": "Onde são as aulas" if (r.get("Onde se inscrever") or "").strip().lower().startswith("aulas:")
+            "onde_titulo": "Onde é a matrícula" if (r.get("Onde se inscrever") or "").strip().lower().startswith("matricula:")
+            else "Onde são as aulas" if (r.get("Onde se inscrever") or "").strip().lower().startswith("aulas:")
             or (not (r.get("Onde se inscrever") or "").strip() and campus_do_curso(r, campi)) else "",
             # só datas (AAAA-MM-DD): «Revisto por pessoa» pode ter texto
             "verificado_em": next((v[:10] for v in ((r.get("Revisto por pessoa") or "").strip(),

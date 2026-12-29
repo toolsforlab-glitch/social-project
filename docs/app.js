@@ -590,6 +590,8 @@
       u.onend = u.onerror = function () { b.setAttribute("aria-pressed", "false"); b.textContent = "Ouvir"; };
       b.setAttribute("aria-pressed", "true"); b.textContent = "Parar";
       window.speechSynthesis.speak(u);
+      // medida do uso (29/12/2026): conta quando alguém manda ler, com o tipo de página
+      try { medir("ouvir", { onde: b.closest("li.curso") ? "resultado_busca" : (location.pathname.split("/").pop() || "index.html").replace(/-c-[0-9a-f]+\.html$/, "").slice(0, 60) }); } catch (e) {}
     });
   }
 

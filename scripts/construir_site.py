@@ -1201,6 +1201,13 @@ def main():
         cursos_site = json.load(f)["cursos"]
     # para os títulos das páginas dos cursos sem repetições (paginas_cursos.desambiguar, 12/12/2026)
     montar.encurtar, montar.cortar, montar.maximo = (lambda t: titulo_curto(t, nome)), cortar_palavra, TITULO_MAX
+    # área de cada curso, para os «Cursos parecidos» das páginas de curso (paginas_cursos.ASSUNTOS, 29/12/2026)
+    try:
+        import paginas_cursos
+        paginas_cursos.ASSUNTOS = {r["ID"]: (r.get("Assunto") or "").strip() for r in base.tabela("Cursos")
+                                   if r.get("ID") and (r.get("Assunto") or "").strip() not in ("", "—", "Não é formação profissional")}
+    except Exception as ex:  # noqa: BLE001
+        print(f"AVISO: áreas para os cursos parecidos não lidas ({type(ex).__name__}: {ex})")
     lugares, datas_cursos = paginas_lugar.gerar(cursos_site, cfg, montar, docs)
     # páginas de área profissional (regra M37): no sitemap e indexáveis desde 24/12/2026 (pedido do responsável)
     paginas_area = []

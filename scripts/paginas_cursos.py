@@ -159,6 +159,12 @@ def onde_texto(c, cidades):
     return f"{rotulo}: {lugar} ({c.get('regiao')})" if lugar else f"{rotulo}: {c.get('regiao') or ''}"
 
 
+# Assunto (área) de cada curso, {id: «Beleza e estética»}, preenchido pelo construir_site antes de gerar as páginas
+# (29/12/2026): os «Cursos parecidos» passam a ser da mesma área; antes eram só do mesmo tema largo («emprego»), e um
+# curso de administração sugeria informática, um de tecnologia sugeria um de mechas.
+ASSUNTOS = {}
+
+
 def pagina_aberta(c, hoje, cidades, nav, parecidos):
     # 6/12/2026 (pedido do responsável): o mesmo cartão da lista de cursos (cartao_curso.py), escrito no HTML
     turmas = [t for t in c.get("turmas") or [] if not (t.get("prazo") and t["prazo"] < hoje)]
@@ -390,6 +396,8 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
         r.update({"id": c["id"], "titulo": c["titulo"], "entidade": c.get("entidade", ""), "local": c.get("local", ""),
                   "regiao": c.get("regiao", ""), "cidades": cid[:20], "temas": c.get("necessidades") or [],
                   "ultimo": c.get("verificado_em") or hoje})
+        if ASSUNTOS.get(c["id"]):
+            r["assunto"] = ASSUNTOS[c["id"]]  # fica no registro: o curso encerrado continua a saber a sua área
     if guardar_registo:
         with open(REGISTO, "w", encoding="utf-8") as fh:
             json.dump(registo, fh, ensure_ascii=False, indent=0, sort_keys=True)
@@ -413,11 +421,33 @@ def gerar(cursos, cfg, montar, docs, cidades_de, ficheiro_estado, ficheiro_cidad
                 + ' · <a href="cursos-por-lugar.html">por tema, estado e cidade</a>.</p>\n') if ligs else ""
 
     def parecidos(info, proprio):
+        """Até seis cursos abertos para sugerir. Primeiro os da mesma área (assunto): os da mesma cidade, depois os do
+        mesmo estado, depois os on-line; presencial de outro estado não entra. Só se a área der menos de três é que
+        se completa com os do mesmo tema largo, do mesmo lugar ou on-line. Nunca dois com o mesmo título."""
+        local, cids = info.get("local"), set(info.get("cidades") or [])
+        assunto = info.get("assunto") or ASSUNTOS.get(info.get("id"))
+        livres = [(c, f, cid) for f, (c, cid) in abertos.items() if f != proprio and not c.get("so_futuro")]
+
+        def perto(x):  # 0 mesma cidade, 1 mesmo estado (ou on-line com on-line), 2 on-line, 9 presencial de outro estado
+            c, _, cid = x
+            if cids and cids & set(cid):
+                return 0
+            if c.get("local") == local:
+                return 1
+            return 2 if c.get("modalidade") == "online" else 9
+
+        da_area = sorted((x for x in livres if assunto and ASSUNTOS.get(x[0].get("id")) == assunto and perto(x) < 9), key=perto)
         temas = set(info.get("temas") or [])
-        cand = [(c, f) for f, (c, _) in abertos.items() if f != proprio and not c.get("so_futuro")
-                and temas & set(c.get("necessidades") or [])]
-        mesmo_lugar = [x for x in cand if x[0].get("local") == info.get("local")]
-        escolha = (mesmo_lugar + [x for x in cand if x not in mesmo_lugar])[:6]
+        do_tema = sorted((x for x in livres if temas & set(x[0].get("necessidades") or []) and perto(x) < 9
+                          and x not in da_area), key=perto) if len(da_area) < 3 else []
+        escolha, titulos = [], {(info.get("titulo") or "").strip().lower()}
+        for c, f, _ in da_area + do_tema:
+            t = (c.get("titulo") or "").strip().lower()
+            if t not in titulos:
+                titulos.add(t)
+                escolha.append((c, f))
+            if len(escolha) == 6:
+                break
         if not escolha:
             return ""
         return ("<h2>Cursos parecidos com inscrições abertas</h2><ul>" + "".join(

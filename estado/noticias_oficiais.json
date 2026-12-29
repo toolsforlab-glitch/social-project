@@ -408,7 +408,11 @@
    "https://www.ifrr.edu.br/seletivos/processo-de-selecao-simplificada-de-bolsistas-mulheres-mil-cuidados-2026/": "2026-11-29",
    "https://www.ifrr.edu.br/seletivos/cam-processo-seletivo-para-curso-tecnico-integrado-ao-ensino-medio/": "2026-11-29",
    "https://www.ifrr.edu.br/seletivos/edital-n-62026-processo-seletivo-para-o-curso-fic-partiu-if-2-edicao-campus-amajari/": "2026-11-29",
-   "https://www.ifrr.edu.br/seletivos/edital-52026-ceaddendg-camifrr-seletivo-de-vagas-remanescentes-partiu-if-2026-campus-amajari/": "2026-11-29"
+   "https://www.ifrr.edu.br/seletivos/edital-52026-ceaddendg-camifrr-seletivo-de-vagas-remanescentes-partiu-if-2026-campus-amajari/": "2026-11-29",
+   "https://www.ifrr.edu.br/unidades/zona-oeste/diretoria-de-ensino/cctadm/": "2026-12-29",
+   "https://www.ifrr.edu.br/unidades/zona-oeste/diretoria-de-ensino/cctdg/": "2026-12-29",
+   "https://www.ifrr.edu.br/unidades/zona-oeste/diretoria-de-ensino/cctp/": "2026-12-29",
+   "https://www.ifrr.edu.br/unidades/zona-oeste/diretoria-de-ensino/cctco-proejafic/": "2026-12-29"
   },
   "Setrabes – Secretaria do Trabalho e Bem-Estar Social de Roraima": {},
   "Instituto Federal do Tocantins (IFTO) – notícias (RSS)": {
@@ -688,75 +692,81 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
    "desde": "2026-12-25",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "erro": "URLError",
    "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
   },
-  "Utramig – Fundação de Educação para o Trabalho de MG": {
-   "desde": "2026-12-26",
-   "ultima": "2026-12-28",
-   "erro": "HTTPError",
-   "link": "https://www.utramig.mg.gov.br/wp-json/wp/v2/posts"
-  },
-  "Governo do Rio Grande do Sul – últimas notícias (RS Qualificação Recomeçar, Carretas do Saber)": {
-   "desde": "2026-12-28",
-   "ultima": "2026-12-28",
-   "erro": "URLError",
-   "link": "https://www.estado.rs.gov.br/ultimas-noticias"
-  },
-  "FGTAS – Fundação Gaúcha do Trabalho e Ação Social (Governo do RS) – notícias": {
-   "desde": "2026-12-28",
-   "ultima": "2026-12-28",
-   "erro": "URLError",
-   "link": "https://fgtas.rs.gov.br/noticias"
-  },
-  "Senac Rondônia": {
-   "desde": "2026-12-28",
-   "ultima": "2026-12-28",
-   "erro": "URLError",
-   "link": "https://www.ro.senac.br/wp-json/wp/v2/posts"
-  },
-  "Prefeitura de Camaragibe – notícias (RSS)": {
-   "desde": "2026-12-28",
-   "ultima": "2026-12-28",
+  "Governo de Goiás (portal goias.gov.br)": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
    "erro": "TimeoutError",
-   "link": "https://www.camaragibe.pe.gov.br/feed/"
+   "link": "https://goias.gov.br/wp-json/wp/v2/posts"
+  },
+  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
+   "erro": "HTTPError",
+   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
+  },
+  "Prefeitura de Campo Grande – CGNotícias": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
+   "erro": "URLError",
+   "link": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias"
+  },
+  "Instituto Federal do Tocantins (IFTO) – notícias (RSS)": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
+   "erro": "URLError",
+   "link": "https://www.ifto.edu.br/noticias/ultimas-noticias/RSS"
+  },
+  "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
+   "erro": "URLError",
+   "link": "https://www.ifto.edu.br/editais/em-aberto"
+  },
+  "Sesc Pará – página inicial": {
+   "desde": "2026-12-29",
+   "ultima": "2026-12-29",
+   "erro": "HTTPError",
+   "link": "https://www.sesc-pa.com.br/"
   }
  },
  "proxima_fonte": 0

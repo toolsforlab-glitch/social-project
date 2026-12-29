@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-174609540@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Boas práticas para serviços de alimentação
+DESCRIPTION:Centro de Educação Profissional "João Gluck Paül" Endereço: Rua Pedro Porpino da Silva\, nº 2773 - Ianetama - Castanhal\, Castanhal. Inscreva-se até hoje. Confirme na página oficial: https://www.pa.senac.br/psg/selecao/detalhar/castanhal/4/590715#boas-praticas-para-servicos-de-alimentacao-2027-02-16
+URL:https://www.pa.senac.br/psg/selecao/detalhar/castanhal/4/590715#boas-praticas-para-servicos-de-alimentacao-2027-02-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Boas práticas para serviços de alimentação
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,44 +1,39 @@
 {
- "data": "2026-12-27",
- "classificados": 22,
+ "data": "2026-12-29",
+ "classificados": 86,
  "contagem": {
-  "Beleza e estética": 1,
-  "Vendas, atendimento e comércio": 5,
-  "Empreendedorismo e pequenos negócios": 4,
-  "Logística e estoque": 1,
-  "Eletrônica e automação": 1,
-  "Informática básica e escritório digital": 1,
-  "Não é formação profissional": 8,
-  "Recursos humanos": 1
+  "Design, fotografia e comunicação": 7,
+  "Programação, dados e sistemas": 6,
+  "Panificação, confeitaria e alimentos": 2,
+  "Não é formação profissional": 33,
+  "Vendas, atendimento e comércio": 1,
+  "Recursos humanos": 3,
+  "Segurança do trabalho e vigilância": 1,
+  "Informática básica e escritório digital": 14,
+  "Meio ambiente": 1,
+  "Redes, suporte e manutenção de computadores": 1,
+  "Finanças, contabilidade e crédito": 3,
+  "Construção civil e reformas": 3,
+  "Música, artes e cultura": 2,
+  "Administração e escritório": 3,
+  "Mecânica e manutenção": 2,
+  "Saúde e cuidado de pessoas": 1,
+  "Cozinha, gastronomia e bar": 1,
+  "Indústria e produção": 1,
+  "Mineração": 1
  },
  "duvidas": [
   {
-   "id": "C-5c826370",
-   "titulo": "Empreendedorismo em Estética e Beleza"
+   "id": "C-148ab4cd",
+   "titulo": "Generalista 3D: modelagem"
   },
   {
-   "id": "C-479ef08b",
-   "titulo": "Empreendedorismo e Marketing de Bairro"
+   "id": "C-0b668a5c",
+   "titulo": "Arquitetura e Design - 8º ano"
   },
   {
-   "id": "C-1c5678ac",
-   "titulo": "Como Entrar em Marketplaces"
-  },
-  {
-   "id": "C-c053bf89",
-   "titulo": "Como Vender pelo WhatsApp"
-  },
-  {
-   "id": "C-961e2a7f",
-   "titulo": "Gestão de Custos e Precificação"
-  },
-  {
-   "id": "C-881affc2",
-   "titulo": "Inversores"
-  },
-  {
-   "id": "C-d7f85ac1",
-   "titulo": "Desenvolvimento de Equipes"
+   "id": "C-fc44c21f",
+   "titulo": "Operador de Máquinas de Usinagem CNC – IFBA São Sebastião do Passé São Sebastião do Passé (Programa Autonomia e Renda Petrobras)"
   }
  ]
 }

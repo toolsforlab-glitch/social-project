@@ -1,9 +1,328 @@
 {
- "data": "2026-12-28",
+ "data": "2026-12-29",
  "ensaio": false,
  "contagem": {
   "novo": 0,
-  "tambem": 0
+  "tambem": 14
  },
- "cursos": []
+ "cursos": [
+  {
+   "id": "C-148ab4cd",
+   "titulo": "Generalista 3D: modelagem",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Programação, dados e sistemas"
+  },
+  {
+   "id": "C-9d9e506c",
+   "titulo": "Programador Web",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-28000f11",
+   "titulo": "Técnicas em Padaria",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-425d63b4",
+   "titulo": "Confeiteiro",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-64c8d63c",
+   "titulo": "Como Atender Bem",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "Recursos humanos"
+  },
+  {
+   "id": "C-1f71bf7b",
+   "titulo": "Dicas para Processos Seletivos",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6a31d6c1",
+   "titulo": "Diversidade e Inclusão",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-80c3400c",
+   "titulo": "Ergonomia no Trabalho",
+   "assunto": "Segurança do trabalho e vigilância",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-72e5c182",
+   "titulo": "Feedback - Escuta e Evolução",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dfa7e070",
+   "titulo": "LGPD: Como Proteger suas Informações",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c1e12bb0",
+   "titulo": "Sustentabilidade e ESG",
+   "assunto": "Meio ambiente",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-0b668a5c",
+   "titulo": "Arquitetura e Design - 8º ano",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5af11cfb",
+   "titulo": "Apresentações com PowerPoint",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-9527181e",
+   "titulo": "Apresentações Criativas",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7d410190",
+   "titulo": "Computação em Nuvem",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "Programação, dados e sistemas"
+  },
+  {
+   "id": "C-deeeefdd",
+   "titulo": "Comunicação Virtual",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "Vendas, atendimento e comércio"
+  },
+  {
+   "id": "C-34b2fdd6",
+   "titulo": "Documentos no Word",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-04c5a939",
+   "titulo": "Google Apresentações",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2d56f7f2",
+   "titulo": "Google Documentos",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a951f86b",
+   "titulo": "Google Planilhas",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dd5a40bc",
+   "titulo": "Internet das Coisas",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Redes, suporte e manutenção de computadores"
+  },
+  {
+   "id": "C-57a97d03",
+   "titulo": "Introdução ao Big Data",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3f3faa49",
+   "titulo": "Organize com Google Agenda",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-60f3e54d",
+   "titulo": "Photoshop do Zero ao Avançado",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-507a0a95",
+   "titulo": "Guia do Mercado Financeiro",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e080e716",
+   "titulo": "Mercado Financeiro: Primeiros Passos",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "Empreendedorismo e pequenos negócios"
+  },
+  {
+   "id": "C-50a6ee9e",
+   "titulo": "Fundamentos de IA Generativa",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-89a51e31",
+   "titulo": "Conversando com a IA: prompts que funcionam",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-858a636d",
+   "titulo": "IA para Organização de Tarefas",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "Administração e escritório"
+  },
+  {
+   "id": "C-2faf9f2b",
+   "titulo": "Produtividade e Rotina com Gemini Notebook e Gemini",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3a53d7f0",
+   "titulo": "Criar e refinar textos com IA",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-521f6ab9",
+   "titulo": "Criar e variar imagens com IA",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5381a11c",
+   "titulo": "IA na Prática: Do Problema à Solução",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6f40b461",
+   "titulo": "Construção assistida, limites e uso real",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2f2cd49b",
+   "titulo": "Carpinteiro de Obras",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-4a677c97",
+   "titulo": "Mercado Financeiro e de Capitais",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ee6360f1",
+   "titulo": "Iniciação Musical para Jovens e Adultos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7b1d12f4",
+   "titulo": "PlateadosTech+ (Pessoas Idosas Antenadas nas Tecnologias Digitais)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-1236de73",
+   "titulo": "Canto de Coral para Pessoas Idosas",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-103470c4",
+   "titulo": "Técnico em Administração integrado ao ensino médio – IFB Campus Gama",
+   "assunto": "Administração e escritório",
+   "Assunto também": "Educação e trabalho social"
+  },
+  {
+   "id": "C-c94955f0",
+   "titulo": "Pedreiro de Alvenaria",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0334a7f1",
+   "titulo": "Metrologia Automotiva",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0ea7c51d",
+   "titulo": "Atendente de Farmácia",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-79a646cc",
+   "titulo": "Boas práticas para serviços de alimentação",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-75f3f00b",
+   "titulo": "Coordenação do Curso Técnico em Administração",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-83651518",
+   "titulo": "Coordenação do Curso Técnico em Design Gráfico",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-177d335a",
+   "titulo": "Coordenação do Curso Técnico em Publicidade",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Vendas, atendimento e comércio"
+  },
+  {
+   "id": "C-697c0832",
+   "titulo": "Coordenação do Curso Técnico em Comércio e ProEJA FIC Assistente em Administração",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1a30a1d3",
+   "titulo": "Básico de Pintura Imobiliária",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b5972c97",
+   "titulo": "Condicionador de Ar tipo Split System",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-92b7f29b",
+   "titulo": "Básico em Excel",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fc44c21f",
+   "titulo": "Operador de Máquinas de Usinagem CNC – IFBA São Sebastião do Passé São Sebastião do Passé (Programa Autonomia e Renda Petrobras)",
+   "assunto": "Indústria e produção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-72182f2c",
+   "titulo": "Plataformista – IFBA São Sebastião do Passé São Sebastião do Passé (Programa Autonomia e Renda Petrobras)",
+   "assunto": "Mineração",
+   "Assunto também": "—"
+  }
+ ]
 }

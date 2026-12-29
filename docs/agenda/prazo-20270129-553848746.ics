@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-553848746@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Cursos EJA/EPT do IFFar terão duração de dois anos a partir de 2027
+DESCRIPTION:Inscreva-se até hoje. Confirme na página oficial: http://www.iffarroupilha.edu.br/ultimas-noticias/item/49248-cursos-eja-ept-do-iffar-terão-duração-de-dois-anos-a-partir-de-2027
+URL:http://www.iffarroupilha.edu.br/ultimas-noticias/item/49248-cursos-eja-ept-do-iffar-terão-duração-de-dois-anos-a-partir-de-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cursos EJA/EPT do IFFar terão duração de dois anos a partir de 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

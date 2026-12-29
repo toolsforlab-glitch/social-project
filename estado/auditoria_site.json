@@ -1,7 +1,7 @@
 {
- "data": "2026-12-28",
- "paginas": 7766,
- "cursos_abertos": 3741,
+ "data": "2026-12-29",
+ "paginas": 7770,
+ "cursos_abertos": 3697,
  "graves": {},
  "avisos": {
   "nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)": [
@@ -30,6 +30,7 @@
    "area-eletricidade-e-energia-rio-de-janeiro.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
    "area-eletricidade-e-energia-rio-grande-do-norte.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
    "area-eletricidade-e-energia-rondonia.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
+   "area-eletricidade-e-energia-roraima.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
    "area-eletricidade-e-energia-sao-paulo.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. presenciais em…»",
    "area-eletricidade-e-energia-sao-pedro-da-aldeia-rj.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
    "area-eletricidade-e-energia-taguatinga-df.html: «equipa» em «…ança, ter o próprio negócio e lidar com equipamentos eletrônicos. on-line, de qu…»",
@@ -55,7 +56,7 @@
    "area-redes-suporte-e-manutencao-de-computadores-rio-grande-do-norte.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
    "area-redes-suporte-e-manutencao-de-computadores-rio-grande-do-sul.html: «equipa» em «…ores: vender bem, programar e lidar com equipamentos eletrônicos. presenciais no…»",
    "area-redes-suporte-e-manutencao-de-computadores-rondonia.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
-   "area-redes-suporte-e-manutencao-de-computadores-roraima.html: «equipa» em «…ores: programar, vender bem e lidar com equipamentos eletrônicos. presenciais em…»",
+   "area-redes-suporte-e-manutencao-de-computadores-roraima.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. on…»",
    "area-redes-suporte-e-manutencao-de-computadores-sao-caetano-do-sul-sp.html: «equipa» em «…ores: programar, vender bem e lidar com equipamentos eletrônicos. presenciais em…»",
    "area-redes-suporte-e-manutencao-de-computadores-sao-jose-do-rio-preto-sp.html: «equipa» em «…ores: programar, vender bem e lidar com equipamentos eletrônicos. presenciais em…»",
    "area-redes-suporte-e-manutencao-de-computadores-sao-paulo.html: «equipa» em «… de computadores: vender bem, lidar com equipamentos eletrônicos e programar. pr…»",
@@ -64,7 +65,7 @@
    "area-redes-suporte-e-manutencao-de-computadores-tocantins.html: «equipa» em «…ores: vender bem, programar e lidar com equipamentos eletrônicos. presenciais no…»"
   ],
   "títulos repetidos": [
-   "62 títulos em 573 páginas"
+   "62 títulos em 574 páginas"
   ]
  }
 }

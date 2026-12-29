@@ -21,6 +21,8 @@ Ideias que o responsável pediu para guardar, sem decisão de fazer. Nada aqui �
 
 **O que falta decidir:** se entra; se entra, onde fica na busca (mais um filtro pesa na tela); e se vale também para as páginas de área. Mexe na busca: o responsável quer a opinião do Claude antes de qualquer mudança no algoritmo.
 
+**Reavaliada a 29/12/2026, continua guardada:** o responsável viu um mockup com seis botões de mês e achou que, com tantas opções na busca, o usuário ficaria sobrecarregado. O ganho também é pequeno hoje: das turmas com data de início, 96% começam entre janeiro e março de 2027 (3.730, 2.024 e 1.278; abril 146, maio 23, junho 12, depois 7), porque as instituições publicam com poucos meses de antecedência. «Começar» seria o primeiro dia de aula, não a inscrição. Também foi vista a alternativa de um controle «ordenar por início das aulas»: o responsável prefere manter a ordem por prazo de inscrição, sem controle de ordenação. Rever só se mais gente pedir.
+
 **Resposta a quem sugeriu:** o responsável já respondeu (28/12/2026).
 
 ## Cursos em outras línguas (guardada a 28/12/2026)

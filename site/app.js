@@ -524,6 +524,22 @@
     if (fim !== null && ini < 12 && fim > 13) return "";
     return ini < 12 ? "Manhã" : "Tarde";
   }
+  // Bloco das unidades do curso («Onde se inscrever», «Onde são as aulas» ou «Onde é a matrícula»); também dentro de
+  // «Sobre este curso» nos resultados agrupados (29/12/2026, achado da auditoria: o grupo não mostrava o endereço)
+  function ondeHtml(c) {
+    return c.onde_inscrever && c.onde_inscrever.length ? '<div class="onde"><p class="onde-titulo">' + esc(c.onde_titulo || "Onde se inscrever") + '</p><ul>' +
+          c.onde_inscrever.map(function (u) {
+            var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
+            var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");
+            // endereço sem número («s/n»): o mapa procura também pelo nome da unidade, senão abre só a rua (29/12/2026)
+            if (morada) linhas.push(esc(morada) + mapaHtml((/\bs\/n\b/i.test(morada) ? u.nome + ", " : "") + morada, c.local));
+            if (u.horario) linhas.push("Atendimento: " + esc(u.horario));
+            var contactos = [u.telefone ? "Telefone " + telefones(u.telefone) : "", u.whatsapp ? "WhatsApp " + telefones(u.whatsapp, true) : ""].filter(Boolean);
+            if (contactos.length) linhas.push(contactos.join(" · "));
+            if (u.o_que_levar) linhas.push("Leve: " + esc(u.o_que_levar));
+            return "<li>" + linhas.join("<br>") + "</li>";
+          }).join("") + "</ul></div>" : "";
+  }
   function semAncora(u) { return String(u || "").split("#")[0]; }
   // «Abrir no mapa» (1/12/2026): link de busca do Google Maps com o endereço que a fonte deu (não usa API nem chave)
   function mapaHtml(endereco, uf) {
@@ -1924,18 +1940,7 @@
           .filter(function (g) { return g[0].length; })  // turmas só por abrir não são «com inscrições abertas» (8/12/2026)
           .map(function (g) { return '<div class="onde turmas"><p class="onde-titulo">' + g[1] + '</p><ul>' +
             g[0].map(function (t) { return turmaHtml(t, true, c.titulo, c); }).join("") + "</ul></div>"; }).join("") :
-        c.onde_inscrever && c.onde_inscrever.length ? '<div class="onde"><p class="onde-titulo">' + esc(c.onde_titulo || "Onde se inscrever") + '</p><ul>' +
-          c.onde_inscrever.map(function (u) {
-            var linhas = ["<strong>" + esc(u.nome) + "</strong>"];
-            var morada = [u.morada, u.bairro, u.municipio].filter(Boolean).join(", ");
-            // endereço sem número («s/n»): o mapa procura também pelo nome da unidade, senão abre só a rua (29/12/2026)
-            if (morada) linhas.push(esc(morada) + mapaHtml((/\bs\/n\b/i.test(morada) ? u.nome + ", " : "") + morada, c.local));
-            if (u.horario) linhas.push("Atendimento: " + esc(u.horario));
-            var contactos = [u.telefone ? "Telefone " + telefones(u.telefone) : "", u.whatsapp ? "WhatsApp " + telefones(u.whatsapp, true) : ""].filter(Boolean);
-            if (contactos.length) linhas.push(contactos.join(" · "));
-            if (u.o_que_levar) linhas.push("Leve: " + esc(u.o_que_levar));
-            return "<li>" + linhas.join("<br>") + "</li>";
-          }).join("") + "</ul></div>" : "") +
+        ondeHtml(c)) +
         (!temTurmas && c.como_me_inscrever && c.como_me_inscrever.length ? '<details class="passos"><summary>Como se inscrever</summary><ol>' +
           c.como_me_inscrever.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol></details>" : "") +
         // botão do curso por baixo das turmas: só se levar a outra página que não a de uma das turmas
@@ -2099,7 +2104,7 @@
         }
         return '<li id="' + idCartao(x, todos.indexOf(x)) + '"><strong>' + esc(rotulo) + "</strong>" +
           (det.length ? '<br><span class="discreto">' + esc(det.join(" · ")) + "</span>" : "") +
-          (x.descricao ? '<details class="grupo-descricao"><summary>Sobre este curso</summary>' + descricaoHtml(x, false) + "</details>" : "") + "</li>";
+          (x.descricao ? '<details class="grupo-descricao"><summary>Sobre este curso</summary>' + descricaoHtml(x, false) + ondeHtml(x) + "</details>" : ondeHtml(x)) + "</li>";
       }).join("");
       var b = destinoBotao(c.destino, false, "", (c.antes || []).indexOf("govbr") >= 0);
       if (porAbrir(c)) b = { rotulo: "Ver a página oficial", nota: "A inscrição ainda não abriu. Volte a partir de " + esc(dataBonita(c.abertura)) + "." };

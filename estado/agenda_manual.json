@@ -871,6 +871,13 @@
    "data": "2027-01-29",
    "titulo": "Nova rodada: recursos do site pouco ou nada usados (Google Analytics, 28 dias)",
    "tarefa": "Pedido do responsável em 29/12/2026 («quero uma nova rodada mês que vem»). Ler no Chrome o relatório de eventos do GA dos últimos 28 dias e comparar com a rodada de 29/12/2026 (cerca de 3.360 sessões): RSS copiar/abrir 0; abrir busca salva 0; clique em «Você quis dizer» 0 (apareceu 10 vezes); copiar Pix 0; indicar_cursos 1; informacoes_cidade 5; lembrete_prazo 11; salvar_busca 18; montar_lista 25; contato_unidade 13 (medido desde 18/12); ver_caminho_area 8 (desde 28/12). Trazer também o evento novo «ouvir» (botão Ouvir, medido desde 29/12/2026, parâmetro «onde»). Em 29/12 ele decidiu deixar tudo como está; nada sai do site sem o OK dele. Mostrar a comparação e a opinião do Claude."
+  },
+  {
+   "data": "2027-01-10",
+   "titulo": "Pendências só do responsável, sem data até aqui: lembrar e pedir as decisões",
+   "tarefa": "Pedido do responsável em 29/12/2026 («coloca para 10/01»). Lembrá-lo, numa lista curta, do que só ele pode fazer ou decidir: (1) comprar o domínio ondeestudardegraca.com.br no Registro.br (planilha, linha 313; depois o Claude monta o redirecionamento); (2) marcar «Feito» nas pendências da planilha (linha 314 e a falsa «números do dia»); (3) links do IFMS e do IFTO que só ele consegue abrir sem VPN; (4) «ajuda de custo»: página própria ou etiqueta (opinião do Claude: etiqueta); (5) os dois cursos do CIEE; (6) valor do limite mensal da API da Anthropic para janeiro. Conferir antes o que ele já resolveu e tirar da lista.",
+   "precisa_do_responsavel": true,
+   "feito": false
   }
  ]
 }

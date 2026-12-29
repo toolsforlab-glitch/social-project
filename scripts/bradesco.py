@@ -201,6 +201,14 @@ def main():
             alteracoes.append((r["_linha"], campos))
             historico.append(registo_historico(r, "Catálogo Fundação Bradesco", "Expirado", campos, link))
             print(f"  - {r['Título'][:55]} | saiu do catálogo: {motivo}")
+    # grava já o que se apurou (29/12/2026): a escolha dos cursos novos depende da API do Claude, que pode demorar ou
+    # falhar, e não deve deixar por gravar as atualizações nem os cursos que saíram do catálogo
+    base.atualizar("Cursos", alteracoes)
+    if historico:
+        base.acrescentar(HISTORICO, historico)
+    base.guardar()
+    print(f"Fundação Bradesco: {len(alteracoes)} cursos atualizados (gravado antes da escolha dos novos).")
+    alteracoes, historico = [], []
     # 2. cursos novos: o Claude escolhe os úteis para o público do site
     novos_lidos = [d for u, d in lidos.items() if chave(u) not in por_chave and d["aberto"] and d["titulo"]]
     novos, custo = [], 0.0

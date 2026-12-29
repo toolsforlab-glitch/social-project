@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270126-2119884334@cursos-gratuitos
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Último dia de inscrição: Cromatografia Líquida de Alta Performance - HPLC
+DESCRIPTION:SENAI São Paulo – Bom Retiro\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/cromatografia-liquida-de-alta-performance-hplc/112693#escola-110-2027-01-27-b870bf
+URL:https://www.sp.senai.br/curso/cromatografia-liquida-de-alta-performance-hplc/112693#escola-110-2027-01-27-b870bf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Cromatografia Líquida de Alta Performance - HPLC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

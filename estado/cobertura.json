@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 9
   },
   {
    "posicao": 40,
@@ -574,7 +574,7 @@
    "cidade": "Santarém",
    "uf": "PA",
    "populacao": 331942,
-   "cursos_presenciais": 32
+   "cursos_presenciais": 31
   },
   {
    "posicao": 83,

@@ -11,12 +11,12 @@ Só cursos presenciais com inscrições abertas (os on-line valem para todo o Br
 | Medida | Hoje |
 |---|---|
 | Estados com pelo menos um curso | 27 de 27 |
-| Municípios com pelo menos um curso | 1.249 de 5.570 (22,4%) (-1 desde 28/12) |
+| Municípios com pelo menos um curso | 1.250 de 5.570 (22,4%) (0 desde 28/12) |
 | Municípios com três cursos ou mais | 406 (-1 desde 28/12) |
 | População em município com pelo menos um curso | pelo menos 46,2% (+0,1 pontos desde 28/12) |
 | População em município com três cursos ou mais | pelo menos 34,0% (-0,2 pontos desde 28/12) |
 
-A população é um mínimo: conta só os 319 maiores municípios, dos quais 200 têm curso. Há mais 1.049 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
+A população é um mínimo: conta só os 319 maiores municípios, dos quais 200 têm curso. Há mais 1.050 municípios menores com curso, cuja população não está guardada (a 27/12/2026 estimou-se que somam mais 10% a 12% do país).
 
 ## Por estado e por tipo de fonte
 
@@ -24,10 +24,10 @@ A população é um mínimo: conta só os 319 maiores municípios, dos quais 200
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | SP | 44,4 | 511 | 1,2 | 275 | 115 | 1 | 28 | 75 | 11 | 6 | 466 | 0 |
 | MG | 20,5 | 171 | 0,8 | 0 | 0 | 164 | 0 | 5 | 0 | 2 | 281 | 0 |
-| BA | 14,1 | 39 | 0,3 | 3 | 0 | 0 | 0 | 0 | 0 | 36 | 272 | 0 |
+| BA | 14,1 | 41 | 0,3 | 3 | 0 | 0 | 0 | 0 | 0 | 38 | 270 | +2 |
 | RJ | 16,1 | 86 | 0,5 | 2 | 81 | 0 | 0 | 2 | 0 | 1 | 267 | 0 |
 | PE | 9,1 | 8 | 0,1 | 1 | 0 | 0 | 0 | 1 | 0 | 6 | 191 | 0 |
-| RS | 10,9 | 78 | 0,7 | 14 | 0 | 58 | 1 | 0 | 1 | 4 | 161 | 0 |
+| RS | 10,9 | 79 | 0,7 | 14 | 0 | 58 | 1 | 0 | 2 | 4 | 160 | +1 |
 | CE | 8,8 | 41 | 0,5 | 19 | 0 | 0 | 1 | 11 | 0 | 10 | 152 | 0 |
 | MA | 6,8 | 7 | 0,1 | 0 | 5 | 0 | 0 | 0 | 0 | 2 | 142 | 0 |
 | AM | 3,9 | 2 | 0,1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 85 | 0 |
@@ -42,14 +42,14 @@ A população é um mínimo: conta só os 319 maiores municípios, dos quais 200
 | PI | 3,3 | 47 | 1,4 | 1 | 0 | 0 | 29 | 0 | 16 | 1 | 25 | 0 |
 | AC | 0,8 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 17 | 0 |
 | AP | 0,7 | 1 | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 15 | 0 |
+| RR | 0,6 | 1 | 0,2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 13 | -44 |
 | DF | 2,8 | 162 | 5,8 | 70 | 80 | 0 | 0 | 0 | 11 | 1 | 0 | 0 |
 | PA | 8,1 | 340 | 4,2 | 17 | 91 | 0 | 228 | 0 | 2 | 2 | 0 | 0 |
 | PR | 11,4 | 266 | 2,3 | 138 | 36 | 83 | 1 | 2 | 3 | 3 | 0 | 0 |
-| RR | 0,6 | 45 | 7,1 | 44 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| SC | 7,6 | 173 | 2,3 | 47 | 0 | 80 | 0 | 1 | 44 | 1 | 0 | 0 |
+| SC | 7,6 | 170 | 2,2 | 44 | 0 | 80 | 0 | 1 | 44 | 1 | 0 | -3 |
 | SE | 2,2 | 81 | 3,7 | 74 | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | TO | 1,5 | 49 | 3,2 | 46 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 
-Total: 2.311 fichas presenciais; faltam cerca de 2.515 para todos os estados chegarem ao alvo.
+Total: 2.267 fichas presenciais; faltam cerca de 2.525 para todos os estados chegarem ao alvo.
 
 O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.

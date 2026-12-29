@@ -3,14 +3,14 @@
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
-  "municipios_com_curso": 1249,
+  "municipios_com_curso": 1250,
   "municipios_com_3_ou_mais": 406,
   "municipios_do_brasil": 5570,
   "maiores_municipios_vistos": 319,
   "maiores_com_curso": 200,
   "populacao_minima_com_curso_pct": 46.2,
   "populacao_minima_com_3_ou_mais_pct": 34.0,
-  "municipios_menores_com_curso": 1049
+  "municipios_menores_com_curso": 1050
  },
  "estados": [
   {
@@ -48,9 +48,9 @@
   {
    "uf": "BA",
    "populacao": 14141626,
-   "fichas": 39,
+   "fichas": 41,
    "por_100_mil": 0.3,
-   "faltam": 272,
+   "faltam": 270,
    "tipos": {
     "Senac": 3,
     "SENAI": 0,
@@ -58,7 +58,7 @@
     "Governo do estado": 0,
     "Prefeituras": 0,
     "Institutos federais": 0,
-    "Outros": 36
+    "Outros": 38
    }
   },
   {
@@ -96,16 +96,16 @@
   {
    "uf": "RS",
    "populacao": 10882965,
-   "fichas": 78,
+   "fichas": 79,
    "por_100_mil": 0.7,
-   "faltam": 161,
+   "faltam": 160,
    "tipos": {
     "Senac": 14,
     "SENAI": 0,
     "Senar": 58,
     "Governo do estado": 1,
     "Prefeituras": 0,
-    "Institutos federais": 1,
+    "Institutos federais": 2,
     "Outros": 4
    }
   },
@@ -334,6 +334,22 @@
    }
   },
   {
+   "uf": "RR",
+   "populacao": 636707,
+   "fichas": 1,
+   "por_100_mil": 0.2,
+   "faltam": 13,
+   "tipos": {
+    "Senac": 0,
+    "SENAI": 0,
+    "Senar": 0,
+    "Governo do estado": 0,
+    "Prefeituras": 0,
+    "Institutos federais": 0,
+    "Outros": 1
+   }
+  },
+  {
    "uf": "DF",
    "populacao": 2817381,
    "fichas": 162,
@@ -382,29 +398,13 @@
    }
   },
   {
-   "uf": "RR",
-   "populacao": 636707,
-   "fichas": 45,
-   "por_100_mil": 7.1,
+   "uf": "SC",
+   "populacao": 7610361,
+   "fichas": 170,
+   "por_100_mil": 2.2,
    "faltam": 0,
    "tipos": {
     "Senac": 44,
-    "SENAI": 0,
-    "Senar": 0,
-    "Governo do estado": 0,
-    "Prefeituras": 0,
-    "Institutos federais": 0,
-    "Outros": 1
-   }
-  },
-  {
-   "uf": "SC",
-   "populacao": 7610361,
-   "fichas": 173,
-   "por_100_mil": 2.3,
-   "faltam": 0,
-   "tipos": {
-    "Senac": 47,
     "SENAI": 0,
     "Senar": 80,
     "Governo do estado": 0,

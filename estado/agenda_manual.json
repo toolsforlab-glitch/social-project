@@ -866,6 +866,11 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-29: criado pela tarefa diária."
+  },
+  {
+   "data": "2027-01-29",
+   "titulo": "Nova rodada: recursos do site pouco ou nada usados (Google Analytics, 28 dias)",
+   "tarefa": "Pedido do responsável em 29/12/2026 («quero uma nova rodada mês que vem»). Ler no Chrome o relatório de eventos do GA dos últimos 28 dias e comparar com a rodada de 29/12/2026 (cerca de 3.360 sessões): RSS copiar/abrir 0; abrir busca salva 0; clique em «Você quis dizer» 0 (apareceu 10 vezes); copiar Pix 0; indicar_cursos 1; informacoes_cidade 5; lembrete_prazo 11; salvar_busca 18; montar_lista 25; contato_unidade 13 (medido desde 18/12); ver_caminho_area 8 (desde 28/12). Trazer também o evento novo «ouvir» (botão Ouvir, medido desde 29/12/2026, parâmetro «onde»). Em 29/12 ele decidiu deixar tudo como está; nada sai do site sem o OK dele. Mostrar a comparação e a opinião do Claude."
   }
  ]
 }

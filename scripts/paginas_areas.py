@@ -232,7 +232,7 @@ def item(c, hoje, onde):
 
 def item_longe(km, cidade_curso, base_cidade, c, hoje, uf, por_terra=True):
     pagina = pl.FICHEIRO_CURSO.get(c.get("id"))
-    p = pl.prazo_do_curso(c, hoje)
+    p = pl.prazo_do_curso(c, hoje, cidade_curso)  # o prazo da cidade onde o curso é dado, não o da página
     factos = [x for x in [str(c.get("duracao") or ""), pl.rotulo_inscricao(c, p)] if x]
     nome = f'<a href="{pagina}">{e(c.get("titulo"))}</a>' if pagina else e(c.get("titulo"))
     return (f'<li class="curso"><h3>{nome}</h3>\n<p class="meta"><strong>{e(pl.onde_e_distancia(cidade_curso, km, base_cidade))}'
@@ -462,6 +462,7 @@ def gerar(cursos, areas, cfg, montar, docs):
     nome_site = cfg["nome"]
     for a in sorted(ca.ASSUNTOS):
         eixo = eixo_de[a]
+        pl.CIDADE_PAGINA = None
         for uf, nome_uf in estados.items():
             lista = por_area_uf.get((a, uf), [])
             titulo = f"Cursos gratuitos de {a.lower()} {pl.em(nome_uf)}"
@@ -498,6 +499,7 @@ def gerar(cursos, areas, cfg, montar, docs):
         # cidades com 3 cursos ou mais na área
         cidades_a = sorted({tuple(k.split("|", 2)[1:]) for k in registo["cidades"] if k.split("|", 1)[0] == a})
         for uf, cidade in cidades_a:
+            pl.CIDADE_PAGINA = cidade
             if uf not in estados:
                 continue
             lista = por_area_cid.get((a, uf, cidade), [])
@@ -566,6 +568,7 @@ def gerar(cursos, areas, cfg, montar, docs):
             gravar(f"{PREFIXO}{pl.slug(a)}-{pl.slug(cidade)}-{sigla.lower()}.html", f"{titulo} | {nome_site}",
                    f"{titulo}: presenciais por etapa, on-line, outras cidades perto e cursos que ajudam a se destacar.",
                    cab + corpo)
+    pl.CIDADE_PAGINA = None
     inserir_nos_cursos(docs, ativos, areas, por_area_uf, online, estados, hoje, ca)
     # páginas nacionais de cada área: on-line para todo o Brasil e o caminho para os presenciais de cada estado
     # (pedido do responsável, 25/12/2026: «fecham o buraco de quem não tem curso perto»)

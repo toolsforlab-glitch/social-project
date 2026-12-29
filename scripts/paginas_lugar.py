@@ -116,8 +116,21 @@ def ofertas(c, hoje):
     return max(1, len(cidades_do_curso(c, hoje)))
 
 
-def prazo_do_curso(c, hoje):
-    prazos = [t["prazo"] for t in turmas_atuais(c, hoje) if t.get("prazo")]
+# Cidade da página que está a ser montada (página de cidade ou de área numa cidade); None nas outras. Com ela,
+# prazo_do_curso mostra o prazo das turmas dessa cidade e não o mais cedo de todas as cidades do curso (29/12/2026,
+# achado da auditoria: a área de Curitiba mostrava «até 14/01», o prazo de outra cidade, quando o de Curitiba era 02/02).
+CIDADE_PAGINA = None
+
+
+def prazo_do_curso(c, hoje, cidade=None):
+    atuais = turmas_atuais(c, hoje)
+    cidade = cidade or CIDADE_PAGINA
+    if cidade:
+        da_cidade = [t for t in atuais if (t.get("cidade") or "").strip() == cidade]
+        if da_cidade:
+            prazos = [p for p in (t.get("prazo") for t in da_cidade) if p and p >= hoje]
+            return min(prazos) if prazos else ""
+    prazos = [t["prazo"] for t in atuais if t.get("prazo")]
     if c.get("inscricoes_ate") and not c.get("data_por_confirmar"):
         prazos.append(c["inscricoes_ate"][:10])
     prazos = [p for p in prazos if p >= hoje]
@@ -273,7 +286,7 @@ def cursos_perto(uf, cidade, por_cidade, ja, hoje):
 
 def item_perto_html(km, outra, cidade, c, hoje, uf):
     e = html.escape
-    p = prazo_do_curso(c, hoje)
+    p = prazo_do_curso(c, hoje, outra)
     pagina = FICHEIRO_CURSO.get(c.get("id"))
     ancora = "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))
     destino = pagina or f"cursos.html?onde={e(uf)}#{ancora}"
@@ -355,7 +368,7 @@ def pagina_perto(uf, cidade, por_cidade, online, hoje, hoje_br, ficheiro_cidade,
 
     def item(km, u, outra, c):
         onde = outra if u == uf else f"{outra} ({u[3:]})"
-        p = prazo_do_curso(c, hoje)
+        p = prazo_do_curso(c, hoje, outra)
         pagina = FICHEIRO_CURSO.get(c.get("id"))
         ancora = "curso-" + re.sub(r"[^\w-]", "", str(c.get("id") or ""))
         destino = pagina or f"cursos.html?onde={e(u)}#{ancora}"
@@ -735,7 +748,9 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
         gravar(ficheiro_estado[uf], titulo, f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais {em(nome_uf)}, com datas, requisitos "
                f"e o link oficial para se inscrever. Lista atualizada todo dia.", conteudo)
 
+    global CIDADE_PAGINA
     for (uf, cidade), lista in sorted(cidades.items(), key=lambda x: (estados[x[0][0]], x[0][1])):
+        CIDADE_PAGINA = cidade
         sigla, e_cid = uf[3:], html.escape(cidade)
         cab = f"<h1>Cursos e oficinas gratuitos em {e_cid} ({sigla})</h1>\n"
         veja = (f'Veja também os cursos de <a href="{ficheiro_estado[uf]}">todo o estado {html.escape(de(estados[uf]))}</a> '
@@ -770,6 +785,7 @@ def gerar(cursos, cfg, montar, docs, guardar_registo=True):
                f"Cursos, oficinas, workshops e minicursos gratuitos e presenciais em {cidade} ({sigla}), com datas, requisitos e o link oficial para "
                f"se inscrever. Lista atualizada todo dia.", conteudo)
 
+    CIDADE_PAGINA = None
     # a lista on-line passou de 600 KB (988 cursos a 5/12/2026; o Ahrefs marcou a página como lenta): vai em páginas
     # de POR_PAGINA_ONLINE cursos, por ordem de prazo; a primeira mantém o endereço de sempre
     em_ordem = sorted(online, key=lambda c: (prazo_do_curso(c, hoje) or "9999", (c.get("titulo") or "").lower()))

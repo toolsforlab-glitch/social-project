@@ -46,6 +46,12 @@ A ordem entre rotinas é dada por `scripts/vez.py`: uma espera que a outra acabe
 - **Automática, a cada publicação** (todas as rotinas que geram o site: Cursos do dia, Semana, Atualizar o site e Rodar um passo): `auditar_site.py` confere o site gerado (cursos encerrados nas listas, botões que levam a notícias fora de `NOTICIA_SEM_PORTAL` (M34), páginas de curso aberto sem link ou «encerradas», links quebrados no HTML, na busca e no `llms.txt`, «gratuito» sem prova, contagens, números do dia, JSON-LD, datas do sitemap, palavras de Portugal e títulos repetidos). Grava `estado/auditoria_site.json`; se houver problema grave, abre uma linha em «Pendências para verificar», que a tarefa diária trata. Nunca impede a publicação.
 - **Externa, uma vez por semana** (ChatGPT da assinatura, com acesso à pasta do Drive; o responsável pediu semanal, 8/12/2026): um lembrete nesta conversa, às terças, faz o Claude preparar o pacote com `preparar_auditoria.py` (site do dia em zip, pedido preenchido a partir de `conteudo/pedido_auditoria_site.md`, resultado da auditoria automática e o relatório anterior) e gravá-lo em «Estudar de Graça\Auditorias do site\AAAA-MM-DD». O responsável pede ao ChatGPT que siga o «PEDIDO DE AUDITORIA.md» dessa pasta; o ChatGPT deixa lá o «RELATORIO DE AUDITORIA.md» e o «problemas.csv». O Claude confere cada problema no site e no código, corrige a causa (não a página solta) e, se a auditoria automática não pegou o problema, acrescenta a verificação a `auditar_site.py`. Decisões que cabem ao responsável (ex.: curso com taxa e isenção) ficam para ele. O site em zip (uns 16 MB) só fica nas pastas das últimas 4 semanas: o lembrete apaga o `site_AAAA-MM-DD.zip` das mais antigas e mantém o pedido, o relatório e o `problemas.csv` (autorização do responsável, 8/12/2026). O mesmo lembrete testa se o site já aparece na busca na internet do Claude (3 buscas fixas; em 8/12/2026 ainda não aparecia, enquanto o ChatGPT já o indicava) e diz o resultado no aviso. Primeira: 8/12/2026 (pasta «Auditorias do site\2026-12-08»).
 
+**Unidades e endereços** (aba «Organizações», regra M39; desde 28/12/2026). `verificar_organizacoes.py` (rotinas Semana e Site, e «Rodar um passo») confere o endereço, o telefone e o horário de cada unidade na página oficial indicada em «Fonte», publica sozinho a unidade nova com a morada comprovada e só mostra no site os dados comprovados. Páginas que recusam o GitHub ou chegam a ele sem conteúdo valem pela cópia lida no Chrome em `estado/navegador/paginas/` (1.ª linha «#LIDO|data|endereço»; 120 dias): hoje a página «Contatos» do SENAI DF e as 15 páginas de câmpus do IFSC, com releitura na agenda de 12/04/2027. Quem liga o curso à unidade: `taubate_emt.py`, `senai_pa.py` e `senai_df_navegador.py` (coluna «Onde se inscrever», com «aulas:» ou «matricula:» à frente quando é o caso) e, nos institutos federais, a própria geração do site (`campus_do_curso` em `construir_site.py`, unidades com o papel «campus»).
+
+**Requisitos e turno lidos da fonte** (regra M40; 28 e 29/12/2026). `senai_am_requisitos.py` corre logo depois do `senac_ma.py` (Cursos do dia e Semana) e preenche a idade e a escolaridade das turmas do SENAI Amazonas a partir da programação em PDF. `com_turno` (em `base.py`) é usado pelos leitores que leem o turno na fonte (SENAI DF, SENAI Pará, Qualifica Paraná) para o turno aparecer no site.
+
+**Cursos que saem do catálogo** (regra T38; 29/12/2026). O `bradesco.py` reabre a página de cada curso da Escola Virtual que deixou de estar no catálogo e encerra-o se a página disser «Erro 404» ou já não tiver o botão de matrícula; grava o que apurou antes de pedir à IA a escolha dos cursos novos.
+
 ## 2. Fontes por estado
 
 Entre parênteses, os cursos presenciais abertos de cada estado a 4/12/2026, como diz o título da página do estado (`cursos-gratuitos-<estado>.html`). As notas de cada linha têm a data em que foram vistas.
@@ -108,7 +114,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (76)
+### Rotinas do GitHub (78)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -137,6 +143,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `expirar.py` | Cursos do dia |  | Expira todos os dias os cursos cujo prazo de inscrição já passou. |
 | `fgv.py` | Cursos do dia | sim | Cursos gratuitos on-line da FGV (cursosgratuitos.fgv.br, consórcio Open Education Global), com prova por código. |
 | `firjan_senai.py` | Cursos do dia |  | Turmas gratuitas da Firjan SENAI (Rio de Janeiro, Gratuidade Regimental), lidas do edital oficial, sem Claude (30/11/2026, pedido do responsável: mais cursos nos… |
+| `fontes_links.py` | Cursos do dia |  | Confere todos os dias se o link da fonte (notícia oficial ou edital) de cada curso ainda abre. |
 | `gorecife.py` | Cursos do dia |  | Turmas presenciais do Qualifica Recife (Prefeitura do Recife, Secretaria de Trabalho e Qualificação Profissional), lidas da lista pública da plataforma GO Recife, sem… |
 | `guias.py` | Semana | sim | Auditoria e publicação dos guias "Antes de começar" (CPF, conta gov.br, CadÚnico). |
 | `ifrn_fic.py` | Cursos do dia |  | Cursos FIC, de extensão e ProEJA do IFRN, lidos do portal oficial de processos seletivos, sem Claude (25/11/2026). |
@@ -146,7 +153,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `indexnow.py` | Site |  | Avisa os buscadores (Bing, Yandex, Seznam, Naver e outros que usam o IndexNow) das páginas que mudaram na última publicação do site (1/12/2026, preparação para o… |
 | `mapa_rotinas.py` | Semana |  | Mapa das rotinas, gerado a partir do próprio repositório (housekeeping de 2/12/2026, pedido do responsável). |
 | `matricula_edital.py` | Cursos do dia |  | Data de matrícula tirada do edital, para o site mostrar «Se for aprovado: matrícula de … a …» (25/11/2026). |
-| `moodle_abertos.py` | Cursos do dia | sim | Cursos on-line abertos de três plataformas Moodle públicas (MOOC do Centro Paula Souza, +IFMG e Saberes do Senado, este desde 27/12/2026), com prova por código (desde 28/11/2026). |
+| `moodle_abertos.py` | Cursos do dia | sim | Cursos on-line abertos de três plataformas Moodle públicas e do Saber Virtual do CIEE, com prova por código (desde 28/11/2026). |
 | `noticias_oficiais.py` | Cursos do dia |  | Notícias oficiais de cursos gratuitos das prefeituras e governos (23/11/2026), sem Claude. |
 | `oxetech.py` | Cursos do dia |  | Turmas presenciais do OxeTech Lab (Governo de Alagoas, Secretaria da Ciência, Tecnologia e Inovação), lidas da lista pública do site oficial, sem Claude. |
 | `parceiros.py` | Cursos do dia, Semana | sim | Propostas de cursos enviadas por organizações parceiras. |
@@ -169,12 +176,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senac_sc.py` | Cursos do dia |  | Turmas gratuitas do Programa Senac de Gratuidade em Santa Catarina, lidas do portal oficial, sem Claude (28/11/2026). |
 | `senac_se.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade em Sergipe, lidas da lista pública do portal do PSG, sem Claude (9/12/2026). |
 | `senac_to.py` | Cursos do dia |  | Turmas do Programa Senac de Gratuidade no Tocantins, lidas da lista oficial de cursos do site, sem Claude (25/11/2026). |
+| `senai_am_requisitos.py` | Cursos do dia, Semana |  | SENAI Amazonas: idade e escolaridade de cada turma, lidas por código da «Programação de cursos» (28/12/2026). |
 | `senai_es.py` | Cursos do dia |  | Turmas gratuitas do SENAI Espírito Santo (Gratuidade Regimental), lidas dos comunicados oficiais, sem Claude (30/11/2026, pedido do responsável: mais cursos nos… |
 | `senai_pa.py` | Cursos do dia |  | Cursos gratuitos do SENAI Pará (Gratuidade Regimental), lidos das páginas oficiais das unidades, sem Claude (24/11/2026). |
 | `senai_rn.py` | Cursos do dia |  | Vagas gratuitas regimentais do SENAI Rio Grande do Norte, lidas da lista «Oportunidades» e do edital, sem Claude (26/11/2026). |
 | `senai_ro.py` | Cursos do dia |  | SENAI Rondônia, Programa de Gratuidade Regimental (aprendizagem industrial), lido por código, sem Claude (27/11/2026). |
 | `senai_sc.py` | Cursos do dia |  | Turmas gratuitas dos editais de gratuidade do SENAI Santa Catarina, lidas por código, sem Claude (28/11/2026). |
-| `fontes_links.py` | Cursos do dia |  | Confere se o link da fonte (notícia ou edital mostrado por baixo do botão, M34) ainda abre; 404 ou 410 em dois dias seguidos tira o link da página e abre pendência (28/12/2026). Sem Claude. |
 | `senar_mg.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Minas, lidos da «Agenda de Cursos Programados» oficial, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `senar_play.py` | Cursos do dia |  | Cursos on-line gratuitos do Senar Play (EaD do Serviço Nacional de Aprendizagem Rural), sem Claude (28/11/2026). |
 | `senar_pr.py` | Cursos do dia |  | Cursos presenciais gratuitos do SENAR Paraná, lidos do catálogo oficial com as próximas turmas, sem Claude (29/11/2026). Entram pela regra I10 (cursos para quem… |
@@ -245,10 +252,14 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Lista | Quantas |
 |---|---|
 | Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 135 |
-| Vigias (`vigiar.py`, lista `VIGIAS`) | 52 |
+| Vigias (`vigiar.py`, lista `VIGIAS`) | 60 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
 | Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 83 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
-| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 64 |
+| Lembretes da agenda por fazer (`estado/agenda_manual.json`) | 71 |
+
+### Avisos do mapa
+
+- scripts/navegador/ilb_saberes.js: nenhum passo do Chrome o usa
 
 <!-- mapa:fim -->

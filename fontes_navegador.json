@@ -9,7 +9,7 @@
    "regiao": "Sergipe",
    "cidade": "",
    "entidade": "SENAI Sergipe",
-   "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju). 2026-12-19: 6 turmas; Informática Básica (Estância) reaberta com a turma 7371, inscrições até 08/01/2027."
+   "nota": "Só abre com IP do Brasil. A lista «Turmas Abertas» marca as turmas gratuitas com «Grátis»; cada «+Detalhe» (/Cursos/Detalhe/<n>) diz «GRATUITA», período de inscrição, período do curso, vagas, turno, local e pré-requisitos. Um curso por nome no site (Link = a lista; Página do curso = a 1.ª turma); as turmas na descrição. Cursos já criados a 26/11/2026: Informática Básica (Estância), Word e Excel Avançados (Estância), Eletricista Industrial (Aracaju). 2026-12-19: 6 turmas; Informática Básica (Estância) reaberta com a turma 7371, inscrições até 08/01/2027. 2026-12-30: 6 turmas na lista, todas já na base; Marcenaria Hobby (7370) com «Vagas preenchidas»: C-272685db passou a Expirado/Encerrado."
   },
   {
    "nome": "FADEX – editais com inscrições abertas (Acredita no Primeiro Passo, PI e MA)",
@@ -205,7 +205,7 @@
    "regiao": "Rio de Janeiro",
    "cidade": "",
    "entidade": "Senac Rio de Janeiro, com o Governo do Estado do Rio de Janeiro (PROPAG)",
-   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui. 2026-12-04: 11 turmas subsequentes novas com início a 07/12/2026 (Nova Friburgo, Marechal Floriano, Santo Antônio de Pádua, Três Rios, Santa Luzia): C-65877a6d reaberto com prazo 06/12. 2026-12-28: a página diz «Nenhuma turma disponível no momento» (atualizada a 10/12/2026); o extrator não achou «var DATA» e a leitura não foi gravada."
+   "nota": "Desde 4/12/2026 lido turma a turma no passo 3b da tarefa diária (extrator scripts/navegador/senac_rj.js no Chrome → estado/navegador/senac_rj.txt → senac_rj_navegador.py, que atualiza o cartão C-65877a6d: prazo, início, cidades e contagem M12). Primeira leitura: 11 turmas subsequentes a começar a 07/12/2026. Turmas concomitantes novas abrem pendência. Não tratar aqui. 2026-12-04: 11 turmas subsequentes novas com início a 07/12/2026 (Nova Friburgo, Marechal Floriano, Santo Antônio de Pádua, Três Rios, Santa Luzia): C-65877a6d reaberto com prazo 06/12. 2026-12-28: a página diz «Nenhuma turma disponível no momento» (atualizada a 10/12/2026); o extrator não achou «var DATA» e a leitura não foi gravada. 2026-12-30: aberta no Chrome com IP do Brasil: a página diz «Nenhuma turma disponível no momento. Novas turmas serão divulgadas em breve.» (atualizado em 10/12/2026) e já não tem o «var DATA»; o extrator do passo 3b dá erro e nada foi gravado (T34)."
   },
   {
    "nome": "Caminho da Capacitação (Fundo Social de SP) – ciclos",
@@ -410,7 +410,7 @@
    "regiao": "São Paulo",
    "cidade": "Diadema",
    "entidade": "Prefeitura de Diadema",
-   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-12: o wp-json (/wp-json/wp/v2/posts) responde até a partir de outra origem no Chrome; nada de cursos com inscrição nos últimos 20 dias."
+   "nota": "Acrescentada a 2/12/2026 (cobertura da Grande SP e de MG): recusa o GitHub. Confirmar no Chrome o endereço da lista de notícias (se este não for o certo, corrigir aqui). Procurar «cursos gratuitos», «qualificação», «inscrições abertas», «oficina»; criar o curso só com a página oficial de inscrição. 2/12/2026: não abriu no Chrome sem a VPN do Brasil (a app do Windows estava ligada, mas o Chrome saía pelos EUA); pendente de VPN: ler com a extensão Urban VPN (Brazil) ligada. 2026-12-12: o wp-json (/wp-json/wp/v2/posts) responde até a partir de outra origem no Chrome; nada de cursos com inscrição nos últimos 20 dias. 2026-12-30: 403 Forbidden no Chrome com IP do Brasil (a página e o wp-json)."
   },
   {
    "nome": "Prefeitura de Juiz de Fora (cursos gratuitos de qualificação)",

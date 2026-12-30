@@ -389,7 +389,7 @@
    "data": "2027-01-14",
    "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
    "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
-   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12. 2026-12-30: aplicacoes.mds.gov.br deu página de erro no Chrome (sem a VPN do Brasil, IP de Portugal); remarcado para 14/01/2027."
+   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12. 2026-12-30: aplicacoes.mds.gov.br deu página de erro no Chrome (sem a VPN do Brasil, IP de Portugal); remarcado para 14/01/2027. 2026-12-30 (noite, com IP do Brasil): aplicacoes.mds.gov.br agora redireciona para a lista de sistemas do MDS (gov.br/mds/pt-br/servicos/sistemas), sem o aviso de indisponível; essa lista só mostra «Censo SUAS 2016». Fica para 14/01/2027 procurar o endereço atual do Censo SUAS."
   },
   {
    "data": "2027-01-02",

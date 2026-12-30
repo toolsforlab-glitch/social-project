@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "alvo_por_100_mil": 2.2,
  "medidas": {
   "estados_com_curso": 27,
-  "municipios_com_curso": 1251,
+  "municipios_com_curso": 1254,
   "municipios_com_3_ou_mais": 408,
   "municipios_do_brasil": 5570,
   "maiores_municipios_vistos": 319,
-  "maiores_com_curso": 200,
-  "populacao_minima_com_curso_pct": 46.2,
-  "populacao_minima_com_3_ou_mais_pct": 34.0,
+  "maiores_com_curso": 203,
+  "populacao_minima_com_curso_pct": 46.5,
+  "populacao_minima_com_3_ou_mais_pct": 34.2,
   "municipios_menores_com_curso": 1051
  },
  "estados": [
   {
    "uf": "SP",
    "populacao": 44411238,
-   "fichas": 552,
-   "por_100_mil": 1.2,
-   "faltam": 425,
+   "fichas": 563,
+   "por_100_mil": 1.3,
+   "faltam": 414,
    "tipos": {
-    "Senac": 315,
+    "Senac": 326,
     "SENAI": 116,
     "Senar": 1,
     "Governo do estado": 28,
@@ -64,9 +64,9 @@
   {
    "uf": "RJ",
    "populacao": 16055174,
-   "fichas": 86,
-   "por_100_mil": 0.5,
-   "faltam": 267,
+   "fichas": 95,
+   "por_100_mil": 0.6,
+   "faltam": 258,
    "tipos": {
     "Senac": 2,
     "SENAI": 81,
@@ -74,7 +74,7 @@
     "Governo do estado": 0,
     "Prefeituras": 2,
     "Institutos federais": 0,
-    "Outros": 1
+    "Outros": 10
    }
   },
   {
@@ -208,11 +208,11 @@
   {
    "uf": "ES",
    "populacao": 3833712,
-   "fichas": 26,
+   "fichas": 27,
    "por_100_mil": 0.7,
-   "faltam": 58,
+   "faltam": 57,
    "tipos": {
-    "Senac": 23,
+    "Senac": 24,
     "SENAI": 0,
     "Senar": 0,
     "Governo do estado": 0,
@@ -224,15 +224,15 @@
   {
    "uf": "PB",
    "populacao": 3974687,
-   "fichas": 33,
-   "por_100_mil": 0.8,
-   "faltam": 54,
+   "fichas": 34,
+   "por_100_mil": 0.9,
+   "faltam": 53,
    "tipos": {
     "Senac": 32,
     "SENAI": 0,
     "Senar": 0,
     "Governo do estado": 0,
-    "Prefeituras": 0,
+    "Prefeituras": 1,
     "Institutos federais": 0,
     "Outros": 1
    }
@@ -256,15 +256,15 @@
   {
    "uf": "GO",
    "populacao": 7056495,
-   "fichas": 122,
+   "fichas": 123,
    "por_100_mil": 1.7,
-   "faltam": 33,
+   "faltam": 32,
    "tipos": {
     "Senac": 0,
     "SENAI": 0,
     "Senar": 0,
     "Governo do estado": 120,
-    "Prefeituras": 0,
+    "Prefeituras": 1,
     "Institutos federais": 0,
     "Outros": 2
    }
@@ -298,6 +298,22 @@
     "Governo do estado": 29,
     "Prefeituras": 0,
     "Institutos federais": 16,
+    "Outros": 1
+   }
+  },
+  {
+   "uf": "SC",
+   "populacao": 7610361,
+   "fichas": 147,
+   "por_100_mil": 1.9,
+   "faltam": 20,
+   "tipos": {
+    "Senac": 21,
+    "SENAI": 0,
+    "Senar": 80,
+    "Governo do estado": 0,
+    "Prefeituras": 1,
+    "Institutos federais": 44,
     "Outros": 1
    }
   },
@@ -398,26 +414,10 @@
    }
   },
   {
-   "uf": "SC",
-   "populacao": 7610361,
-   "fichas": 170,
-   "por_100_mil": 2.2,
-   "faltam": 0,
-   "tipos": {
-    "Senac": 44,
-    "SENAI": 0,
-    "Senar": 80,
-    "Governo do estado": 0,
-    "Prefeituras": 1,
-    "Institutos federais": 44,
-    "Outros": 1
-   }
-  },
-  {
    "uf": "SE",
    "populacao": 2210004,
-   "fichas": 81,
-   "por_100_mil": 3.7,
+   "fichas": 85,
+   "por_100_mil": 3.8,
    "faltam": 0,
    "tipos": {
     "Senac": 74,
@@ -426,7 +426,7 @@
     "Governo do estado": 0,
     "Prefeituras": 0,
     "Institutos federais": 0,
-    "Outros": 1
+    "Outros": 5
    }
   },
   {

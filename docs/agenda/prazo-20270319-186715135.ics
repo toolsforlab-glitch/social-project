@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270319-186715135@cursos-gratuitos
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Último dia de inscrição: Neurodesign: percepção humana em projetos de interiores
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-neurodesign-percepcao-humana-em-projetos-de-interiores#turma-9900400846
+URL:https://www.sp.senac.br/cursos-livres/curso-de-neurodesign-percepcao-humana-em-projetos-de-interiores#turma-9900400846
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Neurodesign: percepção humana em projetos de interiores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

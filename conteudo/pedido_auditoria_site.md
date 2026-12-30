@@ -8,13 +8,13 @@ Responda em português do Brasil, em tom sóbrio.
 
 ## Onde estão os arquivos
 
-Pasta: `G:\My Drive\07. Personal\05. Work Archive\Estudar de Graça\Auditorias do site\{DATA}\`
+Pasta: `G:\My Drive\07. Personal\01. Projects\Estudar de Graça\Auditorias do site\{DATA}\`
 
 - `site_{DATA}.zip`: o site publicado, exatamente como está no ar (pasta `docs/`). Descompacte numa pasta temporária fora do Google Drive (por exemplo, `%TEMP%\auditoria-edg`) e trabalhe nela.
 - Versão do código: commit `{COMMIT}` de {DATA_BR}, {HORA} UTC, do repositório público github.com/toolsforlab-glitch/social-project.
 - `auditoria_site.json`: o resultado da auditoria automática que o próprio site faz a cada publicação (`scripts/auditar_site.py`). Use-o só para comparar: o que ela já aponta, diga que confirmou; o que ela não pegou, destaque.
 - `RELATORIO ANTERIOR.md` (se existir): o relatório da auditoria anterior. Diga, no fim, quais problemas de lá voltaram.
-- As regras do projeto estão em `G:\My Drive\07. Personal\05. Work Archive\Estudar de Graça\Codigo (copia do GitHub)\REGRAS.md`. Elas mandam sobre tudo. Os scripts que geram as páginas estão na pasta `scripts` ao lado, principalmente `paginas_lugar.py`, `paginas_cursos.py`, `cartao_curso.py`, `seo.py` e `construir_site.py`. Leia as regras antes de começar.
+- As regras do projeto estão em `G:\My Drive\07. Personal\01. Projects\Estudar de Graça\Codigo (copia do GitHub)\REGRAS.md`. Elas mandam sobre tudo. Os scripts que geram as páginas estão na pasta `scripts` ao lado, principalmente `paginas_lugar.py`, `paginas_cursos.py`, `cartao_curso.py`, `seo.py` e `construir_site.py`. Leia as regras antes de começar.
 
 ## Como o site é organizado (dentro de `docs/`)
 

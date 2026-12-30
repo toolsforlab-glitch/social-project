@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270115-1933697516@cursos-gratuitos
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Último dia de inscrição: Agricultor Orgânico (Programa Mulheres Mil) – Só mulheres
+DESCRIPTION:Limoeiro do Norte. Inscreva-se até hoje. Confirme na página oficial: https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-fic-agricultor-organico-programa-mulheres-mil-2026-selecao-alunas/
+URL:https://portal.ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-curso-fic-agricultor-organico-programa-mulheres-mil-2026-selecao-alunas/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Agricultor Orgânico (Programa Mulheres Mil) – Só mulheres
+END:VALARM
+END:VEVENT
+END:VCALENDAR

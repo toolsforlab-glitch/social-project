@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270127-1322688575@cursos-gratuitos
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Último dia de inscrição: Pacote Office
+DESCRIPTION:SENAI São Paulo – Pirituba\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senai.br/curso/pacote-office/94109#escola-163-2027-01-28-9ebef2
+URL:https://www.sp.senai.br/curso/pacote-office/94109#escola-163-2027-01-28-9ebef2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pacote Office
+END:VALARM
+END:VEVENT
+END:VCALENDAR

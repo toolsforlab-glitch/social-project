@@ -47,9 +47,9 @@ A população é um mínimo: conta só os 319 maiores municípios, dos quais 203
 | DF | 2,8 | 162 | 5,8 | 70 | 80 | 0 | 0 | 0 | 11 | 1 | 0 | 0 |
 | PA | 8,1 | 341 | 4,2 | 17 | 91 | 0 | 228 | 0 | 3 | 2 | 0 | +1 |
 | PR | 11,4 | 266 | 2,3 | 138 | 36 | 83 | 1 | 2 | 3 | 3 | 0 | 0 |
-| SE | 2,2 | 85 | 3,8 | 74 | 6 | 0 | 0 | 0 | 0 | 5 | 0 | +4 |
+| SE | 2,2 | 84 | 3,8 | 74 | 5 | 0 | 0 | 0 | 0 | 5 | 0 | +3 |
 | TO | 1,5 | 49 | 3,2 | 46 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 
-Total: 2.313 fichas presenciais; faltam cerca de 2.481 para todos os estados chegarem ao alvo.
+Total: 2.312 fichas presenciais; faltam cerca de 2.481 para todos os estados chegarem ao alvo.
 
 O diagnóstico de cada célula vazia e a ordem de trabalho estão em `PLANO_COBERTURA.md`.

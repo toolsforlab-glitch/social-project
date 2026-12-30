@@ -416,12 +416,12 @@
   {
    "uf": "SE",
    "populacao": 2210004,
-   "fichas": 85,
+   "fichas": 84,
    "por_100_mil": 3.8,
    "faltam": 0,
    "tipos": {
     "Senac": 74,
-    "SENAI": 6,
+    "SENAI": 5,
     "Senar": 0,
     "Governo do estado": 0,
     "Prefeituras": 0,

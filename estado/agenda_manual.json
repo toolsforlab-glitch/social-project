@@ -241,8 +241,8 @@
    "titulo": "Maceió: cursos da Semtes com o Senac, prazo prorrogado com datas que não batem (T14)",
    "tarefa": "C-3cbfe7b4 (Assistente de Marketing e Vendas) e C-58420dfe (Operador de Caixa) estão em Rever. A notícia de 17/12/2026 diz «até 30 de dezembro» no título e «30 de janeiro de 2026» no texto; aulas a partir de 06/01/2027. O responsável decide se publica com o prazo 30/12/2026 e o «Aviso no site» já escrito. Antes, ver se a Prefeitura corrigiu a notícia (https://maceio.al.gov.br/noticias/semtes/prefeitura-de-maceio-prorroga-inscricoes-para-cursos-gratuitos-de-qualificacao-profissional-ate-30-de-dezembro). Data-limite: 30/12/2026.",
    "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-27: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-28: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-29: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
+   "feito": "2026-12-30: data-limite atingida sem decisão do responsável; a notícia continua com as duas datas; C-3cbfe7b4 e C-58420dfe ficam em Rever (levado ao relatório pela última vez).",
+   "notas": "2026-12-21: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-22: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-23: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-24: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-25: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-27: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-28: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-29: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»). 2026-12-30: a notícia continua por corrigir (título com 30/12, texto com «30 de janeiro de 2026»)."
   },
   {
    "data": "2026-12-21",
@@ -386,10 +386,10 @@
    "feito": "2026-12-29: a leitura de 28/12 tinha vindo sem os campos novos (extrator antigo); a de hoje veio com 9 campos no Senac SP e 8 no SENAI-SP. Senac SP: «698 cursos passam a «Dá certificado»» (registo) e no cursos.json 692 de 742 cartões com certificado «sim». SENAI-SP: 370 de 380 cursos com descrição no ficheiro e os 116 cartões com descrição. Conferido no cursos.json, não cartão a cartão no site. Os cursos do IFB criados a 27-28/12 têm eixo e assunto; não há «Carpinteiro de Obras» do IFB na planilha."
   },
   {
-   "data": "2026-12-30",
+   "data": "2027-01-14",
    "titulo": "Conferir se o MDS voltou a publicar o Censo SUAS (endereços dos CRAS) para a página «Informações úteis na sua cidade»",
    "tarefa": "Desde o alerta de segurança de 21/10/2026, aplicacoes.mds.gov.br (Censo SUAS, mapa dos CRAS) leva ao aviso «serviço temporariamente indisponível» (conferido a 30/11/2026 no Chrome com a VPN do Brasil). O MDS também corta ligações vindas do GitHub. Abrir no Chrome com a VPN do Brasil; se o serviço voltou, pedir ao responsável permissão para baixar o ficheiro anual do Censo SUAS (módulo CRAS, «Dados Gerais») e juntar à página o CRAS de cada cidade (nome, endereço, telefone, horário), com o ano do dado e o aviso «confirme na prefeitura antes de ir». Regra M23. Se ainda estiver fora do ar, mudar esta data para 15 dias depois.",
-   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12."
+   "notas": "2026-12-15: continua «Serviço temporariamente indisponível» (aplicacoes.mds.gov.br leva a gov.br/mds/pt-br/avisos, conferido no Chrome); remarcado para 30/12. 2026-12-30: aplicacoes.mds.gov.br deu página de erro no Chrome (sem a VPN do Brasil, IP de Portugal); remarcado para 14/01/2027."
   },
   {
    "data": "2027-01-02",

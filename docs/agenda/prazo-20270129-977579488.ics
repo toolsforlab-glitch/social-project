@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-977579488@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Ajudante de tubulações – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)
+DESCRIPTION:Itaboraí. Inscreva-se até hoje. Confirme na página oficial: https://ifs.estudante.autonomiaerenda.com.br/edital/81
+URL:https://ifs.estudante.autonomiaerenda.com.br/edital/81
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Ajudante de tubulações – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

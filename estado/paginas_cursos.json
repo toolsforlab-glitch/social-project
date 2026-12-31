@@ -78695,6 +78695,8 @@
 "cidades": [
 "Acauã",
 "Alegrete do Piauí",
+"Alto Longá",
+"Altos",
 "Aroeiras do Itaim",
 "Avelino Lopes",
 "Barras",
@@ -78710,9 +78712,7 @@
 "Campo Grande do Piauí",
 "Canavieira",
 "Colônia do Piauí",
-"Corrente",
-"Cristalândia do Piauí",
-"Curimatá"
+"Corrente"
 ],
 "desde": "2026-12-19",
 "entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
@@ -78724,7 +78724,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Administração com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-administracao-escola-tecnica-de-ceilandia-c-c068da41.html": {
 "cidades": [
@@ -79317,7 +79317,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Agente Comunitário de Saúde com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-agente-comunitario-de-saude-monte-alegre-psa-sect-c-05b534e5.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -79730,6 +79730,7 @@
 "Avelino Lopes",
 "Bom Jesus",
 "Buriti dos Lopes",
+"Castelo do Piauí",
 "Currais",
 "Gilbués",
 "Monsenhor Gil",
@@ -79746,7 +79747,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Agropecuária (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-agropecuaria-paragominas-psa-sectet-2027-01-c-8d8af30e.html": {
 "assunto": "Agricultura e pecuária",
@@ -80632,8 +80633,9 @@
 "Boqueirão do Piauí",
 "Buriti dos Lopes",
 "Cajueiro da Praia",
-"Capitão Gervásio Oliveira",
 "Capitão de Campos",
+"Capitão Gervásio Oliveira",
+"Currais",
 "Elesbão Veloso",
 "Juazeiro do Piauí",
 "Luís Correia",
@@ -80642,8 +80644,7 @@
 "Riacho Frio",
 "São Gonçalo do Piauí",
 "São João da Serra",
-"São Miguel da Baixa Grande",
-"São Miguel do Tapuio"
+"São Miguel da Baixa Grande"
 ],
 "desde": "2026-12-19",
 "entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
@@ -80655,7 +80656,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Controle Ambiental com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-controle-ambiental-para-quem-ja-tem-o-ensino-medi-c-cc8828ad.html": {
 "assunto": "Meio ambiente",
@@ -81805,6 +81806,7 @@
 "Barras",
 "Campo Maior",
 "Colônia do Gurguéia",
+"Corrente",
 "Esperantina",
 "Floriano",
 "Fronteiras",
@@ -81829,7 +81831,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Enfermagem com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-enfermagem-curuca-psa-sectet-2027-01-c-57403ac8.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -82384,6 +82386,7 @@
 "Campo Maior",
 "Canto do Buriti",
 "Cocal",
+"Curimatá",
 "Floriano",
 "Guaribas",
 "Inhuma",
@@ -82392,10 +82395,10 @@
 "Parnaíba",
 "Paulistana",
 "Picos",
+"Piracuruca",
 "Piripiri",
 "Regeneração",
-"São Raimundo Nonato",
-"Teresina"
+"São Braz do Piauí"
 ],
 "desde": "2026-12-19",
 "entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
@@ -82407,7 +82410,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Farmácia com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-farmacia-monte-alegre-psa-sectet-2027-01-c-cc9d5728.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -83286,6 +83289,7 @@
 "assunto": "Informática básica e escritório digital",
 "cidades": [
 "Alagoinha do Piauí",
+"Altos",
 "Alvorada do Gurguéia",
 "Angical do Piauí",
 "Anísio de Abreu",
@@ -83303,8 +83307,7 @@
 "Campo Maior",
 "Caraúbas do Piauí",
 "Castelo do Piauí",
-"Caxingó",
-"Cocal de Telha"
+"Caxingó"
 ],
 "desde": "2026-12-19",
 "entidade": "Secretaria de Estado da Educação do Piauí (Seduc PI)",
@@ -83316,7 +83319,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Informática com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-informatica-concomitante-para-quem-esta-no-ensino-c-8b89643c.html": {
 "cidades": [
@@ -84250,6 +84253,7 @@
 "Cristino Castro",
 "Flores do Piauí",
 "Geminiano",
+"Ipiranga do Piauí",
 "Lagoa do Barro do Piauí",
 "Picos",
 "Ribeiro Gonçalves",
@@ -84269,7 +84273,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Logística com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-logistica-escola-tecnica-de-ceilandia-c-4b349c6a.html": {
 "cidades": [
@@ -86482,7 +86486,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Recursos Humanos com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-recursos-humanos-escola-tecnica-de-ceilandia-c-007220aa.html": {
 "cidades": [
@@ -87352,7 +87356,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Segurança do Trabalho com ensino médio (EJA) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-seguranca-do-trabalho-concomitante-para-quem-esta-c-a8376e3b.html": {
 "cidades": [
@@ -87441,7 +87445,7 @@
 "profissao"
 ],
 "titulo": "Técnico em Segurança do Trabalho (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-seguranca-do-trabalho-paragominas-psa-sectet-2027-c-5fdd91b0.html": {
 "assunto": "Segurança do trabalho e vigilância",

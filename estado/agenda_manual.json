@@ -877,9 +877,10 @@
   {
    "data": "2027-01-10",
    "titulo": "Pendências só do responsável, sem data até aqui: lembrar e pedir as decisões",
-   "tarefa": "Pedido do responsável em 29/12/2026 («coloca para 10/01»). Lembrá-lo, numa lista curta, do que só ele pode fazer ou decidir: (1) comprar o domínio ondeestudardegraca.com.br no Registro.br (planilha, linha 313; depois o Claude monta o redirecionamento); (2) marcar «Feito» nas pendências da planilha (linha 314 e a falsa «números do dia»); (3) links do IFMS e do IFTO que só ele consegue abrir sem VPN; (4) «ajuda de custo»: página própria ou etiqueta (opinião do Claude: etiqueta); (5) os dois cursos do CIEE; (6) valor do limite mensal da API da Anthropic para janeiro. Conferir antes o que ele já resolveu e tirar da lista.",
+   "tarefa": "Pedido do responsável em 29/12/2026 («coloca para 10/01»). Lembrá-lo, numa lista curta, do que só ele pode fazer ou decidir: (1) comprar o domínio ondeestudardegraca.com.br no Registro.br (planilha, linha 313; depois o Claude monta o redirecionamento); (2) marcar «Feito» nas pendências da planilha (linha 314 e a falsa «números do dia»); (3) links do IFMS e do IFTO que só ele consegue abrir sem VPN; (4) «ajuda de custo»: página própria ou etiqueta (opinião do Claude: etiqueta); (5) os dois cursos do CIEE; (6) valor do limite mensal da API da Anthropic para janeiro. Conferir antes o que ele já resolveu e tirar da lista.\n- Chave nova da IA (pedido de 31/12/2026, «guarda isto para depois»): no Console da Anthropic, criar uma chave no workspace «Site Estudar de Graça» (teto de US$ 30) e trocar o Secret ANTHROPIC_API_KEY no GitHub. Depois, o Claude testa uma rodada, desativa a chave antiga «social-project-2» e põe o teto de US$ 5 no workspace Default (regra T39). Até lá, tudo funciona com a chave antiga.",
    "precisa_do_responsavel": true,
-   "feito": false
+   "feito": false,
+   "notas": "2026-12-31: acrescentada a troca da chave da IA."
   },
   {
    "data": "2027-01-04",

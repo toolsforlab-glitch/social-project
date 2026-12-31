@@ -335,7 +335,7 @@
    "regiao": "Amazonas",
    "cidade": "Manaus",
    "entidade": "SENAI Amazonas (Gratuidade Regimental)",
-   "nota": "Catalogada a 29/11/2026: a página principal não mostrou lista de editais na leitura do GitHub. Procurar «gratuidade», «processo seletivo» ou «vagas gratuitas» no site e nas notícias. 30/11/2026: fieam.org.br/senai/chamada-publica/ deu 522 (Cloudflare, tempo esgotado)."
+   "nota": "Catalogada a 29/11/2026: a página principal não mostrou lista de editais na leitura do GitHub. Procurar «gratuidade», «processo seletivo» ou «vagas gratuitas» no site e nas notícias. 30/11/2026: fieam.org.br/senai/chamada-publica/ deu 522 (Cloudflare, tempo esgotado). 2026-12-31: fieam.org.br (também /senai/ e /senai/chamada-publica/) responde «403 Forbidden» no Chrome com a VPN do Brasil: o site recusa a VPN; a Chamada Pública de dezembro (2,7 mil vagas, notícias de 30/12) ficou por ler."
   },
   {
    "nome": "Senac Pernambuco – Portal PSG (consulta de vagas e editais)",

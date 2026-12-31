@@ -1,35 +1,16 @@
 {
  "data": "2026-12-31",
- "classificados": 15,
+ "classificados": 6,
  "contagem": {
-  "Agricultura e pecuária": 1,
-  "Não é formação profissional": 2,
-  "Logística e estoque": 1,
-  "Música, artes e cultura": 2,
-  "Finanças, contabilidade e crédito": 1,
-  "Beleza e estética": 1,
-  "Vendas, atendimento e comércio": 1,
-  "Redes, suporte e manutenção de computadores": 1,
-  "Mecânica e manutenção": 1,
-  "Eletricidade e energia": 3,
-  "Administração e escritório": 1
+  "Informática básica e escritório digital": 2,
+  "Design, fotografia e comunicação": 1,
+  "Programação, dados e sistemas": 2,
+  "Não é formação profissional": 1
  },
  "duvidas": [
   {
-   "id": "C-6e1d72b7",
-   "titulo": "Com apoio do FAC, projeto oferece cursos gratuitos para trabalhar nos bastidores de shows no Gama"
-  },
-  {
-   "id": "C-cdfea7f3",
-   "titulo": "Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional"
-  },
-  {
-   "id": "C-c51d0a8d",
-   "titulo": "Sistemas Hidraúlicos e Eletrohidraúlicos"
-  },
-  {
-   "id": "C-614fb85c",
-   "titulo": "Gestão da Produção"
+   "id": "C-4649bf53",
+   "titulo": "Canva e CapCut (Cursos de Férias da SECTI)"
   }
  ]
 }

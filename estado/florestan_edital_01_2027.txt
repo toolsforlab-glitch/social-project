@@ -1,0 +1,84 @@
+# Fundação Florestan Fernandes (Diadema), Edital n.º 01/2027 (publicado no site a 30/12/2026): https://florestan.org.br/wp-content/uploads/2026/12/Edital-01-2027-OFICIAL.pdf
+# Lido no Chrome a 31/12/2026 com scripts/navegador/ler_pdf_xy.js. Parte 1: quadro do item 1.1, turmas com início em fevereiro (Nº|Área|Curso|Vagas|Carga horária|Início|Término|Dias|Horário|Escolaridade mínima|Requisitos).
+# Parte 2 (#MATRICULA): tabela do item 6.13, dia e horário da matrícula de cada curso, lida pelas bordas das células (curso como no PDF|dia|das|às).
+# Soma de verificação do conteúdo (sem estas 3 linhas): 373371343. Ficam fora as turmas de 19/04/2027 (outra inscrição, de 12/03 a 04/04/2027).
+1|Beleza|Alongamento de Unhas|20|80|16/02/2027|02/07/2027|3ª|18:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|● A partir de 18 anos; ● Ter curso de Manicure.
+2|Beleza|Barbeiro|20|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+3|Beleza|Cabeleireiro: Técnicas de Corte e escovação - Módulo. 1|20|60|16/02/2027|27/04/2027|2ª e 4ª|08:30 - 11:30|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+4|Beleza|Cabeleireiro: Técnicas de Alinhamento Capilar, Botox e Coloração- Módulo 1|20|60|16/02/2027|27/04/2027|3ª e 5ª|8:00 - 12:00|Ensino Fundamental I (até o 5º ano) completo|● A partir de 18 anos ● Certificado de curso presencial de cabeleireiro básico (carga horária mínima de 60 horas).
+5|Beleza|Depilação: Cera, Banho de Lua e Depilação Artística|20|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+6|Beleza|Designer de Sobrancelhas: Brow Lamination , Henna , Mapeamento e Correção|20|80|16/02/2027|02/07/2027|4ª|18:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+7|Beleza|Estética Corporal: Redução de Medidas, Firmeza e Relaxamento|20|60|16/02/2027|02/07/2027|2ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+8|Beleza|Estética Facial|20|60|16/02/2027|02/07/2027|4ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+9|Beleza|Extensão de Cílios|15|80|16/02/2027|27/04/2027|2ª e 4ª|8:00 - 12:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+10|Beleza|Manicure, Pedicure e Spa dos Pés|20|60|16/02/2027|02/07/2027|2ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+11|Beleza|Maquiagem|20|60|16/02/2027|02/07/2027|5ª|14:00 - 17:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+12|Beleza|Tranças|20|60|16/02/2027|27/04/2027|2ª e 4ª|8:00 - 11:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+13|Confecção|Introdução ao Corte e à Costura|20|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+14|Confecção|Modelagem e Costura: Da Ideia à Roupa|20|80|16/02/2027|02/07/2027|5ª|14:00 - 18:00|Ensino Fundamental I (até o 5º ano) completo|● A partir de 18 anos; ● Certificado de curso na área de costura OU Comprovar experiência profissional na área por meio de teste prático realizado na Fundação Florestan Fernandes, a ser agendado.
+15|Confecção|Técnicas de Ajustes e Reformas de Roupas|20|60|16/02/2027|02/07/2027|5ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|● A partir de 18 anos; ● Certificado de curso na área de costura OU Comprovar experiência profissional na área por meio de teste prático realizado na Fundação Florestan Fernandes, a ser agendado.
+16|Construção Civil|Elétrica Residencial - Módulo 1|20|60|16/02/2027|02/07/2027|2ª e 4ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+17|Gastronomia|Doce Arte: Trufas, Chocolates e Confeitaria|20|60|16/02/2027|02/07/2027|3ª|14:00 - 17:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+18|Gastronomia|Doces e Salgados de Festa|20|60|16/02/2027|02/07/2027|5ª|14:00 - 17:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+19|Gastronomia|Panificação Básica: Produção de Pães e Rotinas de Padaria|20|60|16/02/2027|02/07/2027|3ª|8:00 - 11:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+20|Gestão|Auxiliar Administrativo - Turma 1|35|60|16/02/2027|27/04/2027|3ª e 5ª|8:00 - 11:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+21|Gestão|Auxiliar Administrativo - Turma 2|35|60|16/02/2027|27/04/2027|3ª e 5ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+22|Gestão|Assistente Contábil - Turma 1|35|80|16/02/2027|02/07/2027|3ª|8:00 - 12:00|Ensino Médio, completo ou cursando a partir do 2º|A partir de 18 anos
+23|Gestão|Assistente Contábil - Turma 2|35|80|16/02/2027|02/07/2027|3ª|18:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º|A partir de 18 anos
+24|Gestão|Auxiliar de Logística: Estoque Expedição e Sistemas|35|60|16/02/2027|02/07/2027|4ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º|A partir de 18 anos
+25|Gestão|Auxiliar de Recursos Humanos|35|60|16/02/2027|02/07/2027|5ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º|A partir de 18 anos
+26|Gestão|Controle de Qualidade na Produção Industrial|35|60|16/02/2027|02/07/2027|5ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+27|Juventude|Preparação para o Primeiro Emprego - Turma 1|30|60|16/02/2027|02/07/2027|3ª|8:00 - 11:00|Ensino Fundamental II (até o 9º ano) completo|Ter entre 16 e 24 anos de idade
+28|Juventude|Preparação para o Primeiro Emprego - Turma 2|30|60|16/02/2027|02/07/2027|3ª|14:00 - 17:00|Ensino Fundamental II (até o 9º ano) completo|Ter entre 16 e 24 anos de idade
+29|Juventude|Preparação para o Primeiro Emprego - Turma 3|30|60|16/02/2027|02/07/2027|4ª|14:00 - 17:00|Ensino Fundamental II (até o 9º ano) completo|Ter entre 16 e 24 anos de idade
+30|Serviços|Agente de Portaria: Portaria Inteligente; Condomínios e Empresas - Turma 1|30|60|16/02/2027|27/04/2027|3ª e 5ª|8:00 - 11:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 18 anos
+31|Serviços|Agente de Portaria: Portaria Inteligente; Condomínios e Empresas - Turma 2|35|60|16/02/2027|27/04/2027|3ª e 5ª|19:00 - 22:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 18 anos
+32|Serviços|Cuidador de Idosos e PCD|30|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 18 anos
+33|Serviços|Mecânica Básica de Autos|22|60|16/02/2027|02/07/2027|5ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+34|Terapias Naturais|Shiatsu e Quick Massage|28|60|16/02/2027|02/07/2027|5ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+35|Terapias Naturais|Reflexologia podal: Terapia através dos pés|28|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental I (até o 5º ano) completo|A partir de 18 anos
+36|Tecnologias da Informação|Criação de Games 2D - Do Zero ao Jogo - Módulo 1|30|60|16/02/2027|02/07/2027|3ª e 5ª|14:00 - 17:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 16 anos
+37|Tecnologias da Informação|Design Gráfico: Criação de Marcas|30|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 18 anos
+38|Tecnologias da Informação|Escola Digital para a Melhor Idade|25|60|16/02/2027|02/07/2027|4ª|14:00 - 17:00|Não há|● A partir de 50 anos ● Ser alfabetizado
+39|Tecnologias da Informação|Informática Básica: Pacote Office|30|60|16/02/2027|27/04/2027|2ª e 4ª|19:00 - 22:00|Ensino Fundamental II (até o 9º ano) completo|A partir de 18 anos
+40|Tecnologias da Informação|Marketing Digital com IA|30|60|16/02/2027|02/07/2027|2ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+41|Tecnologias da Informação|Produção de Áudio e Vídeo|30|60|16/02/2027|02/07/2027|4ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+42|Tecnologias da Informação|Técnicas de Vendas Digitais|30|60|16/02/2027|02/07/2027|3ª|19:00 - 22:00|Ensino Médio, completo ou cursando a partir do 2º ano|A partir de 18 anos
+#MATRICULA
+Cabeleireiro: Técnicas de Corte e Escovação|27/01|9:00|12:00
+Barbeiro|27/01|9:00|12:00
+Cuidador de Idosos ePCD|27/01|9:00|12:00
+Doce Arte: Trufas, Chocolates e Confeitaria|27/01|14:00|17:00
+Escola Digitalpara aMelhor Idade|27/01|14:00|17:00
+Auxiliarde Logística: estoque, Expedição e Sistemas|27/01|19:00|21:00
+Criação de Games 2D -do zero ao jogo|27/01|19:00|21:00
+Cabeleireiro: Técnicas de Alinhamento Capilar,Botox eColoração|28/01|9:00|12:00
+Reflexologia Podal: Terapia através dos pés|28/01|9:00|12:00
+Panificação básica: Produção de pães e Rotinas de padaria|28/01|9:00|12:00
+Técnicas de Ajustes eReformas de Roupas|28/01|14:00|17:00
+Preparação para oPrimeiro Emprego|28/01|14:00|17:00
+Modelagem eCostura: Da Ideia àRoupa|28/01|14:00|17:00
+AuxiliarAdministrativo|28/01|19:00|21:00
+Agente de Portaria: Portaria Inteligente; Condomínios eEmpresas|28/01|19:00|21:00
+Produção de Áudio eVídeo|28/01|19:00|21:00
+Doces eSalgados de Festa|29/01|9:00|12:00
+Elétrica Residencial|29/01|9:00|12:00
+Informática Básica: Pacote Office|29/01|9:00|12:00
+Introdução ao Corte eàCostura|29/01|14:00|17:00
+Mecânica Básica de Autos|29/01|14:00|17:00
+Alongamento de Unhas|01/02|9:00|12:00
+Maquiagem|01/02|9:00|12:00
+Shiatsu eQuick Massage|01/02|9:00|12:00
+Extensão de Cílios|01/02|14:00|17:00
+Manicure, Pedicure eSpa dos Pés|01/02|14:00|17:00
+Depilação: Cera, Banho de Lua e Depilação Artística|01/02|19:00|21:00
+Designer de Sobrancelhas: Brow Lamination, Henna, Mapeamento e Correção|01/02|19:00|21:00
+Técnicas de Vendas Digitais|01/02|19:00|21:00
+Marketing Digitalcom IA|01/02|19:00|21:00
+Tranças|02/02|9:00|12:00
+Estética Corporal|02/02|9:00|12:00
+Estética Facial|02/02|9:00|12:00
+Controle de Qualidade na Produção Industrial|02/02|19:00|21:00
+Auxiliarde Recursos Humanos|02/02|19:00|21:00
+Assistente Contábil|02/02|19:00|21:00
+Design Gráfico: Criação de Marcas|02/02|19:00|21:00

@@ -340,12 +340,12 @@
    "notas": "2026-12-18: criado pela tarefa diária."
   },
   {
-   "data": "2026-12-31",
+   "data": "2027-01-02",
    "titulo": "EJATEC Maranhão 2027: edital com a lista de escolas e cidades",
    "tarefa": "Ver no Chrome em https://www.educacao.ma.gov.br/ se saiu o edital da EJATEC/MA 2027 (EJA integrada à educação profissional). O de 2026 (Edital 20/2025) saiu a 09/12/2025, com matrícula presencial de 12 a 22/12, 7.915 vagas em 42 municípios, por ordem de matrícula, e as escolas por cidade nos Anexos A, B e C. Quando sair, criar os cursos com a Cidade = municípios dos anexos (M14). Se ainda não saiu, voltar a ver de dois em dois dias.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12). 2026-12-29: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12 e a pesquisa «EJATEC»: a mais recente é a de 21/12)."
+   "notas": "2026-12-15: criado numa conversa; hoje o edital de 2027 ainda não estava no site. 2026-12-18: ainda não saiu (lida no Chrome: só os editais 15 a 19/2026, de creches, fundamental, médio e IEMA bilíngue). 2026-12-20: ainda não saiu (lidas no Chrome as notícias e os editais do site; a mais recente é a pré-matrícula do ensino médio, de 14/12). 2026-12-22: ainda não saiu (lidas no Chrome as notícias do site desde 10/12; a mais recente é o resultado da pré-matrícula de creches e IEMA, 21/12). 2026-12-24: ainda não saiu (lidas no Chrome as notícias do site desde 18/12, pela API do WordPress: a mais recente é o resultado da pré-matrícula de creches e IEMAs Bilíngue, 21/12). 2026-12-27: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12: a mais recente continua a ser o resultado da pré-matrícula de creches e IEMAs Bilíngues, 21/12). 2026-12-29: ainda não saiu (lidas no Chrome as notícias do site pela API do WordPress desde 20/12 e a pesquisa «EJATEC»: a mais recente é a de 21/12). 2026-12-31: não deu para ler (conversa, Chrome com VPN do Brasil): educacao.ma.gov.br com o certificado vencido (não se contorna, regra) e ma.gov.br com erro 503; a pesquisa na web não achou o edital de 2027. Voltar a ver a 02/01/2027."
   },
   {
    "data": "2027-01-05",
@@ -361,15 +361,15 @@
    "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12. 2026-12-29: pesquisa na web sem página oficial nova dos cursos de janeiro (só notícias antigas do Fundo Social e de outras cidades); inscrição continua pelo portal com CPF. Voltar a ver a 04/01/2027."
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12. 2026-12-29: pesquisa na web sem página oficial nova dos cursos de janeiro (só notícias antigas do Fundo Social e de outras cidades); inscrição continua pelo portal com CPF. Voltar a ver a 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa não achou página nova de Osasco; achou o 35.º ciclo do Caminho da Capacitação noutras seis cidades (item novo de 02/01)."
   },
   {
    "data": "2026-12-31",
    "titulo": "Campina Grande (PB): cursos de férias da Secti",
    "tarefa": "No ano passado as inscrições abriram a 29/12. Procurar no Chrome, no site da Prefeitura de Campina Grande, os cursos de férias gratuitos de janeiro de 2027 (carga horária de 4 horas ou mais, I11).",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-29: ainda não saiu (lidas no Chrome as notícias da Prefeitura desde 01/12 pela API do WordPress: «férias», «curso», «Secti»; só o projeto Vem Brincar, para crianças)."
+   "feito": true,
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-29: ainda não saiu (lidas no Chrome as notícias da Prefeitura desde 01/12 pela API do WordPress: «férias», «curso», «Secti»; só o projeto Vem Brincar, para crianças). 2026-12-31: FEITO numa conversa: a Secti publicou a 29/12 os «Cursos de Férias» (página https://secti.campinagrande.pb.gov.br/cursos-ferias e notícia da Prefeitura). Criados 5 cursos (C-4649bf53 Canva e CapCut, C-ab1017ac Fotografia, C-7d5423d3 Inteligência Artificial, C-efe7aa55 Letramento Digital, C-0eb086cc Python), 8 horas cada, ordem de chegada, «Certificado gratuito», aulas de 11/01 a 04/02/2027, e uma turma de cada na aba Turmas. Aviso no site: o curso diz 15 anos e as perguntas frequentes dizem 16."
   },
   {
    "data": "2026-12-29",
@@ -413,7 +413,7 @@
    "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027."
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa na web voltou a não achar página oficial do ITEAM."
   },
   {
    "data": "2027-01-04",
@@ -421,7 +421,7 @@
    "tarefa": "A página https://limeira.sp.gov.br/prefeitura-de-limeira-abre-inscricoes-para-curso-de-mecanica-de-automoveis-e-motocicletas não diz o prazo nem as vagas (E7), por isso o curso está em Rever. Ver no Chrome se a Prefeitura já divulgou a data da aula inaugural, o prazo ou as vagas; se sim, publicar.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. Página lida no Chrome a 21/12: sem prazo nem vagas. 2026-12-28: página lida no Chrome: continua sem prazo nem vagas; nada novo na web; remarcado para 04/01/2027."
+   "notas": "2026-12-21: criado pela tarefa diária. Página lida no Chrome a 21/12: sem prazo nem vagas. 2026-12-28: página lida no Chrome: continua sem prazo nem vagas; nada novo na web; remarcado para 04/01/2027. 2026-12-31: adiantado numa conversa: a página continua sem prazo nem vagas."
   },
   {
    "data": "2027-01-04",
@@ -429,7 +429,7 @@
    "tarefa": "A notícia da Prefeitura anuncia o curso, mas a 21/12 não estava no formulário https://fortaleza-link-unico.onrender.com/. Ver se já aparece; se até 11/01/2027 não aparecer, passar a Oculto.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-28: o formulário tem 10 cursos (Manicure, Designer de Sobrancelhas, Trancista, Marketing Digital, Recepcionista, Social Media, Extensão de Cílios, Assistente de Logística, Designer de Unhas, Auxiliar Administrativo), sem Inteligência Artificial; remarcado para 04/01/2027."
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-28: o formulário tem 10 cursos (Manicure, Designer de Sobrancelhas, Trancista, Marketing Digital, Recepcionista, Social Media, Extensão de Cílios, Assistente de Logística, Designer de Unhas, Auxiliar Administrativo), sem Inteligência Artificial; remarcado para 04/01/2027. 2026-12-31: adiantado numa conversa: o formulário https://fortaleza-link-unico.onrender.com/ está fora do ar («This service has been suspended»); a notícia de 14/12 continua a apontar para ele e marca a turma de IA de 18 a 22/01/2027 (Associação Beneficente Estrela Manhã). Os outros 10 cursos do programa ganharam um «Aviso no site» (item novo de 04/01). Continua em Rever."
   },
   {
    "data": "2027-01-04",
@@ -459,7 +459,8 @@
    "titulo": "SEEDF (DF): separar por curso o edital técnico e de qualificação do 1.º semestre de 2027",
    "tarefa": "C-eba6f1e5 é um cartão geral provisório (M8, exceção b). Ler no Chrome o edital e a retificação (https://www.agenciabrasilia.df.gov.br/documents/d/guest/17-12-edital-seedf-pdf e https://www.agenciabrasilia.df.gov.br/documents/d/guest/edital-ept-17dez-retificado-pdf) e criar um curso por linha, com a escola, o turno, as vagas, a idade e a escolaridade; inscrições de 11 a 17/01/2027, sorteio a 19/01. Ficam fora os cursos da Escola de Música com prova (E3). Depois passar C-eba6f1e5 a Oculto. Data-limite: 10/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31: adiantado numa conversa: os dois links do item servem o MESMO ficheiro (812 KB): é a página do DODF com a RETIFICAÇÃO do Edital nº 48, de 10/12/2026 (inscrições de 11 a 17/01/2027, sorteio a 19/01; a seção 3 retifica ofertas e quantitativos). A tabela completa das ofertas está no edital original (DODF de 10 ou 11/12/2026), que é preciso achar antes de separar por curso. O leitor de PDF do repositório leu bem a página."
   },
   {
    "data": "2027-01-04",
@@ -469,7 +470,8 @@
   {
    "data": "2027-01-04",
    "titulo": "Programa Trajetórias (Porto Alegre): a página voltou?",
-   "tarefa": "A 28/12/2026 a página https://prefeitura.poa.br/trajetorias respondia «Acesso negado» (403) e os 25 cursos do programa (linhas com esse Link na aba Cursos) ganharam um «Aviso no site». No Chrome, sem VPN ou com VPN do Brasil: abrir a página. Se voltou, apagar o aviso dos 25 cursos (coluna «Aviso no site») e conferir se as datas (4 a 25/01/2027) e o formulário do Senac-RS continuam iguais. Se continua fora do ar ou mudou de endereço, contar ao responsável e propor o novo destino do botão. Achar as linhas pelo Link, nunca pelo número (as linhas mudam)."
+   "tarefa": "A 28/12/2026 a página https://prefeitura.poa.br/trajetorias respondia «Acesso negado» (403) e os 25 cursos do programa (linhas com esse Link na aba Cursos) ganharam um «Aviso no site». No Chrome, sem VPN ou com VPN do Brasil: abrir a página. Se voltou, apagar o aviso dos 25 cursos (coluna «Aviso no site») e conferir se as datas (4 a 25/01/2027) e o formulário do Senac-RS continuam iguais. Se continua fora do ar ou mudou de endereço, contar ao responsável e propor o novo destino do botão. Achar as linhas pelo Link, nunca pelo número (as linhas mudam).",
+   "notas": "2026-12-31: adiantado numa conversa: com a VPN do Brasil a página continua «Acesso negado»; o buscador ainda mostra a cópia com inscrições de 4 a 25/01/2027. Aviso mantido; ver de novo a 04/01."
   },
   {
    "data": "2027-01-05",
@@ -477,7 +479,7 @@
    "tarefa": "A notícia (C-b61fd1c1) manda fazer a pré-matrícula da EJA em escolapublica.ap.gov.br; a 21/12 o processo ainda não aparecia lá. Quando aparecer, pôr em «Página do curso» e tirar de NOTICIA_SEM_PORTAL; se não, voltar a olhar na semana seguinte.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: regra M34 (botão direto ao portal). 2026-12-28: escolapublica.ap.gov.br só tem a pré-matrícula do ensino integral (15/12/2026 a 21/01/2027); a EJA ainda não aparece; remarcado para 05/01/2027 (junto com o item da EJA do Amapá)."
+   "notas": "2026-12-21: regra M34 (botão direto ao portal). 2026-12-28: escolapublica.ap.gov.br só tem a pré-matrícula do ensino integral (15/12/2026 a 21/01/2027); a EJA ainda não aparece; remarcado para 05/01/2027 (junto com o item da EJA do Amapá). 2026-12-31: adiantado numa conversa: escolapublica.ap.gov.br só tem a pré-matrícula do ensino integral; a EJA ainda não aparece."
   },
   {
    "data": "2027-01-05",
@@ -498,7 +500,7 @@
    "titulo": "FAETEC (RJ): editais de cursos FIC 2027.1 (presencial e a distância)",
    "tarefa": "Em 2026 a FAETEC abriu o edital FIC a distância a 08/01 (inscrições de 12 a 25/01, ordem de inscrição, 15 mil vagas, aberto a todo o Brasil) e o FIC presencial em julho (sorteio, vagas em todo o estado do RJ). Ver em https://www.faetec.rj.gov.br/concursos-selecoes/ e nas publicações se saíram os editais 2027.1; criar os cursos que cumprem as regras (I8: sorteio ou ordem de inscrição entram). Se ainda não saíram, adiar uma semana (até 31/01).",
    "feito": "",
-   "notas": "",
+   "notas": "2026-12-31: adiantado numa conversa: a página de seleções ainda só mostra a FIC 2026.2.",
    "precisa_do_responsavel": false
   },
   {
@@ -860,12 +862,12 @@
    "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Mato Grosso do Sul)."
   },
   {
-   "data": "2026-12-31",
+   "data": "2027-01-07",
    "titulo": "IFRN: editais 65 e 66/2026 (FIC concomitantes, modalidade EJA), ver se saiu o PDF com as datas",
    "tarefa": "As páginas https://processoseletivo.ifrn.edu.br/edital/visualizar/697/ (Edital 66/2026, FIC concomitante ao ensino médio, EJA: Mossoró, Natal-Central, São Paulo do Potengi) e https://processoseletivo.ifrn.edu.br/edital/visualizar/698/ (Edital 65/2026, FIC concomitante ao fundamental, EJA: Ceará-Mirim, Lajes, Natal-Zona Norte, Parnamirim, Pau dos Ferros, São Paulo do Potengi…) a 29/12/2026 só mostravam as ofertas, sem etapas nem PDF. Quando houver edital: inscrições, forma de seleção (E3; sorteio ou ordem de inscrição entram, I9 e I8) e criar um curso por campus e curso (M8). Pendências 253 e 254.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-29: criado pela tarefa diária."
+   "notas": "2026-12-29: criado pela tarefa diária. 2026-12-31: as duas páginas continuam só com as ofertas e «Nenhuma etapa a iniciar daqui a 30 dias»; sem PDF. Voltar a ver a 07/01/2027."
   },
   {
    "data": "2027-01-29",
@@ -877,6 +879,18 @@
    "titulo": "Pendências só do responsável, sem data até aqui: lembrar e pedir as decisões",
    "tarefa": "Pedido do responsável em 29/12/2026 («coloca para 10/01»). Lembrá-lo, numa lista curta, do que só ele pode fazer ou decidir: (1) comprar o domínio ondeestudardegraca.com.br no Registro.br (planilha, linha 313; depois o Claude monta o redirecionamento); (2) marcar «Feito» nas pendências da planilha (linha 314 e a falsa «números do dia»); (3) links do IFMS e do IFTO que só ele consegue abrir sem VPN; (4) «ajuda de custo»: página própria ou etiqueta (opinião do Claude: etiqueta); (5) os dois cursos do CIEE; (6) valor do limite mensal da API da Anthropic para janeiro. Conferir antes o que ele já resolveu e tirar da lista.",
    "precisa_do_responsavel": true,
+   "feito": false
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Fortaleza: formulário do Programa Autonomia Econômica fora do ar (aviso em 10 cursos)",
+   "tarefa": "A 31/12/2026 o único formulário de inscrição (https://fortaleza-link-unico.onrender.com/) respondia «This service has been suspended». Os 10 cursos com esse Link (Extensão de Cílios, Designer de Sobrancelhas, Social Media, Trancista, Auxiliar Administrativo, Manicure, Marketing Digital, Recepcionista, Assistente de Logística, Designer de Unhas) ganharam o «Aviso no site»: «O formulário de inscrição da Prefeitura de Fortaleza estava fora do ar a 31/12/2026. Se não abrir, tente de novo mais tarde.» Abrir o formulário e a notícia de 14/12 (https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-agenda-de-cursos-gratuitos-de-capacitacao-profissional-e-mantem-inscricoes-abertas). Se voltou, apagar o aviso dos 10 (achar as linhas pelo ID). Se continua fora e a Prefeitura não deu outro caminho, levar ao responsável a proposta de ocultar os cursos (as turmas de janeiro começam a 11/01).",
+   "feito": false
+  },
+  {
+   "data": "2027-01-02",
+   "titulo": "Caminho da Capacitação, 35.º ciclo (11 a 15/01/2027): Arujá, Biritiba Mirim, Caieiras, Guararema, Salesópolis e Santa Isabel",
+   "tarefa": "Notícia oficial do Fundo Social de 28/12/2026 (https://www.fundosocial.sp.gov.br/caminho-da-capacitacao-abre-inscricoes-para-mais-de-400-vagas-em-seis-municipios-na-grande-sp/): 414 vagas em cursos gratuitos de 20 horas, em carretas, aulas de 11 a 15/01/2027, manhã, tarde e noite; prioridade para CadÚnico, desempregados e mulheres chefes de família (aviso, não é seleção por mérito); a partir de 14 anos conforme o curso; certificado com frequência e aproveitamento (sem dizer o custo: «Dá certificado»); inscrição em cursofussp.sp.gov.br (pede CPF: não preencher) até o início das aulas ou enquanto houver vagas. Áreas citadas: beleza e estética, costura criativa, cuidador de idosos, manutenção automotiva, manutenção de motos, manutenção elétrica e ar-condicionado, pet e tecnologia. A lista de cursos e locais por cidade não está na notícia nem em caminhodacapacitacao.sp.gov.br (só a rota: 35.º ciclo a 11/01, 36.º a 18/01, Guarulhos já na base). Procurar nas Prefeituras das 6 cidades a carreta e o endereço de cada uma, como foi feito em Guarulhos (C-8ec2bfca), e criar um curso por cidade e carreta. Data-limite: 11/01/2027.",
    "feito": false
   }
  ]

@@ -209,7 +209,10 @@
    "https://www.agenciabrasilia.df.gov.br/w/jornada-da-mulher-trabalhadora-oferece-cursos-de-qualificacao-profissional-no-itapoa-e-em-sobradinho-ii": "2026-12-05",
    "https://www.agenciabrasilia.df.gov.br/w/em-forum-celina-leao-defende-integracao-entre-qualificacao-profissional-e-mercado-de-trabalho": "2026-12-10",
    "https://www.agenciabrasilia.df.gov.br/w/rede-publica-do-df-abre-inscricoes-em-janeiro-para-cursos-tecnicos-e-de-qualificacao-profissional-2": "2026-12-18",
-   "https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df": "2026-12-21"
+   "https://www.agenciabrasilia.df.gov.br/w/gdf-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional-no-df": "2026-12-21",
+   "https://www.agenciabrasilia.df.gov.br/w/com-apoio-do-fac-projeto-oferece-cursos-gratuitos-para-trabalhar-nos-bastidores-de-shows-no-gama": "2026-12-31",
+   "https://www.agenciabrasilia.df.gov.br/w/cursos-gratuitos-na-casa-da-mae-atipica-tem-matriculas-prorrogadas": "2026-12-31",
+   "https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em-cursos-gratuitos-de-qualificacao-profissional": "2026-12-31"
   },
   "Instituto Federal de Minas Gerais (IFMG) – notícias": {
    "https://www.ifmg.edu.br/portal/extensao/formacao-inicial-e-continuada-fic": "2026-11-29",
@@ -536,7 +539,8 @@
   "Prefeitura de Suzano": {
    "https://suzano.sp.gov.br/saspe-tem-mais-60-vagas-em-cursos-de-beleza-e-estetica-pelo-caminho-da-capacitacao/": "2026-12-03",
    "https://suzano.sp.gov.br/caminho-da-capacitacao-oferece-45-vagas-para-curso-de-banho-e-tosa-em-suzano/": "2026-12-05",
-   "https://suzano.sp.gov.br/saspe-abre-mais-30-vagas-para-workshop-panificacao-de-natal-na-proxima-terca-feira/": "2026-12-05"
+   "https://suzano.sp.gov.br/saspe-abre-mais-30-vagas-para-workshop-panificacao-de-natal-na-proxima-terca-feira/": "2026-12-05",
+   "https://suzano.sp.gov.br/saspe-abre-42-vagas-para-cursos-voltados-a-beleza-e-ao-bem-estar/": "2026-12-31"
   },
   "Prefeitura de Jundiaí": {},
   "Prefeitura de Canoas": {},
@@ -581,7 +585,9 @@
    "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/130410": "2026-12-05",
    "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias/136390": "2026-12-05"
   },
-  "Prefeitura de Juazeiro do Norte – notícias": {},
+  "Prefeitura de Juazeiro do Norte – notícias": {
+   "https://www.juazeirodonorte.ce.gov.br/informa/33140/prefeitura-forma-mais-de-2-mil-profissionais-em-cu": "2026-12-31"
+  },
   "Prefeitura de Caucaia – notícias": {},
   "Prefeitura de Ananindeua – Ananews (agência de notícias)": {},
   "Governo do Rio Grande do Sul – últimas notícias (RS Qualificação Recomeçar, Carretas do Saber)": {},
@@ -698,51 +704,69 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
    "desde": "2026-12-25",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
   },
   "Secretaria de Estado da Educação do Maranhão (Seduc-MA)": {
    "desde": "2026-12-30",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "erro": "URLError",
    "link": "https://www.educacao.ma.gov.br/wp-json/wp/v2/posts"
+  },
+  "Instituto Federal do Tocantins (IFTO) – notícias (RSS)": {
+   "desde": "2026-12-31",
+   "ultima": "2026-12-31",
+   "erro": "HTTPError",
+   "link": "https://www.ifto.edu.br/noticias/ultimas-noticias/RSS"
+  },
+  "Instituto Federal do Tocantins (IFTO) – editais em aberto": {
+   "desde": "2026-12-31",
+   "ultima": "2026-12-31",
+   "erro": "HTTPError",
+   "link": "https://www.ifto.edu.br/editais/em-aberto"
+  },
+  "Instituto Federal de Santa Catarina (IFSC) – Editais com inscrições abertas": {
+   "desde": "2026-12-31",
+   "ultima": "2026-12-31",
+   "erro": "HTTPError",
+   "link": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas"
   }
  },
  "proxima_fonte": 0

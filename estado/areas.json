@@ -1,28 +1,35 @@
 {
- "data": "2026-12-30",
- "classificados": 21,
+ "data": "2026-12-31",
+ "classificados": 15,
  "contagem": {
-  "Beleza e estética": 1,
-  "Eletricidade e energia": 2,
-  "Costura e moda": 1,
-  "Informática básica e escritório digital": 1,
-  "Saúde e cuidado de pessoas": 2,
-  "Mecânica e manutenção": 5,
+  "Agricultura e pecuária": 1,
   "Não é formação profissional": 2,
-  "Construção civil e reformas": 7
+  "Logística e estoque": 1,
+  "Música, artes e cultura": 2,
+  "Finanças, contabilidade e crédito": 1,
+  "Beleza e estética": 1,
+  "Vendas, atendimento e comércio": 1,
+  "Redes, suporte e manutenção de computadores": 1,
+  "Mecânica e manutenção": 1,
+  "Eletricidade e energia": 3,
+  "Administração e escritório": 1
  },
  "duvidas": [
   {
-   "id": "C-775c67d8",
-   "titulo": "Auxiliar de Operação de Biodigestor"
+   "id": "C-6e1d72b7",
+   "titulo": "Com apoio do FAC, projeto oferece cursos gratuitos para trabalhar nos bastidores de shows no Gama"
   },
   {
-   "id": "C-c6b3243f",
-   "titulo": "Senador Canedo oferece cursos gratuitos"
+   "id": "C-cdfea7f3",
+   "titulo": "Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional"
   },
   {
-   "id": "C-ab989060",
-   "titulo": "Secretaria de Ciência, Tecnologia e Inovação oferece 150 vagas para cursos de férias em Campina Grande"
+   "id": "C-c51d0a8d",
+   "titulo": "Sistemas Hidraúlicos e Eletrohidraúlicos"
+  },
+  {
+   "id": "C-614fb85c",
+   "titulo": "Gestão da Produção"
   }
  ]
 }

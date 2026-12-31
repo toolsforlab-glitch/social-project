@@ -1,123 +1,87 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "ensaio": false,
  "contagem": {
   "novo": 0,
-  "tambem": 1
+  "tambem": 0
  },
  "cursos": [
   {
-   "id": "C-bc1d213c",
-   "titulo": "Maquiagem em Coroas Cerâmicas",
+   "id": "C-41a91f38",
+   "titulo": "Agricultor Orgânico (Programa Mulheres Mil) – Só mulheres",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-385db2b8",
+   "titulo": "Auxiliar de Almoxarifado",
+   "assunto": "Logística e estoque",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ba362355",
+   "titulo": "Canto em conjunto: prática musical para canto coral e cênico",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2fc2debd",
+   "titulo": "Recursos de Glosas",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6e1d72b7",
+   "titulo": "Com apoio do FAC, projeto oferece cursos gratuitos para trabalhar nos bastidores de shows no Gama",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c5e428b5",
+   "titulo": "Cursos gratuitos na Casa da Mãe Atípica têm matrículas prorrogadas",
    "assunto": "Beleza e estética",
    "Assunto também": "—"
   },
   {
-   "id": "C-775c67d8",
-   "titulo": "Auxiliar de Operação de Biodigestor",
+   "id": "C-cdfea7f3",
+   "titulo": "Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3157715a",
+   "titulo": "Montagem, Manutenção e Configuração de Computadores",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c51d0a8d",
+   "titulo": "Sistemas Hidraúlicos e Eletrohidraúlicos",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e0531c97",
+   "titulo": "Técnicas Instalações Elétricas Prediais",
    "assunto": "Eletricidade e energia",
    "Assunto também": "—"
   },
   {
-   "id": "C-c6b3243f",
-   "titulo": "Senador Canedo oferece cursos gratuitos",
-   "assunto": "Costura e moda",
-   "Assunto também": "Beleza e estética"
-  },
-  {
-   "id": "C-ab989060",
-   "titulo": "Secretaria de Ciência, Tecnologia e Inovação oferece 150 vagas para cursos de férias em Campina Grande",
-   "assunto": "Informática básica e escritório digital",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-754a235b",
-   "titulo": "PROEX: Edital Proex Nº 24/2026 - Programas Mulheres Mil - Agente de Cuidados do IFAL",
-   "assunto": "Saúde e cuidado de pessoas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-6c96e8f8",
-   "titulo": "PROEX: EDITAL PROEX Nº 23/PROEX - Programa Mulheres Mil + Cuidados. Retificado em 10/08/2026",
-   "assunto": "Saúde e cuidado de pessoas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-b272ad9f",
-   "titulo": "IFS oferece 115 vagas nos cursos de Mecânico de Manutenção de Máquinas, Montador de Andaimes e Caldeireiro, em Aracaju (SE)",
-   "assunto": "Mecânica e manutenção",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-879319c1",
-   "titulo": "Pedreiro de Alvenaria – IFF Maricá Maricá (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-1e12f6c1",
-   "titulo": "Ajudante de tubulações – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Mecânica e manutenção",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-1e12f6c1",
-   "titulo": "Ajudante de tubulações – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Mecânica e manutenção",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-98abc03c",
-   "titulo": "Montador de Andaimes – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-98abc03c",
-   "titulo": "Montador de Andaimes – IFF Itaboraí Itaboraí (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-35b4c9f6",
-   "titulo": "Montador de Andaimes – IFS Aracaju Aracaju (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-0360d8ee",
-   "titulo": "Caldeireiro – IFS Aracaju Aracaju (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Mecânica e manutenção",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-35b4c9f6",
-   "titulo": "Montador de Andaimes – IFS Aracaju Aracaju (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-8c9b1c3b",
-   "titulo": "Mecânico de Manutenção de Máquinas – IFS Aracaju Aracaju (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Mecânica e manutenção",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-fd743bd5",
-   "titulo": "Ajudante de Elétrica – IFRJ São Gonçalo São Gonçalo (Programa Autonomia e Renda Petrobras)",
+   "id": "C-c477ed4b",
+   "titulo": "Comandos Elétricos",
    "assunto": "Eletricidade e energia",
    "Assunto também": "—"
   },
   {
-   "id": "C-ba8558cc",
-   "titulo": "Encanador Industrial – IFRJ São Gonçalo São Gonçalo (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
+   "id": "C-614fb85c",
+   "titulo": "Gestão da Produção",
+   "assunto": "Administração e escritório",
    "Assunto também": "—"
   },
   {
-   "id": "C-f5a3a2ef",
-   "titulo": "Montador de Andaimes – IFRJ São Gonçalo São Gonçalo (Programa Autonomia e Renda Petrobras)",
-   "assunto": "Construção civil e reformas",
+   "id": "C-5a6322ba",
+   "titulo": "Acionamentos Elétricos",
+   "assunto": "Eletricidade e energia",
    "Assunto também": "—"
   }
  ]

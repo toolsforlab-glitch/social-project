@@ -891,7 +891,8 @@
    "data": "2027-01-02",
    "titulo": "Caminho da Capacitação, 35.º ciclo (11 a 15/01/2027): Arujá, Biritiba Mirim, Caieiras, Guararema, Salesópolis e Santa Isabel",
    "tarefa": "Notícia oficial do Fundo Social de 28/12/2026 (https://www.fundosocial.sp.gov.br/caminho-da-capacitacao-abre-inscricoes-para-mais-de-400-vagas-em-seis-municipios-na-grande-sp/): 414 vagas em cursos gratuitos de 20 horas, em carretas, aulas de 11 a 15/01/2027, manhã, tarde e noite; prioridade para CadÚnico, desempregados e mulheres chefes de família (aviso, não é seleção por mérito); a partir de 14 anos conforme o curso; certificado com frequência e aproveitamento (sem dizer o custo: «Dá certificado»); inscrição em cursofussp.sp.gov.br (pede CPF: não preencher) até o início das aulas ou enquanto houver vagas. Áreas citadas: beleza e estética, costura criativa, cuidador de idosos, manutenção automotiva, manutenção de motos, manutenção elétrica e ar-condicionado, pet e tecnologia. A lista de cursos e locais por cidade não está na notícia nem em caminhodacapacitacao.sp.gov.br (só a rota: 35.º ciclo a 11/01, 36.º a 18/01, Guarulhos já na base). Procurar nas Prefeituras das 6 cidades a carreta e o endereço de cada uma, como foi feito em Guarulhos (C-8ec2bfca), e criar um curso por cidade e carreta. Data-limite: 11/01/2027.",
-   "feito": false
+   "feito": false,
+   "notas": "2026-12-31: adiantado: a lista por cidade (curso e endereço da carreta) não está em página oficial aberta: caminhodacapacitacao.sp.gov.br só tem a «Rota» (35.º ciclo a 11/01/2027 e 36.º a 18/01/2027, ambos «Grande SP», sem cidades) e o cursofussp pede CPF e código de imagem (não usado). As notícias de jornal também não dizem a carreta de cada cidade. Voltar a ver nas prefeituras das seis cidades e na notícia do Fundo Social do início das aulas, que costuma trazer os endereços."
   }
  ]
 }

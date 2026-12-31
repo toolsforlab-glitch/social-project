@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T13:49",
+ "atualizado": "2026-12-31T14:01",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -52404,8 +52404,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Gama",
+     "municipio": "Gama",
+     "site": "https://www.ifb.edu.br/gama",
+     "bairro": "",
+     "morada": "Lote 01, DF 480, Setor de Múltiplas Atividades",
+     "telefone": "(61) 2103-2250",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "2 anos e meio",
@@ -52474,8 +52486,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Taguatinga",
+     "municipio": "Taguatinga",
+     "site": "https://www.ifb.edu.br/taguatinga",
+     "bairro": "",
+     "morada": "QNM 40, Área Especial 01, às margens da BR 070",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "3 anos",
@@ -52544,8 +52568,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Samambaia",
+     "municipio": "Samambaia",
+     "site": "https://www.ifb.edu.br/samambaia",
+     "bairro": "",
+     "morada": "Rodovia DF-460 - Subcentro Leste, Complexo Boca da Mata, Lote 01",
+     "telefone": "(61) 2103-2300",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-21",
    "inicio": "",
    "duracao": "3 anos",
@@ -52614,8 +52650,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Brasília",
+     "municipio": "Brasília (Asa Norte)",
+     "site": "https://www.ifb.edu.br/brasilia",
+     "bairro": "",
+     "morada": "Via L2 Norte, SGAN 610 (610 Norte), Módulo D, E, F e G",
+     "telefone": "(61) 2193-8128",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "2 anos e meio",
@@ -52684,8 +52732,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Recanto das Emas",
+     "municipio": "Recanto das Emas",
+     "site": "https://www.ifb.edu.br/recantodasemas",
+     "bairro": "Núcleo Rural Monjolo",
+     "morada": "Avenida Monjolo, Chácara 22",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "2 anos e meio",
@@ -52754,8 +52814,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus São Sebastião",
+     "municipio": "São Sebastião",
+     "site": "https://www.ifb.edu.br/saosebastiao",
+     "bairro": "São Bartolomeu",
+     "morada": "Área Especial 2, S/N",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "3 anos",
@@ -52824,8 +52896,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Estrutural",
+     "municipio": "Estrutural (SCIA)",
+     "site": "https://www.ifb.edu.br/campus-estrutural",
+     "bairro": "Cidade do Automóvel",
+     "morada": "SCIA, Quadra 16, Área Especial n°. 01",
+     "telefone": "(61) 2103-2160",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-11",
    "inicio": "",
    "duracao": "2 anos e meio",
@@ -479957,8 +480041,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Araraquara",
+     "municipio": "Araraquara",
+     "site": "",
+     "bairro": "Jardim Paulo Freire",
+     "morada": "Rua Doutor Aldo Benedito Pierri, 250",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480030,8 +480126,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Barretos",
+     "municipio": "Barretos",
+     "site": "https://brt.ifsp.edu.br/",
+     "bairro": "Ide Daher",
+     "morada": "Avenida C-1, 250",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480103,8 +480211,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Birigui",
+     "municipio": "Birigui",
+     "site": "https://bri.ifsp.edu.br/",
+     "bairro": "Portal da Pérola II",
+     "morada": "Rua Pedro Cavalo, 709",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480176,8 +480296,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Campinas",
+     "municipio": "Campinas",
+     "site": "https://portal.cmp.ifsp.edu.br/",
+     "bairro": "Cidade Satélite Íris",
+     "morada": "Rua Heitor Lacerda Guedes, 1000",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480249,8 +480381,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Capivari",
+     "municipio": "Capivari",
+     "site": "https://cpv.ifsp.edu.br/",
+     "bairro": "Ribeirão",
+     "morada": "Avenida Doutor Ênio Pires de Camargo, 2971",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480322,8 +480466,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Cubatão",
+     "municipio": "Cubatão",
+     "site": "https://cbt.ifsp.edu.br/",
+     "bairro": "Jardim Casqueiro",
+     "morada": "Rua Maria Cristina, 50",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480395,8 +480551,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Jacareí",
+     "municipio": "Jacareí",
+     "site": "https://jcr.ifsp.edu.br/",
+     "bairro": "Jardim America",
+     "morada": "R. Antônio Fogaça de Almeida, 200",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480468,8 +480636,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Matão",
+     "municipio": "Matão",
+     "site": "https://mto.ifsp.edu.br/",
+     "bairro": "Nova Cidade",
+     "morada": "R. Estéfano D'avassi, 625",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480541,8 +480721,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus São Paulo",
+     "municipio": "São Paulo",
+     "site": "https://spo.ifsp.edu.br/",
+     "bairro": "Canindé",
+     "morada": "Rua Pedro Vicente, 625",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480614,8 +480806,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Sertãozinho",
+     "municipio": "Sertãozinho",
+     "site": "https://srt.ifsp.edu.br/",
+     "bairro": "Jardim Canaa",
+     "morada": "R. Américo Ambrósio, 269",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "3 anos",
@@ -480687,8 +480891,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSP – Campus Suzano",
+     "municipio": "Suzano",
+     "site": "https://szn.ifsp.edu.br/",
+     "bairro": "Parque Suzano",
+     "morada": "Av. Mogi das Cruzes, 1501",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "2 anos e meio",
@@ -482605,8 +482821,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Florianópolis-Continente",
+     "municipio": "Florianópolis",
+     "site": "https://www.ifsc.edu.br/web/campus-florianopolis-continente",
+     "bairro": "Coqueiros",
+     "morada": "Rua 14 de Julho, 150",
+     "telefone": "(48) 3877-8400",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "80 horas",
@@ -482676,8 +482904,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Florianópolis-Continente",
+     "municipio": "Florianópolis",
+     "site": "https://www.ifsc.edu.br/web/campus-florianopolis-continente",
+     "bairro": "Coqueiros",
+     "morada": "Rua 14 de Julho, 150",
+     "telefone": "(48) 3877-8400",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "80 horas",
@@ -482914,8 +483154,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFSC – Câmpus Jaraguá do Sul-Rau",
+     "municipio": "Jaraguá do Sul",
+     "site": "https://www.ifsc.edu.br/web/campus-jaragua-do-sul",
+     "bairro": "Rau",
+     "morada": "Rua dos Imigrantes, 445",
+     "telefone": "",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-18",
    "inicio": "",
    "duracao": "60 horas",
@@ -537213,8 +537465,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Ceilândia",
+     "municipio": "Ceilândia",
+     "site": "https://www.ifb.edu.br/campus-ceilandia",
+     "bairro": "",
+     "morada": "QNN 26, área especial",
+     "telefone": "(61) 2103-2170",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas",
@@ -537290,8 +537554,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Ceilândia",
+     "municipio": "Ceilândia",
+     "site": "https://www.ifb.edu.br/campus-ceilandia",
+     "bairro": "",
+     "morada": "QNN 26, área especial",
+     "telefone": "(61) 2103-2170",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "100 horas",
@@ -537367,8 +537643,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Ceilândia",
+     "municipio": "Ceilândia",
+     "site": "https://www.ifb.edu.br/campus-ceilandia",
+     "bairro": "",
+     "morada": "QNN 26, área especial",
+     "telefone": "(61) 2103-2170",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "40 horas",
@@ -537439,8 +537727,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Ceilândia",
+     "municipio": "Ceilândia",
+     "site": "https://www.ifb.edu.br/campus-ceilandia",
+     "bairro": "",
+     "morada": "QNN 26, área especial",
+     "telefone": "(61) 2103-2170",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas",
@@ -537511,8 +537811,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Ceilândia",
+     "municipio": "Ceilândia",
+     "site": "https://www.ifb.edu.br/campus-ceilandia",
+     "bairro": "",
+     "morada": "QNN 26, área especial",
+     "telefone": "(61) 2103-2170",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "60 horas",
@@ -537732,8 +538044,20 @@
    "turmas": [],
    "em_revisao": false,
    "aviso": "",
-   "onde_inscrever": [],
-   "onde_titulo": "",
+   "onde_inscrever": [
+    {
+     "nome": "IFB – Campus Gama",
+     "municipio": "Gama",
+     "site": "https://www.ifb.edu.br/gama",
+     "bairro": "",
+     "morada": "Lote 01, DF 480, Setor de Múltiplas Atividades",
+     "telefone": "(61) 2103-2250",
+     "whatsapp": "",
+     "horario": "",
+     "o_que_levar": ""
+    }
+   ],
+   "onde_titulo": "Onde são as aulas",
    "verificado_em": "2026-12-28",
    "inicio": "",
    "duracao": "6 semestres",

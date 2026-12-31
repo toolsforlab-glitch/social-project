@@ -1,0 +1,17 @@
+# IFSULDEMINAS, Edital 246/2026 (Retificação 1), cursos técnicos subsequentes EaD, 1.º semestre de 2027: Quadros 1 a 6 (vagas por polo).
+# https://portal.ifsuldeminas.edu.br/attachments/article/7715/Edital%20246_2026%20-%20T%C3%A9cnicos%20Subsequentes%20EaD%20-%201%C2%BA%20sem%202027%20-%20Retifica%C3%A7%C3%A3o%201.pdf
+# Lido no Chrome a 2026-12-31 (ler_pdf.js, páginas 7 a 14). Formato: campus|curso|duração em meses|polo:total de vagas;...
+# Soma de verificação (djb2, sem estas linhas de comentário): ver HASH em scripts/ifsuldeminas_ead_2027.py.
+CARMO DE MINAS|Recursos Humanos|12|Alfenas:70;Andradas:60;Bragança Paulista:70;Botucatu:60;Campo Belo:60;Conceição do Rio Verde:60;Diadema:70;Dom Viçoso:60;São João da Boa Vista:70;Três Pontas:40;Timóteo:60
+INCONFIDENTES|Administração|18|Estiva:23;Inconfidentes:24;Munhoz:23;Paraisópolis:23;Campo Belo:23;Alfenas:23;Santa Rita de Caldas:23;Monte Sião:23;Ilicínea:23;Monte Santo de Minas:23;Andradas:23;Jaíba:23;São Gonçalo do Sapucaí:23
+INCONFIDENTES|Fruticultura|18|Alfenas:37;Ilicínea:37;Jaíba:37;Munhoz:40;Paraisópolis:37;São Gonçalo do Sapucaí:37;Três Corações:37;Monte Sião:38
+INCONFIDENTES|Geoprocessamento|18|Alfenas:32;Campo Belo:32;Inconfidentes:38;Jaíba:32;Monte Santo de Minas:32;Munhoz:32;Paraisópolis:32;Santa Rita de Caldas:32;São Gonçalo do Sapucaí:32;Três Corações:32;Boa Esperança:32;Monte Sião:32
+MACHADO|Manutenção e Suporte de Informática|18|Alfenas:40;Alterosa:40;Boa Esperança:40;Cambuí:40;Campestre:40;Campo Belo:40;Carmo do Rio Claro:40;Machado:40;Paraisópolis:40;São Gonçalo do Sapucaí:40
+MACHADO|Marketing|12|Alfenas:40;Alterosa:40;Andradas:40;Boa Esperança:40;Cambuí:40;Campestre:40;Campo Belo:40;Carmo do Rio Claro:40;Machado:40;Paraisópolis:40;São Gonçalo do Sapucaí:40
+MUZAMBINHO|Cafeicultura|24|Alfenas:50;Campos Gerais:50;Coqueiral:50;Carmo do Rio Claro:50;Muzambinho:50;Poços de Caldas:50;Três Corações:50;Três Pontas:50
+MUZAMBINHO|Informática|18|Alfenas:50;Areado:50;Campos Gerais:50;Ilicínea:50;Muzambinho:50;Três Pontas:50
+MUZAMBINHO|Meio Ambiente|24|Alfenas:50;Campos Gerais:50;Boa Esperança:50;Muzambinho:50;Três Corações:50;Cambuí:50
+PASSOS|Administração|12|Passos:500
+PASSOS|Contabilidade|12|Passos:500
+PASSOS|Serviços Públicos|12|Passos:500
+POÇOS DE CALDAS|Desenvolvimento de Sistemas|18|Andrelândia:30;Carandaí:30;Cruzília:30;Confins:30;Itajubá:30;Monte Sião:30;Nova Serrana:30;Paraisópolis:30;Três Corações:30;Sabará:30;Poços de Caldas:700

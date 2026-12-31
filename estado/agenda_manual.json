@@ -361,7 +361,7 @@
    "tarefa": "Osasco tem 1 curso presencial. A pesquisa mostra cursos de 10 dias, das 8h às 12h ou das 13h às 17h, a partir de 11/01/2027. Achar no Chrome a página oficial (fundosocial.sp.gov.br ou osasco.sp.gov.br) com a lista e a forma de inscrição. O portal cursofussp pede CPF: não preencher.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12. 2026-12-29: pesquisa na web sem página oficial nova dos cursos de janeiro (só notícias antigas do Fundo Social e de outras cidades); inscrição continua pelo portal com CPF. Voltar a ver a 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa não achou página nova de Osasco; achou o 35.º ciclo do Caminho da Capacitação noutras seis cidades (item novo de 02/01)."
+   "notas": "2026-12-21: criado pela tarefa diária. A notícia do Fundo Social com 655 vagas em nove Praças (inclui Osasco) é de janeiro deste ano: não serve para 2027. 2026-12-22: no site do Fundo Social (Inscrições, Praças da Cidadania, notícias) e no da Prefeitura de Osasco não há página com os cursos de janeiro; a inscrição é pelo portal cursofussp, que pede CPF (não usado). Voltar a ver a 29/12. 2026-12-29: pesquisa na web sem página oficial nova dos cursos de janeiro (só notícias antigas do Fundo Social e de outras cidades); inscrição continua pelo portal com CPF. Voltar a ver a 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa não achou página nova de Osasco; achou o 35.º ciclo do Caminho da Capacitação noutras seis cidades (item novo de 02/01). 2026-12-31 (noite): nova pesquisa: só notícias antigas do Fundo Social; nada novo de Osasco. Voltar a ver a 04/01."
   },
   {
    "data": "2026-12-31",
@@ -413,7 +413,7 @@
    "tarefa": "60 vagas gratuitas para mulheres com ensino médio completo (236 horas, presencial à noite, aulas em fevereiro de 2027), inscrições de 30/11/2026 a 15/01/2027, vistas só em jornais (ex.: https://jcam.com.br/noticias/iteam-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino-em-manaus/). Procurar no Chrome o site ou o Instagram do ITEAM, ou a Fundação Matias Machline, com o edital: forma de seleção (E3) e os 5 critérios da F2. Sem página oficial, fica fora (E6). Data-limite: 15/01/2027.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa na web voltou a não achar página oficial do ITEAM."
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-21: a pesquisa na web não achou página oficial (só jornais); remarcado para 28/12. 2026-12-28: a pesquisa na web voltou a não achar página oficial (só jornais); remarcado para 04/01/2027. 2026-12-31: adiantado numa conversa: a pesquisa na web voltou a não achar página oficial do ITEAM. 2026-12-31 (noite): nova pesquisa: continua só em jornais; as notícias dizem que a inscrição é pelos QR Codes da divulgação oficial do ITEAM (redes sociais), sem site nem edital publicado. Sem página oficial, fica fora (E6). Voltar a ver a 04/01."
   },
   {
    "data": "2027-01-04",
@@ -562,14 +562,15 @@
    "titulo": "SENAI Tocantins: vagas remanescentes 2027/1 (bolsas da gratuidade regimental)",
    "tarefa": "O processo seletivo 2027/1 do SENAI Tocantins (cursos técnicos; 1.040 bolsas gratuitas da gratuidade regimental, matrícula por ordem, sem prova nem sorteio) teve matrículas de 19/10 a 19/11/2026 e aulas a 01/02/2027. Em janeiro de 2026 houve vagas remanescentes com bolsas. Procurar no site do SENAI Tocantins (FIETO) um edital de vagas remanescentes 2027/1; se houver, criar o curso com as frases do edital (gratuidade, critérios, cidades: Araguaína, Gurupi, Palmas, Taquaralto, Paraíso do Tocantins, Colinas, Xambioá, as que o edital disser). Achado na ronda de 29/11/2026 (notícia: conexaoto.com.br/2026/10/27/senai-tocantins-oferece-830-vagas-em-cursos-tecnicos).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31 (noite): ainda sem edital de vagas remanescentes 2027/1 (em 2026 abriram a 19/01). Fica a 11/01."
   },
   {
    "data": "2027-01-11",
    "titulo": "Trilhas de Futuro (MG): vagas remanescentes da 7.ª edição",
    "tarefa": "A 7.ª edição do Trilhas de Futuro (cursos técnicos gratuitos do Governo de Minas, com ajuda de custo, em 181 municípios) fechou as inscrições a 10/11/2026; as matrículas são de 3 a 21/12/2026 e as aulas começam em abril de 2027. Na 6.ª edição abriram vagas remanescentes no site do programa (www.trilhasdefuturo.mg.gov.br). Ver se abriram vagas remanescentes e como se preenchem: entram as vagas por ordem de inscrição ou sorteio (I8/I9); ficam fora as que exigem prova. Se ainda não abriram, adiar uma semana (até 15/03/2027).",
    "feito": "",
-   "notas": "2026-12-02: criado na cobertura de MG (Contagem, Ribeirão das Neves, Juiz de Fora e Uberlândia têm 0 ou 1 curso presencial).",
+   "notas": "2026-12-02: criado na cobertura de MG (Contagem, Ribeirão das Neves, Juiz de Fora e Uberlândia têm 0 ou 1 curso presencial). 2026-12-31 (noite): ainda sem vagas remanescentes da 7.ª edição (na 6.ª abriram a 05/12/2025). Fica a 11/01.",
    "precisa_do_responsavel": false
   },
   {
@@ -578,7 +579,7 @@
    "tarefa": "A Prefeitura de Natal (Semtas, https://natal.rn.gov.br/semtas) anunciou 124 turmas gratuitas do Qualifica Natal Turismo até novembro de 2027. Ver no Chrome se há página oficial com turmas e inscrição aberta; criar os cursos que cumprirem as regras.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta."
+   "notas": "2026-12-15: criado pela tarefa diária; hoje não havia inscrição aberta. 2026-12-31 (noite): só notícias: a de 18/11/2026 (Agora RN) fala do 8.º ciclo da Semtas, com aulas de 1 a 14/12 e inscrição presencial nos CMTE da Ribeira e da Zona Norte (metade das vagas para encaminhados da rede socioassistencial); sem página oficial nem turmas novas. Fica a 11/01."
   },
   {
    "data": "2027-01-11",
@@ -586,14 +587,15 @@
    "tarefa": "O EDUTEC do Governo do RJ (R$ 400 por mês e R$ 1.000 ao concluir, para alunos de cursos técnicos do Senai, Senac e Faetec com a Seeduc) ficou fora do guia porque só havia notícias. Procurar a página oficial ou o decreto no Diário Oficial (Seeduc RJ). Achando, acrescentar o Rio de Janeiro à seção «No seu estado» com essa fonte; e ver se as páginas dos cursos técnicos do Senac RJ e da Faetec já dizem a ajuda (coluna «Ajuda de custo ou transporte»).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-19: criado na conversa; decisão do responsável de tirar o RJ até haver prova oficial."
+   "notas": "2026-12-19: criado na conversa; decisão do responsável de tirar o RJ até haver prova oficial. 2026-12-31 (noite): achado o número: Decreto estadual nº 50.454, de 31/08/2026 (notícia do Diário do Rio); a única cópia do Diário Oficial na web é no Scribd, que não é oficial. Falta abrir o DOERJ (ioerj.com.br) no Chrome. Fica a 11/01."
   },
   {
-   "data": "2027-01-11",
+   "data": "2027-02-11",
    "titulo": "Seduc PI: matrícula 2027 na EJA e nos técnicos da rede estadual (29 cursos)",
    "tarefa": "A matrícula pública abriu a 28/12/2026 (Edital SEDUC-PI GSE nº 34/2026), sem data de fim. No Chrome (o site recusa o GitHub): ver em https://seduc.pi.gov.br/editais se saiu prazo final ou edital novo e reler a Lista de Oferta (https://seduc.pi.gov.br/ofertas/ano/2027, 12 ofertas por página, parâmetro page, cerca de 448 páginas; cada oferta traz escola, vagas, município, modalidade, curso, turno, módulo e «PROCESSO SELETIVO»). Contar as turmas do «MODULO I» com vagas em «ENSINO MEDIO TECNICO EJA» e «ENSINO SUBSEQUENTE» e corrigir cidades, vagas e turnos de C-cbd90929 (EJA geral), dos 18 técnicos com EJA e dos 10 subsequentes (Entidade «Secretaria de Estado da Educação do Piauí (Seduc PI)»). Curso sem vagas em nenhuma cidade passa a «Encerrado». Repetir a 11/02/2027, no início das aulas.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31 (noite): adiantado: Lista de Oferta 2027 relida no Chrome (509 páginas, 6.097 ofertas; resumo em estado/seduc_pi_ofertas_2027_modulo1.txt). Passo seduc_pi_2027.py: 12 cursos corrigidos (cidades, turnos e números; ex.: Administração com 108 turmas e 3.301 vagas em 88 cidades) e o Técnico em Planejamento e Controle da Produção (C-814286c5) passou a Encerrado (a única turma está no módulo II). Repetir a 11/02/2027, no início das aulas."
   },
   {
    "data": "2027-01-11",
@@ -624,21 +626,23 @@
    "titulo": "UFPI: qualificação profissional 2027 (Teresina)",
    "tarefa": "Em 2026 a UFPI abriu, de 26/01 a 06/02, 500 vagas em cursos gratuitos de qualificação em Teresina (Colégio Técnico de Teresina). Procurar o edital de 2027 no site oficial e criar os cursos pelas regras. Ver também se saiu nova etapa do Qualifica Turismo (pi.gov.br + Senac PI).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31 (noite): o Edital 18/2026 da UFPI (745 vagas em técnicos para 2027, Teresina, Floriano e Bom Jesus) teve prova a 06/12 (E3): fica fora. O edital de qualificação de 2027 ainda não saiu. Fica a 12/01."
   },
   {
    "data": "2027-01-12",
    "titulo": "Técnicos integrados: vagas remanescentes (Norte, Nordeste, Centro-Oeste)",
    "tarefa": "Procurar editais de vagas remanescentes de técnicos integrados ao ensino médio com inscrições abertas e seleção por sorteio ou ordem de inscrição (regra I8; por notas, histórico ou prova fica fora, regra E3) no IFRO, IFAP, IFPA, IFAM, IFAC, IFRR, IFTO, IFMA, IFPI, IFCE, IFRN, IFPB, IFPE, IFSertãoPE, IFAL, IFS, IFBA, IF Baiano, IFB, IFG, IF Goiano, IFMT e IFMS (secção «Técnicos integrados ao ensino médio (regra I8, 27/11)» do HISTORICO.md).",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31 (noite): achados com sorteio, mas já fechados: IFCE (vagas remanescentes, inscrições até 21/12), IFPE (até 28/12) e IFMT (até 08/12). O IFRN chama as vagas remanescentes a partir de 14/01 pela classificação do exame (E3). Fica a 12/01. Fora da lista desta tarefa, apareceram dois em Minas (item novo de 04/01)."
   },
   {
    "data": "2027-01-12",
    "titulo": "SENAI Acre: cursos gratuitos novos para 2027 (Rio Branco e Cruzeiro do Sul)",
    "tarefa": "Abrir https://senaiac.org.br/category/cursos/senai-hub-inovacao-e-tecnologia/, /category/cursos/escola-senai/ e /category/cursos/unidade-integrada-do-sistema-fieac-no-jurua/. Cada curso tem página com VAGAS, CARGA HORÁRIA, INÍCIO PREVISTO e «VALOR: GRATUIDADE»; a inscrição é presencial na unidade. A 13/12/2026 todos os cursos listados já tinham começado. Se houver cursos novos com início futuro, criá-los (um por curso e cidade, M8) e, se a página se mantiver estável, propor um leitor por código (as páginas abrem sem JavaScript; catalogada em fontes_navegador.json).",
    "precisa_do_responsavel": false,
-   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Acre)."
+   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Acre). 2026-12-31 (noite): as 26 páginas de curso das três unidades continuam as de outubro de 2026, todas com início em novembro: nada novo. Fica a 12/01."
   },
   {
    "data": "2027-01-12",
@@ -661,24 +665,24 @@
    "titulo": "Cabo de Santo Agostinho e Ipojuca (PE): Instituto Capim Santo",
    "tarefa": "Formação gratuita de 200 horas em gastronomia, aulas a partir de 11/01/2027, vista na pesquisa. Achar a página oficial e conferir os 5 critérios da F2 antes de criar.",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "feito": "2026-12-31",
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-31 (noite): página oficial achada: institutocapimsanto.org.br (notícia de 09/12/2026 e página do projeto «Energia que Alimenta o Amanhã», atualizada a 07/12/2026): «formação gratuita», 200 horas, aulas a partir de 11/01/2027 no CEMEP (Centro de Ipojuca), ajuda de custo de R$ 250 por mês, certificado, a partir de 18 anos, ter cursado até o ensino médio, renda familiar até 2 salários mínimos, só para moradores das comunidades listadas de Ipojuca e do Cabo; inscrição por formulário Google. A página não diz prazo nem vagas (E7), e a OSC não foi conferida pela F2: fica fora."
   },
   {
    "data": "2027-01-12",
    "titulo": "Volta Redonda (RJ): técnico em Administração da rede estadual",
    "tarefa": "Pista de jornal (Correio da Manhã, dezembro de 2026). Procurar no site da Prefeitura de Volta Redonda ou da Seeduc RJ a página oficial, como a do técnico em Meio Ambiente (C-949769b1). Sem página oficial, fica fora (E6).",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "feito": "2026-12-31",
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-31 (noite): a notícia do Correio da Manhã é do projeto Diploma Cidadão: graduação gratuita em Administração no UGB, só para pessoas com deficiência. É graduação (E11): fica fora."
   },
   {
-   "data": "2027-01-12",
+   "data": "2027-01-20",
    "titulo": "UFAM Manaus: Oficina de Produção Audiovisual",
    "tarefa": "25 vagas, inscrições até 13/02/2027, aulas de 15/03 a 07/05, vista só em notícias (a página em ufam.edu.br é de 2024). Procurar a página oficial de 2027. Sem ela, fica fora (E6).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-31 (noite): nova pesquisa sem página oficial de 2027 (só a de 2024 e notícias). Inscrições até 13/02/2027: voltar a ver a 20/01."
   },
   {
    "data": "2027-01-12",
@@ -709,7 +713,7 @@
    "tarefa": "No ano passado, 851 vagas abriram a 26/01. Ver no Chrome se saiu o edital de 2027 e como escolhe os alunos (E3).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-21: criado pela tarefa diária."
+   "notas": "2026-12-21: criado pela tarefa diária. 2026-12-31 (noite): ainda sem edital de técnicos de 2027 (no ano passado abriu a 26/01). Fica a 18/01."
   },
   {
    "data": "2027-01-19",
@@ -732,7 +736,7 @@
    "titulo": "Cetam (Amazonas): edital de cursos presenciais de qualificação em Manaus para 2027",
    "tarefa": "Em 2026 o Edital 001/2026 (capital) teve inscrições de 28 a 30/01 em https://cursos.cetam.am.gov.br. Ver em https://www.cetam.am.gov.br/tudo-sobre-inscricoes/ se saiu o edital de 2027 e se o leitor cetam.py o apanha; se não apanhar, ver porquê.",
    "precisa_do_responsavel": false,
-   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas)."
+   "notas": "2026-12-13: criado numa conversa (estados com menos cursos por habitante: Amazonas). 2026-12-31 (noite): ainda sem edital presencial de 2027 na web. Fica a 20/01."
   },
   {
    "data": "2027-01-25",
@@ -918,6 +922,14 @@
    "tarefa": "O Edital 01/2027 (Anexo II) tem turmas que começam a 19/04/2027 com inscrição própria de 12/03 a 04/04/2027. No dia da abertura, juntar essas turmas à descrição dos cursos da Fundação (scripts/florestan_2027_1.py, dados em estado/florestan_edital_01_2027.txt) e conferir as datas na página da Fundação.",
    "feito": "",
    "notas": "2026-12-31: criado ao completar os 37 cursos do 1.º ciclo.",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Minas Gerais: técnicos EaD do IFSULDEMINAS por sorteio e vagas remanescentes do IFTM",
+   "tarefa": "Achados a 31/12/2026 em notícias (pebsp.com), ainda sem cursos no site. (1) IFSULDEMINAS, Edital 246/2026 (técnicos subsequentes EaD, 1.º semestre de 2027): Desenvolvimento de Sistemas, 1.000 vagas em 11 polos (Poços de Caldas 700; Andrelândia, Carandaí, Confins, Cruzília, Itajubá, Monte Sião, Nova Serrana, Paraisópolis, Sabará e Três Corações 30 cada) e Cafeicultura, 400 vagas; sorteio, sem prova; taxa de R$ 10 com isenção pedida até 08/01/2027 (E12: com a isenção ainda aberta, entra com o valor no cartão); inscrições até 20/01/2027 em vestibular.ifsuldeminas.edu.br. (2) IFTM, 987 vagas remanescentes em técnicos e graduação, inscrições até 22/01/2027: ver a forma de seleção (E3) e tirar a graduação (E11). Ler os editais no Chrome (PDF dentro da página, T18) e criar os que cumprirem as regras.",
+   "feito": "",
+   "notas": "2026-12-31: criado ao procurar técnicos integrados com vagas remanescentes.",
    "precisa_do_responsavel": false
   }
  ]

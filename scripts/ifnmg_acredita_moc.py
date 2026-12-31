@@ -20,16 +20,21 @@ PAGINA = "https://fadetec.org.br/editais-2026/"
 ENTIDADE = "Instituto Federal do Norte de Minas Gerais (IFNMG) – Programa Acredita no Primeiro Passo"
 FRASE_GRATIS = "Os cursos serão GRATUITOS e terão carga horária de 160h"
 FRASE_ORDEM = "O preenchimento das vagas será por ordem de inscrição."
+# O edital 1866 escreve no singular e com outro verbo:
+FRASE_GRATIS_1866 = "O curso será GRATUITO e terá carga horária de 160h"
+FRASE_ORDEM_1866 = "O preenchimento das vagas ocorrerá por ordem de inscrição"
 FRASE_HORARIO = "As aulas serão realizadas presencialmente, de segunda a quinta-feira, das 18h30 às 21h30."
 FRASE_LANCHE = "Será fornecido lanche aos estudantes nos dias de realização das aulas."
-FRASE_REQ = ("possuírem, no mínimo, o Ensino Fundamental I completo; tiverem idade igual ou superior a 18 (dezoito) anos na "
-             "data da matrícula; forem beneficiários(as) ou estiverem inscritos(as) no Cadastro Único para Programas Sociais "
-             "do Governo Federal (CadÚnico)")
+FRASE_IDADE = "tiverem idade igual ou superior a 18 (dezoito) anos na data da matrícula"
+FRASE_ESC = "possuírem, no mínimo, o Ensino Fundamental I completo"
+FRASE_MULHERES = ("serão reservados 60% (sessenta por cento) das vagas para candidatas do sexo feminino, considerando o "
+                  "total de vagas ofertadas em cada turma")
 CURSOS = [
     {"titulo": "Eletricista Instalador Predial e Fotovoltaico", "edital": "1866/2026",
      "pdf": "https://fadetec.org.br/wp-content/uploads/2026/11/Edital-1866-Selecao-de-discentes_-Eletricista-Instalador-Predial-e-Fotovoltaico.pdf",
      "form": "https://forms.gle/H23qyQRjRyPUXY8k7", "prazo": "2027-02-01", "prazo_txt": "01/02/2027",
      "prazo_frase": "Prorrogação do prazo de inscrição até o dia 01 de fevereiro de 2027",
+     "gratis": FRASE_GRATIS_1866, "ordem": FRASE_ORDEM_1866,
      "vagas": "4 turmas de 40 vagas", "sobre": "instalação, montagem e manutenção de instalações elétricas prediais de baixa "
                                               "tensão e de sistemas fotovoltaicos", "nec": "profissao"},
     {"titulo": "Mecânico de Manutenção de Ar-Condicionado", "edital": "1930/2026",
@@ -64,12 +69,12 @@ def montar():
                 "3. As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em "
                 f"{PAGINA}; depois a equipe do curso entra em contato por e-mail ou WhatsApp para confirmar a matrícula.")
         evid = " | ".join([
-            f"gratuito: «{FRASE_GRATIS}» ({c['pdf']}, item 3.1; lido no Chrome a {HOJE})",
+            f"gratuito: «{c.get('gratis', FRASE_GRATIS)}» ({c['pdf']}, item 3.1; lido no Chrome a {HOJE})",
             f"abertura: «{c['prazo_frase']}» ({PAGINA})",
             f"data: «{c['prazo_frase']}» ({PAGINA})",
-            f"vagas: «{FRASE_ORDEM}» ({c['pdf']}, item 4.6)",
-            f"idade: «{FRASE_REQ}» ({c['pdf']}, item 4.1)",
-            f"escolaridade: «{FRASE_REQ}» ({c['pdf']}, item 4.1)",
+            f"vagas: «{c.get('ordem', FRASE_ORDEM)}» ({c['pdf']}, item 4.6); «{FRASE_MULHERES}» (item 3.2)",
+            f"idade: «{FRASE_IDADE}» ({c['pdf']}, item 4.1.2)",
+            f"escolaridade: «{FRASE_ESC}» ({c['pdf']}, item 4.1.1)",
             f"turno: «{FRASE_HORARIO}» ({c['pdf']}, item 3.7.1)",
             f"ajuda: «{FRASE_LANCHE}» ({c['pdf']}, item 3.4)",
         ])
@@ -101,14 +106,26 @@ def main():
     ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
     base = Base()
     ids = {r.get("ID") for r in base.tabela("Cursos")}
-    novos = [c for c in montar() if c["ID"] not in ids]
+    feitos = montar()
+    novos = [c for c in feitos if c["ID"] not in ids]
     print(f"Cursos: {len(CURSOS)}. Novos: {len(novos)}.")
+    # Linhas já gravadas: a evidência segue a versão atual (frases literais dos editais, 31/12/2026).
+    por_id = {c["ID"]: c for c in feitos}
+    alteracoes = []
+    for r in base.tabela("Cursos"):
+        c = por_id.get(r.get("ID"))
+        if c and r.get("Evidência") != c["Evidência"]:
+            alteracoes.append((r["_linha"], {"Evidência": c["Evidência"]}))
+    print(f"Evidência a atualizar em {len(alteracoes)} curso(s) já gravado(s).")
     for c in novos:
         print(" ", c["ID"], c["Título"], c["Inscrições até"])
     if ensaio:
         print("ENSAIO_PLANILHA=1: nada gravado.")
         return 0
-    base.acrescentar("Cursos", novos)
+    if alteracoes:
+        base.atualizar("Cursos", alteracoes)
+    if novos:
+        base.acrescentar("Cursos", novos)
     base.guardar()
     print("Gravado.")
     return 0

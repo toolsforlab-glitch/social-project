@@ -901,6 +901,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-31: criado numa conversa, junto com os 204 cursos."
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "Fábricas de Cultura: tirar o passo diário da pré-inscrição (noticias.yml)",
+   "tarefa": "O passo «Fábricas de Cultura: abrir as turmas no dia da pré-inscrição» da rotina diária só servia de 05/01 a 10/01/2027 (depois não faz nada nem lê a planilha). Tirá-lo de noticias.yml, correr mapa_rotinas.py e registrar no HISTORICO. Ver também se os 204 cursos saíram do site depois do prazo.",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-31: criado numa conversa."
   }
  ]
 }

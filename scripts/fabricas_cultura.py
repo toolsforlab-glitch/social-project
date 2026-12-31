@@ -9,15 +9,20 @@ da grade, como «Por abrir» até à pré-inscrição (05/01/2027, 11h, a 10/01/
 Decisão do responsável (31/12/2026): entram todos os cursos da grade, inclusive os de arte («tem pessoas que podem
 viver de arte também»). Só ficam fora as turmas só para menores de 14 anos (E15). Idempotente: não repete IDs.
 ENSAIO_PLANILHA=1 mostra o que faria, sem gravar.
+Na rotina diária (de 05/01 a 10/01/2027): no dia da abertura passa os cursos a «Aberto» e as turmas a «Aberta» (sem isso,
+os cursos ficavam só no calendário, como inscrições futuras). Depois do prazo não faz nada (nem lê a planilha).
 """
+import datetime
 import hashlib
 import os
 import re
+from zoneinfo import ZoneInfo
 
 from base import Base
 
 GRADE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "fabricas_cultura_grade_2027_1.txt")
-HOJE = "2026-12-31"
+HOJE = "2026-12-31"  # dia em que a grade foi lida
+ABERTURA, PRAZO = "2027-01-05", "2027-01-10"  # pré-inscrição on-line (05/01 a partir das 11h, 10/01 até as 22h)
 GERAL = "https://fabricadecultura.org.br/matriculas-online-1-semestre-2027"
 PDF = "https://fabricadecultura.org.br/sites/default/files/2026-12/{}_GRADE_FAIXA_ET%C3%81RIA_20271.pdf"
 ENTIDADE = "Fábricas de Cultura (Governo do Estado de São Paulo)"
@@ -208,7 +213,27 @@ def montar():
     return cursos, turmas
 
 
+def hoje_brasilia():
+    return datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).date().isoformat()
+
+
+def abrir(base, ids, ensaio):
+    """No dia da abertura: «Por abrir» passa a «Aberto» (cursos) e «Aberta» (turmas)."""
+    alt_c = [(r["_linha"], {"Situação das inscrições": "Aberto"}) for r in base.tabela("Cursos")
+             if r.get("ID") in ids and (r.get("Situação das inscrições") or "").strip() == "Por abrir"]
+    alt_t = [(r["_linha"], {"Situação": "Aberta"}) for r in base.tabela("Turmas")
+             if r.get("Curso") in ids and (r.get("Situação") or "").strip() == "Por abrir"]
+    print(f"Pré-inscrição aberta: {len(alt_c)} cursos e {len(alt_t)} turmas passam a abertos.")
+    if not ensaio:
+        base.atualizar("Cursos", alt_c)
+        base.atualizar("Turmas", alt_t)
+
+
 def main():
+    hoje = hoje_brasilia()
+    if hoje > PRAZO:
+        print(f"Pré-inscrição das Fábricas de Cultura acabou a {PRAZO}: nada a fazer.")
+        return 0
     cursos, turmas = montar()
     ensaio = bool(os.environ.get("ENSAIO_PLANILHA"))
     print(f"Grade: {len(cursos)} cursos e {len(turmas)} turmas (sem as turmas só para menores de 14 anos).")
@@ -222,11 +247,14 @@ def main():
     novos_c = [c for c in cursos if c["ID"] not in ids_c]
     novas_t = [t for t in turmas if t["ID"] not in ids_t]
     print(f"Novos: {len(novos_c)} cursos e {len(novas_t)} turmas (os outros já estavam na folha).")
+    if not ensaio:
+        base.acrescentar("Cursos", novos_c)
+        base.acrescentar("Turmas", novas_t)
+    if hoje >= ABERTURA:
+        abrir(base, {c["ID"] for c in cursos}, ensaio)
     if ensaio:
         print("ENSAIO_PLANILHA=1: nada gravado.")
         return 0
-    base.acrescentar("Cursos", novos_c)
-    base.acrescentar("Turmas", novas_t)
     base.guardar()
     print("Gravado.")
     return 0

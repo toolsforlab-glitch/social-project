@@ -367,6 +367,11 @@ jobs:
           cd scripts && python3 classificar_areas.py || echo 'áreas não classificadas'
           TAREFAS=segundo python3 classificar_areas.py || echo 'segundo assunto não gravado'
 
+      - name: "Fábricas de Cultura: abrir as turmas no dia da pré-inscrição (sem Claude; de 05/01 a 10/01/2027)"
+        if: ${{ always() }}
+        timeout-minutes: 5
+        run: cd scripts && python3 fabricas_cultura.py || echo 'Fábricas de Cultura: não atualizado'
+
       - name: Atualizar o site a partir da planilha
         id: construir
         if: ${{ always() }}

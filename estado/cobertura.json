@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 241
+   "cursos_presenciais": 254
   },
   {
    "posicao": 2,
@@ -21,14 +21,14 @@
    "cidade": "Brasília",
    "uf": "DF",
    "populacao": 2817381,
-   "cursos_presenciais": 96
+   "cursos_presenciais": 97
   },
   {
    "posicao": 4,
    "cidade": "Fortaleza",
    "uf": "CE",
    "populacao": 2428708,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 13
   },
   {
    "posicao": 5,
@@ -91,7 +91,7 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 11
   },
   {
    "posicao": 14,
@@ -182,14 +182,14 @@
    "cidade": "Osasco",
    "uf": "SP",
    "populacao": 728615,
-   "cursos_presenciais": 19
+   "cursos_presenciais": 20
   },
   {
    "posicao": 27,
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 28,
@@ -357,7 +357,7 @@
    "cidade": "Jundiaí",
    "uf": "SP",
    "populacao": 443221,
-   "cursos_presenciais": 6
+   "cursos_presenciais": 7
   },
   {
    "posicao": 52,
@@ -385,7 +385,7 @@
    "cidade": "Campina Grande",
    "uf": "PB",
    "populacao": 419379,
-   "cursos_presenciais": 14
+   "cursos_presenciais": 19
   },
   {
    "posicao": 56,
@@ -560,7 +560,7 @@
    "cidade": "Paulista",
    "uf": "PE",
    "populacao": 342167,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 0
   },
   {
    "posicao": 81,
@@ -609,7 +609,7 @@
    "cidade": "Vitória",
    "uf": "ES",
    "populacao": 322869,
-   "cursos_presenciais": 8
+   "cursos_presenciais": 9
   },
   {
    "posicao": 88,
@@ -658,7 +658,7 @@
    "cidade": "Limeira",
    "uf": "SP",
    "populacao": 291869,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 11
   },
   {
    "posicao": 95,

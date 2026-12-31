@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Estudar de Graça//PT-BR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20270107-311883888@cursos-gratuitos
+UID:20270107-824176659@cursos-gratuitos
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Último dia de inscrição: Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional
-DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em-cursos-gratuitos-de-qualificacao-profissional
-URL:https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em-cursos-gratuitos-de-qualificacao-profissional
+DESCRIPTION:Brasília. Inscreva-se até hoje. Confirme na página oficial: https://app.sedet.df.gov.br/acesso
+URL:https://app.sedet.df.gov.br/acesso
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT12H

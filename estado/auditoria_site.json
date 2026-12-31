@@ -2,11 +2,7 @@
  "data": "2026-12-31",
  "paginas": 7821,
  "cursos_abertos": 3766,
- "graves": {
-  "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
-   "C-cdfea7f3 Profissionaliza reabre inscrições para 90 vagas em → https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em"
-  ]
- },
+ "graves": {},
  "avisos": {
   "nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)": [
    "cursos.json"

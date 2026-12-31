@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T13:34",
+ "atualizado": "2026-12-31T13:49",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -539790,18 +539790,18 @@
    "id": "C-cdfea7f3",
    "titulo": "Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional",
    "entidade": "Agência Brasília (GDF) – notícias",
-   "url": "https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em-cursos-gratuitos-de-qualificacao-profissional",
+   "url": "https://app.sedet.df.gov.br/acesso",
    "pagina_propria": true,
    "local": "BR-DF",
    "modalidade": "presencial",
    "destino": {
-    "tipo": "curso",
+    "tipo": "acesso",
     "procurar": "",
     "conta": "",
     "frase": "",
     "nota": ""
    },
-   "fonte_url": "",
+   "fonte_url": "https://www.agenciabrasilia.df.gov.br/w/profissionaliza-reabre-inscricoes-para-90-vagas-em-cursos-gratuitos-de-qualificacao-profissional",
    "pais": "BR",
    "regiao": "Distrito Federal",
    "cidade": "Brasília",

@@ -4543,6 +4543,81 @@
 "titulo": "Artefatos artesanais para datas comemorativas",
 "ultimo": "2026-12-01"
 },
+"curso-artes-plasticas-fabrica-de-cultura-cidade-tiradentes-c-b144c6ff.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b144c6ff",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Artes Plásticas – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-artes-plasticas-fabrica-de-cultura-vila-curuca-c-3c203501.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3c203501",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Artes Plásticas – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-artes-visuais-fabrica-de-cultura-parque-belem-c-088d9a01.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-088d9a01",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Artes Visuais – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-artes-visuais-fabrica-de-cultura-santos-c-0a28ee21.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0a28ee21",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Artes Visuais – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-artes-visuais-fabrica-de-cultura-sao-bernardo-do-campo-c-3e227701.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3e227701",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Artes Visuais – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
 "curso-artesanato-bonecos-de-pano-c-107e499c.html": {
 "assunto": "Artesanato",
 "cidades": [
@@ -8455,6 +8530,21 @@
 "titulo": "Atualização No Tratamento de Feridas e Curativos",
 "ultimo": "2026-12-30"
 },
+"curso-audiovisual-fabrica-de-cultura-sao-bernardo-do-campo-c-8b4b869a.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8b4b869a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Audiovisual – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
 "curso-audiovisual-na-escola-c-1918c71e.html": {
 "assunto": "Design, fotografia e comunicação",
 "cidades": [],
@@ -9967,6 +10057,111 @@
 "tecnologia"
 ],
 "titulo": "AWS Generative AI Foundations – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-cidade-tiradentes-c-09a2832c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-09a2832c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-itaim-paulista-c-a0e18b1c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-a0e18b1c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-parque-belem-c-656a8ff1.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-656a8ff1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-santos-c-e8169a26.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e8169a26",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-sao-bernardo-do-campo-c-c577c5c2.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c577c5c2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-sapopemba-c-e1e094d8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e1e094d8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-bale-fabrica-de-cultura-vila-curuca-c-ce84a45c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ce84a45c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Balé – Fábrica de Cultura Vila Curuçá",
 "ultimo": "2026-12-31"
 },
 "curso-banana-colheita-e-comercializacao-c-f35f0fc2.html": {
@@ -11736,6 +11931,81 @@
 "titulo": "Bordado com Patchcolagem",
 "ultimo": "2026-12-31"
 },
+"curso-bordado-e-aderecos-fabrica-de-cultura-cidade-tiradentes-c-26e229f1.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-26e229f1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Bordado e Adereços – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-bordado-e-aderecos-fabrica-de-cultura-itaim-paulista-c-0194f297.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0194f297",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Bordado e Adereços – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-bordado-e-aderecos-fabrica-de-cultura-santos-c-33cda225.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-33cda225",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Bordado e Adereços – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-bordado-e-aderecos-fabrica-de-cultura-sapopemba-c-8a9314e5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8a9314e5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Bordado e Adereços – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-bordado-e-aderecos-fabrica-de-cultura-vila-curuca-c-2a66a4a4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2a66a4a4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Bordado e Adereços – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-bordado-livre-c-6918ff03.html": {
 "assunto": "Artesanato",
 "cidades": [
@@ -13484,6 +13754,111 @@
 "titulo": "Campanhas Políticas em Ambientes Digitais",
 "ultimo": "2026-11-25"
 },
+"curso-canto-coral-fabrica-de-cultura-cidade-tiradentes-c-54513523.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-54513523",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-itaim-paulista-c-e12c9bb6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e12c9bb6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-parque-belem-c-2cb9ad7a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2cb9ad7a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-santos-c-b5fb2288.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b5fb2288",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-sao-bernardo-do-campo-c-e5c8c76c.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e5c8c76c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-sapopemba-c-5451049d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-5451049d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-canto-coral-fabrica-de-cultura-vila-curuca-c-ecfb2df5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ecfb2df5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Canto Coral – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-canto-de-coral-para-pessoas-idosas-c-1236de73.html": {
 "assunto": "Música, artes e cultura",
 "cidades": [
@@ -13629,6 +14004,81 @@
 ],
 "titulo": "Capatazia na Bovinocultura – Prática em Saúde Animal",
 "ultimo": "2026-12-06"
+},
+"curso-capoeira-fabrica-de-cultura-cidade-tiradentes-c-fc540349.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fc540349",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Capoeira – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-capoeira-fabrica-de-cultura-itaim-paulista-c-6abcdf5a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-6abcdf5a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Capoeira – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-capoeira-fabrica-de-cultura-parque-belem-c-5c8133ef.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-5c8133ef",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Capoeira – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-capoeira-fabrica-de-cultura-sapopemba-c-3fd150cb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3fd150cb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Capoeira – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-capoeira-fabrica-de-cultura-vila-curuca-c-512ea95a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-512ea95a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Capoeira – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-captacao-de-recursos-descomplica-c-86f27800.html": {
 "assunto": "Finanças, contabilidade e crédito",
@@ -14092,6 +14542,36 @@
 "titulo": "Celular sem Medo (só para mulheres)",
 "ultimo": "2026-12-21"
 },
+"curso-ceramica-fabrica-de-cultura-itaim-paulista-c-baf34c46.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-baf34c46",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Cerâmica – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-ceramica-fabrica-de-cultura-sapopemba-c-34235c06.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-34235c06",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Cerâmica – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
 "curso-cercas-eletricas-c-bd73b6b2.html": {
 "assunto": "Agricultura e pecuária",
 "cidades": [
@@ -14421,6 +14901,126 @@
 ],
 "titulo": "Cineclubismo e educação: possibilidades do cinema no contexto escolar",
 "ultimo": "2026-12-18"
+},
+"curso-circo-fabrica-de-cultura-cidade-tiradentes-c-5fccb5f3.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-5fccb5f3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-itaim-paulista-c-42138933.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-42138933",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-parque-belem-c-1b1f5089.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1b1f5089",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-santos-c-94f937c5.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-94f937c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-sao-bernardo-do-campo-c-7ccdb824.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-7ccdb824",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-sapopemba-c-b02d9fd6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b02d9fd6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-de-cultura-vila-curuca-c-54934520.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-54934520",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-circo-fabrica-espetaculo-fabrica-de-cultura-parque-belem-c-34081dcb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-34081dcb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Circo (Fábrica Espetáculo) – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
 },
 "curso-clareamento-de-axilas-e-virilhas-c-188ba49f.html": {
 "assunto": "Beleza e estética",
@@ -18231,6 +18831,51 @@
 "titulo": "Contas do Dia a Dia - 5º ano",
 "ultimo": "2026-12-27"
 },
+"curso-contrabaixo-fabrica-de-cultura-itaim-paulista-c-61f8da63.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-61f8da63",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Contrabaixo – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-contrabaixo-fabrica-de-cultura-sapopemba-c-d789991e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d789991e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Contrabaixo – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-contrabaixo-fabrica-de-cultura-vila-curuca-c-0bb88de0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0bb88de0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Contrabaixo – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-contrata-mais-brasil-na-pratica-guia-para-o-mei-c-d1cdf480.html": {
 "assunto": "Empreendedorismo e pequenos negócios",
 "cidades": [],
@@ -20189,6 +20834,102 @@
 ],
 "titulo": "Criação de Games 2D – do zero ao jogo",
 "ultimo": "2026-12-16"
+},
+"curso-criacao-de-games-fabrica-de-cultura-cidade-tiradentes-c-08b84df9.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-08b84df9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-criacao-de-games-fabrica-de-cultura-parque-belem-c-e203a6f5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e203a6f5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-criacao-de-games-fabrica-de-cultura-santos-c-7648b491.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-7648b491",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-criacao-de-games-fabrica-de-cultura-sao-bernardo-do-campo-c-8590fa9c.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8590fa9c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-criacao-de-games-fabrica-de-cultura-sapopemba-c-0c5c935e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0c5c935e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-criacao-de-games-fabrica-de-cultura-vila-curuca-c-109fe108.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-109fe108",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Criação de Games – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-criacao-de-identidade-visual-e-manual-de-marca-40h-c-75357af5.html": {
 "cidades": [
@@ -23138,6 +23879,186 @@
 "titulo": "Dados, pesquisa e tendências: como fazer MKT inteligente",
 "ultimo": "2026-12-18"
 },
+"curso-danca-contemporanea-fabrica-de-cultura-santos-c-46fb4379.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-46fb4379",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança Contemporânea – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-danca-contemporanea-fabrica-de-cultura-sapopemba-c-79b7f088.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-79b7f088",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança Contemporânea – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-cidade-tiradentes-c-3675d830.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3675d830",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-itaim-paulista-c-0a0552af.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0a0552af",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-parque-belem-c-b43124e8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b43124e8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-santos-c-edf36319.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-edf36319",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-sao-bernardo-do-campo-c-acada0d9.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-acada0d9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-danca-de-salao-fabrica-de-cultura-sapopemba-c-476b8793.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-476b8793",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança de Salão – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-danca-e-expressao-fabrica-de-cultura-parque-belem-c-898cc826.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-898cc826",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança e Expressão – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-danca-teatro-fabrica-de-cultura-vila-curuca-c-2ee9e135.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2ee9e135",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Dança Teatro – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-dancas-brasileiras-fabrica-de-cultura-cidade-tiradentes-c-0f4f7522.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0f4f7522",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Danças Brasileiras – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-dancas-e-ritmos-fabrica-de-cultura-vila-curuca-c-7c31ec52.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-7c31ec52",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Danças e Ritmos – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-dashboards-com-google-looker-studio-c-713e268e.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
@@ -23879,6 +24800,66 @@
 "emprego"
 ],
 "titulo": "Desenho Arquitetônico",
+"ultimo": "2026-12-31"
+},
+"curso-desenho-e-pintura-fabrica-de-cultura-itaim-paulista-c-59c436be.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-59c436be",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Desenho e Pintura – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-desenho-e-pintura-fabrica-de-cultura-sapopemba-c-738ec8ea.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-738ec8ea",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Desenho e Pintura – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-desenho-e-pintura-fabrica-de-cultura-vila-curuca-c-f5e71eff.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f5e71eff",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Desenho e Pintura – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-desenho-e-quadrinhos-fabrica-de-cultura-sapopemba-c-38ed7989.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-38ed7989",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Desenho e Quadrinhos – Fábrica de Cultura Sapopemba",
 "ultimo": "2026-12-31"
 },
 "curso-desenho-tecnico-c-e42c5345.html": {
@@ -26936,6 +27917,118 @@
 "titulo": "Drones e Impressoras 3D: Operação e Manutenção",
 "ultimo": "2026-12-15"
 },
+"curso-drones-fabrica-de-cultura-cidade-tiradentes-c-c1a95d2a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c1a95d2a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-itaim-paulista-c-3b24f3c5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3b24f3c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-parque-belem-c-892a59d4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-892a59d4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-santos-c-1c08e0ed.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1c08e0ed",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-sao-bernardo-do-campo-c-f0291c0c.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f0291c0c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-sapopemba-c-bab57b3b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-bab57b3b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-drones-fabrica-de-cultura-vila-curuca-c-14e107f2.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-14e107f2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Drones – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-drones-na-agricultura-presencial-c-25346660.html": {
 "assunto": "Agricultura e pecuária",
 "cidades": [
@@ -29939,6 +31032,36 @@
 ],
 "titulo": "Engenharia de Prompts na Comunicação com IA",
 "ultimo": "2026-12-24"
+},
+"curso-ensaio-musicando-cordas-fabrica-de-cultura-sapopemba-c-06b51e53.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-06b51e53",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Ensaio Musicando Cordas – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-ensaio-musicando-sopros-fabrica-de-cultura-sapopemba-c-fb49e718.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fb49e718",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Ensaio Musicando Sopros – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
 },
 "curso-ensaios-fisico-quimicos-aplicados-a-insumos-farmaceuticos-c-0067d8cd.html": {
 "assunto": "Indústria e produção",
@@ -32998,6 +34121,118 @@
 "titulo": "Extraordinárias em Tech: A Importância das Mulheres na Tecnologia",
 "ultimo": "2026-11-28"
 },
+"curso-fabrica-de-games-fabrica-de-cultura-cidade-tiradentes-c-b2224866.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b2224866",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-itaim-paulista-c-8b0b2379.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8b0b2379",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-parque-belem-c-9c2ad3c7.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-9c2ad3c7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-santos-c-f57f2122.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f57f2122",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-sao-bernardo-do-campo-c-db7a511c.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-db7a511c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-sapopemba-c-9b279f4d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-9b279f4d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-fabrica-de-games-fabrica-de-cultura-vila-curuca-c-caaa42ee.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-caaa42ee",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Fábrica de Games – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-fabricacao-de-bolos-caseiros-c-9b97956a.html": {
 "cidades": [
 "Santa Bárbara d´Oeste"
@@ -35057,6 +36292,111 @@
 "titulo": "Forragicultura | Manejo de Espécies Forrageiras",
 "ultimo": "2026-12-15"
 },
+"curso-forro-fabrica-de-cultura-santos-c-b079a005.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b079a005",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Forró – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-cidade-tiradentes-c-26bd57db.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-26bd57db",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-itaim-paulista-c-2f6dda24.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2f6dda24",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-parque-belem-c-b0dbfe3f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b0dbfe3f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-santos-c-063dc312.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-063dc312",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-sapopemba-c-3a44a1d9.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3a44a1d9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-foto-e-video-fabrica-de-cultura-vila-curuca-c-e09a9a48.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e09a9a48",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Foto e Vídeo – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-fotografia-com-smartphone-c-03b5ff42.html": {
 "cidades": [
 "Belém"
@@ -35274,6 +36614,51 @@
 "emprego"
 ],
 "titulo": "Fotografia: Ensaio, Composição e Linguagem",
+"ultimo": "2026-12-31"
+},
+"curso-fotografia-fabrica-de-cultura-cidade-tiradentes-c-45548f2a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-45548f2a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Fotografia – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-fotografia-fabrica-de-cultura-parque-belem-c-07f9067f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-07f9067f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Fotografia – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-fotografia-fabrica-de-cultura-sapopemba-c-bc0bb052.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-bc0bb052",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Fotografia – Fábrica de Cultura Sapopemba",
 "ultimo": "2026-12-31"
 },
 "curso-fotografia-fine-art-c-6ae21e35.html": {
@@ -38647,6 +40032,51 @@
 "titulo": "Governo do Paraná lança catálogo com 154 cursos online gratuitos e de curta duração",
 "ultimo": "2026-12-23"
 },
+"curso-graffiti-fabrica-de-cultura-itaim-paulista-c-2a500b26.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2a500b26",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Graffiti – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-graffiti-fabrica-de-cultura-parque-belem-c-d98d8fca.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d98d8fca",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Graffiti – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-graffiti-fabrica-de-cultura-vila-curuca-c-2e3ab7d4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2e3ab7d4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Graffiti – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-gramatica-basica-do-ingles-c-6f51cda0.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -38832,6 +40262,51 @@
 "emprego"
 ],
 "titulo": "Guindauto-Munck",
+"ultimo": "2026-12-31"
+},
+"curso-guitarra-fabrica-de-cultura-cidade-tiradentes-c-bc636066.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-bc636066",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Guitarra – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-guitarra-fabrica-de-cultura-parque-belem-c-66eb7c93.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-66eb7c93",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Guitarra – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-guitarra-fabrica-de-cultura-sapopemba-c-1f9593f4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1f9593f4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Guitarra – Fábrica de Cultura Sapopemba",
 "ultimo": "2026-12-31"
 },
 "curso-habilidades-de-relacionamento-c-a9df2804.html": {
@@ -40958,6 +42433,21 @@
 "titulo": "Informática Básica - Excel intermediário",
 "ultimo": "2026-12-31"
 },
+"curso-informatica-basica-fabrica-de-cultura-vila-curuca-c-c578a41f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c578a41f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática básica – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-informatica-basica-gestao-rural-c-1951c0c7.html": {
 "assunto": "Informática básica e escritório digital",
 "cidades": [
@@ -41208,6 +42698,96 @@
 "emprego"
 ],
 "titulo": "Informática Essencial: Windows e Office",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-cidade-tiradentes-c-5ada814d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-5ada814d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-itaim-paulista-c-08cead70.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-08cead70",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-parque-belem-c-5728f4f3.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-5728f4f3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-sao-bernardo-do-campo-c-1977a342.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1977a342",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-sapopemba-c-4ce99631.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-4ce99631",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-informatica-fabrica-de-cultura-vila-curuca-c-2fc5d369.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2fc5d369",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital"
+],
+"titulo": "Informática – Fábrica de Cultura Vila Curuçá",
 "ultimo": "2026-12-31"
 },
 "curso-informatica-fundamental-office-mobile-programa-trajetorias-2-c-80a94d7c.html": {
@@ -45742,6 +47322,21 @@
 "titulo": "JavaScript (básico)",
 "ultimo": "2026-11-28"
 },
+"curso-jazz-contemporaneo-fabrica-de-cultura-santos-c-6991733e.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-6991733e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Jazz Contemporâneo – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
 "curso-jogo-teatral-c-e0f94221.html": {
 "cidades": [],
 "desde": "2026-12-21",
@@ -45972,6 +47567,118 @@
 ],
 "titulo": "Kanban e Ferramentas Ágeis de Gestão de Projetos",
 "ultimo": "2026-11-25"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-cidade-tirad-c-2003b4c6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2003b4c6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-itaim-paulis-c-36f2d541.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-36f2d541",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-parque-belem-c-a092d5e8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-a092d5e8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-santos-c-95da5d8e.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-95da5d8e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-sao-bernardo-c-34ed0aa9.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-34ed0aa9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-sapopemba-c-272094da.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-272094da",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-laboratorio-de-criacao-maker-fabrica-de-cultura-vila-curuca-c-e953ad1e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e953ad1e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-laranja-inspecao-de-pragas-e-doencas-c-d98d9914.html": {
 "cidades": [],
@@ -46530,6 +48237,81 @@
 ],
 "titulo": "Libras",
 "ultimo": "2026-12-18"
+},
+"curso-libras-fabrica-de-cultura-cidade-tiradentes-c-64e2116e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-64e2116e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Libras – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-libras-fabrica-de-cultura-itaim-paulista-c-d792eab8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d792eab8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Libras – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-libras-fabrica-de-cultura-sao-bernardo-do-campo-c-022bf43a.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-022bf43a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Libras – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-libras-fabrica-de-cultura-sapopemba-c-f06b9dc4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f06b9dc4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Libras – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-libras-fabrica-de-cultura-vila-curuca-c-2bd18b59.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2bd18b59",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"linguas"
+],
+"titulo": "Libras – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-libras-intermediario-c-3c8678f9.html": {
 "cidades": [
@@ -49777,6 +51559,36 @@
 ],
 "titulo": "Marcenaria Hobby",
 "ultimo": "2026-12-14"
+},
+"curso-marcenaria-maker-fabrica-de-cultura-cidade-tiradentes-c-1ddde549.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1ddde549",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Marcenaria Maker – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-marcenaria-maker-fabrica-de-cultura-santos-c-61077165.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-61077165",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Marcenaria Maker – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
 },
 "curso-marceneiro-c-36b5e61e.html": {
 "assunto": "Indústria e produção",
@@ -53077,6 +54889,111 @@
 ],
 "titulo": "Moda e Práticas Sustentáveis",
 "ultimo": "2026-12-01"
+},
+"curso-moda-e-textil-fabrica-de-cultura-sao-bernardo-do-campo-c-2ef6c8f6.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2ef6c8f6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda e Têxtil – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-cidade-tiradentes-c-997eb9e7.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-997eb9e7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-itaim-paulista-c-130a83b0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-130a83b0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-parque-belem-c-6e31a5cb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-6e31a5cb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-santos-c-89c6ce4a.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-89c6ce4a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-sapopemba-c-66d7c34d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-66d7c34d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-moda-fabrica-de-cultura-vila-curuca-c-ba92da25.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ba92da25",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Moda – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-moda-infantil-c-d4745ff9.html": {
 "assunto": "Costura e moda",
@@ -58425,6 +60342,21 @@
 "titulo": "Origens e Conceito Geral do OKR",
 "ultimo": "2026-11-25"
 },
+"curso-orquestra-de-violoes-fabrica-de-cultura-sapopemba-c-564d21b6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-564d21b6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Orquestra de Violões – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
 "curso-orquidea-c-cede0be0.html": {
 "cidades": [
 "Sao Jose do Rio Preto"
@@ -58804,6 +60736,36 @@
 ],
 "titulo": "Paisagismo: técnicas e projetos",
 "ultimo": "2026-12-01"
+},
+"curso-palhacaria-fabrica-de-cultura-parque-belem-c-519bb33f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-519bb33f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Palhaçaria – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-pandeiro-tamborim-e-cuica-fabrica-de-cultura-sapopemba-c-487b5e82.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-487b5e82",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Pandeiro, Tamborim e Cuíca – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
 },
 "curso-panificacao-basica-producao-de-paes-e-rotinas-de-padaria-c-6944925d.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -59522,6 +61484,81 @@
 ],
 "titulo": "Pequenos Negócios com IA | Empreendendo com Inteligência Artificial",
 "ultimo": "2026-11-24"
+},
+"curso-percussao-e-bateria-fabrica-de-cultura-cidade-tiradentes-c-cd8cc63d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-cd8cc63d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Percussão e Bateria – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-percussao-e-bateria-fabrica-de-cultura-vila-curuca-c-b561d677.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b561d677",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Percussão e Bateria – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-percussao-fabrica-de-cultura-itaim-paulista-c-ee227372.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ee227372",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Percussão – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-percussao-fabrica-de-cultura-santos-c-145d68e5.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-145d68e5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Percussão – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-percussao-fabrica-de-cultura-sapopemba-c-b5c7e8d9.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b5c7e8d9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Percussão – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
 },
 "curso-perfil-ayurvedico-doshas-c-fac063af.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -61695,6 +63732,66 @@
 ],
 "titulo": "Pranayamas: técnicas de respiração",
 "ultimo": "2026-12-08"
+},
+"curso-pratica-de-banda-fabrica-de-cultura-itaim-paulista-c-b04139e8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b04139e8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Prática de Banda – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-pratica-de-banda-fabrica-de-cultura-sao-bernardo-do-campo-c-352cf4c4.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-352cf4c4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Prática de Banda – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-pratica-de-banda-fabrica-de-cultura-vila-curuca-c-7b0d8e11.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-7b0d8e11",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Prática de Banda – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-pratica-de-conjunto-sopro-metais-fabrica-de-cultura-parque-b-c-22fd7b07.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-22fd7b07",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Prática de Conjunto: Sopro Metais – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
 },
 "curso-pratica-de-locucao-de-radio-c-ff55067a.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -65346,6 +67443,51 @@
 "emprego"
 ],
 "titulo": "Produção Musical",
+"ultimo": "2026-12-31"
+},
+"curso-producao-musical-fabrica-de-cultura-itaim-paulista-c-bae7254e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-bae7254e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Produção Musical – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-producao-musical-fabrica-de-cultura-sao-bernardo-do-campo-c-097c6e34.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-097c6e34",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Produção Musical – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-producao-musical-fabrica-de-cultura-sapopemba-c-73140955.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-73140955",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Produção Musical – Fábrica de Cultura Sapopemba",
 "ultimo": "2026-12-31"
 },
 "curso-producao-na-suinocultura-c-84e7dffc.html": {
@@ -69075,6 +71217,38 @@
 "titulo": "RH Ágil: inovação para a gestão estratégica de pessoas",
 "ultimo": "2026-12-31"
 },
+"curso-robotica-e-drones-fabrica-de-cultura-santos-c-b67f43b9.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b67f43b9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica e Drones – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-e-maker-fabrica-de-cultura-parque-belem-c-1050a5fd.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1050a5fd",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica e Maker – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
 "curso-robotica-educacional-com-lego-c-d5415097.html": {
 "assunto": "Eletrônica e automação",
 "cidades": [
@@ -69091,6 +71265,118 @@
 ],
 "titulo": "Robótica Educacional com LEGO",
 "ultimo": "2026-11-24"
+},
+"curso-robotica-fabrica-de-cultura-cidade-tiradentes-c-ffa1a533.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ffa1a533",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-itaim-paulista-c-9a12667e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-9a12667e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-parque-belem-c-38a24eb3.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-38a24eb3",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-santos-c-fdc2eb38.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fdc2eb38",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-sao-bernardo-do-campo-c-b96224f8.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b96224f8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-sapopemba-c-d147dad0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d147dad0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-robotica-fabrica-de-cultura-vila-curuca-c-8691ad3e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8691ad3e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Robótica – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-rocadeira-operacao-e-manutencao-c-51ace008.html": {
 "assunto": "Agricultura e pecuária",
@@ -72341,6 +74627,96 @@
 "titulo": "Sommelier: vinhos",
 "ultimo": "2026-12-31"
 },
+"curso-sopro-madeiras-fabrica-de-cultura-itaim-paulista-c-70f6390d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-70f6390d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Madeiras – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-sopro-madeiras-fabrica-de-cultura-sapopemba-c-30eff6e5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-30eff6e5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Madeiras – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-sopro-metais-fabrica-de-cultura-cidade-tiradentes-c-f9b87278.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f9b87278",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Metais – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-sopro-metais-fabrica-de-cultura-itaim-paulista-c-f5bc59a6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f5bc59a6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Metais – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-sopro-metais-fabrica-de-cultura-santos-c-e43f7474.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e43f7474",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Metais – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-sopro-metais-fabrica-de-cultura-sapopemba-c-d789cd15.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d789cd15",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Sopro Metais – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
 "curso-spa-dos-pes-c-34532e9f.html": {
 "assunto": "Beleza e estética",
 "cidades": [
@@ -72502,6 +74878,111 @@
 "emprego"
 ],
 "titulo": "Storytelling para Marcas e Produtos",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-cidade-tiradentes-c-45aec1cd.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-45aec1cd",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-itaim-paulista-c-c2a1805b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c2a1805b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-parque-belem-c-d69674c6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-d69674c6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-santos-c-e99819a0.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e99819a0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-sao-bernardo-do-campo-c-c917ab8c.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c917ab8c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-sapopemba-c-555cd067.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-555cd067",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-street-dance-fabrica-de-cultura-vila-curuca-c-c6248c53.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-c6248c53",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Street Dance – Fábrica de Cultura Vila Curuçá",
 "ultimo": "2026-12-31"
 },
 "curso-styling-de-moda-para-midias-digitais-c-a87eeb5f.html": {
@@ -72752,6 +75233,186 @@
 "titulo": "Tanque Escavado",
 "ultimo": "2026-12-31"
 },
+"curso-teatro-fabrica-de-cultura-cidade-tiradentes-c-ff340ef0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ff340ef0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-de-cultura-itaim-paulista-c-2b853a7a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-2b853a7a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-de-cultura-parque-belem-c-b547159c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b547159c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-de-cultura-sao-bernardo-do-campo-c-de388b91.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-de388b91",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-de-cultura-sapopemba-c-165bff7a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-165bff7a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-de-cultura-vila-curuca-c-04925ae1.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-04925ae1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-cidade-tiradent-c-6cad10f5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-6cad10f5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-itaim-paulista-c-9c81300d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-9c81300d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-santos-c-8e23b944.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8e23b944",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-sao-bernardo-do-c-3a8ea2c6.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-3a8ea2c6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-sapopemba-c-8ad73b7b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8ad73b7b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-teatro-fabrica-espetaculo-fabrica-de-cultura-vila-curuca-c-1cecffca.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1cecffca",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-teatro-musical-c-83f17551.html": {
 "cidades": [
 "São Paulo"
@@ -72820,6 +75481,81 @@
 ],
 "titulo": "Tecelagem com Lã Crua",
 "ultimo": "2026-12-30"
+},
+"curso-teclado-fabrica-de-cultura-cidade-tiradentes-c-b88602c5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b88602c5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teclado – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-teclado-fabrica-de-cultura-itaim-paulista-c-dacfe0a1.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-dacfe0a1",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teclado – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-teclado-fabrica-de-cultura-parque-belem-c-1ac8d6fa.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1ac8d6fa",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teclado – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-teclado-fabrica-de-cultura-sapopemba-c-8321537f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-8321537f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teclado – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-teclado-fabrica-de-cultura-vila-curuca-c-f81258fb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f81258fb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Teclado – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-tecnica-all-scissor-para-barbearia-c-8a59378a.html": {
 "assunto": "Beleza e estética",
@@ -86183,6 +88919,21 @@
 "titulo": "Tranças",
 "ultimo": "2026-11-27"
 },
+"curso-trancas-e-penteados-afros-fabrica-de-cultura-vila-curuca-c-6bc7de1c.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-6bc7de1c",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Tranças e Penteados Afros – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
 "curso-trancas-e-penteados-c-c8a07851.html": {
 "assunto": "Beleza e estética",
 "cidades": [
@@ -87741,6 +90492,276 @@
 "titulo": "Vigilância Malacológica para o Controle da Esquistossomose",
 "ultimo": "2026-12-18"
 },
+"curso-violao-fabrica-de-cultura-cidade-tiradentes-c-915920d2.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-915920d2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-itaim-paulista-c-e44f0bd2.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e44f0bd2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-parque-belem-c-ee2580a0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ee2580a0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-santos-c-54c2a240.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-54c2a240",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-sao-bernardo-do-campo-c-f23ecdd6.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-f23ecdd6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-sapopemba-c-fb3888d8.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fb3888d8",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-violao-fabrica-de-cultura-vila-curuca-c-bf757bf0.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-bf757bf0",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violão – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-cidade-tiradentes-c-e13cf1f4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-e13cf1f4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-itaim-paulista-c-fddcf1d5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fddcf1d5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-parque-belem-c-a7802c86.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-a7802c86",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-santos-c-19e882e5.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-19e882e5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Santos",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-sao-bernardo-do-campo-c-806c845b.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-806c845b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-sapopemba-c-1ca705d4.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1ca705d4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-violino-e-viola-fabrica-de-cultura-vila-curuca-c-7aef0aad.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-7aef0aad",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violino e Viola – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
+},
+"curso-violoncelo-fabrica-de-cultura-cidade-tiradentes-c-fdde4ddb.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-fdde4ddb",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violoncelo – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-violoncelo-fabrica-de-cultura-itaim-paulista-c-0f66fd9a.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0f66fd9a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violoncelo – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-violoncelo-fabrica-de-cultura-sao-bernardo-do-campo-c-b0929793.html": {
+"cidades": [
+"São Bernardo do Campo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-b0929793",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violoncelo – Fábrica de Cultura São Bernardo do Campo",
+"ultimo": "2026-12-31"
+},
+"curso-violoncelo-fabrica-de-cultura-sapopemba-c-40e8bd77.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-40e8bd77",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Violoncelo – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
 "curso-visagismo-c-49470432.html": {
 "assunto": "Beleza e estética",
 "cidades": [
@@ -88100,6 +91121,71 @@
 ],
 "titulo": "Workshop: Preparo de Massas e Molhos",
 "ultimo": "2026-12-03"
+},
+"curso-xadrez-fabrica-de-cultura-cidade-tiradentes-c-190286a6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-190286a6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [],
+"titulo": "Xadrez – Fábrica de Cultura Cidade Tiradentes",
+"ultimo": "2026-12-31"
+},
+"curso-xadrez-fabrica-de-cultura-itaim-paulista-c-ddb0b0cc.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-ddb0b0cc",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [],
+"titulo": "Xadrez – Fábrica de Cultura Itaim Paulista",
+"ultimo": "2026-12-31"
+},
+"curso-xadrez-fabrica-de-cultura-parque-belem-c-1565554b.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-1565554b",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [],
+"titulo": "Xadrez – Fábrica de Cultura Parque Belém",
+"ultimo": "2026-12-31"
+},
+"curso-xadrez-fabrica-de-cultura-sapopemba-c-a33e6559.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-a33e6559",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [],
+"titulo": "Xadrez – Fábrica de Cultura Sapopemba",
+"ultimo": "2026-12-31"
+},
+"curso-xadrez-fabrica-de-cultura-vila-curuca-c-0e2199f9.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2026-12-31",
+"entidade": "Fábricas de Cultura (Governo do Estado de São Paulo)",
+"id": "C-0e2199f9",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [],
+"titulo": "Xadrez – Fábrica de Cultura Vila Curuçá",
+"ultimo": "2026-12-31"
 },
 "curso-yellow-belt-em-lean-seis-sigma-c-f294330c.html": {
 "cidades": [

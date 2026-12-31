@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-2036424400@cursos-gratuitos
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Último dia de inscrição: Violoncelo – Fábrica de Cultura Cidade Tiradentes
+DESCRIPTION:FC Cid Tiradentes\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://fabricadecultura.org.br/matriculas-online-1-semestre-2027-tiradentes#violoncelo-1
+URL:https://fabricadecultura.org.br/matriculas-online-1-semestre-2027-tiradentes#violoncelo-1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Violoncelo – Fábrica de Cultura Cidade Tiradentes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -212,7 +212,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (13)
+### Passos à mão (auditorias, conversões) (15)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -222,9 +222,11 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `chatgpt_certificado.py` | à mão (`verificar.yml`) |  | Rodada do ChatGPT (assinatura do responsável): o CERTIFICADO dos cursos, uma pergunta por entidade (25/11/2026). |
 | `chatgpt_eja.py` | à mão (`verificar.yml`) |  | Rodada do ChatGPT (assinatura do responsável): matrícula na EJA das redes estaduais, um estado por pergunta (25/11/2026; pedido do responsável: EJA na varredura dos… |
 | `consultar_gpt.py` | à mão (`verificar.yml`) |  | O GPT (OpenAI) como auditor das informações duvidosas do site. |
+| `florestan_2027_1.py` | à mão (`verificar.yml`) |  | Fundação Florestan Fernandes (Diadema): completar os 37 cursos do 1.º ciclo de 2027 com o Edital n.º 01/2027 (31/12/2026). |
 | `gerar_icones.py` | à mão, quando um ícone do site mudar (mantido pelo responsável, 25/12/2026) |  | Gera o bloco de ícones do site/estilo.css (máscaras SVG em data URI, 19/12/2026). Uso: python3 scripts/gerar_icones.py > bloco.css e troque o bloco entre «Ícones» e… |
 | `gpt_certificado.py` | à mão (`verificar.yml`) |  | Pergunta ao GPT (22/11/2026), uma por entidade: há uma página OFICIAL que diga, com todas as letras, que o certificado dos cursos online desta entidade é gratuito (ou… |
 | `gpt_sebrae.py` | à mão (`verificar.yml`) |  | Pergunta única ao GPT (22/11/2026): há alguma página OFICIAL do Sebrae que diga, com todas as letras, que os cursos online da loja (os que a página chama só de “Curso… |
+| `ifnmg_acredita_moc.py` | à mão (`verificar.yml`) |  | IFNMG, Programa Acredita no Primeiro Passo, Montes Claros (MG): três cursos FIC gratuitos para quem está no CadÚnico (31/12/2026). |
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 | `reler_certificado.py` | à mão (`verificar.yml`) |  | Relê a página de cada curso sem certificado informado, à procura da frase que diz que o CERTIFICADO é gratuito (regra M37, item 5; decisão do responsável, 24/12/2026:… |

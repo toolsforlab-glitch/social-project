@@ -451,8 +451,8 @@
    "titulo": "Diadema: edital do 1.º ciclo de 2027 da Fundação Florestan Fernandes (37 cursos)",
    "tarefa": "Abrir https://florestan.org.br/ no Chrome e ler o edital do 1.º ciclo de 2027 (inscrições de 4 a 24/01, matrícula presencial de 27/01 a 02/02 por ordem de chegada, aulas a 16/02). Completar os 37 cursos criados a 16/12/2026 (Entidade «Fundação Florestan Fernandes (Prefeitura de Diadema)») com dias, horário, turno, vagas, dia da matrícula e documentos pedidos; corrigir o que o edital mudar e ver se o certificado é gratuito.",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-16: cursos criados com a notícia da Prefeitura de Diadema (15/12/2026) e as páginas do site da Fundação."
+   "feito": "2026-12-31",
+   "notas": "2026-12-16: cursos criados com a notícia da Prefeitura de Diadema (15/12/2026) e as páginas do site da Fundação. 2026-12-31: adiantado (T40). Edital 01/2027 da Fundação lido no Chrome (61 páginas; cópia em estado/florestan_edital_01_2027.txt) e o passo florestan_2027_1.py completou os 37 cursos: turmas, horários, vagas, turno, idade, escolaridade, documentos, dia e hora da matrícula de cada curso e «Dá certificado». Inscrições on-line de 04/01 (10h) a 24/01/2027; matrícula por ordem de chegada de 27/01 a 02/02. As turmas que começam a 19/04 têm outra inscrição (12/03 a 04/04/2027): ficaram para março (item novo de 12/03)."
   },
   {
    "data": "2027-01-04",
@@ -517,7 +517,7 @@
    "tarefa": "(1) UFMG Campus Montes Claros (ICA, PRO-ICA): curso gratuito de Libras para a comunidade em 2027, pré-inscrição aberta, visto só em jornal (https://webterra.com.br/2026/12/09/ufmg-montes-claros-abre-inscricoes-para-curso-gratuito-de-libras-com-inicio-em-2027/); procurar a notícia oficial em https://www.ufmg.br/montesclaros/noticias/. (2) IFNMG: ver em https://portal.ifnmg.edu.br/programas-e-projetos-ceadi/programa-acredita-no-primeiro-passo e em https://fadetec.org.br/editais-2026/ se abriram editais de alunos para Cuidador de Idosos, Cuidador Infantil e Eletricista Fotovoltaico («A definir» a 18/12/2026) ou turmas novas de Pedreiro e Ar-Condicionado.",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: criado pela tarefa diária."
+   "notas": "2026-12-18: criado pela tarefa diária. 2026-12-31: IFNMG feito: 3 cursos do Acredita no Primeiro Passo publicados pelo passo ifnmg_acredita_moc.py (C-acae74b7 Eletricista Instalador Predial e Fotovoltaico, até 01/02/2027; C-e2cd359e Mecânico de Manutenção de Ar-Condicionado e C-02be9356 Pedreiro de Alvenaria, vagas que sobraram, até 04/01/2027). Falta a Libras da UFMG: a notícia oficial (ufmg.br/montesclaros, 04/12/2026, «O som das mãos») fala de pré-inscrição por formulário Google, módulos só com 8 pessoas ou mais e confirmação no início de fevereiro, sem vagas nem prazo: ver a 05/01 se há página ou formulário com prazo; se não, entra em Rever (E7)."
   },
   {
    "data": "2027-01-05",
@@ -531,7 +531,8 @@
    "titulo": "EJA Bahia 2027",
    "tarefa": "Procurar no site da SEC Bahia (ba.gov.br/educacao) o calendário de matrícula de 2027 para alunos novos, com frase oficial sobre a EJA. Se houver, criar o curso de EJA em «Terminar a escola» no formato dos de PE/AL/CE/RN e marcar a pendência «EJA – Bahia» como tratada (nota). Se não houver, adiar este item uma semana.",
    "precisa_do_responsavel": false,
-   "feito": ""
+   "feito": "",
+   "notas": "2026-12-31: a notícia oficial de 29/12/2026 (ba.gov.br/educacao) dá o calendário da matrícula de 2027 na rede estadual (11 a 19/01, on-line em ba.gov.br; nova matrícula do Fundamental a 15/01 e do Médio a 18/01), mas não diz se vale para a EJA. A página da EJA do estado manda ir à escola (EJA Médio a partir de 18 anos, Fundamental a partir de 15). A portaria de matrícula de 2027 em PDF ainda não foi achada. Manter para 06/01: procurar a portaria e a frase que inclui a EJA."
   },
   {
    "data": "2027-01-07",
@@ -910,6 +911,14 @@
    "precisa_do_responsavel": false,
    "feito": "",
    "notas": "2026-12-31: criado numa conversa."
+  },
+  {
+   "data": "2027-03-12",
+   "titulo": "Diadema: inscrições das turmas da Fundação Florestan Fernandes que começam a 19/04/2027",
+   "tarefa": "O Edital 01/2027 (Anexo II) tem turmas que começam a 19/04/2027 com inscrição própria de 12/03 a 04/04/2027. No dia da abertura, juntar essas turmas à descrição dos cursos da Fundação (scripts/florestan_2027_1.py, dados em estado/florestan_edital_01_2027.txt) e conferir as datas na página da Fundação.",
+   "feito": "",
+   "notas": "2026-12-31: criado ao completar os 37 cursos do 1.º ciclo.",
+   "precisa_do_responsavel": false
   }
  ]
 }

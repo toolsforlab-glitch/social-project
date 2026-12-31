@@ -13532,6 +13532,22 @@
 "titulo": "Canva",
 "ultimo": "2026-12-31"
 },
+"curso-canva-e-capcut-cursos-de-ferias-da-secti-c-4649bf53.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-31",
+"entidade": "Prefeitura de Campina Grande – Secretaria de Ciência, Tecnologia e Inovação (SECTI), Lan House Social",
+"id": "C-4649bf53",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Canva e CapCut (Cursos de Férias da SECTI)",
+"ultimo": "2026-12-31"
+},
 "curso-canva-e-capcut-norte-mds-c-2d1a2f62.html": {
 "cidades": [
 "Teresina"
@@ -35070,6 +35086,22 @@
 "titulo": "Fotografia: composição e linguagem",
 "ultimo": "2026-12-30"
 },
+"curso-fotografia-cursos-de-ferias-da-secti-c-ab1017ac.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-31",
+"entidade": "Prefeitura de Campina Grande – Secretaria de Ciência, Tecnologia e Inovação (SECTI), Lan House Social",
+"id": "C-ab1017ac",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Fotografia (Cursos de Férias da SECTI)",
+"ultimo": "2026-12-31"
+},
 "curso-fotografia-de-arquitetura-paisagem-e-interiores-c-b1486bba.html": {
 "assunto": "Design, fotografia e comunicação",
 "cidades": [
@@ -43415,6 +43447,22 @@
 "titulo": "Inteligência Artificial: conceitos e práticas",
 "ultimo": "2026-12-30"
 },
+"curso-inteligencia-artificial-cursos-de-ferias-da-secti-c-7d5423d3.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-31",
+"entidade": "Prefeitura de Campina Grande – Secretaria de Ciência, Tecnologia e Inovação (SECTI), Lan House Social",
+"id": "C-7d5423d3",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Inteligência Artificial (Cursos de Férias da SECTI)",
+"ultimo": "2026-12-31"
+},
 "curso-inteligencia-artificial-e-regulacao-c-5b281e89.html": {
 "cidades": [],
 "desde": "2026-12-18",
@@ -46186,6 +46234,22 @@
 ],
 "titulo": "Letramento Digital com IA",
 "ultimo": "2026-11-24"
+},
+"curso-letramento-digital-cursos-de-ferias-da-secti-c-efe7aa55.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-31",
+"entidade": "Prefeitura de Campina Grande – Secretaria de Ciência, Tecnologia e Inovação (SECTI), Lan House Social",
+"id": "C-efe7aa55",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"digital",
+"emprego"
+],
+"titulo": "Letramento Digital (Cursos de Férias da SECTI)",
+"ultimo": "2026-12-31"
 },
 "curso-letramento-em-ia-c-5bff2f41.html": {
 "assunto": "Programação, dados e sistemas",
@@ -66954,6 +67018,22 @@
 ],
 "titulo": "Python Básico",
 "ultimo": "2026-11-28"
+},
+"curso-python-cursos-de-ferias-da-secti-c-0eb086cc.html": {
+"cidades": [
+"Campina Grande"
+],
+"desde": "2026-12-31",
+"entidade": "Prefeitura de Campina Grande – Secretaria de Ciência, Tecnologia e Inovação (SECTI), Lan House Social",
+"id": "C-0eb086cc",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao",
+"emprego"
+],
+"titulo": "Python (Cursos de Férias da SECTI)",
+"ultimo": "2026-12-31"
 },
 "curso-python-i-fundamentos-c-d9009164.html": {
 "assunto": "Programação, dados e sistemas",

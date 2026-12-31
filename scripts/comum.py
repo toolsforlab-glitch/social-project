@@ -3,6 +3,7 @@ import datetime
 import json
 import os
 import re
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -78,6 +79,64 @@ class ErroClaude(Exception):
     pass
 
 
+# Trava de gasto por rodada (pedido do responsável, 31/12/2026): soma o custo estimado de todas as respostas da API
+# na mesma rodada (todos os passos do mesmo job do GitHub, pelo arquivo em RUNNER_TEMP) e, ao passar do teto, não
+# chama mais a API nessa rodada. O teto vem de CLAUDE_TETO_RODADA (US$), definido em cada rotina; sem ele, US$ 3.
+# O último passo de cada rotina lê o arquivo de aviso e faz a rodada falhar, o que manda e-mail ao responsável.
+TETO_PADRAO = 3.0
+
+
+def _pasta_gasto():
+    return os.environ.get("RUNNER_TEMP") or tempfile.gettempdir()
+
+
+def _arquivo_gasto():
+    rodada = os.environ.get("GITHUB_RUN_ID") or "local-" + datetime.date.today().isoformat()
+    return os.path.join(_pasta_gasto(), f"gasto-claude-{rodada}.json")
+
+
+def teto_rodada():
+    try:
+        return float(os.environ.get("CLAUDE_TETO_RODADA") or TETO_PADRAO)
+    except ValueError:
+        return TETO_PADRAO
+
+
+def gasto_rodada():
+    try:
+        with open(_arquivo_gasto(), encoding="utf-8") as f:
+            return float(json.load(f).get("usd", 0))
+    except (OSError, ValueError, AttributeError):
+        return 0.0
+
+
+def _somar_gasto(usd):
+    total = gasto_rodada() + usd
+    try:
+        with open(_arquivo_gasto(), "w", encoding="utf-8") as f:
+            json.dump({"usd": round(total, 4), "teto": teto_rodada()}, f)
+    except OSError:
+        pass
+    return total
+
+
+def _conferir_teto():
+    gasto, teto = gasto_rodada(), teto_rodada()
+    if gasto < teto:
+        return
+    msg = (f"Teto de gasto da IA nesta rodada atingido: cerca de US$ {gasto:.2f} (teto US$ {teto:.2f}). "
+           "A rodada não chama mais a API; ver o que gastou tanto antes de subir o teto.")
+    aviso = os.path.join(_pasta_gasto(), "teto-claude-atingido")
+    if not os.path.exists(aviso):
+        print("::error::" + msg)
+        try:
+            with open(aviso, "w", encoding="utf-8") as f:
+                f.write(msg)
+        except OSError:
+            pass
+    raise ErroClaude(msg)
+
+
 def _post_claude(corpo, tentativas=5):
     chave = os.environ.get("ANTHROPIC_API_KEY", "").strip()
     if not chave:
@@ -87,9 +146,14 @@ def _post_claude(corpo, tentativas=5):
     for n in range(tentativas):
         req = urllib.request.Request(URL_ANTHROPIC, data=dados, method="POST", headers={
             "x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        _conferir_teto()
         try:
             with urllib.request.urlopen(req, timeout=240) as r:
-                return json.loads(r.read().decode("utf-8"))
+                resp = json.loads(r.read().decode("utf-8"))
+            uso = resp.get("usage") or {}
+            pesquisas = (uso.get("server_tool_use") or {}).get("web_search_requests") or 0
+            _somar_gasto(custo_de_resposta(uso, corpo.get("model", "")) + pesquisas * 10 / 1000)
+            return resp
         except urllib.error.HTTPError as e:
             texto = e.read().decode("utf-8", "replace")[:500]
             if e.code in (429, 500, 502, 503, 529) and n < tentativas - 1:

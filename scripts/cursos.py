@@ -248,8 +248,11 @@ def _marcas(entidade):
 # As mensais correm em metade das corridas quinzenais (metade fixa pelo nome da pesquisa), ou seja, uma vez por mês.
 # Uma pesquisa mensal que volte a trazer cursos passa sozinha a quinzenal.
 RENDIMENTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estado", "pesquisas_rendimento.json")
+# 31/12/2026 (corte de gasto aprovado pelo responsável): as 27 pesquisas «igrejas-ongs» foram desligadas na aba
+# «Pesquisas de cursos» (85 corridas de 24/11 a 28/12, 1 curso achado); «concursos» (pedido de 23/12, só uma corrida até
+# agora, nenhum curso) passa a mensal até a revisão de 29/01/2027.
 BAIXO_RENDIMENTO = ("pcd", "idades", "igrejas-ongs", "publicos-prioritarios", "mulheres", "lgbtqia", "igualdade-racial",
-                    "sistema-s", "interior", "ifce-universidades")
+                    "sistema-s", "interior", "ifce-universidades", "concursos")
 
 
 def ler_rendimento():

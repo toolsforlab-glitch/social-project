@@ -42,6 +42,7 @@ jobs:
     timeout-minutes: 150  # 15/12/2026: subiu de 120 com os passos de vigia e notícias mais longos; 25/11/2026: com as fontes novas do Norte a rotina passou dos 25 minutos e foi cancelada; 29/11/2026: com os leitores do Senar (PR, MG, RS e SP) passou dos 55 e foi cancelada antes de publicar o site; 4/12/2026: a 3/12 durou 88 minutos e a 4/12 85, perto dos 90
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_TETO_RODADA: "3"  # US$ por rodada; ver comum.py (trava de gasto, 31/12/2026)
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
       FOLHA_ID: ${{ secrets.FOLHA_ID }}
       PYTHONUNBUFFERED: "1"
@@ -393,6 +394,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs estado
           git diff --cached --quiet || (git commit -q -m "Notícias e site $(date -u +%F)" && bash scripts/enviar.sh)
+      - name: Conferir o teto de gasto da IA nesta rodada (trava de 31/12/2026)
+        if: ${{ always() }}
+        run: |
+          f="$RUNNER_TEMP/gasto-claude-$GITHUB_RUN_ID.json"
+          if [ -f "$f" ]; then echo "Gasto estimado com a IA nesta rodada: $(cat "$f")"; else echo "Nenhuma chamada à IA nesta rodada."; fi
+          if [ -f "$RUNNER_TEMP/teto-claude-atingido" ]; then echo "::error::$(cat "$RUNNER_TEMP/teto-claude-atingido")"; exit 1; fi
 
   # 12/12/2026: o horário de hora em hora de acessos.yml não dispara sozinho; esta rotina chama a leitura do
   # contador de acessos (página Números) no fim de cada rodada, para os números não ficarem parados.

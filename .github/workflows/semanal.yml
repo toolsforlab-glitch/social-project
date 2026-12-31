@@ -49,6 +49,7 @@ jobs:
     timeout-minutes: 130  # 30/11/2026: com 197 pesquisas, a pesquisa leva uns 50 min e a verificação uns 20; com 60 o teste do site foi cancelado
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_TETO_RODADA: "12"  # US$ por rodada; ver comum.py (trava de gasto, 31/12/2026)
       GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
       FOLHA_ID: ${{ secrets.FOLHA_ID }}
       PYTHONUNBUFFERED: "1"
@@ -176,3 +177,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs semanal estado
           git diff --cached --quiet || (git commit -q -m "Cursos e resumo $(date -u +%F)" && bash scripts/enviar.sh)
+      - name: Conferir o teto de gasto da IA nesta rodada (trava de 31/12/2026)
+        if: ${{ always() }}
+        run: |
+          f="$RUNNER_TEMP/gasto-claude-$GITHUB_RUN_ID.json"
+          if [ -f "$f" ]; then echo "Gasto estimado com a IA nesta rodada: $(cat "$f")"; else echo "Nenhuma chamada à IA nesta rodada."; fi
+          if [ -f "$RUNNER_TEMP/teto-claude-atingido" ]; then echo "::error::$(cat "$RUNNER_TEMP/teto-claude-atingido")"; exit 1; fi

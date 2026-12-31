@@ -139,18 +139,25 @@ window.lerPdfXY = async function lerPdfXY(url) {
     const cont = pg.d.match(/\/Contents\s*(\[[^\]]*\]|\d+\s+\d+\s+R)/); if (!cont) continue;
     const ids = (cont[1].match(/(\d+)\s+\d+\s+R/g) || []).map((x) => parseInt(x, 10));
     let t = ""; for (const id of ids) t += (await streamText(id)) + "\n";
-    let cm = null, line = "", lines = [], y = null; let cx = 0, cy = 0, lx = 0, ly = 0; const itens = []; const emit = (s) => { if (s && s.trim()) itens.push([Math.round(cx), Math.round(cy), s]); };
-    const re = /\/([^\s\/\[\]()<>]+)\s+[\d.]+\s+Tf|\[((?:\([^)\\]*(?:\\.[^)\\]*)*\)|<[0-9A-Fa-f\s]*>|[^\]])*)\]\s*TJ|\(((?:[^)\\]|\\.)*)\)\s*(?:Tj|'|")|<([0-9A-Fa-f\s]*)>\s*Tj|([-\d.]+)\s+([-\d.]+)\s+(?:Td|TD)|[-\d.]+\s+[-\d.]+\s+[-\d.]+\s+[-\d.]+\s+([-\d.]+)\s+([-\d.]+)\s+Tm|T\*|ET/g;
+    let cm = null, line = "", lines = [], y = null; let cx = 0, cy = 0, lx = 0, ly = 0; const itens = [];
+    // posição real: matriz do texto (Tm/Td) vezes a matriz da página (cm, com q/Q) — 31/12/2026, PDFs que põem cada letra com cm
+    let ctm = [1, 0, 0, 1, 0, 0], pilha = [], tlm = [1, 0, 0, 1, 0, 0];
+    const mul = (m, n) => [m[0] * n[0] + m[1] * n[2], m[0] * n[1] + m[1] * n[3], m[2] * n[0] + m[3] * n[2], m[2] * n[1] + m[3] * n[3], m[4] * n[0] + m[5] * n[2] + n[4], m[4] * n[1] + m[5] * n[3] + n[5]];
+    const emit = (s) => { if (s && s.trim()) { const r = mul(tlm, ctm); itens.push([Math.round(r[4]), Math.round(r[5]), s]); } };
+    const re = /\/([^\s\/\[\]()<>]+)\s+[\d.]+\s+Tf|\[((?:\([^)\\]*(?:\\.[^)\\]*)*\)|<[0-9A-Fa-f\s]*>|[^\]])*)\]\s*TJ|\(((?:[^)\\]|\\.)*)\)\s*(?:Tj|'|")|<([0-9A-Fa-f\s]*)>\s*Tj|([-\d.]+)\s+([-\d.]+)\s+(?:Td|TD)|[-\d.]+\s+[-\d.]+\s+[-\d.]+\s+[-\d.]+\s+([-\d.]+)\s+([-\d.]+)\s+Tm|T\*|ET|([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+cm|(?<![\w\/])([qQ])(?![\w])/g;
     let m;
     while ((m = re.exec(t))) {
-      if (m[0] === "ET") { lx = 0; ly = 0; cx = 0; cy = 0; continue; }
+      if (m[0] === "ET") { lx = 0; ly = 0; cx = 0; cy = 0; tlm = [1, 0, 0, 1, 0, 0]; continue; }
+      if (m[9] != null) { ctm = mul([+m[9], +m[10], +m[11], +m[12], +m[13], +m[14]], ctm); continue; }
+      if (m[15] === "q") { pilha.push(ctm.slice()); continue; }
+      if (m[15] === "Q") { ctm = pilha.pop() || [1, 0, 0, 1, 0, 0]; continue; }
       if (m[1]) cm = fonts[m[1]] || null;
       else if (m[2] != null) { const pr = /\(((?:[^)\\]|\\.)*)\)|<([0-9A-Fa-f\s]*)>|(-?[\d.]+)/g; let q; let ss = "";
         while ((q = pr.exec(m[2]))) { if (q[1] != null) ss += decodeStr(q[1], false, cm); else if (q[2] != null) ss += decodeStr(q[2], true, cm); else if (+q[3] < -200) ss += " "; } line += ss; emit(ss); }
       else if (m[3] != null) { const ss = decodeStr(m[3], false, cm); line += ss; emit(ss); }
       else if (m[4] != null) { const ss = decodeStr(m[4], true, cm); line += ss; emit(ss); }
-      else if (m[5] != null) { lx += +m[5]; ly += +m[6]; cx = lx; cy = ly; if (Math.abs(+m[6]) > 1) { lines.push(line); line = ""; } else if (+m[5] > 1 && line && !line.endsWith(" ")) line += " "; }
-      else if (m[7] != null) { lx = +m[7]; ly = +m[8]; cx = lx; cy = ly; const ny = +m[8]; if (y == null || Math.abs(ny - y) > 1) { lines.push(line); line = ""; } else if (line && !line.endsWith(" ")) line += " "; y = ny; }
+      else if (m[5] != null) { tlm = mul([1, 0, 0, 1, +m[5], +m[6]], tlm); lx += +m[5]; ly += +m[6]; cx = lx; cy = ly; if (Math.abs(+m[6]) > 1) { lines.push(line); line = ""; } else if (+m[5] > 1 && line && !line.endsWith(" ")) line += " "; }
+      else if (m[7] != null) { tlm = m[0].trim().split(/\s+/).slice(0, 6).map(Number); lx = +m[7]; ly = +m[8]; cx = lx; cy = ly; const ny = +m[8]; if (y == null || Math.abs(ny - y) > 1) { lines.push(line); line = ""; } else if (line && !line.endsWith(" ")) line += " "; y = ny; }
       else if (m[0] === "T*") { lines.push(line); line = ""; }
     }
     lines.push(line);

@@ -396,8 +396,8 @@
    "titulo": "Fábricas de Cultura (Governo de SP): matrículas do 1.º semestre de 2027 (pré-inscrição de 05 a 10/01/2027)",
    "tarefa": "A página https://fabricadecultura.org.br/matriculas-online-1-semestre-2027 (publicada a 22/12/2026) diz: «Cursos gratuitos com certificado para crianças a partir de 8 anos, jovens e adultos», pré-inscrição on-line de 05/01/2027 (11h) a 10/01/2027 (22h), «As vagas são preenchidas por ordem de inscrição», aulas a 16/02/2027, 7 unidades (Vila Curuçá, Sapopemba, Itaim Paulista, Parque Belém, Cidade Tiradentes e São Bernardo do Campo; Santos). Ler no Chrome a página de cada unidade (ex.: …-1-semestre-2027-curuca, -parque-belem, -santos) e a «grade e faixa etária dos cursos» de cada uma; criar os cursos de jovens e adultos (E15: nada só para menores de 14 anos), um por curso e unidade (M8), como «Por abrir» com «Inscrições abrem em» = 2027-01-05 e prazo 2027-01-10, cidade São Paulo, São Bernardo do Campo ou Santos, e o link da pré-inscrição da unidade. Data-limite: 10/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json). 2026-12-28: grade de Vila Curuçá lida no Chrome com o leitor de PDF (cerca de 40 cursos e 66 turmas, várias só para crianças); as 7 unidades devem dar perto de 250 cursos: volume grande para a tarefa diária (T3: lista estruturada, vale um leitor). Levado ao responsável; remarcado para 02/01/2027."
+   "feito": "2026-12-31",
+   "notas": "2026-12-27: criado pela tarefa diária (fonte Fábricas de Cultura em fontes_navegador.json). 2026-12-28: grade de Vila Curuçá lida no Chrome com o leitor de PDF (cerca de 40 cursos e 66 turmas, várias só para crianças); as 7 unidades devem dar perto de 250 cursos: volume grande para a tarefa diária (T3: lista estruturada, vale um leitor). Levado ao responsável; remarcado para 02/01/2027. 2026-12-31: decisão do responsável: entram todos os cursos para 14 anos ou mais, inclusive os de arte (regra I13). Grade das 7 unidades lida no Chrome e guardada em estado/fabricas_cultura_grade_2027_1.txt; criados pelo passo fabricas_cultura.py (204 cursos e 421 turmas, «Por abrir» até 05/01/2027 11h)."
   },
   {
    "data": "2027-01-04",
@@ -893,6 +893,14 @@
    "tarefa": "Notícia oficial do Fundo Social de 28/12/2026 (https://www.fundosocial.sp.gov.br/caminho-da-capacitacao-abre-inscricoes-para-mais-de-400-vagas-em-seis-municipios-na-grande-sp/): 414 vagas em cursos gratuitos de 20 horas, em carretas, aulas de 11 a 15/01/2027, manhã, tarde e noite; prioridade para CadÚnico, desempregados e mulheres chefes de família (aviso, não é seleção por mérito); a partir de 14 anos conforme o curso; certificado com frequência e aproveitamento (sem dizer o custo: «Dá certificado»); inscrição em cursofussp.sp.gov.br (pede CPF: não preencher) até o início das aulas ou enquanto houver vagas. Áreas citadas: beleza e estética, costura criativa, cuidador de idosos, manutenção automotiva, manutenção de motos, manutenção elétrica e ar-condicionado, pet e tecnologia. A lista de cursos e locais por cidade não está na notícia nem em caminhodacapacitacao.sp.gov.br (só a rota: 35.º ciclo a 11/01, 36.º a 18/01, Guarulhos já na base). Procurar nas Prefeituras das 6 cidades a carreta e o endereço de cada uma, como foi feito em Guarulhos (C-8ec2bfca), e criar um curso por cidade e carreta. Data-limite: 11/01/2027.",
    "feito": false,
    "notas": "2026-12-31: adiantado: a lista por cidade (curso e endereço da carreta) não está em página oficial aberta: caminhodacapacitacao.sp.gov.br só tem a «Rota» (35.º ciclo a 11/01/2027 e 36.º a 18/01/2027, ambos «Grande SP», sem cidades) e o cursofussp pede CPF e código de imagem (não usado). As notícias de jornal também não dizem a carreta de cada cidade. Voltar a ver nas prefeituras das seis cidades e na notícia do Fundo Social do início das aulas, que costuma trazer os endereços."
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Fábricas de Cultura: conferir a pré-inscrição aberta (05/01, 11h) e o link de Itaim Paulista",
+   "tarefa": "No Chrome, abrir a página de cada unidade (https://fabricadecultura.org.br/matriculas-online-1-semestre-2027-*) e ver se «Clique aqui para pré-inscrição» abre o sistema da unidade. A 31/12/2026 o de Itaim Paulista levava ao sistema de Sapopemba (aviso no site nos cursos de Itaim Paulista): se já estiver certo, tirar o «Aviso no site» desses cursos. Conferir também se a grade em PDF mudou (comparar com estado/fabricas_cultura_grade_2027_1.txt).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2026-12-31: criado numa conversa, junto com os 204 cursos."
   }
  ]
 }

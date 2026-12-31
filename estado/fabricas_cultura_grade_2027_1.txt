@@ -1,0 +1,430 @@
+# Grade das Fábricas de Cultura, 1.º semestre de 2027: PDFs «<UNIDADE>_GRADE_FAIXA_ETÁRIA_20271.pdf» das páginas https://fabricadecultura.org.br/matriculas-online-1-semestre-2027-*, lidos no Chrome (VPN do Brasil) com scripts/navegador/ler_pdf.js a 2026-12-31. Uma turma por linha: unidade|curso|idade mínima|idade máxima (0 = sem máximo)|horário («Dia - das» encurtado para «Dia»). Conferida por soma de verificação contra o texto lido no Chrome.
+CU|Artes Plásticas|8|17|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Artes Plásticas|8|21|Terça 09:00 às 12:00
+CU|Balé|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Balé|8|16|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Balé|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Balé|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Bordado e Adereços|14|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Bordado e Adereços|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Canto Coral|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Canto Coral|16|0|Quarta 18:00 às 21:00
+CU|Capoeira|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Capoeira|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Capoeira|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Capoeira|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Circo|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Circo|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Circo|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Circo|16|0|Quarta 18:00 às 21:00
+CU|Circo|12|0|Sábado 09:00 às 12:00
+CU|Contrabaixo|16|0|Terça 18:00 às 21:00
+CU|Criação de Games|14|0|Sábado 14:00 às 17:00
+CU|Criação de Games|8|16|Sábado 10:00 às 13:00
+CU|Dança Teatro|8|16|Quinta 14:00 às 17:00
+CU|Danças e Ritmos|16|0|Sábado 15:00 às 17:00
+CU|Desenho e Pintura|8|17|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Desenho e Pintura|8|16|Quinta 09:00 às 12:00
+CU|Drones|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Drones|12|0|Sábado 09:00 às 12:00
+CU|Fábrica de Games|14|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Foto e Vídeo|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Graffiti|12|0|Sábado 14:00 às 17:00
+CU|Informática|10|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Informática|16|0|Terça 18:00 às 21:00
+CU|Informática básica|16|0|Terça 18:00 às 21:00
+CU|Iniciação a dança e ao teatro|6|8|Terça 14:00 às 17:00
+CU|Laboratório de Criação (Maker)|10|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Laboratório de Criação (Maker)|10|0|Sábado 09:00 às 12:00
+CU|Libras|16|0|Quarta 18:00 às 21:00
+CU|Moda|14|0|Quinta 14:00 às 17:00
+CU|Musicalização|6|8|Terça 09:00 às 12:00
+CU|Percussão e Bateria|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Percussão e Bateria|16|0|Terça 18:00 às 21:00
+CU|Prática de Banda|12|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Robótica|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Robótica|12|0|Sábado 09:00 às 12:00
+CU|Street Dance|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Street Dance|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Teatro|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CU|Teatro|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Teatro (Fábrica Espetáculo)|12|21|Quarta 14:00 às 17:00 Quinta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Teclado|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Tranças e Penteados Afros|16|0|Quarta 18:00 às 21:00
+CU|Violão|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Violão|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CU|Violão|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Violão|16|0|Quarta 18:00 às 21:00
+CU|Violão|12|0|Quinta 09:00 às 12:00
+CU|Violão|8|21|Sábado 10:00 às 12:00
+CU|Violão|14|0|Sábado 13:00 às 15:00
+CU|Violino e Viola|8|16|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Violino e Viola|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CU|Xadrez|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CU|Xadrez|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Balé|9|18|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SA|Balé|10|18|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Balé|8|18|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Bordado e Adereços|14|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Bordado e Adereços|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Canto Coral|16|0|Sábado 10:00 às 12:00
+SA|Capoeira|10|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Cerâmica|16|0|Quarta 18:00 às 21:00
+SA|Circo|8|19|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Circo|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Circo|10|19|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Circo|16|0|Terça 18:00 às 21:00
+SA|Circo|10|21|Sábado 14:00 às 17:00
+SA|Contrabaixo|14|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SA|Contrabaixo|14|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Contrabaixo|16|0|Quarta 18:00 às 21:00
+SA|Criação de Games|10|21|Sábado 10:00 às 13:00
+SA|Criação de Games|12|21|Sábado 14:00 às 17:00
+SA|Dança Contemporânea|13|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Dança Contemporânea|16|0|Quarta 18:00 às 19:30
+SA|Dança Contemporânea|16|0|Quarta 19:30 às 21:00
+SA|Dança de Salão|16|0|Terça 18:00 às 19:30
+SA|Dança de Salão|16|0|Terça 19:30 às 21:00
+SA|Dança de Salão|16|0|Quarta 18:00 às 19:30
+SA|Dança de Salão|16|0|Quarta 19:30 às 21:00
+SA|Desenho e Pintura|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SA|Desenho e Pintura|8|18|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Desenho e Quadrinhos|8|21|Quarta 09:00 às 12:00
+SA|Drones|14|0|Sábado 10:00 às 13:00
+SA|Ensaio Musicando Cordas|12|0|Sábado 10:00 às 13:00
+SA|Ensaio Musicando Sopros|12|0|Sábado 10:00 às 13:00
+SA|Fábrica de Games|14|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Foto e Vídeo|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Fotografia|16|0|Terça 18:00 às 21:00
+SA|Guitarra|13|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Informática|16|0|Quarta 18:00 às 21:00
+SA|Laboratório de Criação (Maker)|12|18|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Laboratório de Criação (Maker)|14|0|Quarta 09:00 às 12:00
+SA|Laboratório de Criação (Maker)|14|0|Sábado 10:00 às 13:00
+SA|Libras|16|0|Terça 18:00 às 20:00
+SA|Moda|16|0|Quarta 18:00 às 21:00
+SA|Orquestra de Violões|12|0|Sábado 10:00 às 13:00
+SA|Pandeiro, Tamborim e Cuíca|14|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Percussão|10|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Produção Musical|16|0|Terça 18:00 às 21:00
+SA|Robótica|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Robótica|14|0|Sábado 14:00 às 17:00
+SA|Sopro Madeiras|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Sopro Madeiras|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Sopro Metais|12|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Sopro Metais|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Street Dance|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Street Dance|12|21|Sábado 14:00 às 17:00
+SA|Street Dance|16|0|Terça 18:00 às 20:00
+SA|Teatro|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Teatro|10|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Teatro|16|0|Quarta 18:00 às 21:00
+SA|Teatro (Fábrica Espetáculo)|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00 Sábado 09:00 às 13:00
+SA|Teclado|10|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Teclado|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Teclado|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SA|Teclado|16|0|Terça 18:00 às 19:30
+SA|Teclado|16|0|Terça 19:30 às 21:00
+SA|Violão|10|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SA|Violão|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Violão|8|18|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SA|Violão|16|0|Terça 18:00 às 19:30
+SA|Violão|16|0|Terça 19:30 às 21:00
+SA|Violão|16|0|Quarta 18:00 às 19:30
+SA|Violão|16|0|Quarta 19:30 às 21:00
+SA|Violino e Viola|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SA|Violino e Viola|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Violoncelo|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SA|Xadrez|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Balé|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Balé|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Balé|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Balé|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Bordado e Adereços|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Bordado e Adereços|14|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Canto Coral|16|0|Terça 18:00 às 21:00
+IT|Capoeira|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Capoeira|6|12|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Capoeira|8|0|Sábado 10:00 às 12:00
+IT|Cerâmica|12|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Circo|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Circo|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Circo|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Circo|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Circo|16|0|Quarta 18:00 às 21:00
+IT|Contrabaixo|14|0|Sábado 10:00 às 12:00
+IT|Dança de Salão|16|0|Sábado 10:00 às 12:00
+IT|Dança de Salão|16|0|Terça 18:00 às 21:00
+IT|Dança de Salão|16|0|Quarta 18:00 às 21:00
+IT|Desenho e Pintura|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Desenho e Pintura|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Drones|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Drones|14|0|Sábado 10:00 às 13:00
+IT|Fábrica de Games|12|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Foto e Vídeo|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Graffiti|12|0|Sábado 10:00 às 13:00
+IT|Informática|16|0|Terça 18:00 às 21:00
+IT|Informática|16|0|Quarta 18:00 às 21:00
+IT|Iniciação Musical|6|8|Terça 09:00 às 12:00
+IT|Laboratório de Criação (Maker)|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Laboratório de Criação (Maker)|10|21|Sábado 14:00 às 17:00
+IT|Libras|16|0|Terça 18:00 às 21:00
+IT|Libras|14|0|Sábado 14:00 às 17:00
+IT|Moda|14|0|Sexta 14:00 às 17:00
+IT|Percussão|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Percussão|16|0|Terça 18:00 às 21:00
+IT|Prática de Banda|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Prática de Banda|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Produção Musical|12|29|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Robótica|10|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Robótica|10|14|Sábado 10:00 às 13:00
+IT|Robótica|10|21|Sábado 14:00 às 17:00
+IT|Sopro Madeiras|10|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Sopro Madeiras|14|0|Quinta 09:00 às 12:00
+IT|Sopro Metais|10|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Street Dance|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Street Dance|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Teatro|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Teatro|16|0|Quarta 18:00 às 21:00
+IT|Teatro (Fábrica Espetáculo)|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00 Sábado 09:00 às 13:00
+IT|Teclado|8|14|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Teclado|14|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Teclado|16|0|Quarta 18:00 às 19:30
+IT|Teclado|16|0|Quarta 19:30 às 21:00
+IT|Violão|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+IT|Violão|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+IT|Violão|16|0|Terça 18:00 às 21:00
+IT|Violão|14|0|Sábado 10:00 às 12:00
+IT|Violão|14|0|Sábado 13:00 às 15:00
+IT|Violino e Viola|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+IT|Violino e Viola|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Violino e Viola|16|0|Quarta 18:00 às 21:00
+IT|Violoncelo|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+IT|Xadrez|10|0|Sábado 10:00 às 12:00
+PB|Artes Visuais|8|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Artes Visuais|8|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Balé|16|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Balé|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Balé|14|0|Sábado 09:00 às 12:00
+PB|Canto Coral|14|0|Sábado 13:00 às 15:00
+PB|Canto Coral|14|0|Sábado 09:00 às 12:00
+PB|Capoeira|14|0|Sábado 09:00 às 12:00
+PB|Circo|8|29|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Circo|14|29|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Circo|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Circo|8|14|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Circo|14|0|Sábado 10:00 às 12:00
+PB|Circo|14|0|Sábado 13:00 às 15:00
+PB|Circo|14|0|Sábado 15:00 às 17:00
+PB|Circo (Fábrica Espetáculo)|14|29|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00 Sábado 09:00 às 13:00
+PB|Criação de Games|10|29|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Criação de Games|8|21|Sábado 13:00 às 16:00
+PB|Dança de Salão|14|0|Sábado 10:00 às 12:00
+PB|Dança de Salão|14|0|Sábado 13:00 às 15:00
+PB|Dança de Salão|14|0|Sábado 15:00 às 17:00
+PB|Dança e Expressão|14|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Drones|10|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Drones|14|0|Sábado 13:00 às 15:00
+PB|Fábrica de Games|14|0|Sábado 09:00 às 12:00
+PB|Foto e Vídeo|12|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Foto e Vídeo|12|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Fotografia|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Graffiti|14|0|Sexta 09:00 às 12:00
+PB|Guitarra|12|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Informática|14|0|Sábado 16:00 às 18:00
+PB|Laboratório de Criação (Maker)|12|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Laboratório de Criação (Maker)|14|0|Sábado 13:00 às 16:00
+PB|Moda|12|0|Quinta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Moda|14|0|Sábado 09:00 às 12:00
+PB|Palhaçaria|12|29|Sexta 09:00 às 12:00
+PB|Prática de Conjunto: Sopro Metais|10|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Robótica|10|0|Sábado 09:00 às 12:00
+PB|Robótica e Maker|14|0|Quarta 09:00 às 12:00
+PB|Street Dance|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Street Dance|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Street Dance|14|0|Sábado 13:00 às 15:00
+PB|Street Dance|14|0|Sábado 15:00 às 17:00
+PB|Teatro|8|16|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Teatro|14|0|Quarta 09:00 às 12:00
+PB|Teatro|14|0|Sábado 13:00 às 16:00
+PB|Teatro|14|0|Sábado 09:00 às 12:00
+PB|Teclado|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Teclado|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Teclado|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Teclado|16|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Teclado|14|0|Sábado 15:00 às 17:00
+PB|Teclado|14|0|Sábado 10:00 às 12:00
+PB|Teclado|14|0|Sábado 13:00 às 15:00
+PB|Violão|14|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+PB|Violão|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+PB|Violão|14|0|Sábado 10:00 às 12:00
+PB|Violão|14|0|Sábado 13:00 às 15:00
+PB|Violão|14|0|Sábado 15:00 às 17:00
+PB|Violino e Viola|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+PB|Violino e Viola|14|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+PB|Xadrez|8|0|Sábado 14:00 às 17:00
+CT|Artes Plásticas|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CT|Artes Plásticas|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Balé|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Balé|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CT|Balé|8|21|Sábado 10:00 às 12:00
+CT|Balé|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Balé|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Bordado e Adereços|15|0|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Bordado e Adereços|15|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Canto Coral|16|0|Quarta 19:00 às 21:00
+CT|Canto Coral|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Capoeira|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Capoeira|8|21|Sábado 10:00 às 12:00
+CT|Capoeira|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Circo|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Circo|8|16|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Circo|8|16|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Criação de Games|8|16|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Criação de Games|10|21|Sábado 14:00 às 17:00
+CT|Dança de Salão|16|0|Sábado 10:00 às 12:00
+CT|Danças Brasileiras|16|0|Terça 18:00 às 21:00
+CT|Drones|16|0|Sábado 09:00 às 12:00
+CT|Drones|10|16|Sábado 13:00 às 16:00
+CT|Fábrica de Games|14|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Foto e Vídeo|12|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Fotografia|16|0|Sábado 10:00 às 13:00
+CT|Guitarra|16|0|Quarta 18:00 às 21:00
+CT|Informática|16|0|Quarta 19:00 às 21:00
+CT|Jogos Teatrais|6|8|Quinta 09:00 às 12:00
+CT|Laboratório de Criação (Maker)|14|0|Sábado 10:00 às 13:00
+CT|Laboratório de Criação (Maker)|10|16|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Libras|16|0|Sábado 10:00 às 13:00
+CT|Libras|16|0|Quarta 18:00 às 21:00
+CT|Marcenaria Maker|16|0|Terça 18:00 às 21:00
+CT|Moda|14|0|Sábado 09:00 às 12:00
+CT|Percussão e Bateria|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Robótica|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Sopro Metais|11|24|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Street Dance|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CT|Street Dance|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Street Dance|16|0|Sábado 13:00 às 15:00
+CT|Teatro|8|16|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CT|Teatro|16|0|Sábado 09:00 às 12:00
+CT|Teatro|13|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Teatro|8|13|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Teatro (Fábrica Espetáculo)|12|21|Terça 14:00 às 17:00 Quarta 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Teclado|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+CT|Teclado|16|0|Terça 18:00 às 21:00
+CT|Teclado|16|0|Quarta 18:00 às 21:00
+CT|Teclado|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Violão|8|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+CT|Violão|8|21|Sábado 10:00 às 12:00
+CT|Violão|16|0|Terça 18:00 às 21:00
+CT|Violão|8|13|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Violão|13|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+CT|Violão|16|0|Sábado 13:00 às 15:00
+CT|Violino e Viola|16|0|Terça 18:00 às 21:00
+CT|Violino e Viola|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Violoncelo|16|0|Terça 18:00 às 21:00
+CT|Violoncelo|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+CT|Xadrez|16|0|Quarta 18:00 às 21:00
+CT|Xadrez|8|18|Quarta 14:00 às 17:00
+SB|Artes Visuais|13|21|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SB|Artes Visuais|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Audiovisual|12|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SB|Audiovisual|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Audiovisual|16|0|Quarta 18:00 às 21:00
+SB|Balé|13|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SB|Balé|6|12|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SB|Balé|8|15|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Balé|16|0|Sábado 09:00 às 12:00
+SB|Canto Coral|16|0|Sábado 14:00 às 17:00
+SB|Circo|8|15|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Circo|8|15|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SB|Circo|8|15|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Circo|16|0|Sábado 09:00 às 12:00
+SB|Circo|16|0|Terça 18:00 às 21:00
+SB|Criação de Games|8|15|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Criação de Games|8|15|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SB|Criação de Games|16|0|Sábado 09:00 às 12:00
+SB|Criação de Games|16|0|Sábado 14:00 às 17:00
+SB|Dança de Salão|16|0|Quarta 18:00 às 21:00
+SB|Dança de Salão|16|0|Sábado 14:00 às 17:00
+SB|Drones|10|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SB|Drones|16|0|Quarta 18:00 às 21:00
+SB|Drones|10|21|Quarta 14:00 às 17:00
+SB|Fábrica de Games|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Informática|16|0|Terça 18:00 às 21:00
+SB|Laboratório de Criação (Maker)|10|15|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+SB|Laboratório de Criação (Maker)|10|15|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Laboratório de Criação (Maker)|16|0|Terça 18:00 às 21:00
+SB|Laboratório de Criação (Maker)|16|0|Quarta 18:00 às 21:00
+SB|Laboratório de Criação (Maker)|10|21|Sábado 09:00 às 12:00
+SB|Laboratório de Criação (Maker)|10|21|Sábado 14:00 às 17:00
+SB|Libras|16|0|Sábado 14:00 às 17:00
+SB|Libras|16|0|Sábado 09:00 às 12:00
+SB|Moda e Têxtil|10|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Moda e Têxtil|16|0|Terça 18:00 às 21:00
+SB|Moda e Têxtil|16|0|Sábado 09:00 às 12:00
+SB|Prática de Banda|14|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Produção Musical|16|0|Quarta 18:00 às 21:00
+SB|Produção Musical|16|0|Sábado 14:00 às 17:00
+SB|Robótica|10|15|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Robótica|16|0|Sábado 09:00 às 12:00
+SB|Robótica|16|0|Terça 18:00 às 21:00
+SB|Street Dance|8|15|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Street Dance|16|0|Sábado 09:00 às 12:00
+SB|Street Dance|16|0|Quarta 18:00 às 21:00
+SB|Teatro|8|15|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SB|Teatro|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Teatro|16|0|Sábado 14:00 às 17:00
+SB|Teatro (Fábrica Espetáculo)|12|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00 Sábado 09:00 às 13:00
+SB|Violão|8|21|Terça 09:00 às 12:00 Quinta 09:00 às 12:00
+SB|Violão|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Violão|16|0|Terça 18:00 às 21:00
+SB|Violino e Viola|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+SB|Violino e Viola|16|0|Quarta 18:00 às 21:00
+SB|Violoncelo|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+SB|Violoncelo|16|0|Terça 18:00 às 21:00
+ST|Artes Visuais|12|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Artes Visuais|14|0|Quinta 09:00 às 12:00
+ST|Balé|7|15|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Balé|14|0|Terça 18:00 às 21:00
+ST|Balé|14|0|Sábado 10:00 às 12:00
+ST|Bordado e Adereços|12|0|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Canto Coral|14|0|Terça 14:00 às 17:00
+ST|Canto Coral|14|0|Terça 19:00 às 21:00
+ST|Circo|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Circo|14|0|Quarta 18:00 às 21:00
+ST|Circo|14|0|Sábado 10:00 às 12:00
+ST|Circo|14|0|Sábado 13:00 às 15:00
+ST|Criação de Games|14|0|Sábado 13:00 às 15:00
+ST|Criação de Games|16|0|Quarta 19:00 às 21:00
+ST|Dança Contemporânea|14|0|Sábado 13:00 às 15:00
+ST|Dança Contemporânea|14|0|Sábado 15:00 às 17:00
+ST|Dança de Salão|14|0|Sábado 15:00 às 17:00
+ST|Drones|14|0|Sábado 13:00 às 15:00
+ST|Fábrica de Games|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Forró|14|0|Sábado 13:00 às 15:00
+ST|Foto e Vídeo|14|29|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Foto e Vídeo|14|0|Sábado 10:00 às 12:00
+ST|Foto e Vídeo|16|0|Terça 19:00 às 21:00
+ST|Jazz Contemporâneo|16|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+ST|Laboratório de Criação (Maker)|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Marcenaria Maker|16|0|Quarta 19:00 às 21:00
+ST|Marcenaria Maker|14|0|Sábado 10:00 às 12:00
+ST|Moda|14|0|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00
+ST|Moda|16|0|Terça 19:00 às 21:00
+ST|Moda|14|0|Sábado 15:00 às 17:00
+ST|Percussão|14|0|Sábado 15:00 às 17:00
+ST|Robótica|14|0|Sábado 10:00 às 12:00
+ST|Robótica e Drones|10|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Sopro Metais|14|0|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Sopro Metais|16|0|Quarta 19:00 às 21:00
+ST|Sopro Metais|14|0|Sábado 13:00 às 15:00
+ST|Street Dance|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Street Dance|14|0|Sábado 10:00 às 12:00
+ST|Teatro (Fábrica Espetáculo)|16|0|Terça 18:00 às 21:00 Quarta 18:00 às 21:00 Sábado 09:00 às 13:00
+ST|Violão|8|21|Terça 14:00 às 17:00 Quinta 14:00 às 17:00
+ST|Violão|14|29|Quinta 09:00 às 12:00
+ST|Violão|14|0|Sábado 10:00 às 12:00
+ST|Violão|14|0|Sábado 13:00 às 15:00
+ST|Violão|16|0|Terça 19:00 às 21:00
+ST|Violino e Viola|8|21|Quarta 14:00 às 17:00 Sexta 14:00 às 17:00
+ST|Violino e Viola|14|29|Quarta 09:00 às 12:00 Sexta 09:00 às 12:00

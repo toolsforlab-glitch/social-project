@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270107-1209770567@cursos-gratuitos
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Último dia de inscrição: Educação de Jovens e Adultos (EJA) 2027 – Rede Municipal de Teresina
+DESCRIPTION:Teresina. Inscreva-se até hoje. Confirme na página oficial: https://prematricula.teresina.pi.gov.br/
+URL:https://prematricula.teresina.pi.gov.br/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Educação de Jovens e Adultos (EJA) 2027 – Rede Municipal de Teresina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

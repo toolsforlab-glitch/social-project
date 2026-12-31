@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270105-954085167@cursos-gratuitos
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Último dia de inscrição: Formação de Barista: preparo e serviço de café espresso
+DESCRIPTION:Senac São Miguel Paulista\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-preparo-e-servico-de-cafe-espresso-presencial-ead#turma-9900393896
+URL:https://www.sp.senac.br/cursos-livres/curso-de-formacao-de-barista-preparo-e-servico-de-cafe-espresso-presencial-ead#turma-9900393896
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Formação de Barista: preparo e serviço de café espresso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

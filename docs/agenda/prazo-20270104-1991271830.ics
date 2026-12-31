@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270104-1991271830@cursos-gratuitos
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Último dia de inscrição: Pedreiro de Alvenaria – IFNMG (Acredita no Primeiro Passo)\, Montes Claros
+DESCRIPTION:Montes Claros. Inscreva-se até hoje. Confirme na página oficial: https://forms.gle/bz5e3Gs47cZxZi7X9
+URL:https://forms.gle/bz5e3Gs47cZxZi7X9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Pedreiro de Alvenaria – IFNMG (Acredita no Primeiro Passo)\, Montes Claros
+END:VALARM
+END:VEVENT
+END:VCALENDAR

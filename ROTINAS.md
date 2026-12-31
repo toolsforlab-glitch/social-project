@@ -262,5 +262,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 ### Avisos do mapa
 
 - scripts/navegador/ilb_saberes.js: nenhum passo do Chrome o usa
+- scripts/navegador/ler_pdf_xy.js: nenhum passo do Chrome o usa
 
 <!-- mapa:fim -->

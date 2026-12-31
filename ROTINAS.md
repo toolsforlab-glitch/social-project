@@ -212,7 +212,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (12)
+### Passos à mão (auditorias, conversões) (13)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -228,6 +228,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 | `reler_certificado.py` | à mão (`verificar.yml`) |  | Relê a página de cada curso sem certificado informado, à procura da frase que diz que o CERTIFICADO é gratuito (regra M37, item 5; decisão do responsável, 24/12/2026:… |
+| `seedf_ept.py` | à mão (`verificar.yml`) |  | SEEDF (Secretaria de Educação do DF): cursos técnicos e de qualificação profissional do 1.º semestre de 2027 (31/12/2026). |
 
 ### Módulos comuns (usados pelos outros scripts) (14)
 

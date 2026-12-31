@@ -1,0 +1,12 @@
+#LIDO|2026-12-31|https://www.ifsp.edu.br/index.php/campi
+ARQ Campus Araraquara Rua Doutor Aldo Benedito Pierri, 250 - Jardim Paulo Freire, Araraquara/SP, 14804-296
+BRT Campus Barretos Avenida C-1, 250 – Bairro Ide Daher, Barretos/SP, 14781-502
+BRI Campus Birigui Rua Pedro Cavalo, 709 - Portal da Pérola II, Birigui/SP, 16201-407
+CMP Campus Campinas Rua Heitor Lacerda Guedes, 1000 - Cidade Satélite Íris, Campinas/SP, 13059-581
+CPV Campus Capivari Avenida Doutor Ênio Pires de Camargo, 2971 - Bairro Ribeirão, Capivari/SP, 13365-010
+CBT Campus Cubatão Rua Maria Cristina, 50 - Jardim Casqueiro, Cubatão/SP, 11533-160
+JCR Campus Jacareí R. Antônio Fogaça de Almeida, 200 - Jardim America, Jacareí/SP, 12322-030
+MTO Campus Matão R. Estéfano D'avassi, 625 - Nova Cidade, Matão/SP, CEP 15991-50269
+SPO Campus São Paulo Rua Pedro Vicente, 625 - Canindé, São Paulo/SP, 01109-010
+SRT Campus Sertãozinho R. Américo Ambrósio, 269 - Jardim Canaa, Sertãozinho/SP, 14169-263
+SZN Campus Suzano Av. Mogi das Cruzes, 1501 - Parque Suzano, Suzano/SP, 08673-010

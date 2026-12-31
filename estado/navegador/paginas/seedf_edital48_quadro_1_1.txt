@@ -1,0 +1,19 @@
+#LIDO|2026-12-31|https://www.educacao.df.gov.br/documents/d/seedf/edital-n-48-ept-11dezembro2026-1-1-pdf
+EDITAL Nº 48, DE 10 DE DEZEMBRO DE 2026 (DODF nº 229, de 11/12/2026). Item 1.1, quadro das instituições (texto lido no Chrome com scripts/navegador/ler_pdf_xy.js; o travessão do PDF vem como «–»).
+CRE | INSTITUIÇÃO EDUCACIONAL PÚBLICA | ENDEREÇO
+BRAZLÂNDIA | Centro de Educação Profissional – Escola Técnica Deputado Juarezão (CEP – ETDJ) | Quadra 34 AE 34 Vila São José – Brazlândia
+CEILÂNDIA | Centro de Educação Profissional – Escola Técnica de Ceilândia (CEP – ETC) | EQNN 14, Área Especial SN – Ceilândia Sul
+GAMA | Centro de Ensino Médio Integrado à Educação Profissional do Gama (CEMI Gama) | SOE EQ 12/16, Ponte Alta Norte - Gama
+GUARÁ | Centro de Educação Profissional – Escola Técnica do Guará Professora Teresa Ondina Maltese (CEP – ETG) | EQ 17/19, Lote A – Guará II
+PARANOÁ | Centro de Educação Profissional – Escola Técnica Leste Sérgio Damaceno (CEP – ETLSD) | Quadra 01 - Conjunto "A" – Área Especial 1 – RA VII - Paranoá
+PLANALTINA | Centro de Educação Profissional – Escola Técnica de Planaltina (CEP – ETP) | Entre Avenidas Contorno e Independência, SN – Planaltina
+PLANALTINA | Centro Educacional Stella dos Cherubins Guimarães Trois (CED Stella) | Rua Hugo Lobo, S/N, Setor Sul, Setor Tradicional - Planaltina
+PLANO PILOTO | Escola de Música de Brasília (EMB) | SGA/Sul, Quadra 602, Projeção D, Parte A – Asa Sul
+PLANO PILOTO | Centro de Educação de Jovens e Adultos Asa Sul (CESAS) | SGAS 602 – Asa Sul
+PLANO PILOTO | Centro de Educação Profissional - Escola de Sabores Oscar (CEP - ESO) | SGAS 907 - Asa Sul
+PLANO PILOTO | Centro Educacional 02 do Cruzeiro (CED 02 do Cruzeiro) | SHCES 805, Lote 02, Área Especial SN – Cruzeiro Novo
+PLANO PILOTO | Centro de Ensino Médio Integrado à Educação Profissional do Cruzeiro (CEMI Cruzeiro) | SRES, Área Especial - Cruzeiro Velho
+SANTA MARIA | Centro de Educação Profissional – Escola Técnica de Santa Maria (CEP – ETSM) | QR 119 – Conjunto A – Lote 01 – Santa Maria
+SANTA MARIA | Centro Educacional 310 de Santa Maria (CED 310 de Santa Maria) | QR 310 / CL 310 - Santa Maria
+TAGUATINGA | Centro de Educação Profissional – Escola Técnica de Brasília (CEP – ETB) | QS 07, Lotes 02/08, Avenida Águas Claras – Vila Areal
+TAGUATINGA | Centro de Ensino Médio Integrado à Educação Profissional de Taguatinga (CEMI Taguatinga) | EQNM 36/38, Área Especial S/N, Setor M Norte - Taguatinga

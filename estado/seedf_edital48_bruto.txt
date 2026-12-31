@@ -1,0 +1,201 @@
+3|E0|Curso Técnico de Nível Médio em Enfermagem|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,64,64,-,16,16,160|R0
+3|E0|Curso Técnico de Nível Médio em Informática|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|56,-,28,14,-,7,105|R1
+3|E0|Curso Técnico de Nível Médio em Administração|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,32,-,-,8,-,40|R2
+3|E0|Desenvolvedor de Jogos Eletrônicos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,-,-,5,-,-,25|R3
+3|E0|Doula|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,24,24,-,6,6,60|R4
+3|E0|Flebotomista|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,24,24,-,6,6,60|R4
+3|E0|Montagem e Configuração de Computadores|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,-,20,5,-,5,50|R5
+3|E0|Programador de Sistemas|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,,,5,,,25|R6
+3|E0|Assistente de Recursos Humanos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,-,-,6,-,-,30|R3
+3|E0|Curso de Qualificação Profissional em Assistente Administrativo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,24,-,-,6,-,30|R7
+3|E0|Curso de Qualificação Profissional em Língua Brasileira de Sinais (LIBRAS) intermediário|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,32,-,-,8,40|R8
+4|E1|Curso Técnico de Nível Médio em Administração|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|48,48,48,12,12,12,180|R9
+4|E1|Curso Técnico de Nível Médio em Informática|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|72,72,72,18,18,18,270|R10
+4|E1|Curso Técnico de Nível Médio em Recursos Humanos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|48,48,48,12,12,12,180|R11
+4|E1|Curso Técnico de Nível Médio em Logística|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|48,-,48,12,-,12,120|R12
+4|E1|Curso Técnico de Nível Médio em Administração Integrado à Educação de Jovens e Adultos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,80,-,-,20,100|R13
+4|E1|Curso Técnico de Nível Médio em Informática Integrado à Educação de Jovens e Adultos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,80,-,-,20,100|R13
+4|E1|Curso de Qualificação Profissional em Cabeleireiro|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,5,5,5,75|R14
+4|E1|Curso de Qualificação Profissional em Barbeiro|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,-,20,5,-,5,50|R15
+4|E1|Curso de Qualificação Profissional em Costureiro Industrial do Vestuário|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,5,5,5,75|R16
+4|E1|Curso de Qualificação Profissional em Eletricista Instalador Predial de Baixa Tensão|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,16,4,4,4,60|R16
+4|E1|Curso de Qualificação Profissional em Manicure e Pedicure|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,20,-,-,5,-,25|R15
+4|E1|Curso de Qualificação Profissional em Marceneiro|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,16,4,4,4,60|R15
+4|E1|Curso de Qualificação Profissional em Mecânico de Motores Ciclo Otto|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,16,-,-,4,20|R17
+4|E1|Curso de Qualificação Profissional em Montador de Equipamentos Eletrônicos (Robótica)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|12,12,12,3,3,3,45|R18
+4|E1|Curso de Qualificação Profissional em Operador de Computador|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|32,32,-,8,8,-,80|R18
+4|E1|Curso de Qualificação Profissional em Desenvolvedor de Jogos Eletrônicos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,-,4,4,-,40|R19
+4|E1|Curso de Qualificação Profissional em Programador de Dispositivos Móveis|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,-,4,4,-,40|R19
+4|E1|Curso de Qualificação Profissional em Instalador de Sistemas Eletrônicos de Segurança|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,12,-,-,3,-,15|R19
+4|E1|Curso de Qualificação Profissional em Programador Web|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,-,4,4,-,40|R19
+5|E2|Técnico de Nível Médio - Informática Integrado ao Ensino Médio|Integral/Integral|120,30,150|R20
+5|E3|Curso Técnico de Nível Médio em Enfermagem|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,28,28,7,7,7,105|R21
+5|E3|Curso Técnico de Nível Médio em Nutrição e Dietética|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,28,-,7,7,-,70|R21
+5|E3|Curso Técnico em Informática|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|25,-,25,7,-,7,64|R22
+5|E3|Curso Técnico em Desenvolvimento de Sistemas|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,25,-,-,7,-,32|R23
+5|E3|Cuidador de Idoso|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,28,28,7,7,7,105|R24
+5|E3|Curso de Qualificação Profissional em Operador de Computador|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,4,4,4,72|R25
+5|E3|Curso de Qualificação Profissional em Programador de Dispositivos Móveis|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|25,25,25,7,7,7,96|R26
+5|E3|Curso de Qualificação Profissional em Desenhista de Animação|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,16,16,-,4,4,40|R27
+5|E3|Curso de Qualificação Profissional em Programador Web|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|25,25,25,7,7,7,96|R28
+6|E4|Curso Técnico de Nível Médio em Edificações|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,16,28,7,4,7,90|R29
+6|E4|Curso Técnico de Nível Médio em Design de Móveis|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,28,28,7,7,7,105|R29
+6|E4|Curso Técnico de Nível Médio em Desenho da Construção Civil|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,12,-,7,3,-,50|R29
+6|E4|Curso de Qualificação Profissional: Assistente Administrativo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|28,28,28,7,7,7,105|R30
+6|E4|Curso de Qualificação Profissional: Operador de Computador|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|32,32,16,8,8,4,100|R31
+6|E4|Curso de Qualificação Profissional: Libras Básico (iniciante)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R32
+6|E4|Curso de Qualificação Profissional: Libras Intermediário|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R33
+6|E4|Curso de Qualificação Profissional: Libras Avançado|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,-,6,6,-,60|R34
+6|E4|Editor de Projeto Visual Gráfico|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|16,16,16,4,4,4,60|R35
+6|E5|Curso Técnico em Administração|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,64,32,-,16,8,120|R36
+6|E5|Curso Técnico de Nível Médio em Saúde Bucal|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|32,-,32,8,-,8,80|R36
+6|E5|Curso Técnico de Nível Médio em Enfermagem|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|32,64,-,8,16,-,120|R36
+6|E5|Curso Técnico de Nível Médio em Nutrição e Dietética|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|32,-,32,8,-,8,80|R36
+6|E5|Curso Técnico de Nível Médio em Análises Clínicas|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,32,32,-,8,8,80|R36
+6|E5|Curso de Qualificação profissional em Libras Básico|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,48,-,-,12,-,60|R36
+6|E5|Curso de Qualificação profissional em Libras Intermediário|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,24,-,-,6,30|R36
+6|E5|Curso de Qualificação profissional em Libras Avançado|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,24,-,-,6,30|R36
+6|E5|Curso de Qualificação profissional em Assistente de Recursos Humanos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,48,-,-,12,60|R36
+6|E5|Curso de Qualificação profissional em lnformação e Documentação Escolar|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,48,-,-,12,-,60|R36
+6|E5|Curso de Qualificação profissional em lnstalação de Redes de Computadores|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|48,-,-,12,-,-,60|R36
+7|E6|Curso Técnico de Informática para Internet Integrado ao Ensino Médio|Ampla/PcD|84,21,105|R20
+7|E7|Curso Técnico de Nível Médio em Desenvolvimento de Sistemas|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R37
+7|E7|Curso Técnico de Nível Médio em Redes de Computadores|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R38
+7|E7|Curso Técnico de Nível Médio em Radiologia|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,-,6,6,-,60|R39
+7|E7|Curso Técnico em Estética|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,5,5,5,75|R40
+7|E7|Curso Técnico em Massoterapia|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,-,20,5,-,5,50|R41
+7|E7|Curso de Qualificação Profissional em Língua Brasileira de Sinais (LIBRAS - Básico)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R42
+7|E7|Curso de Qualificação Profissional em Língua Brasileira de Sinais (LIBRAS - Intermediário)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R43
+7|E7|Curso de Qualificação Profissional em Língua Brasileira de Sinais (LIBRAS - Avançado)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R44
+7|E7|Curso de Qualificação Profissional em Massagem|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,16,-,-,4,-,20|R45
+7|E7|Curso de Qualificação Profissional em Auxiliar de Prótese Dentária|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,20,20,-,5,5,50|R46
+7|E7|Curso de Qualificação Profissional em Operador de Computador|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,24,6,6,6,90|R47
+7|E7|Curso de Qualificação Profissional em Auxiliar de Produção Farmacêutica|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|19,19,19,5,5,5,72|R3
+7|E7|Curso de Qualificação Profissional em Montador de Equipamentos Eletroeletrônicos (Robótica)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,5,5,5,75|R47
+7|E7|Especialização Técnica em Convergência Digital|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,16,-,-,4,20|R48
+8|E8|Técnico de Nível Médio - Informática Integrado ao Ensino Médio|Integral/Integral|140,35,175|R20
+8|E9|Curso Técnico de Nível Médio em Eletrônica|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|56,56,56,14,14,14,210|R49
+8|E9|Curso Técnico de Nível Médio em Eletrotécnica|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|56,56,80,14,14,20,240|R49
+8|E9|Curso Técnico de Nível Médio em Informática|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|80,80,80,20,20,20,300|R49
+8|E9|Curso Técnico de Nível Médio em Telecomunicações|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,56,-,-,14,70|R49
+8|E10|Computação Gráfica|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|213,-,-,43,-,-,266|R50
+8|E11|Assistente Administrativo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|30,30,30,6,6,6,108|R50
+8|E11|Auxiliar de Cozinha|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|20,20,20,4,4,4,72|R51
+8|E11|Operador de Computador|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|40,40,40,8,8,8,144|R47
+9|E11|Técnico de Nível Médio em Gastronomia|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,96,6,6,24,180|R52
+9|E11|Técnico de Nível Médio em Confeitaria|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,-,6,6,-,60|R52
+9|E11|Curso de Qualificação Profissional em Masseiro|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|24,24,0,6,6,0,60|R53
+9|E12|Curso Técnico em Serviços Públicos e Privados Integrados à Educação de Jovens e Adultos|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,28,-,-,7,35|R45
+9|E12|Curso de qualificação Profissional em Agente Comunitário de Saúde|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,28,-,-,7,35|R45
+9|E12|Curso de Qualificação Profissional em Cuidador de Idoso|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,28,-,-,7,35|R45
+9|E12|Atendente de Farmácia|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,28,-,-,7,35|R54
+10|E12|Informática para Internet Integrado ao Ensino Médio|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|168,-,-,42,-,-,210|R50
+11|E13|Acordeom|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,1,-,-,-,-,2|R55
+11|E13|Técnico em instrumento musical - Bandolim|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,2,1,-,-,-,5|R55
+11|E13|Técnico em instrumento musical - Contrabaixo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,1,-,-,-,1|R55
+11|E13|Técnico em instrumento Musical - Contrabaixo elétrico|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,4,4,-,-,-,8|R55
+11|E13|Técnico em instrumento musical - Cravo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,1,-,-,-,-,1|R55
+11|E13|Técnico em instrumento musical - Fagote|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,1,-,-,-,-,2|R55
+11|E13|Técnico em instrumento Musical - Flauta Transversal|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,1,1,-,-,-,4|R55
+11|E13|Técnico em instrumento musical - Guitarra|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,3,-,-,-,-,3|R55
+11|E13|Técnico em instrumento musical - Oboé|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,1,-,-,-,-,1|R55
+11|E13|Técnico em instrumento Musical - Percussão Popular|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,-,-,-,-,-,1|R55
+11|E13|Técnico em instrumento Musical - Percussão Sinfônica|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,1,2,-,-,-,3|R55
+11|E13|Técnico em instrumento Musical - Piano Erudito|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,1,1,-,-,-,3|R55
+11|E13|Técnico em instrumento musical - Piano Popular|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,2,2,-,-,-,4|R55
+11|E13|Técnico em instrumento musical - Saxofone|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,1,1,-,-,-,2|R55
+11|E13|Técnico em instrumento musical - Trombone|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,1,1,-,-,-,4|R55
+11|E13|Técnico em instrumento musical - Trompa|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,-,1,-,-,-,2|R55
+11|E13|Técnico em instrumento musical - Trompete|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,1,1,-,-,-,2|R55
+11|E13|Técnico em instrumento musical - Viola|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,1,-,-,-,1|R55
+11|E13|Técnico em instrumento musical - Viola Caipira|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,1,-,-,-,-,2|R55
+11|E13|Técnico em instrumento musical - Violão Erudito|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,-,-,-,-,-,1|R55
+11|E13|Técnico em instrumento Musical - Violão Popular|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,3,-,-,-,-,5|R55
+11|E13|Técnico em instrumento musical - Violino|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,5,4,-,1,-,11|R55
+11|E13|Técnico em instrumento musical - Violoncelo|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,3,4,-,-,-,8|R55
+11|E13|Técnico em instrumento Musical - Canto Erudito|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,4,2,-,-,-,8|R56
+11|E13|Técnico em instrumento Musical - Canto Popular|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|1,2,3,-,-,-,6|R57
+11|E13|Regência|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,4,-,-,-,-,4|R58
+12|E13|Curso de qualificação Profissional em Acordeom|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|4,2,-,-,-,-,6|R59
+12|E13|Curso de qualificação Profissional em Bandolim|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,8,4,-,2,-,16|R59
+12|E13|Curso de qualificação Profissional em Bateria|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|2,1,1,-,-,-,4|R59
+16|E13|Curso de qualificação Sorteio eletrônico e Profissional auditado, via SEEDF em Alaúde (B1)|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|4,-,-,-,-,-,4|R60
+16|E13|Curso de qualificação Sorteio eletrônico e Profissional auditado, via SEEDF em Harpa|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,3,-,-,-,-,3|R60
+16|E13|Curso de qualificação Sorteio eletrônico e Profissional auditado, via SEEDF em Trompa Teste prático e entrevista em modo PRESENCIAL Teste de Teoria e Percepção Musical (em grupo) PRESENCIAL|Matutino/Vespertino/Noturno/Matutino/Vespertino/Noturno|-,-,1,-,-,-,1|R60
+#ESC
+E0|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA DEPUTADO JUAREZÃO (CEP - ETDJ)
+E1|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA DE CEILÂNDIA (CEP - ETC)
+E2|CENTRO DE ENSINO MÉDIO INTEGRADO DO GAMA (CEMI - GAMA)
+E3|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA DO GUARÁ PROFESSORA TERESA ONDINA MALTESE (CEP - ETG)
+E4|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA LESTE SÉRGIO DAMACENO (CEP - ETLSD)
+E5|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA DE PLANALTINA (CEP - ETP)
+E6|CENTRO EDUCACIONAL STELLA DOS CHERUBINS GUIMARÃES TROIS - CED STELLA DOS CHERUBINS
+E7|CENTRO DE EDUCAÇÃO PROFISSIONAL ESCOLA TÉCNICA DE SANTA MARIA (CEP - ETSM)
+E8|CEMI - SANTA MARIA CENTRO DE ENSINO EDUCACIONAL 310 DE SANTA MARIA (CEMI - SANTA MARIA)
+E9|CENTRO DE EDUCAÇÃO PROFISSIONAL - ESCOLA TÉCNICA DE BRASÍLIA (CEP - ETB)
+E10|CENTRO DE ENSINO MÉDIO INTEGRADO DE TAGUATINGA (CEMI - TAGUATINGA)
+E11|CENTRO DE EDUCAÇÃO DE JOVENS E ADULTOS CESAS ASA SUL (CESAS)
+E12|CENTRO EDUCACIONAL 02 DO CRUZEIRO (CED 02 CRUZEIRO)
+E13|ESCOLA DE MÚSICA DE BRASÍLIA (EMB)
+#REQ
+R0|Estudantes egressos do Ensino Médio. Apresentar diploma ou declaração de escolaridade emitida nos últimos 30 dias, a partir da data de expedição. Ter, no mínimo, 17 anos completos no ato da matrícula.
+R1|Estudantes egressos do Ensino Médio, ou matriculados, a partir da 2ª série do Ensino Médio ou 3º segmento da Educação de Jovens e Adultos. Apresentar diploma ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição.
+R2|Estudantes egressos do Ensino Médio ou matriculados, a partir da 2ª série do Ensino Médio ou do 3º segmento da Educação de Jovens e Adultos. Apresentar diploma ou declaração de escolaridade emitida nos últimos 30 dias, a partir da data de expedição.
+R3|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 16 anos completos no ato da matrícula.
+R4|Conclusão do Ensino Médio. Apresentar Diploma ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R5|Estudantes egressos do Ensino Fundamental I - Anos Iniciais, ou matriculados, a partir do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 16 anos completos no ato da matrícula, no diurno. Ter a partir de 18 anos completos no ato da matrícula, no noturno.
+R6|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição.Ter a partir de 16 anos completos no ato da matrícula.
+R7|Conclusão do Ensino Fundamental II  Anos Finais. Apresentar histórico escolar ou declaração de escolaridade emitida nos últimos 30 dias, a partir da data de expedição. Ter, no mínimo, 18 anos completos no ato da matrícula.
+R8|Conclusão do Ensino Fundamental II  Anos Finais. Apresentar histórico escolar ou declaração de escolaridade emitida nos últimos 30 dias, a partir da data de expedição. Ter, no mínimo, 18 anos completos no ato da matrícula..
+R9|Estudantes ou egressos do Ensino Médio. Apresentar diploma ou a declaração de escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula.
+R10|Estudantes ou egressos do Ensino Médio. Apresentar diploma ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula.
+R11|Estudantes ou egressos do Ensino Médio. Apresentar diploma ou a declaração de escolaridade emitida nos últimos 30 dias. Ter a partir de 16 anos completos no ato da matrícula.
+R12|Egressos do Ensino Médio. Apresentar diploma ou a declaração de conclusão do Ensino Médio emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula.
+R13|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 18 anos completos no ato da matrícula.
+R14|Conclusão do Ensino Fundamental II. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 16 anos completos no ato da matrícula.
+R15|Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 16 anos completos no ato da matrícula.
+R16|Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 16 anos completos no ato da matrícula Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 15 anos completos no ato da matrícula.
+R17|Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R18|Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula.
+R19|Conclusão do Ensino Fundamental II- Anos Finais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula Conclusão do Ensino Fundamental II- Anos Finais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula Conclusão do Ensino Fundamental II- Anos Finais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 18 anos completos no ato da matrícula Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou a Declaração de Escolaridade emitida nos últimos 30 dias. Ter a partir de 14 anos completos no ato da matrícula.
+R20|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade. Ter de 14 a 18 anos completos no ato da matrícula.
+R21|Estudantes matriculados ou egressos do Ensino Médio. Apresentar diploma ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ser maior de 16 anos.
+R22|Estudantes matriculados na segunda série do ensino médio ou 3º segmento da EJA ou egressos do Ensino Médio. Apresentar diploma ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter idade mínima de 14 anos completos para o turno diurno e 15 anos para o turno noturno até a data do início do curso.
+R23|Estudantes matriculados na segunda série do ensino médio ou 3º segmento da EJA ou egressos do Ensino Médio. Apresentar diploma ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição
+R24|Ter concluído o Ensino Fundamental II - Anos Finais. Apresentar Histórico ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter idade mínima de 18 anos completos.
+R25|Ter concluído o Ensino Fundamental I - Anos Iniciais. Apresentar Histórico ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter idade mínima de 14 anos completos para o turno diurno e 15 anos para o turno noturno até a data do início do curso.
+R26|ter concluído o Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos trinta dias, a partir da data de expedição. Ter idade mínima de 14 anos para o turno diurno e 15 anos para o turno noturno até a data do início do curso.
+R27|Ter concluído o Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter idade mínima de 14 anos até a data do início do curso.
+R28|Ter concluído o Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos trinta dias, a partir da data de expedição. Ter idade mínima de 14 anos para o turno diurno e 15 anos para o turno noturno até a data do início do curso.
+R29|Estudantes matriculados ou egressos do Ensino Médio. Apresentar histórico escolar ou declaração de escolaridade (no caso da declaração de escolaridade, esta deve ser emitida nos últimos trinta dias, a partir da data de expedição). Ter idade mínima de 14 anos completos no ato da matrícula.
+R30|Ensino Fundamental II - Anos Finais completo e idade mínima de 15 anos.
+R31|Ensino Fundamental I - Anos Iniciais completo e idade mínima de 14 anos..
+R32|Ensino Fundamental II - Anos Finais completo e idade mínima de 14 anos.
+R33|Ensino Fundamental II - Anos Finais completo e idade mínima de 14 anos. Ter concluído o Curso de Libras Básico.
+R34|Ensino Fundamental II - Anos Finais completo e idade mínima de 14 anos. Ter concluído o Curso de Libras Intermediário.
+R35|Estudantes matriculados ou egressos do Ensino Médio. Ter a partir de 14 anos no ato da matrícula.
+R36|Ter 16 (dezesseis) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio. Ter 16 (dezesseis) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio. Ter 16 (dezesseis) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio. Ter 16 (dezesseis) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio. Ter 16 (dezesseis) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio. Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio e ter concluído o curso de Libras Básico. Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio e ter concluído o curso de Libras Intermediário. Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio Ter 15 (quinze) anos completos no ato da realização da matrícula; estar matriculado na segunda sério do ensino médio ou equivalente na Eja, ou concluinte do Ensino Médio
+R37|Estudantes matriculados ou egressos do Ensino Médio ou Cursistas do 3º segmento da EJA. Apresentar diploma ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 16 anos completos no ato da matrícula.
+R38|Estudantes matriculados ou egressos do Ensino Médio ou Cursistas do 3º segmento da EJA. Apresentar diploma ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 14 anos completos no ato da matrícula.
+R39|Estudantes matriculados ou egressos do Ensino Médio ou Cursistas do 3º segmento da EJA. Apresentar diploma ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R40|Estudantes matriculados no 2º ano do Ensino Médio ou egressos do EM ou Cursista do 3º segmento da EJA equivalente. Apresentar diploma e histórico ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 16 anos completos no ato da matrícula.
+R41|Estudantes matriculados no 2º ano do Ensino Médio ou egressos do EM ou Cursista do 3º segmento da EJA equivalente ao 2º ano. Apresentar diploma e histórico ou declaração de escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R42|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 14 anos completos no ato da matrícula.
+R43|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 14 anos completos no ato da matrícula. Apresentar certificado de conclusão de Libras Básico com no mínimo 160h.
+R44|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 14 anos completos no ato da matrícula. Apresentar certificado de conclusão de Libras Intermediário de no mínimo 160h.
+R45|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R46|Escolaridade mínima de Ensino Médio completo ou estar cursando o Ensino Médio. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Idade mínima de 16 anos.
+R47|Conclusão do Ensino Fundamental I - Anos Iniciais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 14 anos completos no ato da matrícula.
+R48|Conclusão do Curso Técnico em Redes de Computadores ou Técnico em Desenvolvimento de Sistemas ou Curso Superior em Tecnologia da Informação. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 18 anos completos no ato da matrícula.
+R49|Ter concluído o Ensino Médio ou o 3º segmento da Educação de Jovens e Adultos (EJA) ou estar cursando a 2ª ou 3ª série do Ensino Médio ou o 3º Segmento da EJA, 2ª ou 3ª etapas. Ter a partir de 16 anos completos no ato da matrícula.
+R50|Conclusão do Ensino Fundamental II - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 15 anos completos no ato da matrícula.
+R51|Conclusão do Ensino Fundamental I - Anos Finais. Apresentar Histórico Escolar ou Declaração de Escolaridade, emitida nos últimos 30 dias, a partir da data de expedição. Ter a partir de 16 anos completos no ato da matrícula.
+R52|Estar cursando ou ter concluído o Ensino Médio.
+R53|Ter concluído o Ensino Fundamental - Anos Iniciais. Idade mínima 16 anos.
+R54|Conclusão de ensino fundamental II - anos finais. Apresentar Histórico Escolar ou Declaração de Escolaridade emitida nos últimos 30 dias, a partir de data de expedição. Ter a partir de 18 anos completos no ato da matricula.
+R55|Conhecimento musical prévio no instrumento, bem como em teoria musical e percepção musical, correspondentes ao nível Básico Instrumental (Qualificação Profissional)
+R56|Conhecimento musical prévio em Canto Erudito (teoria e percepção musical) correspondente ao nível Básico. Idade mínima de 15 anos para o sexo feminino e 17 anos para o sexo masculino, comprovadas no ato da matrícula.
+R57|Conhecimento musical prévio em Canto Popular (teoria e percepção musical) correspondente ao nível Básico Instrumental. Idade mínima de 16 anos para o sexo feminino e 17 anos para o sexo masculino, comprovada no ato da matrícula)
+R58|Conhecimento musical prévio e leitura de partitura, em teoria e percepção musical e habilidades em um instrumento musical. Comprovar no ato da matrícula estar cursando ou ter concluído o Ensino Médio.
+R59|Teste prático individual no instrumento pretendido, contendo programa musical solicitado no ato da inscrição para a Banca Examinadora Local. De acordo com o APÊNDICE ÚNICO: - a prova será presencial; - etapa única. Ter conhecimento musical prévio para os instrumentos musicais. Para a realização do teste prático no instrumento pretendido, o candidato deverá ter o instrumento, os acessórios e as partituras. Comprovar, no ato da matrícula, estar cursando ou ter concluído o 9º ano do Ensino Fundamental. Ter idade mínima de 14 anos para vagas nos turnos matutino e vespertino e 16 anos para vagas no turno noturno, comprovados no ato da matrícula. Excetuam-se para os cursos de CANTO ERUDITO E CANTO POPULAR, que a idade mínima para o sexo feminino 15 e 16 anos (respectivamente) e para o sexo masculino é de 17 anos, em qualquer um dos turnos.
+R60|Comprovar, no ato da matrícula, estar cursando ou ter concluído o 9º ano do Ensino Fundamental. Ter idade mínima de 14 anos para vagas nos turnos matutino e vespertino e 16 anos para vagas no turno noturno, a ser comprovada no ato da matrícula. Comprovar, no ato da matrícula, estar cursando ou ter concluído o 9º ano do Ensino Fundamental. Ter idade mínima de 14 anos para vagas nos turnos matutino e vespertino e 16 anos para vagas no turno noturno, a ser comprovada no ato da matrícula. Comprovar, no ato da matrícula, estar cursando ou ter concluído o 9º ano do Ensino Fundamental. Ter idade mínima de 14 anos para vagas nos turnos matutino e vespertino e 16 anos para vagas no turno noturno, a ser comprovada no ato da matrícula.

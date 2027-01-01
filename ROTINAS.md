@@ -212,7 +212,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (16)
+### Passos à mão (auditorias, conversões) (17)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -227,6 +227,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `gpt_certificado.py` | à mão (`verificar.yml`) |  | Pergunta ao GPT (22/11/2026), uma por entidade: há uma página OFICIAL que diga, com todas as letras, que o certificado dos cursos online desta entidade é gratuito (ou… |
 | `gpt_sebrae.py` | à mão (`verificar.yml`) |  | Pergunta única ao GPT (22/11/2026): há alguma página OFICIAL do Sebrae que diga, com todas as letras, que os cursos online da loja (os que a página chama só de “Curso… |
 | `ifnmg_acredita_moc.py` | à mão (`verificar.yml`) |  | IFNMG, Programa Acredita no Primeiro Passo, Montes Claros (MG): três cursos FIC gratuitos para quem está no CadÚnico (31/12/2026). |
+| `ifsuldeminas_ead_2027.py` | à mão (`verificar.yml`) |  | IFSULDEMINAS, Edital 246/2026: cursos técnicos subsequentes EaD do 1.º semestre de 2027, por sorteio (31/12/2026). |
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
 | `reler_certificado.py` | à mão (`verificar.yml`) |  | Relê a página de cada curso sem certificado informado, à procura da frase que diz que o CERTIFICADO é gratuito (regra M37, item 5; decisão do responsável, 24/12/2026:… |

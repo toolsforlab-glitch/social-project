@@ -928,8 +928,8 @@
    "data": "2027-01-04",
    "titulo": "Minas Gerais: técnicos EaD do IFSULDEMINAS por sorteio e vagas remanescentes do IFTM",
    "tarefa": "Achados a 31/12/2026 em notícias (pebsp.com), ainda sem cursos no site. (1) IFSULDEMINAS, Edital 246/2026 (técnicos subsequentes EaD, 1.º semestre de 2027): Desenvolvimento de Sistemas, 1.000 vagas em 11 polos (Poços de Caldas 700; Andrelândia, Carandaí, Confins, Cruzília, Itajubá, Monte Sião, Nova Serrana, Paraisópolis, Sabará e Três Corações 30 cada) e Cafeicultura, 400 vagas; sorteio, sem prova; taxa de R$ 10 com isenção pedida até 08/01/2027 (E12: com a isenção ainda aberta, entra com o valor no cartão); inscrições até 20/01/2027 em vestibular.ifsuldeminas.edu.br. (2) IFTM, 987 vagas remanescentes em técnicos e graduação, inscrições até 22/01/2027: ver a forma de seleção (E3) e tirar a graduação (E11). Ler os editais no Chrome (PDF dentro da página, T18) e criar os que cumprirem as regras.",
-   "feito": "",
-   "notas": "2026-12-31: criado ao procurar técnicos integrados com vagas remanescentes.",
+   "feito": "2026-12-31",
+   "notas": "2026-12-31: criado ao procurar técnicos integrados com vagas remanescentes. 2026-12-31 (noite): adiantado. (1) IFSULDEMINAS: Edital 246/2026 (Retificação 1) lido no Chrome; são 13 ofertas em 6 campi, 6.010 vagas em 99 polos (não só Desenvolvimento de Sistemas e Cafeicultura). Passo ifsuldeminas_ead_2027.py: 14 cursos publicados (Recursos Humanos do Campus Carmo de Minas em dois: polos de MG e de SP), modalidade mista, por sorteio, com a taxa de R$ 10,00 e a isenção no cartão; pela E12 ficam até 08/01/2027 (último dia do pedido de isenção), embora as inscrições vão até 20/01. (2) IFTM, Edital 16/2026 de vagas remanescentes: só para transferência, reingresso e quem já tem diploma, com análise documental das disciplinas (E3 e E4): fica fora.",
    "precisa_do_responsavel": false
   }
  ]

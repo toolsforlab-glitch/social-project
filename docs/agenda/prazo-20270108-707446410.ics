@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-707446410@cursos-gratuitos
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Último dia de inscrição: Técnico em Desenvolvimento de Sistemas a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Poços de Caldas
+DESCRIPTION:Andrelândia\, Carandaí\, Cruzília\, Confins\, Itajubá\, Monte Sião\, Nova Serrana\, Paraisópolis\, Três Corações\, Sabará\, Poços de Caldas. Inscreva-se até hoje. Confirme na página oficial: https://vestibular.ifsuldeminas.edu.br/edital/412
+URL:https://vestibular.ifsuldeminas.edu.br/edital/412
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Desenvolvimento de Sistemas a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Poços de Caldas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,14 +1,14 @@
 {
  "data": "2026-12-31",
- "paginas": 8127,
- "cursos_abertos": 3862,
+ "paginas": 8155,
+ "cursos_abertos": 3876,
  "graves": {},
  "avisos": {
   "nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)": [
    "cursos.json"
   ],
   "títulos repetidos": [
-   "62 títulos em 582 páginas"
+   "62 títulos em 583 páginas"
   ]
  }
 }

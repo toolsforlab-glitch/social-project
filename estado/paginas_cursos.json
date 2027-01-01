@@ -78317,6 +78317,48 @@
 "titulo": "Técnicas para Vitrinismo",
 "ultimo": "2026-12-31"
 },
+"curso-tecnico-em-administracao-a-distancia-para-quem-ja-tem-o-ensi-c-4feb3139.html": {
+"cidades": [
+"Estiva",
+"Inconfidentes",
+"Munhoz",
+"Paraisópolis",
+"Campo Belo",
+"Alfenas",
+"Santa Rita de Caldas",
+"Monte Sião",
+"Ilicínea",
+"Monte Santo de Minas",
+"Andradas",
+"Jaíba",
+"São Gonçalo do Sapucaí"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-4feb3139",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Administração a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+"ultimo": "2026-12-31"
+},
+"curso-tecnico-em-administracao-a-distancia-para-quem-ja-tem-o-ensi-c-5d30a258.html": {
+"cidades": [
+"Passos"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-5d30a258",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Administração a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+"ultimo": "2026-12-31"
+},
 "curso-tecnico-em-administracao-abaetetuba-psa-sectet-2027-01-c-95a6d6af.html": {
 "assunto": "Administração e escritório",
 "cidades": [
@@ -80333,6 +80375,28 @@
 "titulo": "Técnico em Bioeconomia do Açaí – Mocajuba (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-cafeicultura-a-distancia-para-quem-ja-tem-o-ensin-c-e6ab325c.html": {
+"cidades": [
+"Alfenas",
+"Campos Gerais",
+"Coqueiral",
+"Carmo do Rio Claro",
+"Muzambinho",
+"Poços de Caldas",
+"Três Corações",
+"Três Pontas"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-e6ab325c",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Cafeicultura a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+"ultimo": "2026-12-31"
+},
 "curso-tecnico-em-ciencias-de-dados-belem-psa-sectet-2027-01-c-73ba8887.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
@@ -80598,6 +80662,21 @@
 "titulo": "Técnico em Confeitaria – Escola de Sabores Oscar (Asa Sul)",
 "ultimo": "2026-12-31"
 },
+"curso-tecnico-em-contabilidade-a-distancia-para-quem-ja-tem-o-ensi-c-6ad5a654.html": {
+"cidades": [
+"Passos"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-6ad5a654",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Contabilidade a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+"ultimo": "2026-12-31"
+},
 "curso-tecnico-em-contabilidade-com-ensino-medio-eja-rede-estadual-c-64afffda.html": {
 "assunto": "Finanças, contabilidade e crédito",
 "cidades": [
@@ -80739,6 +80818,32 @@
 "profissao"
 ],
 "titulo": "Técnico em Desenho da Construção Civil – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+"ultimo": "2026-12-31"
+},
+"curso-tecnico-em-desenvolvimento-de-sistemas-a-distancia-para-quem-c-960474b1.html": {
+"cidades": [
+"Andrelândia",
+"Carandaí",
+"Cruzília",
+"Confins",
+"Itajubá",
+"Monte Sião",
+"Nova Serrana",
+"Paraisópolis",
+"Três Corações",
+"Sabará",
+"Poços de Caldas"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-960474b1",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Técnico em Desenvolvimento de Sistemas a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Poços de Caldas",
 "ultimo": "2026-12-31"
 },
 "curso-tecnico-em-desenvolvimento-de-sistemas-altamira-psa-sectet-2-c-b0ac8ac0.html": {
@@ -82593,6 +82698,28 @@
 "titulo": "Técnico em Florestas – Paragominas (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
 },
+"curso-tecnico-em-fruticultura-a-distancia-para-quem-ja-tem-o-ensin-c-b6efe26a.html": {
+"cidades": [
+"Alfenas",
+"Ilicínea",
+"Jaíba",
+"Munhoz",
+"Paraisópolis",
+"São Gonçalo do Sapucaí",
+"Três Corações",
+"Monte Sião"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-b6efe26a",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Fruticultura a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+"ultimo": "2026-12-31"
+},
 "curso-tecnico-em-gastronomia-c-0a68ccff.html": {
 "assunto": "Cozinha, gastronomia e bar",
 "cidades": [
@@ -82783,6 +82910,33 @@
 ],
 "titulo": "Técnico em Gastronomia - turmas a partir de Fevereiro de 2027",
 "ultimo": "2026-12-04"
+},
+"curso-tecnico-em-geoprocessamento-a-distancia-para-quem-ja-tem-o-e-c-79387b03.html": {
+"cidades": [
+"Alfenas",
+"Campo Belo",
+"Inconfidentes",
+"Jaíba",
+"Monte Santo de Minas",
+"Munhoz",
+"Paraisópolis",
+"Santa Rita de Caldas",
+"São Gonçalo do Sapucaí",
+"Três Corações",
+"Boa Esperança",
+"Monte Sião"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-79387b03",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Técnico em Geoprocessamento a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-geoprocessamento-monte-alegre-psa-sectet-2027-01-c-219a07d5.html": {
 "assunto": "Construção civil e reformas",
@@ -82995,6 +83149,27 @@
 ],
 "titulo": "Técnico em Hospedagem (subsequente, para quem já terminou o ensino médio) – IFMT Campus Cuiabá – Cel. Octayde Jorge da Silva",
 "ultimo": "2026-11-27"
+},
+"curso-tecnico-em-informatica-a-distancia-para-quem-ja-tem-o-ensino-c-151396c2.html": {
+"cidades": [
+"Alfenas",
+"Areado",
+"Campos Gerais",
+"Ilicínea",
+"Muzambinho",
+"Três Pontas"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-151396c2",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Técnico em Informática a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-informatica-abaetetuba-psa-sectet-2027-01-c-a4c6beda.html": {
 "assunto": "Programação, dados e sistemas",
@@ -84443,6 +84618,31 @@
 "titulo": "Técnico em Manutenção Automotiva (para quem já tem o ensino médio) – rede estadual do Piauí 2027",
 "ultimo": "2026-12-19"
 },
+"curso-tecnico-em-manutencao-e-suporte-de-informatica-a-distancia-p-c-f7fc7d5b.html": {
+"cidades": [
+"Alfenas",
+"Alterosa",
+"Boa Esperança",
+"Cambuí",
+"Campestre",
+"Campo Belo",
+"Carmo do Rio Claro",
+"Machado",
+"Paraisópolis",
+"São Gonçalo do Sapucaí"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-f7fc7d5b",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Técnico em Manutenção e Suporte de Informática a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Machado",
+"ultimo": "2026-12-31"
+},
 "curso-tecnico-em-manutencao-e-suporte-em-informatica-c-76517524.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
 "cidades": [
@@ -84582,6 +84782,31 @@
 ],
 "titulo": "Técnico em Manutenção e Suporte em Informática – Monte Alegre (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-marketing-a-distancia-para-quem-ja-tem-o-ensino-m-c-3cf739e5.html": {
+"cidades": [
+"Alfenas",
+"Alterosa",
+"Andradas",
+"Boa Esperança",
+"Cambuí",
+"Campestre",
+"Campo Belo",
+"Carmo do Rio Claro",
+"Machado",
+"Paraisópolis",
+"São Gonçalo do Sapucaí"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-3cf739e5",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Marketing a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Machado",
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-marketing-belem-psa-sectet-2027-01-c-4f9463d6.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -84933,6 +85158,26 @@
 ],
 "titulo": "Técnico em Mecânica (subsequente, para quem já terminou o ensino médio) – IFSC Chapecó",
 "ultimo": "2026-12-18"
+},
+"curso-tecnico-em-meio-ambiente-a-distancia-para-quem-ja-tem-o-ensi-c-de4e7ea9.html": {
+"cidades": [
+"Alfenas",
+"Campos Gerais",
+"Boa Esperança",
+"Muzambinho",
+"Três Corações",
+"Cambuí"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-de4e7ea9",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Meio Ambiente a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-meio-ambiente-ananindeua-psa-sectet-2027-01-c-da8d02df.html": {
 "assunto": "Meio ambiente",
@@ -86281,6 +86526,45 @@
 "profissao"
 ],
 "titulo": "Técnico em Radiologia – Escola Técnica de Santa Maria",
+"ultimo": "2026-12-31"
+},
+"curso-tecnico-em-recursos-humanos-a-distancia-para-quem-ja-tem-o-e-c-67f23c2e.html": {
+"cidades": [
+"Bragança Paulista",
+"Botucatu",
+"Diadema",
+"São João da Boa Vista"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-67f23c2e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Recursos Humanos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Carmo de Minas (polos em São Paulo)",
+"ultimo": "2026-12-31"
+},
+"curso-tecnico-em-recursos-humanos-a-distancia-para-quem-ja-tem-o-e-c-d4f0c84e.html": {
+"cidades": [
+"Alfenas",
+"Andradas",
+"Campo Belo",
+"Conceição do Rio Verde",
+"Dom Viçoso",
+"Três Pontas",
+"Timóteo"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-d4f0c84e",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Recursos Humanos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Carmo de Minas",
 "ultimo": "2026-12-31"
 },
 "curso-tecnico-em-recursos-humanos-ananindeua-psa-sectet-2027-01-c-e94c36b6.html": {
@@ -87681,6 +87965,21 @@
 ],
 "titulo": "Técnico em Serviços de Restaurante e Bar",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-servicos-publicos-a-distancia-para-quem-ja-tem-o-c-434418bf.html": {
+"cidades": [
+"Passos"
+],
+"desde": "2026-12-31",
+"entidade": "Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS)",
+"id": "C-434418bf",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Técnico em Serviços Públicos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+"ultimo": "2026-12-31"
 },
 "curso-tecnico-em-servicos-publicos-e-privados-integrado-a-eja-ced-c-903d0b1d.html": {
 "cidades": [

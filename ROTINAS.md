@@ -212,7 +212,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (18)
+### Passos à mão (auditorias, conversões) (19)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -226,6 +226,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `gerar_icones.py` | à mão, quando um ícone do site mudar (mantido pelo responsável, 25/12/2026) |  | Gera o bloco de ícones do site/estilo.css (máscaras SVG em data URI, 19/12/2026). Uso: python3 scripts/gerar_icones.py > bloco.css e troque o bloco entre «Ícones» e… |
 | `gpt_certificado.py` | à mão (`verificar.yml`) |  | Pergunta ao GPT (22/11/2026), uma por entidade: há uma página OFICIAL que diga, com todas as letras, que o certificado dos cursos online desta entidade é gratuito (ou… |
 | `gpt_sebrae.py` | à mão (`verificar.yml`) |  | Pergunta única ao GPT (22/11/2026): há alguma página OFICIAL do Sebrae que diga, com todas as letras, que os cursos online da loja (os que a página chama só de “Curso… |
+| `iffar_eja_2027.py` | à mão (`verificar.yml`) |  | EJA-EPT do IFFar 2027 (Edital n.º 419/2026): seis cursos técnicos integrados ao ensino médio, um por campus. |
 | `ifnmg_acredita_moc.py` | à mão (`verificar.yml`) |  | IFNMG, Programa Acredita no Primeiro Passo, Montes Claros (MG): três cursos FIC gratuitos para quem está no CadÚnico (31/12/2026). |
 | `ifsuldeminas_ead_2027.py` | à mão (`verificar.yml`) |  | IFSULDEMINAS, Edital 246/2026: cursos técnicos subsequentes EaD do 1.º semestre de 2027, por sorteio (31/12/2026). |
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
@@ -254,12 +255,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
 
-### Sem uso (1)
-
-| Script | Onde corre | Claude | O que faz |
-|---|---|---|---|
-| `iffar_eja_2027.py` | — |  | EJA-EPT do IFFar 2027 (Edital n.º 419/2026): seis cursos técnicos integrados ao ensino médio, um por campus. |
-
 ### Listas de fontes
 
 | Lista | Quantas |
@@ -273,7 +268,6 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 ### Avisos do mapa
 
-- iffar_eja_2027.py: nenhum workflow, tarefa ou script o usa (candidato a sair; decide o responsável)
 - scripts/navegador/ilb_saberes.js: nenhum passo do Chrome o usa
 - scripts/navegador/ler_pdf_xy.js: nenhum passo do Chrome o usa
 

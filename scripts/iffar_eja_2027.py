@@ -37,34 +37,34 @@ FRASE_2ANOS = "as turmas dos cursos EJA/EPT que iniciarem no próximo ano já te
 FRASE_COTAS = ("O IFFar destina 35% das vagas à ampla concorrência, 5% a pessoas com deficiência (PcD) sem vínculo com escola "
                "pública e 60% a candidatos que cursaram integralmente o Ensino Fundamental em escolas públicas ou escolas "
                "comunitárias do campo conveniadas com o poder público.")
+FRASE_DOCS = ("No período previsto no Anexo I, o candidato convocado deverá levar, presencialmente, os documentos abaixo "
+              "relacionados")
 DOCUMENTOS = ("carteira de identidade e CPF, certidão de nascimento ou de casamento, comprovante de residência, comprovante "
               "de conclusão do ensino fundamental (histórico completo), requerimento de matrícula (Anexo VII do edital), "
               "laudo médico para quem concorre à cota de pessoas com deficiência")
 # campus, cidade, curso, vagas, endereço (Anexo III), e-mail do campus (Anexo III), necessidades
 CURSOS = [
     ("Alegrete", "Técnico em Agroindústria", 30, "RS 377, Km 27, Passo Novo", "cra.al@iffarroupilha.edu.br",
-     "profissao, alimentacao"),
+     "escola, profissao"),
     ("Jaguari", "Técnico em Comércio", 35, "BR 287, Km 360, Estrada do Chapadão", "cra.ja@iffarroupilha.edu.br",
-     "profissao"),
+     "escola, profissao"),
     ("Júlio de Castilhos", "Técnico em Alimentos", 35,
-     "RS 527, Estrada de Acesso Secundário a Tupanciretã, Distrito São João do Barro Preto",
-     "processo.seletivo.jc@iffarroupilha.edu.br", "profissao, alimentacao"),
+     "RS 527, Distrito São João do Barro Preto",
+     "processo.seletivo.jc@iffarroupilha.edu.br", "escola, profissao"),
     ("Santa Rosa", "Técnico em Alimentos", 35, "Av. Cel. Bráulio de Oliveira, 1400, Bairro Central",
-     "cra.sr@iffarroupilha.edu.br", "profissao, alimentacao"),
+     "cra.sr@iffarroupilha.edu.br", "escola, profissao"),
     ("São Borja", "Técnico em Gastronomia", 30, "Rua Otaviano Castilho Mendes, 355", "sra.sb@iffarroupilha.edu.br",
-     "profissao, alimentacao"),
+     "escola, profissao"),
     ("Uruguaiana", "Técnico em Comércio", 35, "Rua Monteiro Lobato, 4442, Bairro Cabo Luís Quevedo",
-     "cra.ug@iffarroupilha.edu.br", "profissao"),
+     "cra.ug@iffarroupilha.edu.br", "escola, profissao"),
 ]
 
 
-def montar(necessidades_validas=None):
+def montar():
     linhas = []
     for cidade, curso, vagas, endereco, email, nec in CURSOS:
         titulo = f"{curso} integrado ao ensino médio (EJA) – IFFar Campus {cidade}"
         cid = "C-" + hashlib.sha1((EDITAL + "|" + titulo.lower()).encode("utf-8")).hexdigest()[:8]
-        if necessidades_validas is not None:
-            nec = ", ".join(n for n in nec.split(", ") if n in necessidades_validas) or "profissao"
         desc = (f"Curso técnico gratuito do IFFar em {cidade} para quem tem 18 anos ou mais e ainda não terminou o ensino "
                 f"médio: faz o ensino médio e o curso de {curso} ao mesmo tempo (EJA). São {vagas} vagas, com aulas "
                 f"presenciais à noite, no Campus {cidade} ({endereco}). As turmas de 2027 têm duração prevista de dois "
@@ -90,6 +90,7 @@ def montar(necessidades_validas=None):
             f"turno: «{FRASE_TURNO}» ({NOTICIA}); Anexo II do edital: «{curso} - Noturno»",
             f"duração: «{FRASE_2ANOS}» ({NOTICIA_2ANOS}; notícia oficial de 10/12/2026)",
             f"vagas reservadas: «{FRASE_COTAS}» ({NOTICIA}; edital, item 2.1)",
+            f"documentos: «{FRASE_DOCS}» ({EDITAL}, item 4.1)",
         ])
         linhas.append({
             "ID": cid, "Estado": "Publicado", "Título": titulo, "Entidade": ENTIDADE, "Link": EDITAL, "Local": "BR-RS",

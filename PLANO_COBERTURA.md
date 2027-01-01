@@ -118,7 +118,7 @@ Para janeiro saem os pontos do Senar, do SEST SENAT, do IFNMG, da UTFPR, do Cefe
 
 Oficinas e cursos de arte (música, violão, dança, capoeira, teatro, circo, artes visuais, artesanato), dentro das regras; certificado é preferência. Situação a 01/01/2027: cerca de 250 cursos de arte no site, quase todos das Fábricas de Cultura (São Paulo, capital) e artesanato do Senar; capoeira, dança e violão quase não existem fora da capital paulista.
 
-Primeira ronda (01/01/2027, pesquisa na web e Chrome). Em janeiro quase tudo está fechado: as matrículas de arte das prefeituras abrem no fim de janeiro e em fevereiro.
+Primeira e segunda rondas (01/01/2027, pesquisa na web e Chrome; a segunda pelas capitais de todas as regiões). Em janeiro quase tudo está fechado: as matrículas de arte das prefeituras abrem no fim de janeiro e em fevereiro.
 
 | Fonte | Lugar | Resultado |
 |---|---|---|
@@ -139,6 +139,18 @@ Primeira ronda (01/01/2027, pesquisa na web e Chrome). Em janeiro quase tudo est
 | Escola Municipal de Cultura e Arte (EMCeA) | Campinas (SP) | Oficinas de dança, teatro, música, capoeira; chamadas por semestre. |
 | Oficinas Culturais da UGC | Jundiaí (SP) | Inscrições a partir de 02/01 segundo jornal; ver a página oficial. |
 | Cultura Presente nos Territórios (Secretaria de Cultura do RJ) | RJ, mais de 50 polos | Mais de 260 oficinas (violão, teatro, balé, capoeira); a chamada vista é de setembro de 2026; ver a de 2027. |
+| Fundação Cultural do Pará, Núcleo de Oficinas Curro Velho (com o Sesc) | Belém (PA) | Oficinas gratuitas de violão popular, bateria e técnica vocal, a partir de 12 anos, inscrição presencial; chamadas de setembro e novembro de 2026. Ver a de 2027. |
+| Vila das Artes (Secultfor) | Fortaleza (CE) | Formação Básica em Dança e Percursos Livres de Teatro costumam abrir de meados de janeiro ao início de fevereiro. Ver a chamada de 2027 e a forma de entrada. |
+| SESI-RN, Formando Talentos | Natal (RN) | Oficinas gratuitas de música, dança (dança de salão a partir de 18 anos) e artesanato, inscrição presencial; a chamada vista ia até 30 de abril. Ver a de 2027. |
+| Escola Municipal de Música | Cuiabá (MT) | Instrumentos e canto coral gratuitos, inscrição por formulário ou na Secretaria de Cultura; chamadas vistas em março e junho de 2026. |
+| UFPR, Oficinas Criativas | Curitiba e Matinhos (PR) | 13 oficinas gratuitas abertas à comunidade; em 2026 as inscrições abriram a 5 de janeiro. Ver se há edição de 2027. |
+| Escola de Música Villa-Lobos (Funarj) | Rio de Janeiro (RJ) | 114 vagas em técnicos de música, inscrições até 31/01/2027; ver no edital se há teste (E3). |
+| Teatro João Paulo II, CEU Norte e CEU Sul (Prefeitura) | Teresina (PI) | Oficinas de dança e teatro, matrícula presencial em março. |
+| CEFART (Fundação Clóvis Salgado) | Belo Horizonte (MG) | Seleção em duas etapas, já fechada para 2027: fora (E3). |
+| Emesp Tom Jobim; Conservatório de Tatuí | SP | Processo seletivo com prova prática: fora (E3). |
+| Funceb, técnico em Dança | Salvador (BA) | Processo seletivo, fechado: fora (E3). |
+| ETE de Criatividade Musical | Recife (PE) | 200 vagas em técnicos de música, inscrições fechadas em novembro; ver a forma de seleção na próxima. |
+| Oficinacultura (associação, convênio com Itaipu) | Curitiba (PR) | OSC: só com os 5 critérios (F2). |
 
 Como seguir: voltar a cada fonte na data da agenda; procurar por estado «oficinas culturais 2027 inscrições» e «escola de música/dança municipal matrículas 2027» nas capitais e nas cidades com mais de 200 mil habitantes; audição ou teste que classifica fica fora (E3); curso pago, mesmo barato, fica fora (E1).
 

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T22:49",
+ "atualizado": "2026-12-31T22:53",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -575028,14 +575028,14 @@
    "pais": "BR",
    "regiao": "Minas Gerais",
    "cidade": "Montes Claros",
-   "descricao": "Curso de qualificação profissional gratuito de 160 horas, presencial, em Montes Claros: instalação, montagem e manutenção de instalações elétricas prediais de baixa tensão e de sistemas fotovoltaicos. Para quem tem 18 anos ou mais, pelo menos o ensino fundamental I e está no CadÚnico. Aulas de segunda a quinta, das 18h30 às 21h30, no polo Village do Lago (IFNMG Campus Montes Claros), com lanche. 4 turmas de 40 vagas, por ordem de inscrição; 60% das vagas de cada turma são para mulheres. Início previsto em janeiro de 2027.",
+   "descricao": "Curso de qualificação profissional gratuito de 160 horas, presencial, em Montes Claros: instalação, montagem e manutenção de instalações elétricas prediais de baixa tensão e de sistemas fotovoltaicos. Para quem tem 18 anos ou mais, pelo menos o ensino fundamental I e está no CadÚnico. Aulas de segunda a quinta, das 18h30 às 21h30, no polo Village do Lago (IFNMG Campus Montes Claros), com lanche. 4 turmas de 40 vagas, por ordem de inscrição; 60% das vagas de cada turma são para mulheres. Início previsto em fevereiro de 2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
    "exclusivo_para": "Só para quem está inscrito no CadÚnico (ou recebe benefício dele)",
-   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).",
+   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).\nNão ter pendência no SISTEC (sistema do MEC que registra as matrículas em cursos profissionais): quem tiver, na matrícula ou na convocação, perde a vaga.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -575057,8 +575057,9 @@
    "primeiro_visto": "2026-12-31",
    "como_me_inscrever": [
     "Até 01/02/2027, inscreva-se no formulário on-line do edital (o botão abre o formulário) ou presencialmente nos polos e nos CRAS de Montes Claros listados no edital n.º 1866/2026 (Quadro 3).",
-    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico (emitido nos últimos 12 meses, com o NIS).",
-    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp para confirmar a matrícula."
+    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico. O comprovante tem de ser dos últimos 12 meses, trazer o NIS e mostrar o cadastro como «Ativo» ou «Atualizado».",
+    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp. Responda dentro do prazo que vier na mensagem: quem não confirma perde a vaga.",
+    "No primeiro dia de aula, entregue preenchido o requerimento de matrícula (Anexo II do edital)."
    ],
    "antes": [],
    "idade_minima": 18,
@@ -575106,7 +575107,7 @@
     "profissao"
    ],
    "exclusivo_para": "Só para quem está inscrito no CadÚnico (ou recebe benefício dele)",
-   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).",
+   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).\nNão ter pendência no SISTEC (sistema do MEC que registra as matrículas em cursos profissionais): quem tiver, na matrícula ou na convocação, perde a vaga.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -575128,8 +575129,9 @@
    "primeiro_visto": "2026-12-31",
    "como_me_inscrever": [
     "Até 04/01/2027, inscreva-se no formulário on-line do edital (o botão abre o formulário) ou presencialmente nos polos e nos CRAS de Montes Claros listados no edital n.º 1930/2026 (Quadro 3).",
-    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico (emitido nos últimos 12 meses, com o NIS).",
-    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp para confirmar a matrícula."
+    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico. O comprovante tem de ser dos últimos 12 meses, trazer o NIS e mostrar o cadastro como «Ativo» ou «Atualizado».",
+    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp. Responda dentro do prazo que vier na mensagem: quem não confirma perde a vaga.",
+    "No primeiro dia de aula, entregue preenchido o requerimento de matrícula (Anexo II do edital)."
    ],
    "antes": [],
    "idade_minima": 18,
@@ -575177,7 +575179,7 @@
     "profissao"
    ],
    "exclusivo_para": "Só para quem está inscrito no CadÚnico (ou recebe benefício dele)",
-   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).",
+   "requisitos": "Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\nSer beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).\nNão ter pendência no SISTEC (sistema do MEC que registra as matrículas em cursos profissionais): quem tiver, na matrícula ou na convocação, perde a vaga.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -575199,8 +575201,9 @@
    "primeiro_visto": "2026-12-31",
    "como_me_inscrever": [
     "Até 04/01/2027, inscreva-se no formulário on-line do edital (o botão abre o formulário) ou presencialmente nos polos e nos CRAS de Montes Claros listados no edital n.º 1948/2026 (Quadro 3).",
-    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico (emitido nos últimos 12 meses, com o NIS).",
-    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp para confirmar a matrícula."
+    "Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino fundamental I e o comprovante do CadÚnico. O comprovante tem de ser dos últimos 12 meses, trazer o NIS e mostrar o cadastro como «Ativo» ou «Atualizado».",
+    "As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em https://fadetec.org.br/editais-2026/; depois a equipe do curso entra em contato por e-mail ou WhatsApp. Responda dentro do prazo que vier na mensagem: quem não confirma perde a vaga.",
+    "No primeiro dia de aula, entregue preenchido o requerimento de matrícula (Anexo II do edital)."
    ],
    "antes": [],
    "idade_minima": 18,

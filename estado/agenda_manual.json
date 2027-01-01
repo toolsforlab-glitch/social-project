@@ -249,15 +249,16 @@
    "titulo": "Pronasci Juventude São Paulo (IFSP): decidir se entra (entrevista com pontos)",
    "tarefa": "C-22c63c8a está em Rever: 1.000 vagas gratuitas com bolsa de R$ 500 para jovens de 15 a 24 anos em 9 cidades de SP, inscrições até 10/01/2027. A seleção é por entrevista de acolhimento: 80 pontos sociais e 20 de «interesse e motivação», sem eliminação por conhecimento. O responsável decide se isso cabe na I5 (critérios sociais) ou fica fora pela E3. Data-limite: 10/01/2027.",
    "precisa_do_responsavel": true,
-   "feito": ""
+   "feito": "2027-01-01",
+   "notas": "2027-01-01: o responsável decidiu que entra (I5); publicado pelo passo pronasci_juventude_sp.py, com a entrevista dita no aviso do cartão."
   },
   {
    "data": "2026-12-21",
    "titulo": "UNA-SUS: cursos de iniciação à pesquisa clínica, decidir se entram (F10)",
    "tarefa": "Decisão do responsável. São 4 cursos on-line gratuitos da Fiocruz Brasília na UNA-SUS (Introdução à epidemiologia clínica, 20 h, e três partes de «Elaborando um protocolo de ensaio clínico randomizado», 10 h cada). Os quatro (https://www.unasus.gov.br/cursos/curso/47050, 47047, 47048 e 47049) têm matrícula até 14/06/2027, conferida no Chrome a 20/12/2026. Respondem à busca sem resultado «pesquisa clínica», mas o público é «Profissionais que trabalham com pesquisa e profissionais que desejam iniciar estudos e pesquisas no campo da pesquisa clínica», e a F10 deixa fora os cursos de pesquisa e os clínicos especializados. Se disser que sim, criar os quatro cursos; se disser que não, marcar como feito.",
    "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": ""
+   "feito": "2027-01-01",
+   "notas": "2027-01-01: o responsável decidiu deixar de fora (F10)."
   },
   {
    "data": "2026-12-22",
@@ -405,7 +406,7 @@
    "tarefa": "Ver se o SENAI ES publicou o «Comunicado de Vagas – Cursos de Aperfeiçoamento e Qualificação Profissional – Gratuidade Regimental 2027/1» (o de 2026/1 abriu a 19/12/2025; matrícula em loja.senaies.com.br). Se sim, ler o comunicado (gratuidade, datas, forma de preenchimento das vagas, cursos e cidades) e criar o resultado (geral, com contagem M12, se forem muitas turmas).",
    "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito. 2026-12-28: o leitor ainda não apanha o edital (filtro «COMUNICADO DE VAGAS» em comunicados() de senai_es.py sem mudança); continua com o responsável; remarcado para 04/01/2027."
+   "notas": "2026-12-18: ainda não saiu (a página de editais, lida no Chrome, só tem os aditamentos de 2026/2); remarcado para 21/12. 2026-12-21: ainda não saiu (a página, lida no Chrome, só tem documentos de 2026); remarcado para 28/12. 2026-12-25: saiu (link «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E QUALIFICAÇÃO PROFISSIONAL 2027», https://senaies.com.br/wp-content/uploads/2026/12/VAGAS-CURSOS-FIC-2027.pdf, de 10/12/2026), lido no Chrome: gratuidade e ordem de chegada com as frases que senai_es.py procura, cerca de 200 turmas em 10 cidades. O leitor não o apanha porque o link não diz «COMUNICADO DE VAGAS» (filtro de comunicados()); levado ao responsável. Se o filtro for corrigido, o leitor cria as turmas (M8) e este item fica feito. 2026-12-28: o leitor ainda não apanha o edital (filtro «COMUNICADO DE VAGAS» em comunicados() de senai_es.py sem mudança); continua com o responsável; remarcado para 04/01/2027. 2027-01-01: o responsável aprovou alargar o filtro (feito em senai_es.py: vale «Edital vagas» além de «Comunicado de vagas»). Duas rodadas nesse dia: a página de editais respondeu 403 ao GitHub (a 27/12 ainda abria). Ver de novo a 04/01; se continuar, ler o PDF no Chrome (VPN do Brasil) e guardar a lista em estado/."
   },
   {
    "data": "2027-01-04",
@@ -442,9 +443,9 @@
    "data": "2027-01-04",
    "titulo": "EJA da rede estadual do Maranhão 2027: cidades (C-efd60d2c em Rever)",
    "tarefa": "A matrícula da EJA estadual do Maranhão é de 04 a 15/01/2027, direto nos Centros de Ensino (Edital 018/2026 da Seduc-MA). O edital não lista as cidades nem as escolas com EJA. O responsável decide se o curso leva «Todo o estado do Maranhão» (M14); se disser que sim, ou se a Seduc-MA publicar a lista, preencher a Cidade e passar a Publicado.",
-   "precisa_do_responsavel": true,
+   "precisa_do_responsavel": false,
    "feito": "",
-   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório. 2026-12-15 (conversa): o Claude recomendou manter em Rever, sem «Todo o estado», até haver lista de cidades; falta a resposta do responsável."
+   "notas": "2026-12-15: criado pela tarefa diária; pergunta enviada no relatório. 2026-12-15 (conversa): o Claude recomendou manter em Rever, sem «Todo o estado», até haver lista de cidades; falta a resposta do responsável. 2027-01-01: o responsável decidiu: não publicar com «Todo o estado do Maranhão». Fica em Rever; só entra se a Seduc-MA publicar a lista de cidades."
   },
   {
    "data": "2027-01-04",

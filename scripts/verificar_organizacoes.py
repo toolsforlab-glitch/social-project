@@ -55,18 +55,33 @@ def copia_do_chrome(url):
     return ""
 
 
+_LIDAS = {}       # endereço -> texto (cada página é lida uma só vez por rodada)
+_SITES_FORA = {}  # site -> nome do erro (depois da primeira falha, não se volta a tentar esse site na rodada)
+
+
 def ler_fontes(urls):
+    """01/01/2027: a rodada estourava os 10 minutos porque cada unidade voltava a esperar 30 s por sites que não
+    respondem ao GitHub (as 16 escolas do DF, lidas pela cópia do Chrome). Agora cada página é lida uma vez e um site
+    que falhou não é tentado de novo na mesma rodada."""
     textos, falhas = [], []
     for u in urls:
         # a cópia do Chrome vale também quando a página abre no GitHub mas vem sem o conteúdo (portal do IFSC)
         copia = copia_do_chrome(u)
         if copia:
             textos.append(copia)
+        site = (re.match(r"https?://([^/:?#]+)", u) or [None, u])[1].lower()
         try:
-            textos.append(texto_de_html(baixar(u, timeout=30)))
+            if u not in _LIDAS:
+                if site in _SITES_FORA:
+                    raise RuntimeError(_SITES_FORA[site])
+                _LIDAS[u] = texto_de_html(baixar(u, timeout=20))
+            textos.append(_LIDAS[u])
         except Exception as e:  # noqa: BLE001
+            nome = str(e) if isinstance(e, RuntimeError) and site in _SITES_FORA else type(e).__name__
+            if type(e).__name__ != "HTTPError":  # um 404 ou 403 é resposta do site: as outras páginas dele ainda se tentam
+                _SITES_FORA.setdefault(site, nome)
             if not copia:
-                falhas.append(f"{u} ({type(e).__name__})")
+                falhas.append(f"{u} ({nome})")
     return textos, falhas
 
 

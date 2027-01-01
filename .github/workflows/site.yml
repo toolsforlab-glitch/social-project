@@ -52,7 +52,7 @@ jobs:
         run: cd scripts && python3 centec.py || echo 'Centec não atualizado'
 
       - name: Verificar e publicar unidades (sem Claude)
-        timeout-minutes: 10
+        timeout-minutes: 15
         run: cd scripts && python3 verificar_organizacoes.py || echo 'Unidades não verificadas'
 
       - name: Gerar o site a partir da planilha

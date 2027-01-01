@@ -1,4 +1,10 @@
 {
- "tratados": {},
- "lista_vazia_desde": "2026-12-12"
+ "tratados": {
+  "senai-pi-edital-vestas-dom-inocencio-vxvcwm5-pdf|edital-vestas-dom-inocencio_vxVcwM5.pdf|3": {
+   "data": "2027-01-01",
+   "inscricao_ate": "",
+   "cursos": 0,
+   "fora": "E3: À prova objetiva, de caráter eliminatório e classificatório, será constituida de 20 (vinte) questões objetivas de múltipla escolha"
+  }
+ }
 }

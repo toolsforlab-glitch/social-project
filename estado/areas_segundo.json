@@ -1,88 +1,1714 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "ensaio": false,
  "contagem": {
   "novo": 0,
-  "tambem": 0
+  "tambem": 32
  },
  "cursos": [
   {
-   "id": "C-41a91f38",
-   "titulo": "Agricultor Orgânico (Programa Mulheres Mil) – Só mulheres",
-   "assunto": "Agricultura e pecuária",
+   "id": "C-4649bf53",
+   "titulo": "Canva e CapCut (Cursos de Férias da SECTI)",
+   "assunto": "Informática básica e escritório digital",
    "Assunto também": "—"
   },
   {
-   "id": "C-385db2b8",
-   "titulo": "Auxiliar de Almoxarifado",
-   "assunto": "Logística e estoque",
+   "id": "C-ab1017ac",
+   "titulo": "Fotografia (Cursos de Férias da SECTI)",
+   "assunto": "Design, fotografia e comunicação",
    "Assunto também": "—"
   },
   {
-   "id": "C-ba362355",
-   "titulo": "Canto em conjunto: prática musical para canto coral e cênico",
+   "id": "C-7d5423d3",
+   "titulo": "Inteligência Artificial (Cursos de Férias da SECTI)",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-efe7aa55",
+   "titulo": "Letramento Digital (Cursos de Férias da SECTI)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0eb086cc",
+   "titulo": "Python (Cursos de Férias da SECTI)",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3c203501",
+   "titulo": "Artes Plásticas – Fábrica de Cultura Vila Curuçá",
    "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-2fc2debd",
-   "titulo": "Recursos de Glosas",
-   "assunto": "Finanças, contabilidade e crédito",
-   "Assunto também": "—"
-  },
-  {
-   "id": "C-6e1d72b7",
-   "titulo": "Com apoio do FAC, projeto oferece cursos gratuitos para trabalhar nos bastidores de shows no Gama",
+   "id": "C-ce84a45c",
+   "titulo": "Balé – Fábrica de Cultura Vila Curuçá",
    "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-c5e428b5",
-   "titulo": "Cursos gratuitos na Casa da Mãe Atípica têm matrículas prorrogadas",
+   "id": "C-2a66a4a4",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Artesanato",
+   "Assunto também": "Costura e moda"
+  },
+  {
+   "id": "C-ecfb2df5",
+   "titulo": "Canto Coral – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-512ea95a",
+   "titulo": "Capoeira – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-54934520",
+   "titulo": "Circo – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0bb88de0",
+   "titulo": "Contrabaixo – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-109fe108",
+   "titulo": "Criação de Games – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-2ee9e135",
+   "titulo": "Dança Teatro – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7c31ec52",
+   "titulo": "Danças e Ritmos – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f5e71eff",
+   "titulo": "Desenho e Pintura – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-14e107f2",
+   "titulo": "Drones – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-caaa42ee",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-e09a9a48",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2e3ab7d4",
+   "titulo": "Graffiti – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Artesanato"
+  },
+  {
+   "id": "C-2fc5d369",
+   "titulo": "Informática – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c578a41f",
+   "titulo": "Informática básica – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e953ad1e",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ba92da25",
+   "titulo": "Moda – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b561d677",
+   "titulo": "Percussão e Bateria – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7b0d8e11",
+   "titulo": "Prática de Banda – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-8691ad3e",
+   "titulo": "Robótica – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c6248c53",
+   "titulo": "Street Dance – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-04925ae1",
+   "titulo": "Teatro – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1cecffca",
+   "titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f81258fb",
+   "titulo": "Teclado – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6bc7de1c",
+   "titulo": "Tranças e Penteados Afros – Fábrica de Cultura Vila Curuçá",
    "assunto": "Beleza e estética",
    "Assunto também": "—"
   },
   {
-   "id": "C-cdfea7f3",
-   "titulo": "Profissionaliza reabre inscrições para 90 vagas em cursos gratuitos de qualificação profissional",
-   "assunto": "Vendas, atendimento e comércio",
+   "id": "C-bf757bf0",
+   "titulo": "Violão – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-3157715a",
-   "titulo": "Montagem, Manutenção e Configuração de Computadores",
-   "assunto": "Redes, suporte e manutenção de computadores",
+   "id": "C-7aef0aad",
+   "titulo": "Violino e Viola – Fábrica de Cultura Vila Curuçá",
+   "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-c51d0a8d",
-   "titulo": "Sistemas Hidraúlicos e Eletrohidraúlicos",
-   "assunto": "Mecânica e manutenção",
+   "id": "C-e1e094d8",
+   "titulo": "Balé – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-e0531c97",
-   "titulo": "Técnicas Instalações Elétricas Prediais",
-   "assunto": "Eletricidade e energia",
+   "id": "C-8a9314e5",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Sapopemba",
+   "assunto": "Artesanato",
+   "Assunto também": "Costura e moda"
+  },
+  {
+   "id": "C-5451049d",
+   "titulo": "Canto Coral – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-c477ed4b",
-   "titulo": "Comandos Elétricos",
-   "assunto": "Eletricidade e energia",
+   "id": "C-3fd150cb",
+   "titulo": "Capoeira – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
    "Assunto também": "—"
   },
   {
-   "id": "C-614fb85c",
-   "titulo": "Gestão da Produção",
+   "id": "C-34235c06",
+   "titulo": "Cerâmica – Fábrica de Cultura Sapopemba",
+   "assunto": "Artesanato",
+   "Assunto também": "Indústria e produção"
+  },
+  {
+   "id": "C-b02d9fd6",
+   "titulo": "Circo – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d789991e",
+   "titulo": "Contrabaixo – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0c5c935e",
+   "titulo": "Criação de Games – Fábrica de Cultura Sapopemba",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-bab57b3b",
+   "titulo": "Drones – Fábrica de Cultura Sapopemba",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-9b279f4d",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Sapopemba",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-3a44a1d9",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Sapopemba",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-bc0bb052",
+   "titulo": "Fotografia – Fábrica de Cultura Sapopemba",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-1f9593f4",
+   "titulo": "Guitarra – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-4ce99631",
+   "titulo": "Informática – Fábrica de Cultura Sapopemba",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-272094da",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Sapopemba",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-66d7c34d",
+   "titulo": "Moda – Fábrica de Cultura Sapopemba",
+   "assunto": "Costura e moda",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-564d21b6",
+   "titulo": "Orquestra de Violões – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-487b5e82",
+   "titulo": "Pandeiro, Tamborim e Cuíca – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b5c7e8d9",
+   "titulo": "Percussão – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-73140955",
+   "titulo": "Produção Musical – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Programação, dados e sistemas"
+  },
+  {
+   "id": "C-d147dad0",
+   "titulo": "Robótica – Fábrica de Cultura Sapopemba",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-30eff6e5",
+   "titulo": "Sopro Madeiras – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d789cd15",
+   "titulo": "Sopro Metais – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-165bff7a",
+   "titulo": "Teatro – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Educação e trabalho social"
+  },
+  {
+   "id": "C-8ad73b7b",
+   "titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Educação e trabalho social"
+  },
+  {
+   "id": "C-8321537f",
+   "titulo": "Teclado – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fb3888d8",
+   "titulo": "Violão – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1ca705d4",
+   "titulo": "Violino e Viola – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-40e8bd77",
+   "titulo": "Violoncelo – Fábrica de Cultura Sapopemba",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0194f297",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Artesanato",
+   "Assunto também": "Costura e moda"
+  },
+  {
+   "id": "C-e12c9bb6",
+   "titulo": "Canto Coral – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-baf34c46",
+   "titulo": "Cerâmica – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Artesanato",
+   "Assunto também": "Indústria e produção"
+  },
+  {
+   "id": "C-61f8da63",
+   "titulo": "Contrabaixo – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3b24f3c5",
+   "titulo": "Drones – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-8b0b2379",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-2f6dda24",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-2a500b26",
+   "titulo": "Graffiti – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Artesanato",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-08cead70",
+   "titulo": "Informática – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-36f2d541",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-130a83b0",
+   "titulo": "Moda – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ee227372",
+   "titulo": "Percussão – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b04139e8",
+   "titulo": "Prática de Banda – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-bae7254e",
+   "titulo": "Produção Musical – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "Programação, dados e sistemas"
+  },
+  {
+   "id": "C-9a12667e",
+   "titulo": "Robótica – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-70f6390d",
+   "titulo": "Sopro Madeiras – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f5bc59a6",
+   "titulo": "Sopro Metais – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c2a1805b",
+   "titulo": "Street Dance – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2b853a7a",
+   "titulo": "Teatro – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-9c81300d",
+   "titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dacfe0a1",
+   "titulo": "Teclado – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e44f0bd2",
+   "titulo": "Violão – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fddcf1d5",
+   "titulo": "Violino e Viola – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0f66fd9a",
+   "titulo": "Violoncelo – Fábrica de Cultura Itaim Paulista",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-088d9a01",
+   "titulo": "Artes Visuais – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-656a8ff1",
+   "titulo": "Balé – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2cb9ad7a",
+   "titulo": "Canto Coral – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1b1f5089",
+   "titulo": "Circo – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-34081dcb",
+   "titulo": "Circo (Fábrica Espetáculo) – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e203a6f5",
+   "titulo": "Criação de Games – Fábrica de Cultura Parque Belém",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b43124e8",
+   "titulo": "Dança de Salão – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-898cc826",
+   "titulo": "Dança e Expressão – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-892a59d4",
+   "titulo": "Drones – Fábrica de Cultura Parque Belém",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "Mecânica e manutenção"
+  },
+  {
+   "id": "C-9c2ad3c7",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Parque Belém",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b0dbfe3f",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Parque Belém",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-07f9067f",
+   "titulo": "Fotografia – Fábrica de Cultura Parque Belém",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d98d8fca",
+   "titulo": "Graffiti – Fábrica de Cultura Parque Belém",
+   "assunto": "Artesanato",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-66eb7c93",
+   "titulo": "Guitarra – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5728f4f3",
+   "titulo": "Informática – Fábrica de Cultura Parque Belém",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a092d5e8",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Parque Belém",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6e31a5cb",
+   "titulo": "Moda – Fábrica de Cultura Parque Belém",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-519bb33f",
+   "titulo": "Palhaçaria – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-22fd7b07",
+   "titulo": "Prática de Conjunto: Sopro Metais – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-38a24eb3",
+   "titulo": "Robótica – Fábrica de Cultura Parque Belém",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1050a5fd",
+   "titulo": "Robótica e Maker – Fábrica de Cultura Parque Belém",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d69674c6",
+   "titulo": "Street Dance – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b547159c",
+   "titulo": "Teatro – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1ac8d6fa",
+   "titulo": "Teclado – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ee2580a0",
+   "titulo": "Violão – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a7802c86",
+   "titulo": "Violino e Viola – Fábrica de Cultura Parque Belém",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b144c6ff",
+   "titulo": "Artes Plásticas – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-09a2832c",
+   "titulo": "Balé – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-26e229f1",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Artesanato",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-54513523",
+   "titulo": "Canto Coral – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fc540349",
+   "titulo": "Capoeira – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5fccb5f3",
+   "titulo": "Circo – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-08b84df9",
+   "titulo": "Criação de Games – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3675d830",
+   "titulo": "Dança de Salão – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0f4f7522",
+   "titulo": "Danças Brasileiras – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c1a95d2a",
+   "titulo": "Drones – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b2224866",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-26bd57db",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-45548f2a",
+   "titulo": "Fotografia – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-bc636066",
+   "titulo": "Guitarra – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5ada814d",
+   "titulo": "Informática – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2003b4c6",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1ddde549",
+   "titulo": "Marcenaria Maker – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Indústria e produção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-997eb9e7",
+   "titulo": "Moda – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-cd8cc63d",
+   "titulo": "Percussão e Bateria – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ffa1a533",
+   "titulo": "Robótica – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f9b87278",
+   "titulo": "Sopro Metais – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-45aec1cd",
+   "titulo": "Street Dance – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ff340ef0",
+   "titulo": "Teatro – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6cad10f5",
+   "titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b88602c5",
+   "titulo": "Teclado – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-915920d2",
+   "titulo": "Violão – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e13cf1f4",
+   "titulo": "Violino e Viola – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fdde4ddb",
+   "titulo": "Violoncelo – Fábrica de Cultura Cidade Tiradentes",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3e227701",
+   "titulo": "Artes Visuais – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-8b4b869a",
+   "titulo": "Audiovisual – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "Programação, dados e sistemas"
+  },
+  {
+   "id": "C-c577c5c2",
+   "titulo": "Balé – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e5c8c76c",
+   "titulo": "Canto Coral – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7ccdb824",
+   "titulo": "Circo – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-8590fa9c",
+   "titulo": "Criação de Games – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-acada0d9",
+   "titulo": "Dança de Salão – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f0291c0c",
+   "titulo": "Drones – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-db7a511c",
+   "titulo": "Fábrica de Games – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1977a342",
+   "titulo": "Informática – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-34ed0aa9",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2ef6c8f6",
+   "titulo": "Moda e Têxtil – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-352cf4c4",
+   "titulo": "Prática de Banda – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-097c6e34",
+   "titulo": "Produção Musical – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b96224f8",
+   "titulo": "Robótica – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c917ab8c",
+   "titulo": "Street Dance – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-de388b91",
+   "titulo": "Teatro – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3a8ea2c6",
+   "titulo": "Teatro (Fábrica Espetáculo) – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f23ecdd6",
+   "titulo": "Violão – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-806c845b",
+   "titulo": "Violino e Viola – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b0929793",
+   "titulo": "Violoncelo – Fábrica de Cultura São Bernardo do Campo",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0a28ee21",
+   "titulo": "Artes Visuais – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e8169a26",
+   "titulo": "Balé – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-33cda225",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Santos",
+   "assunto": "Artesanato",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b5fb2288",
+   "titulo": "Canto Coral – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-94f937c5",
+   "titulo": "Circo – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7648b491",
+   "titulo": "Criação de Games – Fábrica de Cultura Santos",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-46fb4379",
+   "titulo": "Dança Contemporânea – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-edf36319",
+   "titulo": "Dança de Salão – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1c08e0ed",
+   "titulo": "Drones – Fábrica de Cultura Santos",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f57f2122",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Santos",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Música, artes e cultura"
+  },
+  {
+   "id": "C-b079a005",
+   "titulo": "Forró – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-063dc312",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Santos",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6991733e",
+   "titulo": "Jazz Contemporâneo – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-95da5d8e",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Santos",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-61077165",
+   "titulo": "Marcenaria Maker – Fábrica de Cultura Santos",
+   "assunto": "Indústria e produção",
+   "Assunto também": "Design, fotografia e comunicação"
+  },
+  {
+   "id": "C-89c6ce4a",
+   "titulo": "Moda – Fábrica de Cultura Santos",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-145d68e5",
+   "titulo": "Percussão – Fábrica de Cultura Santos",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-fdc2eb38",
+   "titulo": "Robótica – Fábrica de Cultura Santos",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b67f43b9",
+   "titulo": "Robótica e Drones – Fábrica de Cultura Santos",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-98ff7708",
+   "titulo": "Técnico em Enfermagem – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-24fe7ab7",
+   "titulo": "Técnico em Informática – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d98bc5d4",
+   "titulo": "Técnico em Administração – Escola Técnica Deputado Juarezão (Brazlândia)",
    "assunto": "Administração e escritório",
    "Assunto também": "—"
   },
   {
-   "id": "C-5a6322ba",
-   "titulo": "Acionamentos Elétricos",
+   "id": "C-b1394c30",
+   "titulo": "Desenvolvedor de Jogos Eletrônicos – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2d87e872",
+   "titulo": "Doula – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e698a408",
+   "titulo": "Flebotomista – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-9cc74fbc",
+   "titulo": "Montagem e Configuração de Computadores – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0183addf",
+   "titulo": "Programador de Sistemas – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-26f07a82",
+   "titulo": "Assistente de Recursos Humanos – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b4365d15",
+   "titulo": "Assistente Administrativo – Escola Técnica Deputado Juarezão (Brazlândia)",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c068da41",
+   "titulo": "Técnico em Administração – Escola Técnica de Ceilândia",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5368b569",
+   "titulo": "Técnico em Informática – Escola Técnica de Ceilândia",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-007220aa",
+   "titulo": "Técnico em Recursos Humanos – Escola Técnica de Ceilândia",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-4b349c6a",
+   "titulo": "Técnico em Logística – Escola Técnica de Ceilândia",
+   "assunto": "Logística e estoque",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-95145b34",
+   "titulo": "Técnico em Administração integrado à EJA – Escola Técnica de Ceilândia",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dfa641f2",
+   "titulo": "Técnico em Informática integrado à EJA – Escola Técnica de Ceilândia",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-471d0799",
+   "titulo": "Cabeleireiro – Escola Técnica de Ceilândia",
+   "assunto": "Beleza e estética",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5001fcf2",
+   "titulo": "Barbeiro – Escola Técnica de Ceilândia",
+   "assunto": "Beleza e estética",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a414fecf",
+   "titulo": "Costureiro Industrial do Vestuário – Escola Técnica de Ceilândia",
+   "assunto": "Costura e moda",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5ac15eaf",
+   "titulo": "Eletricista Instalador Predial de Baixa Tensão – Escola Técnica de Ceilândia",
    "assunto": "Eletricidade e energia",
    "Assunto também": "—"
+  },
+  {
+   "id": "C-11b4a213",
+   "titulo": "Manicure e Pedicure – Escola Técnica de Ceilândia",
+   "assunto": "Beleza e estética",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-14f0296e",
+   "titulo": "Marceneiro – Escola Técnica de Ceilândia",
+   "assunto": "Indústria e produção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dce5cc3c",
+   "titulo": "Mecânico de Motores Ciclo Otto – Escola Técnica de Ceilândia",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-488c4a7c",
+   "titulo": "Montador de Equipamentos Eletrônicos (Robótica) – Escola Técnica de Ceilândia",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-84f1137a",
+   "titulo": "Operador de Computador – Escola Técnica de Ceilândia",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3c26d59e",
+   "titulo": "Desenvolvedor de Jogos Eletrônicos – Escola Técnica de Ceilândia",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-9becb58c",
+   "titulo": "Programador de Dispositivos Móveis – Escola Técnica de Ceilândia",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-72cf7e1f",
+   "titulo": "Instalador de Sistemas Eletrônicos de Segurança – Escola Técnica de Ceilândia",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3ec33398",
+   "titulo": "Programador Web – Escola Técnica de Ceilândia",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-45a7d6e9",
+   "titulo": "Técnico em Desenvolvimento em Sistemas integrado ao ensino médio – CEMI Gama",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d4fed3cf",
+   "titulo": "Técnico em Enfermagem – Escola Técnica do Guará",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-bb30c860",
+   "titulo": "Técnico em Nutrição e Dietética – Escola Técnica do Guará",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c21f2a8c",
+   "titulo": "Técnico em Informática – Escola Técnica do Guará",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-eb57aac4",
+   "titulo": "Técnico em Desenvolvimento de Sistemas – Escola Técnica do Guará",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-04a12bc8",
+   "titulo": "Cuidador de Idoso – Escola Técnica do Guará",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2d4deda1",
+   "titulo": "Operador de Computador – Escola Técnica do Guará",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5d07410e",
+   "titulo": "Programador de Dispositivos Móveis – Escola Técnica do Guará",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-94816d74",
+   "titulo": "Desenhista de Animação – Escola Técnica do Guará",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1441eb50",
+   "titulo": "Programador Web – Escola Técnica do Guará",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ebb5bc38",
+   "titulo": "Técnico em Edificações – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-dbc48231",
+   "titulo": "Técnico em Design de Móveis – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e726f883",
+   "titulo": "Técnico em Desenho da Construção Civil – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-067c65f4",
+   "titulo": "Assistente Administrativo – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-07e7cc3d",
+   "titulo": "Operador de Computador – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-160401ad",
+   "titulo": "Editor de Projeto Visual Gráfico – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b12325f6",
+   "titulo": "Técnico em Administração – Escola Técnica de Planaltina",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-eb34e287",
+   "titulo": "Técnico em Saúde Bucal – Escola Técnica de Planaltina",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ceb4545a",
+   "titulo": "Técnico em Enfermagem – Escola Técnica de Planaltina",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1d0ea135",
+   "titulo": "Técnico em Nutrição e Dietética – Escola Técnica de Planaltina",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-42de22be",
+   "titulo": "Técnico em Análises Clínicas – Escola Técnica de Planaltina",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-ed60afd2",
+   "titulo": "Assistente de Recursos Humanos – Escola Técnica de Planaltina",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3f0e5c6c",
+   "titulo": "Informação e Documentação Escolar – Escola Técnica de Planaltina",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-37b71396",
+   "titulo": "Instalação de Redes de Computadores – Escola Técnica de Planaltina",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-adc60ec8",
+   "titulo": "Técnico em Informática para Internet integrado ao ensino médio – CED Stella dos Cherubins (Planaltina)",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1ee43fb2",
+   "titulo": "Técnico em Desenvolvimento de Sistemas – Escola Técnica de Santa Maria",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-42b9a012",
+   "titulo": "Técnico em Redes de Computadores – Escola Técnica de Santa Maria",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d4d66986",
+   "titulo": "Técnico em Radiologia – Escola Técnica de Santa Maria",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a455fe14",
+   "titulo": "Técnico em Estética – Escola Técnica de Santa Maria",
+   "assunto": "Beleza e estética",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-e3fdfb92",
+   "titulo": "Técnico em Massoterapia – Escola Técnica de Santa Maria",
+   "assunto": "Beleza e estética",
+   "Assunto também": "Saúde e cuidado de pessoas"
+  },
+  {
+   "id": "C-52807c5a",
+   "titulo": "Massagem – Escola Técnica de Santa Maria",
+   "assunto": "Beleza e estética",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-1ec9253b",
+   "titulo": "Auxiliar de Prótese Dentária – Escola Técnica de Santa Maria",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7613da5c",
+   "titulo": "Operador de Computador – Escola Técnica de Santa Maria",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7afec6e7",
+   "titulo": "Auxiliar de Produção Farmacêutica – Escola Técnica de Santa Maria",
+   "assunto": "Indústria e produção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-4cf3d414",
+   "titulo": "Montador de Equipamentos Eletroeletrônicos (Robótica) – Escola Técnica de Santa Maria",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-cb90b5fd",
+   "titulo": "Especialização técnica em Convergência Digital – Escola Técnica de Santa Maria",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e10dff23",
+   "titulo": "Técnico em Programação de Jogos Digitais integrado ao ensino médio – CED 310 de Santa Maria",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-c4c12c25",
+   "titulo": "Técnico em Eletrônica – Escola Técnica de Brasília (Taguatinga)",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0d306fb4",
+   "titulo": "Técnico em Eletrotécnica – Escola Técnica de Brasília (Taguatinga)",
+   "assunto": "Eletricidade e energia",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b37c5a27",
+   "titulo": "Técnico em Informática – Escola Técnica de Brasília (Taguatinga)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-2556c083",
+   "titulo": "Técnico em Telecomunicações – Escola Técnica de Brasília (Taguatinga)",
+   "assunto": "Eletrônica e automação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-51ac848b",
+   "titulo": "Técnico em Computação Gráfica integrado ao ensino médio – CEMI Taguatinga",
+   "assunto": "Design, fotografia e comunicação",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-973813d8",
+   "titulo": "Assistente Administrativo – CESAS (Asa Sul)",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-a43d1247",
+   "titulo": "Auxiliar de Cozinha – CESAS (Asa Sul)",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d62127c5",
+   "titulo": "Operador de Computador – CESAS (Asa Sul)",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-903d0b1d",
+   "titulo": "Técnico em Serviços Públicos e Privados integrado à EJA – CED 02 do Cruzeiro",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-638e9cb4",
+   "titulo": "Agente Comunitário de Saúde – CED 02 do Cruzeiro",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-81dc3c46",
+   "titulo": "Cuidador de Idoso – CED 02 do Cruzeiro",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7727d97f",
+   "titulo": "Atendente de Farmácia – CED 02 do Cruzeiro",
+   "assunto": "Saúde e cuidado de pessoas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3e130123",
+   "titulo": "Instrumento musical: Alaúde (B1) – Escola de Música de Brasília",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-7c34ef6a",
+   "titulo": "Instrumento musical: Harpa – Escola de Música de Brasília",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-671622c0",
+   "titulo": "Instrumento musical: Trompa – Escola de Música de Brasília",
+   "assunto": "Música, artes e cultura",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e88e6262",
+   "titulo": "Técnico em Gastronomia – Escola de Sabores Oscar (Asa Sul)",
+   "assunto": "Cozinha, gastronomia e bar",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-0232f894",
+   "titulo": "Técnico em Confeitaria – Escola de Sabores Oscar (Asa Sul)",
+   "assunto": "Panificação, confeitaria e alimentos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-931092e2",
+   "titulo": "Masseiro – Escola de Sabores Oscar (Asa Sul)",
+   "assunto": "Beleza e estética",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6e95e7f8",
+   "titulo": "Técnico em Informática para Internet integrado ao ensino médio – CEMI Cruzeiro",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-acae74b7",
+   "titulo": "Eletricista Instalador Predial e Fotovoltaico – IFNMG (Acredita no Primeiro Passo), Montes Claros",
+   "assunto": "Eletricidade e energia",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e2cd359e",
+   "titulo": "Mecânico de Manutenção de Ar-Condicionado – IFNMG (Acredita no Primeiro Passo), Montes Claros",
+   "assunto": "Mecânica e manutenção",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-02be9356",
+   "titulo": "Pedreiro de Alvenaria – IFNMG (Acredita no Primeiro Passo), Montes Claros",
+   "assunto": "Construção civil e reformas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-d4f0c84e",
+   "titulo": "Técnico em Recursos Humanos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Carmo de Minas",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-67f23c2e",
+   "titulo": "Técnico em Recursos Humanos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Carmo de Minas (polos em São Paulo)",
+   "assunto": "Recursos humanos",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-4feb3139",
+   "titulo": "Técnico em Administração a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-b6efe26a",
+   "titulo": "Técnico em Fruticultura a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-79387b03",
+   "titulo": "Técnico em Geoprocessamento a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-f7fc7d5b",
+   "titulo": "Técnico em Manutenção e Suporte de Informática a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Machado",
+   "assunto": "Redes, suporte e manutenção de computadores",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-3cf739e5",
+   "titulo": "Técnico em Marketing a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Machado",
+   "assunto": "Vendas, atendimento e comércio",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-e6ab325c",
+   "titulo": "Técnico em Cafeicultura a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+   "assunto": "Agricultura e pecuária",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-151396c2",
+   "titulo": "Técnico em Informática a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+   "assunto": "Informática básica e escritório digital",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-de4e7ea9",
+   "titulo": "Técnico em Meio Ambiente a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Muzambinho",
+   "assunto": "Meio ambiente",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-5d30a258",
+   "titulo": "Técnico em Administração a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-6ad5a654",
+   "titulo": "Técnico em Contabilidade a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+   "assunto": "Finanças, contabilidade e crédito",
+   "Assunto também": "Administração e escritório"
+  },
+  {
+   "id": "C-434418bf",
+   "titulo": "Técnico em Serviços Públicos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos",
+   "assunto": "Administração e escritório",
+   "Assunto também": "—"
+  },
+  {
+   "id": "C-960474b1",
+   "titulo": "Técnico em Desenvolvimento de Sistemas a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Poços de Caldas",
+   "assunto": "Programação, dados e sistemas",
+   "Assunto também": "Redes, suporte e manutenção de computadores"
+  },
+  {
+   "id": "C-010da46c",
+   "titulo": "Condutor de Turismo de Pesca - Turmas 2027A",
+   "assunto": "Turismo, hotelaria e eventos",
+   "Assunto também": "Pesca e aquicultura"
   }
  ]
 }

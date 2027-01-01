@@ -1,16 +1,294 @@
 {
- "data": "2026-12-31",
- "classificados": 6,
+ "data": "2027-01-01",
+ "classificados": 318,
  "contagem": {
-  "Informática básica e escritório digital": 2,
-  "Design, fotografia e comunicação": 1,
-  "Programação, dados e sistemas": 2,
-  "Não é formação profissional": 1
+  "Não é formação profissional": 36,
+  "Música, artes e cultura": 107,
+  "Artesanato": 9,
+  "Programação, dados e sistemas": 27,
+  "Eletrônica e automação": 28,
+  "Design, fotografia e comunicação": 14,
+  "Informática básica e escritório digital": 19,
+  "Costura e moda": 8,
+  "Beleza e estética": 8,
+  "(dúvida)": 3,
+  "Indústria e produção": 4,
+  "Saúde e cuidado de pessoas": 15,
+  "Administração e escritório": 12,
+  "Redes, suporte e manutenção de computadores": 5,
+  "Recursos humanos": 5,
+  "Logística e estoque": 1,
+  "Eletricidade e energia": 3,
+  "Mecânica e manutenção": 2,
+  "Construção civil e reformas": 3,
+  "Cozinha, gastronomia e bar": 2,
+  "Panificação, confeitaria e alimentos": 1,
+  "Agricultura e pecuária": 2,
+  "Vendas, atendimento e comércio": 1,
+  "Meio ambiente": 1,
+  "Finanças, contabilidade e crédito": 1,
+  "Turismo, hotelaria e eventos": 1
  },
  "duvidas": [
   {
-   "id": "C-4649bf53",
-   "titulo": "Canva e CapCut (Cursos de Férias da SECTI)"
+   "id": "C-109fe108",
+   "titulo": "Criação de Games – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-f5e71eff",
+   "titulo": "Desenho e Pintura – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-14e107f2",
+   "titulo": "Drones – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-caaa42ee",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-2e3ab7d4",
+   "titulo": "Graffiti – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-e953ad1e",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-6bc7de1c",
+   "titulo": "Tranças e Penteados Afros – Fábrica de Cultura Vila Curuçá"
+  },
+  {
+   "id": "C-0c5c935e",
+   "titulo": "Criação de Games – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-738ec8ea",
+   "titulo": "Desenho e Pintura – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-38ed7989",
+   "titulo": "Desenho e Quadrinhos – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-bab57b3b",
+   "titulo": "Drones – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-9b279f4d",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-3a44a1d9",
+   "titulo": "Foto e Vídeo – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-bc0bb052",
+   "titulo": "Fotografia – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-272094da",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Sapopemba"
+  },
+  {
+   "id": "C-59c436be",
+   "titulo": "Desenho e Pintura – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-3b24f3c5",
+   "titulo": "Drones – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-8b0b2379",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-2a500b26",
+   "titulo": "Graffiti – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-36f2d541",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-bae7254e",
+   "titulo": "Produção Musical – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-9a12667e",
+   "titulo": "Robótica – Fábrica de Cultura Itaim Paulista"
+  },
+  {
+   "id": "C-e203a6f5",
+   "titulo": "Criação de Games – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-892a59d4",
+   "titulo": "Drones – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-9c2ad3c7",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-d98d8fca",
+   "titulo": "Graffiti – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-a092d5e8",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-38a24eb3",
+   "titulo": "Robótica – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-1050a5fd",
+   "titulo": "Robótica e Maker – Fábrica de Cultura Parque Belém"
+  },
+  {
+   "id": "C-08b84df9",
+   "titulo": "Criação de Games – Fábrica de Cultura Cidade Tiradentes"
+  },
+  {
+   "id": "C-c1a95d2a",
+   "titulo": "Drones – Fábrica de Cultura Cidade Tiradentes"
+  },
+  {
+   "id": "C-b2224866",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Cidade Tiradentes"
+  },
+  {
+   "id": "C-2003b4c6",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Cidade Tiradentes"
+  },
+  {
+   "id": "C-ffa1a533",
+   "titulo": "Robótica – Fábrica de Cultura Cidade Tiradentes"
+  },
+  {
+   "id": "C-8b4b869a",
+   "titulo": "Audiovisual – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-8590fa9c",
+   "titulo": "Criação de Games – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-f0291c0c",
+   "titulo": "Drones – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-db7a511c",
+   "titulo": "Fábrica de Games – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-34ed0aa9",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-b96224f8",
+   "titulo": "Robótica – Fábrica de Cultura São Bernardo do Campo"
+  },
+  {
+   "id": "C-0a28ee21",
+   "titulo": "Artes Visuais – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-33cda225",
+   "titulo": "Bordado e Adereços – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-7648b491",
+   "titulo": "Criação de Games – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-1c08e0ed",
+   "titulo": "Drones – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-f57f2122",
+   "titulo": "Fábrica de Games – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-95da5d8e",
+   "titulo": "Laboratório de Criação (Maker) – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-fdc2eb38",
+   "titulo": "Robótica – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-b67f43b9",
+   "titulo": "Robótica e Drones – Fábrica de Cultura Santos"
+  },
+  {
+   "id": "C-24fe7ab7",
+   "titulo": "Técnico em Informática – Escola Técnica Deputado Juarezão (Brazlândia)"
+  },
+  {
+   "id": "C-5368b569",
+   "titulo": "Técnico em Informática – Escola Técnica de Ceilândia"
+  },
+  {
+   "id": "C-dfa641f2",
+   "titulo": "Técnico em Informática integrado à EJA – Escola Técnica de Ceilândia"
+  },
+  {
+   "id": "C-84f1137a",
+   "titulo": "Operador de Computador – Escola Técnica de Ceilândia"
+  },
+  {
+   "id": "C-72cf7e1f",
+   "titulo": "Instalador de Sistemas Eletrônicos de Segurança – Escola Técnica de Ceilândia"
+  },
+  {
+   "id": "C-c21f2a8c",
+   "titulo": "Técnico em Informática – Escola Técnica do Guará"
+  },
+  {
+   "id": "C-94816d74",
+   "titulo": "Desenhista de Animação – Escola Técnica do Guará"
+  },
+  {
+   "id": "C-adc60ec8",
+   "titulo": "Técnico em Informática para Internet integrado ao ensino médio – CED Stella dos Cherubins (Planaltina)"
+  },
+  {
+   "id": "C-cb90b5fd",
+   "titulo": "Especialização técnica em Convergência Digital – Escola Técnica de Santa Maria"
+  },
+  {
+   "id": "C-e10dff23",
+   "titulo": "Técnico em Programação de Jogos Digitais integrado ao ensino médio – CED 310 de Santa Maria"
+  },
+  {
+   "id": "C-b37c5a27",
+   "titulo": "Técnico em Informática – Escola Técnica de Brasília (Taguatinga)"
+  },
+  {
+   "id": "C-2556c083",
+   "titulo": "Técnico em Telecomunicações – Escola Técnica de Brasília (Taguatinga)"
+  },
+  {
+   "id": "C-903d0b1d",
+   "titulo": "Técnico em Serviços Públicos e Privados integrado à EJA – CED 02 do Cruzeiro"
+  },
+  {
+   "id": "C-6e95e7f8",
+   "titulo": "Técnico em Informática para Internet integrado ao ensino médio – CEMI Cruzeiro"
+  },
+  {
+   "id": "C-79387b03",
+   "titulo": "Técnico em Geoprocessamento a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Inconfidentes"
+  },
+  {
+   "id": "C-434418bf",
+   "titulo": "Técnico em Serviços Públicos a distância (para quem já tem o ensino médio) – IFSULDEMINAS Campus Passos"
+  },
+  {
+   "id": "C-010da46c",
+   "titulo": "Condutor de Turismo de Pesca - Turmas 2027A"
   }
  ]
 }

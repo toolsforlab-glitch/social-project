@@ -254,6 +254,12 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `requisitos.py` | usado por construir_site.py |  | Requisitos de cada curso num formato curto, para o «Este curso é para mim?» da busca (1/12/2026, pedido do responsável). |
 | `seo.py` | usado por construir_site.py, paginas_cursos.py, paginas_guias.py, paginas_lugar.py |  | Dados estruturados (schema.org em JSON-LD) para buscadores e assistentes de IA (30/11/2026, regra M22). |
 
+### Sem uso (1)
+
+| Script | Onde corre | Claude | O que faz |
+|---|---|---|---|
+| `iffar_eja_2027.py` | — |  | EJA-EPT do IFFar 2027 (Edital n.º 419/2026): seis cursos técnicos integrados ao ensino médio, um por campus. |
+
 ### Listas de fontes
 
 | Lista | Quantas |
@@ -267,6 +273,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 
 ### Avisos do mapa
 
+- iffar_eja_2027.py: nenhum workflow, tarefa ou script o usa (candidato a sair; decide o responsável)
 - scripts/navegador/ilb_saberes.js: nenhum passo do Chrome o usa
 - scripts/navegador/ler_pdf_xy.js: nenhum passo do Chrome o usa
 

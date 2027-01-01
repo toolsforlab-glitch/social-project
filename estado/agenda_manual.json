@@ -986,8 +986,8 @@
    "titulo": "IFFar, EJA-EPT 2027: completar o cartão C-4774b908 com o Edital 419/2026",
    "tarefa": "O responsável decidiu a 01/01/2027 que o curso entra (classificação por maior idade, mais tempo fora da escola e menor renda: critério social, I5). O cartão está Publicado, mas pobre: o título é o da notícia («Cursos EJA/EPT do IFFar terão duração de dois anos a partir de 2027»), não tem descrição nem requisitos, e «Como me inscrever» manda ligar para o IFFar. Ler no Chrome o Edital 419/2026 do IFFar e preencher: título do curso, cursos por campus (Alegrete, Jaguari, Júlio de Castilhos, Santa Rosa, São Borja, Uruguaiana; um curso por linha, M8), vagas, requisitos, como se inscreve, critério de classificação dito no cartão, e o botão para o portal de inscrição (M34). Inscrições até 29/01/2027.",
    "precisa_do_responsavel": false,
-   "feito": "",
-   "notas": ""
+   "feito": "2027-01-01",
+   "notas": "2027-01-01: feito no mesmo dia, a pedido do responsável: seis cursos criados (C-29e01ac7 Alegrete, C-1f96f5bb Jaguari, C-ac507fa5 Júlio de Castilhos, C-72718945 Santa Rosa, C-38cb0a32 São Borja, C-3a00b514 Uruguaiana) pelo passo iffar_eja_2027.py; cartão geral C-4774b908 Oculto."
   }
  ]
 }

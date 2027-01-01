@@ -830,7 +830,7 @@
    "regiao": "",
    "cidade": "",
    "entidade": "TransEmpregos",
-   "nota": "Acrescentada a 2027-01-01 (F12; publicado por decisão do responsável, com a checagem F13 incompleta por falta de CNPJ). Conferir se o curso continua aberto e gratuito e se o site tem outros cursos; procurar o CNPJ."
+   "nota": "Acrescentada a 2027-01-01 (F12; publicado por decisão do responsável, com a checagem F13 incompleta por falta de CNPJ). Conferir se o curso continua aberto e gratuito e se o site tem outros cursos; o CNPJ foi procurado de novo a 2027-01-01 (páginas do site e três buscas) e não apareceu; não insistir todos os dias, rever na checagem F13 semestral."
   },
   {
    "nome": "Prefeitura de São Paulo – Portas Abertas: Português para Imigrantes",
@@ -841,16 +841,6 @@
    "cidade": "São Paulo",
    "entidade": "Prefeitura de São Paulo (Secretaria Municipal de Educação)",
    "nota": "Acrescentada a 2027-01-01. Um curso publicado pelo passo portas_abertas_sp.py com a lista de 20 escolas de 2026. Conferir quando sair a lista de 2027 e se a página passa a dizer como é a inscrição e os horários; atualizar o script."
-  },
-  {
-   "nome": "Generation Brasil – programas gratuitos",
-   "url": "https://brazil.generation.org/ache-uma-carreira",
-   "tipo": "lista",
-   "local": "BR-SP",
-   "regiao": "",
-   "cidade": "",
-   "entidade": "Generation Brasil",
-   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais, CNPJ de 2019). AINDA NÃO PUBLICADA: falta ler como é a seleção de cada programa (I5) nas páginas /programas/... Se a seleção couber, publicar um curso por programa."
   }
  ]
 }

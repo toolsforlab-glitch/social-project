@@ -27,6 +27,7 @@ def main():
               "Situação das inscrições", "Link", "Página do curso"):
         print(f"[{k}] {r.get(k) or ''}")
     mud = {"Estado": "Publicado", "Aviso no site": AVISO, "Mudança a rever": "FALSE",
+           "O que falta confirmar": "O edital não diz que cursos FIC são nem fala de certificado.",
            "Notas": (r.get("Notas") or "") + f"\n{HOJE}: Publicado por decisão do responsável: a entrevista com pontos é "
                     f"quase toda social (80 de 100) e não elimina por conhecimento; entra pela I5, com aviso no cartão."}
     if (r.get("Estado") or "") == "Publicado" and (r.get("Aviso no site") or "") == AVISO:

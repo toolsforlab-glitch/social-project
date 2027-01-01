@@ -27,6 +27,13 @@ FRASE_HORARIO = "As aulas serão realizadas presencialmente, de segunda a quinta
 FRASE_LANCHE = "Será fornecido lanche aos estudantes nos dias de realização das aulas."
 FRASE_IDADE = "tiverem idade igual ou superior a 18 (dezoito) anos na data da matrícula"
 FRASE_ESC = "possuírem, no mínimo, o Ensino Fundamental I completo"
+# Auditoria de 01/01/2027 (conferida nos editais, no Chrome): início do 1866 em fevereiro (Edital 2010, de 28/12/2026),
+# pendência no SISTEC, CadÚnico «Ativo» ou «Atualizado», confirmar no prazo e requerimento no 1.º dia de aula.
+EDITAL_2010 = "https://fadetec.org.br/wp-content/uploads/2026/12/SEI_2824777_Edital___REITORIA_2010.pdf"
+FRASE_SISTEC = ("O candidato que apresentar qualquer tipo de pendência no SISTEC no momento da matrícula ou convocação "
+                "perderá automaticamente o direito à vaga")
+FRASE_CADUNICO = ("Serão aceitos apenas comprovantes emitidos nos últimos 12 meses, que atestem que o cadastro encontra-se "
+                  "na condição de \"Ativo\" ou \"Atualizado\".")
 FRASE_MULHERES = ("serão reservados 60% (sessenta por cento) das vagas para candidatas do sexo feminino, considerando o "
                   "total de vagas ofertadas em cada turma")
 CURSOS = [
@@ -34,7 +41,7 @@ CURSOS = [
      "pdf": "https://fadetec.org.br/wp-content/uploads/2026/11/Edital-1866-Selecao-de-discentes_-Eletricista-Instalador-Predial-e-Fotovoltaico.pdf",
      "form": "https://forms.gle/H23qyQRjRyPUXY8k7", "prazo": "2027-02-01", "prazo_txt": "01/02/2027",
      "prazo_frase": "Prorrogação do prazo de inscrição até o dia 01 de fevereiro de 2027",
-     "gratis": FRASE_GRATIS_1866, "ordem": FRASE_ORDEM_1866,
+     "gratis": FRASE_GRATIS_1866, "ordem": FRASE_ORDEM_1866, "inicio": "fevereiro",
      "vagas": "4 turmas de 40 vagas", "sobre": "instalação, montagem e manutenção de instalações elétricas prediais de baixa "
                                               "tensão e de sistemas fotovoltaicos", "nec": "profissao"},
     {"titulo": "Mecânico de Manutenção de Ar-Condicionado", "edital": "1930/2026",
@@ -61,13 +68,16 @@ def montar():
                 f"Para quem tem 18 anos ou mais, pelo menos o ensino fundamental I e está no CadÚnico. Aulas de segunda a "
                 f"quinta, das 18h30 às 21h30, no polo Village do Lago (IFNMG Campus Montes Claros), com lanche. "
                 f"{c['vagas'][:1].upper() + c['vagas'][1:]}, por ordem de inscrição; 60% das vagas de cada turma são para "
-                f"mulheres. Início previsto em janeiro de 2027.")
+                f"mulheres. Início previsto em {c.get('inicio', 'janeiro')} de 2027.")
         como = (f"1. Até {c['prazo_txt']}, inscreva-se no formulário on-line do edital (o botão abre o formulário) ou "
                 f"presencialmente nos polos e nos CRAS de Montes Claros listados no edital n.º {c['edital']} (Quadro 3).\n"
                 "2. Tenha à mão: documento com foto, CPF, histórico escolar ou declaração de conclusão do ensino "
-                "fundamental I e o comprovante do CadÚnico (emitido nos últimos 12 meses, com o NIS).\n"
+                "fundamental I e o comprovante do CadÚnico. O comprovante tem de ser dos últimos 12 meses, trazer o NIS e "
+                "mostrar o cadastro como «Ativo» ou «Atualizado».\n"
                 "3. As vagas são preenchidas pela ordem da inscrição. A lista de classificação sai em "
-                f"{PAGINA}; depois a equipe do curso entra em contato por e-mail ou WhatsApp para confirmar a matrícula.")
+                f"{PAGINA}; depois a equipe do curso entra em contato por e-mail ou WhatsApp. Responda dentro do prazo "
+                "que vier na mensagem: quem não confirma perde a vaga.\n"
+                "4. No primeiro dia de aula, entregue preenchido o requerimento de matrícula (Anexo II do edital).")
         evid = " | ".join([
             f"gratuito: «{c.get('gratis', FRASE_GRATIS)}» ({c['pdf']}, item 3.1; lido no Chrome a {HOJE})",
             f"abertura: «{c['prazo_frase']}» ({PAGINA})",
@@ -77,14 +87,19 @@ def montar():
             f"escolaridade: «{FRASE_ESC}» ({c['pdf']}, item 4.1.1)",
             f"turno: «{FRASE_HORARIO}» ({c['pdf']}, item 3.7.1)",
             f"ajuda: «{FRASE_LANCHE}» ({c['pdf']}, item 3.4)",
-        ])
+            f"matrícula: «{FRASE_SISTEC}» ({c['pdf']}, item 5.7); «{FRASE_CADUNICO}» (item "
+            f"{'4.3.3.2' if c['edital'] == '1866/2026' else '4.3.2.2'})",
+        ] + ([f"início: «Onde se lê: Janeiro de 2027. Leia-se: Fevereiro de 2027.» ({EDITAL_2010}, item 1.1)"]
+             if c.get("inicio") else []))
         linhas.append({
             "ID": cid, "Estado": "Publicado", "Título": titulo, "Entidade": ENTIDADE, "Link": PAGINA, "Local": "BR-MG",
             "Modalidade": "presencial", "País": "BR", "Região": "Minas Gerais", "Cidade": "Montes Claros",
             "Descrição": desc, "Necessidades": c["nec"], "Perfis": "todos",
             "Condição de acesso": "Só para quem está inscrito no CadÚnico (ou recebe benefício dele)",
             "Requisitos": ("Ter pelo menos o ensino fundamental I completo.\nTer 18 anos ou mais na data da matrícula.\n"
-                           "Ser beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico)."),
+                           "Ser beneficiário ou estar inscrito no Cadastro Único para Programas Sociais (CadÚnico).\n"
+                           "Não ter pendência no SISTEC (sistema do MEC que registra as matrículas em cursos "
+                           "profissionais): quem tiver, na matrícula ou na convocação, perde a vaga."),
             "Inscrições até": c["prazo"], "Duração": "160 horas", "Link verificado": "SIM", "Primeiro visto": HOJE,
             "Última verificação": HOJE, "Origem": "navegador (Chrome)",
             "Notas": (f"{HOJE}: criado pelo passo ifnmg_acredita_moc.py a partir do edital n.º {c['edital']} da FADETEC/IFNMG "
@@ -94,7 +109,8 @@ def montar():
             "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Falhas seguidas do link": "0",
             "Evidência": evid, "Campos comprovados": "gratuito, abertura, data, vagas, idade, escolaridade, turno, ajuda",
             "Mudança a rever": "FALSE",
-            "O que falta confirmar": "O edital não diz o dia do início (só «janeiro/2027») nem se dá certificado.",
+            "O que falta confirmar": (f"O edital não diz o dia do início (só «{c.get('inicio', 'janeiro')}/2027») nem se "
+                                      "dá certificado."),
             "Idade mínima": "18", "Escolaridade mínima": "5º ano do Ensino Fundamental", "Turno": "Noite",
             "Ajuda de custo ou transporte": "Lanche nos dias de aula", "Página do curso": c["form"],
             "Destino do link": "formulario",
@@ -114,9 +130,12 @@ def main():
     alteracoes = []
     for r in base.tabela("Cursos"):
         c = por_id.get(r.get("ID"))
-        if c and r.get("Evidência") != c["Evidência"]:
-            alteracoes.append((r["_linha"], {"Evidência": c["Evidência"]}))
-    print(f"Evidência a atualizar em {len(alteracoes)} curso(s) já gravado(s).")
+        if c:
+            mud = {k: c[k] for k in ("Descrição", "Requisitos", "Como me inscrever", "O que falta confirmar", "Evidência")
+                   if (r.get(k) or "") != c[k]}
+            if mud:
+                alteracoes.append((r["_linha"], mud))
+    print(f"Textos a atualizar em {len(alteracoes)} curso(s) já gravado(s).")
     for c in novos:
         print(" ", c["ID"], c["Título"], c["Inscrições até"])
     if ensaio:

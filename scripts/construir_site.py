@@ -104,9 +104,13 @@ def descricao_curta(descricao):
 
 
 def regra_vagas(texto):
-    """«sorteio», «ordem» (ordem de inscrição/chegada) ou "" (24/11/2026). Só a partir de frases da fonte."""
+    """«sorteio», «matricula» (ordem de chegada no dia da matrícula), «ordem» (ordem de inscrição/chegada) ou ""
+    (24/11/2026). Só a partir de frases da fonte."""
     if re.search(r"\bsorte(?:io|ad[ao]s?|ar)\b", texto or "", re.I):
         return "sorteio"
+    # a vaga é de quem chega primeiro no dia da matrícula, e não de quem se inscreve primeiro (auditoria de 1/1/2027)
+    if re.search(r"ordem de chegada (?:para|na|à) (?:a )?matr[íi]cula", texto or "", re.I):
+        return "matricula"
     if re.search(r"ordem (?:de|das) (?:data e hor[áa]rio d[ae] )?inscri[çc]|ordem de chegada|ordem de preenchimento|ordem cronol[óo]gica (?:de|das) inscri", texto or "", re.I):
         return "ordem"
     return ""

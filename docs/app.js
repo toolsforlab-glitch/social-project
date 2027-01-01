@@ -1928,6 +1928,7 @@
         // como se distribuem as vagas (regra de 24/11/2026: sorteio e ordem de inscrição entram, com aviso claro)
         (c.aviso ? '<p class="vagas-aviso">' + esc(c.aviso) + '</p>' : "") +  // coluna «Aviso no site» (T14)
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'
+         : c.vagas === "matricula" ? '<p class="vagas-aviso">Vagas por ordem de chegada no dia da matrícula: a inscrição não garante a vaga.</p>'
          : c.vagas === "ordem" ? '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' : "") +
         // cartão geral: quantas turmas reúne, com a data da contagem (28/11/2026)
         (c.turmas_abertas ? '<p class="turmas-geral">Inclui ' + c.turmas_abertas.toLocaleString("pt-BR") +
@@ -2114,6 +2115,7 @@
       return '<li class="curso grupo"><h2>' + titulo + "</h2>" +
         (c.entidade ? '<p class="entidade">' + esc(c.entidade) + "</p>" : "") +
         (c.vagas === "sorteio" ? '<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>'
+         : c.vagas === "matricula" ? '<p class="vagas-aviso">Vagas por ordem de chegada no dia da matrícula: a inscrição não garante a vaga.</p>'
          : c.vagas === "ordem" ? '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' : "") +
         '<ul class="factos">' + factos.join("") + "</ul>" +
         (condicoes.length ? '<p class="condicao">' + condicoes.join(". ") + "</p>" : "") +

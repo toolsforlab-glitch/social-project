@@ -397,6 +397,7 @@ def cartao(c, turmas, cidades, lugar):
     desc = ('<p class="descricao">' + ("" if c.get("descricao_origem") == "pagina" else '<span class="rotulo">Em resumo:</span> ')
             + e(c["descricao"]) + "</p>") if c.get("descricao") else ""
     vagas = ('<p class="vagas-aviso">Vagas por sorteio: inscrever-se não garante a vaga.</p>' if c.get("vagas") == "sorteio"
+             else '<p class="vagas-aviso">Vagas por ordem de chegada no dia da matrícula: a inscrição não garante a vaga.</p>' if c.get("vagas") == "matricula"
              else '<p class="vagas-aviso">Vagas por ordem de inscrição: inscreva-se cedo.</p>' if c.get("vagas") == "ordem" else "")
     # aviso público escrito pelo responsável na coluna «Aviso no site» (ex.: data trocada no edital, regra T14; 8/12/2026)
     if c.get("aviso"):

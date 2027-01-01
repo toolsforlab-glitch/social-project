@@ -32,6 +32,15 @@ FRASE_DATAS = ("As inscrições estarão abertas e poderão ser realizadas no pe
                "14h, até 20 de janeiro de 2027, às 17h59")
 FRASE_ISENCAO = ("O período para solicitação de isenção da taxa de inscrição será de 23 de novembro de 2026, a partir das "
                  "14h, até 08 de janeiro de 2027, às 17h59.")
+# Auditoria de 01/01/2027 (itens 8.1, 8.2, 8.3.1 e 8.9 do edital, conferidos no Chrome): bolsa integral, documentos que
+# também valem, a isenção depende de aprovação e a taxa paga não é devolvida.
+AVISO = ("A inscrição custa R$ 10,00. Até 08/01/2027 dá para pedir isenção: quem tem renda familiar de até 1,5 salário "
+         "mínimo por pessoa e fez o ensino fundamental em escola pública, ou em escola particular com bolsa integral. "
+         "Quem paga a taxa pode se inscrever até 20/01/2027.")
+FRASE_ISENCAO_QUEM = ("ter concluído ou estar cursando o Ensino Fundamental em escola da rede pública ou com bolsa integral "
+                      "em escola da rede privada")
+FRASE_NAO_DEVOLVE = ("O valor referente ao pagamento da taxa de inscrição realizado antes da divulgação dos resultados de "
+                     "pedidos de isenção não será devolvido pelo IFSULDEMINAS")
 FRASE_TAXA = "O valor da taxa de inscrição deste edital é de R$10,00 (dez reais)"
 FRASE_ESC = ("Para ingressar nos cursos técnicos subsequentes deste edital, é obrigatório ter concluído o Ensino Médio "
              "até a data da solicitação de matrícula.")
@@ -117,18 +126,24 @@ def montar():
                     f"As vagas são preenchidas por sorteio eletrônico, sem prova.")
             como = ("1. Na página do edital, clique em «Iniciar Inscrição» e entre com a sua conta gov.br (com o seu "
                     "próprio CPF). O curso e o polo escolhem-se durante a inscrição.\n"
-                    "2. A inscrição custa R$ 10,00 (Pix, cartão ou boleto GRU). Não paga quem tem renda familiar de até "
-                    "1,5 salário mínimo por pessoa (R$ 2.431,50) e fez o ensino fundamental em escola pública ou com "
-                    "bolsa integral: peça a isenção até 08/01/2027, às 17h59, no próprio sistema, com o histórico escolar "
-                    "e a Folha Resumo do CadÚnico dos últimos 2 anos, em PDF. Quem paga a taxa pode se inscrever até "
+                    "2. A inscrição custa R$ 10,00 (Pix, cartão ou boleto GRU). Quem paga a taxa pode se inscrever até "
                     "20/01/2027, às 17h59.\n"
-                    f"3. Só entram no sorteio as inscrições «Confirmadas». O sorteio do Campus {nome_campus} é a "
+                    "3. Para não pagar, peça a isenção até 08/01/2027, às 17h59, no próprio sistema de inscrição. Pode "
+                    "pedir quem tem renda familiar de até 1,5 salário mínimo por pessoa (R$ 2.431,50) e fez ou faz o "
+                    "ensino fundamental em escola pública, ou em escola particular com bolsa integral.\n"
+                    "4. Para o pedido, envie dois documentos em PDF. Um da escola: histórico escolar, ou declaração de que "
+                    "fez todo o ensino fundamental em escola pública, ou comprovante da bolsa integral. Um do CadÚnico: "
+                    "Folha Resumo ou Comprovante de Cadastro, atualizado nos últimos 2 anos.\n"
+                    "5. Não pague a taxa enquanto espera a resposta: o valor pago não é devolvido. Se o pedido for negado, "
+                    "pode recorrer. Se continuar negado, é preciso pagar para participar.\n"
+                    f"6. Só entram no sorteio as inscrições «Confirmadas». O sorteio do Campus {nome_campus} é a "
                     f"{sorteio}; a matrícula da 1.ª chamada é {matricula}, pela internet.")
             evid = " | ".join([
                 f"gratuito: «gratuidade do ensino público em estabelecimentos oficiais» ({LDB}, art. 3.º, VI; instituto "
                 f"federal, F6)",
                 f"data: «{FRASE_DATAS}» ({EDITAL}, item 5.2; lido no Chrome a {HOJE})",
-                f"taxa: «{FRASE_TAXA}» (item 7.1); isenção: «{FRASE_ISENCAO}» (item 5.2)",
+                f"taxa: «{FRASE_TAXA}» (item 7.1); isenção: «{FRASE_ISENCAO}» (item 5.2); «{FRASE_ISENCAO_QUEM}» (item "
+                f"8.1, b); «{FRASE_NAO_DEVOLVE}» (item 8.9)",
                 f"vagas: «{FRASE_SORTEIO}» (item 1.4)",
                 f"escolaridade: «{FRASE_ESC}» (item 4.1)",
                 f"internet: «{FRASE_EAD}» (item 1.1); presencial: «{FRASE_PRESENCIAL}» (item 1.5)",
@@ -156,8 +171,7 @@ def montar():
                 "O que falta confirmar": "O edital não diz em que dias são os encontros presenciais no polo.",
                 "Escolaridade mínima": "Ensino médio completo", "Precisa de internet": "Sim",
                 "Página do curso": PAGINA, "Destino do link": "pagina",
-                "Aviso no site": ("A inscrição custa R$ 10,00. Pode pedir isenção, até 08/01/2027, quem tem renda familiar "
-                                  "de até 1,5 salário mínimo por pessoa e fez o ensino fundamental em escola pública."),
+                "Aviso no site": AVISO,
             })
     return cursos
 
@@ -172,11 +186,24 @@ def main():
     print(f"Novos: {len(novos)}.")
     for c in novos:
         print(" ", c["ID"], c["Título"], "|", c["Cidade"][:60])
+    # Linhas já gravadas: os textos da taxa e da isenção seguem a versão atual (auditoria de 01/01/2027).
+    por_id = {c["ID"]: c for c in cursos}
+    alteracoes = []
+    for r in base.tabela("Cursos"):
+        c = por_id.get(r.get("ID"))
+        if c:
+            mud = {k: c[k] for k in ("Como me inscrever", "Aviso no site", "Evidência") if (r.get(k) or "") != c[k]}
+            if mud:
+                alteracoes.append((r["_linha"], mud))
+    print(f"Textos da taxa e da isenção a atualizar em {len(alteracoes)} curso(s) já gravado(s).")
     if ensaio:
         print("ENSAIO_PLANILHA=1: nada gravado.")
         return 0
+    if alteracoes:
+        base.atualizar("Cursos", alteracoes)
     if novos:
         base.acrescentar("Cursos", novos)
+    if alteracoes or novos:
         base.guardar()
     print("Gravado.")
     return 0

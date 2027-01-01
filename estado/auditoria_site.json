@@ -1,14 +1,19 @@
 {
  "data": "2027-01-01",
- "paginas": 8183,
- "cursos_abertos": 3899,
- "graves": {},
+ "paginas": 8192,
+ "cursos_abertos": 3907,
+ "graves": {
+  "cartão com vários cursos dentro (M8: um curso por linha da planilha)": [
+   "C-10a806dc Profissional de Manutenção de Veículos Elétricos Levíssimos ",
+   "C-394cb006 Instalador de Sistemas Fotovoltaicos – IFNMG (EnergIFE)"
+  ]
+ },
  "avisos": {
   "nenhum cartão geral com contagem de turmas dos últimos 7 dias (normal sem turmas abertas, ex.: Senac RJ em férias; se durar, ver a leitura do Chrome e o nome da coluna «Turmas abertas (cartão geral)»)": [
    "cursos.json"
   ],
   "títulos repetidos": [
-   "63 títulos em 593 páginas"
+   "63 títulos em 594 páginas"
   ]
  }
 }

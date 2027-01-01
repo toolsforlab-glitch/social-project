@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-778712890@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Illustrator: ilustração digital
+DESCRIPTION:Senac Taubaté\, Taubaté. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-illustrator-ilustracao-digital#turma-9900400122
+URL:https://www.sp.senac.br/cursos-livres/curso-de-illustrator-ilustracao-digital#turma-9900400122
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Illustrator: ilustração digital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

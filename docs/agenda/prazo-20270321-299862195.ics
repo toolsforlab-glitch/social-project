@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-299862195@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Bares e Restaurantes - gestão
+DESCRIPTION:Senac Aclimação\, São Paulo. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-bares-e-restaurantes-gestao-presencial-ead#turma-9900392327
+URL:https://www.sp.senac.br/cursos-livres/curso-de-bares-e-restaurantes-gestao-presencial-ead#turma-9900392327
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Bares e Restaurantes - gestão
+END:VALARM
+END:VEVENT
+END:VCALENDAR

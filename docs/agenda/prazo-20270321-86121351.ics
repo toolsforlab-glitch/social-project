@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-86121351@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Técnico em Teatro
+DESCRIPTION:Senac Barretos\, Barretos. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-teatro#turma-9900399228
+URL:https://www.sp.senac.br/cursos-tecnicos/curso-tecnico-em-teatro#turma-9900399228
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Teatro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

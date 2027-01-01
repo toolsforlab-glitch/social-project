@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-395599224@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Profissional em Automação e Controle para Eficiência Energética – IFNMG (EnergIFE)\, Janaúba
+DESCRIPTION:Janaúba. Inscreva-se até hoje. Confirme na página oficial: https://fadetec.org.br/wp-content/uploads/2026/12/Edital-discentes2-1.pdf
+URL:https://fadetec.org.br/wp-content/uploads/2026/12/Edital-discentes2-1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Profissional em Automação e Controle para Eficiência Energética – IFNMG (EnergIFE)\, Janaúba
+END:VALARM
+END:VEVENT
+END:VCALENDAR

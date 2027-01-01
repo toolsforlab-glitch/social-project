@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270122-885136260@cursos-gratuitos
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Último dia de inscrição: Design e Ativismo
+DESCRIPTION:Senac Pindamonhangaba\, Pindamonhangaba. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-design-e-ativismo#turma-9900395918
+URL:https://www.sp.senac.br/cursos-livres/curso-de-design-e-ativismo#turma-9900395918
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Design e Ativismo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

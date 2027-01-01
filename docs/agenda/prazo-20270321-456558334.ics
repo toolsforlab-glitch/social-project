@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270321-456558334@cursos-gratuitos
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Último dia de inscrição: Reiki - níveis 1 e 2
+DESCRIPTION:Senac Franca\, Franca. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-reiki-niveis-1-e-2#turma-9900399524
+URL:https://www.sp.senac.br/cursos-livres/curso-de-reiki-niveis-1-e-2#turma-9900399524
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Reiki - níveis 1 e 2
+END:VALARM
+END:VEVENT
+END:VCALENDAR

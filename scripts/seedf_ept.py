@@ -162,11 +162,14 @@ def necessidades(o):
 
 def vagas_txt(turnos):
     quando = {"M": "de manhã", "V": "à tarde", "N": "à noite", "I": "em tempo integral"}
-    partes = [f"{ac + pcd} {quando[t]}" if t in quando else f"{ac + pcd} (o edital não diz o turno)"
-              for t, ac, pcd in turnos]
+    # Com mais de um turno, as vagas de pessoas com deficiência vão turno a turno, como no quadro do edital
+    # (auditoria de 01/01/2027: só o total não deixava escolher o turno).
+    varios = len(turnos) > 1
+    partes = [(f"{ac + pcd} {quando[t]}" if t in quando else f"{ac + pcd} (o edital não diz o turno)")
+              + (f" ({pcd} para pessoas com deficiência)" if varios and pcd else "") for t, ac, pcd in turnos]
     txt = partes[0] if len(partes) == 1 else ", ".join(partes[:-1]) + " e " + partes[-1]
     pcd = sum(p for _, _, p in turnos)
-    return txt + (f"; {pcd} delas são para pessoas com deficiência" if pcd else "")
+    return txt + (f"; {pcd} delas são para pessoas com deficiência" if pcd and not varios else "")
 
 
 def linha_quadro(turnos):
@@ -309,6 +312,17 @@ def main():
     geral = [(r["_linha"], {"Estado": "Oculto", "Notas": (r.get("Notas") or "") + f"\n{HOJE}: Oculto: os cursos do edital "
                             f"entraram um a um pelo passo seedf_ept.py (M8)."})
              for r in base.tabela("Cursos") if r.get("ID") == CARTAO_GERAL and (r.get("Estado") or "") != "Oculto"]
+    # Linhas já gravadas: os textos seguem a versão atual do passo (auditoria de 01/01/2027).
+    por_id = {c["ID"]: c for c in cursos}
+    textos = []
+    for r in base.tabela("Cursos"):
+        c = por_id.get(r.get("ID"))
+        if c:
+            mud = {k: c[k] for k in ("Descrição", "Requisitos", "Como me inscrever", "Documentos pedidos")
+                   if k in c and (r.get(k) or "") != c[k]}
+            if mud:
+                textos.append((r["_linha"], mud))
+    print(f"Textos a atualizar em {len(textos)} curso(s) já gravado(s).")
     if ensaio:
         for c in novos_c[:4]:
             print(" ", c["ID"], c["Título"], "|", c["Onde se inscrever"])
@@ -318,6 +332,8 @@ def main():
     base.acrescentar("Cursos", novos_c)
     if novos_c:
         base.atualizar("Cursos", geral)
+    if textos:
+        base.atualizar("Cursos", textos)
     base.guardar()
     print(f"Gravado. Cartão geral escondido: {len(geral) if novos_c else 0}.")
     return 0

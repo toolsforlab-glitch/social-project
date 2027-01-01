@@ -841,6 +841,36 @@
    "cidade": "São Paulo",
    "entidade": "Prefeitura de São Paulo (Secretaria Municipal de Educação)",
    "nota": "Acrescentada a 2027-01-01. Um curso publicado pelo passo portas_abertas_sp.py com a lista de 20 escolas de 2026. Conferir quando sair a lista de 2027 e se a página passa a dizer como é a inscrição e os horários; atualizar o script."
+  },
+  {
+   "nome": "Prefeitura de Curitiba – Português para Migrantes e Refugiados",
+   "url": "https://educacao.curitiba.pr.gov.br/conteudo/curso-gratuito-de-portugues-para-migrantes-e-refugiados/12767",
+   "tipo": "lista",
+   "local": "BR-PR",
+   "regiao": "Paraná",
+   "cidade": "Curitiba",
+   "entidade": "Prefeitura de Curitiba (Secretaria Municipal da Educação)",
+   "nota": "Acrescentada a 2027-01-01. Um curso publicado. A página ainda fala de 2026: conferir quando saírem as matrículas e a lista de escolas de 2027 e atualizar o passo coletivos_2027_02.py."
+  },
+  {
+   "nome": "Instituto Pe. Vilson Groh (IVG) – notícias e inscrições",
+   "url": "https://redeivg.org.br/",
+   "tipo": "noticias",
+   "local": "BR-SC",
+   "regiao": "Santa Catarina",
+   "cidade": "Florianópolis",
+   "entidade": "Instituto Pe. Vilson Groh (IVG)",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais). Publicado o Pré-Vestibular 2027 (inscrições até 12/02). O Programa Pode Crer (14 a 24 anos, inscrições de 18/01 a 12/02/2027) NÃO foi publicado: a página não diz que é gratuito; conferir se passa a dizer."
+  },
+  {
+   "nome": "ReforAMAR – Capacita (cursos de construção civil)",
+   "url": "https://reforamar.org.br/nossos-projetos/capacita/",
+   "tipo": "lista",
+   "local": "BR-RN",
+   "regiao": "Rio Grande do Norte",
+   "cidade": "Natal",
+   "entidade": "ReforAMAR",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais; organização de 2021). Publicado Servente de Pedreiro (54 h). Montagem de Móveis (4 h) estava só em pré-inscrição. Conferir cursos com «Inscrições abertas», datas e endereço das turmas."
   }
  ]
 }

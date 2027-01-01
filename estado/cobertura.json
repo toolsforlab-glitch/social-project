@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "limiar": 3,
  "cidades": [
   {
@@ -7,7 +7,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "populacao": 11451999,
-   "cursos_presenciais": 254
+   "cursos_presenciais": 259
   },
   {
    "posicao": 2,
@@ -91,14 +91,14 @@
    "cidade": "Guarulhos",
    "uf": "SP",
    "populacao": 1291771,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 13
   },
   {
    "posicao": 14,
    "cidade": "Campinas",
    "uf": "SP",
    "populacao": 1139047,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 13
   },
   {
    "posicao": 15,
@@ -147,7 +147,7 @@
    "cidade": "São Bernardo do Campo",
    "uf": "SP",
    "populacao": 810729,
-   "cursos_presenciais": 11
+   "cursos_presenciais": 12
   },
   {
    "posicao": 22,
@@ -189,7 +189,7 @@
    "cidade": "Sorocaba",
    "uf": "SP",
    "populacao": 723682,
-   "cursos_presenciais": 7
+   "cursos_presenciais": 8
   },
   {
    "posicao": 28,
@@ -203,7 +203,7 @@
    "cidade": "Ribeirão Preto",
    "uf": "SP",
    "populacao": 698642,
-   "cursos_presenciais": 12
+   "cursos_presenciais": 15
   },
   {
    "posicao": 30,
@@ -273,7 +273,7 @@
    "cidade": "Florianópolis",
    "uf": "SC",
    "populacao": 537211,
-   "cursos_presenciais": 9
+   "cursos_presenciais": 11
   },
   {
    "posicao": 40,
@@ -392,7 +392,7 @@
    "cidade": "Santos",
    "uf": "SP",
    "populacao": 418608,
-   "cursos_presenciais": 20
+   "cursos_presenciais": 21
   },
   {
    "posicao": 57,
@@ -406,7 +406,7 @@
    "cidade": "Montes Claros",
    "uf": "MG",
    "populacao": 414240,
-   "cursos_presenciais": 1
+   "cursos_presenciais": 4
   },
   {
    "posicao": 59,
@@ -441,7 +441,7 @@
    "cidade": "Diadema",
    "uf": "SP",
    "populacao": 393237,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 64,
@@ -665,7 +665,7 @@
    "cidade": "Guarujá",
    "uf": "SP",
    "populacao": 287634,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   },
   {
    "posicao": 96,
@@ -700,7 +700,7 @@
    "cidade": "Cotia",
    "uf": "SP",
    "populacao": 274413,
-   "cursos_presenciais": 0
+   "cursos_presenciais": 1
   }
  ]
 }

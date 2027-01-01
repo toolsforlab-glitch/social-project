@@ -931,6 +931,30 @@
    "feito": "2026-12-31",
    "notas": "2026-12-31: criado ao procurar técnicos integrados com vagas remanescentes. 2026-12-31 (noite): adiantado. (1) IFSULDEMINAS: Edital 246/2026 (Retificação 1) lido no Chrome; são 13 ofertas em 6 campi, 6.010 vagas em 99 polos (não só Desenvolvimento de Sistemas e Cafeicultura). Passo ifsuldeminas_ead_2027.py: 14 cursos publicados (Recursos Humanos do Campus Carmo de Minas em dois: polos de MG e de SP), modalidade mista, por sorteio, com a taxa de R$ 10,00 e a isenção no cartão; pela E12 ficam até 08/01/2027 (último dia do pedido de isenção), embora as inscrições vão até 20/01. (2) IFTM, Edital 16/2026 de vagas remanescentes: só para transferência, reingresso e quem já tem diploma, com análise documental das disciplinas (E3 e E4): fica fora.",
    "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Artes: Teresina (Escola Gomes Campos), Jundiaí e Paracambi",
+   "tarefa": "Fontes com prazo em janeiro, vistas só em jornal (PLANO_COBERTURA.md, seção «Artes»). (1) Escola Técnica Estadual Gomes Campos, Teresina: teatro, dança e canto para quem tem o ensino médio, até 29/01/2027; ver se aparece na Lista de Oferta da Seduc PI (seduc.pi.gov.br/ofertas/ano/2027, filtro da escola) e criar pelas regras da rede estadual. (2) Jundiaí: Oficinas Culturais da Unidade de Gestão de Cultura, inscrições desde 02/01; achar a página em jundiai.sp.gov.br. (3) Paracambi (RJ): Escola Municipal de Teatro até 10/01; achar a página oficial.",
+   "feito": "",
+   "notas": "2027-01-01: criado na varredura de artes (I13).",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-01-13",
+   "titulo": "Artes: Sesc Anápolis (Núcleo Livre de Artes) e Sesc nos estados",
+   "tarefa": "Sesc Anápolis abre matrículas a 13/01/2027 (circo, dança, música, teatro; aulas a 15/02): ver em sescgo.com.br se é gratuito ou se há vagas do PCG. Ver também, estado a estado, os editais do Programa de Comprometimento e Gratuidade (PCG) do Sesc com cursos de arte abertos (PE, MG, RS, RR, MS já vistos: PLANO_COBERTURA.md).",
+   "feito": "",
+   "notas": "2027-01-01: criado na varredura de artes (I13).",
+   "precisa_do_responsavel": false
+  },
+  {
+   "data": "2027-02-01",
+   "titulo": "Artes: chamadas de fevereiro das prefeituras e do estado (SP, RJ, RS e capitais)",
+   "tarefa": "Fevereiro é quando abrem as oficinas de arte. Ver: Casas de Cultura da Prefeitura de São Paulo (formulário por Casa), CULTSP PRO, Arte nos Bairros (São José dos Campos), Cultura Livre (Ribeirão Preto), EMCeA (Campinas), Santa Cruz do Sul (violão, danças, teclado), Cultura Presente nos Territórios (RJ) e, por pesquisa, as capitais e cidades grandes de cada estado. Criar os cursos que cumprirem as regras (I13, I11; E1 pago, E3 audição) e propor leitor para as fontes com lista estável.",
+   "feito": "",
+   "notas": "2027-01-01: criado na varredura de artes (I13).",
+   "precisa_do_responsavel": false
   }
  ]
 }

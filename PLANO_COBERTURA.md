@@ -113,3 +113,32 @@ Pedido do responsável («faz tudo»). Páginas oficiais abertas no Chrome; nenh
 | Programas do DF (QualificaDF, QualificaDF Móvel, RenovaDF) | Sem inscrições abertas; o QualificaDF Móvel volta em 2027 | Já estavam cobertos: a Agência Brasília é lida todos os dias (`noticias_oficiais.py`) |
 
 Para janeiro saem os pontos do Senar, do SEST SENAT, do IFNMG, da UTFPR, do Cefet, do PROA e do DF: passam a depender das vigias.
+
+## Artes: varredura do Brasil (regra I13, decisão do responsável de 01/01/2027)
+
+Oficinas e cursos de arte (música, violão, dança, capoeira, teatro, circo, artes visuais, artesanato), dentro das regras; certificado é preferência. Situação a 01/01/2027: cerca de 250 cursos de arte no site, quase todos das Fábricas de Cultura (São Paulo, capital) e artesanato do Senar; capoeira, dança e violão quase não existem fora da capital paulista.
+
+Primeira ronda (01/01/2027, pesquisa na web e Chrome). Em janeiro quase tudo está fechado: as matrículas de arte das prefeituras abrem no fim de janeiro e em fevereiro.
+
+| Fonte | Lugar | Resultado |
+|---|---|---|
+| Oficinas Culturais do Estado de SP (Poiesis) | SP | O programa já não aparece no site da Poiesis (só em Transparência); o endereço antigo não abre. Sucessor: CULTSP PRO (cultsppro.org.br): sem cursos abertos agora (página de cursos vazia); a «Qualificação em Artes» escolhe grupos por comissão (E3). Ver em fevereiro. |
+| Casas de Cultura da Prefeitura de São Paulo | São Paulo | Mais de 200 oficinas gratuitas por semestre, inscrição por formulário de cada Casa; a última chamada é de novembro de 2025. Ver a chamada de 2027 (fevereiro). Também o Programa Vocacional (teatro e cinema, 14 anos ou mais, abril) e a Rede Daora. |
+| Escola de Artes da UFMS | Campo Grande (MS) | Paga (taxa de matrícula de R$ 300 por turma): fora (E1). |
+| Escola Oficina de Artes Valdice Teles (Funcaju) | Aracaju (SE) | Entrevista com pontos e matrícula de R$ 35: fora (E3 e E1). |
+| Escola Técnica Estadual Gomes Campos (teatro, dança, canto) | Teresina (PI) | Matrículas até 29/01/2027 segundo notícia; falta a página oficial (a inscrição é divulgada pelo Instagram da escola). Ver na Lista de Oferta da Seduc PI. |
+| Sesc Pernambuco (PCG) | PE | 553 vagas gratuitas de cultura para 2027 (violão, teatro, dança, percussão); a pré-inscrição foi em novembro de 2026. Ver o edital seguinte (costuma haver outro em julho). |
+| Sesc em Minas (PCG) | MG | Inscrições de outubro de 2026 para 2027 (formação em dança, teatro, música); fechado. |
+| Sesc Anápolis, Núcleo Livre de Artes | Anápolis (GO) | Matrículas a partir de 13/01/2027; falta ver se é gratuito ou só para o PCG. |
+| CRJ Goiás (Territórios Vivos) | Goiânia (GO) | Capoeira, violão, breaking, dança de salão; matrículas até 04/01/2027, vistas só em jornal. |
+| Oficinas de Cultura da Secult | Santa Cruz do Sul (RS) | Página oficial; só capoeira aberta, sem frase de gratuidade nem prazo (E7); as outras (violão, danças, teclado) reabrem em fevereiro de 2027. |
+| Escolas municipais de música, teatro e dança | Paracambi (RJ) | Escola de Teatro até 10/01/2027, vista em jornal; falta a página oficial. |
+| Conservatório de Música e Artes (Fundação Cultural) | Mata de São João (BA) | Matrículas de 2027 abertas, sem datas; falta a página oficial. |
+| Arte nos Bairros (Fundação Cultural Cassiano Ricardo) | São José dos Campos (SP) | Cerca de 2.800 vagas por ano, inscrição pelo aplicativo São José Viva em fevereiro e março. |
+| Programa Cultura Livre | Ribeirão Preto (SP) | Violão, capoeira, danças, circo em cinco centros culturais; ver a chamada de 2027. |
+| Escola Municipal de Cultura e Arte (EMCeA) | Campinas (SP) | Oficinas de dança, teatro, música, capoeira; chamadas por semestre. |
+| Oficinas Culturais da UGC | Jundiaí (SP) | Inscrições a partir de 02/01 segundo jornal; ver a página oficial. |
+| Cultura Presente nos Territórios (Secretaria de Cultura do RJ) | RJ, mais de 50 polos | Mais de 260 oficinas (violão, teatro, balé, capoeira); a chamada vista é de setembro de 2026; ver a de 2027. |
+
+Como seguir: voltar a cada fonte na data da agenda; procurar por estado «oficinas culturais 2027 inscrições» e «escola de música/dança municipal matrículas 2027» nas capitais e nas cidades com mais de 200 mil habitantes; audição ou teste que classifica fica fora (E3); curso pago, mesmo barato, fica fora (E1).
+

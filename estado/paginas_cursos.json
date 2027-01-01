@@ -64973,6 +64973,36 @@
 "titulo": "Português para migrantes e refugiados (Básico 1 e Básico 2)",
 "ultimo": "2027-01-01"
 },
+"curso-portugues-para-migrantes-e-refugiados-c-db6cbfe6.html": {
+"cidades": [
+"Curitiba"
+],
+"desde": "2027-01-01",
+"entidade": "Prefeitura de Curitiba (Secretaria Municipal da Educação)",
+"id": "C-db6cbfe6",
+"local": "BR-PR",
+"regiao": "Paraná",
+"temas": [
+"portugues"
+],
+"titulo": "Português para Migrantes e Refugiados",
+"ultimo": "2027-01-01"
+},
+"curso-portugues-para-refugiados-e-imigrantes-c-0af68707.html": {
+"cidades": [
+"Belém"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal do Pará (IFPA) – Campus Belém",
+"id": "C-0af68707",
+"local": "BR-PA",
+"regiao": "Pará",
+"temas": [
+"portugues"
+],
+"titulo": "Português para Refugiados e Imigrantes",
+"ultimo": "2027-01-01"
+},
 "curso-pos-colheita-de-graos-c-4f167ed5.html": {
 "assunto": "Agricultura e pecuária",
 "cidades": [],
@@ -65761,6 +65791,21 @@
 ],
 "titulo": "Pré-vestibular gratuito",
 "ultimo": "2026-12-23"
+},
+"curso-pre-vestibular-rede-ivg-2027-c-8affa86a.html": {
+"cidades": [
+"Florianópolis"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Pe. Vilson Groh (IVG)",
+"id": "C-8affa86a",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"materias"
+],
+"titulo": "Pré-Vestibular Rede IVG 2027",
+"ultimo": "2027-01-01"
 },
 "curso-precaucoes-para-a-transmissao-de-microrganismos-na-atencao-p-c-a6a05667.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -74741,6 +74786,21 @@
 ],
 "titulo": "Serralheiro de Ferro",
 "ultimo": "2026-12-16"
+},
+"curso-servente-de-pedreiro-c-9d68b299.html": {
+"cidades": [
+"Natal"
+],
+"desde": "2027-01-01",
+"entidade": "ReforAMAR",
+"id": "C-9d68b299",
+"local": "BR-RN",
+"regiao": "Rio Grande do Norte",
+"temas": [
+"profissao"
+],
+"titulo": "Servente de Pedreiro",
+"ultimo": "2027-01-01"
 },
 "curso-servicos-administrativos-programa-trajetorias-2027-senac-rs-c-4ba8a653.html": {
 "assunto": "Administração e escritório",

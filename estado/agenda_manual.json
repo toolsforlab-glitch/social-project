@@ -972,6 +972,14 @@
    "precisa_do_responsavel": true,
    "feito": "2027-01-01",
    "notas": "2027-01-01: feito no mesmo dia, com a VPN ligada: os três pontos conferidos nos editais 48 e 49 e corrigidos em seedf_ept.py."
+  },
+  {
+   "data": "2027-02-08",
+   "titulo": "Campo Grande (MS): capacitações do FAC em culinária (Páscoa) e artesanato sustentável",
+   "tarefa": "A notícia oficial «FAC inicia 2027 com continuidade das ações sociais e novas capacitações» (CGNotícias, 31/12/2026: https://www.campogrande.ms.gov.br/cgnoticias/noticia/fac-inicia-2027-com-continuidade-das-acoes-sociais-e-novas-capacitacoes/) anuncia para 2027 cursos de culinária para a Páscoa e oficinas de artesanato sustentável do Fundo de Apoio à Comunidade, sem datas nem inscrições. Campo Grande está entre as 100 maiores cidades com menos de 3 cursos presenciais (T27). Procurar no CGNotícias e no site do FAC a abertura das inscrições; criar os cursos se forem gratuitos, com inscrição aberta e vaga sem disputa (oficinas só com 4 horas ou mais provadas, I11).",
+   "precisa_do_responsavel": false,
+   "feito": "",
+   "notas": "2027-01-01: criado pela tarefa diária (pendência das notícias oficiais que não abrem no GitHub)."
   }
  ]
 }

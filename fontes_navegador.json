@@ -791,6 +791,66 @@
    "cidade": "Teresina",
    "entidade": "Fundação Wall Ferraz (Prefeitura de Teresina)",
    "nota": "Acrescentada a 2026-12-21 (ronda PB, PI e RN). A 21/12 mostrava «Nenhum curso disponível no momento.» Quando houver cursos, conferir inscrição, idade, carga horária e certificado em cada página."
+  },
+  {
+   "nome": "Recode – formações gratuitas on-line",
+   "url": "https://recode.org.br/formacoes/",
+   "tipo": "lista",
+   "local": "online",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Recode",
+   "nota": "Acrescentada a 2027-01-01 (varredura de coletivos, F12; checagem F13 sem sinais). 34 cursos publicados pelo passo recode_formacoes.py (a lista tinha 36; as duas formações para educadores ficam fora). Conferir se a página passou a ter formações novas ou se alguma saiu; cursos novos entram no script."
+  },
+  {
+   "nome": "Instituto Aliança – inscrições abertas",
+   "url": "https://institutoalianca.org.br/inscricoes-abertas/",
+   "tipo": "lista",
+   "local": "BR-BA",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Instituto Aliança",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais). Publicados AWS re/Start (/restart), Com.Domínio Digital 4.0 (/cdd) e Escola Social do Varejo (/esv; Salvador e Recife) pelo passo coletivos_2027_01.py. A lista filtra por estado (Bahia, Ceará, Pará, Pernambuco, São Paulo). Conferir cursos novos e se as páginas passaram a dizer prazo de inscrição; vale a página do curso, não o resumo da lista (divergem em duração e formato)."
+  },
+  {
+   "nome": "Missão Paz – cursos de português",
+   "url": "https://missaonspaz.org/cursos-de-portugues/",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São Paulo",
+   "entidade": "Missão Paz",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais). Um curso publicado (Básico 1 e 2). Conferir se mudaram horários, telefone ou a forma de inscrição, e se apareceu duração ou certificado."
+  },
+  {
+   "nome": "TransEmpregos – TRANS-formAção",
+   "url": "https://www.transempregos.com.br/transformacao",
+   "tipo": "lista",
+   "local": "online",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "TransEmpregos",
+   "nota": "Acrescentada a 2027-01-01 (F12; publicado por decisão do responsável, com a checagem F13 incompleta por falta de CNPJ). Conferir se o curso continua aberto e gratuito e se o site tem outros cursos; procurar o CNPJ."
+  },
+  {
+   "nome": "Prefeitura de São Paulo – Portas Abertas: Português para Imigrantes",
+   "url": "https://educacao.sme.prefeitura.sp.gov.br/neer/projeto-portas-abertas-portugues-para-imigrantes/",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São Paulo",
+   "entidade": "Prefeitura de São Paulo (Secretaria Municipal de Educação)",
+   "nota": "Acrescentada a 2027-01-01. Um curso publicado pelo passo portas_abertas_sp.py com a lista de 20 escolas de 2026. Conferir quando sair a lista de 2027 e se a página passa a dizer como é a inscrição e os horários; atualizar o script."
+  },
+  {
+   "nome": "Generation Brasil – programas gratuitos",
+   "url": "https://brazil.generation.org/ache-uma-carreira",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Generation Brasil",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais, CNPJ de 2019). AINDA NÃO PUBLICADA: falta ler como é a seleção de cada programa (I5) nas páginas /programas/... Se a seleção couber, publicar um curso por programa."
   }
  ]
 }

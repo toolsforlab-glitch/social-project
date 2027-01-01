@@ -17262,6 +17262,20 @@
 "titulo": "Compras e Administração de Materiais",
 "ultimo": "2027-01-01"
 },
+"curso-computacao-em-nuvem-aws-re-start-c-7c941857.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Instituto Aliança",
+"id": "C-7c941857",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Computação em Nuvem (AWS re/Start)",
+"ultimo": "2027-01-01"
+},
 "curso-computacao-em-nuvem-c-7d410190.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
 "cidades": [],
@@ -26125,6 +26139,22 @@
 "titulo": "Desenvolvimento de Sites com HTML e CSS",
 "ultimo": "2027-01-01"
 },
+"curso-desenvolvimento-de-software-com-dominio-digital-4-0-c-9f802129.html": {
+"cidades": [
+"Recife"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Aliança",
+"id": "C-9f802129",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Desenvolvimento de Software (Com.Domínio Digital 4.0)",
+"ultimo": "2027-01-01"
+},
 "curso-desenvolvimento-de-solucoes-de-dados-na-nuvem-c-d78fa192.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
@@ -32277,6 +32307,38 @@
 ],
 "titulo": "Escola Digital para a Melhor Idade",
 "ultimo": "2026-12-31"
+},
+"curso-escola-social-do-varejo-recife-c-aaa79127.html": {
+"cidades": [
+"Recife"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Aliança",
+"id": "C-aaa79127",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"profissao",
+"mudar"
+],
+"titulo": "Escola Social do Varejo – Recife",
+"ultimo": "2027-01-01"
+},
+"curso-escola-social-do-varejo-salvador-c-9c67399c.html": {
+"cidades": [
+"Salvador"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Aliança",
+"id": "C-9c67399c",
+"local": "BR-BA",
+"regiao": "Bahia",
+"temas": [
+"profissao",
+"mudar"
+],
+"titulo": "Escola Social do Varejo – Salvador",
+"ultimo": "2027-01-01"
 },
 "curso-escolas-on-violencias-off-educacao-para-seguranca-online-de-c-7fd04e86.html": {
 "cidades": [],
@@ -64896,6 +64958,21 @@
 "titulo": "Português para Imigrantes (Programa Portas Abertas)",
 "ultimo": "2027-01-01"
 },
+"curso-portugues-para-migrantes-e-refugiados-basico-1-e-basico-2-c-0a352cd7.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-01",
+"entidade": "Missão Paz",
+"id": "C-0a352cd7",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"portugues"
+],
+"titulo": "Português para migrantes e refugiados (Básico 1 e Básico 2)",
+"ultimo": "2027-01-01"
+},
 "curso-pos-colheita-de-graos-c-4f167ed5.html": {
 "assunto": "Agricultura e pecuária",
 "cidades": [],
@@ -91774,6 +91851,20 @@
 ],
 "titulo": "Trancista – Programa Municipal de Qualificação (PMQER) da Prefeitura de Belo Horizonte, na Obra Pavoniana",
 "ultimo": "2026-11-28"
+},
+"curso-trans-formacao-preparacao-para-o-mercado-de-trabalho-c-dbb8e4f9.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "TransEmpregos",
+"id": "C-dbb8e4f9",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar",
+"digital"
+],
+"titulo": "TRANS-formAção: preparação para o mercado de trabalho",
+"ultimo": "2027-01-01"
 },
 "curso-transformacao-digital-da-comunicacao-c-2a0c72ae.html": {
 "assunto": "Design, fotografia e comunicação",

@@ -85,7 +85,17 @@ FRASE_MATRICULA = "Efetivação das matrículas da primeira chamada 25 a 29/01/2
 DOCUMENTOS = ("declaração de escolaridade (original), histórico escolar (original e cópia), documento de identidade com "
               "foto (original e cópia), CPF (original e cópia), duas fotos 3x4 coloridas e recentes, comprovante de "
               "residência atualizado (original e cópia) ou declaração de residência, documento com o tipo sanguíneo e "
-              "o fator RH, laudo médico para quem concorre às vagas de pessoas com deficiência")
+              "o fator RH, laudo médico (original e cópia) para quem concorre às vagas de pessoas com deficiência; quem tem "
+              "autismo (TEA) pode levar a carteira Ciptea válida no lugar do laudo; o laudo tem de ser dos últimos 180 "
+              "dias, a não ser o de deficiência permanente emitido pela saúde pública do DF, que não perde a validade")
+# Auditoria de 01/01/2027, conferida nos editais (Chrome, VPN do Brasil): itens 7.4 a 7.5.2 e 7.7.1 do Edital 48 e item
+# 5.3 do Anexo X na redação do Edital 49 (a matrícula da Escola de Música é por e-mail).
+FRASE_CIPTEA = ("Os candidatos com Transtorno do Espectro Autista (TEA) contemplados deverão apresentar laudo médico ou "
+                "Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (Ciptea), válida")
+FRASE_NOITE = "No caso de matrícula no turno noturno, o responsável legal deverá assinar uma autorização."
+FRASE_EMB_EMAIL = ("No ato da efetivação da matrícula, o candidato contemplado deverá encaminhar os documentos exigidos "
+                   "neste Edital, em formato PDF, para o endereço eletrônico matriculacepemb@se.df.gov.br, observados os "
+                   "períodos estabelecidos nos respectivos cronogramas.")
 TURNO = {"M": ("manhã", "Manhã", "Matutino"), "V": ("tarde", "Tarde", "Vespertino"), "N": ("noite", "Noite", "Noturno"),
          "I": ("integral", "Integral", "Integral")}
 
@@ -211,17 +221,23 @@ def montar(orgs):
                 f"3. Quem tem deficiência e quer concorrer às vagas reservadas deve declarar isso na inscrição.\n"
                 f"4. O sorteio eletrônico é em 19/01/2027 e o resultado da 1.ª chamada sai em 20/01/2027, a partir das 18h, "
                 f"no site da SEEDF.\n"
-                f"5. Se for sorteado, faça a matrícula na secretaria da escola, de 25 a 29/01/2027, com os documentos "
-                f"pedidos no edital. Menores de 18 anos fazem a matrícula com o responsável legal. A lista do cadastro "
-                f"reserva sai em 1.º/02/2027 (matrículas de 3 a 5/02/2027).")
+                + ("5. Se for sorteado, faça a matrícula de 25 a 29/01/2027 por e-mail: envie os documentos pedidos no "
+                   "edital, em PDF, para matriculacepemb@se.df.gov.br. " if emb else
+                   "5. Se for sorteado, faça a matrícula na secretaria da escola, de 25 a 29/01/2027, com os documentos "
+                   "pedidos no edital. ")
+                + "Menores de 18 anos fazem a matrícula com o responsável legal."
+                + (" No turno da noite, o responsável também assina uma autorização." if "N" in com_turno else "")
+                + " A lista do cadastro reserva sai em 1.º/02/2027 (matrículas de 3 a 5/02/2027).")
         fonte_vagas = EDITAL49 if emb else NOTICIA
         evid = [f"gratuito: «{FRASE_GRATIS}» ({NOTICIA}; lida no Chrome a {HOJE})",
                 f"abertura: «{FRASE_DATAS}» ({NOTICIA}) e «{FRASE_DATAS_49}» ({EDITAL49}, item 1)",
                 f"data: «{FRASE_DATAS}» ({NOTICIA})",
                 f"vagas: «{FRASE_SORTEIO_EMB if emb else FRASE_SORTEIO}» ({fonte_vagas})",
                 f"turno: «{linha_quadro(o['turnos'])}» (quadro do curso, {fonte_quadro}; lido no Chrome a {HOJE})",
-                f"documentos: «{FRASE_DOCS}» ({EDITAL48}, item 7.3)",
-                f"matrícula: «{FRASE_MATRICULA}» ({EDITAL49}, item 2)"]
+                f"documentos: «{FRASE_DOCS}» ({EDITAL48}, item 7.3); «{FRASE_CIPTEA}» (item 7.5)",
+                f"matrícula: «{FRASE_MATRICULA}» ({EDITAL49}, item 2)"
+                + (f"; «{FRASE_EMB_EMAIL}» ({EDITAL49}, item 5.3 do Anexo X)" if emb else "")
+                + (f"; «{FRASE_NOITE}» ({EDITAL48}, item 7.7.1)" if "N" in com_turno else "")]
         campos = ["gratuito", "abertura", "data", "vagas", "documentos"]
         if com_turno:
             campos.append("turno")
@@ -318,7 +334,7 @@ def main():
     for r in base.tabela("Cursos"):
         c = por_id.get(r.get("ID"))
         if c:
-            mud = {k: c[k] for k in ("Descrição", "Requisitos", "Como me inscrever", "Documentos pedidos")
+            mud = {k: c[k] for k in ("Descrição", "Requisitos", "Como me inscrever", "Documentos pedidos", "Evidência")
                    if k in c and (r.get(k) or "") != c[k]}
             if mud:
                 textos.append((r["_linha"], mud))

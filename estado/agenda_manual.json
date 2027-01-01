@@ -969,8 +969,8 @@
    "titulo": "DF (SEEDF): três pontos da auditoria de 01/01 por conferir no edital",
    "tarefa": "Com a VPN do Brasil ligada (educacao.df.gov.br e sinj.df.gov.br não abrem de fora), ler no Chrome os editais 48 e 49/2026 da SEEDF e conferir: (1) Escola de Música de Brasília: a matrícula dos sorteados é por e-mail, com documentos em PDF (Edital 49, item 4.4, subitens 5.2.2 e 5.3)? O cartão diz «na secretaria da escola». (2) Pessoas com TEA: a Ciptea válida também serve no lugar do laudo; o laudo tem exigências de original, cópia e validade (Edital 48, itens 7.4 a 7.5.2). (3) Menores no turno da noite: o responsável assina uma autorização (item 7.7.1). Corrigir em scripts/seedf_ept.py (o passo já atualiza os textos das linhas gravadas) antes de 11/01/2027, dia em que as inscrições abrem.",
    "precisa_do_responsavel": true,
-   "feito": "",
-   "notas": ""
+   "feito": "2027-01-01",
+   "notas": "2027-01-01: feito no mesmo dia, com a VPN ligada: os três pontos conferidos nos editais 48 e 49 e corrigidos em seedf_ept.py."
   }
  ]
 }

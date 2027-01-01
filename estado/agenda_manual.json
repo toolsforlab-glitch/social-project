@@ -1,7 +1,7 @@
 {
   "sobre": "Agenda do trabalho manual do Projeto Social. A tarefa diária «Projeto Social – trabalho manual (diário)» trata cada item cuja data já chegou e que ainda não tem «feito». Pedido do responsável (28/11/2026): tudo o que não é automático fica nesta rotina, com relatório. Lembretes novos entram aqui (não em lembretes soltos). Campos: data (AAAA-MM-DD, dia em que o item passa a contar), titulo, tarefa, precisa_do_responsavel (true = só ele pode fazer; a rotina só lembra no relatório), feito (vazio, ou «AAAA-MM-DD: resultado curto»). Um item que não se resolve no dia fica com a data adiada e uma nota em «notas».",
   "ronda_fontes_novas": {
-    "explicacao": "Às segundas-feiras a rotina procura fontes novas (programas, editais, ONGs de confiança) num grupo de estados, por rotação. «proximo» é o índice do grupo da próxima ronda. A ordem dos grupos segue os estados com menos resultados presenciais (contagem de 28/11/2026: ES e AM 0; MA, PE, RR e TO 2; SE 3; GO, RJ e RO 4); MG/ES e AM tiveram segunda passagem a 28/11. Reordenado a 29/11/2026 (pedido do responsável: catalogar primeiro os estados com menos resultados presenciais: ES 0; PE 1; AM, MA, RR e TO 2; SE 3; GO e RO 4; PB, PI e RN 5). Desde 19/12/2026 (pedido do responsável), cada ronda faz também as «consultas_ajuda» por estado: programas de governos estaduais, prefeituras e parcerias de confiança que pagam bolsa-auxílio, transporte ou alimentação a quem faz o curso. A ajuda só entra na coluna «Ajuda de custo ou transporte» com a frase da página oficial; notícias são só pistas (F4).",
+    "explicacao": "Às segundas-feiras a rotina procura fontes novas (programas, editais, ONGs de confiança) num grupo de estados, por rotação. «proximo» é o índice do grupo da próxima ronda. A ordem dos grupos segue os estados com menos resultados presenciais (contagem de 28/11/2026: ES e AM 0; MA, PE, RR e TO 2; SE 3; GO, RJ e RO 4); MG/ES e AM tiveram segunda passagem a 28/11. Reordenado a 29/11/2026 (pedido do responsável: catalogar primeiro os estados com menos resultados presenciais: ES 0; PE 1; AM, MA, RR e TO 2; SE 3; GO e RO 4; PB, PI e RN 5). Desde 19/12/2026 (pedido do responsável), cada ronda faz também as «consultas_ajuda» por estado: programas de governos estaduais, prefeituras e parcerias de confiança que pagam bolsa-auxílio, transporte ou alimentação a quem faz o curso. A ajuda só entra na coluna «Ajuda de custo ou transporte» com a frase da página oficial; notícias são só pistas (F4). Desde 01/01/2027 (pedido do responsável, F12), cada ronda faz também as «consultas_coletivos» por estado: português para migrantes, formação gratuita de jovens por organizações sociais e cursos para pessoas trans e LGBTQIA+. O que aparecer segue as regras de sempre e passa pela checagem de reputação (F13) antes de ser publicado; fontes boas entram em fontes_navegador.json.",
     "grupos": [
       [
         "MA",
@@ -58,6 +58,11 @@
       "curso gratuito com bolsa-auxílio <estado>",
       "curso gratuito auxílio transporte <capital>",
       "qualificação profissional gratuita ajuda de custo <estado> inscrições"
+    ],
+    "consultas_coletivos": [
+      "curso de português gratuito para migrantes e refugiados <capital>",
+      "curso gratuito formação de jovens ONG instituto inscrições <capital>",
+      "curso gratuito pessoas trans LGBT capacitação inscrições <capital>"
     ]
   },
   "itens": [
@@ -1012,6 +1017,14 @@
       "precisa_do_responsavel": false,
       "feito": "",
       "notas": "01/01/2027: feita só a Recode (sem sinais). As buscas de notícias no Bing com vários «OR» devolvem páginas genéricas: usar termos mais simples, uma palavra de cada vez."
+    },
+    {
+      "data": "2027-01-02",
+      "titulo": "Varredura dedicada de coletivos e entidades de apoio, estado a estado",
+      "tarefa": "Decisão do responsável (01/01/2027, «Opção 3: as duas»): além das consultas na ronda das segundas, uma varredura de uma vez pelos 27 estados, para pegar as turmas do início do ano. Método que funcionou: abrir uma busca do Bing no Chrome e, a partir dessa página, correr as outras buscas com fetch (mesma origem), com pausa de 2,5 s, guardando título, endereço e resumo dos três primeiros resultados; depois ler as páginas boas a partir do computador do responsável (PowerShell) e, para as que recusam, no Chrome. Três buscas por capital: as de «consultas_coletivos». Para cada achado: regras de sempre (curso, gratuidade escrita, I5), checagem F13 (CNPJ na BrasilAPI, página da pessoa jurídica no Portal da Transparência, Reclame Aqui, notícias) e OK do responsável antes de publicar. Fontes públicas (prefeituras, universidades) não precisam de F13.",
+      "precisa_do_responsavel": false,
+      "feito": "",
+      "notas": "01/01/2027: feitos só São Paulo, Rio e organizações nacionais (itens anteriores). Ordem: Norte e Nordeste primeiro, depois Centro-Oeste, Sudeste (MG, ES) e Sul."
     }
   ]
 }

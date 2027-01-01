@@ -99,7 +99,10 @@ def comunicados():
         m = re.search(r"/uploads/(\d{4}/\d{2})/", href)
         if not m or m.group(1) < limite:
             continue
-        if "ERRATA" in t or "MULHERES" in t or "COMUNICADO DE VAGAS" not in t or "APERFEI" not in t:
+        # 01/01/2027 (aprovado pelo responsável): o de 2027 chama-se «EDITAL VAGAS CURSOS DE APERFEIÇOAMENTO E
+        # QUALIFICAÇÃO PROFISSIONAL 2027», sem «COMUNICADO DE VAGAS»; valem os dois nomes.
+        vagas = "COMUNICADO DE VAGAS" in t or re.search(r"EDITAL\s+(?:DE\s+)?VAGAS", t)
+        if "ERRATA" in t or "MULHERES" in t or not vagas or "APERFEI" not in t:
             continue
         out.append((t, _html.unescape(href)))
     return list(dict.fromkeys(out))

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270129-150376256@cursos-gratuitos
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Último dia de inscrição: Técnico em Gastronomia integrado ao ensino médio (EJA) – IFFar Campus São Borja
+DESCRIPTION:São Borja. Inscreva-se até hoje. Confirme na página oficial: https://www.iffar.edu.br/editais-reitoria/item/48907-edital-n%C2%BA-419-2026-processo-seletivo-2027-cursos-t%C3%A9cnicos-de-n%C3%ADvel-m%C3%A9dio-eja-ept-proeja
+URL:https://www.iffar.edu.br/editais-reitoria/item/48907-edital-n%C2%BA-419-2026-processo-seletivo-2027-cursos-t%C3%A9cnicos-de-n%C3%ADvel-m%C3%A9dio-eja-ept-proeja
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Técnico em Gastronomia integrado ao ensino médio (EJA) – IFFar Campus São Borja
+END:VALARM
+END:VEVENT
+END:VCALENDAR

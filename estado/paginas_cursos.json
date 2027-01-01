@@ -79921,6 +79921,22 @@
 "titulo": "Técnico em Agroindústria integrado ao ensino médio (EJA EPT) – IFMT Campus Sorriso",
 "ultimo": "2026-12-18"
 },
+"curso-tecnico-em-agroindustria-integrado-ao-ensino-medio-eja-iffar-c-29e01ac7.html": {
+"cidades": [
+"Alegrete"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-29e01ac7",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Agroindústria integrado ao ensino médio (EJA) – IFFar Campus Alegrete",
+"ultimo": "2027-01-01"
+},
 "curso-tecnico-em-agroindustria-marituba-psa-sectet-2027-01-c-3dfd62cb.html": {
 "assunto": "Panificação, confeitaria e alimentos",
 "cidades": [
@@ -80330,6 +80346,38 @@
 ],
 "titulo": "Técnico em Alimentos – Belém (PSA Sectet 2027/01)",
 "ultimo": "2026-12-12"
+},
+"curso-tecnico-em-alimentos-integrado-ao-ensino-medio-eja-iffar-cam-c-72718945.html": {
+"cidades": [
+"Santa Rosa"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-72718945",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Alimentos integrado ao ensino médio (EJA) – IFFar Campus Santa Rosa",
+"ultimo": "2027-01-01"
+},
+"curso-tecnico-em-alimentos-integrado-ao-ensino-medio-eja-iffar-cam-c-ac507fa5.html": {
+"cidades": [
+"Júlio de Castilhos"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-ac507fa5",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Alimentos integrado ao ensino médio (EJA) – IFFar Campus Júlio de Castilhos",
+"ultimo": "2027-01-01"
 },
 "curso-tecnico-em-alimentos-marituba-psa-sectet-2027-01-c-13673257.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -80839,6 +80887,38 @@
 ],
 "titulo": "Técnico em Comércio Exterior",
 "ultimo": "2026-12-01"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-iffar-camp-c-1f96f5bb.html": {
+"cidades": [
+"Jaguari"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-1f96f5bb",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFFar Campus Jaguari",
+"ultimo": "2027-01-01"
+},
+"curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-iffar-camp-c-3a00b514.html": {
+"cidades": [
+"Uruguaiana"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-3a00b514",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Comércio integrado ao ensino médio (EJA) – IFFar Campus Uruguaiana",
+"ultimo": "2027-01-01"
 },
 "curso-tecnico-em-comercio-integrado-ao-ensino-medio-eja-ifsp-campu-c-16c581e2.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -83230,6 +83310,22 @@
 ],
 "titulo": "Técnico em Gastronomia – Escola de Sabores Oscar (Asa Sul)",
 "ultimo": "2026-12-31"
+},
+"curso-tecnico-em-gastronomia-integrado-ao-ensino-medio-eja-iffar-c-c-38cb0a32.html": {
+"cidades": [
+"São Borja"
+],
+"desde": "2027-01-01",
+"entidade": "Instituto Federal Farroupilha (IFFar)",
+"id": "C-38cb0a32",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"escola",
+"profissao"
+],
+"titulo": "Técnico em Gastronomia integrado ao ensino médio (EJA) – IFFar Campus São Borja",
+"ultimo": "2027-01-01"
 },
 "curso-tecnico-em-gastronomia-integrado-ao-ensino-medio-eja-proeja-c-0d15c3d9.html": {
 "assunto": "Cozinha, gastronomia e bar",

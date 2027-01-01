@@ -2743,6 +2743,19 @@
 "titulo": "Análise de Coloração Pessoal",
 "ultimo": "2027-01-01"
 },
+"curso-analise-de-dados-com-ferramentas-de-bi-c-d9efa70a.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-d9efa70a",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Análise de Dados com ferramentas de BI",
+"ultimo": "2027-01-01"
+},
 "curso-analise-de-dados-com-python-c-043a801e.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [],
@@ -10242,6 +10255,19 @@
 "titulo": "AWS Generative AI Foundations – SENAI DF (Gratuidade Regimental, Edital 01/2027)",
 "ultimo": "2027-01-01"
 },
+"curso-back-end-c-a79e8059.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-a79e8059",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Back End",
+"ultimo": "2027-01-01"
+},
 "curso-bale-fabrica-de-cultura-cidade-tiradentes-c-09a2832c.html": {
 "assunto": "Música, artes e cultura",
 "cidades": [
@@ -14594,6 +14620,20 @@
 "titulo": "Carreira turbinada com Copilot | IA te apoiando do Currículo à Entrevista",
 "ultimo": "2026-11-24"
 },
+"curso-carreiras-boas-praticas-em-programacao-c-fd078a22.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-fd078a22",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Carreiras – Boas práticas em Programação",
+"ultimo": "2027-01-01"
+},
 "curso-casamento-do-planejamento-a-celebracao-em-grande-estilo-c-019cb781.html": {
 "assunto": "Turismo, hotelaria e eventos",
 "cidades": [
@@ -15915,6 +15955,19 @@
 "dinheiro"
 ],
 "titulo": "Comece a empreender na comunidade",
+"ultimo": "2027-01-01"
+},
+"curso-comece-do-zero-explorando-o-universo-online-c-57273a2f.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-57273a2f",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital"
+],
+"titulo": "Comece do Zero: explorando o universo online",
 "ultimo": "2027-01-01"
 },
 "curso-comece-seu-projeto-c-53610ae9.html": {
@@ -17542,6 +17595,19 @@
 ],
 "titulo": "Comunicação na Área da saúde",
 "ultimo": "2026-12-18"
+},
+"curso-comunicacao-nao-violenta-c-3a472c82.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-3a472c82",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Comunicação não violenta",
+"ultimo": "2027-01-01"
 },
 "curso-comunicacao-nao-violenta-c-dbe4f819.html": {
 "cidades": [],
@@ -21493,6 +21559,19 @@
 "titulo": "Criando Gráficos Criativos no Excel em Camaçari (curso rápido Sedec e Senac)",
 "ultimo": "2026-12-12"
 },
+"curso-criando-infra-na-nuvem-c-2127782c.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-2127782c",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Criando infra na Nuvem",
+"ultimo": "2027-01-01"
+},
 "curso-criando-meu-primeiro-game-c-1cb23fe5.html": {
 "cidades": [],
 "desde": "2026-11-30",
@@ -24379,6 +24458,19 @@
 "titulo": "Danças e Ritmos – Fábrica de Cultura Vila Curuçá",
 "ultimo": "2026-12-31"
 },
+"curso-dar-vida-inteligente-a-ia-c-83b1d4fc.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-83b1d4fc",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Dar Vida (Inteligente) à IA",
+"ultimo": "2027-01-01"
+},
 "curso-dashboards-com-google-looker-studio-c-713e268e.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
@@ -25864,6 +25956,32 @@
 "titulo": "Desenvolvimento de Equipes",
 "ultimo": "2026-12-27"
 },
+"curso-desenvolvimento-de-games-basico-c-f3570772.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-f3570772",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvimento de Games Básico",
+"ultimo": "2027-01-01"
+},
+"curso-desenvolvimento-de-games-intermediario-c-60ad7314.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-60ad7314",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvimento de Games Intermediário",
+"ultimo": "2027-01-01"
+},
 "curso-desenvolvimento-de-interfaces-de-software-e-aplicativos-c-87d214e4.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
@@ -25948,6 +26066,19 @@
 "titulo": "Desenvolvimento de planilhas Excel inteligentes com cálculos financeiros",
 "ultimo": "2027-01-01"
 },
+"curso-desenvolvimento-de-sistemas-web-basico-c-fc8101ab.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-fc8101ab",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvimento de Sistemas Web Básico",
+"ultimo": "2027-01-01"
+},
 "curso-desenvolvimento-de-sistemas-web-css-e-html-c-18ac0a23.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [],
@@ -25963,6 +26094,19 @@
 ],
 "titulo": "Desenvolvimento de Sistemas Web: CSS e HTML",
 "ultimo": "2026-11-24"
+},
+"curso-desenvolvimento-de-sistemas-web-intermediario-c-f0077c46.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-f0077c46",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Desenvolvimento de Sistemas Web Intermediário",
+"ultimo": "2027-01-01"
 },
 "curso-desenvolvimento-de-sites-com-html-e-css-c-4c3b712a.html": {
 "assunto": "Programação, dados e sistemas",
@@ -32104,6 +32248,20 @@
 "titulo": "Escavadeira Hidráulica | NR 31.12",
 "ultimo": "2027-01-01"
 },
+"curso-escola-de-prompts-c-36e79d73.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-36e79d73",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"digital"
+],
+"titulo": "Escola de Prompts",
+"ultimo": "2027-01-01"
+},
 "curso-escola-digital-para-a-melhor-idade-c-a2e66582.html": {
 "assunto": "Informática básica e escritório digital",
 "cidades": [
@@ -35445,6 +35603,19 @@
 "titulo": "Ferramentas digitais e plataformas de IA para o agro",
 "ultimo": "2027-01-01"
 },
+"curso-ferramentas-digitais-para-o-mercado-de-trabalho-c-26205746.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-26205746",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital"
+],
+"titulo": "Ferramentas Digitais para o Mercado de Trabalho",
+"ultimo": "2027-01-01"
+},
 "curso-ferramentas-e-estrategias-de-otimizacao-de-resultados-de-mkt-c-b12038aa.html": {
 "assunto": "Design, fotografia e comunicação",
 "cidades": [],
@@ -37514,6 +37685,19 @@
 ],
 "titulo": "Fresador Mecânico Convencional",
 "ultimo": "2026-12-21"
+},
+"curso-front-end-c-f6e4e8a2.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-f6e4e8a2",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Front End",
+"ultimo": "2027-01-01"
 },
 "curso-frutas-nativas-da-regiao-norte-valor-e-sustentabilidade-c-bf7b31f4.html": {
 "assunto": "Agricultura e pecuária",
@@ -39885,6 +40069,19 @@
 "titulo": "Gestão de Projetos com Oracle Primavera P6 - Módulo 1",
 "ultimo": "2026-11-28"
 },
+"curso-gestao-de-projetos-e-aplicativos-de-impacto-gpai-c-187ca7df.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-187ca7df",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Gestão de Projetos e Aplicativos de Impacto (GPAI)",
+"ultimo": "2027-01-01"
+},
 "curso-gestao-de-projetos-gerenciamento-das-partes-interessadas-c-f77ecb26.html": {
 "assunto": "Administração e escritório",
 "cidades": [],
@@ -40115,6 +40312,19 @@
 ],
 "titulo": "Gestão Documental",
 "ultimo": "2026-12-18"
+},
+"curso-gestao-e-empregabilidade-c-50c005ea.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-50c005ea",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Gestão e Empregabilidade",
+"ultimo": "2027-01-01"
 },
 "curso-gestao-e-praticas-logistica-no-e-commerce-c-f595700b.html": {
 "cidades": [
@@ -46508,6 +46718,20 @@
 "titulo": "Introdução à Fotografia Esportiva",
 "ultimo": "2026-12-01"
 },
+"curso-introducao-a-gestao-agil-e-ao-scrum-c-0d730601.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-0d730601",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia",
+"mudar"
+],
+"titulo": "Introdução à Gestão Ágil e ao Scrum",
+"ultimo": "2027-01-01"
+},
 "curso-introducao-a-gestao-da-producao-e-de-operacoes-sob-a-otica-d-c-682d50d8.html": {
 "assunto": "Logística e estoque",
 "cidades": [],
@@ -46816,6 +47040,19 @@
 "titulo": "Introdução à Prática da Programação",
 "ultimo": "2027-01-01"
 },
+"curso-introducao-a-programacao-c-4ac066e4.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-4ac066e4",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução à Programação",
+"ultimo": "2027-01-01"
+},
 "curso-introducao-a-programacao-c-94f1f41d.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [],
@@ -47120,6 +47357,19 @@
 ],
 "titulo": "Introdução ao Git e GitHub",
 "ultimo": "2026-11-24"
+},
+"curso-introducao-ao-java-c-6fb64927.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-6fb64927",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Introdução ao Java",
+"ultimo": "2027-01-01"
 },
 "curso-introducao-ao-linux-c-a8aa20a5.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
@@ -49728,6 +49978,32 @@
 "emprego"
 ],
 "titulo": "Língua Brasileira de Sinais (Libras) - Intermediário",
+"ultimo": "2027-01-01"
+},
+"curso-lingua-inglesa-c-d3f1698e.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-d3f1698e",
+"local": "online",
+"regiao": "",
+"temas": [
+"linguas"
+],
+"titulo": "Língua Inglesa",
+"ultimo": "2027-01-01"
+},
+"curso-lingua-portuguesa-c-deef3cff.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-deef3cff",
+"local": "online",
+"regiao": "",
+"temas": [
+"portugues"
+],
+"titulo": "Língua Portuguesa",
 "ultimo": "2027-01-01"
 },
 "curso-lingua-portuguesa-e-cultura-brasileira-para-estrangeiros-c-49f1ddf3.html": {
@@ -52582,6 +52858,20 @@
 "titulo": "Marketing Digital",
 "ultimo": "2026-12-21"
 },
+"curso-marketing-digital-c-29e55cb8.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-29e55cb8",
+"local": "online",
+"regiao": "",
+"temas": [
+"negocio",
+"digital"
+],
+"titulo": "Marketing Digital",
+"ultimo": "2027-01-01"
+},
 "curso-marketing-digital-c-4e6590e9.html": {
 "assunto": "Design, fotografia e comunicação",
 "cidades": [
@@ -52873,6 +53163,20 @@
 "emprego"
 ],
 "titulo": "Marketing: ferramentas, modelos e estratégias para a inovação",
+"ultimo": "2027-01-01"
+},
+"curso-marketing-inteligente-com-ia-c-e786b56a.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-e786b56a",
+"local": "online",
+"regiao": "",
+"temas": [
+"negocio",
+"tecnologia"
+],
+"titulo": "Marketing Inteligente com IA",
 "ultimo": "2027-01-01"
 },
 "curso-marketing-nas-midias-sociais-c-60a1624d.html": {
@@ -53423,6 +53727,19 @@
 ],
 "titulo": "Matemática Básica para o ENEM",
 "ultimo": "2026-11-28"
+},
+"curso-matematica-c-23bede78.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-23bede78",
+"local": "online",
+"regiao": "",
+"temas": [
+"materias"
+],
+"titulo": "Matemática",
+"ultimo": "2027-01-01"
 },
 "curso-matematica-conceitos-gerais-sobre-funcoes-c-44fa255a.html": {
 "cidades": [],
@@ -57501,6 +57818,20 @@
 "titulo": "Mundo Conectado – Manual de Sobrevivência",
 "ultimo": "2027-01-01"
 },
+"curso-mundo-digital-do-trabalho-c-93b9d795.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-93b9d795",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"mudar"
+],
+"titulo": "Mundo Digital do Trabalho",
+"ultimo": "2027-01-01"
+},
 "curso-mundo-do-trabalho-dinheiro-e-habitos-de-consumo-c-441efe06.html": {
 "cidades": [
 "Ourinhos"
@@ -58768,6 +59099,19 @@
 ],
 "titulo": "Ofensas e Ódio na Internet",
 "ultimo": "2026-11-24"
+},
+"curso-office-365-c-64b2c797.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-64b2c797",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital"
+],
+"titulo": "Office 365",
+"ultimo": "2027-01-01"
 },
 "curso-office-365-trilhas-de-conhecimento-c-44078211.html": {
 "assunto": "Informática básica e escritório digital",
@@ -64652,6 +64996,19 @@
 "titulo": "Power BI: funções DAX",
 "ultimo": "2027-01-01"
 },
+"curso-power-platform-c-1318272d.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-1318272d",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Power Platform",
+"ultimo": "2027-01-01"
+},
 "curso-powerpoint-na-pratica-c-ca06b6d3.html": {
 "assunto": "Informática básica e escritório digital",
 "cidades": [],
@@ -66233,6 +66590,20 @@
 ],
 "titulo": "Primeiro Socorros",
 "ultimo": "2026-12-04"
+},
+"curso-primeiro-trampo-aprenda-as-habilidades-necessarias-c-cb41c34b.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-cb41c34b",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"mudar"
+],
+"titulo": "Primeiro trampo? Aprenda as habilidades necessárias",
+"ultimo": "2027-01-01"
 },
 "curso-primeiros-passos-em-visualizacao-e-inteligencia-de-dados-c-4120fd11.html": {
 "assunto": "Programação, dados e sistemas",
@@ -69174,6 +69545,19 @@
 ],
 "titulo": "Programa viola caipira - Módulo v",
 "ultimo": "2026-11-30"
+},
+"curso-programacao-c-26bee3e7.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-26bee3e7",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "ProgramAção",
+"ultimo": "2027-01-01"
 },
 "curso-programacao-cam-para-torno-cnc-c-3c9e67ed.html": {
 "cidades": [
@@ -72162,6 +72546,19 @@
 "titulo": "Relações Étnicos-Raciais no Brasil: Período Colonial",
 "ultimo": "2026-11-25"
 },
+"curso-relacoes-interpessoais-c-0f67ad12.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-0f67ad12",
+"local": "online",
+"regiao": "",
+"temas": [
+"mudar"
+],
+"titulo": "Relações interpessoais",
+"ultimo": "2027-01-01"
+},
 "curso-relatorio-analitico-e-o-monitoramento-da-saude-do-trabalhado-c-9d7d50f8.html": {
 "assunto": "Segurança do trabalho e vigilância",
 "cidades": [
@@ -72285,6 +72682,19 @@
 ],
 "titulo": "Reprodução e Melhoramento Genético de Bovinos de Leite",
 "ultimo": "2026-12-21"
+},
+"curso-reprogramando-o-seu-futuro-c-62433636.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-62433636",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital"
+],
+"titulo": "Reprogramando o seu Futuro",
+"ultimo": "2027-01-01"
 },
 "curso-requisitos-e-modelagem-de-software-c-280c20ab.html": {
 "assunto": "Programação, dados e sistemas",
@@ -90166,6 +90576,19 @@
 "titulo": "Tecnologias e educação: espaços para além da sala de aula",
 "ultimo": "2026-12-18"
 },
+"curso-tecnologias-para-o-futuro-c-7b71bc69.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-7b71bc69",
+"local": "online",
+"regiao": "",
+"temas": [
+"tecnologia"
+],
+"titulo": "Tecnologias para o Futuro",
+"ultimo": "2027-01-01"
+},
 "curso-tecnologias-teens-c-e9fd1eac.html": {
 "assunto": "Informática básica e escritório digital",
 "cidades": [
@@ -91742,6 +92165,20 @@
 "titulo": "Trilha de Empreendedorismo - UNISUAM",
 "ultimo": "2027-01-01"
 },
+"curso-trilha-fluencia-c-8174981a.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-8174981a",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Trilha FluêncIA",
+"ultimo": "2027-01-01"
+},
 "curso-trilha-para-quem-acabou-de-ficar-desempregado-c-1a4c0cbd.html": {
 "cidades": [],
 "desde": "2026-12-15",
@@ -92225,6 +92662,20 @@
 ],
 "titulo": "Unhas Decoradas",
 "ultimo": "2026-12-30"
+},
+"curso-universo-dos-dados-c-820ece85.html": {
+"cidades": [],
+"desde": "2027-01-01",
+"entidade": "Recode",
+"id": "C-820ece85",
+"local": "online",
+"regiao": "",
+"temas": [
+"digital",
+"tecnologia"
+],
+"titulo": "Universo dos Dados",
+"ultimo": "2027-01-01"
 },
 "curso-upcycling-transformacao-de-pecas-c-e8ec5b59.html": {
 "assunto": "Costura e moda",

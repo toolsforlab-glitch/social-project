@@ -7,7 +7,14 @@
 <description>Cursos e oficinas gratuitos com inscrições abertas, conferidos em fontes oficiais e de confiança. Mostra os 40 mais recentes; a lista é atualizada todo dia. Antes de se inscrever, confira as datas e os requisitos na página da instituição.</description>
 <language>pt-BR</language>
 <ttl>720</ttl>
-<lastBuildDate>Sun, 27 Dec 2026 08:00:00 -0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:00:00 -0300</lastBuildDate>
+<item>
+<title>Matemática</title>
+<link>https://estudardegraca.com.br/curso-matematica-c-23bede78.html?de=rss_brasil_materias</link>
+<guid isPermaLink="false">C-23bede78</guid>
+<description>Recode. On-line. 10 horas. Inscrições abertas. Certificado gratuito. Matemática básica.</description>
+<pubDate>Fri, 01 Jan 2027 08:00:00 -0300</pubDate>
+</item>
 <item>
 <title>Porcentagem e Juros - 7º ano</title>
 <link>https://estudardegraca.com.br/curso-porcentagem-e-juros-7o-ano-c-2cda13ef.html?de=rss_brasil_materias</link>
@@ -279,13 +286,6 @@
 <link>https://estudardegraca.com.br/curso-pre-enem-matematica-sequencias-e-funcoes-analise-combinatori-c-92c1804a.html?de=rss_brasil_materias</link>
 <guid isPermaLink="false">C-92c1804a</guid>
 <description>IFMG (Plataforma +IFMG, Instituto Federal de Minas Gerais). On-line. 80 horas. Inscrições abertas. Funções; Funções Polinomiais de 1º Grau; Funções Polinomiais de 2º Grau; Funções Exponenciais; Sequências, Progressões Aritméticas e Geométricas; Funções Logarítmicas; Funções Trigonométricas;…</description>
-<pubDate>Sat, 28 Nov 2026 08:00:00 -0300</pubDate>
-</item>
-<item>
-<title>Matemática: Análise Combinatória e Probabilidade</title>
-<link>https://estudardegraca.com.br/curso-matematica-analise-combinatoria-e-probabilidade-c-591c177d.html?de=rss_brasil_materias</link>
-<guid isPermaLink="false">C-591c177d</guid>
-<description>IFMG (Plataforma +IFMG, Instituto Federal de Minas Gerais). On-line. 30 horas. Inscrições abertas. Princípio fundamental da contagem. Fatorial de um número natural. Arranjo. Permutação simples. Combinação. Permutação com elementos repetidos. Espaço amostral e eventos. Probabilidade e propriedades.…</description>
 <pubDate>Sat, 28 Nov 2026 08:00:00 -0300</pubDate>
 </item>
 </channel>

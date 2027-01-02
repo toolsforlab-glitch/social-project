@@ -1031,8 +1031,8 @@
       "titulo": "OpenSEO: ver se vale para o site (pedido do responsável)",
       "tarefa": "O responsável mandou uma publicação que sugere trocar o Semrush pelo OpenSEO (github.com/every-app/open-seo): posição no Google, links para o site e análise técnica numa tela. Visto a 02/01/2027 pelo README e por páginas sobre o projeto: é código aberto, mas os dados vêm do DataForSEO, que é pago por uso (chave própria); há versão hospedada por US$ 10 por mês, com acréscimo sobre cada consulta; instala-se por Docker ou na Cloudflare. Tem servidor MCP e «skills» para agentes. Para decidir: o que o site precisa hoje (posição das páginas no Google) já vem de graça do Google Search Console; o OpenSEO acrescenta pesquisa de palavras-chave, concorrentes e links, com custo por consulta. Criar conta e pôr chave é tarefa do responsável (não usar Google Cloud com cobrança nem OpenAI).",
       "precisa_do_responsavel": true,
-      "feito": "",
-      "notas": "02/01/2027: não consegui abrir o repositório diretamente (sem acesso nesta sessão); li o README por uma cópia e resultados de busca. Preços do DataForSEO não conferidos."
+      "feito": true,
+      "notas": "02/01/2027: não consegui abrir o repositório diretamente (sem acesso nesta sessão); li o README por uma cópia e resultados de busca. Preços do DataForSEO não conferidos. 2027-01-02: decisão do responsável: não adotar o OpenSEO. Fechado."
     },
     {
       "data": "2027-01-19",

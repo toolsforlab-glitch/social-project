@@ -5,6 +5,7 @@ Site com cursos, oficinas e formações gratuitas e informação útil, para tod
 ## Regras, rotinas e fontes
 
 - **[REGRAS.md](REGRAS.md)**: a lista única das regras em vigor: quem pode ser fonte, quando um curso entra, quando fica fora, como se mostra e como se trabalha. Uma regra nova entra primeiro lá.
+- **[DESIGN.md](DESIGN.md)**: as regras do aspecto visual (cores, letras, componentes) e a lista de conferência de usabilidade (regra M42).
 - **[ROTINAS.md](ROTINAS.md)**: o que roda e quando, e as fontes de cada estado (com leitor, se usa Claude e quantos cursos tem).
 - Este LEIAME explica como o sistema funciona hoje. **[HISTORICO.md](HISTORICO.md)** é a sua continuação: o diário das mudanças e o detalhe de cada fonte, por data (procure pelo nome do script ou da instituição). Quando algo daqui ou de lá contradiz o REGRAS.md, vale o REGRAS.md.
 

@@ -35,7 +35,7 @@ Todas as cores de uso geral são variáveis em `:root`. O contraste foi calculad
 | `--anil-claro` | `#e8eefa` | fundo de avisos, etiquetas e cabeçalho de tabela | |
 | `--pedra` | `#dfe3ec` | linhas finas de separação | |
 | `--borda-campo` | `#767d8c` | borda das caixas de texto e de escolha | 4,0:1 sobre cal |
-| `--girassol` | `#f6c343` | contorno do foco do teclado e link «saltar para o conteúdo» | ver seção 9 |
+| `--girassol` | `#f6c343` | fio interno do foco do teclado e link «saltar para o conteúdo» | só como apoio: 1,6:1 sobre cal |
 | `--folha` | `#2e7d4f` | mensagens de confirmação («busca salva») | 4,9:1 sobre cal |
 
 **Cor de destaque** (20/12/2026, escolha do responsável): laranja queimado `#b4400e`, com `#933409` ao passar o mouse. Só nos botões que levam à inscrição (inscrever-se, página oficial, edital). É a única cor quente cheia do site e não se usa em avisos nem em «Buscar». Branco sobre o laranja: 5,7:1.
@@ -51,6 +51,8 @@ Todas as cores de uso geral são variáveis em `:root`. O contraste foi calculad
 | `.atencao` | `#fff4d6` | `#6b4e00` | 7,1:1 | algo a ter em conta (lista de espera) |
 | `.urgente` | `#fde4dc` | `#8a2410` | 7,4:1 | inscrição que fecha em breve |
 | `.publico` | `#f1e9fb` | `#4f2a86` | 8,9:1 | público a que o curso se destina |
+
+**Foco do teclado** (02/01/2027, decisão do responsável): contorno anil de 3 px, afastado 2 px, com um fio girassol de 2 px por dentro. O anil dá 9,4:1 sobre o fundo cal e 8,4:1 sobre o anil-claro (WCAG 1.4.11 e 2.4.13). É uma regra só (`:focus-visible`) para todos os links, campos, botões e palavras explicadas; nenhum componente define um contorno de outra cor.
 
 Regras:
 - Cor nova só entra como variável em `:root` e nesta tabela, com o contraste medido: 4,5:1 para texto, 3:1 para bordas e ícones que informam.
@@ -156,9 +158,8 @@ Lista de conferência para qualquer tela nova ou alterada. Cada lei tem o que si
 
 ## 9. Pontos por conferir
 
-Achados ao escrever este arquivo. Nenhum foi mudado; ficam para decisão do responsável.
+Achados ao escrever este arquivo; ficam para decisão do responsável. O primeiro achado, o contorno do foco em girassol com 1,6:1 sobre o fundo cal, foi corrigido em 02/01/2027 (seção 2).
 
-- **Foco do teclado**: o contorno girassol tem 1,6:1 sobre o fundo cal. Vê-se bem sobre botões anil, mas pouco em volta de links e campos sobre o fundo claro. A WCAG pede 3:1 para indicadores que informam (1.4.11).
 - **Alvos pequenos**: o botão pequeno e os filtros ativos ficam com cerca de 37 px de altura. Cumprem o mínimo da WCAG 2.2 AA (24 px), mas ficam abaixo dos 44 px da lei de Fitts. Na busca sem resultado no celular já têm 44 px.
 - **Cores soltas**: o CSS tem 58 valores de cor diferentes e só 10 variáveis de cor. Vários são tons quase iguais (`#eef3fb`, `#eef2fb`, `#f2f5fb`). Dá para reduzir sem mudar o aspecto.
 - **Tamanhos de letra**: mais de vinte valores, como descrito na seção 3.

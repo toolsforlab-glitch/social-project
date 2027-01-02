@@ -941,6 +941,36 @@
    "cidade": "",
    "entidade": "Fundação Projeto Pescar",
    "nota": "Acrescentada a 2027-01-02 (F12; F13 sem sinais contra a fundação). Nove cursos publicados pelo passo projeto_pescar_2027.py (Porto Alegre, Canoas, Caçador, Blumenau, Santa Rita). A lista muda ao longo do ano e tem unidades em vários estados: conferir turmas novas e prazos e atualizar a lista TURMAS do script; turmas com prazo vencido saem."
+  },
+  {
+   "nome": "Instituto PROA – Plataforma PROA",
+   "url": "https://www.proa.org.br/plataformaproa/",
+   "tipo": "lista",
+   "local": "online",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Instituto PROA",
+   "nota": "Acrescentada a 2027-01-02 (F12; F13 sem sinais). Um curso publicado (passo plataforma_proa.py), com a pré-inscrição de 2027 aberta. Conferir se saem datas da turma, se a lista de estados muda e se há outros cursos do PROA (PROA Profissão, presencial) com inscrição aberta."
+  },
+  {
+   "nome": "Instituto Leo Perussolo (Curitiba) – atividades 2027",
+   "url": "https://www.institutoleoperussolo.org.br/",
+   "tipo": "noticias",
+   "local": "BR-PR",
+   "regiao": "Paraná",
+   "cidade": "Curitiba",
+   "entidade": "Instituto Leo Perussolo",
+   "nota": "Acrescentada a 2027-01-02 (F12). NÃO publicada: a busca mostra «Abertas as inscrições para as atividades 2027» e um edital (30 vagas, adolescentes de 14 anos ou mais), mas o site não abre à leitura automática. Ler no Chrome a notícia e o edital, fazer a F13 e pedir o OK do responsável."
+  },
+  {
+   "nome": "Faders (RS) – cursos presenciais de Libras",
+   "url": "https://faders.rs.gov.br/",
+   "tipo": "noticias",
+   "local": "BR-RS",
+   "regiao": "Rio Grande do Sul",
+   "cidade": "Porto Alegre",
+   "entidade": "Faders – Acessibilidade e Inclusão (Governo do RS)",
+   "nota": "Acrescentada a 2027-01-02. Fonte pública. NÃO publicada: as turmas gratuitas de Libras anunciadas são de 2026 (60 horas, com certificado). Recusa a leitura automática. Conferir a abertura das turmas de 2027."
   }
  ]
 }

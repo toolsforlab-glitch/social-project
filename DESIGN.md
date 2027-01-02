@@ -62,7 +62,7 @@ Regras:
 ## 3. Letras
 
 - **Fonte**: Atkinson Hyperlegible (400 e 700), guardada no próprio site, só o conjunto latino. Foi desenhada para quem enxerga mal e distingue letras parecidas (I, l, 1; 0, O). Se não carregar, entram as fontes do aparelho (Segoe UI, Roboto, a do iPhone, Noto Sans, Arial).
-- **Texto**: 1,125rem (18 px), altura de linha 1,6.
+- **Texto**: 1,125rem (18 px), altura de linha 1,6. Os valores em rem contam a partir de 16 px: 1rem são 16 px, 0,95rem são 15,2 px.
 - **Títulos**: altura de linha 1,2.
 
 | Elemento | Tamanho |
@@ -72,7 +72,7 @@ Regras:
 | Subtítulo (h3) | 1,2rem |
 | Menu, avisos, entidade | 1rem |
 | Etiquetas, botão de ação, textos de apoio | 0,95rem |
-| Menor tamanho aceito | 0,8rem (14,4 px), só em notas |
+| Menor tamanho aceito | 0,8rem (12,8 px), só em notas |
 
 Regras:
 - Só dois pesos: normal e negrito. Sem itálico para destacar e sem palavras inteiras em maiúsculas.
@@ -160,7 +160,7 @@ Lista de conferência para qualquer tela nova ou alterada. Cada lei tem o que si
 
 Achados ao escrever este arquivo; ficam para decisão do responsável. O primeiro achado, o contorno do foco em girassol com 1,6:1 sobre o fundo cal, foi corrigido em 02/01/2027 (seção 2).
 
-- **Alvos pequenos**: o botão pequeno e os filtros ativos ficam com cerca de 37 px de altura. Cumprem o mínimo da WCAG 2.2 AA (24 px), mas ficam abaixo dos 44 px da lei de Fitts. Na busca sem resultado no celular já têm 44 px.
+- **Alvos pequenos**: o botão pequeno e os filtros ativos ficam com cerca de 33 px de altura (conta refeita em 02/01/2027; a primeira versão deste arquivo dizia 37 px). Cumprem o mínimo da WCAG 2.2 AA (24 px), mas ficam abaixo dos 44 px da lei de Fitts. Na busca sem resultado no celular já têm 44 px.
 - **Cores soltas**: o CSS tem 58 valores de cor diferentes e só 10 variáveis de cor. Vários são tons quase iguais (`#eef3fb`, `#eef2fb`, `#f2f5fb`). Dá para reduzir sem mudar o aspecto.
 - **Tamanhos de letra**: mais de vinte valores, como descrito na seção 3.
 

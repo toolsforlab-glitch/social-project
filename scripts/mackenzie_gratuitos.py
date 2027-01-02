@@ -1,6 +1,7 @@
 """Mackenzie: cursos on-line gratuitos de extensão (mackenzie.br/cursosgratuitos). Leitor por código (T3).
 
-Catálogo achado na varredura F14 (02/01/2027); ordem aprovada pelo responsável («Sim concordo … começo pelo Mackenzie»).
+Catálogo achado na varredura F14 (02/01/2027); ordem e critério aprovados pelo responsável («Ok de acordo», 02/01/2027):
+declaração de participação aceita, só cursos ligados ao trabalho (F10).
 Lê a lista, abre a página de cada curso e tira título, área, objetivo e carga horária. Uma linha por curso (M8). Só
 entra curso com a frase «Curso on-line gratuito» na própria página e com 4 horas ou mais (I11). O botão abre a página
 do curso no site do Mackenzie, que tem o «Matricule-se» (M34). Universidade grande: sem checagem F13.
@@ -22,6 +23,22 @@ ENTIDADE = "Universidade Presbiteriana Mackenzie"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 F_GRATIS = "Curso on-line gratuito"
 F_DECL = ("Os cursos de extensão gratuitos não geram certificados, e sim declaração de participação na sua conclusão.")
+# F10: só os ligados ao trabalho. Ficam fora os acadêmicos, os culturais e os de saúde pessoal (lista conferida com o
+# responsável a 02/01/2027). Curso novo no catálogo entra; se for de um destes tipos, acrescentar aqui.
+FORA_F10 = {
+    "introdução à astronomia", "nanotecnologia",
+    "ferramentas de inteligência artificial para pesquisa em administração",
+    "desenvolvendo uma base de conhecimento para pesquisa com o software obsidian",
+    "criação de assistentes de pesquisa com gpts personalizados no chatgpt e notebooklm",
+    "direitos humanos na infoesfera e república digital", "ciência da felicidade",
+    "emagrecedores: tudo o que você gostaria de saber e nunca teve para quem perguntar",
+    "a importância da atividade física para pessoas com tdah",
+    "introdução à fitoterapia: conhecimento natural para a saúde e bem-estar",
+    "a epistemologia de karl popper", "mary chamberlain e a escola missionária em são paulo",
+    "o brasil na historiografia dos autores esquecidos", "educação ambiental para uma sociedade sustentável",
+    "o futuro da energia e da sustentabilidade",
+    "capacidade de carga de fundações profundas: método décourt-quaresma",
+}
 NEC = {"tecnologia e inovação": "tecnologia, profissao", "estratégia e negócios": "negocio, profissao"}
 
 
@@ -79,7 +96,9 @@ def linha(c, hoje):
     return {
         "ID": cid, "Estado": "Publicado", "Título": f"{c['titulo']} – Mackenzie", "Entidade": ENTIDADE,
         "Link": c["url"], "Local": "BR", "Modalidade": "online", "País": "BR", "Região": "", "Cidade": "",
-        "Descrição": desc, "Origem da descrição": DESCRICAO_PAGINA,
+        "Descrição": desc + (" O curso não dá certificado: dá uma declaração de participação, gratuita, a quem fizer o "
+                             "exercício final com nota 7 ou mais." if c["declaracao"] else ""),
+        "Origem da descrição": DESCRICAO_PAGINA,
         "Necessidades": NEC.get(c["area"].lower(), "profissao"), "Perfis": "todos", "Condição de acesso": "",
         "Requisitos": "", "Certificado": "sem certificado" if c["declaracao"] else "desconhecido",
         "Inscrições até": "", "Início": "", "Duração": f"{c['horas']} horas", "Turno": "",
@@ -118,6 +137,9 @@ def main():
         if not c["titulo"] or not c["gratis"] or c["horas"] < 4 or not c["objetivo"]:
             fora.append(f"{cam}: título «{c['titulo']}», gratuito={c['gratis']}, horas={c['horas']}, "
                         f"objetivo={'sim' if c['objetivo'] else 'não'}")
+            continue
+        if chave in FORA_F10:
+            fora.append(f"{cam}: fora pela F10 («{c['titulo']}»)")
             continue
         if chave in vistos:
             fora.append(f"{cam}: repetido («{c['titulo']}»)")

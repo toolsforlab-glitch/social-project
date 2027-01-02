@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270322-1614528726@cursos-gratuitos
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Último dia de inscrição: Planejamento de obras de interiores
+DESCRIPTION:Senac Registro\, Registro. Inscreva-se até hoje. Confirme na página oficial: https://www.sp.senac.br/cursos-livres/curso-de-planejamento-de-obras-de-interiores#turma-9900402799
+URL:https://www.sp.senac.br/cursos-livres/curso-de-planejamento-de-obras-de-interiores#turma-9900402799
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Planejamento de obras de interiores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

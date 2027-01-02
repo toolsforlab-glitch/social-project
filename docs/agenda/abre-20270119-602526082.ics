@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270119-602526082@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Abre a inscrição: Gestão Empresarial com ERP TOTVS – Instituto Percorre PUC Barreiro
+DESCRIPTION:Belo Horizonte. A inscrição abre hoje. Confirme na página oficial: https://institutopercorre.org.br/curso/gestao-empresarial-com-software-erp-totvs-processos-tecnologia-e-mercado-de-trabalho/
+URL:https://institutopercorre.org.br/curso/gestao-empresarial-com-software-erp-totvs-processos-tecnologia-e-mercado-de-trabalho/
+END:VEVENT
+END:VCALENDAR

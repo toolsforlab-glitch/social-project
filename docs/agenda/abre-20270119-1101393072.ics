@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270119-1101393072@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Abre a inscrição: Programação Web – Instituto Percorre Fundação Irmão José Otão (FIJO) / PUCRS
+DESCRIPTION:Porto Alegre. A inscrição abre hoje. Confirme na página oficial: https://institutopercorre.org.br/curso/programacao-web-desenvolvimento-de-aplicacoes-e-logica-de-programacao/
+URL:https://institutopercorre.org.br/curso/programacao-web-desenvolvimento-de-aplicacoes-e-logica-de-programacao/
+END:VEVENT
+END:VCALENDAR

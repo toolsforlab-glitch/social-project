@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270119-81861894@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Abre a inscrição: Marketing Digital – Instituto Percorre Nação Valquírias
+DESCRIPTION:São José do Rio Preto. A inscrição abre hoje. Confirme na página oficial: https://institutopercorre.org.br/curso/marketing-digital/
+URL:https://institutopercorre.org.br/curso/marketing-digital/
+END:VEVENT
+END:VCALENDAR

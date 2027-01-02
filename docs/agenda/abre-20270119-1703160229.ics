@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270119-1703160229@cursos-gratuitos
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Abre a inscrição: Cybersecurity – Instituto Percorre Santana
+DESCRIPTION:São Paulo. A inscrição abre hoje. Confirme na página oficial: https://institutopercorre.org.br/curso/cybersecurity-seguranca-digital-e-protecao-de-dados/
+URL:https://institutopercorre.org.br/curso/cybersecurity-seguranca-digital-e-protecao-de-dados/
+END:VEVENT
+END:VCALENDAR

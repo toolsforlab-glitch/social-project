@@ -24301,6 +24301,22 @@
 "titulo": "Cyberbullying",
 "ultimo": "2026-11-25"
 },
+"curso-cybersecurity-instituto-percorre-santana-c-5c2dacb5.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-5c2dacb5",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Cybersecurity – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
+},
 "curso-da-ideia-ao-modelo-de-negocio-c-abba1b9b.html": {
 "assunto": "Empreendedorismo e pequenos negócios",
 "cidades": [],
@@ -27429,6 +27445,22 @@
 ],
 "titulo": "Digitação e Word",
 "ultimo": "2027-01-02"
+},
+"curso-digital-commerce-com-shopify-instituto-percorre-santana-c-9e51f5c6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-9e51f5c6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"negocio"
+],
+"titulo": "Digital Commerce com Shopify – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
 },
 "curso-digital-skills-inteligencia-artificial-e-chatgpt-c-fdcc1eac.html": {
 "cidades": [],
@@ -40519,6 +40551,126 @@
 "titulo": "Gestão e Supervisão de Vendas",
 "ultimo": "2026-12-01"
 },
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-celso-li-c-02fd575d.html": {
+"cidades": [
+"Rio de Janeiro"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-02fd575d",
+"local": "BR-RJ",
+"regiao": "Rio de Janeiro",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Celso Lisboa",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-dom-bosc-c-3233c05e.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-3233c05e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Dom Bosco (Itaquera)",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-parque-t-c-fa110220.html": {
+"cidades": [
+"Santos"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-fa110220",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Parque Tecnológico",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-puc-barr-c-90e5dd03.html": {
+"cidades": [
+"Belo Horizonte"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-90e5dd03",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre PUC Barreiro",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-santana-c-0735d3e6.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-0735d3e6",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-santos-m-c-46a36f28.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-46a36f28",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Santos Mártires (Jardim Ângela)",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-sao-gabr-c-6caad278.html": {
+"cidades": [
+"Belo Horizonte"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-6caad278",
+"local": "BR-MG",
+"regiao": "Minas Gerais",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre São Gabriel",
+"ultimo": "2027-01-01"
+},
+"curso-gestao-empresarial-com-erp-totvs-instituto-percorre-unicap-c-aed5525f.html": {
+"cidades": [
+"Recife"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-aed5525f",
+"local": "BR-PE",
+"regiao": "Pernambuco",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão Empresarial com ERP TOTVS – Instituto Percorre Unicap",
+"ultimo": "2027-01-01"
+},
 "curso-gestao-enxuta-e-lean-desafios-da-implantacao-c-5ade2601.html": {
 "assunto": "Administração e escritório",
 "cidades": [],
@@ -46148,6 +46300,38 @@
 ],
 "titulo": "Inteligência Artificial (IA): Aplicações na Indústria",
 "ultimo": "2026-11-24"
+},
+"curso-inteligencia-artificial-instituto-percorre-parque-tecnologic-c-7c66603e.html": {
+"cidades": [
+"Santo André"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-7c66603e",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Inteligência Artificial – Instituto Percorre Parque Tecnológico de Santo André",
+"ultimo": "2027-01-01"
+},
+"curso-inteligencia-artificial-instituto-percorre-santana-c-611d8720.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-611d8720",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Inteligência Artificial – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
 },
 "curso-inteligencia-artificial-na-gestao-da-producao-c-78cf7eed.html": {
 "assunto": "Agricultura e pecuária",
@@ -53200,6 +53384,22 @@
 ],
 "titulo": "Marketing Digital | Geração de Conteúdo com Inteligência Artificial",
 "ultimo": "2027-01-02"
+},
+"curso-marketing-digital-instituto-percorre-nacao-valquirias-c-968b624d.html": {
+"cidades": [
+"São José do Rio Preto"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-968b624d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"digital"
+],
+"titulo": "Marketing Digital – Instituto Percorre Nação Valquírias",
+"ultimo": "2027-01-01"
 },
 "curso-marketing-digital-para-sua-empresa-equipe-comercial-c-d8517153.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -65377,6 +65577,22 @@
 "titulo": "Power BI: funções DAX",
 "ultimo": "2027-01-01"
 },
+"curso-power-bi-instituto-percorre-santana-c-dfa104af.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-dfa104af",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Power BI – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
+},
 "curso-power-platform-c-1318272d.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [],
@@ -70291,6 +70507,54 @@
 ],
 "titulo": "Programação Web (Básico)",
 "ultimo": "2026-11-28"
+},
+"curso-programacao-web-instituto-percorre-carapicuiba-c-c9c6bf70.html": {
+"cidades": [
+"Carapicuíba"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-c9c6bf70",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Programação Web – Instituto Percorre Carapicuíba",
+"ultimo": "2027-01-01"
+},
+"curso-programacao-web-instituto-percorre-fundacao-irmao-jose-otao-c-29bef2fc.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-29bef2fc",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Programação Web – Instituto Percorre Fundação Irmão José Otão (FIJO) / PUCRS",
+"ultimo": "2027-01-01"
+},
+"curso-programacao-web-instituto-percorre-santana-c-eac62980.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-eac62980",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Programação Web – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
 },
 "curso-programador-back-end-c-ab0439de.html": {
 "assunto": "Programação, dados e sistemas",
@@ -77308,6 +77572,38 @@
 "emprego"
 ],
 "titulo": "Suporte de Vida ao Paciente Crítico: atuação da equipe multidisciplinar",
+"ultimo": "2027-01-01"
+},
+"curso-suporte-em-ti-instituto-percorre-nucleo-vinde-a-mim-c-63f1af6a.html": {
+"cidades": [
+"Hortolândia"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-63f1af6a",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Suporte em TI – Instituto Percorre Núcleo Vinde a mim",
+"ultimo": "2027-01-01"
+},
+"curso-suporte-em-ti-instituto-percorre-santana-c-1491970f.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-1491970f",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Suporte em TI – Instituto Percorre Santana",
 "ultimo": "2027-01-01"
 },
 "curso-sushiman-c-db4b11ef.html": {
@@ -94601,5 +94897,21 @@
 ],
 "titulo": "Youtuber: apresentação e produção",
 "ultimo": "2026-12-01"
+},
+"curso-zendesk-com-microsoft-office-instituto-percorre-santana-c-4fbc7f1d.html": {
+"cidades": [
+"São Paulo"
+],
+"desde": "2027-01-02",
+"entidade": "Instituto Percorre",
+"id": "C-4fbc7f1d",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao",
+"digital"
+],
+"titulo": "Zendesk com Microsoft Office – Instituto Percorre Santana",
+"ultimo": "2027-01-01"
 }
 }

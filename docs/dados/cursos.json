@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T14:36",
+ "atualizado": "2027-01-02T15:03",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -585325,14 +585325,14 @@
    "pais": "BR",
    "regiao": "São Paulo",
    "cidade": "São José dos Campos",
-   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 160 horas. Para quem tem 18 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
+   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 160 horas. Para moradores de São José dos Campos que têm 18 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
-   "exclusivo_para": "",
-   "requisitos": "Ter 18 anos ou mais.\nEnsino fundamental completo.",
+   "exclusivo_para": "Morar em São José dos Campos (SP)",
+   "requisitos": "Morar em São José dos Campos.\nTer 18 anos ou mais.\nEnsino fundamental completo.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -585355,8 +585355,8 @@
    "como_me_inscrever": [
     "O botão abre a notícia oficial do Cephas sobre os quatro cursos.",
     "Na notícia, clique em «Qualifica São José» para abrir a inscrição, no site da Prefeitura.",
-    "Escolha o curso «Cuidador de Idoso» e faça a inscrição até 31/01/2027 ou enquanto houver vagas.",
-    "As aulas começam a 03/02/2027. A notícia não diz se o curso é só para moradores de São José dos Campos."
+    "Escolha o curso «Cuidador de Idoso» e faça a inscrição até 31/01/2027 ou enquanto houver vagas. A inscrição é para moradores de São José dos Campos.",
+    "As aulas começam a 03/02/2027."
    ],
    "antes": [],
    "idade_minima": 18,
@@ -585395,15 +585395,15 @@
    "pais": "BR",
    "regiao": "São Paulo",
    "cidade": "São José dos Campos",
-   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para quem tem 16 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
+   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para moradores de São José dos Campos que têm 16 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "digital",
     "profissao"
    ],
-   "exclusivo_para": "",
-   "requisitos": "Ter 16 anos ou mais.\nEnsino fundamental completo.",
+   "exclusivo_para": "Morar em São José dos Campos (SP)",
+   "requisitos": "Morar em São José dos Campos.\nTer 16 anos ou mais.\nEnsino fundamental completo.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -585426,8 +585426,8 @@
    "como_me_inscrever": [
     "O botão abre a notícia oficial do Cephas sobre os quatro cursos.",
     "Na notícia, clique em «Qualifica São José» para abrir a inscrição, no site da Prefeitura.",
-    "Escolha o curso «Canva Básico» e faça a inscrição até 31/01/2027 ou enquanto houver vagas.",
-    "As aulas começam a 03/02/2027. A notícia não diz se o curso é só para moradores de São José dos Campos."
+    "Escolha o curso «Canva Básico» e faça a inscrição até 31/01/2027 ou enquanto houver vagas. A inscrição é para moradores de São José dos Campos.",
+    "As aulas começam a 03/02/2027."
    ],
    "antes": [],
    "idade_minima": 16,
@@ -585466,14 +585466,14 @@
    "pais": "BR",
    "regiao": "São Paulo",
    "cidade": "São José dos Campos",
-   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para quem tem 18 anos ou mais e ensino médio completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
+   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para moradores de São José dos Campos que têm 18 anos ou mais e ensino médio completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
-   "exclusivo_para": "",
-   "requisitos": "Ter 18 anos ou mais.\nEnsino médio completo.",
+   "exclusivo_para": "Morar em São José dos Campos (SP)",
+   "requisitos": "Morar em São José dos Campos.\nTer 18 anos ou mais.\nEnsino médio completo.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -585496,8 +585496,8 @@
    "como_me_inscrever": [
     "O botão abre a notícia oficial do Cephas sobre os quatro cursos.",
     "Na notícia, clique em «Qualifica São José» para abrir a inscrição, no site da Prefeitura.",
-    "Escolha o curso «Segurança e Medicina do Trabalho» e faça a inscrição até 31/01/2027 ou enquanto houver vagas.",
-    "As aulas começam a 03/02/2027. A notícia não diz se o curso é só para moradores de São José dos Campos."
+    "Escolha o curso «Segurança e Medicina do Trabalho» e faça a inscrição até 31/01/2027 ou enquanto houver vagas. A inscrição é para moradores de São José dos Campos.",
+    "As aulas começam a 03/02/2027."
    ],
    "antes": [],
    "idade_minima": 18,
@@ -585536,14 +585536,14 @@
    "pais": "BR",
    "regiao": "São Paulo",
    "cidade": "São José dos Campos",
-   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para quem tem 16 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
+   "descricao": "Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com 40 horas. Para moradores de São José dos Campos que têm 16 anos ou mais e ensino fundamental completo. Inscrições até 31/01/2027 ou enquanto houver vagas (500 vagas). As aulas começam a 03/02/2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
     "profissao"
    ],
-   "exclusivo_para": "",
-   "requisitos": "Ter 16 anos ou mais.\nEnsino fundamental completo.",
+   "exclusivo_para": "Morar em São José dos Campos (SP)",
+   "requisitos": "Morar em São José dos Campos.\nTer 16 anos ou mais.\nEnsino fundamental completo.",
    "indicado_para": "",
    "certificado": "",
    "certificado_comprovado": false,
@@ -585566,8 +585566,8 @@
    "como_me_inscrever": [
     "O botão abre a notícia oficial do Cephas sobre os quatro cursos.",
     "Na notícia, clique em «Qualifica São José» para abrir a inscrição, no site da Prefeitura.",
-    "Escolha o curso «Gestão de Qualidade» e faça a inscrição até 31/01/2027 ou enquanto houver vagas.",
-    "As aulas começam a 03/02/2027. A notícia não diz se o curso é só para moradores de São José dos Campos."
+    "Escolha o curso «Gestão de Qualidade» e faça a inscrição até 31/01/2027 ou enquanto houver vagas. A inscrição é para moradores de São José dos Campos.",
+    "As aulas começam a 03/02/2027."
    ],
    "antes": [],
    "idade_minima": 16,

@@ -705,85 +705,73 @@
  "falhas": {
   "IEMA – editais de cursos FIC": {
    "desde": "2026-12-01",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "HTTPError",
    "link": "https://iema.ma.gov.br/"
   },
   "Prefeitura Municipal de Rio Branco": {
    "desde": "2026-12-04",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.riobranco.ac.gov.br/wp-json/wp/v2/posts"
   },
   "Secretaria de Estado da Educação de Santa Catarina (SED)": {
    "desde": "2026-12-10",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.sed.sc.gov.br/wp-json/wp/v2/posts"
   },
   "Prefeitura de Blumenau – notícias": {
    "desde": "2026-12-12",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.blumenau.sc.gov.br/eficiente/sites/blumenau/secao/noticias"
   },
   "Sesc Alagoas – notícias e editais (PCG)": {
    "desde": "2026-12-18",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "HTTPError",
    "link": "https://www.sescalagoas.com.br/"
   },
   "Sesc Amazonas – notícias (PCG)": {
    "desde": "2026-12-21",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.sesc-am.com.br/"
   },
   "IFPB – Portal do Estudante (processo seletivo EJA-EPT/PROEJA)": {
    "desde": "2026-12-25",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/7/"
   },
   "Secretaria de Estado da Educação do Maranhão (Seduc-MA)": {
    "desde": "2026-12-30",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.educacao.ma.gov.br/wp-json/wp/v2/posts"
   },
   "Instituto Federal de Santa Catarina (IFSC) – Editais com inscrições abertas": {
    "desde": "2026-12-31",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "HTTPError",
    "link": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas"
   },
-  "Prefeitura do Natal – Semtas": {
-   "desde": "2027-01-01",
-   "ultima": "2027-01-01",
-   "erro": "URLError",
-   "link": "https://natal.rn.gov.br/semtas"
-  },
-  "Governo de Goiás – Secti (Colégios Tecnológicos/Cotec, Basileu França, Goiás pelo Mundo)": {
-   "desde": "2027-01-01",
-   "ultima": "2027-01-01",
-   "erro": "HTTPError",
-   "link": "https://goias.gov.br/inovacao/wp-json/wp/v2/posts"
-  },
   "Prefeitura de Campo Grande – CGNotícias": {
    "desde": "2027-01-01",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.campogrande.ms.gov.br/cgnoticias/wp-json/wp/v2/sec-noticias"
   },
   "Prefeitura de Camaragibe – notícias (RSS)": {
    "desde": "2027-01-01",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "URLError",
    "link": "https://www.camaragibe.pe.gov.br/feed/"
   },
   "Prefeitura de Timon – notícias (RSS)": {
    "desde": "2027-01-01",
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "erro": "HTTPError",
    "link": "https://timon.ma.gov.br/feed/"
   }

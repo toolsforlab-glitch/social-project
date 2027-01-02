@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270202-2006225497@cursos-gratuitos
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Último dia de inscrição: Corte e Finalização de Cabelos Cacheados\, Crespos e Transições
+DESCRIPTION:Senac Bento Gonçalves\, Bento Gonçalves. Inscreva-se até hoje. Confirme na página oficial: https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-bento-goncalves-corte-e-finalizacao-de-cabelos-cacheados-crespos-e-transic
+URL:https://www.senacrs.com.br/hotsite/psg/partials/vagas-filter.php#senac-bento-goncalves-corte-e-finalizacao-de-cabelos-cacheados-crespos-e-transic
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Corte e Finalização de Cabelos Cacheados\, Crespos e Transições
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,17 @@
 {
  "data": "2027-01-02",
- "paginas": 8288,
- "cursos_abertos": 3982,
+ "paginas": 8292,
+ "cursos_abertos": 3985,
  "graves": {
   "cartão com vários cursos dentro (M8: um curso por linha da planilha)": [
    "C-10a806dc Profissional de Manutenção de Veículos Elétricos Levíssimos ",
    "C-394cb006 Instalador de Sistemas Fotovoltaicos – IFNMG (EnergIFE)"
   ],
   "botão leva a uma notícia (M34: ir direto ao portal de inscrição ou pôr em NOTICIA_SEM_PORTAL)": [
+   "C-17a4e4f2 Segurança e Medicina do Trabalho (a distância) – C → https://cephas.org.br/index.php/2026/12/14/cephas-oferece-2-mil-vagas-em-cursos-gratuitos-",
+   "C-2ebd7ad4 Gestão de Qualidade (a distância) – Cephas → https://cephas.org.br/index.php/2026/12/14/cephas-oferece-2-mil-vagas-em-cursos-gratuitos-",
+   "C-72de6813 Canva Básico (a distância) – Cephas → https://cephas.org.br/index.php/2026/12/14/cephas-oferece-2-mil-vagas-em-cursos-gratuitos-",
+   "C-a7b074db Cuidador de Idoso (a distância) – Cephas → https://cephas.org.br/index.php/2026/12/14/cephas-oferece-2-mil-vagas-em-cursos-gratuitos-",
    "C-fa5a2822 Projeto Conectando com a Vida 2027.1 → https://www.ilbj.org.br/noticias/ilbj-abre-inscricoes-para-650-vagas-no-projeto-conectando"
   ]
  },

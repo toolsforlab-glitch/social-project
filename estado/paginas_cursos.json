@@ -14221,6 +14221,20 @@
 "titulo": "Canto em conjunto: prática musical para canto coral e cênico",
 "ultimo": "2026-12-30"
 },
+"curso-canva-basico-a-distancia-cephas-c-72de6813.html": {
+"cidades": [],
+"desde": "2027-01-02",
+"entidade": "Cephas – Colégio de Educação Profissional Hélio Augusto de Souza (Fundhas, Prefeitura de São José dos Campos)",
+"id": "C-72de6813",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"digital",
+"profissao"
+],
+"titulo": "Canva Básico (a distância) – Cephas",
+"ultimo": "2027-01-02"
+},
 "curso-canva-c-06436df7.html": {
 "assunto": "Design, fotografia e comunicação",
 "cidades": [
@@ -21856,6 +21870,19 @@
 ],
 "titulo": "Cuidado, Saúde e Desenvolvimento na Infância",
 "ultimo": "2026-11-29"
+},
+"curso-cuidador-de-idoso-a-distancia-cephas-c-a7b074db.html": {
+"cidades": [],
+"desde": "2027-01-02",
+"entidade": "Cephas – Colégio de Educação Profissional Hélio Augusto de Souza (Fundhas, Prefeitura de São José dos Campos)",
+"id": "C-a7b074db",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Cuidador de Idoso (a distância) – Cephas",
+"ultimo": "2027-01-02"
 },
 "curso-cuidador-de-idoso-c-05fd07fd.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -40300,6 +40327,19 @@
 ],
 "titulo": "Gestão de Projetos: Introdução ao Scrum",
 "ultimo": "2026-11-28"
+},
+"curso-gestao-de-qualidade-a-distancia-cephas-c-2ebd7ad4.html": {
+"cidades": [],
+"desde": "2027-01-02",
+"entidade": "Cephas – Colégio de Educação Profissional Hélio Augusto de Souza (Fundhas, Prefeitura de São José dos Campos)",
+"id": "C-2ebd7ad4",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Gestão de Qualidade (a distância) – Cephas",
+"ultimo": "2027-01-02"
 },
 "curso-gestao-de-qualidade-producao-e-manutencao-industrial-c-11db05c7.html": {
 "assunto": "Indústria e produção",
@@ -74749,6 +74789,19 @@
 ],
 "titulo": "Segurança do Trabalho: riscos ambientais e prevenção de acidentes",
 "ultimo": "2026-11-24"
+},
+"curso-seguranca-e-medicina-do-trabalho-a-distancia-cephas-c-17a4e4f2.html": {
+"cidades": [],
+"desde": "2027-01-02",
+"entidade": "Cephas – Colégio de Educação Profissional Hélio Augusto de Souza (Fundhas, Prefeitura de São José dos Campos)",
+"id": "C-17a4e4f2",
+"local": "BR-SP",
+"regiao": "São Paulo",
+"temas": [
+"profissao"
+],
+"titulo": "Segurança e Medicina do Trabalho (a distância) – Cephas",
+"ultimo": "2027-01-02"
 },
 "curso-seguranca-e-saude-do-trabalho-no-contexto-do-teletrabalho-c-87d477e9.html": {
 "assunto": "Segurança do trabalho e vigilância",

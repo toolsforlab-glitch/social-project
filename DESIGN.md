@@ -97,9 +97,9 @@ Regras:
 | Botão comum | `.botao` | fundo anil, texto branco, negrito | ação dentro do site (Buscar, salvar busca) |
 | Botão secundário | `.botao.secundario` | sem fundo, borda anil de 2 px | segunda opção ao lado de um botão comum |
 | Botão de ação | `.botao.acao` | fundo laranja, altura mínima de 2,75rem (44 px em tamanho padrão) | só o que leva à inscrição, à página oficial ou ao edital |
-| Botão pequeno | `.botao.pequeno` | letra de 0,95rem, pouca margem | ação menor ao lado de um texto |
+| Botão pequeno | `.botao.pequeno` | letra de 0,95rem, pouca margem; 44 px de altura mínima em telas de toque | ação menor ao lado de um texto |
 | Etiqueta | `.factos li` | ver seção 2 | dados curtos do curso |
-| Filtro ativo | `.filtro-ativo` | pílula anil com texto branco | filtro que a pessoa escolheu; tocar remove |
+| Filtro ativo | `.filtro-ativo` | pílula anil com texto branco; 44 px de altura mínima em telas de toque | filtro que a pessoa escolheu; tocar remove |
 | Aviso | `.aviso`, `.aviso-area` | fundo anil-claro, sem borda | informação que a pessoa precisa ler antes de seguir |
 | Campo | `.campo` | rótulo em negrito por cima da caixa | toda entrada de texto ou escolha |
 | Abrir e fechar | `details > summary` | sinal de mais ou de menos antes do título | conteúdo que nem todos precisam (passos, detalhes da turma) |
@@ -158,9 +158,9 @@ Lista de conferência para qualquer tela nova ou alterada. Cada lei tem o que si
 
 ## 9. Pontos por conferir
 
-Achados ao escrever este arquivo; ficam para decisão do responsável. O primeiro achado, o contorno do foco em girassol com 1,6:1 sobre o fundo cal, foi corrigido em 02/01/2027 (seção 2).
+Achados ao escrever este arquivo. Cores soltas e tamanhos de letra ficam para quando uma mudança maior de layout mexer nessas regras; o que for novo já usa as variáveis e a escala. O primeiro achado, o contorno do foco em girassol com 1,6:1 sobre o fundo cal, foi corrigido em 02/01/2027 (seção 2).
 
-- **Alvos pequenos**: o botão pequeno e os filtros ativos ficam com cerca de 33 px de altura (conta refeita em 02/01/2027; a primeira versão deste arquivo dizia 37 px). Cumprem o mínimo da WCAG 2.2 AA (24 px), mas ficam abaixo dos 44 px da lei de Fitts. Na busca sem resultado no celular já têm 44 px.
+- **Alvos pequenos** (decidido em 02/01/2027): em telas de toque (`@media (pointer: coarse)`), o botão pequeno, os filtros ativos e «Limpar filtros» passaram de cerca de 33 px para 44 px de altura mínima. Com mouse ficam como estavam. Alvo novo que se toca com o dedo segue a mesma regra.
 - **Cores soltas**: o CSS tem 58 valores de cor diferentes e só 10 variáveis de cor. Vários são tons quase iguais (`#eef3fb`, `#eef2fb`, `#f2f5fb`). Dá para reduzir sem mudar o aspecto.
 - **Tamanhos de letra**: mais de vinte valores, como descrito na seção 3.
 

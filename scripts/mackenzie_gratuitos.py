@@ -95,7 +95,7 @@ def linha(c, hoje):
         evid.append(f"certificado: «{F_DECL}» ({c['url']})")
     return {
         "ID": cid, "Estado": "Publicado", "Título": f"{c['titulo']} – Mackenzie", "Entidade": ENTIDADE,
-        "Link": c["url"], "Local": "BR", "Modalidade": "online", "País": "BR", "Região": "", "Cidade": "",
+        "Link": c["url"], "Local": "online", "Modalidade": "online", "País": "BR", "Região": "", "Cidade": "",
         "Descrição": desc + (" O curso não dá certificado: dá uma declaração de participação, gratuita, a quem fizer o "
                              "exercício final com nota 7 ou mais." if c["declaracao"] else ""),
         "Origem da descrição": DESCRICAO_PAGINA,

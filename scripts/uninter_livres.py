@@ -60,7 +60,7 @@ def montar():
         ])
         linhas.append({
             "ID": cid, "Estado": "Publicado", "Título": f"{titulo} – Uninter", "Entidade": ENTIDADE,
-            "Link": PAG, "Local": "BR", "Modalidade": "online", "País": "BR", "Região": "", "Cidade": "",
+            "Link": PAG, "Local": "online", "Modalidade": "online", "País": "BR", "Região": "", "Cidade": "",
             "Descrição": desc, "Origem da descrição": DESCRICAO_RESUMO, "Necessidades": nec, "Perfis": "todos",
             "Condição de acesso": "", "Requisitos": "", "Certificado": "sim", "Inscrições até": "", "Início": "",
             "Duração": f"{horas} horas", "Turno": "",

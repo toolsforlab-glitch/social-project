@@ -6116,6 +6116,51 @@
 "titulo": "Assistente Administrativo – Escola Técnica Leste Sérgio Damaceno (Paranoá)",
 "ultimo": "2026-12-31"
 },
+"curso-assistente-administrativo-projeto-pescar-fritz-muller-c-fca1ee10.html": {
+"cidades": [
+"Blumenau"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-fca1ee10",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao"
+],
+"titulo": "Assistente Administrativo – Projeto Pescar Fritz Müller",
+"ultimo": "2027-01-01"
+},
+"curso-assistente-administrativo-projeto-pescar-midea-carrier-c-7b4aaa54.html": {
+"cidades": [
+"Canoas"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-7b4aaa54",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao"
+],
+"titulo": "Assistente Administrativo – Projeto Pescar Midea Carrier",
+"ultimo": "2027-01-01"
+},
+"curso-assistente-administrativo-projeto-pescar-santa-teresinha-c-0cf717c2.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-0cf717c2",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao"
+],
+"titulo": "Assistente Administrativo – Projeto Pescar Santa Teresinha",
+"ultimo": "2027-01-01"
+},
 "curso-assistente-administrativo-senai-df-gratuidade-regimental-edi-c-0ccc339f.html": {
 "assunto": "Administração e escritório",
 "cidades": [
@@ -69136,6 +69181,21 @@
 "titulo": "Produção e utilização de caldas biofertilizantes",
 "ultimo": "2026-12-08"
 },
+"curso-producao-madeireira-projeto-pescar-frameport-c-b37e355b.html": {
+"cidades": [
+"Caçador"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-b37e355b",
+"local": "BR-SC",
+"regiao": "Santa Catarina",
+"temas": [
+"profissao"
+],
+"titulo": "Produção Madeireira – Projeto Pescar Frameport",
+"ultimo": "2027-01-01"
+},
 "curso-producao-musical-c-52919ae1.html": {
 "assunto": "Música, artes e cultura",
 "cidades": [
@@ -75242,6 +75302,51 @@
 ],
 "titulo": "Serviços de Camareira",
 "ultimo": "2026-12-08"
+},
+"curso-servicos-de-comercio-projeto-pescar-hub-c-80598aa3.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-80598aa3",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao"
+],
+"titulo": "Serviços de Comércio – Projeto Pescar HUB",
+"ultimo": "2027-01-01"
+},
+"curso-servicos-de-logistica-projeto-pescar-grupo-multigiro-inst-fe-c-9507703e.html": {
+"cidades": [
+"Santa Rita"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-9507703e",
+"local": "BR-PB",
+"regiao": "Paraíba",
+"temas": [
+"profissao"
+],
+"titulo": "Serviços de Logística – Projeto Pescar Grupo Multigiro/Inst. Federal",
+"ultimo": "2027-01-01"
+},
+"curso-servicos-de-logistica-projeto-pescar-hub-c-0f9194d2.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-0f9194d2",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"profissao"
+],
+"titulo": "Serviços de Logística – Projeto Pescar HUB",
+"ultimo": "2027-01-01"
 },
 "curso-sesc-abre-inscricoes-para-50-vagas-gratuitas-do-ensino-funda-c-2ac3f68d.html": {
 "cidades": [],
@@ -90734,6 +90839,38 @@
 ],
 "titulo": "Tecnologia da Informação na Educação - TICSEDUCA",
 "ultimo": "2026-11-28"
+},
+"curso-tecnologia-da-informacao-projeto-pescar-hub-c-5fff070e.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-5fff070e",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Tecnologia da Informação – Projeto Pescar HUB",
+"ultimo": "2027-01-01"
+},
+"curso-tecnologia-da-informacao-projeto-pescar-ilha-da-pintada-c-c3b64590.html": {
+"cidades": [
+"Porto Alegre"
+],
+"desde": "2027-01-01",
+"entidade": "Fundação Projeto Pescar",
+"id": "C-c3b64590",
+"local": "BR-RS",
+"regiao": "Rio Grande do Sul",
+"temas": [
+"tecnologia",
+"profissao"
+],
+"titulo": "Tecnologia da Informação – Projeto Pescar Ilha da Pintada",
+"ultimo": "2027-01-01"
 },
 "curso-tecnologia-de-aplicacao-inspecao-periodica-de-pulverizadores-c-77f4aa0a.html": {
 "assunto": "Agricultura e pecuária",

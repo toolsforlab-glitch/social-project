@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270118-757982756@cursos-gratuitos
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrição: Tecnologia da Informação – Projeto Pescar Ilha da Pintada
+DESCRIPTION:Porto Alegre. Inscreva-se até hoje. Confirme na página oficial: https://www.projetopescar.org.br/inscreva-se
+URL:https://www.projetopescar.org.br/inscreva-se
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Tecnologia da Informação – Projeto Pescar Ilha da Pintada
+END:VALARM
+END:VEVENT
+END:VCALENDAR

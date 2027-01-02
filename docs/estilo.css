@@ -37,7 +37,9 @@ body {
 }
 a { color: var(--anil); text-underline-offset: 0.18em; }
 a:hover { color: var(--anil-escuro); }
-:focus-visible { outline: 3px solid var(--girassol); outline-offset: 2px; border-radius: 4px; }
+/* Foco do teclado (02/01/2027, decisão do responsável): contorno anil por fora (9,4:1 sobre o fundo cal; WCAG 1.4.11)
+   e um fio girassol por dentro, que mantém a cor da marca. Até esta data o contorno era só girassol (1,6:1 sobre o cal). */
+:focus-visible { outline: 3px solid var(--anil); outline-offset: 2px; box-shadow: 0 0 0 2px var(--girassol); border-radius: 4px; }
 
 .saltar { position: absolute; left: -999px; }
 .saltar:focus { left: 1rem; top: 1rem; background: var(--girassol); color: var(--tinta); padding: .5rem 1rem; z-index: 10; }
@@ -512,7 +514,7 @@ button.ouvir[aria-pressed=true] { background:#1d3b72; color:#fff; }
 
 /* palavras difíceis explicadas: pontilhado cinza e fino, diferente do pontilhado das etiquetas que filtram (7/12/2026) */
 .termo { text-decoration: underline dotted #8a8f99; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: help; }
-.termo:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; border-radius: 2px; }
+.termo:focus-visible { border-radius: 2px; }  /* o contorno é o da regra geral de foco (02/01/2027) */
 .termo[aria-expanded="true"] { background: #eef2fb; border-radius: 2px; }
 .termo-balao { position: absolute; z-index: 1000; padding: .5rem .7rem; background: #1f2a44; color: #fff; border-radius: 6px;
   font-size: .9rem; line-height: 1.45; font-weight: 400; box-shadow: 0 4px 14px rgba(20, 30, 60, .25); }

@@ -171,6 +171,43 @@ def montar():
         **{"Campos comprovados": "gratuito, certificado, situação, duração, turno",
            "O que falta confirmar": ("A página não diz as datas da turma, o endereço das aulas nem como é a seleção dos "
                                      "alunos.")}))
+    # --- Instituto Luciano Barreto Júnior (Aracaju) ---
+    u = "https://www.ilbj.org.br/noticias/ilbj-abre-inscricoes-para-650-vagas-no-projeto-conectando-com-a-vida-2027-1/"
+    f13 = ("Checagem de reputação (F13) a 01/01/2027, sem sinais de problema: CNPJ 05.547.777/0001-94 ativo desde "
+           "23/01/2003; sem sanções na página da organização no Portal da Transparência; busca no Google sem queixas nem "
+           "notícias de problema.")
+    linhas.append(linha(
+        "ilbj-conectando-com-a-vida-2027-1", Título="Projeto Conectando com a Vida 2027.1",
+        Entidade="Instituto Luciano Barreto Júnior (ILBJ)", Link=u, Local="BR-SE", Modalidade="presencial",
+        Região="Sergipe", Cidade="Aracaju",
+        Descrição=("Formação gratuita de dez meses do Instituto Luciano Barreto Júnior, em Aracaju, para jovens de 14 a 24 "
+                   "anos que estudam ou estudaram na rede pública. São 650 vagas. Tem aulas de Português, Matemática, "
+                   "Cidadania, Trabalho e Informática, num total de 340 horas, com certificado ao final. Os jovens também "
+                   "têm acesso a cursos complementares, como Inglês e Libras."),
+        Necessidades="materias, digital, mudar", **{"Condição de acesso": "Estudar ou ter estudado na rede pública de ensino"},
+        Requisitos="Ter entre 14 e 24 anos.\nEstudar ou ter estudado na rede pública de ensino.",
+        Certificado="sim", Duração="10 meses (340 horas)",
+        **{"Inscrições até": "2027-01-29", "Idade mínima": "14", "Idade máxima": "24",
+           "Como me inscrever": ("1. Até 29/01/2027, faça a inscrição pela internet, no sistema acadêmico do ILBJ "
+                                 "(academico.ilbj.org.br), ou vá à sede do Instituto: Avenida Barão de Maruim, 442, Centro, "
+                                 "Aracaju.\n"
+                                 "2. O botão abre a notícia do ILBJ com as informações e o caminho para o sistema.\n"
+                                 "3. A inscrição faz parte de um processo seletivo. A página do ILBJ não explica como é a "
+                                 "seleção: pergunte pelo WhatsApp (79) 3224-2323.")},
+        Notas=(f"{HOJE}: criado pelo passo coletivos_2027_02.py a partir da notícia oficial do ILBJ ({u}). A imprensa local "
+               f"(Click Sergipe, lida no Chrome) diz que a seleção é por um formulário socioeconômico, sem prova, e que o "
+               f"classificado tem 72 horas para ir à sede; por ser notícia, isso não entrou no cartão (F4). {f13}"),
+        **{"Nota da verificação": f"{HOJE}: lida a notícia oficial no site do ILBJ."},
+        Evidência=(f"gratuito: «São 650 vagas gratuitas destinadas a jovens com idade entre 14 e 24 anos que estudam ou "
+                   f"estudaram na rede pública de ensino.» ({u}; lido a {HOJE}) | data: «As inscrições seguem até o dia 29 "
+                   f"de janeiro de 2027.» ({u}) | idade: «jovens com idade entre 14 e 24 anos» ({u}) | certificado: "
+                   f"«totalizando 340 horas de atividades e com certificação ao final» ({u}) | duração: «Com duração de dez "
+                   f"meses» ({u}) | inscrição: «Os interessados podem realizar a inscrição pela internet, por meio do "
+                   f"sistema acadêmico do ILBJ, ou presencialmente, na sede do Instituto, localizada na Avenida Barão de "
+                   f"Maruim, nº 442, Centro, em Aracaju.» ({u})"),
+        **{"Campos comprovados": "gratuito, data, idade, certificado, duração",
+           "O que falta confirmar": ("A página oficial não explica como é a seleção, os horários das aulas nem quando "
+                                     "começam.")}))
     return linhas
 
 

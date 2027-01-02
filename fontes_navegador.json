@@ -891,6 +891,46 @@
    "cidade": "Curitiba",
    "entidade": "Universidade Federal do Paraná (UFPR)",
    "nota": "Acrescentada a 2027-01-01. NÃO publicado: a 01/01/2027 a página dizia «INSCRIÇÕES FECHADAS» (só fila de espera). Curso gratuito, 30 horas por semestre, sábados de manhã, para migrantes com visto humanitário, refugiados e migrantes em vulnerabilidade de Curitiba e região; ofertado duas vezes por ano. Publicar quando o pré-cadastro reabrir."
+  },
+  {
+   "nome": "Instituto Luciano Barreto Júnior (ILBJ) – notícias e seleções",
+   "url": "https://ilbj.org.br/",
+   "tipo": "noticias",
+   "local": "BR-SE",
+   "regiao": "Sergipe",
+   "cidade": "Aracaju",
+   "entidade": "Instituto Luciano Barreto Júnior (ILBJ)",
+   "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais). Publicado o Projeto Conectando com a Vida 2027.1 (inscrições até 29/01/2027). Há duas seleções por ano (2027.2 no meio do ano): conferir a abertura e se a página passa a explicar a seleção."
+  },
+  {
+   "nome": "ONG Cicovi – cursos profissionalizantes gratuitos (João Pessoa)",
+   "url": "https://www.cicovi.org.br/",
+   "tipo": "noticias",
+   "local": "BR-PB",
+   "regiao": "Paraíba",
+   "cidade": "João Pessoa",
+   "entidade": "ONG Cicovi",
+   "nota": "Acrescentada a 2027-01-01 (F12). NÃO publicada: as últimas inscrições (12 cursos) fecharam em novembro de 2026. Recusa a leitura automática. Quando abrir novo ciclo: ler a notícia, fazer a F13 (achar o CNPJ) e pedir o OK do responsável."
+  },
+  {
+   "nome": "Conecta Jovem (Log Lab, UFMT e Fundação Uniselva) – Cuiabá",
+   "url": "https://conectajovem.loglabdigital.com.br/",
+   "tipo": "lista",
+   "local": "BR-MT",
+   "regiao": "Mato Grosso",
+   "cidade": "Cuiabá",
+   "entidade": "Conecta Jovem",
+   "nota": "Acrescentada a 2027-01-01 (F12). NÃO publicada: a 02/01/2027 a página dizia «Turma 3 · inscrições encerradas». Formação gratuita em tecnologia, 15 a 24 anos, seis meses, 250 horas, bolsa mensal e certificado da UFMT. Quando abrir a turma 4: ler o edital (seleção, I5), fazer a F13 e pedir o OK."
+  },
+  {
+   "nome": "Transconvida – cursos gratuitos para pessoas trans",
+   "url": "https://transconvida.org.br/cursos",
+   "tipo": "lista",
+   "local": "online",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Transconvida",
+   "nota": "Acrescentada a 2027-01-01 (F12). NÃO publicada: a 02/01/2027 a lista dizia «Nenhum curso encontrado. Em breve novos cursos serão disponibilizados.» CNPJ no rodapé: 43.272.813/0001-43. Quando houver cursos: F13 e OK do responsável."
   }
  ]
 }

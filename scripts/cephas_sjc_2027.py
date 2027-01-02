@@ -3,7 +3,7 @@
 Fonte pública (não precisa de F13). Achado na varredura F14 e publicado com o OK do responsável («Concordo com as tuas
 sugestões de publicações», 02/01/2027). Uma linha por curso (M8). O botão abre a notícia oficial do Cephas, que tem a
 ligação para a inscrição no Qualifica São José (M34). Notícia lida a 02/01/2027 (hora de Lisboa) a partir do computador
-do responsável. A notícia não diz se é só para moradores da cidade. ENSAIO_PLANILHA=1 mostra o que faria, sem gravar.
+do responsável. Só para moradores da cidade (decisão de 02/01/2027, a partir de páginas oficiais da Prefeitura). ENSAIO_PLANILHA=1 mostra o que faria, sem gravar.
 """
 import hashlib
 import os
@@ -38,12 +38,13 @@ def montar():
     for curso, horas, imin, esc, nec, frase in CURSOS:
         cid = "C-" + hashlib.sha1(f"cephas|2027.1|{curso}".lower().encode("utf-8")).hexdigest()[:8]
         desc = (f"Curso gratuito a distância do Cephas, colégio da Prefeitura de São José dos Campos, com {horas} horas. "
-                f"Para quem tem {imin} anos ou mais e {esc.lower()}. Inscrições até 31/01/2027 ou enquanto houver vagas "
+                f"Para moradores de São José dos Campos que têm {imin} anos ou mais e {esc.lower()}. Inscrições até 31/01/2027 ou enquanto houver vagas "
                 f"(500 vagas). As aulas começam a 03/02/2027.")
         como = ("1. O botão abre a notícia oficial do Cephas sobre os quatro cursos.\n"
                 "2. Na notícia, clique em «Qualifica São José» para abrir a inscrição, no site da Prefeitura.\n"
-                f"3. Escolha o curso «{curso}» e faça a inscrição até 31/01/2027 ou enquanto houver vagas.\n"
-                "4. As aulas começam a 03/02/2027. A notícia não diz se o curso é só para moradores de São José dos Campos.")
+                f"3. Escolha o curso «{curso}» e faça a inscrição até 31/01/2027 ou enquanto houver vagas. "
+                "A inscrição é para moradores de São José dos Campos.\n"
+                "4. As aulas começam a 03/02/2027.")
         evid = " | ".join([
             f"gratuito: «{F_GRATIS}» ({NOTICIA}; lido a {HOJE})",
             f"data: «{F_PRAZO}» ({NOTICIA})",
@@ -56,8 +57,8 @@ def montar():
             "ID": cid, "Estado": "Publicado", "Título": f"{curso} (a distância) – Cephas", "Entidade": ENTIDADE,
             "Link": NOTICIA, "Local": "BR-SP", "Modalidade": "online", "País": "BR", "Região": "São Paulo",
             "Cidade": "São José dos Campos", "Descrição": desc, "Origem da descrição": DESCRICAO_RESUMO,
-            "Necessidades": nec, "Perfis": "todos", "Condição de acesso": "",
-            "Requisitos": f"Ter {imin} anos ou mais.\n{esc}.", "Certificado": "desconhecido",
+            "Necessidades": nec, "Perfis": "todos", "Condição de acesso": "Morar em São José dos Campos (SP)",
+            "Requisitos": f"Morar em São José dos Campos.\nTer {imin} anos ou mais.\n{esc}.", "Certificado": "desconhecido",
             "Inscrições até": "2027-01-31", "Início": "2027-02-03", "Duração": f"{horas} horas", "Turno": "",
             "Idade mínima": str(imin), "Escolaridade mínima": esc,
             "Link verificado": "SIM", "Primeiro visto": HOJE, "Última verificação": HOJE, "Origem": "cephas_sjc",
@@ -69,8 +70,8 @@ def montar():
             "Nota da verificação": f"{HOJE}: lida a notícia oficial no site do Cephas.",
             "Situação das inscrições": "Aberto", "Verificar automaticamente": "FALSE", "Evidência": evid,
             "Campos comprovados": "gratuito, data, início, duração, idade, vagas",
-            "O que falta confirmar": ("A notícia não diz se o curso é só para moradores de São José dos Campos, nem se "
-                                      "há certificado."),
+            "O que falta confirmar": ("A notícia não diz se há certificado. Falta ler o pré-requisito de morador na "
+                                      "página de inscrição de cada curso desta rodada."),
             "Página do curso": NOTICIA, "Destino do link": "pagina",
         })
     return linhas

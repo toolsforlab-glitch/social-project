@@ -1058,8 +1058,8 @@
       "titulo": "Auditoria do ChatGPT de 02/01/2027: aplicar a resposta",
       "tarefa": "O pedido está em estado/auditoria_chatgpt_2027-01-02.md (10 itens: seleção da Plataforma PROA, carga horária da Fundação Dorina, CNPJ da TransEmpregos, seleção e duração do Instituto Percorre, critério do Ramacrisna e dos Núcleos de Cultura, moradores no Cephas, certificado da Uninter, cadastro no Mackenzie, editais de 2027 do Mulheres Mil + Cuidados). Quando o responsável colar a resposta: conferir cada frase na página indicada (T5) e só então mexer nos cursos.",
       "precisa_do_responsavel": true,
-      "feito": false,
-      "notas": "2027-01-02: pedido entregue ao responsável na conversa."
+      "feito": true,
+      "notas": "2027-01-02: pedido entregue ao responsável na conversa. 02/01/2027: resposta recebida e conferida nas páginas oficiais. Cephas: restringido a moradores de São José dos Campos (OK do responsável). Percorre: frases confirmadas (análise pelos critérios de cada turma; média de quatro meses; cursando ou concluído o ensino médio); fica publicado, rever a 19/01. PROA: três etapas confirmadas, sem frase sobre eliminação; continua oculta. Núcleos de Cultura: frase não encontrada na página; continua fora. Mackenzie: pede criar conta. Sem resposta: Dorina, TransEmpregos, Ramacrisna, certificado Uninter e Cephas, Mulheres Mil."
     }
   ]
 }

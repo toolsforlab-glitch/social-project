@@ -88,6 +88,11 @@ jobs:
         timeout-minutes: 20
         run: cd scripts && python3 catalogo.py || echo 'catálogos não lidos'
 
+      - name: Cursos on-line gratuitos do Mackenzie (catálogo oficial, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 15
+        run: cd scripts && python3 mackenzie_gratuitos.py || echo 'Mackenzie não lido'
+
       - name: Verificar cursos e escrever o passo a passo
         if: ${{ always() }}
         timeout-minutes: 30  # 30/11/2026: levou 19,4 min

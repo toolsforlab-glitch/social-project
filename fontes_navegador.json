@@ -1051,6 +1051,46 @@
    "cidade": "",
    "entidade": "Fundação Dorina Nowill para Cegos",
    "nota": "Acrescentada a 2027-01-02. NÃO publicada ainda: seis cursos livres gratuitos (Informática Básica, Massoterapia, Atendimento ao Cliente, Auxiliar Administrativo, Empreendedorismo, Desenvolvendo Talentos), inscrição por formulário; falta a carga horária (I11) e a F13."
+  },
+  {
+   "nome": "Núcleos de Cultura – cursos gratuitos de gastronomia, moda, solda e tecnologia",
+   "url": "https://cursos.nucleosdecultura.com.br/cursos",
+   "tipo": "lista",
+   "local": "BR",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Núcleos de Cultura",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada: 36 projetos em 30 cidades, «100% gratuitas», 196 horas, mas o formulário fala em processo seletivo sem dizer o critério (I5) e falta saber a entidade e a F13. Voltar a ver."
+  },
+  {
+   "nome": "Uninter – cursos livres gratuitos on-line",
+   "url": "https://www.uninter.com/extensao/gratuitos/",
+   "tipo": "lista",
+   "local": "BR",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Centro Universitário Internacional Uninter",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada ainda (à espera do OK): 7 cursos no formulário de inscrição, 40 a 60 horas, gratuitos e com certificado on-line."
+  },
+  {
+   "nome": "Escola Sinthoresp (São Paulo) – cursos gratuitos para trabalhadores de bares, hotéis e restaurantes",
+   "url": "https://escola.sinthoresp.com.br/",
+   "tipo": "lista",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São Paulo",
+   "entidade": "Sinthoresp",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada: a página é a do 2.º semestre de 2026; cursos presenciais gratuitos para quem trabalha no setor. Conferir a grade de 2027 e se é só para a categoria."
+  },
+  {
+   "nome": "FIAP Open – cursos on-line gratuitos de tecnologia",
+   "url": "https://poa.fiap.com.br/",
+   "tipo": "lista",
+   "local": "BR",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "FIAP",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada: «Todos os cursos são gratuitos», com certificado; falta a lista de cursos com a carga horária (I11)."
   }
  ]
 }

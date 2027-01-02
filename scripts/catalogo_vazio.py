@@ -6,29 +6,32 @@ tinham a verificação automática desligada (o catálogo era montado com JavaSc
 área de interesse selecionada», e o cartão continuava a prometer 25 cursos e lista de espera.
 
 O que faz, todos os dias, sem Claude:
-1. Lê a página do botão de cada curso Publicado ou Novo que o verificar.py não lê («Verificar automaticamente» FALSE)
-   e procura uma frase que diga, com todas as letras, que não há cursos, turmas ou vagas.
-2. Fonte conhecida (FONTES_CONHECIDAS, frase escrita depois de abrir a página no navegador): o cartão passa a Oculto
-   na hora, com a frase e a data nas Notas e a marca MARCA, e fica uma linha no Histórico de verificações.
-3. Outra fonte: não oculta sozinho (a frase pode falar de outra coisa); abre pendência para uma pessoa conferir.
-4. Cartão ocultado por este passo cuja página voltou a ter cursos: abre pendência para refazer o cartão (a lista de
+1. Fonte conhecida (FONTES_CONHECIDAS, conferida no navegador, com leitura própria: na Fundação Bradesco, a API que a
+   página chama): catálogo vazio, o cartão passa a Oculto na hora, com a frase e a data nas Notas e a marca MARCA, e
+   fica uma linha no Histórico de verificações.
+2. Outras páginas de botão que o verificar.py não lê («Verificar automaticamente» FALSE): procura no HTML uma frase
+   que diga que não há cursos, turmas ou vagas. Não oculta sozinho, porque a frase pode estar escondida no molde da
+   página (SENAI PA, Fundação Bradesco): abre uma pendência por site, para conferir no navegador.
+3. Cartão ocultado por este passo cujo catálogo voltou a ter cursos: abre pendência para refazer o cartão (a lista de
    cursos pode ter mudado); não volta a publicar sozinho.
-5. Mostra quantos cursos publicados estão sem verificação há mais de DIAS_PARADO dias, por origem, e abre uma
-   pendência por origem acima de MINIMO_PARADO cursos.
+4. Mostra quantos cursos publicados estão sem verificação há mais de DIAS_PARADO dias, por origem, e abre pendência
+   para as origens sem leitor próprio (ORIGENS_SEM_LEITOR) com MINIMO_PARADO cursos ou mais.
 
 Página que não abre (erro, tempo esgotado) não muda nada: quem trata links quebrados é o verificar.py e o fontes_links.py.
 ENSAIO_PLANILHA=1 mostra o que faria, sem gravar.
 """
 import collections
+import json
 import concurrent.futures
 import datetime
 import os
 import re
 import sys
 import urllib.parse
+import urllib.request
 
 from base import HISTORICO, Base, hoje_iso, registar_pendencia, registo_historico, sim, texto_de_html
-from comum import baixar
+from comum import AGENTE, baixar
 
 ABA = "Cursos"
 MARCA = "[catálogo vazio]"
@@ -43,19 +46,46 @@ VAZIO = re.compile(
     r"|n[ãa]o\s+existem\s+(?:cursos|turmas|vagas)\b[^.!?]{0,80}"
     r"|sem\s+(?:cursos|turmas)\s+dispon[íi]ve(?:l|is)", re.I)
 
-# Fontes em que a frase foi lida no navegador e quer dizer «este catálogo está vazio»: ocultar sem perguntar.
-# (host, pedaço do caminho, expressão da frase de vazio, expressão que prova que há cursos)
+# Fontes conferidas no navegador, com uma forma segura de saber se o catálogo está vazio: ocultar sem perguntar.
+# Atenção: a frase no HTML não serve sozinha. Na Fundação Bradesco e no SENAI PA a frase «Não há cursos…» está sempre
+# no HTML, escondida, mesmo com cursos à vista. Por isso cada fonte conhecida tem a sua própria leitura.
+def bradesco_fic(url):
+    """Catálogo da escola pela API que a própria página chama (POST vazio; p1 = código da escola, o que vem depois do «?»
+    no link). Devolve ("vazio", frase), ("cheio", "") ou ("", "") quando não deu para saber."""
+    codigo = urllib.parse.urlparse(url).query.split("&")[0]
+    if not codigo:
+        return "", ""
+    api = "https://fundacao.bradesco/fic/AjaxRequest/ObterCatalogoDeCursos?p1=" + urllib.parse.quote(codigo, safe="") + "&p2="
+    req = urllib.request.Request(api, data=b"", method="POST", headers={"User-Agent": AGENTE, "Accept": "*/*"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            dados = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception:  # noqa: BLE001
+        return "", ""
+    if isinstance(dados, list) and not dados:
+        return "vazio", "Não há cursos para a área de interesse selecionada."
+    if isinstance(dados, list):
+        return "cheio", ""
+    return "", ""
+
+
+# (host, pedaço do caminho, função que lê a fonte)
 FONTES_CONHECIDAS = [
-    ("fundacao.bradesco", "/fic/CatalogoCursos", re.compile(r"N[ãa]o h[áa] cursos para a [áa]rea de interesse selecionada", re.I),
-     re.compile(r"Mais informa[çc][õo]es", re.I)),
+    ("fundacao.bradesco", "/fic/CatalogoCursos", bradesco_fic),
 ]
+
+# Sites em que a frase de vazio faz parte do molde da página (está sempre no HTML, escondida): não acusar.
+FRASE_NO_MOLDE = ("senaipa.org.br",)
+
+# Origens sem leitor próprio (cartões feitos à mão ou pela tarefa diária): são as que podem ficar paradas sem ninguém ver.
+ORIGENS_SEM_LEITOR = ("página oficial", "edital", "navegador (Chrome)", "chatgpt", "notícia oficial", "rotina", "")
 
 
 def fonte_conhecida(url):
     p = urllib.parse.urlparse(url or "")
-    for host, caminho, vazio, cheio in FONTES_CONHECIDAS:
+    for host, caminho, leitor in FONTES_CONHECIDAS:
         if (p.hostname or "").lower().endswith(host) and caminho.lower() in p.path.lower():
-            return vazio, cheio
+            return leitor
     return None
 
 
@@ -89,16 +119,17 @@ def main():
         return (r.get("Página do curso") or r.get("Link") or "").strip()
 
     urls = []
-    for r in sem_auto + marcados:
+    for r in sem_auto:
         u = botao(r)
-        if u.startswith("http") and not u.lower().split("?")[0].endswith(".pdf") and u not in urls:
+        if (u.startswith("http") and not u.lower().split("?")[0].endswith(".pdf") and u not in urls
+                and not fonte_conhecida(u) and not (urllib.parse.urlparse(u).hostname or "").endswith(FRASE_NO_MOLDE)):
             urls.append(u)
     print(f"Publicados: {len(publicados)}; sem verificação automática: {len(sem_auto)}; ocultos por este passo: "
           f"{len(marcados)}; páginas a ler: {len(urls)}")
-    if len(urls) > MAXIMO_PAGINAS:
-        conhecidas = [u for u in urls if fonte_conhecida(u)]
-        urls = conhecidas + [u for u in urls if u not in conhecidas][:MAXIMO_PAGINAS - len(conhecidas)]
-        print(f"  (lidas só {len(urls)} nesta corrida)")
+    if len(urls) > MAXIMO_PAGINAS:  # roda a lista: cada dia começa noutro ponto, e em poucos dias passa por todas
+        inicio = (hoje.toordinal() * MAXIMO_PAGINAS) % len(urls)
+        urls = (urls[inicio:] + urls[:inicio])[:MAXIMO_PAGINAS]
+        print(f"  (lidas {len(urls)} nesta corrida, a partir da posição {inicio})")
 
     paginas, falhas = {}, 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -111,36 +142,41 @@ def main():
 
     alteracoes, historico, pendencias = [], [], []
     por_host = collections.Counter()
+    estado_fonte = {}
+
+    def conhecida(u):
+        if u not in estado_fonte:
+            estado_fonte[u] = fonte_conhecida(u)(u)
+        return estado_fonte[u]
+
+    suspeitas = collections.defaultdict(list)
     for r in sem_auto:
         u = botao(r)
-        texto = paginas.get(u)
-        if texto is None:
-            continue
-        conhecida = fonte_conhecida(u)
-        if conhecida:
-            m = conhecida[0].search(texto)
-            if m and not conhecida[1].search(texto):
-                nota = f"{hoje_txt}: {MARCA} ocultado pela rotina (M43): a página do botão diz «{m.group(0)}» ({u})."
+        if fonte_conhecida(u):
+            situacao, frase = conhecida(u)
+            if situacao == "vazio":
+                nota = f"{hoje_txt}: {MARCA} ocultado pela rotina (M43): a página do botão diz «{frase}» ({u})."
                 depois = {"Estado": "Oculto", "Notas": ((r.get("Notas") or "") + " " + nota).strip()}
                 alteracoes.append((r["_linha"], depois))
-                historico.append(registo_historico(r, "Catálogo vazio (M43)", "Oculto", depois, m.group(0)))
+                historico.append(registo_historico(r, "Catálogo vazio (M43)", "Oculto", depois, frase))
                 por_host[urllib.parse.urlparse(u).hostname] += 1
                 print(f"  ⨯ {r.get('ID')} {r.get('Título', '')[:70]}")
             continue
-        m = VAZIO.search(texto)
+        m = VAZIO.search(paginas.get(u) or "")
         if m:
-            pendencias.append((f"Página do botão pode estar vazia: «{m.group(0)[:120]}» — {r.get('ID')} {r.get('Título', '')[:90]}",
-                               "Abrir a página do botão. Se não houver cursos, ocultar o cartão; se a frase for de outro "
-                               "assunto, marcar Feito. Se a fonte se repetir, acrescentar a FONTES_CONHECIDAS (catalogo_vazio.py).", u))
-            print(f"  ? {r.get('ID')} {r.get('Título', '')[:60]}: «{m.group(0)[:80]}»")
+            suspeitas[(urllib.parse.urlparse(u).hostname, m.group(0)[:100])].append((r, u))
+    for (host, frase), casos in sorted(suspeitas.items(), key=lambda x: -len(x[1])):
+        r, u = casos[0]
+        print(f"  ? {host}: {len(casos)} curso(s) com «{frase}» (ex.: {r.get('ID')} {u})")
+        pendencias.append((f"{len(casos)} curso(s) de {host} cujo botão abre uma página com a frase «{frase}» "
+                           f"(ex.: {r.get('ID')} {r.get('Título', '')[:70]})",
+                           "Abrir a página no navegador. Sem cursos à vista: ocultar os cartões e dar leitura própria à "
+                           "fonte (FONTES_CONHECIDAS). Frase escondida no molde da página: acrescentar o site a "
+                           "FRASE_NO_MOLDE (catalogo_vazio.py).", u))
 
     for r in marcados:
         u = botao(r)
-        texto = paginas.get(u)
-        conhecida = fonte_conhecida(u)
-        if texto is None or not conhecida:
-            continue
-        if conhecida[1].search(texto) and not conhecida[0].search(texto):
+        if fonte_conhecida(u) and conhecida(u)[0] == "cheio":
             pendencias.append((f"Catálogo voltou a ter cursos: {r.get('ID')} {r.get('Título', '')[:100]}",
                                "Refazer a lista de cursos do cartão pela página oficial e voltar a publicar (tirar a marca "
                                f"{MARCA} das Notas).", u))
@@ -151,11 +187,11 @@ def main():
     for r in publicados:
         d = dias_desde(r.get("Última verificação"), hoje)
         if d is None or d > DIAS_PARADO:
-            parados[(r.get("Origem") or "(sem origem)", "desligada" if r["_linha"] in linhas_sem_auto else "automática")] += 1
+            parados[((r.get("Origem") or "").strip(), "desligada" if r["_linha"] in linhas_sem_auto else "automática")] += 1
     print(f"Publicados sem verificação há mais de {DIAS_PARADO} dias: {sum(parados.values())}")
     for (origem, modo), n in parados.most_common(40):
         print(f"  {n:5d}  {origem}  (verificação {modo})")
-        if n >= MINIMO_PARADO:
+        if n >= MINIMO_PARADO and origem in ORIGENS_SEM_LEITOR:
             pendencias.append((f"{n} cursos publicados da origem «{origem}» sem verificação há mais de {DIAS_PARADO} dias "
                                f"(verificação automática {modo})",
                                "Abrir dois ou três no navegador e conferir se o botão ainda leva a cursos abertos; decidir "

@@ -355,6 +355,11 @@ jobs:
         timeout-minutes: 20
         run: cd scripts && python3 sebrae.py || echo 'Sebrae não lido'
 
+      - name: Catálogo vazio fecha o cartão (regra M43, sem Claude)
+        if: ${{ always() }}
+        timeout-minutes: 20
+        run: cd scripts && python3 catalogo_vazio.py || echo 'Catálogo vazio não conferido'
+
       - name: Expirar os cursos com o prazo de inscrição já passado (sem Claude; a regra completa corre à segunda em cursos.py)
         if: ${{ always() }}
         timeout-minutes: 5

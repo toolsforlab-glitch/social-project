@@ -931,6 +931,16 @@
    "cidade": "",
    "entidade": "Transconvida",
    "nota": "Acrescentada a 2027-01-01 (F12). NÃO publicada: a 02/01/2027 a lista dizia «Nenhum curso encontrado. Em breve novos cursos serão disponibilizados.» CNPJ no rodapé: 43.272.813/0001-43. Quando houver cursos: F13 e OK do responsável."
+  },
+  {
+   "nome": "Projeto Pescar – turmas com inscrição aberta",
+   "url": "https://www.projetopescar.org.br/inscreva-se",
+   "tipo": "lista",
+   "local": "BR-RS",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Fundação Projeto Pescar",
+   "nota": "Acrescentada a 2027-01-02 (F12; F13 sem sinais contra a fundação). Nove cursos publicados pelo passo projeto_pescar_2027.py (Porto Alegre, Canoas, Caçador, Blumenau, Santa Rita). A lista muda ao longo do ano e tem unidades em vários estados: conferir turmas novas e prazos e atualizar a lista TURMAS do script; turmas com prazo vencido saem."
   }
  ]
 }

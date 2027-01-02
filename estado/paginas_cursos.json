@@ -108,7 +108,7 @@
 "emprego"
 ],
 "titulo": "5S",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-a-arte-da-superacao-c-2b7f3c15.html": {
 "cidades": [],
@@ -591,7 +591,7 @@
 "emprego"
 ],
 "titulo": "Acionamentos com Inversor de Frequência",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-acoes-de-educacao-em-saude-na-farmacia-c-6d6da2b0.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -880,8 +880,8 @@
 "curso-administracao-de-sistemas-servicenow-csa-c-83d5eabf.html": {
 "assunto": "Programação, dados e sistemas",
 "cidades": [
-"São Paulo",
-"São Caetano do Sul"
+"São Caetano do Sul",
+"São Paulo"
 ],
 "desde": "2026-12-02",
 "entidade": "SENAI São Paulo (Gratuidade Regimental)",
@@ -893,7 +893,7 @@
 "emprego"
 ],
 "titulo": "Administração de Sistemas ServiceNow - CSA",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-administracao-de-vendas-conceitos-iniciais-c-410f33f8.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -1426,7 +1426,7 @@
 "emprego"
 ],
 "titulo": "Adobe Illustrator",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-adobe-photoshop-c-1c8415e4.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -1443,7 +1443,7 @@
 "emprego"
 ],
 "titulo": "Adobe Photoshop",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-adobe-rush-edicao-de-videos-para-midias-sociais-c-955adbed.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -2221,7 +2221,7 @@
 "emprego"
 ],
 "titulo": "Ajustador mecânico",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-ajustes-e-reformas-do-vestuario-c-500f0894.html": {
 "assunto": "Costura e moda",
@@ -6380,7 +6380,7 @@
 "curso-assistente-de-controle-da-qualidade-c-f53834d0.html": {
 "assunto": "Administração e escritório",
 "cidades": [
-"São Paulo",
+"Rafard",
 "Sertãozinho"
 ],
 "desde": "2026-12-02",
@@ -6393,7 +6393,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Controle da Qualidade",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-assistente-de-controle-de-qualidade-senai-df-gratuidade-regi-c-4f2dbf31.html": {
 "assunto": "Administração e escritório",
@@ -7396,7 +7396,7 @@
 "emprego"
 ],
 "titulo": "Assistente de Recursos Humanos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-assistente-de-recursos-humanos-c-7a3e1be9.html": {
 "cidades": [
@@ -7946,7 +7946,7 @@
 "emprego"
 ],
 "titulo": "Assistente Financeiro",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-assistente-financeiro-c-bfb1fb77.html": {
 "assunto": "Finanças, contabilidade e crédito",
@@ -8840,7 +8840,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D Aplicado à Construção Civil",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-autocad-2d-c-b581e618.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -8857,7 +8857,7 @@
 "emprego"
 ],
 "titulo": "AutoCAD 2D",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-autocad-basico-c-5283ea63.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -9230,7 +9230,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar Administrativo",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-administrativo-c-90035789.html": {
 "assunto": "Administração e escritório",
@@ -9299,7 +9299,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar da Qualidade em Laboratórios",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-de-almoxarifado-c-0310d6fc.html": {
 "assunto": "Logística e estoque",
@@ -9333,7 +9333,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Almoxarifado",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-de-analises-clinicas-c-e41d1c57.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -9350,7 +9350,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Análises Clínicas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-de-confeitaria-c-7f1b81c4.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -9654,7 +9654,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Laboratório Físico, Químico e Microbiológico",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-de-logistica-c-c73e9bd8.html": {
 "assunto": "Logística e estoque",
@@ -9828,7 +9828,7 @@
 "emprego"
 ],
 "titulo": "Auxiliar de Produção",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-auxiliar-de-producao-farmaceutica-escola-tecnica-de-santa-ma-c-7afec6e7.html": {
 "assunto": "Indústria e produção",
@@ -10493,7 +10493,7 @@
 "emprego"
 ],
 "titulo": "Banco de Dados para Data Science",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-banco-de-dados-para-web-c-6535484a.html": {
 "assunto": "Programação, dados e sistemas",
@@ -11754,7 +11754,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Fabricação de Medicamentos (bpfm)",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-boas-praticas-de-higiene-na-fabricacao-de-alimentos-c-23f0852c.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -11786,7 +11786,7 @@
 "emprego"
 ],
 "titulo": "Boas Práticas de Laboratório - BPL",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-boas-praticas-de-manipulacao-de-alimentos-c-10e19caf.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -14819,7 +14819,7 @@
 "emprego"
 ],
 "titulo": "Ccna V7: Switching, Routing AND Wireless Essentials",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-ccnav7-introduction-to-networks-ccna-1-c-b6848b88.html": {
 "cidades": [
@@ -15200,7 +15200,7 @@
 "emprego"
 ],
 "titulo": "Cibersegurança na Nuvem",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-ciberseguranca-sem-misterio-seguranca-digital-essencial-c-d16b7365.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
@@ -17153,7 +17153,7 @@
 "emprego"
 ],
 "titulo": "Componentes da Rede de Média Tensão",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-comportamento-do-consumidor-pos-crise-c-3bf6a09e.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -18997,7 +18997,7 @@
 "emprego"
 ],
 "titulo": "Construção de Times",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-construindo-agentes-inteligentes-com-ia-c-212fc4b3.html": {
 "assunto": "Programação, dados e sistemas",
@@ -19074,7 +19074,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Alvenaria",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-construtor-de-alvenaria-senai-df-gratuidade-regimental-edita-c-5f62d027.html": {
 "assunto": "Construção civil e reformas",
@@ -19108,7 +19108,7 @@
 "emprego"
 ],
 "titulo": "Construtor de Móveis por meio de Processos Convencionais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-consultoria-de-estilo-personal-stylist-c-51bb892f.html": {
 "assunto": "Costura e moda",
@@ -19669,7 +19669,7 @@
 "emprego"
 ],
 "titulo": "Controle de Produção",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-controle-de-qualidade-c-78651ac9.html": {
 "assunto": "Indústria e produção",
@@ -19801,7 +19801,7 @@
 "emprego"
 ],
 "titulo": "Controle e acompanhamento de desempenho em redes sociais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-controle-organico-de-pragas-e-doencas-c-e5aae595.html": {
 "assunto": "Agricultura e pecuária",
@@ -20810,7 +20810,7 @@
 "emprego"
 ],
 "titulo": "Costureiro de Conserto e Reforma de Roupas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-costureiro-de-lingerie-calcinha-c-80e8a823.html": {
 "assunto": "Costura e moda",
@@ -20827,7 +20827,7 @@
 "emprego"
 ],
 "titulo": "Costureiro de Lingerie - Calcinha",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-costureiro-industrial-corte-e-costura-c-852c8246.html": {
 "assunto": "Costura e moda",
@@ -21255,7 +21255,7 @@
 "emprego"
 ],
 "titulo": "Criação de Agentes de IA com o Microsoft AI Foundry",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-criacao-de-conteudo-para-midias-digitais-c-a497afcc.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -24634,7 +24634,7 @@
 "emprego"
 ],
 "titulo": "Dashboards com Google Looker Studio",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-databricks-fundamentals-com-teste-para-o-selo-c-4df7df74.html": {
 "cidades": [],
@@ -24716,7 +24716,7 @@
 "emprego"
 ],
 "titulo": "Deep Learning e Inteligência Artificial Generativa Aplicada",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-defensivo-agricola-automotriz-c-6ac9e4c0.html": {
 "assunto": "Agricultura e pecuária",
@@ -25360,7 +25360,7 @@
 "emprego"
 ],
 "titulo": "Desenhista Técnico Mecânico",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-desenho-arquitetonico-c-8a6bb852.html": {
 "assunto": "Construção civil e reformas",
@@ -26062,7 +26062,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento de Agentes com IA - 103",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-desenvolvimento-de-apresentacoes-com-slides-c-c6c6b469.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -26329,7 +26329,7 @@
 "emprego"
 ],
 "titulo": "Desenvolvimento em JavaScript",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-desenvolvimento-front-end-com-ia-c-dcb83564.html": {
 "assunto": "Programação, dados e sistemas",
@@ -26535,7 +26535,7 @@
 "emprego"
 ],
 "titulo": "Design de Jogos Digitais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-design-de-livros-impressos-e-e-books-c-535fbfa5.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -26570,7 +26570,7 @@
 "emprego"
 ],
 "titulo": "Design de Marca",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-design-de-mechas-e-de-cor-c-5e90e2b4.html": {
 "cidades": [
@@ -27072,7 +27072,7 @@
 "emprego"
 ],
 "titulo": "Design UX e UI",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-designer-de-games-c-c813f6fb.html": {
 "cidades": [
@@ -27105,7 +27105,7 @@
 "emprego"
 ],
 "titulo": "Designer de Interface Web",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-designer-de-sobrancelhas-brow-lamination-henna-mapeamento-e-c-56c7c646.html": {
 "assunto": "Beleza e estética",
@@ -27537,7 +27537,7 @@
 "emprego"
 ],
 "titulo": "Dimensionamento de Sistemas de Aterramentos Elétricos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-dimensionamento-de-sistemas-hidraulicos-industriais-senai-df-c-28faeb2d.html": {
 "assunto": "Mecânica e manutenção",
@@ -28917,7 +28917,7 @@
 "emprego"
 ],
 "titulo": "E-commerce - Construção e Operacionalização",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-e-commerce-do-planejamento-a-execucao-c-0b3070d8.html": {
 "assunto": "Vendas, atendimento e comércio",
@@ -30244,7 +30244,7 @@
 "emprego"
 ],
 "titulo": "Eletricista Automotivo de Veículos Leves",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-eletricista-de-audiovisual-c-9e330dee.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -30420,7 +30420,7 @@
 "emprego"
 ],
 "titulo": "Eletricista de Manutenção Industrial",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-eletricista-de-obras-c-e175a436.html": {
 "assunto": "Eletricidade e energia",
@@ -30937,7 +30937,7 @@
 "emprego"
 ],
 "titulo": "Eletropneumática",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-embutidos-e-defumados-carne-de-frango-c-b480e726.html": {
 "cidades": [],
@@ -31731,7 +31731,7 @@
 "emprego"
 ],
 "titulo": "Energia Solar Fotovoltaica - Tecnologias e Aplicações",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-energia-solar-fundamentos-viabilidade-e-projeto-basico-de-si-c-03870110.html": {
 "assunto": "Eletricidade e energia",
@@ -31855,7 +31855,7 @@
 "emprego"
 ],
 "titulo": "Ensaios Físico-químicos Aplicados a Insumos Farmacêuticos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-ensino-e-aprendizagem-a-comunicacao-professor-aluno-c-b83eeb2b.html": {
 "assunto": "Educação e trabalho social",
@@ -34330,7 +34330,7 @@
 "emprego"
 ],
 "titulo": "Excel Avançado",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-excel-avancado-i-funcoes-c-4ddca456.html": {
 "assunto": "Informática básica e escritório digital",
@@ -34419,7 +34419,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-excel-basico-c-a6eb6489.html": {
 "assunto": "Informática básica e escritório digital",
@@ -34472,7 +34472,7 @@
 "emprego"
 ],
 "titulo": "Excel Básico com IA Generativa",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-excel-basico-gestao-rural-c-2ca1937b.html": {
 "assunto": "Informática básica e escritório digital",
@@ -35165,7 +35165,7 @@
 "emprego"
 ],
 "titulo": "Fabricação de Ovos de Páscoa",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fabricacao-de-ovos-de-pascoa-senai-df-gratuidade-regimental-c-7403b585.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -36059,7 +36059,7 @@
 "emprego"
 ],
 "titulo": "Finanças corporativas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-financas-o-que-preciso-saber-para-empreender-c-05f909e9.html": {
 "assunto": "Empreendedorismo e pequenos negócios",
@@ -37449,7 +37449,7 @@
 "emprego"
 ],
 "titulo": "Fotografia Digital",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fotografia-e-audiovisual-para-producao-de-janelas-de-libras-c-dab5d11d.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -38227,7 +38227,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos da Mecatrônica",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fundamentos-da-medicina-tradicional-chinesa-c-160357c7.html": {
 "assunto": "Saúde e cuidado de pessoas",
@@ -38429,7 +38429,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial e Análise de Dados",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fundamentos-de-inteligencia-artificial-generativa-google-clo-c-f8f3aad3.html": {
 "assunto": "Programação, dados e sistemas",
@@ -38448,7 +38448,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos de Inteligência Artificial Generativa - Google Cloud",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fundamentos-de-logica-teoria-dos-numeros-e-criptografia-c-7b538b6b.html": {
 "cidades": [],
@@ -38694,7 +38694,7 @@
 "emprego"
 ],
 "titulo": "Fundamentos do Python 1",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-fundamentos-do-python-1-senai-df-gratuidade-regimental-edita-c-753b458e.html": {
 "assunto": "Programação, dados e sistemas",
@@ -39321,7 +39321,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Energia Elétrica",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-gerenciamento-de-producao-operacional-logistico-c-4dcf9540.html": {
 "assunto": "Logística e estoque",
@@ -39372,7 +39372,7 @@
 "emprego"
 ],
 "titulo": "Gerenciamento de Projetos Ágeis",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-gerenciamento-de-residuos-em-servico-de-saude-c-0710e20c.html": {
 "assunto": "Meio ambiente",
@@ -39850,7 +39850,7 @@
 "emprego"
 ],
 "titulo": "Gestão de Energia e Eficiência Energética para Pequenas e Médias Empresas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-gestao-de-equipes-c-5396828e.html": {
 "assunto": "Administração e escritório",
@@ -42507,7 +42507,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Rede Wireless",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-implantacao-de-servicos-de-inteligencia-artificial-em-nuvem-c-32f72929.html": {
 "assunto": "Programação, dados e sistemas",
@@ -42525,7 +42525,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços de Inteligência Artificial em Nuvem - Microsoft AI901",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-implantacao-de-servicos-em-nuvem-aws-cloud-practitioner-foun-c-799705ec.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
@@ -42543,7 +42543,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - AWS Cloud Practitioner Foundational",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-implantacao-de-servicos-em-nuvem-microsoft-az-900-c-b6ec3234.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
@@ -42577,7 +42577,7 @@
 "emprego"
 ],
 "titulo": "Implantação de Serviços em Nuvem - Microsoft AZ-900",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-implantacao-do-creep-feeding-em-propriedades-de-bovino-de-co-c-ca8f64cb.html": {
 "assunto": "Agricultura e pecuária",
@@ -45292,7 +45292,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Drywall",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-instalacao-de-motores-eletricos-c-810b8343.html": {
 "cidades": [
@@ -45325,7 +45325,7 @@
 "emprego"
 ],
 "titulo": "Instalação de Pisos Laminados Melamínicos de Alta Resistência",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-instalacao-de-redes-de-computadores-escola-tecnica-de-planal-c-37b71396.html": {
 "assunto": "Redes, suporte e manutenção de computadores",
@@ -45810,7 +45810,7 @@
 "emprego"
 ],
 "titulo": "Instalador Hidráulico de Edificações",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-instalador-hidraulico-predial-c-09f52b01.html": {
 "cidades": [
@@ -46035,7 +46035,7 @@
 "emprego"
 ],
 "titulo": "Integração em Lean Seis Sigma (White Belt)",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-integracao-entre-apicultura-e-sojicultura-c-d5f2b360.html": {
 "assunto": "Agricultura e pecuária",
@@ -46188,7 +46188,7 @@
 "emprego"
 ],
 "titulo": "Inteligência Artificial Aplicada na Inspeção de Edificações por meio de Visão Computacional e BIM",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-inteligencia-artificial-com-adobe-express-c-444d26e2.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -46638,7 +46638,7 @@
 "emprego"
 ],
 "titulo": "Inteligências Artificiais Generativas Aplicada a Programação - ChatGPT",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-internet-das-coisas-c-dd5a40bc.html": {
 "assunto": "Programação, dados e sistemas",
@@ -49192,7 +49192,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Desenhos e Projetos de Obras Civis",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-leitura-e-interpretacao-de-diagramas-eletricos-c-d32d2e54.html": {
 "assunto": "Eletricidade e energia",
@@ -49230,7 +49230,7 @@
 "emprego"
 ],
 "titulo": "Leitura e Interpretação de Projetos Mecânicos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-letramento-digital-c-1cfd622b.html": {
 "assunto": "Informática básica e escritório digital",
@@ -49995,7 +49995,7 @@
 "emprego"
 ],
 "titulo": "Liderança - Inovação e Gestão de Mudanças",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-lideranca-na-era-das-competencias-c-c81aaf35.html": {
 "assunto": "Administração e escritório",
@@ -50819,7 +50819,7 @@
 "emprego"
 ],
 "titulo": "Lógica de Programação com Arduíno",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-logica-de-programacao-para-web-c-3b3bbba7.html": {
 "assunto": "Programação, dados e sistemas",
@@ -53361,7 +53361,7 @@
 "emprego"
 ],
 "titulo": "Marketing Digital com Inteligência Artificial",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-marketing-digital-e-redes-sociais-c-d7a84cf1.html": {
 "assunto": "Design, fotografia e comunicação",
@@ -54741,7 +54741,7 @@
 "emprego"
 ],
 "titulo": "Mecânico Auxiliar Automotivo de Veículos Leves",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-mecanico-de-automovel-c-5c5b2fef.html": {
 "assunto": "Mecânica e manutenção",
@@ -55979,7 +55979,7 @@
 "emprego"
 ],
 "titulo": "Metrologia Industrial Aplicada à Projetos Mecânicos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-metrologia-industrial-c-1eac929f.html": {
 "assunto": "Mecânica e manutenção",
@@ -56212,7 +56212,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office Excel",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-microsoft-office-power-point-c-603adb3e.html": {
 "assunto": "Informática básica e escritório digital",
@@ -56229,7 +56229,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Office Power Point",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-microsoft-office-specialist-associate-c-caa58011.html": {
 "cidades": [
@@ -56263,7 +56263,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power BI",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-microsoft-power-platform-fundamentals-pl-900-c-85d32e81.html": {
 "assunto": "Programação, dados e sistemas",
@@ -56280,7 +56280,7 @@
 "emprego"
 ],
 "titulo": "Microsoft Power Platform Fundamentals - PL-900",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-microsoft-powerpoint-2016-16-horas-trilhas-de-conhecimento-c-7a2fd0ca.html": {
 "assunto": "Informática básica e escritório digital",
@@ -56744,7 +56744,7 @@
 "emprego"
 ],
 "titulo": "Modelagem BIM para Instalações Elétricas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-modelagem-c-c03c357d.html": {
 "assunto": "Costura e moda",
@@ -57594,7 +57594,7 @@
 "emprego"
 ],
 "titulo": "Montador de Painéis Elétricos Industriais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-montador-de-sistemas-de-construcao-a-seco-senai-df-gratuidad-c-822b12ce.html": {
 "assunto": "Construção civil e reformas",
@@ -57802,7 +57802,7 @@
 "emprego"
 ],
 "titulo": "Montagem de Painel e Sanca em Drywall",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-montagem-e-apresentacao-teatral-c-02d41c43.html": {
 "assunto": "Música, artes e cultura",
@@ -58064,7 +58064,7 @@
 "emprego"
 ],
 "titulo": "Moulage Básica",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-moulage-c-c27c93bd.html": {
 "assunto": "Costura e moda",
@@ -60245,7 +60245,7 @@
 "emprego"
 ],
 "titulo": "Operação de Transações em Blockchain",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-operacao-de-tratores-agricolas-c-e5e8cd5d.html": {
 "cidades": [
@@ -61321,7 +61321,7 @@
 "emprego"
 ],
 "titulo": "Operador de logística",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-operador-de-logistica-portuaria-c-63268992.html": {
 "assunto": "Transporte e condução",
@@ -61577,7 +61577,7 @@
 "emprego"
 ],
 "titulo": "Operador de Produção Farmacêutica",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-operador-de-producao-industrial-c-7aab82d9.html": {
 "assunto": "Indústria e produção",
@@ -62433,7 +62433,7 @@
 "emprego"
 ],
 "titulo": "Pacote Office",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-padeiro-c-3f68c464.html": {
 "cidades": [
@@ -62846,7 +62846,7 @@
 "emprego"
 ],
 "titulo": "Parametrização de Controladores para Grupos Geradores",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-particularidades-dos-sistemas-ilpf-nos-biomas-brasileiros-c-95a9f960.html": {
 "assunto": "Agricultura e pecuária",
@@ -63901,7 +63901,7 @@
 "emprego"
 ],
 "titulo": "Pintura Digital com Photoshop",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-pintura-em-tecido-c-978bdf44.html": {
 "assunto": "Artesanato",
@@ -64415,7 +64415,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Controle da Manutenção",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-planejamento-e-desenvolvimento-de-colecao-c-ec489e1f.html": {
 "assunto": "Costura e moda",
@@ -64449,7 +64449,7 @@
 "emprego"
 ],
 "titulo": "Planejamento e Dimensionamento de Redes de Computadores",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-planejamento-e-gestao-do-turismo-receptivo-c-f915eae7.html": {
 "assunto": "Turismo, hotelaria e eventos",
@@ -65583,6 +65583,7 @@
 "assunto": "Programação, dados e sistemas",
 "cidades": [
 "São Paulo",
+"São Caetano do Sul",
 "Votuporanga",
 "Marília",
 "Bauru",
@@ -65598,7 +65599,7 @@
 "emprego"
 ],
 "titulo": "Power BI e Análise de Dados com IA",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-power-bi-funcoes-dax-c-1c880cb2.html": {
 "assunto": "Programação, dados e sistemas",
@@ -68731,7 +68732,7 @@
 "emprego"
 ],
 "titulo": "Produção de Bioprodutos Microbianos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-producao-de-biscoitos-e-bolachas-c-b46246ca.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -70343,7 +70344,7 @@
 "emprego"
 ],
 "titulo": "Programação em C#",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programacao-em-inteligencia-artificial-generativa-c-a749ee1e.html": {
 "assunto": "Programação, dados e sistemas",
@@ -70361,7 +70362,7 @@
 "emprego"
 ],
 "titulo": "Programação em Inteligência Artificial Generativa",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programacao-em-java-c-24bc2a69.html": {
 "assunto": "Programação, dados e sistemas",
@@ -70384,7 +70385,6 @@
 "assunto": "Programação, dados e sistemas",
 "cidades": [
 "São Paulo",
-"São Caetano do Sul",
 "Mogi das Cruzes"
 ],
 "desde": "2026-12-02",
@@ -70397,7 +70397,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programacao-em-python-com-framework-c-cd079706.html": {
 "assunto": "Programação, dados e sistemas",
@@ -70414,7 +70414,7 @@
 "emprego"
 ],
 "titulo": "Programação em Python com Framework",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programacao-net-basico-c-76a9e5a7.html": {
 "assunto": "Programação, dados e sistemas",
@@ -70446,7 +70446,7 @@
 "emprego"
 ],
 "titulo": "Programação Oracle - Java Inteligência artificial com Machine Learning",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programacao-para-robotica-c-121c5f3f.html": {
 "assunto": "Eletrônica e automação",
@@ -70785,7 +70785,7 @@
 "emprego"
 ],
 "titulo": "Programador e Operador de Máquinas CNC para Madeira e Derivados",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-programador-front-end-c-01dd4483.html": {
 "assunto": "Programação, dados e sistemas",
@@ -72915,7 +72915,7 @@
 "emprego"
 ],
 "titulo": "Redes de computadores - Implantação de redes locais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-redes-eletricas-diagnosticos-energeticos-das-propriedades-ru-c-37b3ad68.html": {
 "assunto": "Eletricidade e energia",
@@ -73360,7 +73360,7 @@
 "emprego"
 ],
 "titulo": "Reparação em Instalações Elétricas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-reproducao-animal-c-ec8943a0.html": {
 "assunto": "Agricultura e pecuária",
@@ -73451,7 +73451,7 @@
 "emprego"
 ],
 "titulo": "Requisitos e modelagem de Software",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-resiliencia-c-d02b4264.html": {
 "cidades": [],
@@ -76363,7 +76363,7 @@
 "emprego"
 ],
 "titulo": "Sistema de Pintura Airless",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-sistema-de-plantio-direto-c-492ad74a.html": {
 "assunto": "Agricultura e pecuária",
@@ -76427,7 +76427,7 @@
 "emprego"
 ],
 "titulo": "Sistemas de Armazenamento de Energia Elétrica - Tecnologias e Aplicações",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-sistemas-de-automacao-industrial-com-clp-c-ce99a347.html": {
 "assunto": "Eletrônica e automação",
@@ -77087,7 +77087,7 @@
 "emprego"
 ],
 "titulo": "Soluções de Inteligência Artificial Generativa utilizando serviços AWS",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-sommelier-cachacas-c-5c4e80f1.html": {
 "assunto": "Cozinha, gastronomia e bar",
@@ -78314,7 +78314,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Análises Físico-químicas",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-de-atendimento-em-bares-e-restaurantes-c-069a14ae.html": {
 "assunto": "Cozinha, gastronomia e bar",
@@ -78364,7 +78364,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de como Falar em Público",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-de-confeitaria-basica-c-71fea2f3.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -78672,7 +78672,7 @@
 "emprego"
 ],
 "titulo": "Técnicas de Laboratório Microbiológico",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-de-lubrificacao-industrial-c-90d6c841.html": {
 "assunto": "Mecânica e manutenção",
@@ -79629,7 +79629,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Assentamento de Revestimentos Cerâmicos",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-para-bartender-c-1e7f8265.html": {
 "assunto": "Cozinha, gastronomia e bar",
@@ -79807,7 +79807,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Elevação de Alvenaria com Função Estrutural",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-para-escovar-os-cabelos-c-2cdbd78e.html": {
 "assunto": "Beleza e estética",
@@ -79846,7 +79846,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Montagem de Sistemas Hidráulicos Prediais",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-para-panificacao-fermentacao-natural-c-0802a4ce.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -79916,7 +79916,7 @@
 "emprego"
 ],
 "titulo": "Técnicas para Pintura Predial",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-tecnicas-para-pizzaiolo-c-aeb0f772.html": {
 "assunto": "Panificação, confeitaria e alimentos",
@@ -94916,7 +94916,7 @@
 "emprego"
 ],
 "titulo": "Yellow Belt em Lean Seis Sigma",
-"ultimo": "2027-01-01"
+"ultimo": "2027-01-02"
 },
 "curso-youtube-e-suas-potencialidades-como-ferramenta-educacional-c-2455e7fa.html": {
 "assunto": "Design, fotografia e comunicação",

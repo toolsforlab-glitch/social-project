@@ -48,7 +48,7 @@ F_INSCR = "A partir do preenchimento de uma ficha de inscrição disponibilizada
 def turno(polos):
     t = []
     for _, _, h in polos:
-        if "9h" in h and "Manhã" not in t:
+        if h.replace("19h", "") .find("9h") >= 0 and "Manhã" not in t:
             t.append("Manhã")
         if "14h" in h and "Tarde" not in t:
             t.append("Tarde")

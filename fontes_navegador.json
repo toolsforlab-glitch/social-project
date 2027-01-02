@@ -871,6 +871,26 @@
    "cidade": "Natal",
    "entidade": "ReforAMAR",
    "nota": "Acrescentada a 2027-01-01 (F12; F13 sem sinais; organização de 2021). Publicado Servente de Pedreiro (54 h). Montagem de Móveis (4 h) estava só em pré-inscrição. Conferir cursos com «Inscrições abertas», datas e endereço das turmas."
+  },
+  {
+   "nome": "UEMS Acolhe – português para migrantes internacionais",
+   "url": "https://www.uems.br/pro-reitoria/proec/UEMS-Acolhe",
+   "tipo": "lista",
+   "local": "BR-MS",
+   "regiao": "Mato Grosso do Sul",
+   "cidade": "",
+   "entidade": "Universidade Estadual de Mato Grosso do Sul (UEMS)",
+   "nota": "Acrescentada a 2027-01-01. Sete cursos publicados, um por cidade (passo uems_acolhe.py), com os polos do 2.º semestre de 2026. Conferir quando saírem os polos, horários e datas de 2027 e atualizar o script."
+  },
+  {
+   "nome": "UFPR – Português Brasileiro para Migração Humanitária (PBMIH)",
+   "url": "https://pbmih.ufpr.br",
+   "tipo": "lista",
+   "local": "BR-PR",
+   "regiao": "Paraná",
+   "cidade": "Curitiba",
+   "entidade": "Universidade Federal do Paraná (UFPR)",
+   "nota": "Acrescentada a 2027-01-01. NÃO publicado: a 01/01/2027 a página dizia «INSCRIÇÕES FECHADAS» (só fila de espera). Curso gratuito, 30 horas por semestre, sábados de manhã, para migrantes com visto humanitário, refugiados e migrantes em vulnerabilidade de Curitiba e região; ofertado duas vezes por ano. Publicar quando o pré-cadastro reabrir."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T16:12",
+ "atualizado": "2027-01-02T16:33",
  "cursos": [
   {
    "id": "C-2204a779",
@@ -50859,7 +50859,7 @@
    "pais": "BR",
    "regiao": "Rio Grande do Norte",
    "cidade": "Todo o estado do Rio Grande do Norte",
-   "descricao": "Para jovens e adultos que querem terminar o ensino fundamental ou o ensino médio na escola pública estadual. A matrícula na EJA pode ser feita durante todo o ano letivo, pelo sistema SIGEduc da Secretaria de Educação.",
+   "descricao": "Para jovens e adultos que querem terminar o ensino fundamental ou o ensino médio na escola pública estadual. A matrícula na EJA é feita pelo sistema SIGEduc da Secretaria de Educação. Em 2027, o pedido de vaga para novos estudantes vai de 01/02/2027 a 30/09/2027.",
    "descricao_origem": "resumo",
    "gratuidade_comprovada": true,
    "necessidades": [
@@ -50870,12 +50870,12 @@
    "indicado_para": "",
    "certificado": "desconhecido",
    "certificado_comprovado": true,
-   "inscricoes_ate": "",
+   "inscricoes_ate": "2027-09-30",
    "data_por_confirmar": false,
    "fim_evento": "",
    "so_futuro": false,
-   "situacao": "Aberto",
-   "abertura": "",
+   "situacao": "Por abrir",
+   "abertura": "2027-02-01",
    "turmas": [],
    "em_revisao": false,
    "aviso": "",

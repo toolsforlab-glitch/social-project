@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:abre-20270201-1555510141@cursos-gratuitos
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Abre a inscrição: Matrícula na EJA da rede estadual do Rio Grande do Norte
+DESCRIPTION:Todo o estado do Rio Grande do Norte. A inscrição abre hoje. Confirme na página oficial: https://sigeduc.rn.gov.br/sigeduc/public/matricula/home.jsf
+URL:https://sigeduc.rn.gov.br/sigeduc/public/matricula/home.jsf
+END:VEVENT
+END:VCALENDAR

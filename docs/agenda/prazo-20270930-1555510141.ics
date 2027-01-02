@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estudar de Graça//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270930-1555510141@cursos-gratuitos
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Último dia de inscrição: Matrícula na EJA da rede estadual do Rio Grande do Norte
+DESCRIPTION:Todo o estado do Rio Grande do Norte. Inscreva-se até hoje. Confirme na página oficial: https://sigeduc.rn.gov.br/sigeduc/public/matricula/home.jsf
+URL:https://sigeduc.rn.gov.br/sigeduc/public/matricula/home.jsf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:Amanhã é o último dia de inscrição: Matrícula na EJA da rede estadual do Rio Grande do Norte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

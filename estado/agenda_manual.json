@@ -1060,6 +1060,14 @@
       "precisa_do_responsavel": true,
       "feito": true,
       "notas": "2027-01-02: pedido entregue ao responsável na conversa. 02/01/2027: resposta recebida e conferida nas páginas oficiais. Cephas: restringido a moradores de São José dos Campos (OK do responsável). Percorre: frases confirmadas (análise pelos critérios de cada turma; média de quatro meses; cursando ou concluído o ensino médio); fica publicado, rever a 19/01. PROA: três etapas confirmadas, sem frase sobre eliminação; continua oculta. Núcleos de Cultura: frase não encontrada na página; continua fora. Mackenzie: pede criar conta. Sem resposta: Dorina, TransEmpregos, Ramacrisna, certificado Uninter e Cephas, Mulheres Mil."
+    },
+    {
+      "data": "2027-01-04",
+      "titulo": "Catálogo vazio (M43): conferir no navegador os cartões feitos à mão sem verificação há mais de 21 dias",
+      "tarefa": "Abrir no Chrome as 36 páginas de botão dos 63 cursos feitos à mão verificados antes de 12/12/2026 (EJA estaduais e municipais, IFB, IFMS, IF Baiano, Sesc, Senac AL, PBH e outros) e conferir se ainda mostram inscrição aberta. Já vistos a 02/01: SIGEduc RN (no ar; vagas para novos estudantes de 01/02 a 30/09/2027, conferir o texto do cartão), São Luís (a página mostra agora resultados das inscrições de 2027; conferir se a matrícula da EJA continua), IFB Gama (no ar). Ver também as pendências que o catalogo_vazio.py abriu na planilha e o resto das páginas que ele ainda não leu (lê 1.500 por dia, em rodízio).",
+      "precisa_do_responsavel": false,
+      "feito": false,
+      "notas": "Criado a 02/01/2027 depois da falha da Fundação Bradesco. Fundação Bradesco: 37 cartões ocultos; quando o catálogo voltar, a rotina abre pendência para refazer os cartões."
     }
   ]
 }

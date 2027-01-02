@@ -102,6 +102,10 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 **Fundação Bradesco, cursos FIC presenciais** (10/12/2026, decisão do responsável: um cartão geral por escola, como o do Senac RJ e o do SENAI DF; M8). 37 cartões, um por escola, criados por um passo temporário a partir da API pública do site do FIC (`fundacao.bradesco/fic/AjaxRequest/ObterListaDeEscolas` e `ObterCatalogoDeCursos?p1=<código da escola>&p2=`, que abrem a partir do GitHub com um POST vazio). Cada cartão lista os cursos do catálogo da escola nesse dia, com a carga horária; o link é o catálogo da escola. Verificação automática desligada (a página monta o catálogo com JavaScript). **Manutenção**: a cada dois ou três meses, refazer a lista de cursos de cada cartão pela mesma API (o código do passo está no histórico do git: commit «Passo temporário: cartões gerais das escolas da Fundação Bradesco»). Se um dia houver leitor por curso, os cartões gerais passam a Oculto. **02/01/2027 (M43):** o catálogo das 37 escolas ficou vazio na virada do ano e os cartões estão Ocultos, com a marca «[catálogo vazio]» nas Notas. O `catalogo_vazio.py` (rotina diária) chama a API todos os dias com o código do link (`ObterCatalogoDeCursos?p1=<o que vem depois do «?»>&p2=`, POST vazio; com o código numérico dá erro 500); quando a lista voltar a ter cursos, abre pendência para refazer os cartões.
 
+**Fontes novas de 01 e 02/01/2027** (varredura F14 e pedidos do responsável). Instituto Percorre, antigo IOS (`percorre_2027.py`, 20 linhas «Por abrir»: inscrições a 19/01/2027, rever nesse dia a seleção e a duração). Cephas/Fundhas, Prefeitura de São José dos Campos (`cephas_sjc_2027.py`, 4 cursos a distância até 31/01/2027, só para moradores da cidade). Uninter, cursos livres gratuitos (`uninter_livres.py`, 7 cursos; «Conflitos Internacionais» oculto pela F10). Mackenzie, cursos on-line gratuitos (`mackenzie_gratuitos.py`, na rotina das segundas: lê o catálogo oficial, 35 cursos ligados ao trabalho, com declaração de participação em vez de certificado; os 16 títulos fora pela F10 estão em `FORA_F10`). Plataforma PROA (`plataforma_proa.py`): oculta, a página oficial fala em processo seletivo (I5). Fora, com o motivo no HISTORICO de 02/01: Ramacrisna, Núcleos de Cultura, ITEAM Manaus, CultSP Pro, Instituto Ponte, Fundação Salvador Arena, Instituto Chamex, PROPROFISSÃO, Instituto Cacau Show, Fundação Dorina (faltam as horas), Coletivo Coca-Cola (faltam as horas).
+
+**Guarda do catálogo vazio** (`catalogo_vazio.py`, todos os dias, regra M43; 02/01/2027). Lê a página do botão dos cursos publicados que o `verificar.py` não lê (1.500 por dia, em rodízio), chama a API das fontes conhecidas (`FONTES_CONHECIDAS`: Fundação Bradesco) e oculta o cartão de catálogo vazio; frase de vazio noutra fonte e origens feitas à mão paradas há mais de 21 dias abrem pendência. Sites com a frase no molde da página ficam em `FRASE_NO_MOLDE` (SENAI PA).
+
 **Vigias** (`vigiar.py`): fontes ainda fechadas ou sem lista legível. Avisam nas Pendências quando a página muda. Os vigias do Google Notícias fazem uma pausa de 4 s entre pedidos; num erro 429 esperam e tentam de novo (30, 60, 120 s) e, se o bloqueio continuar, os restantes ficam para o dia seguinte (27/11: 36 falhas numa só rodada antes da correção).
 
 **Não abrem a partir do GitHub** (lidos pela tarefa diária no Chrome; lista e nota de cada um em `fontes_navegador.json`, contagem na seção 3). As marcadas «pendentes de VPN» (Guarulhos, São Bernardo, Diadema, Juiz de Fora, FUNDEC) já podem ser lidas com o responsável no Brasil (desde 2/12); a 4/12 a lista de notícias de Guarulhos estava em guarulhos.sp.gov.br/index.php/todas-noticias. O Senac RJ turma a turma passou ao passo 3b a 4/12.
@@ -114,7 +118,7 @@ Todos os estados recebem também a pesquisa semanal (Claude) e a verificação (
 
 Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scripts; não editar à mão. «Claude» = o script chama a API da Anthropic (paga à parte).
 
-### Rotinas do GitHub (79)
+### Rotinas do GitHub (81)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
@@ -130,6 +134,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `caged.py` | Caged |  | Ocupações com mais contratações perto de cada cidade, a partir do Novo Caged (30/11/2026, decisão do responsável). |
 | `caminhos_digitais.py` | Cursos do dia |  | Turmas presenciais do «Caminhos Digitais» (Governo da Paraíba, Secties/Fapesq), lidas da página oficial de inscrição, sem Claude. |
 | `catalogo.py` | Semana | sim | Varre o catálogo inteiro das instituições com cursos sob demanda (aba "Catálogos"), não só os cursos que a pesquisa semanal encontra (regra do responsável, 21/11/2026). |
+| `catalogo_vazio.py` | Cursos do dia |  | Catálogo vazio: fecha o cartão cujo botão abre uma página oficial que diz que não há cursos (regra M43). |
 | `centec.py` | Cursos do dia, Semana, Site |  | Turmas da Rede CVT (Instituto Centec), lidas da página oficial, sem Claude. |
 | `cetam.py` | Cursos do dia |  | Cursos gratuitos do Cetam (Centro de Educação Tecnológica do Amazonas, Governo do Amazonas), lidos dos editais oficiais, sem Claude (24/11/2026). |
 | `classificar_areas.py` | Cursos do dia | sim | Área profissional de cada curso pelos eixos do MEC (regra M37, decisão do responsável, 24/12/2026). |
@@ -152,6 +157,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `ifrs_moodle.py` | Cursos do dia | sim | Cursos on-line abertos do Moodle do IFRS («Cursos Gratuitos e Abertos, inscreva-se já!»), com prova por código (29/11/2026). |
 | `ifsc_editais.py` | Cursos do dia |  | Editais de ingresso do IFSC (técnicos, qualificação profissional e idiomas), lidos por código, sem Claude (22/12/2026). |
 | `indexnow.py` | Site |  | Avisa os buscadores (Bing, Yandex, Seznam, Naver e outros que usam o IndexNow) das páginas que mudaram na última publicação do site (1/12/2026, preparação para o… |
+| `mackenzie_gratuitos.py` | Semana |  | Mackenzie: cursos on-line gratuitos de extensão (mackenzie.br/cursosgratuitos). Leitor por código (T3). |
 | `mapa_rotinas.py` | Semana |  | Mapa das rotinas, gerado a partir do próprio repositório (housekeeping de 2/12/2026, pedido do responsável). |
 | `matricula_edital.py` | Cursos do dia |  | Data de matrícula tirada do edital, para o site mostrar «Se for aprovado: matrícula de … a …» (25/11/2026). |
 | `moodle_abertos.py` | Cursos do dia | sim | Cursos on-line abertos de três plataformas Moodle públicas e do Saber Virtual do CIEE, com prova por código (desde 28/11/2026). |
@@ -212,15 +218,18 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `senar_navegador.py` | semanal (segundas): `navegador/senar_rs.js + senar_sp.js` em https://www.senar-rs.com.br/agenda · https://faespsenar.com.br/cursos/; também em Cursos do dia |  | Turmas presenciais do SENAR RS e do SENAR SP, lidas no Chrome do responsável uma vez por semana (decisão de 29/11/2026). Entram pela regra I10 (cursos para quem… |
 | `uberlandia_navegador.py` | diária (3b): `navegador/uberlandia.js` em https://www.uberlandia.mg.gov.br/ |  | Cursos mensais dos Centros Profissionalizantes da Prefeitura de Uberlândia, lidos no Chrome do responsável. Sem Claude: este script só passa para a base o que a… |
 
-### Passos à mão (auditorias, conversões) (19)
+### Passos à mão (auditorias, conversões) (29)
 
 | Script | Onde corre | Claude | O que faz |
 |---|---|---|---|
 | `aplicar_certificado.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT à rodada «certificado» (chatgpt_certificado.py, modo resposta): a resposta colada pelo responsável fica em… |
 | `aplicar_chatgpt.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT (assinatura do responsável) ao texto de auditoria preparado por consultar_gpt.py. |
 | `aplicar_eja.py` | à mão (`verificar.yml`) |  | Aplica a resposta do ChatGPT à rodada «eja» (chatgpt_eja.py, modo resposta): a resposta colada pelo responsável fica em estado/resposta_eja.txt e o código prova cada… |
+| `cephas_sjc_2027.py` | à mão (`verificar.yml`) |  | Cephas (Fundhas, Prefeitura de São José dos Campos): quatro cursos gratuitos a distância, 1.º semestre de 2027. |
 | `chatgpt_certificado.py` | à mão (`verificar.yml`) |  | Rodada do ChatGPT (assinatura do responsável): o CERTIFICADO dos cursos, uma pergunta por entidade (25/11/2026). |
 | `chatgpt_eja.py` | à mão (`verificar.yml`) |  | Rodada do ChatGPT (assinatura do responsável): matrícula na EJA das redes estaduais, um estado por pergunta (25/11/2026; pedido do responsável: EJA na varredura dos… |
+| `coletivos_2027_01.py` | à mão (`verificar.yml`) |  | Cursos achados na varredura de coletivos e entidades de apoio (01/01/2027): Instituto Aliança (3 cursos, 4 linhas), Missão Paz (português para migrantes) e… |
+| `coletivos_2027_02.py` | à mão (`verificar.yml`) |  | Cursos achados na varredura dedicada de coletivos e entidades de apoio, estado a estado (01/01/2027). |
 | `consultar_gpt.py` | à mão (`verificar.yml`) |  | O GPT (OpenAI) como auditor das informações duvidosas do site. |
 | `florestan_2027_1.py` | à mão (`verificar.yml`) |  | Fundação Florestan Fernandes (Diadema): completar os 37 cursos do 1.º ciclo de 2027 com o Edital n.º 01/2027 (31/12/2026). |
 | `gerar_icones.py` | à mão, quando um ícone do site mudar (mantido pelo responsável, 25/12/2026) |  | Gera o bloco de ícones do site/estilo.css (máscaras SVG em data URI, 19/12/2026). Uso: python3 scripts/gerar_icones.py > bloco.css e troque o bloco entre «Ícones» e… |
@@ -229,12 +238,19 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | `iffar_eja_2027.py` | à mão (`verificar.yml`) |  | EJA-EPT do IFFar 2027 (Edital n.º 419/2026): seis cursos técnicos integrados ao ensino médio, um por campus. |
 | `ifnmg_acredita_moc.py` | à mão (`verificar.yml`) |  | IFNMG, Programa Acredita no Primeiro Passo, Montes Claros (MG): três cursos FIC gratuitos para quem está no CadÚnico (31/12/2026). |
 | `ifsuldeminas_ead_2027.py` | à mão (`verificar.yml`) |  | IFSULDEMINAS, Edital 246/2026: cursos técnicos subsequentes EaD do 1.º semestre de 2027, por sorteio (31/12/2026). |
+| `percorre_2027.py` | à mão (`verificar.yml`) |  | Instituto Percorre (novo nome do IOS): cursos gratuitos de 2027, com inscrições a abrir a 19/01/2027. |
+| `plataforma_proa.py` | à mão (`verificar.yml`) |  | Plataforma PROA (Instituto PROA): curso on-line gratuito de preparação para o primeiro emprego, para jovens de 12 estados. |
+| `portas_abertas_sp.py` | à mão (`verificar.yml`) |  | Portas Abertas: Português para Imigrantes (Prefeitura de São Paulo, SME e SMDHC): um curso, em 20 escolas municipais. |
 | `preparar_auditoria.py` | à mão, pelo Claude (auditoria semanal do site, T5) |  | Prepara o pacote da auditoria externa semanal do site (ChatGPT da assinatura do responsável, regra T5). |
+| `projeto_pescar_2027.py` | à mão (`verificar.yml`) |  | Projeto Pescar: turmas com inscrição aberta em janeiro de 2027 (projetopescar.org.br/inscreva-se). |
 | `pronasci_juventude_sp.py` | à mão (`verificar.yml`) |  | Pronasci Juventude São Paulo (IFSP), C-22c63c8a: publicar (decisão do responsável, 01/01/2027). |
 | `pt_br.py` | à mão (`verificar.yml`) | sim | Passa para português do Brasil os textos já gravados na folha que o site e o responsável leem (21/11/2026). |
+| `recode_formacoes.py` | à mão (`verificar.yml`) |  | Formações gratuitas on-line da Recode (recode.org.br/formacoes): 34 cursos para estudar no próprio ritmo, com certificado. |
 | `reler_certificado.py` | à mão (`verificar.yml`) |  | Relê a página de cada curso sem certificado informado, à procura da frase que diz que o CERTIFICADO é gratuito (regra M37, item 5; decisão do responsável, 24/12/2026:… |
 | `seduc_pi_2027.py` | à mão (`verificar.yml`) |  | Seduc PI: cidades, turnos e números dos 28 cursos técnicos da rede estadual do Piauí 2027 (31/12/2026). |
 | `seedf_ept.py` | à mão (`verificar.yml`) |  | SEEDF (Secretaria de Educação do DF): cursos técnicos e de qualificação profissional do 1.º semestre de 2027 (31/12/2026). |
+| `uems_acolhe.py` | à mão (`verificar.yml`) |  | UEMS Acolhe: «Português para Migrantes Internacionais: Módulo Acolhimento» (Universidade Estadual de Mato Grosso do Sul). |
+| `uninter_livres.py` | à mão (`verificar.yml`) |  | Uninter: cursos livres gratuitos on-line (uninter.com/extensao/gratuitos/). |
 
 ### Módulos comuns (usados pelos outros scripts) (14)
 
@@ -262,7 +278,7 @@ Gerado por `scripts/mapa_rotinas.py` a partir dos workflows e dos próprios scri
 | Notícias oficiais (`noticias_oficiais.py`, lista `FONTES`) | 135 |
 | Vigias (`vigiar.py`, lista `VIGIAS`) | 60 |
 | Editais lidos com Claude (`senac_ma.py`, lista `FONTES`) | 13 |
-| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 83 |
+| Fontes lidas no Chrome pela tarefa diária (`fontes_navegador.json`) | 113 |
 | … das quais «pendente de VPN» (esperam o computador no Brasil) | 5 |
 | agenda_manual.json: não consegui contar (AttributeError) | 0 |
 

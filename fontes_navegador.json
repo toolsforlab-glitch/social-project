@@ -1011,6 +1011,46 @@
    "cidade": "Recife",
    "entidade": "Instituto JCPM de Compromisso Social",
    "nota": "Acrescentada a 2027-01-02. NÃO publicada: o Google mostra publicação da entidade no Facebook com inscrições abertas para o Pré-Universitário gratuito de 2027 no Recife (aulas de 15/02 a 12/11), mas o site oficial não respondeu a 02/01. Ler a página oficial antes de publicar (F4) e fazer a F13."
+  },
+  {
+   "nome": "Cephas (Fundhas, São José dos Campos) – cursos gratuitos",
+   "url": "https://cephas.org.br/",
+   "tipo": "noticias",
+   "local": "BR-SP",
+   "regiao": "São Paulo",
+   "cidade": "São José dos Campos",
+   "entidade": "Cephas – Colégio de Educação Profissional Hélio Augusto de Souza (Fundhas, Prefeitura de São José dos Campos)",
+   "nota": "Acrescentada a 2027-01-02. Fonte pública. Publicados 4 cursos a distância de 2027.1 (até 31/01/2027). Conferir novas turmas e o Qualifica São José."
+  },
+  {
+   "nome": "Instituto Ramacrisna (Betim) – cursos gratuitos",
+   "url": "https://ramacrisna.org.br/nossos-cursos/",
+   "tipo": "lista",
+   "local": "BR-MG",
+   "regiao": "Minas Gerais",
+   "cidade": "Betim",
+   "entidade": "Instituto Ramacrisna",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada por decisão do responsável: cada curso tem «Processo Seletivo» e lista de aprovados, sem critério escrito (I5). Voltar a ver se a página passa a dizer como é a seleção; falta a F13."
+  },
+  {
+   "nome": "ILACED – Pré-Vestibular Social (Macaé e Rio das Ostras)",
+   "url": "https://ilaced.org/pre-vestibular-social",
+   "tipo": "lista",
+   "local": "BR-RJ",
+   "regiao": "Rio de Janeiro",
+   "cidade": "Macaé",
+   "entidade": "ILACED – Instituto Latino-Americano para Ciência, Educação e Desenvolvimento",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada: a página diz «O edital de 2027 ainda não saiu». Gratuito («Quanto custa: Nada para o estudante»). Falta a F13."
+  },
+  {
+   "nome": "Fundação Dorina Nowill – qualificação profissional para pessoas com deficiência visual",
+   "url": "https://participe.fundacaodorina.org.br/inscricoes",
+   "tipo": "lista",
+   "local": "BR",
+   "regiao": "",
+   "cidade": "",
+   "entidade": "Fundação Dorina Nowill para Cegos",
+   "nota": "Acrescentada a 2027-01-02. NÃO publicada ainda: seis cursos livres gratuitos (Informática Básica, Massoterapia, Atendimento ao Cliente, Auxiliar Administrativo, Empreendedorismo, Desenvolvendo Talentos), inscrição por formulário; falta a carga horária (I11) e a F13."
   }
  ]
 }
